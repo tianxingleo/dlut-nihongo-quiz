@@ -1,5 +1,1930 @@
 [
   {
+    "id": "japanese3-homework-lesson-44-1",
+    "category": "japanese3-homework",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课助词填空",
+    "numberInGroup": 1,
+    "questionType": "fill",
+    "stem": "いくら好きでも、飲みすぎると、体①悪いですよ。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "に",
+    "answerText": "に",
+    "translation": "",
+    "explanation": "「体に悪い」表示对身体有害，「に」标记受到影响的对象。整句意为再怎么喜欢，喝得过多也会伤身体。「ます形词干＋すぎる」表示做得过度。",
+    "grammarPoints": [],
+    "tags": [
+      "第44课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第44课助词填空",
+      "position": 1,
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-44-2",
+    "category": "japanese3-homework",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课助词填空",
+    "numberInGroup": 2,
+    "questionType": "fill",
+    "stem": "私は今日本の会社①働いています。国の会社②どちらが働きやすい③、時々聞かれますが、ちょっと答えにくいです。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "で"
+        ]
+      },
+      {
+        "answers": [
+          "と"
+        ]
+      },
+      {
+        "answers": [
+          "か"
+        ]
+      }
+    ],
+    "answerKey": "で／と／か",
+    "answerText": "で／と／か",
+    "translation": "",
+    "explanation": "工作发生的场所用「で」；「国の会社とどちらが～」用「と」提出比较的另一方。「どちらが働きやすいか」是嵌入大句中的疑问，句末用「か」。「働きやすい」是容易工作，「答えにくい」是难以回答；这里的「国」按语境指自己的国家。",
+    "grammarPoints": [],
+    "tags": [
+      "第44课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第44课助词填空",
+      "position": 2,
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-44-3",
+    "category": "japanese3-homework",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课助词填空",
+    "numberInGroup": 3,
+    "questionType": "fill",
+    "stem": "晩ご飯はカレーライス①しようと思います。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "に",
+    "answerText": "に",
+    "translation": "",
+    "explanation": "「名词＋にする」表示决定、选择某项事物。「カレーライスにしようと思います」即我想晚饭就吃咖喱饭。「しよう」是「する」的意向形。",
+    "grammarPoints": [],
+    "tags": [
+      "第44课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第44课助词填空",
+      "position": 3,
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-44-4",
+    "category": "japanese3-homework",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课助词填空",
+    "numberInGroup": 4,
+    "questionType": "fill",
+    "stem": "髪①もう少し短くしたいです。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "を"
+        ]
+      }
+    ],
+    "answerKey": "を",
+    "answerText": "を",
+    "translation": "",
+    "explanation": "「髪を短くする」表示把头发弄短。「を」标记被改变的对象；形容词「短い」变为「短く」再接「する」。",
+    "grammarPoints": [],
+    "tags": [
+      "第44课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第44课助词填空",
+      "position": 4,
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-44-5",
+    "category": "japanese3-homework",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课助词填空",
+    "numberInGroup": 5,
+    "questionType": "fill",
+    "stem": "赤ちゃん①寝ていますから、テレビの音②小さくしてください。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "が"
+        ]
+      },
+      {
+        "answers": [
+          "を"
+        ]
+      }
+    ],
+    "answerKey": "が／を",
+    "answerText": "が／を",
+    "translation": "",
+    "explanation": "「赤ちゃんが寝ています」用「が」标记睡觉的主体；「音を小さくする」用「を」标记被调小的对象。意思是宝宝正在睡觉，请把电视声音调小。",
+    "grammarPoints": [],
+    "tags": [
+      "第44课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第44课助词填空",
+      "position": 5,
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-44-6",
+    "category": "japanese3-homework",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课助词填空",
+    "numberInGroup": 6,
+    "questionType": "fill",
+    "stem": "昨日、テニス①しすぎたので、今日は体②痛いです。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "を"
+        ]
+      },
+      {
+        "answers": [
+          "が"
+        ]
+      }
+    ],
+    "answerKey": "を／が",
+    "answerText": "を／が",
+    "translation": "",
+    "explanation": "「テニスをする」用「を」标记运动项目；「体が痛い」用「が」标记疼痛的部位或主体。「しすぎたので」说明昨天打网球过量这一原因。",
+    "grammarPoints": [],
+    "tags": [
+      "第44课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第44课助词填空",
+      "position": 6,
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-45-1",
+    "category": "japanese3-homework",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课助词填空",
+    "numberInGroup": 1,
+    "questionType": "fill",
+    "stem": "コピー機①故障した場合は、この番号②電話してください。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "が"
+        ]
+      },
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "が／に",
+    "answerText": "が／に",
+    "translation": "",
+    "explanation": "「コピー機が故障する」用「が」标记发生故障的主体；「この番号に電話する」用「に」标记打电话的目标号码。「た形＋場合は」表示发生某种情况时，并不一定指过去。",
+    "grammarPoints": [],
+    "tags": [
+      "第45课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第45课助词填空",
+      "position": 1,
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-45-2",
+    "category": "japanese3-homework",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课助词填空",
+    "numberInGroup": 2,
+    "questionType": "fill",
+    "stem": "途中①コピーをやめたい場合は、ここ②押します。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "で"
+        ]
+      },
+      {
+        "answers": [
+          "を"
+        ]
+      }
+    ],
+    "answerKey": "で／を",
+    "answerText": "で／を",
+    "translation": "",
+    "explanation": "「途中で」表示在过程中的某一阶段；「ここを押す」用「を」标记按压对象，即此处的按钮。",
+    "grammarPoints": [],
+    "tags": [
+      "第45课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第45课助词填空",
+      "position": 2,
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-45-3",
+    "category": "japanese3-homework",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课助词填空",
+    "numberInGroup": 3,
+    "questionType": "fill",
+    "stem": "海外旅行①場合は、現金②持って行かないほうがいいです。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "の"
+        ]
+      },
+      {
+        "answers": [
+          "を",
+          "で"
+        ]
+      }
+    ],
+    "answerKey": "の／を",
+    "answerText": "の／を",
+    "translation": "",
+    "explanation": "名词修饰「場合」时加「の」，构成「海外旅行の場合」。「現金を持って行く」把现金作为携带的宾语，是最直接的答案。学习通还接受「で」：可理解为省略携带的钱款等对象，强调以现金这种形式带去；与「を」的侧重点不同。本题推荐填「を」。",
+    "grammarPoints": [],
+    "tags": [
+      "第45课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第45课助词填空",
+      "position": 3,
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-45-4",
+    "category": "japanese3-homework",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课助词填空",
+    "numberInGroup": 4,
+    "questionType": "fill",
+    "stem": "資料①必要な場合は、自分②コピーしてください。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "が"
+        ]
+      },
+      {
+        "answers": [
+          "で"
+        ]
+      }
+    ],
+    "answerKey": "が／で",
+    "answerText": "が／で",
+    "translation": "",
+    "explanation": "「資料が必要だ」表示需要资料，对象用「が」；「自分で」表示自己动手、不依靠别人。「必要な」以「な」连接「場合」。",
+    "grammarPoints": [],
+    "tags": [
+      "第45课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第45课助词填空",
+      "position": 4,
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-45-5",
+    "category": "japanese3-homework",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课助词填空",
+    "numberInGroup": 5,
+    "questionType": "fill",
+    "stem": "キャンプ①準備をしていたのに、雨②急に中止になりました。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "の"
+        ]
+      },
+      {
+        "answers": [
+          "で"
+        ]
+      }
+    ],
+    "answerKey": "の／で",
+    "answerText": "の／で",
+    "translation": "",
+    "explanation": "「キャンプの準備」用「の」说明准备的内容；「雨で」用「で」表示导致取消的原因。「のに」表示明明已做准备，结果却取消的反差。",
+    "grammarPoints": [],
+    "tags": [
+      "第45课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第45课助词填空",
+      "position": 5,
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-46-1",
+    "category": "japanese3-homework",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课助词填空",
+    "numberInGroup": 1,
+    "questionType": "fill",
+    "stem": "今、忙しい①、あと②こちら③電話します。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "ので",
+          "から"
+        ]
+      },
+      {
+        "answers": [
+          "で"
+        ]
+      },
+      {
+        "answers": [
+          "から"
+        ]
+      }
+    ],
+    "answerKey": "ので／で／から",
+    "answerText": "ので／で／から",
+    "translation": "",
+    "explanation": "第一空说明原因，「忙しいので／忙しいから」都正确；「ので」语气较委婉。「あとで」表示稍后；「こちらから」表示由我这一方主动打过去。意思是现在很忙，稍后我再给您打电话。",
+    "grammarPoints": [],
+    "tags": [
+      "第46课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第46课助词填空",
+      "position": 1,
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-46-2",
+    "category": "japanese3-homework",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课助词填空",
+    "numberInGroup": 2,
+    "questionType": "fill",
+    "stem": "地図①描いて田中さん②渡したから、道は分かるはずだ。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "を"
+        ]
+      },
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "を／に",
+    "answerText": "を／に",
+    "translation": "",
+    "explanation": "「地図を描く」用「を」标记画的对象；「田中さんに渡す」用「に」标记接收者。「はずだ」表示根据已经画图并交给田中这一事实，判断他按理应当认得路。",
+    "grammarPoints": [],
+    "tags": [
+      "第46课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第46课助词填空",
+      "position": 2,
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-46-3",
+    "category": "japanese3-homework",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课助词填空",
+    "numberInGroup": 3,
+    "questionType": "fill",
+    "stem": "吉田さんは彼女①もらったばかり②マフラーを喫茶店③忘れてしまった。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "に",
+          "から"
+        ]
+      },
+      {
+        "answers": [
+          "の"
+        ]
+      },
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "に／の／に",
+    "answerText": "に／の／に",
+    "translation": "",
+    "explanation": "「人にもらう／人からもらう」都可表示从某人那里得到；「もらったばかりのマフラー」表示刚收到的围巾，「ばかり」修饰名词需加「の」；「喫茶店に忘れる」表示遗忘、落下物品的地点。「てしまった」带有遗憾语气。",
+    "grammarPoints": [],
+    "tags": [
+      "第46课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第46课助词填空",
+      "position": 3,
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-lesson-46-4",
+    "category": "japanese3-homework",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课助词填空",
+    "numberInGroup": 4,
+    "questionType": "fill",
+    "stem": "慌てて電話①出た、向こうはもう切ってしまった。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "に",
+    "answerText": "に",
+    "translation": "",
+    "explanation": "固定搭配「電話に出る」表示接电话。题干「出た、向こうは～」的连接不够自然，可理解为「慌てて電話に出たときには、向こうはもう切ってしまっていた」，即慌忙接电话时，对方已经挂断；原题措辞保留，填空答案仍是「に」。",
+    "grammarPoints": [],
+    "tags": [
+      "第46课助词填空"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "第46课助词填空",
+      "position": 4,
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-1",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 1,
+    "questionType": "fill",
+    "stem": "例：事故（で）、会社に遅れました。  \n（１）日本のマンガ文化① 興味があります。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "に",
+    "answerText": "に",
+    "translation": "",
+    "explanation": "「～に興味がある」表示对某事物感兴趣，「に」标记兴趣指向的对象。因此这里是对日本漫画文化感兴趣。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 1,
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-2",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 2,
+    "questionType": "fill",
+    "stem": "（２）結婚の お祝い① 部長に 時計を いただきました。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "に",
+    "answerText": "に",
+    "translation": "",
+    "explanation": "「お祝いに」表示作为贺礼或出于祝贺目的。整句是结婚时承蒙部长赠送手表作为贺礼；「いただく」是「もらう」的自谦表达。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 2,
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-3",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 3,
+    "questionType": "fill",
+    "stem": "（３）この 靴は 山① 歩くのに いいです。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "を"
+        ]
+      }
+    ],
+    "answerKey": "を",
+    "answerText": "を",
+    "translation": "",
+    "explanation": "「山を歩く」用「を」标记行走、经过的区域或路线。「歩くのにいい」中的「のに」表示用途，即这双鞋适合在山里走路，不是转折的“明明……却”。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 3,
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-4",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 4,
+    "questionType": "fill",
+    "stem": "（４）この かばんは 物が 入れやすくて、旅行や 仕事① 便利です。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "に",
+    "answerText": "に",
+    "translation": "",
+    "explanation": "「～に便利だ」表示对某种用途很方便。「旅行や仕事に便利」即用于旅行、工作都很方便。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 4,
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-5",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 5,
+    "questionType": "fill",
+    "stem": "（５）車の 修理① 1週間 かかります。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "に",
+          "には",
+          "は"
+        ]
+      }
+    ],
+    "answerKey": "に",
+    "answerText": "に",
+    "translation": "",
+    "explanation": "「事柄に時間がかかる」表示某事需要多少时间，「に」标记耗时的事项。学习通也接受「には」和「は」，分别带有提出话题或对比的语气；本题推荐基本形式「に」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 5,
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-6",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 6,
+    "questionType": "fill",
+    "stem": "（６）家族①ために、大きい うちを 買いたいです。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "の"
+        ]
+      }
+    ],
+    "answerKey": "の",
+    "answerText": "の",
+    "translation": "",
+    "explanation": "名词接「ために」时加「の」。「家族のために」表示为了家人，强调受益者。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 6,
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-7",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 7,
+    "questionType": "fill",
+    "stem": "（７）棚から 荷物① 落ちそうです。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "が"
+        ]
+      }
+    ],
+    "answerKey": "が",
+    "answerText": "が",
+    "translation": "",
+    "explanation": "「落ちる」是不及物动词，掉落的主体「荷物」用「が」。「落ちそうです」根据眼前征兆判断快要掉下来了。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 7,
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-8",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 8,
+    "questionType": "fill",
+    "stem": "（８）もう 夜 遅いですから、静か①して いただけませんか。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "に",
+    "answerText": "に",
+    "translation": "",
+    "explanation": "「静かにする」表示保持安静，是「形容动词词干＋に＋する」。「していただけませんか」是委婉请求对方。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 8,
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-9",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 9,
+    "questionType": "fill",
+    "stem": "（９）今晩の おかずは すき焼き① しましょう。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "に",
+    "answerText": "に",
+    "translation": "",
+    "explanation": "「名词＋にする」表示选定某项事物，「すき焼きにしましょう」即今晚的菜就决定吃寿喜烧吧。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 9,
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-10",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 10,
+    "questionType": "fill",
+    "stem": "（１０）雨や 雪の 日は 事故① 起きやすいです。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "が"
+        ]
+      }
+    ],
+    "answerKey": "が",
+    "answerText": "が",
+    "translation": "",
+    "explanation": "「事故が起きる」表示事故发生，主体用「が」。「起きやすい」表示容易发生，因此整句是雨雪天容易发生事故。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 10,
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-11",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 11,
+    "questionType": "fill",
+    "stem": "（１１）ズボンの 長さは これ① よろしいでしょうか。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "で"
+        ]
+      }
+    ],
+    "answerKey": "で",
+    "answerText": "で",
+    "translation": "",
+    "explanation": "「これでよろしいでしょうか」询问以当前的程度、状态是否合适。「で」表示判断所依据的条件；这里是确认裤长这样是否合适。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 11,
+      "originalNumbers": [
+        "11"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-12",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 12,
+    "questionType": "fill",
+    "stem": "（１２）事故① あわないように、気を つけて ください。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "に",
+    "answerText": "に",
+    "translation": "",
+    "explanation": "「事故にあう」表示遭遇事故，遭遇的事件用「に」。「あわないように」表示为了避免遇到事故。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 12,
+      "originalNumbers": [
+        "12"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-13",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 13,
+    "questionType": "fill",
+    "stem": "（１３）マラソンを 途中① やめたい 場合は、係員② 名前を 言って、帰って ください。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "で"
+        ]
+      },
+      {
+        "answers": [
+          "に"
+        ]
+      }
+    ],
+    "answerKey": "で／に",
+    "answerText": "で／に",
+    "translation": "",
+    "explanation": "「途中で」表示中途；「係員に名前を言う」用「に」标记告知的对象。整句是若要中途退出马拉松，请向工作人员报上姓名后再离开。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 13,
+      "originalNumbers": [
+        "13"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-14",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 14,
+    "questionType": "fill",
+    "stem": "（１４）故障① 場合は、この 番号に 電話して ください。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "の"
+        ]
+      }
+    ],
+    "answerKey": "の",
+    "answerText": "の",
+    "translation": "",
+    "explanation": "名词修饰「場合」用「の」，即「故障の場合」。与动词表达「故障した場合」相区别。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 14,
+      "originalNumbers": [
+        "14"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-15",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 15,
+    "questionType": "fill",
+    "stem": "例：健康の ために どんな ことを していますか。  \n……毎日 野菜を「食べます →（食べる）」ように して います。  \n（１）きのう 部長の 奥さんに お茶を「教えます →①」いただきました。  \n……よかったですね。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "教えて",
+          "おしえて"
+        ]
+      }
+    ],
+    "answerKey": "教えて",
+    "answerText": "教えて",
+    "translation": "",
+    "explanation": "「动词て形＋いただく」表示承蒙他人为自己做某事。「教える」的て形是「教えて」，故为「お茶を教えていただきました」，这里的「お茶」按语境指茶道。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 15,
+      "originalNumbers": [
+        "15"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-16",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 16,
+    "questionType": "fill",
+    "stem": "（２）シャツの ボタンが「とれます →①」そうですよ。  \n……どうも ありがとう ございます。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "とれ"
+        ]
+      }
+    ],
+    "answerKey": "とれ",
+    "answerText": "とれ",
+    "translation": "",
+    "explanation": "样态「そうです」接动词ます形词干。「とれます」去掉「ます」后填「とれ」，完整是「とれそうです」，表示扣子看起来快掉了。不要再填入「そう」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 16,
+      "originalNumbers": [
+        "16"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-17",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 17,
+    "questionType": "fill",
+    "stem": "（３）その 本、漢字が 多くて、「難しいです →①」そうですね。  \n……ええ、でも おもしろいですよ。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "難し",
+          "むずかし"
+        ]
+      }
+    ],
+    "answerKey": "難し",
+    "answerText": "難し",
+    "translation": "",
+    "explanation": "形容词接样态「そうです」时，去掉词尾「い」，所以「難しい」变成「難しそうです」，表示看起来很难。题干已有「そうですね」，空内只填「難し」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 17,
+      "originalNumbers": [
+        "17"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-18",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 18,
+    "questionType": "fill",
+    "stem": "（４）ちょっと 休みましょうか。  \n……じゃ、飲み物を「買います →①」来ます。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "買って",
+          "かって"
+        ]
+      }
+    ],
+    "answerKey": "買って",
+    "answerText": "買って",
+    "translation": "",
+    "explanation": "「て来る」表示去做某事后回来。「買う」的て形是促音变化「買って」，「飲み物を買って来ます」即我去买饮料再回来。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 18,
+      "originalNumbers": [
+        "18"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-19",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 19,
+    "questionType": "fill",
+    "stem": "（５）どう したんですか。  \n……カラオケで「歌います →①」すぎて、のどが 痛いんです。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "歌い",
+          "うたい"
+        ]
+      }
+    ],
+    "answerKey": "歌い",
+    "answerText": "歌い",
+    "translation": "",
+    "explanation": "「动词ます形词干＋すぎる」表示做得过量。「歌いすぎて」即唱得太多，所以嗓子疼。空后已有「すぎて」，只填词干「歌い」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 19,
+      "originalNumbers": [
+        "19"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-20",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 20,
+    "questionType": "fill",
+    "stem": "（６）ごはんの 量は どうですか。  \n……「多いです →①」すぎますから、「半分です →②」して ください。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "多",
+          "おお"
+        ]
+      },
+      {
+        "answers": [
+          "半分に",
+          "はんぶんに"
+        ]
+      }
+    ],
+    "answerKey": "多／半分に",
+    "answerText": "多／半分に",
+    "translation": "",
+    "explanation": "形容词接「すぎる」去掉「い」，所以「多い」变为「多すぎます」，第一空只填「多」；名词接「にする」表示变成某种数量或状态，「半分にしてください」即请减成一半。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 20,
+      "originalNumbers": [
+        "20"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-21",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 21,
+    "questionType": "fill",
+    "stem": "（７）説明が「簡単です →①」すぎるので、もう 少し「詳しい →②」した ほうが いいですよ。  \n……はし、わかりました。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "簡単",
+          "かんたん"
+        ]
+      },
+      {
+        "answers": [
+          "詳しく",
+          "くわしく"
+        ]
+      }
+    ],
+    "answerKey": "簡単／詳しく",
+    "answerText": "簡単／詳しく",
+    "translation": "",
+    "explanation": "形容动词词干直接接「すぎる」，成为「簡単すぎる」；形容词「詳しい」以「く」形接「する」，成为「詳しくする」，即把说明讲得详细些。末句「はし」疑为「はい」的笔误，不影响答案。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 21,
+      "originalNumbers": [
+        "21"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-22",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 22,
+    "questionType": "fill",
+    "stem": "（８）「書きます →①」やすい ボールペンは ありませんか。  \n……これは いかがですか。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "書き",
+          "かき"
+        ]
+      }
+    ],
+    "answerKey": "書き",
+    "answerText": "書き",
+    "translation": "",
+    "explanation": "「ます形词干＋やすい」表示容易做、便于做。「書きやすいボールペン」即写起来顺手的圆珠笔。空内只填「書き」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 22,
+      "originalNumbers": [
+        "22"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-23",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 23,
+    "questionType": "fill",
+    "stem": "（９）この コップは「割れます →①」にくいですから、お子さんが「使います →②」のに いいですよ。  \n……じゃ、それに します。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "割れ",
+          "われ"
+        ]
+      },
+      {
+        "answers": [
+          "使う",
+          "つかう"
+        ]
+      }
+    ],
+    "answerKey": "割れ／使う",
+    "answerText": "割れ／使う",
+    "translation": "",
+    "explanation": "「にくい」前接ます形词干，成为「割れにくい」，表示不容易碎；用途句型「动词辞书形＋のにいい」需填「使う」，表示适合孩子使用。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 23,
+      "originalNumbers": [
+        "23"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-24",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 24,
+    "questionType": "fill",
+    "stem": "（１０）毎晩 遅くまで 勉強して いるんですね。  \n……はい、医者に「なります →①」ために、頑張って います。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "なる"
+        ]
+      }
+    ],
+    "answerKey": "なる",
+    "answerText": "なる",
+    "translation": "",
+    "explanation": "目的「ために」前接动词辞书形。「医者になるために」即为了当医生，不用礼貌形「なります」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 24,
+      "originalNumbers": [
+        "24"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-25",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 25,
+    "questionType": "fill",
+    "stem": "（１１）領収書が「必要です →①」場合は、どう したら いいですか。  \n……お金を 払う ときに、言って ください。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "必要な",
+          "ひつような"
+        ]
+      }
+    ],
+    "answerKey": "必要な",
+    "answerText": "必要な",
+    "translation": "",
+    "explanation": "「必要」是形容动词，修饰名词性质的「場合」时加「な」，构成「必要な場合」，表示需要收据时。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 25,
+      "originalNumbers": [
+        "25"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-26",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 26,
+    "questionType": "fill",
+    "stem": "（１２）チケットが 買えましたか。  \n……いいえ。2時間「並びます →①」のに、買えませんでした。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "並んだ",
+          "ならんだ"
+        ]
+      }
+    ],
+    "answerKey": "並んだ",
+    "answerText": "並んだ",
+    "translation": "",
+    "explanation": "「のに」表示结果与预期相反：明明排了两小时，却没买到票。排队是已发生的事实，用过去普通形「並んだ」；「並ぶ」的た形为拨音变化「並んだ」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 26,
+      "originalNumbers": [
+        "26"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-27",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 27,
+    "questionType": "fill",
+    "stem": "（１３）10時の「約束です →①」のに、まだ 来ませんね。  \n……ええ。電話して みましょう。",
+    "options": [],
+    "fillSlots": [
+      {
+        "answers": [
+          "約束な",
+          "やくそくな"
+        ]
+      }
+    ],
+    "answerKey": "約束な",
+    "answerText": "約束な",
+    "translation": "",
+    "explanation": "名词或形容动词接转折「のに」时，肯定现在形式用「なのに」。题干已有「のに」，空内填「約束な」，完整为「10時の約束なのに」，即明明约好了10点，却还没来。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 27,
+      "originalNumbers": [
+        "27"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-42",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 42,
+    "questionType": "single",
+    "stem": "例：犬を 散歩に 連れて 行って（ⓐやります　ｂあげます）。  \n（１）祖母に 昔の 歌を 教えて（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "いただきました"
+      },
+      {
+        "key": "B",
+        "text": "もらいました"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "もらいました",
+    "translation": "",
+    "explanation": "学习通标准答案为B。对外谈自己一方的祖母时，一般不抬高自家人，用「教えてもらいました」即可；「いただく」是带敬意的自谦表达。这里按教材的内外关系判断，不应理解成任何场合都绝对不能对祖母使用「いただく」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 28,
+      "originalNumbers": [
+        "42"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-43",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 43,
+    "questionType": "single",
+    "stem": "（２）将来 自分の 店が（　）ように、貯金して います。",
+    "options": [
+      {
+        "key": "A",
+        "text": "持つ"
+      },
+      {
+        "key": "B",
+        "text": "持てる"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "持てる",
+    "translation": "",
+    "explanation": "「持てる」是「持つ」的可能形。「店が持てるように」表示为了将来能够拥有自己的店而存钱，「ように」着眼于希望达到的能力或可能状态。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 29,
+      "originalNumbers": [
+        "43"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-44",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 44,
+    "questionType": "single",
+    "stem": "（３）日本へ 来た 目的は 何ですか。  \n……医学を 研究する（　）来ました。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ために"
+      },
+      {
+        "key": "B",
+        "text": "ように"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ために",
+    "translation": "",
+    "explanation": "「研究する」是主语能够主动实施的动作，明确说明来日本的目的，用「辞书形＋ために」。与为了达到“能够研究”等状态而用「ように」的情况区分。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 30,
+      "originalNumbers": [
+        "44"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-45",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 45,
+    "questionType": "single",
+    "stem": "（４）夏に なると、夜が 短く（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "します"
+      },
+      {
+        "key": "B",
+        "text": "なります"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "なります",
+    "translation": "",
+    "explanation": "「形容词く形＋なる」表示状态自然发生变化；夏天夜晚自然变短，用「夜が短くなります」。「短くする」表示人为缩短某物，通常用「～を短くする」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 31,
+      "originalNumbers": [
+        "45"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-46",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 46,
+    "questionType": "single",
+    "stem": "（５）（　）、桜が 咲いて います。",
+    "options": [
+      {
+        "key": "A",
+        "text": "冬なので"
+      },
+      {
+        "key": "B",
+        "text": "冬なのに"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "冬なのに",
+    "translation": "",
+    "explanation": "通常预期冬天不应开樱花，题目强调“明明是冬天却开了”，用逆接「のに」。名词「冬」接「のに」时形成「冬なのに」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 32,
+      "originalNumbers": [
+        "46"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-47",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 47,
+    "questionType": "single",
+    "stem": "（６）袋の ひもが（　）そうです。",
+    "options": [
+      {
+        "key": "A",
+        "text": "切れ"
+      },
+      {
+        "key": "B",
+        "text": "切り"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "切れ",
+    "translation": "",
+    "explanation": "主语是绳子「ひもが」，用不及物动词「切れる」，表示绳子会断。其ます形词干为「切れ」，接样态「そうです」后成为「切れそうです」。B来自及物动词「切る」，表示人为切断。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 33,
+      "originalNumbers": [
+        "47"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-48",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 48,
+    "questionType": "single",
+    "stem": "（７）大切な 書類を（　）しまいました。",
+    "options": [
+      {
+        "key": "A",
+        "text": "なくなって"
+      },
+      {
+        "key": "B",
+        "text": "なくして"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "なくして",
+    "translation": "",
+    "explanation": "「書類をなくす」表示把文件弄丢，「を」要求及物动词「なくす」，其て形是「なくして」。「なくなる」是不及物动词，用于「書類がなくなる」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 34,
+      "originalNumbers": [
+        "48"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-homework-review-k-49",
+    "category": "japanese3-homework",
+    "groupId": "review-k",
+    "groupTitle": "復習K",
+    "numberInGroup": 49,
+    "questionType": "single",
+    "stem": "（８）会議の 資料は 机の 上に（　）あります。",
+    "options": [
+      {
+        "key": "A",
+        "text": "並べて"
+      },
+      {
+        "key": "B",
+        "text": "並んで"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "並べて",
+    "translation": "",
+    "explanation": "「及物动词て形＋ある」表示人为安排后保留下来的状态，所以用「並べてあります」，即会议材料已经摆在桌上。「並んでいます」也可描述排列状态，但不能把「並んで」直接接到题干已有的「あります」。",
+    "grammarPoints": [],
+    "tags": [
+      "復習K"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/homework-lessons-44-46.txt",
+      "group": "復習K",
+      "position": 35,
+      "originalNumbers": [
+        "49"
+      ]
+    },
+    "status": "ready",
+    "answerProvenance": "printed",
+    "explanationSource": "generated"
+  },
+  {
     "id": "japanese3-homework-lesson-47-1",
     "category": "japanese3-homework",
     "groupId": "lesson-47",

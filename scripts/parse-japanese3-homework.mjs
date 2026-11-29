@@ -2,23 +2,38 @@ import assert from 'node:assert/strict'
 import { readFileSync, writeFileSync } from 'node:fs'
 
 const category = 'japanese3-homework'
-const sourceFile = 'data/raw/japanese3/homework-lessons-47-50.txt'
-const source = readFileSync(new URL(`../${sourceFile}`, import.meta.url), 'utf8').replace(
-  /\r\n/g,
-  '\n',
-)
-const groups = [
-  { id: 'lesson-47', title: '第47课助词填空', count: 5 },
-  { id: 'lesson-48', title: '第48课助词填空', count: 3 },
-  { id: 'lesson-49', title: '第49课助词填空', count: 6 },
-  { id: 'lesson-50', title: '第50课助词填空', count: 7 },
-  { id: 'review-l', title: '復習L', count: 32 },
-  { id: 'final-review', title: '総復習', count: 69, excludes: /^(?:1[6-9]|2[0-6]|57)$/ },
+const sources = [
+  {
+    file: 'data/raw/japanese3/homework-lessons-44-46.txt',
+    answerProvenance: 'printed',
+    groups: [
+      { id: 'lesson-44', title: '第44课助词填空', count: 6 },
+      { id: 'lesson-45', title: '第45课助词填空', count: 5 },
+      { id: 'lesson-46', title: '第46课助词填空', count: 4 },
+      { id: 'review-k', title: '復習K', count: 49, excludes: /^(?:2[89]|3[0-9]|4[01])$/ },
+    ],
+  },
+  {
+    file: 'data/raw/japanese3/homework-lessons-47-50.txt',
+    answerProvenance: 'generated',
+    groups: [
+      { id: 'lesson-47', title: '第47课助词填空', count: 5 },
+      { id: 'lesson-48', title: '第48课助词填空', count: 3 },
+      { id: 'lesson-49', title: '第49课助词填空', count: 6 },
+      { id: 'lesson-50', title: '第50课助词填空', count: 7 },
+      { id: 'review-l', title: '復習L', count: 32 },
+      { id: 'final-review', title: '総復習', count: 69, excludes: /^(?:1[6-9]|2[0-6]|57)$/ },
+    ],
+  },
 ]
 
 // 空位从 0 开始。仅接受原解析列出的同义答案，保留作业要求的句型和活用。
 const alternatives = {
+  'lesson-45-3': { 1: ['で'] },
+  'lesson-46-1': { 0: ['から'] },
+  'lesson-46-3': { 0: ['から'] },
   'lesson-49-2': { 0: ['へ'] },
+  'review-k-5': { 0: ['には', 'は'] },
   'final-review-28': { 3: ['あげたい'] },
   'final-review-29': { 2: ['習いたい', '習うつもりだ'] },
   'final-review-30': { 1: ['通う'] },
@@ -75,58 +90,68 @@ function parseQuestion(group, number, body, answer) {
       return { answers: [correct.text], options }
     })
   } else {
-    const answers = answer.replace(/（[^）]*）$/u, '').split('／')
-    assert.ok(answers.length <= slotMarkers.length && answers.every(Boolean), id)
+    const answers = answer.split(/／(?![^（）]*）)/u)
+    assert.ok(answers.length <= slotMarkers.length, id)
     let slotIndex = 0
     stem = joinLines(lines).replace(/\(\s*\)|（\s*）|____/gu, () => slotMarkers[slotIndex++])
     assert.equal(slotIndex, answers.length, `${id} 的空位数与答案不符`)
-    fillSlots = answers.map((text, index) => ({
-      answers: [text, ...(alternatives[id]?.[index] ?? [])],
-    }))
+    fillSlots = answers.map((text, index) => {
+      const slot = /^([^（）]+?)(?:（([^）]+)）)?$/u.exec(text)
+      assert.ok(slot, `${id} 的第 ${index + 1} 空格式错误`)
+      const [, primary, note] = slot
+      const variants = alternatives[id]?.[index] ?? []
+      if (note && /^\p{Script=Hiragana}+$/u.test(note)) {
+        return { answers: [primary, note, ...variants] }
+      }
+      return { answers: [primary, ...variants] }
+    })
   }
   const answerText = fillSlots.map((slot) => slot.answers[0]).join('／')
   return { questionType: 'fill', stem, options: [], fillSlots, answerKey: answerText, answerText }
 }
 
-const sections = source.split(/^(.+)\n={30}\n/gm).slice(1)
-assert.equal(sections.length, groups.length * 2, '作业分组数量错误')
-const questions = groups.flatMap((group, index) => {
-  assert.equal(sections[index * 2], group.title)
-  const section = sections[index * 2 + 1]
-  const records = [
-    ...section.matchAll(/^(\d+)\. (.+(?:\n[ \t]+[^\n]+)*)\n\n答案：(.+)\n解析：(.+)$/gm),
-  ]
-  const expectedNumbers = Array.from({ length: group.count }, (_, i) => i + 1).filter(
-    (number) => !group.excludes?.test(String(number)),
-  )
-  assert.deepEqual(
-    records.map((record) => Number(record[1])),
-    expectedNumbers,
-    group.title,
-  )
-  return records.map(([, originalNumber, body, answer, explanation], position) => {
-    const number = Number(originalNumber)
-    return {
-      id: `${category}-${group.id}-${number}`,
-      category,
-      groupId: group.id,
-      groupTitle: group.title,
-      numberInGroup: number,
-      ...parseQuestion(group, number, body, answer),
-      translation: '',
-      explanation,
-      grammarPoints: [],
-      tags: [group.title],
-      source: {
-        file: sourceFile,
-        group: group.title,
-        position: position + 1,
-        originalNumbers: [originalNumber],
-      },
-      status: 'ready',
-      answerProvenance: 'generated',
-      explanationSource: 'generated',
-    }
+const questions = sources.flatMap(({ file, groups, answerProvenance }) => {
+  const source = readFileSync(new URL(`../${file}`, import.meta.url), 'utf8').replace(/\r\n/g, '\n')
+  const sections = source.split(/^(.+)\n(?:作答时间：[^\n]+\n)?={30}\n/gm).slice(1)
+  assert.equal(sections.length, groups.length * 2, `${file} 的作业分组数量错误`)
+  return groups.flatMap((group, index) => {
+    assert.equal(sections[index * 2], group.title)
+    const section = sections[index * 2 + 1]
+    const records = [
+      ...section.matchAll(/^(\d+)\. (.+(?:\n(?!\d+\. )[^\n]+)*)\n\n答案：(.+)\n解析：(.+)$/gm),
+    ]
+    const expectedNumbers = Array.from({ length: group.count }, (_, i) => i + 1).filter(
+      (number) => !group.excludes?.test(String(number)),
+    )
+    assert.deepEqual(
+      records.map((record) => Number(record[1])),
+      expectedNumbers,
+      group.title,
+    )
+    return records.map(([, originalNumber, body, answer, explanation], position) => {
+      const number = Number(originalNumber)
+      return {
+        id: `${category}-${group.id}-${number}`,
+        category,
+        groupId: group.id,
+        groupTitle: group.title,
+        numberInGroup: number,
+        ...parseQuestion(group, number, body, answer),
+        translation: '',
+        explanation,
+        grammarPoints: [],
+        tags: [group.title],
+        source: {
+          file,
+          group: group.title,
+          position: position + 1,
+          originalNumbers: [originalNumber],
+        },
+        status: 'ready',
+        answerProvenance,
+        explanationSource: 'generated',
+      }
+    })
   })
 })
 
