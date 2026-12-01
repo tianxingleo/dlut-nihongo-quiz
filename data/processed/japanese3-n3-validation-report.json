@@ -1,0 +1,135 @@
+{
+  "questions": 519,
+  "exams": [
+    {
+      "file": "2010-07.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2011-07.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2011-12.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2012-07.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2012-12.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2013-07.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2013-12.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2014-07.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2014-12.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2015-07.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2015-12.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2016-07.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2016-12.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2017-07.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2017-12.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2018-07.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2018-12.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2019-07.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2019-12.md",
+      "questions": 21,
+      "needsReview": 0
+    },
+    {
+      "file": "2020-12.md",
+      "questions": 20,
+      "needsReview": 0
+    },
+    {
+      "file": "2021-07.md",
+      "questions": 20,
+      "needsReview": 0
+    },
+    {
+      "file": "2021-12.md",
+      "questions": 20,
+      "needsReview": 0
+    },
+    {
+      "file": "2022-07.md",
+      "questions": 20,
+      "needsReview": 0
+    },
+    {
+      "file": "2023-07.md",
+      "questions": 4,
+      "needsReview": 1
+    },
+    {
+      "file": "2024-07.md",
+      "questions": 20,
+      "needsReview": 0
+    },
+    {
+      "file": "2024-12.md",
+      "questions": 16,
+      "needsReview": 0
+    }
+  ]
+}

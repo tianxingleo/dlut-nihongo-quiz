@@ -484,6 +484,7 @@ export function getCategoryMeta(cat: Category): CategoryMeta {
 
 export const NO_SHUFFLE_CATEGORIES: ReadonlySet<Category> = new Set([
   // Printed-paper explanations refer to the original option letters.
+  'japanese3-n3',
   'math-1',
   'math-2',
   'calculus1-1',

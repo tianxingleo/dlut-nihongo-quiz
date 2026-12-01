@@ -709,6 +709,10 @@ const dragOpacity = computed(() => {
   overflow-wrap: break-word;
   word-break: break-word;
 }
+.q-stem :deep(img) {
+  max-width: 100%;
+  height: auto;
+}
 .q-stem :deep(strong) {
   font-weight: 700;
   color: var(--text-primary);
