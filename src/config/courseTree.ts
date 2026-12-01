@@ -266,6 +266,12 @@ export const COURSE_TREE: TreeNode[] = [
       },
       {
         type: 'leaf',
+        key: 'japanese3-workbook',
+        label: '习题集',
+        category: 'japanese3-workbook',
+      },
+      {
+        type: 'leaf',
         key: 'japanese3-homework',
         label: '学习通下半学期作业',
         category: 'japanese3-homework',

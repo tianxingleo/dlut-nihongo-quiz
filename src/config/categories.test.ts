@@ -30,6 +30,7 @@ describe('CATEGORIES config', () => {
       'japanese3-final-vocabulary',
       'japanese3-homework',
       'japanese3-n3',
+      'japanese3-workbook',
       'jp-3',
       'jp-3-2022',
       'jp-3-2024',

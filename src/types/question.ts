@@ -6,6 +6,7 @@ export type Category =
   | 'japanese3'
   | 'japanese3-final-vocabulary'
   | 'japanese3-homework'
+  | 'japanese3-workbook'
   | 'japanese3-classroom-words'
   | 'japanese3-classroom-grammar'
   | 'history'

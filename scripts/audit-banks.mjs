@@ -23,6 +23,7 @@ const BANKS = [
   'japanese2-question-bank.json',
   'japanese3-question-bank.json',
   'japanese3-homework-question-bank.json',
+  'japanese3-workbook-question-bank.json',
   'japanese3-classroom-words-question-bank.json',
   'japanese3-classroom-grammar-question-bank.json',
   'japanese3-final-vocabulary-question-bank.json',
