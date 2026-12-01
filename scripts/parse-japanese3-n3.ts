@@ -47,7 +47,14 @@ const questions = files.flatMap((file) => {
         groupId: `${category}-${exam}`,
         groupTitle: groupName,
         numberInGroup,
-        stem: stem.replace(/(<p class="reading-prompt">.*?<\/p>)/g, '\n\n$1\n\n').trim(),
+        stem: stem
+          .replace(/(<p class="reading-prompt">.*?<\/p>)/g, '\n\n$1\n\n')
+          .replace(
+            /(?:^\[!\[.*?\]\(\.\/n3\/[^)]+\)\]\([^)]+\)(?:\n|$))+/gm,
+            (pages) =>
+              '\n<details><summary>查看原卷图页</summary>\n\n' + pages.trim() + '\n\n</details>\n',
+          )
+          .trim(),
         options,
         answerKey,
         answerText,
