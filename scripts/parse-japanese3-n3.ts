@@ -8,6 +8,33 @@ const files = readdirSync(sourceDir)
   .filter((file) => /^\d{4}-\d{2}\.md$/.test(file))
   .sort()
 const counts = [] as { file: string; questions: number; needsReview: number }[]
+function formatStem(stem: string): string {
+  const promptStart = stem.indexOf('<p class="reading-prompt">')
+  if (promptStart < 0) return stem
+  const material = stem.slice(0, promptStart).trim().split('\n')
+  const isPassageImage = (line: string) => line.startsWith('[![阅读原文（')
+  const images = material.filter(isPassageImage)
+  const transcript = material
+    .filter((line) => !isPassageImage(line))
+    .join('\n')
+    .trim()
+  if (!images.length || !transcript) throw new Error('阅读题缺少文章截图或文字')
+  const prompt = stem
+    .slice(promptStart)
+    .replace(
+      /(?:^\[!\[.*?\]\(\.\/n3\/[^)]+\)\]\([^)]+\)(?:\n|$))+/gm,
+      (pages) =>
+        '\n<details><summary>查看整页原卷</summary>\n\n' + pages.trim() + '\n\n</details>\n',
+    )
+  return [
+    ...images,
+    '<details><summary>查看文章文字</summary>',
+    transcript,
+    '</details>',
+    prompt.trim(),
+  ].join('\n\n')
+}
+
 const questions = files.flatMap((file) => {
   const text = readFileSync(join(sourceDir, file), 'utf8')
   const rows = parseExamMarkdown(text, { keepStemNewlines: true })
@@ -47,14 +74,7 @@ const questions = files.flatMap((file) => {
         groupId: `${category}-${exam}`,
         groupTitle: groupName,
         numberInGroup,
-        stem: stem
-          .replace(/(<p class="reading-prompt">.*?<\/p>)/g, '\n\n$1\n\n')
-          .replace(
-            /(?:^\[!\[.*?\]\(\.\/n3\/[^)]+\)\]\([^)]+\)(?:\n|$))+/gm,
-            (pages) =>
-              '\n<details><summary>查看原卷图页</summary>\n\n' + pages.trim() + '\n\n</details>\n',
-          )
-          .trim(),
+        stem: formatStem(stem),
         options,
         answerKey,
         answerText,
