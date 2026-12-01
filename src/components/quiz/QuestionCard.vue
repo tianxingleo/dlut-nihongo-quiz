@@ -309,7 +309,14 @@ const canSubmit = computed(() => {
 })
 // 题干里的下划线标记（`<u>…</u>` = 卷面真正划住的字；`____` = 空栏）在题干里上色显示。
 // 只处理题干：选项与解析保持原样（用户要求"仅仅是正题题干中的部分"）。
-const renderedStem = computed(() => highlightUnderlines(renderContent(props.question.stem)))
+const renderedStem = computed(() => {
+  const { category, stem } = props.question
+  const content =
+    category === 'japanese3-n3'
+      ? stem.replace(/\]\(\.\/n3\//g, `](${import.meta.env.BASE_URL}n3/`)
+      : stem
+  return highlightUnderlines(renderContent(content))
+})
 
 const isCorrectOverall = computed(() => {
   if (props.question.selfAssessment) return props.selectedKey === SELF_CORRECT

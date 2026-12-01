@@ -82,7 +82,9 @@ self.addEventListener('fetch', (event) => {
   const request = event.request
   if (request.method !== 'GET' || !request.url.startsWith(scope)) return
   const path = new URL(request.url).pathname
-  if (request.mode === 'navigate') {
+  if (path.startsWith(new URL('n3/', scope).pathname) && path.endsWith('.webp')) {
+    event.respondWith(cachedResource(request, shellName))
+  } else if (request.mode === 'navigate') {
     event.respondWith(
       caches.open(shellName).then((cache) => cache.match(scoped('index.html'), staticMatch)),
     )
