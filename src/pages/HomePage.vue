@@ -588,6 +588,14 @@ const groupViewHint = computed(() => {
       <p class="subtitle">{{ subtitleText }}</p>
     </header>
 
+    <section v-if="activeCategory === 'japanese3-n3'" class="section">
+      <h2>按题型练习</h2>
+      <div class="resume-actions">
+        <button class="btn btn-outline" @click="startTagQuiz('完形填空')">完形填空</button>
+        <button class="btn btn-outline" @click="startTagQuiz('阅读理解')">阅读理解</button>
+      </div>
+    </section>
+
     <!-- 有存盘会话就是「继续上次」，没有就退化成「开始练习」：随机顺序、从头开始 -->
     <div class="resume-banner">
       <div class="resume-info">

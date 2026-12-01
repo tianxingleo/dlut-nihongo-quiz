@@ -12,6 +12,13 @@ const questions = files.flatMap((file) => {
   const text = readFileSync(join(sourceDir, file), 'utf8')
   const rows = parseExamMarkdown(text, { keepStemNewlines: true })
   const headers = [...text.matchAll(/^### 第(\d+)题$/gm)].map((match) => Number(match[1]))
+  const range = text.match(/^> 完形填空题号：(\d+)–(\d+)$/m)
+  if (!range) throw new Error(`${file} 缺少完形填空题号范围`)
+  const firstCloze = Number(range[1])
+  const lastCloze = Number(range[2])
+  if (firstCloze > lastCloze || !headers.includes(firstCloze) || !headers.includes(lastCloze)) {
+    throw new Error(`${file} 完形填空题号范围与原题号不符`)
+  }
   const exam = file.slice(0, -3)
   if (
     !headers.length ||
@@ -47,7 +54,7 @@ const questions = files.flatMap((file) => {
         translation: '',
         explanation: explanation.replace(/^\*\*正确答案[：:].*?\*\*\s*/u, '').trim(),
         grammarPoints: [],
-        tags: [],
+        tags: [numberInGroup >= firstCloze && numberInGroup <= lastCloze ? '完形填空' : '阅读理解'],
         source: { file, group: groupName, position: numberInGroup },
         answerProvenance: reviewNote ? 'generated' : 'printed',
         status: reviewNote ? 'needs_review' : 'ready',
