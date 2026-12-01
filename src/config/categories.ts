@@ -354,6 +354,16 @@ export const CATEGORIES: CategoryMeta[] = [
     groupViewHint: '全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。',
   },
   {
+    key: 'japanese3-n3',
+    short: 'N3 完形与阅读',
+    long: '综合日语3 · N3 完形填空与阅读',
+    desc: '按考期练习文章填空、阅读理解和信息检索。',
+    icon: '读',
+    bankFile: 'japanese3-n3-question-bank.json',
+    groupViewTitle: '选择考期',
+    groupViewHint: '按考期查看题目。',
+  },
+  {
     key: 'jp-3-2024',
     short: '期末 2024',
     long: '期末 2024',

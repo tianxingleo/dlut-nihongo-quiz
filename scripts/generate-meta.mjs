@@ -41,6 +41,7 @@ const banks = [
     'jp-3',
     'jp-3-2022',
     'jp-3-2024',
+    'japanese3-n3',
     'marxism-1',
     'marxism-2',
     'marxism-3',
