@@ -14,15 +14,17 @@ const LEGACY_KEY = STORAGE_KEYS.ACTIVE_SESSION
 const KEY = STORAGE_KEYS.ACTIVE_SESSIONS
 
 /**
- * 试卷（题集）标识：学科 + 子题库/题单 + 标签，**不含练习方式** ——
+ * 试卷（题集）标识：学科 + 子题库/题单 + 标签 + 范围，**不含练习方式** ——
  * 同一套题的顺序与随机练习共用一条记录，不同试卷各存一条、互不覆盖。
  * 形如 `japanese2|g21,g22,…|`（2024 真题整套）、`history|t0|`（某个刷题单）、`history|all|`（整科）。
+ * 带范围筛选时范围 key 追加在标签之后，如 `jp-3-2024|all||final-44-50`。
  */
 export function buildPaperKey(parts: {
   category?: string
   groups?: string
   group?: string
   tag?: string
+  scope?: string
   questionType?: string
   ids?: string
   source?: string
@@ -35,15 +37,19 @@ export function buildPaperKey(parts: {
     return [category, 'review', parts.source || 'legacy', normalize(parts.ids)].join('|')
   }
   const set = normalize(parts.groups || parts.group || WHOLE_CATEGORY)
-  return [category, set, parts.tag || '', ...(parts.questionType ? [parts.questionType] : [])].join(
-    '|',
-  )
+  return [
+    category,
+    set,
+    parts.tag || '',
+    ...(parts.scope ? [parts.scope] : []),
+    ...(parts.questionType ? [parts.questionType] : []),
+  ].join('|')
 }
 
-/** 从入口签名（category|mode|group|groups|tag|ids|shuffle）还原出试卷标识 */
+/** 从入口签名（category|mode|group|groups|tag|ids|shuffle|questionType|source|scope）还原出试卷标识 */
 export function paperKeyFromEntryKey(entryKey: string): string {
-  const [category, , group, groups, tag, ids, , questionType, source] = entryKey.split('|')
-  return buildPaperKey({ category, group, groups, tag, ids, questionType, source })
+  const [category, , group, groups, tag, ids, , questionType, source, scope] = entryKey.split('|')
+  return buildPaperKey({ category, group, groups, tag, ids, questionType, source, scope })
 }
 
 /** 取一条会话所属的试卷标识：新记录直接用 paperKey，旧记录用 entryKey 兜底 */

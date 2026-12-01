@@ -5,6 +5,7 @@ import { pruneInactiveSessions, sessionActivityMs } from '../services/sessionRes
 import { loadCatalog, summarizeProgress } from '../services/questionCatalog'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { CATEGORIES } from '../config/categories'
+import { findScopeFilter } from '../config/scopeFilters'
 import { ENTRIES, findEntry, entryOfCategory } from '../config/entries'
 import { db } from '../db/database'
 import type { Category } from '../types/question'
@@ -110,11 +111,13 @@ async function refresh() {
         const [, scope] = key.split('|')
         const groups = new Set(scope.split(','))
         const title = bank.questions.find((q) => groups.has(q.groupId))?.groupTitle
+        // paperKey 第四段可能是范围 key（如 final-44-50）或旧的题型标记，只认范围
+        const scopeLabel = findScopeFilter(bank.category as Category, key.split('|')[3])?.label
         const label =
           scope === 'all'
             ? session.mode.startsWith('tag:')
               ? session.mode.slice(4).trim()
-              : '整科练习'
+              : (scopeLabel ?? '整科练习')
             : scope === 'review' || groups.size > 1
               ? session.mode
               : title || session.mode

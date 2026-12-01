@@ -86,6 +86,15 @@ describe('buildPaperKey', () => {
   it('keeps the tag in the key so different tags stay apart', () => {
     expect(buildPaperKey({ category: 'japanese2', tag: '阅读' })).toBe('japanese2|all|阅读')
   })
+
+  it('keeps the scope in the key so 范围练习 stays apart from the whole paper', () => {
+    expect(buildPaperKey({ category: 'jp-3-2024', scope: 'final-44-50' })).toBe(
+      'jp-3-2024|all||final-44-50',
+    )
+    expect(paperKeyFromEntryKey('jp-3-2024|random||||||||final-44-50')).toBe(
+      'jp-3-2024|all||final-44-50',
+    )
+  })
 })
 
 describe('paperKeyOf', () => {

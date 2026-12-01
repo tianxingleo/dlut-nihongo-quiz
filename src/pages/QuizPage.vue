@@ -44,6 +44,7 @@ import { truncate } from '../utils/text'
 import { useAI } from '../composables/useAI'
 import { hasCompleteFillAnswer } from '../utils/multiAnswer'
 import { CATEGORIES } from '../config/categories'
+import { findScopeFilter } from '../config/scopeFilters'
 import type { Question, QuizMode, Category } from '../types/question'
 
 const route = useRoute()
@@ -147,6 +148,7 @@ function computeEntryKey(): string {
         : q.ids && ['wrong', 'untouched'].includes(String(q.mode))
           ? q.mode
           : ''),
+    (q.scope as string) || '',
   ]
   return parts.join('|')
 }
@@ -269,6 +271,9 @@ function resolveMode(all: Question[]): {
   const modeParam = route.query.mode as string | undefined
   const shuffle = route.query.shuffle === '1'
   const questionTypeFilter = route.query.questionType as string | undefined
+  // 范围筛选（往年卷的期末范围子集）：非法的 key 直接忽略，保证旧链接不挂
+  const scopeFilter = findScopeFilter(activeCategory.value, route.query.scope as string | undefined)
+  const scopePrefix = scopeFilter ? `${scopeFilter.label} · ` : ''
 
   let pool: Question[]
   if (groupsParam) {
@@ -278,6 +283,10 @@ function resolveMode(all: Question[]): {
     pool = all.filter((q) => q.groupId === groupFilter)
   } else {
     pool = [...all]
+  }
+  if (scopeFilter) {
+    const scopeSet = new Set(scopeFilter.questionIds)
+    pool = pool.filter((q) => scopeSet.has(q.id))
   }
   if (idsParam) {
     const idSet = new Set(idsParam.split(','))
@@ -290,7 +299,7 @@ function resolveMode(all: Question[]): {
   if (tag) {
     return {
       poolMode: 'tag',
-      displayMode: `tag: ${tag}`,
+      displayMode: `${scopePrefix}tag: ${tag}`,
       pool: pool.filter((q) => q.tags.includes(tag) || q.grammarPoints.includes(tag)),
       shuffle: false,
     }
@@ -326,12 +335,12 @@ function resolveMode(all: Question[]): {
 
   let displayMode: string
   if (groupsParam) {
-    displayMode = `套题 · ${actionLabel}${suffix}${typeSuffix}`
+    displayMode = `${scopePrefix}套题 · ${actionLabel}${suffix}${typeSuffix}`
   } else if (groupFilter) {
     const groupTitle = all.find((q) => q.groupId === groupFilter)?.groupTitle || groupFilter
-    displayMode = `${groupTitle} · ${actionLabel}${suffix}${typeSuffix}`
+    displayMode = `${scopePrefix}${groupTitle} · ${actionLabel}${suffix}${typeSuffix}`
   } else {
-    displayMode = `${actionLabel}${suffix}${typeSuffix}`
+    displayMode = `${scopePrefix}${actionLabel}${suffix}${typeSuffix}`
   }
 
   return { poolMode, displayMode, pool, shuffle }

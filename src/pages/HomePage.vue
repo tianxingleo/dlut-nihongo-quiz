@@ -32,6 +32,7 @@ import {
   useActiveSubBankKey,
 } from '../services/categoryStore'
 import { CATEGORIES, GROUPED_CATEGORIES } from '../config/categories'
+import { getScopeFilters } from '../config/scopeFilters'
 import { STORAGE_KEYS } from '../constants'
 import { computeStreak } from '../utils/streak'
 import StatCard from '../components/ui/StatCard.vue'
@@ -349,6 +350,34 @@ function startGroupQuiz(
   router.push({ path: '/quiz', query: params })
 }
 
+/** 按范围练习（往年卷的期末范围子集）：错题/未做取全科统计与范围的交集 */
+function startScopeQuiz(
+  scopeKey: string,
+  mode: 'sequential' | 'random' | 'wrong' | 'untouched',
+  options?: { shuffle?: boolean },
+) {
+  const scope = scopeFilters.value.find((s) => s.key === scopeKey)
+  if (!scope) return
+  const params: Record<string, string> = {
+    category: activeCategory.value,
+    scope: scopeKey,
+    mode,
+    fresh: '1',
+  }
+  if (options?.shuffle) params.shuffle = '1'
+  const scopeSet = new Set(scope.questionIds)
+  if (mode === 'wrong') {
+    const ids = wrongIds.value.filter((id) => scopeSet.has(id))
+    if (ids.length === 0) return
+    params.ids = ids.join(',')
+  } else if (mode === 'untouched') {
+    const ids = untouchedIds.value.filter((id) => scopeSet.has(id))
+    if (ids.length === 0) return
+    params.ids = ids.join(',')
+  }
+  router.push({ path: '/quiz', query: params })
+}
+
 function resumeSession() {
   router.push({ path: '/quiz', query: { resume: '1', paper: activeSessionKey.value } })
 }
@@ -374,11 +403,13 @@ async function discardSession() {
 const activeSessionPaper = computed(() => {
   const key = activeSessionKey.value
   if (!key) return ''
-  const [, set = '', tag = ''] = key.split('|')
+  const [, set = '', tag = '', extra = ''] = key.split('|')
   const sub = meta.value.subBanks?.find((s) => s.groupOrder.join(',') === set)
   const group = set && set !== 'all' ? questions.value.find((q) => q.groupId === set) : null
+  // paperKey 第四段可能是范围 key（如 final-44-50）或旧的题型标记（如 fill），只认范围
+  const scope = scopeFilters.value.find((s) => s.key === extra)
   const title = sub ? sub.name : (group?.groupTitle ?? '')
-  return [title, tag].filter(Boolean).join(' · ')
+  return [title, scope?.label ?? '', tag].filter(Boolean).join(' · ')
 })
 
 // --- 重置题单 ---
@@ -410,6 +441,21 @@ function handleResetGroup(groupId: string) {
 }
 
 const meta = computed(() => getCategoryMeta(activeCategory.value))
+
+/** 当前分类配置的范围筛选（往年卷的期末范围子集），没有就是空数组 */
+const scopeFilters = computed(() => getScopeFilters(activeCategory.value))
+/** 每个范围内的错题/未做数：全科统计与范围取交集 */
+const scopeCounts = computed(() => {
+  const counts: Record<string, { wrong: number; untouched: number }> = {}
+  for (const scope of scopeFilters.value) {
+    const set = new Set(scope.questionIds)
+    counts[scope.key] = {
+      wrong: wrongIds.value.filter((id) => set.has(id)).length,
+      untouched: untouchedIds.value.filter((id) => set.has(id)).length,
+    }
+  }
+  return counts
+})
 
 const dailyGoalReached = computed(() => dailyGoal.value > 0 && dailyDone.value >= dailyGoal.value)
 const activeSubBankKey = useActiveSubBankKey()
@@ -593,6 +639,35 @@ const groupViewHint = computed(() => {
       <div class="resume-actions">
         <button class="btn btn-outline" @click="startTagQuiz('完形填空')">完形填空</button>
         <button class="btn btn-outline" @click="startTagQuiz('阅读理解')">阅读理解</button>
+      </div>
+    </section>
+
+    <section v-if="scopeFilters.length > 0" class="section">
+      <h2>按范围练习</h2>
+      <div v-for="scope in scopeFilters" :key="scope.key" class="full-set-bar">
+        <div class="full-set-info">
+          <h2>{{ scope.label }}</h2>
+          <p class="full-set-desc">{{ scope.desc }} · {{ scope.questionIds.length }} 题</p>
+        </div>
+        <div class="full-set-actions">
+          <button class="btn btn-accent" @click="startScopeQuiz(scope.key, 'sequential')">
+            顺序
+          </button>
+          <button class="btn btn-outline" @click="startScopeQuiz(scope.key, 'random')">随机</button>
+          <ActionMenuButton
+            :label="`未做 (${scopeCounts[scope.key]?.untouched ?? 0})`"
+            :items="ORDER_ITEMS"
+            :disabled="(scopeCounts[scope.key]?.untouched ?? 0) === 0"
+            @select="(shuffle) => startScopeQuiz(scope.key, 'untouched', { shuffle })"
+          />
+          <ActionMenuButton
+            variant="danger"
+            :label="`错题 (${scopeCounts[scope.key]?.wrong ?? 0})`"
+            :items="ORDER_ITEMS"
+            :disabled="(scopeCounts[scope.key]?.wrong ?? 0) === 0"
+            @select="(shuffle) => startScopeQuiz(scope.key, 'wrong', { shuffle })"
+          />
+        </div>
       </div>
     </section>
 
