@@ -19,7 +19,7 @@
 
 ## 综合日语3 · N3 完形填空与阅读
 
-每个考期的题源在 `data/raw/japanese3-n3/YYYY-MM.md`。按原题号维护四个选项和答案。扫描题引用 `public/n3/YYYY-MM/` 中的图页，共用的文章和信息检索表随各小题展示。界面保留卷面选项顺序，点击原卷图片可查看原尺寸。
+每个考期的题源在 `data/raw/japanese3-n3/YYYY-MM.md`。按原题号维护四个选项和答案。文章、题干和四个选项均以日文文本收录。共用文章随各小题展示，信息检索题另附可放大的原卷图页，方便核对表格版式。
 
 运行 `npm run parse:japanese3-n3` 生成站点题库和逐卷计数报告，再运行 `npm run generate:meta` 和 `npm run audit:banks`。单卷 Markdown 格式可用 `python3 pdf-ocr/5_check.py --md <源文件>` 检查。答案来源记录在各卷开头，推定答案在对应题目标明并进入待复核状态。
 
