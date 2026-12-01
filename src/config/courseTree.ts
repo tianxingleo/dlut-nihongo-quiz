@@ -248,6 +248,12 @@ export const COURSE_TREE: TreeNode[] = [
       },
       {
         type: 'leaf',
+        key: 'japanese3-n3',
+        label: 'N3 完形与阅读',
+        category: 'japanese3-n3',
+      },
+      {
+        type: 'leaf',
         key: 'jp-3-2024',
         label: '期末 2024',
         category: 'jp-3-2024',

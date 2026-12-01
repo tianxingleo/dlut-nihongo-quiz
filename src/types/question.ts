@@ -25,6 +25,7 @@ export type Category =
   | 'marxism-7'
   | 'jp-3'
   | 'jp-3-2024'
+  | 'japanese3-n3'
   | 'jp-3-2022'
   | 'math-1'
   | 'math-2'

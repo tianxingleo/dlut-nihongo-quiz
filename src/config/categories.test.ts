@@ -29,6 +29,7 @@ describe('CATEGORIES config', () => {
       'japanese3-classroom-words',
       'japanese3-final-vocabulary',
       'japanese3-homework',
+      'japanese3-n3',
       'jp-3',
       'jp-3-2022',
       'jp-3-2024',
@@ -77,6 +78,7 @@ describe('CATEGORIES config', () => {
     expect(NO_SHUFFLE_CATEGORIES.has('creativity')).toBe(true)
     expect(NO_SHUFFLE_CATEGORIES.has('japanese2')).toBe(false)
     expect(NO_SHUFFLE_CATEGORIES.has('jp1-mid24')).toBe(true)
+    expect(NO_SHUFFLE_CATEGORIES.has('japanese3-n3')).toBe(true)
     for (const category of CATEGORIES.filter((c) => c.key.startsWith('computer-'))) {
       expect(NO_SHUFFLE_CATEGORIES.has(category.key)).toBe(true)
       expect(GROUPED_CATEGORIES.has(category.key)).toBe(true)

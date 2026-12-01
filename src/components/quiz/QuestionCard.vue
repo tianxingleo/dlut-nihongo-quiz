@@ -309,7 +309,14 @@ const canSubmit = computed(() => {
 })
 // 题干里的下划线标记（`<u>…</u>` = 卷面真正划住的字；`____` = 空栏）在题干里上色显示。
 // 只处理题干：选项与解析保持原样（用户要求"仅仅是正题题干中的部分"）。
-const renderedStem = computed(() => highlightUnderlines(renderContent(props.question.stem)))
+const renderedStem = computed(() => {
+  const { category, stem } = props.question
+  const content =
+    category === 'japanese3-n3'
+      ? stem.replace(/\]\(\.\/n3\//g, `](${import.meta.env.BASE_URL}n3/`)
+      : stem
+  return highlightUnderlines(renderContent(content))
+})
 
 const isCorrectOverall = computed(() => {
   if (props.question.selfAssessment) return props.selectedKey === SELF_CORRECT
@@ -709,6 +716,10 @@ const dragOpacity = computed(() => {
   overflow-wrap: break-word;
   word-break: break-word;
 }
+.q-stem :deep(img) {
+  max-width: 100%;
+  height: auto;
+}
 .q-stem :deep(strong) {
   font-weight: 700;
   color: var(--text-primary);
@@ -718,6 +729,12 @@ const dragOpacity = computed(() => {
 }
 .q-stem :deep(p + p) {
   margin-top: 0.4em;
+}
+.q-stem :deep(p.reading-prompt) {
+  margin-block: 1.25em 0.5em;
+  font-size: 1.06em;
+  font-weight: 700;
+  line-height: 1.6;
 }
 /* 卷面上被下划线划住的文字（OCR 用 <u> 标出）：题干里上色 + 加粗下划线。
    用户要求：只标正题题干里被划住的那部分，别整句标。 */

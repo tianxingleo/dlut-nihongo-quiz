@@ -90,6 +90,7 @@ export const ENTRIES: EntryMeta[] = [
       'jp-3-2024',
       'jp-3',
       'japanese3-homework',
+      'japanese3-n3',
       'japanese3-classroom-words',
       'japanese3-classroom-grammar',
     ],
