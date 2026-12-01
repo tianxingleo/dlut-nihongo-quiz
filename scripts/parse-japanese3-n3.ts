@@ -12,13 +12,13 @@ function formatStem(stem: string): string {
   const promptStart = stem.indexOf('<p class="reading-prompt">')
   if (promptStart < 0) return stem
   const material = stem.slice(0, promptStart).trim().split('\n')
-  const isPassageImage = (line: string) => line.startsWith('[![阅读原文（')
+  const isPassageImage = (line: string) => /^\[!\[(?:阅读|完形)原文（/.test(line)
   const images = material.filter(isPassageImage)
   const transcript = material
     .filter((line) => !isPassageImage(line))
     .join('\n')
     .trim()
-  if (!images.length || !transcript) throw new Error('阅读题缺少文章截图或文字')
+  if (!images.length || !transcript) throw new Error('题目缺少文章截图或文字')
   const prompt = stem
     .slice(promptStart)
     .replace(
