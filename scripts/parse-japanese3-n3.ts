@@ -68,6 +68,11 @@ const questions = files.flatMap((file) => {
         throw new Error(`${file} 第${numberInGroup}题选项或答案不一致`)
       }
       const reviewNote = explanation.match(/^> 🤖 答案由 AI 推得：(.*)$/mu)?.[1]
+      const reason = explanation
+        .replace(/^\*\*正确答案[：:].*?\*\*\s*/u, '')
+        .replace(/^> 🤖 答案由 AI 推得：.*$/gmu, '')
+        .trim()
+      if (!reason) throw new Error(`${file} 第${numberInGroup}题缺少答案解析`)
       return {
         id: `${category}-${exam}-q${numberInGroup}`,
         category,
@@ -79,13 +84,13 @@ const questions = files.flatMap((file) => {
         answerKey,
         answerText,
         translation: '',
-        explanation: explanation.replace(/^\*\*正确答案[：:].*?\*\*\s*/u, '').trim(),
+        explanation: reason,
         grammarPoints: [],
         tags: [numberInGroup >= firstCloze && numberInGroup <= lastCloze ? '完形填空' : '阅读理解'],
         source: { file, group: groupName, position: numberInGroup },
         answerProvenance: reviewNote ? 'generated' : 'printed',
         status: reviewNote ? 'needs_review' : 'ready',
-        ...(reviewNote ? { reviewNotes: [reviewNote] } : {}),
+        ...(reviewNote ? { answerNote: reviewNote, reviewNotes: [reviewNote] } : {}),
       }
     },
   )
