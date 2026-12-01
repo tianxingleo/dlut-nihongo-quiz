@@ -47,7 +47,7 @@ const questions = files.flatMap((file) => {
         groupId: `${category}-${exam}`,
         groupTitle: groupName,
         numberInGroup,
-        stem,
+        stem: stem.replace(/(<p class="reading-prompt">.*?<\/p>)/g, '\n\n$1\n\n').trim(),
         options,
         answerKey,
         answerText,

@@ -723,6 +723,12 @@ const dragOpacity = computed(() => {
 .q-stem :deep(p + p) {
   margin-top: 0.4em;
 }
+.q-stem :deep(p.reading-prompt) {
+  margin-block: 1.25em 0.5em;
+  font-size: 1.06em;
+  font-weight: 700;
+  line-height: 1.6;
+}
 /* 卷面上被下划线划住的文字（OCR 用 <u> 标出）：题干里上色 + 加粗下划线。
    用户要求：只标正题题干里被划住的那部分，别整句标。 */
 .q-stem :deep(u),
