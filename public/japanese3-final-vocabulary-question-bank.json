@@ -1,5 +1,3653 @@
 [
   {
+    "id": "japanese3-final-vocabulary-lesson-44-1",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 1,
+    "stem": "请选择划线部分的读音。\n\n赤ちゃんが大声で<u>泣きます</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "かきます"
+      },
+      {
+        "key": "B",
+        "text": "なきます"
+      },
+      {
+        "key": "C",
+        "text": "ききます"
+      },
+      {
+        "key": "D",
+        "text": "さきます"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "なきます",
+    "translation": "",
+    "explanation": "なきます，\"哭\"之意；A かきます是\"写、欠\"类读音，C ききます是\"听\"类读音，D さきます是\"开花\"类读音，均为同尾干扰",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "泣きます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 1,
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-2",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 2,
+    "stem": "请选择划线部分的汉字写法。\n\nおかしい話にみんなで<u>わらいます</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "笑ます"
+      },
+      {
+        "key": "B",
+        "text": "笑わます"
+      },
+      {
+        "key": "C",
+        "text": "笑います"
+      },
+      {
+        "key": "D",
+        "text": "笑いります"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "笑います",
+    "translation": "",
+    "explanation": "笑います，读作わらいます，\"笑\"之意；笑う的ます形为い段＋ます，注意送假名",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "笑います",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 2,
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-3",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 3,
+    "stem": "请选择划线部分的读音。\n\n嬉しくて<u>涙</u>が出た。",
+    "options": [
+      {
+        "key": "A",
+        "text": "なみた"
+      },
+      {
+        "key": "B",
+        "text": "なめだ"
+      },
+      {
+        "key": "C",
+        "text": "なみだ"
+      },
+      {
+        "key": "D",
+        "text": "るい"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "なみだ",
+    "translation": "",
+    "explanation": "なみだ，\"眼泪\"之意；D るい为音读，在此不用",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "涙",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 3,
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-4",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 4,
+    "stem": "请选择划线部分的汉字写法。\n\n山の<u>くうき</u>はきれいだ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "空気"
+      },
+      {
+        "key": "B",
+        "text": "空汽"
+      },
+      {
+        "key": "C",
+        "text": "空氣"
+      },
+      {
+        "key": "D",
+        "text": "究気"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "空気",
+    "translation": "",
+    "explanation": "空気，读作くうき，\"空气\"之意；注意気的正确写法",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "空気",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 4,
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-5",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 5,
+    "stem": "请选择划线部分的读音。\n\n夜道は<u>安全</u>ではない。",
+    "options": [
+      {
+        "key": "A",
+        "text": "あんぜん"
+      },
+      {
+        "key": "B",
+        "text": "あんせん"
+      },
+      {
+        "key": "C",
+        "text": "やすぜん"
+      },
+      {
+        "key": "D",
+        "text": "あんぜい"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "あんぜん",
+    "translation": "",
+    "explanation": "あんぜん，\"安全\"之意；注意ぜ浊化，不读せ",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "安全",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 5,
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-6",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 6,
+    "stem": "请选择划线部分的汉字写法。\n\n川で泳ぐのは<u>きけん</u>だ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "危検"
+      },
+      {
+        "key": "B",
+        "text": "危験"
+      },
+      {
+        "key": "C",
+        "text": "危険"
+      },
+      {
+        "key": "D",
+        "text": "危剣"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "危険",
+    "translation": "",
+    "explanation": "危険，读作きけん，\"危险\"之意；険与検、験、剣形近，注意区分",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "危険",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 6,
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-7",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 7,
+    "stem": "请选择划线部分的读音。\n\n「どうも<u>お疲れ</u>さまでした。」と店員が言った。",
+    "options": [
+      {
+        "key": "A",
+        "text": "おつかれ"
+      },
+      {
+        "key": "B",
+        "text": "おつこれ"
+      },
+      {
+        "key": "C",
+        "text": "おひれ"
+      },
+      {
+        "key": "D",
+        "text": "おつかね"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "おつかれ",
+    "translation": "",
+    "explanation": "おつかれ，\"辛苦\"之意；お疲れさまでした为美容院店员对顾客的客气话",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "お疲れさまでした",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 7,
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-8",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 8,
+    "stem": "请选择划线部分的汉字写法。\n\n雨の日に事故が<u>おきます</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "起ます"
+      },
+      {
+        "key": "B",
+        "text": "起きます"
+      },
+      {
+        "key": "C",
+        "text": "起ききます"
+      },
+      {
+        "key": "D",
+        "text": "起こます"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "起きます",
+    "translation": "",
+    "explanation": "起きます，读作おきます，是起きる的ます形，\"发生\"之意；注意与起きる\"起床\"同形，此处意为发生",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "起きます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 8,
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-9",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 9,
+    "stem": "请选择划线部分的读音。\n\n冬は<u>厚い</u>コートを着る。",
+    "options": [
+      {
+        "key": "A",
+        "text": "あつい"
+      },
+      {
+        "key": "B",
+        "text": "あちい"
+      },
+      {
+        "key": "C",
+        "text": "あづい"
+      },
+      {
+        "key": "D",
+        "text": "こうい"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "あつい",
+    "translation": "",
+    "explanation": "あつい，\"厚\"之意；注意与熱い、暑い同音，均为あつい，但汉字不同",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "厚い",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 9,
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-10",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 10,
+    "stem": "请选择划线部分的汉字写法。\n\n洗濯物がなかなか<u>かわきません</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "咲きません"
+      },
+      {
+        "key": "B",
+        "text": "干きません"
+      },
+      {
+        "key": "C",
+        "text": "乾きません"
+      },
+      {
+        "key": "D",
+        "text": "渇きません"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "乾きません",
+    "translation": "",
+    "explanation": "乾きません，是乾く的否定形，\"干不了\"之意；参考 24 年真题，乾く用于衣物变干，渇く用于口渴，咲く用于开花",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "乾きます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 10,
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-11",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 11,
+    "stem": "请选择划线部分的读音。\n\nご飯の<u>量</u>を減らす。",
+    "options": [
+      {
+        "key": "A",
+        "text": "かず"
+      },
+      {
+        "key": "B",
+        "text": "りゅう"
+      },
+      {
+        "key": "C",
+        "text": "りょう"
+      },
+      {
+        "key": "D",
+        "text": "はかり"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "りょう",
+    "translation": "",
+    "explanation": "りょう，\"量\"之意；注意与両、料同音",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "量",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 11,
+      "originalNumbers": [
+        "11"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-12",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 12,
+    "stem": "请选择划线部分的汉字写法。\n\n今年の売上は<u>いちばい</u>になった。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一倍"
+      },
+      {
+        "key": "B",
+        "text": "一陪"
+      },
+      {
+        "key": "C",
+        "text": "一杯"
+      },
+      {
+        "key": "D",
+        "text": "一培"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "一倍",
+    "translation": "",
+    "explanation": "一倍，读作いちばい，\"一倍\"之意；C 一杯读作いっぱい，\"一杯\"之意，注意区分",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "一倍",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 12,
+      "originalNumbers": [
+        "12"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-13",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 13,
+    "stem": "请选择划线部分的读音。\n\n昨夜はよく<u>眠り</u>ました。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ねむり"
+      },
+      {
+        "key": "B",
+        "text": "ねんり"
+      },
+      {
+        "key": "C",
+        "text": "ねぶり"
+      },
+      {
+        "key": "D",
+        "text": "みんり"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ねむり",
+    "translation": "",
+    "explanation": "ねむり，是眠る的连用形，\"睡\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "眠ります",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 13,
+      "originalNumbers": [
+        "13"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-14",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 14,
+    "stem": "请选择划线部分的汉字写法。\n\nこのスープは味が<u>こい</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "濃い"
+      },
+      {
+        "key": "B",
+        "text": "恋い"
+      },
+      {
+        "key": "C",
+        "text": "濃こい"
+      },
+      {
+        "key": "D",
+        "text": "混い"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "濃い",
+    "translation": "",
+    "explanation": "濃い，读作こい，\"（味道）浓、（颜色）深\"之意；B 恋い读作こい，但意为恋爱，不合语境",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "濃い",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 14,
+      "originalNumbers": [
+        "14"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-15",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 15,
+    "stem": "请选择划线部分的读音。\n\n雪道で<u>滑り</u>ました。",
+    "options": [
+      {
+        "key": "A",
+        "text": "すべり"
+      },
+      {
+        "key": "B",
+        "text": "すべい"
+      },
+      {
+        "key": "C",
+        "text": "なめり"
+      },
+      {
+        "key": "D",
+        "text": "すぺり"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "すべり",
+    "translation": "",
+    "explanation": "すべり，是滑る的连用形，\"滑\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "滑ります",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 15,
+      "originalNumbers": [
+        "15"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-16",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 16,
+    "stem": "请选择划线部分的读音。\n\n<u>洗濯物</u>が乾いた。",
+    "options": [
+      {
+        "key": "A",
+        "text": "せんたくぶつ"
+      },
+      {
+        "key": "B",
+        "text": "せんたくもの"
+      },
+      {
+        "key": "C",
+        "text": "せんだくもの"
+      },
+      {
+        "key": "D",
+        "text": "せんたっもの"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "せんたくもの",
+    "translation": "",
+    "explanation": "せんたくもの，\"洗的衣物\"之意；物在此训读もの，不读ぶつ",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "洗濯物",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 16,
+      "originalNumbers": [
+        "16"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-17",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 17,
+    "stem": "请选择划线部分的汉字写法。\n\nお茶が<u>うすい</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "溥い"
+      },
+      {
+        "key": "B",
+        "text": "薄い"
+      },
+      {
+        "key": "C",
+        "text": "識い"
+      },
+      {
+        "key": "D",
+        "text": "蒲い"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "薄い",
+    "translation": "",
+    "explanation": "薄い，读作うすい，\"（味道）淡、（颜色）浅、薄\"之意，与濃い相对",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "薄い",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 17,
+      "originalNumbers": [
+        "17"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-18",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 18,
+    "stem": "请选择划线部分的读音。\n\n昼は<u>和食</u>にします。",
+    "options": [
+      {
+        "key": "A",
+        "text": "わしょく"
+      },
+      {
+        "key": "B",
+        "text": "わじき"
+      },
+      {
+        "key": "C",
+        "text": "かしょく"
+      },
+      {
+        "key": "D",
+        "text": "わしょっく"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "わしょく",
+    "translation": "",
+    "explanation": "わしょく，\"日餐\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "和食",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 18,
+      "originalNumbers": [
+        "18"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-19",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 19,
+    "stem": "请选择划线部分的汉字写法。\n\n晩ご飯は<u>ようしょく</u>にした。",
+    "options": [
+      {
+        "key": "A",
+        "text": "洋飠"
+      },
+      {
+        "key": "B",
+        "text": "洋食"
+      },
+      {
+        "key": "C",
+        "text": "洋触"
+      },
+      {
+        "key": "D",
+        "text": "洋飾"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "洋食",
+    "translation": "",
+    "explanation": "洋食，读作ようしょく，\"西餐\"之意，与和食相对",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "洋食",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 19,
+      "originalNumbers": [
+        "19"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-20",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 20,
+    "stem": "请选择划线部分的读音。\n\nエアコンの温度を<u>調節</u>する。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ちょうせい"
+      },
+      {
+        "key": "B",
+        "text": "ちょうせつ"
+      },
+      {
+        "key": "C",
+        "text": "ちょうぜつ"
+      },
+      {
+        "key": "D",
+        "text": "じょうせつ"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "ちょうせつ",
+    "translation": "",
+    "explanation": "ちょうせつ，\"调节\"之意；A ちょうせい是調整的读音，意亦为调整，但与調節写法、读音均不同，注意区分",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "調節",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 20,
+      "originalNumbers": [
+        "20"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-21",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 21,
+    "stem": "请选择划线部分的汉字写法。\n\nこの線は<u>ふとい</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "太い"
+      },
+      {
+        "key": "B",
+        "text": "大い"
+      },
+      {
+        "key": "C",
+        "text": "汰い"
+      },
+      {
+        "key": "D",
+        "text": "太こい"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "太い",
+    "translation": "",
+    "explanation": "太い，读作ふとい，\"粗\"之意；注意太与大形近",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "太い",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 21,
+      "originalNumbers": [
+        "21"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-22",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 22,
+    "stem": "请选择划线部分的读音。\n\n<u>細い</u>糸が切れた。",
+    "options": [
+      {
+        "key": "A",
+        "text": "こまかい"
+      },
+      {
+        "key": "B",
+        "text": "ほそい"
+      },
+      {
+        "key": "C",
+        "text": "さいい"
+      },
+      {
+        "key": "D",
+        "text": "ほぞい"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "ほそい",
+    "translation": "",
+    "explanation": "ほそい，\"细\"之意，与太い相对",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "細い",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 22,
+      "originalNumbers": [
+        "22"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-23",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 23,
+    "stem": "请选择划线部分的读音。\n\n子供は薬を<u>嫌がり</u>ます。",
+    "options": [
+      {
+        "key": "A",
+        "text": "きらがり"
+      },
+      {
+        "key": "B",
+        "text": "ほしがり"
+      },
+      {
+        "key": "C",
+        "text": "けんがり"
+      },
+      {
+        "key": "D",
+        "text": "いやがり"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "いやがり",
+    "translation": "",
+    "explanation": "いやがり，是嫌がる的连用形，\"讨厌\"之意；参考 22 年真题，A きらう是嫌う的读音，B ほしがる是欲しがる的读音，均为干扰项",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "嫌がります",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 23,
+      "originalNumbers": [
+        "23"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-24",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 24,
+    "stem": "请选择划线部分的读音。\n\n<u>又</u>来てください。",
+    "options": [
+      {
+        "key": "A",
+        "text": "また"
+      },
+      {
+        "key": "B",
+        "text": "まだ"
+      },
+      {
+        "key": "C",
+        "text": "まつ"
+      },
+      {
+        "key": "D",
+        "text": "なた"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "また",
+    "translation": "",
+    "explanation": "また，\"还、更\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "又",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 24,
+      "originalNumbers": [
+        "24"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-25",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 25,
+    "stem": "请选择划线部分的汉字写法。\n\n作業の<u>じゅんじょ</u>を決める。",
+    "options": [
+      {
+        "key": "A",
+        "text": "順序"
+      },
+      {
+        "key": "B",
+        "text": "順徐"
+      },
+      {
+        "key": "C",
+        "text": "順予"
+      },
+      {
+        "key": "D",
+        "text": "順章"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "順序",
+    "translation": "",
+    "explanation": "順序，读作じゅんじょ，\"顺序\"之意；注意与順番じゅんばん区分",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "順序",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 25,
+      "originalNumbers": [
+        "25"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-26",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 26,
+    "stem": "请选择划线部分的读音。\n\n無事だと聞いて<u>安心</u>した。",
+    "options": [
+      {
+        "key": "A",
+        "text": "あんじん"
+      },
+      {
+        "key": "B",
+        "text": "あんしん"
+      },
+      {
+        "key": "C",
+        "text": "やすしん"
+      },
+      {
+        "key": "D",
+        "text": "あんせん"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "あんしん",
+    "translation": "",
+    "explanation": "あんしん，\"安心、放心\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "安心",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 26,
+      "originalNumbers": [
+        "26"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-27",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 27,
+    "stem": "请选择划线部分的汉字写法。\n\n日本語で<u>ひょうげん</u>するのは難しい。",
+    "options": [
+      {
+        "key": "A",
+        "text": "表言"
+      },
+      {
+        "key": "B",
+        "text": "表源"
+      },
+      {
+        "key": "C",
+        "text": "表現"
+      },
+      {
+        "key": "D",
+        "text": "表限"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "表現",
+    "translation": "",
+    "explanation": "表現，读作ひょうげん，\"表达、表现\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "表現",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 27,
+      "originalNumbers": [
+        "27"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-28",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 28,
+    "stem": "请选择划线部分的读音。\n\n<u>例えば</u>どんな本ですか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "たとえば"
+      },
+      {
+        "key": "B",
+        "text": "たとえわ"
+      },
+      {
+        "key": "C",
+        "text": "れいえば"
+      },
+      {
+        "key": "D",
+        "text": "たどえば"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "たとえば",
+    "translation": "",
+    "explanation": "たとえば，\"例如\"之意；例単独可读れい，但例えば固定读たとえば",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "例えば",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 28,
+      "originalNumbers": [
+        "28"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-29",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 29,
+    "stem": "请选择划线部分的汉字写法。\n\n友達と<u>わかれます</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "分れます"
+      },
+      {
+        "key": "B",
+        "text": "別ます"
+      },
+      {
+        "key": "C",
+        "text": "別れます"
+      },
+      {
+        "key": "D",
+        "text": "別れれます"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "別れます",
+    "translation": "",
+    "explanation": "別れます，读作わかれます，是別れる的ます形，\"分别、分离\"之意；A 分れます读作わかれます时意为\"分开\"，但表分别、离别多用別れ",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "別れます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 29,
+      "originalNumbers": [
+        "29"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-44-30",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-44",
+    "groupTitle": "第44课",
+    "numberInGroup": 30,
+    "stem": "请选择划线部分的读音。\n\n<u>縁起</u>が悪いことは言わないで。",
+    "options": [
+      {
+        "key": "A",
+        "text": "えんき"
+      },
+      {
+        "key": "B",
+        "text": "えんぎ"
+      },
+      {
+        "key": "C",
+        "text": "えんご"
+      },
+      {
+        "key": "D",
+        "text": "ふちおこ"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "えんぎ",
+    "translation": "",
+    "explanation": "えんぎ，\"縁起が悪い\"表示\"不吉利\"；注意起在此浊化读ぎ",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "縁起が悪い",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第44课",
+      "position": 30,
+      "originalNumbers": [
+        "30"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-31",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 31,
+    "stem": "请选择划线部分的读音。\n\n雨の<u>場合</u>は中止です。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ばあい"
+      },
+      {
+        "key": "B",
+        "text": "ばわい"
+      },
+      {
+        "key": "C",
+        "text": "じょうあい"
+      },
+      {
+        "key": "D",
+        "text": "ばあえ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ばあい",
+    "translation": "",
+    "explanation": "ばあい，\"～情况、～场合\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "場合",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 31,
+      "originalNumbers": [
+        "31"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-32",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 32,
+    "stem": "请选择划线部分的汉字写法。\n\n<u>むりに</u>走るとけがをする。",
+    "options": [
+      {
+        "key": "A",
+        "text": "無理に"
+      },
+      {
+        "key": "B",
+        "text": "無裡に"
+      },
+      {
+        "key": "C",
+        "text": "無里に"
+      },
+      {
+        "key": "D",
+        "text": "無理り"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "無理に",
+    "translation": "",
+    "explanation": "無理に，读作むりに，\"勉强地\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "無理に",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 32,
+      "originalNumbers": [
+        "32"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-33",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 33,
+    "stem": "请选择划线部分的汉字写法。\n\n<u>ほしょうしょ</u>をなくさないでください。",
+    "options": [
+      {
+        "key": "A",
+        "text": "保証書"
+      },
+      {
+        "key": "B",
+        "text": "保障書"
+      },
+      {
+        "key": "C",
+        "text": "保正書"
+      },
+      {
+        "key": "D",
+        "text": "保症書"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "保証書",
+    "translation": "",
+    "explanation": "保証書，读作ほしょうしょ，\"保证书\"之意；参考 24 年真题，注意与保険書、領収書区分",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "保証書",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 33,
+      "originalNumbers": [
+        "33"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-34",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 34,
+    "stem": "请选择划线部分的读音。\n\n<u>領収書</u>をください。",
+    "options": [
+      {
+        "key": "A",
+        "text": "りょうしゅうしょ"
+      },
+      {
+        "key": "B",
+        "text": "りょうしゅうじょ"
+      },
+      {
+        "key": "C",
+        "text": "りょうじゅうしょ"
+      },
+      {
+        "key": "D",
+        "text": "りょしゅうしょ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "りょうしゅうしょ",
+    "translation": "",
+    "explanation": "りょうしゅうしょ，\"收据\"之意；注意収读しゅう，为长音",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "領収書",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 34,
+      "originalNumbers": [
+        "34"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-35",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 35,
+    "stem": "请选择划线部分的读音。\n\n<u>梅</u>の花が咲いた。",
+    "options": [
+      {
+        "key": "A",
+        "text": "うね"
+      },
+      {
+        "key": "B",
+        "text": "うめ"
+      },
+      {
+        "key": "C",
+        "text": "もも"
+      },
+      {
+        "key": "D",
+        "text": "ばい"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "うめ",
+    "translation": "",
+    "explanation": "うめ，\"梅花\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "梅",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 35,
+      "originalNumbers": [
+        "35"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-36",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 36,
+    "stem": "请选择划线部分的汉字写法。\n\n途中でやめるときは<u>かかりいん</u>に言ってください。",
+    "options": [
+      {
+        "key": "A",
+        "text": "係員"
+      },
+      {
+        "key": "B",
+        "text": "係貟"
+      },
+      {
+        "key": "C",
+        "text": "係官"
+      },
+      {
+        "key": "D",
+        "text": "掛員"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "係員",
+    "translation": "",
+    "explanation": "係員，读作かかりいん，\"工作人员\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "係員",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 36,
+      "originalNumbers": [
+        "36"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-37",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 37,
+    "stem": "请选择划线部分的读音。\n\nマラソンで<u>一位</u>になった。",
+    "options": [
+      {
+        "key": "A",
+        "text": "いちくらい"
+      },
+      {
+        "key": "B",
+        "text": "いちい"
+      },
+      {
+        "key": "C",
+        "text": "ひとつい"
+      },
+      {
+        "key": "D",
+        "text": "いつい"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "いちい",
+    "translation": "",
+    "explanation": "いちい，\"第一位\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "一位",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 37,
+      "originalNumbers": [
+        "37"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-38",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 38,
+    "stem": "请选择划线部分的汉字写法。\n\nチームが<u>ゆうしょう</u>した。",
+    "options": [
+      {
+        "key": "A",
+        "text": "優勝"
+      },
+      {
+        "key": "B",
+        "text": "優賞"
+      },
+      {
+        "key": "C",
+        "text": "優性"
+      },
+      {
+        "key": "D",
+        "text": "有勝"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "優勝",
+    "translation": "",
+    "explanation": "優勝，读作ゆうしょう，\"获得冠军\"之意；注意勝与賞、性形近",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "優勝",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 38,
+      "originalNumbers": [
+        "38"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-39",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 39,
+    "stem": "请选择划线部分的读音。\n\nテストでいい<u>点</u>を取った。",
+    "options": [
+      {
+        "key": "A",
+        "text": "てん"
+      },
+      {
+        "key": "B",
+        "text": "でん"
+      },
+      {
+        "key": "C",
+        "text": "ぽいんと"
+      },
+      {
+        "key": "D",
+        "text": "たん"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "てん",
+    "translation": "",
+    "explanation": "てん，\"分数\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "点",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 39,
+      "originalNumbers": [
+        "39"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-40",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 40,
+    "stem": "请选择划线部分的汉字写法。\n\n結果をメールで<u>しらせます</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "知ます"
+      },
+      {
+        "key": "B",
+        "text": "知らせます"
+      },
+      {
+        "key": "C",
+        "text": "知らぜます"
+      },
+      {
+        "key": "D",
+        "text": "知らせましす"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "知らせます",
+    "translation": "",
+    "explanation": "知らせます，读作しらせます，是知らせる的ます形，\"通知\"之意；参考 24 年真题お知らせいたします，注意送假名",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "知らせます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 40,
+      "originalNumbers": [
+        "40"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-41",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 41,
+    "stem": "请选择划线部分的读音。\n\n雨で試合は<u>中止</u>です。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ちゅうし"
+      },
+      {
+        "key": "B",
+        "text": "ちゅうじ"
+      },
+      {
+        "key": "C",
+        "text": "ちゅし"
+      },
+      {
+        "key": "D",
+        "text": "じゅうし"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ちゅうし",
+    "translation": "",
+    "explanation": "ちゅうし，\"中止\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "中止",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 41,
+      "originalNumbers": [
+        "41"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-42",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 42,
+    "stem": "请选择划线部分的汉字写法。\n\nわたしの話は<u>いじょう</u>です。",
+    "options": [
+      {
+        "key": "A",
+        "text": "以降"
+      },
+      {
+        "key": "B",
+        "text": "以上"
+      },
+      {
+        "key": "C",
+        "text": "以状"
+      },
+      {
+        "key": "D",
+        "text": "以常"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "以上",
+    "translation": "",
+    "explanation": "以上，读作いじょう，\"到此结束\"之意，\"以上です\"表示\"我的话讲完了\"",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "以上です",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 42,
+      "originalNumbers": [
+        "42"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-43",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 43,
+    "stem": "请选择划线部分的读音。\n\n<u>急に</u>雨が降った。",
+    "options": [
+      {
+        "key": "A",
+        "text": "いそぎに"
+      },
+      {
+        "key": "B",
+        "text": "きゅうに"
+      },
+      {
+        "key": "C",
+        "text": "くに"
+      },
+      {
+        "key": "D",
+        "text": "きゅに"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "きゅうに",
+    "translation": "",
+    "explanation": "きゅうに，\"突然\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "急に",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 43,
+      "originalNumbers": [
+        "43"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-44",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 44,
+    "stem": "请选择划线部分的汉字写法。\n\n彼の話を<u>しんじます</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "信ます"
+      },
+      {
+        "key": "B",
+        "text": "信じます"
+      },
+      {
+        "key": "C",
+        "text": "信じましす"
+      },
+      {
+        "key": "D",
+        "text": "信ぢます"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "信じます",
+    "translation": "",
+    "explanation": "信じます，读作しんじます，是信じる的ます形，\"相信\"之意；注意じ不写作ぢ",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "信じます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 44,
+      "originalNumbers": [
+        "44"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-45",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 45,
+    "stem": "请选择划线部分的读音。\n\n旅行を<u>楽しみ</u>にしています。",
+    "options": [
+      {
+        "key": "A",
+        "text": "たのしみ"
+      },
+      {
+        "key": "B",
+        "text": "たのじみ"
+      },
+      {
+        "key": "C",
+        "text": "らくしみ"
+      },
+      {
+        "key": "D",
+        "text": "たのしび"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "たのしみ",
+    "translation": "",
+    "explanation": "たのしみ，\"楽しみにしています\"表示\"期待着、盼望着\"；注意楽在此训读たの",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "楽しみにしています",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 45,
+      "originalNumbers": [
+        "45"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-46",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 46,
+    "stem": "请选择划线部分的读音。\n\n<u>悩み</u>を相談する。",
+    "options": [
+      {
+        "key": "A",
+        "text": "たのみ"
+      },
+      {
+        "key": "B",
+        "text": "たのしみ"
+      },
+      {
+        "key": "C",
+        "text": "なやみ"
+      },
+      {
+        "key": "D",
+        "text": "あやみ"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "なやみ",
+    "translation": "",
+    "explanation": "なやみ，\"烦恼\"之意；参考 22 年真题，A たのみ是頼み的读音，B たのしみ是楽しみ的读音，均为干扰项",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "悩み",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 46,
+      "originalNumbers": [
+        "46"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-47",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 47,
+    "stem": "请选择划线部分的汉字写法。\n\n<u>めざましどけい</u>をセットする。",
+    "options": [
+      {
+        "key": "A",
+        "text": "目覚まし時計"
+      },
+      {
+        "key": "B",
+        "text": "目覚まし時間"
+      },
+      {
+        "key": "C",
+        "text": "目覚まし時計い"
+      },
+      {
+        "key": "D",
+        "text": "目覚し時計"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "目覚まし時計",
+    "translation": "",
+    "explanation": "目覚まし時計，读作めざましどけい，\"闹钟\"之意；注意覚与覚的写法及时計不写作時間",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "目覚まし時計",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 47,
+      "originalNumbers": [
+        "47"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-48",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 48,
+    "stem": "请选择划线部分的读音。\n\n朝早く<u>目が覚め</u>ます。",
+    "options": [
+      {
+        "key": "A",
+        "text": "めがさめ"
+      },
+      {
+        "key": "B",
+        "text": "めがざめ"
+      },
+      {
+        "key": "C",
+        "text": "もくがさめ"
+      },
+      {
+        "key": "D",
+        "text": "めがかくめ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "めがさめ",
+    "translation": "",
+    "explanation": "めがさめ，是目が覚める的连用形，\"醒来\"之意；目在此训读め",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "目が覚めます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 48,
+      "originalNumbers": [
+        "48"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-49",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 49,
+    "stem": "请选择划线部分的汉字写法。\n\n弟は<u>だいがくせい</u>だ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "大学生"
+      },
+      {
+        "key": "B",
+        "text": "大学性"
+      },
+      {
+        "key": "C",
+        "text": "大医生"
+      },
+      {
+        "key": "D",
+        "text": "太学生"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "大学生",
+    "translation": "",
+    "explanation": "大学生，读作だいがくせい，\"大学生\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "大学生",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 49,
+      "originalNumbers": [
+        "49"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-50",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 50,
+    "stem": "请选择划线部分的读音。\n\n質問に<u>回答</u>する。",
+    "options": [
+      {
+        "key": "A",
+        "text": "かいどう"
+      },
+      {
+        "key": "B",
+        "text": "がいとう"
+      },
+      {
+        "key": "C",
+        "text": "かいとう"
+      },
+      {
+        "key": "D",
+        "text": "かいと"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "かいとう",
+    "translation": "",
+    "explanation": "かいとう，\"回答\"之意；注意答读とう，不浊化",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "回答",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 50,
+      "originalNumbers": [
+        "50"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-45-51",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-45",
+    "groupTitle": "第45课",
+    "numberInGroup": 51,
+    "stem": "请选择划线部分的汉字写法。\n\nベルが<u>なります</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "鳴ります"
+      },
+      {
+        "key": "B",
+        "text": "鳴まります"
+      },
+      {
+        "key": "C",
+        "text": "鸣ります"
+      },
+      {
+        "key": "D",
+        "text": "鳴りります"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "鳴ります",
+    "translation": "",
+    "explanation": "鳴ります，读作なります，是鳴る的ます形，\"响\"之意；ベルが鳴ります表示\"铃响了\"",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "鳴ります",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第45课",
+      "position": 51,
+      "originalNumbers": [
+        "51"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-52",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 52,
+    "stem": "请选择划线部分的读音。\n\n<u>今</u>いいですか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "きん"
+      },
+      {
+        "key": "B",
+        "text": "いま"
+      },
+      {
+        "key": "C",
+        "text": "こん"
+      },
+      {
+        "key": "D",
+        "text": "いも"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "いま",
+    "translation": "",
+    "explanation": "いま，\"今いいですか\"表示\"现在可以吗？\"，为打电话时的用语",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "今",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 52,
+      "originalNumbers": [
+        "52"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-53",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 53,
+    "stem": "请选择划线部分的汉字写法。\n\n故障の<u>げんいん</u>が分かった。",
+    "options": [
+      {
+        "key": "A",
+        "text": "原困"
+      },
+      {
+        "key": "B",
+        "text": "原因"
+      },
+      {
+        "key": "C",
+        "text": "原恩"
+      },
+      {
+        "key": "D",
+        "text": "願因"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "原因",
+    "translation": "",
+    "explanation": "原因，读作げんいん，\"原因\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "原因",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 53,
+      "originalNumbers": [
+        "53"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-54",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 54,
+    "stem": "请选择划线部分的读音。\n\n<u>たった今</u>帰ったところです。",
+    "options": [
+      {
+        "key": "A",
+        "text": "たったいま"
+      },
+      {
+        "key": "B",
+        "text": "たったこん"
+      },
+      {
+        "key": "C",
+        "text": "たっといま"
+      },
+      {
+        "key": "D",
+        "text": "たちいま"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "たったいま",
+    "translation": "",
+    "explanation": "たったいま，\"刚才、刚刚\"之意，和过去时一起使用表示完了；たった今＋た形＋ところです表示\"刚刚做完某事\"",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "たった今",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 54,
+      "originalNumbers": [
+        "54"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-55",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 55,
+    "stem": "请选择划线部分的汉字写法。\n\n今探している<u>ところ</u>です。",
+    "options": [
+      {
+        "key": "A",
+        "text": "所"
+      },
+      {
+        "key": "B",
+        "text": "処"
+      },
+      {
+        "key": "C",
+        "text": "場"
+      },
+      {
+        "key": "D",
+        "text": "戸"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "所",
+    "translation": "",
+    "explanation": "所，读作ところ，\"～の所\"表示\"～那儿\"；～ているところです表示\"正在做某事\"",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "～の所",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 55,
+      "originalNumbers": [
+        "55"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-56",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 56,
+    "stem": "请选择划线部分的读音。\n\n体の<u>具合</u>が悪い。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ぐあい"
+      },
+      {
+        "key": "B",
+        "text": "ぐわい"
+      },
+      {
+        "key": "C",
+        "text": "くあい"
+      },
+      {
+        "key": "D",
+        "text": "ぐあえ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ぐあい",
+    "translation": "",
+    "explanation": "ぐあい，\"情况、状态\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "具合",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 56,
+      "originalNumbers": [
+        "56"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-57",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 57,
+    "stem": "请选择划线部分的汉字写法。\n\n遅れて<u>もうしわけ</u>ありません。",
+    "options": [
+      {
+        "key": "A",
+        "text": "申訳"
+      },
+      {
+        "key": "B",
+        "text": "申訳け"
+      },
+      {
+        "key": "C",
+        "text": "申し訳"
+      },
+      {
+        "key": "D",
+        "text": "由し訳"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "申し訳",
+    "translation": "",
+    "explanation": "申し訳，读作もうしわけ，\"申し訳ありません\"表示\"对不起\"，为正式道歉用语",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "申し訳ありません",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 57,
+      "originalNumbers": [
+        "57"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-58",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 58,
+    "stem": "请选择划线部分的读音。\n\nどちら<u>様</u>でしょうか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "さま"
+      },
+      {
+        "key": "B",
+        "text": "よう"
+      },
+      {
+        "key": "C",
+        "text": "ざま"
+      },
+      {
+        "key": "D",
+        "text": "さも"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "さま",
+    "translation": "",
+    "explanation": "さま，\"どちら様でしょうか\"表示\"您是哪位？\"，为打电话时的礼貌用语；様为さんの尊敬语接尾词",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "様",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 58,
+      "originalNumbers": [
+        "58"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-59",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 59,
+    "stem": "请选择划线部分的汉字写法。\n\nお<u>またせ</u>しました。",
+    "options": [
+      {
+        "key": "A",
+        "text": "待せ"
+      },
+      {
+        "key": "B",
+        "text": "待たせ"
+      },
+      {
+        "key": "C",
+        "text": "待せた"
+      },
+      {
+        "key": "D",
+        "text": "持たせ"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "待たせ",
+    "translation": "",
+    "explanation": "待たせ，\"お待たせしました\"读作おまたせしました，表示\"让您久等了\"；D 持たせ为持つ的使役形，字形相近，注意区分",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "お待たせしました",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 59,
+      "originalNumbers": [
+        "59"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-60",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 60,
+    "stem": "请选择划线部分的读音。\n\n駅に<u>向かい</u>ます。",
+    "options": [
+      {
+        "key": "A",
+        "text": "むかい"
+      },
+      {
+        "key": "B",
+        "text": "むこい"
+      },
+      {
+        "key": "C",
+        "text": "こうかい"
+      },
+      {
+        "key": "D",
+        "text": "むかえ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "むかい",
+    "translation": "",
+    "explanation": "むかい，是向かう的连用形，\"朝着～去\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "向かいます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 60,
+      "originalNumbers": [
+        "60"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-61",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 61,
+    "stem": "请选择划线部分的汉字写法。\n\nバスが<u>でます</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "出ます"
+      },
+      {
+        "key": "B",
+        "text": "出ましす"
+      },
+      {
+        "key": "C",
+        "text": "出でます"
+      },
+      {
+        "key": "D",
+        "text": "出るます"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "出ます",
+    "translation": "",
+    "explanation": "出ます，读作でます，是出る的ます形，\"出发\"之意；バスが出ます表示\"公共汽车出发\"",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "出ます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 61,
+      "originalNumbers": [
+        "61"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-62",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 62,
+    "stem": "请选择划线部分的读音。\n\nすぐ<u>帰ってき</u>ます。",
+    "options": [
+      {
+        "key": "A",
+        "text": "かえってき"
+      },
+      {
+        "key": "B",
+        "text": "かいってき"
+      },
+      {
+        "key": "C",
+        "text": "きってき"
+      },
+      {
+        "key": "D",
+        "text": "かえってぎ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "かえってき",
+    "translation": "",
+    "explanation": "かえってき，是帰ってくる的连用形，\"回来\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "帰ってきます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 62,
+      "originalNumbers": [
+        "62"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-63",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 63,
+    "stem": "请选择划线部分的汉字写法。\n\n荷物が<u>とどきます</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "届ます"
+      },
+      {
+        "key": "B",
+        "text": "届きます"
+      },
+      {
+        "key": "C",
+        "text": "尸きます"
+      },
+      {
+        "key": "D",
+        "text": "届ききます"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "届きます",
+    "translation": "",
+    "explanation": "届きます，读作とどきます，是届く的ます形，\"送达\"之意；荷物が届きます表示\"行李送达\"",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "届きます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 63,
+      "originalNumbers": [
+        "63"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-64",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 64,
+    "stem": "请选择划线部分的读音。\n\n肉を<u>焼き</u>ます。",
+    "options": [
+      {
+        "key": "A",
+        "text": "やき"
+      },
+      {
+        "key": "B",
+        "text": "やぎ"
+      },
+      {
+        "key": "C",
+        "text": "しょうき"
+      },
+      {
+        "key": "D",
+        "text": "やげ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "やき",
+    "translation": "",
+    "explanation": "やき，是焼く的连用形，\"烧、烤\"之意；为及物动词，肉を焼く表示\"烤肉\"",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "焼きます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 64,
+      "originalNumbers": [
+        "64"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-65",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 65,
+    "stem": "请选择划线部分的汉字写法。\n\nパンが<u>やけました</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "焼ました"
+      },
+      {
+        "key": "B",
+        "text": "焼けました"
+      },
+      {
+        "key": "C",
+        "text": "焼けましした"
+      },
+      {
+        "key": "D",
+        "text": "焦けました"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "焼けました",
+    "translation": "",
+    "explanation": "焼けました，是焼ける的过去敬体，\"烤好了\"之意；为不及物动词，パンが焼ける表示\"面包烤好\"，与焼く相对",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "焼けます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 65,
+      "originalNumbers": [
+        "65"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-66",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 66,
+    "stem": "请选择划线部分的读音。\n\n<u>半年</u>前に来日した。",
+    "options": [
+      {
+        "key": "A",
+        "text": "はんねん"
+      },
+      {
+        "key": "B",
+        "text": "はんとし"
+      },
+      {
+        "key": "C",
+        "text": "はんげつ"
+      },
+      {
+        "key": "D",
+        "text": "ばんとし"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "はんとし",
+    "translation": "",
+    "explanation": "はんとし，\"半年\"之意；年在此训读とし",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "半年",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 66,
+      "originalNumbers": [
+        "66"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-67",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 67,
+    "stem": "请选择划线部分的汉字写法。\n\n大学に<u>にゅうがく</u>します。",
+    "options": [
+      {
+        "key": "A",
+        "text": "入学"
+      },
+      {
+        "key": "B",
+        "text": "人学"
+      },
+      {
+        "key": "C",
+        "text": "入字"
+      },
+      {
+        "key": "D",
+        "text": "入挙"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "入学",
+    "translation": "",
+    "explanation": "入学，读作にゅうがく，\"入学\"之意；大学に入学します表示\"大学入学\"，进入的学校用に",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "入学",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 67,
+      "originalNumbers": [
+        "67"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-68",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 68,
+    "stem": "请选择划线部分的读音。\n\n大学を<u>卒業</u>します。",
+    "options": [
+      {
+        "key": "A",
+        "text": "そつぎょう"
+      },
+      {
+        "key": "B",
+        "text": "そつぎょ"
+      },
+      {
+        "key": "C",
+        "text": "ぞつぎょう"
+      },
+      {
+        "key": "D",
+        "text": "そちぎょう"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "そつぎょう",
+    "translation": "",
+    "explanation": "そつぎょう，\"毕业\"之意；大学を卒業します表示\"大学毕业\"，离开的学校用を",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "卒業",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 68,
+      "originalNumbers": [
+        "68"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-69",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 69,
+    "stem": "请选择划线部分的汉字写法。\n\n<u>たくはいびん</u>で送った。",
+    "options": [
+      {
+        "key": "A",
+        "text": "宅配便"
+      },
+      {
+        "key": "B",
+        "text": "宅配使"
+      },
+      {
+        "key": "C",
+        "text": "宅祀便"
+      },
+      {
+        "key": "D",
+        "text": "宇配便"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "宅配便",
+    "translation": "",
+    "explanation": "宅配便，读作たくはいびん，\"快递\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "宅配便",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 69,
+      "originalNumbers": [
+        "69"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-70",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 70,
+    "stem": "请选择划线部分的读音。\n\n母は<u>留守</u>です。",
+    "options": [
+      {
+        "key": "A",
+        "text": "るしゅ"
+      },
+      {
+        "key": "B",
+        "text": "りゅうしゅ"
+      },
+      {
+        "key": "C",
+        "text": "るす"
+      },
+      {
+        "key": "D",
+        "text": "とめもり"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "るす",
+    "translation": "",
+    "explanation": "るす，\"不在\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "留守",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 70,
+      "originalNumbers": [
+        "70"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-71",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 71,
+    "stem": "请选择划线部分的汉字写法。\n\n地図を李さんに<u>わたします</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "渡ます"
+      },
+      {
+        "key": "B",
+        "text": "渡します"
+      },
+      {
+        "key": "C",
+        "text": "渡しります"
+      },
+      {
+        "key": "D",
+        "text": "渡ししす"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "渡します",
+    "translation": "",
+    "explanation": "渡します，读作わたします，是渡す的ます形，\"交给、递交\"之意；参考 22 年真题渡して，注意送假名",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "渡します",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 71,
+      "originalNumbers": [
+        "71"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-72",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 72,
+    "stem": "请选择划线部分的读音。\n\n<u>床</u>に座る。",
+    "options": [
+      {
+        "key": "A",
+        "text": "とこ"
+      },
+      {
+        "key": "B",
+        "text": "ゆか"
+      },
+      {
+        "key": "C",
+        "text": "しょう"
+      },
+      {
+        "key": "D",
+        "text": "てい"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "ゆか",
+    "translation": "",
+    "explanation": "ゆか，\"地板\"之意；A とこ为床的另一训读，多指\"床铺\"，此处地板读ゆか",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "床",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 72,
+      "originalNumbers": [
+        "72"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-73",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 73,
+    "stem": "请选择划线部分的汉字写法。\n\n雪で<u>ころびました</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "転びました"
+      },
+      {
+        "key": "B",
+        "text": "転ました"
+      },
+      {
+        "key": "C",
+        "text": "転びましした"
+      },
+      {
+        "key": "D",
+        "text": "転んびました"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "転びました",
+    "translation": "",
+    "explanation": "転びました，是転ぶ的过去敬体，\"摔倒\"之意；参考 22 年真题転んだ，注意送假名",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "転びます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 73,
+      "originalNumbers": [
+        "73"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-74",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 74,
+    "stem": "请选择划线部分的读音。\n\n<u>慌てて</u>電話に出た。",
+    "options": [
+      {
+        "key": "A",
+        "text": "あわてて"
+      },
+      {
+        "key": "B",
+        "text": "あわでて"
+      },
+      {
+        "key": "C",
+        "text": "こうてて"
+      },
+      {
+        "key": "D",
+        "text": "あわてえ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "あわてて",
+    "translation": "",
+    "explanation": "あわてて，是慌てる的て形，\"急忙、匆匆忙忙\"之意；慌てて電話に出た表示\"慌忙接起电话\"",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "慌てます",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 74,
+      "originalNumbers": [
+        "74"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-75",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 75,
+    "stem": "请选择划线部分的汉字写法。\n\n<u>じゅんばん</u>を待つ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "順番"
+      },
+      {
+        "key": "B",
+        "text": "順播"
+      },
+      {
+        "key": "C",
+        "text": "順畨"
+      },
+      {
+        "key": "D",
+        "text": "順審"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "順番",
+    "translation": "",
+    "explanation": "順番，读作じゅんばん，\"（按）顺序\"之意；注意与順序じゅんじょ区分",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "subType": "kana-to-kanji",
+    "headword": "順番",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 75,
+      "originalNumbers": [
+        "75"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-final-vocabulary-lesson-46-76",
+    "category": "japanese3-final-vocabulary",
+    "groupId": "lesson-46",
+    "groupTitle": "第46课",
+    "numberInGroup": 76,
+    "stem": "请选择划线部分的读音。\n\n昨日の<u>出来事</u>を話す。",
+    "options": [
+      {
+        "key": "A",
+        "text": "しゅつらいじ"
+      },
+      {
+        "key": "B",
+        "text": "できごと"
+      },
+      {
+        "key": "C",
+        "text": "でれごと"
+      },
+      {
+        "key": "D",
+        "text": "できこと"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "できごと",
+    "translation": "",
+    "explanation": "できごと，\"发生的事情\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "subType": "kanji-to-kana",
+    "headword": "出来事",
+    "source": {
+      "file": "data/raw/japanese3/vocabulary-44-46.md",
+      "group": "第46课",
+      "position": 76,
+      "originalNumbers": [
+        "76"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
     "id": "japanese3-final-vocabulary-lesson-47-1",
     "category": "japanese3-final-vocabulary",
     "groupId": "lesson-47",

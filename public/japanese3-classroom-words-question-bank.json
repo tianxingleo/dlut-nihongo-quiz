@@ -1,5 +1,1385 @@
 [
   {
+    "id": "japanese3-classroom-words-test-1014-1",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1014",
+    "groupTitle": "10月14日",
+    "numberInGroup": 1,
+    "stem": "（　）タオルは乾きにくいです。",
+    "options": [
+      {
+        "key": "A",
+        "text": "熱い"
+      },
+      {
+        "key": "B",
+        "text": "厚い"
+      },
+      {
+        "key": "C",
+        "text": "篤い"
+      },
+      {
+        "key": "D",
+        "text": "暑い"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "厚い",
+    "translation": "",
+    "explanation": "厚い，读作あつい，\"厚的\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月14日",
+      "position": 1,
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1014-2",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1014",
+    "groupTitle": "10月14日",
+    "numberInGroup": 2,
+    "stem": "请选择划线部分的读音。\n\n<u>危険</u>な場所にちかづくな！",
+    "options": [
+      {
+        "key": "A",
+        "text": "あぶ"
+      },
+      {
+        "key": "B",
+        "text": "きんけ"
+      },
+      {
+        "key": "C",
+        "text": "きんけん"
+      },
+      {
+        "key": "D",
+        "text": "きけん"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "きけん",
+    "translation": "",
+    "explanation": "きけん，\"危险\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月14日",
+      "position": 2,
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1014-3",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1014",
+    "groupTitle": "10月14日",
+    "numberInGroup": 3,
+    "stem": "请选择划线部分的读音。\n\n笑いすぎて、<u>涙</u>が出ました。",
+    "options": [
+      {
+        "key": "A",
+        "text": "なりだ"
+      },
+      {
+        "key": "B",
+        "text": "なみだ"
+      },
+      {
+        "key": "C",
+        "text": "なみた"
+      },
+      {
+        "key": "D",
+        "text": "らみだ"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "なみだ",
+    "translation": "",
+    "explanation": "なみだ，\"眼泪\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月14日",
+      "position": 3,
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1014-4",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1014",
+    "groupTitle": "10月14日",
+    "numberInGroup": 4,
+    "stem": "请选择划线部分的读音。\n\n「別れる」のような言葉は<u>縁起</u>が悪いので、結婚式の時には使いません。",
+    "options": [
+      {
+        "key": "A",
+        "text": "えんぎ"
+      },
+      {
+        "key": "B",
+        "text": "えき"
+      },
+      {
+        "key": "C",
+        "text": "えんき"
+      },
+      {
+        "key": "D",
+        "text": "えぎ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "えんぎ",
+    "translation": "",
+    "explanation": "えんぎ，\"吉利、兆头\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月14日",
+      "position": 4,
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1014-5",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1014",
+    "groupTitle": "10月14日",
+    "numberInGroup": 5,
+    "stem": "请选择划线部分的读音。\n\nスピーチの時、話の<u>順序</u>を間違えたり、忘れたりしたことがあります。",
+    "options": [
+      {
+        "key": "A",
+        "text": "じゅんじょ"
+      },
+      {
+        "key": "B",
+        "text": "じゅじょう"
+      },
+      {
+        "key": "C",
+        "text": "じゅんじょう"
+      },
+      {
+        "key": "D",
+        "text": "じゅじょ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "じゅんじょ",
+    "translation": "",
+    "explanation": "じゅんじょ，\"顺序、次序\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月14日",
+      "position": 5,
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1014-6",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1014",
+    "groupTitle": "10月14日",
+    "numberInGroup": 6,
+    "stem": "请选择划线部分的读音。\n\nスピーチは長すぎると、みんなに<u>嫌</u>がられます。",
+    "options": [
+      {
+        "key": "A",
+        "text": "いや"
+      },
+      {
+        "key": "B",
+        "text": "けん"
+      },
+      {
+        "key": "C",
+        "text": "きらわ"
+      },
+      {
+        "key": "D",
+        "text": "きら"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "いや",
+    "translation": "",
+    "explanation": "いや，嫌がられる读作いやがられる，\"被讨厌\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月14日",
+      "position": 6,
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1014-7",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1014",
+    "groupTitle": "10月14日",
+    "numberInGroup": 7,
+    "stem": "请选择划线部分的读音。\n\n疲れすぎて、<u>眠</u>れません。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ねむ"
+      },
+      {
+        "key": "B",
+        "text": "みむ"
+      },
+      {
+        "key": "C",
+        "text": "み"
+      },
+      {
+        "key": "D",
+        "text": "ね"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ねむ",
+    "translation": "",
+    "explanation": "ねむ，眠れません读作ねむれません，\"无法入睡\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月14日",
+      "position": 7,
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1014-8",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1014",
+    "groupTitle": "10月14日",
+    "numberInGroup": 8,
+    "stem": "请选择划线部分的读音。\n\n字が薄いので、<u>濃く</u>してください。",
+    "options": [
+      {
+        "key": "A",
+        "text": "のく"
+      },
+      {
+        "key": "B",
+        "text": "ごく"
+      },
+      {
+        "key": "C",
+        "text": "こく"
+      },
+      {
+        "key": "D",
+        "text": "うすく"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "こく",
+    "translation": "",
+    "explanation": "こく，濃く读作こく，\"浓\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月14日",
+      "position": 8,
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1014-9",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1014",
+    "groupTitle": "10月14日",
+    "numberInGroup": 9,
+    "stem": "请选择划线部分的读音。\n\nこのロープは<u>細い</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ほそい"
+      },
+      {
+        "key": "B",
+        "text": "うすい"
+      },
+      {
+        "key": "C",
+        "text": "あつい"
+      },
+      {
+        "key": "D",
+        "text": "ふとい"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ほそい",
+    "translation": "",
+    "explanation": "ほそい，\"细的\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月14日",
+      "position": 9,
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1014-10",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1014",
+    "groupTitle": "10月14日",
+    "numberInGroup": 10,
+    "stem": "请选择划线部分的读音。\n\n雨の日は洗濯物が<u>乾き</u>にくいです。",
+    "options": [
+      {
+        "key": "A",
+        "text": "かわき"
+      },
+      {
+        "key": "B",
+        "text": "こわき"
+      },
+      {
+        "key": "C",
+        "text": "まわき"
+      },
+      {
+        "key": "D",
+        "text": "さわき"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "かわき",
+    "translation": "",
+    "explanation": "かわき，乾きにくい读作かわきにくい，\"难以晾干\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月14日",
+      "position": 10,
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1023-1",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1023",
+    "groupTitle": "10月23日",
+    "numberInGroup": 1,
+    "stem": "请选择划线部分的读音。\n\n<u>無理</u>な要求を出す。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ぶりゅう"
+      },
+      {
+        "key": "B",
+        "text": "むりゅう"
+      },
+      {
+        "key": "C",
+        "text": "ぶり"
+      },
+      {
+        "key": "D",
+        "text": "むり"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "むり",
+    "translation": "",
+    "explanation": "むり，\"无理、过分\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月23日",
+      "position": 11,
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1023-2",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1023",
+    "groupTitle": "10月23日",
+    "numberInGroup": 2,
+    "stem": "请选择划线部分的读音。\n\nこんな<u>場合</u>はどうすればよいのか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ばあい"
+      },
+      {
+        "key": "B",
+        "text": "じょうあ"
+      },
+      {
+        "key": "C",
+        "text": "じょうあい"
+      },
+      {
+        "key": "D",
+        "text": "ばあ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ばあい",
+    "translation": "",
+    "explanation": "ばあい，\"场合、情况\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月23日",
+      "position": 12,
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1023-3",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1023",
+    "groupTitle": "10月23日",
+    "numberInGroup": 3,
+    "stem": "火事が起きた場合はすぐ（　）に電話してください。",
+    "options": [
+      {
+        "key": "A",
+        "text": "119番"
+      },
+      {
+        "key": "B",
+        "text": "120番"
+      },
+      {
+        "key": "C",
+        "text": "110番"
+      },
+      {
+        "key": "D",
+        "text": "911番"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "119番",
+    "translation": "",
+    "explanation": "119番，\"日本火警电话\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "词义"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月23日",
+      "position": 13,
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1023-4",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1023",
+    "groupTitle": "10月23日",
+    "numberInGroup": 4,
+    "stem": "予約を（　）したい場合は、この電話番号にお願いします。",
+    "options": [
+      {
+        "key": "A",
+        "text": "スタート"
+      },
+      {
+        "key": "B",
+        "text": "コース"
+      },
+      {
+        "key": "C",
+        "text": "キャンセル"
+      },
+      {
+        "key": "D",
+        "text": "キャンプ"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "キャンセル",
+    "translation": "",
+    "explanation": "キャンセル，\"取消\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "词义"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月23日",
+      "position": 14,
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1023-5",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1023",
+    "groupTitle": "10月23日",
+    "numberInGroup": 5,
+    "stem": "请选择划线部分的读音。\n\n<u>優勝</u>できるかどうか心配しています。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ゆしょう"
+      },
+      {
+        "key": "B",
+        "text": "しゅうしょう"
+      },
+      {
+        "key": "C",
+        "text": "ゆうしょう"
+      },
+      {
+        "key": "D",
+        "text": "しゅしょう"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "ゆうしょう",
+    "translation": "",
+    "explanation": "ゆうしょう，\"优胜\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月23日",
+      "position": 15,
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1023-6",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1023",
+    "groupTitle": "10月23日",
+    "numberInGroup": 6,
+    "stem": "请选择划线部分的读音。\n\n<u>保証</u>期間（保修期）は1年間です。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ぼしょう"
+      },
+      {
+        "key": "B",
+        "text": "ほしょう"
+      },
+      {
+        "key": "C",
+        "text": "ほしょ"
+      },
+      {
+        "key": "D",
+        "text": "ぼしょ"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "ほしょう",
+    "translation": "",
+    "explanation": "ほしょう，\"保证、保修\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月23日",
+      "position": 16,
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1023-7",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1023",
+    "groupTitle": "10月23日",
+    "numberInGroup": 7,
+    "stem": "请选择划线部分的读音。\n\n僕の<u>悩み</u>は朝起きられないことです。",
+    "options": [
+      {
+        "key": "A",
+        "text": "やみ"
+      },
+      {
+        "key": "B",
+        "text": "やなみ"
+      },
+      {
+        "key": "C",
+        "text": "なやみ"
+      },
+      {
+        "key": "D",
+        "text": "のみ"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "なやみ",
+    "translation": "",
+    "explanation": "なやみ，\"烦恼\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月23日",
+      "position": 17,
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1023-8",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1023",
+    "groupTitle": "10月23日",
+    "numberInGroup": 8,
+    "stem": "请选择划线部分的读音。\n\n楽しみにしていたのに、旅行が<u>中止</u>になってしまいました。",
+    "options": [
+      {
+        "key": "A",
+        "text": "じゅし"
+      },
+      {
+        "key": "B",
+        "text": "ちゅし"
+      },
+      {
+        "key": "C",
+        "text": "じゅうし"
+      },
+      {
+        "key": "D",
+        "text": "ちゅうし"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "ちゅうし",
+    "translation": "",
+    "explanation": "ちゅうし，\"中止\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月23日",
+      "position": 18,
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1023-9",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1023",
+    "groupTitle": "10月23日",
+    "numberInGroup": 9,
+    "stem": "请选择划线部分的读音。\n\n<u>領収書</u>を書いてください。",
+    "options": [
+      {
+        "key": "A",
+        "text": "りょうしゅうしょ"
+      },
+      {
+        "key": "B",
+        "text": "りょしゅうしょ"
+      },
+      {
+        "key": "C",
+        "text": "りょうしゅしょ"
+      },
+      {
+        "key": "D",
+        "text": "りょしゅしょ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "りょうしゅうしょ",
+    "translation": "",
+    "explanation": "りょうしゅうしょ，\"收据\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月23日",
+      "position": 19,
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1023-10",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1023",
+    "groupTitle": "10月23日",
+    "numberInGroup": 10,
+    "stem": "请选择划线部分的读音。\n\nただいま<u>係</u>の者が参ります。",
+    "options": [
+      {
+        "key": "A",
+        "text": "かかり"
+      },
+      {
+        "key": "B",
+        "text": "かがり"
+      },
+      {
+        "key": "C",
+        "text": "ががり"
+      },
+      {
+        "key": "D",
+        "text": "がかり"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "かかり",
+    "translation": "",
+    "explanation": "かかり，\"负责人员\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月23日",
+      "position": 20,
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1028-1",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1028",
+    "groupTitle": "10月28日",
+    "numberInGroup": 1,
+    "stem": "请选择划线部分的汉字写法。\n\n北へ<u>むかう</u>列車がホームに入ってきた。",
+    "options": [
+      {
+        "key": "A",
+        "text": "去かう"
+      },
+      {
+        "key": "B",
+        "text": "朝かう"
+      },
+      {
+        "key": "C",
+        "text": "向かう"
+      },
+      {
+        "key": "D",
+        "text": "往かう"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "向かう",
+    "translation": "",
+    "explanation": "向かう，读作むかう，\"朝向\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月28日",
+      "position": 21,
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1028-2",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1028",
+    "groupTitle": "10月28日",
+    "numberInGroup": 2,
+    "stem": "请选择划线部分的读音。\n\n<u>留守</u>に泥棒が入った。",
+    "options": [
+      {
+        "key": "A",
+        "text": "るす"
+      },
+      {
+        "key": "B",
+        "text": "りゅうす"
+      },
+      {
+        "key": "C",
+        "text": "るしゅう"
+      },
+      {
+        "key": "D",
+        "text": "りゅうしゅう"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "るす",
+    "translation": "",
+    "explanation": "るす，\"不在家\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月28日",
+      "position": 22,
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1028-3",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1028",
+    "groupTitle": "10月28日",
+    "numberInGroup": 3,
+    "stem": "请选择划线部分的读音。\n\n事故の<u>原因</u>は運転者の不注意だった。",
+    "options": [
+      {
+        "key": "A",
+        "text": "はらいん"
+      },
+      {
+        "key": "B",
+        "text": "げんいん"
+      },
+      {
+        "key": "C",
+        "text": "けんいん"
+      },
+      {
+        "key": "D",
+        "text": "えんいん"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "げんいん",
+    "translation": "",
+    "explanation": "げんいん，\"原因\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月28日",
+      "position": 23,
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1028-4",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1028",
+    "groupTitle": "10月28日",
+    "numberInGroup": 4,
+    "stem": "请选择划线部分的读音。\n\n子供が滑って<u>転んだ</u>。",
+    "options": [
+      {
+        "key": "A",
+        "text": "はこんだ"
+      },
+      {
+        "key": "B",
+        "text": "まなんだ"
+      },
+      {
+        "key": "C",
+        "text": "あそんだ"
+      },
+      {
+        "key": "D",
+        "text": "ころんだ"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "ころんだ",
+    "translation": "",
+    "explanation": "ころんだ，\"跌倒\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月28日",
+      "position": 24,
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1028-5",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1028",
+    "groupTitle": "10月28日",
+    "numberInGroup": 5,
+    "stem": "请选择划线部分的读音。\n\n君の<u>順番</u>になったら教えてあげる。",
+    "options": [
+      {
+        "key": "A",
+        "text": "じゅんばん"
+      },
+      {
+        "key": "B",
+        "text": "しゅんはん"
+      },
+      {
+        "key": "C",
+        "text": "じゅんはん"
+      },
+      {
+        "key": "D",
+        "text": "しゅんばん"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "じゅんばん",
+    "translation": "",
+    "explanation": "じゅんばん，\"顺序、轮次\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月28日",
+      "position": 25,
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1028-6",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1028",
+    "groupTitle": "10月28日",
+    "numberInGroup": 6,
+    "stem": "请选择划线部分的读音。\n\n病人の<u>具合</u>はいかがですか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ぐあい"
+      },
+      {
+        "key": "B",
+        "text": "くごう"
+      },
+      {
+        "key": "C",
+        "text": "ぐごう"
+      },
+      {
+        "key": "D",
+        "text": "くあい"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ぐあい",
+    "translation": "",
+    "explanation": "ぐあい，\"身体状况、情形\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月28日",
+      "position": 26,
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1028-7",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1028",
+    "groupTitle": "10月28日",
+    "numberInGroup": 7,
+    "stem": "请选择划线部分的汉字写法。\n\n彼の誕生日にケーキを<u>やいて</u>あげた。",
+    "options": [
+      {
+        "key": "A",
+        "text": "焼いて"
+      },
+      {
+        "key": "B",
+        "text": "烤いて"
+      },
+      {
+        "key": "C",
+        "text": "焙いて"
+      },
+      {
+        "key": "D",
+        "text": "炏いて"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "焼いて",
+    "translation": "",
+    "explanation": "焼いて，读作やいて，\"烤、烧\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月28日",
+      "position": 27,
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1028-8",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1028",
+    "groupTitle": "10月28日",
+    "numberInGroup": 8,
+    "stem": "请选择划线部分的读音。\n\n5年かかって<u>卒業</u>した。",
+    "options": [
+      {
+        "key": "A",
+        "text": "そぎょう"
+      },
+      {
+        "key": "B",
+        "text": "そつきょう"
+      },
+      {
+        "key": "C",
+        "text": "そつぎょう"
+      },
+      {
+        "key": "D",
+        "text": "そきょう"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "そつぎょう",
+    "translation": "",
+    "explanation": "そつぎょう，\"毕业\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月28日",
+      "position": 28,
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1028-9",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1028",
+    "groupTitle": "10月28日",
+    "numberInGroup": 9,
+    "stem": "请选择划线部分的读音。\n\nその日は大した<u>出来事</u>もなかった。",
+    "options": [
+      {
+        "key": "A",
+        "text": "できじ"
+      },
+      {
+        "key": "B",
+        "text": "できこと"
+      },
+      {
+        "key": "C",
+        "text": "できし"
+      },
+      {
+        "key": "D",
+        "text": "できごと"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "できごと",
+    "translation": "",
+    "explanation": "できごと，\"事情、事件\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "读音"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月28日",
+      "position": 29,
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
+    "id": "japanese3-classroom-words-test-1028-10",
+    "category": "japanese3-classroom-words",
+    "groupId": "test-1028",
+    "groupTitle": "10月28日",
+    "numberInGroup": 10,
+    "stem": "请选择划线部分的汉字写法。\n\n部屋の<u>ゆか</u>が落ちた。",
+    "options": [
+      {
+        "key": "A",
+        "text": "床"
+      },
+      {
+        "key": "B",
+        "text": "地"
+      },
+      {
+        "key": "C",
+        "text": "机"
+      },
+      {
+        "key": "D",
+        "text": "板"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "床",
+    "translation": "",
+    "explanation": "床，读作ゆか，\"地板\"之意",
+    "grammarPoints": [],
+    "tags": [
+      "汉字书写"
+    ],
+    "source": {
+      "file": "data/raw/japanese3/classroom-tests/单词题整理-44-46.md",
+      "group": "10月28日",
+      "position": 30,
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "ready",
+    "questionType": "single",
+    "answerProvenance": "generated",
+    "explanationSource": "generated"
+  },
+  {
     "id": "japanese3-classroom-words-test-1102-1",
     "category": "japanese3-classroom-words",
     "groupId": "test-1102",
