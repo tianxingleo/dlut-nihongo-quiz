@@ -1,0 +1,37 @@
+{
+  "category": "sophomore-semiconductor",
+  "papers": [
+    "exam-2025-a",
+    "exam-2025-b",
+    "hw-2025-ch10",
+    "hw-2025-ch11",
+    "hw-2025-ch12",
+    "hw-2025-preclass",
+    "hw-2025-week10",
+    "hw-2025-week12",
+    "hw-2025-week8",
+    "hw-2025-week9"
+  ],
+  "questions": 187,
+  "groups": [
+    "2025年期末A卷",
+    "2025年期末B卷",
+    "第10章习题：非平衡载流子",
+    "第11章习题：结与接触",
+    "第12章习题：MOS结构与表面",
+    "课前练习",
+    "第十周作业：杂质电离与补偿",
+    "第十二周作业：迁移率与霍尔效应",
+    "第八周作业：材料参数与能带概念",
+    "第九周作业：载流子统计与电离"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 187
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T13:01:56.923Z"
+}

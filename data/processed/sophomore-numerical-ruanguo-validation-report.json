@@ -1,0 +1,23 @@
+{
+  "category": "sophomore-numerical-ruanguo",
+  "papers": [
+    "hw-1",
+    "hw-3",
+    "mock"
+  ],
+  "questions": 41,
+  "groups": [
+    "数值分析作业1",
+    "数值分析作业3",
+    "数值分析模拟题"
+  ],
+  "questionTypes": {
+    "single": 6,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 35
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T09:50:58.086Z"
+}

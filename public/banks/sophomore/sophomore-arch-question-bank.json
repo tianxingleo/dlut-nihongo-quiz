@@ -1,0 +1,3580 @@
+[
+  {
+    "id": "sophomore-arch-exam-2025-q001",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 1,
+    "stem": "下列不属于RISC处理器典型特征的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "指令结构相对简单"
+      },
+      {
+        "key": "B",
+        "text": "通用寄存器较多"
+      },
+      {
+        "key": "C",
+        "text": "易于实现指令流水线"
+      },
+      {
+        "key": "D",
+        "text": "指令长度灵活可扩展"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "指令长度灵活可扩展",
+    "translation": "",
+    "explanation": "精简指令集计算机的典型特征是指令条数少、格式规整、长度固定，以便简化译码并实现高效流水。A项正确，指令结构简单是其名称的直接体现。B项正确，通用寄存器多可以减少访存，配合编译优化提升性能。C项正确，规整的指令格式使各流水段耗时均衡，易于实现流水线。D项错误，指令长度灵活可扩展是复杂指令集计算机的特征，RISC指令一般等长。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q002",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 2,
+    "stem": "关于现代冯·诺依曼计算机说法不准确的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "已转变为以存储器为核心"
+      },
+      {
+        "key": "B",
+        "text": "所有计算机均完全可以用主存代替辅存"
+      },
+      {
+        "key": "C",
+        "text": "多核处理器仍属于冯·诺依曼结构"
+      },
+      {
+        "key": "D",
+        "text": "运算器和控制器构成处理器的核心"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "所有计算机均完全可以用主存代替辅存",
+    "translation": "",
+    "explanation": "A项正确，现代计算机的输入输出都经过存储器中转，中心已由运算器转为存储器。B项错误，主存是易失性存储器，掉电后信息丢失，且单位成本高、容量有限，无法完全取代用于永久保存海量数据的辅存。C项正确，多核只是在一个芯片上集成多个运算控制核心，依然遵循存储程序原理。D项正确，处理器由运算器和控制器组成是基本定义。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q003",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 3,
+    "stem": "关于处理器的性能说法正确的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "主频越高，处理器性能就一定越高"
+      },
+      {
+        "key": "B",
+        "text": "MIPS越高，处理器性能就一定越高"
+      },
+      {
+        "key": "C",
+        "text": "FLOPS越高，处理器的浮点性能就一定越高"
+      },
+      {
+        "key": "D",
+        "text": "指令流水级数越多，处理器整体性能就一定越高"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "FLOPS越高，处理器的浮点性能就一定越高",
+    "translation": "",
+    "explanation": "A项错误，程序执行时间取决于主频、每条指令平均时钟周期数和指令条数三者的乘积，主频高但平均时钟周期数大时整体性能未必高。B项错误，MIPS以指令条数为分子，不同指令集的指令功能强弱不同，跨平台比较MIPS没有意义。C项正确，FLOPS就是单位时间浮点运算次数，它本身就是浮点性能的度量，数值越高浮点性能越高。D项错误，流水级数过多会增大分支预测失败和数据相关的代价，还会增加功耗，性能未必提升。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q004",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 4,
+    "stem": "对于总线仲裁方式，下列说法正确的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "链式查询方式结构最简单，但对故障的敏感度较高"
+      },
+      {
+        "key": "B",
+        "text": "计数器定时查询方式只能采用固定优先级"
+      },
+      {
+        "key": "C",
+        "text": "独立请求方式也需要公共请求线，但确认线是独立的"
+      },
+      {
+        "key": "D",
+        "text": "分布式仲裁结构的总线利用率较低"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "链式查询方式结构最简单，但对故障的敏感度较高",
+    "translation": "",
+    "explanation": "A项正确，链式查询把授权信号线串行穿过所有设备，只需很少几根控制线，但任何一处断开都会影响后续设备，且优先级固定。B项错误，计数器定时查询可以通过改变计数初值实现循环优先级，并非只能固定。C项错误，独立请求方式中每个设备都有自己独立的请求线和确认线，不需要公共请求线。D项错误，分布式仲裁省去了中央仲裁环节，多个设备可并行竞争，总线利用率较高。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q005",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 5,
+    "stem": "对于16M×32位的RAM来说，需要多少片4M×8位的RAM来做扩充（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "4片"
+      },
+      {
+        "key": "B",
+        "text": "8片"
+      },
+      {
+        "key": "C",
+        "text": "16片"
+      },
+      {
+        "key": "D",
+        "text": "32片"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "16片",
+    "translation": "",
+    "explanation": "字扩展倍数等于目标容量除以芯片容量：$16\\mathrm{M}/4\\mathrm{M}=4$，位扩展倍数等于目标位宽除以芯片位宽：$32/8=4$，总片数为两者乘积 $4\\times 4=16$。A项只算了字扩展，B项把位扩展算成2倍，D项把字扩展算成8倍，均错误。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q006",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 6,
+    "stem": "某硬盘转速为5400rpm（转/分钟），平均定位时间为（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "5.56ms"
+      },
+      {
+        "key": "B",
+        "text": "8.33ms"
+      },
+      {
+        "key": "C",
+        "text": "11.11ms"
+      },
+      {
+        "key": "D",
+        "text": "16.67ms"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "5.56ms",
+    "translation": "",
+    "explanation": "只给出转速时，平均定位时间按平均旋转等待时间计算，即旋转半圈的时间。磁盘每秒转 $5400/60=90$ 圈，转一圈约 $11.11\\mathrm{ms}$，半圈为 $60/(5400\\times 2)\\approx 5.56\\mathrm{ms}$。B项约等于转一圈时间的四分之三，C项等于转一圈的时间，D项是按3600转计算的转一圈时间，均不符合题意。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q007",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 7,
+    "stem": "由5个“1”和3个“0”组成的8位二进制补码，能表示最小奇数是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "-113"
+      },
+      {
+        "key": "B",
+        "text": "-127"
+      },
+      {
+        "key": "C",
+        "text": "-31"
+      },
+      {
+        "key": "D",
+        "text": "-15"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "-113",
+    "translation": "",
+    "explanation": "补码的奇偶性与真值一致，奇数的末位必为1。最小奇数就是绝对值最大的负奇数：符号位取1，剩下的4个1和3个0组成数值部分最小的奇数，即把0尽量放在高位，得 $10001111$。该补码对应的真值为 $-(01110000+1)=-113$，且为奇数。B项 $-127$ 的补码为 $10000001$，只有2个1，不满足个数要求。C项 $-31$ 的补码为 $11100001$，只有4个1。D项绝对值更小。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q008",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 8,
+    "stem": "浮点数加减运算中，对阶操作的目的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "提高精度"
+      },
+      {
+        "key": "B",
+        "text": "统一阶码以便尾数相加"
+      },
+      {
+        "key": "C",
+        "text": "减少舍入误差"
+      },
+      {
+        "key": "D",
+        "text": "加速运算"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "统一阶码以便尾数相加",
+    "translation": "",
+    "explanation": "浮点数是阶码与尾数的组合，只有阶码相等时尾数才能直接相加减。对阶把小阶的尾数右移、阶码增大到与大阶相等，正是为尾数求和创造条件。A项错误，对阶中小阶尾数右移反而会损失精度。C项错误，舍入误差由舍入环节处理，不是引入对阶的原因。D项错误，对阶增加了运算步骤，并非为了加速。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q009",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 9,
+    "stem": "立即寻址方式中，操作数存放在（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "指令中"
+      },
+      {
+        "key": "B",
+        "text": "寄存器中"
+      },
+      {
+        "key": "C",
+        "text": "内存中"
+      },
+      {
+        "key": "D",
+        "text": "堆栈中"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "指令中",
+    "translation": "",
+    "explanation": "立即寻址的地址码字段直接给出操作数本身，取指令的同时就取到了操作数，无须再次访存或访问寄存器。B项是寄存器寻址，C项是直接寻址等访存方式，D项是堆栈寻址的特征，均不符合立即寻址的定义。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q010",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 10,
+    "stem": "偏移寻址通过将某个寄存器内容与一个形式地址相加而生成有效地址。下列寻址方式中，不属于偏移寻址方式的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "基址寻址"
+      },
+      {
+        "key": "B",
+        "text": "变址寻址"
+      },
+      {
+        "key": "C",
+        "text": "相对寻址"
+      },
+      {
+        "key": "D",
+        "text": "二次间接寻址"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "二次间接寻址",
+    "translation": "",
+    "explanation": "基址寻址的有效地址等于基址寄存器内容加形式地址，变址寻址等于变址寄存器内容加形式地址，相对寻址等于程序计数器内容加形式地址，三者都是典型的偏移寻址。二次间接寻址需要先后两次访问主存才能拿到操作数地址，不符合“寄存器内容加形式地址”的定义。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q011",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 11,
+    "stem": "某计算机的控制器采用微程序控制方式，微指令中的操作控制字段采用字段直接编码法，共有33个微命令，构成5个互斥类，分别包含8、3、11、5和6个微命令，则操作控制字段至少有（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "5位"
+      },
+      {
+        "key": "B",
+        "text": "6位"
+      },
+      {
+        "key": "C",
+        "text": "16位"
+      },
+      {
+        "key": "D",
+        "text": "33位"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "16位",
+    "translation": "",
+    "explanation": "字段直接编码中每个互斥类独占一个字段，还要留出一种“不发任何微命令”的状态，因此每类位数为 $\\lceil\\log_2(n+1)\\rceil$。五类分别需要 $\\lceil\\log_2 9\\rceil=4$、$\\lceil\\log_2 4\\rceil=2$、$\\lceil\\log_2 12\\rceil=4$、$\\lceil\\log_2 6\\rceil=3$、$\\lceil\\log_2 7\\rceil=3$ 位，相加得 $4+2+4+3+3=16$ 位。A项是互斥类的个数，B项未按编码规则计算，D项是直接编码所需的位数。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q012",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 12,
+    "stem": "下列选项中，不会引起指令流水线阻塞的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "数据相关"
+      },
+      {
+        "key": "B",
+        "text": "条件转移"
+      },
+      {
+        "key": "C",
+        "text": "资源冲突"
+      },
+      {
+        "key": "D",
+        "text": "数据旁路（转发）"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "数据旁路（转发）",
+    "translation": "",
+    "explanation": "数据相关会使后继指令等待前序结果，条件转移会使取指方向不确定，资源冲突会使多条指令争用同一部件，三者都会引起流水线停顿。数据旁路是把执行结果直接转发给后续指令，恰恰是消除数据相关阻塞的手段，本身不会引起阻塞。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q013",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 13,
+    "stem": "取指令的微操作不包括（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "PC→MAR"
+      },
+      {
+        "key": "B",
+        "text": "I→R"
+      },
+      {
+        "key": "C",
+        "text": "MDR→M(MAR)"
+      },
+      {
+        "key": "D",
+        "text": "PC+1→PC"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "MDR→M(MAR)",
+    "translation": "",
+    "explanation": "取指令的典型微操作序列是：程序计数器送存储器地址寄存器，按地址读主存，读出的数据经数据寄存器送指令寄存器，同时程序计数器加1。A、D两项都属于这一序列，B项是原卷回忆版中指令寄存器相关传送的简写。C项是把数据寄存器内容写入主存的“存数”微操作，只会出现在写内存指令的执行阶段，不属于取指令。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q014",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 14,
+    "stem": "设浮点数字长16位，其中阶符1位，阶码5位，数符1位，尾数9位，阶码和尾数均用补码表示，则能表示的最大规格化正数对应的十进制真值是（用以2为底的十进制指数形式表示）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(1-2^{-9})\\times 2^{31}$",
+    "translation": "",
+    "explanation": "阶码部分共阶符1位加阶码5位，6位补码的最大正阶为 $2^{5}-1=31$。尾数部分共数符1位加尾数9位，10位补码的最大正尾数为 $0.111111111=1-2^{-9}$，且满足规格化要求。因此最大规格化正数为尾数最大值乘以2的31次方，即 $(1-2^{-9})\\times 2^{31}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q015",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 15,
+    "stem": "已知$[x]_{补}=0.1110$，那么$[x]_{原}=$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "0.1110",
+    "translation": "",
+    "explanation": "补码的符号位为0，说明这是一个正数。正数的原码、反码、补码表示完全相同，因此原码同样是0.1110。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q016",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 16,
+    "stem": "假设基准程序A在某计算机上的运行时间为100秒，其中90秒为CPU时间，其余为I/O时间。若CPU速度提高50%，I/O速度不变，则运行基准程序A所耗费的时间是秒。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "70",
+    "translation": "",
+    "explanation": "CPU速度提高50%后，原来90秒的CPU工作量只需 $90/1.5=60$ 秒完成。I/O速度不变，仍耗时 $100-90=10$ 秒。两者相加，总时间为 $60+10=70$ 秒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q017",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 17,
+    "stem": "某存储器芯片内部采用重合法的译码方式，16位地址线可划分为行、列地址进行译码，则至少需要根字线。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "256",
+    "translation": "",
+    "explanation": "重合法把地址分为行列两部分，行地址选择字线。16位地址均分后行地址8位，可选中 $2^{8}=256$ 行，因此至少需要256根字线。若问行列两个方向的译码输出总数，则为 $2\\times 256=512$ 根，但字线只计行方向。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q018",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 18,
+    "stem": "假设某系统总线在一个总线周期中并行传输4字节信息，一个总线周期占用2个时钟周期，总线时钟频率为10MHz，则总线带宽是MB/s。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "20",
+    "translation": "",
+    "explanation": "总线时钟为10MHz，每个总线周期占2个时钟周期，因此每秒可完成 $10/2=5\\mathrm{M}$ 个总线周期。每个周期传输4字节，带宽为 $5\\mathrm{M}\\times 4\\mathrm{B}=20\\mathrm{MB/s}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q019",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 19,
+    "stem": "某计算机的指令流水线由五个功能段组成，不考虑相关问题，流水线无停顿，连续执行46条指令时，相较于非流水方式的实际加速比是。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "4.6",
+    "translation": "",
+    "explanation": "非流水方式执行46条指令需要 $46\\times 5=230$ 个时钟周期。5段流水线无停顿时需要 $5+(46-1)=50$ 个时钟周期。实际加速比为两者之比 $230/50=4.6$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q020",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 20,
+    "stem": "中断服务程序的最后一条指令是。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "中断返回指令（IRET或RETI）",
+    "translation": "",
+    "explanation": "中断服务程序结束时必须恢复断点并返回被中断的程序，这条专门的返回指令负责恢复程序计数器和程序状态字。与普通子程序返回不同，它还要恢复中断现场并重新开放中断，因此答案是中断返回指令。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q021",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 21,
+    "stem": "动态RAM必须通过刷新以保证信息不丢失，采用刷新方式不会出现“死区”现象。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "分散刷新",
+    "translation": "",
+    "explanation": "集中刷新把所有刷新集中在一段时间内，期间不能访存，形成不能访问的“死区”。分散刷新把一次刷新分散到每个存取周期中，每个周期都留出刷新时间，任何时刻都不需要长时间独占存储器，因此不会出现死区。异步刷新只是死区很短，并非完全没有。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q022",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 22,
+    "stem": "某指令系统的操作码长度固定，指令长度为16位，包含零地址、一地址、二地址三类指令，每个地址码宽度为4位，其中二地址指令有50种、一地址指令也有50种，那么零地址指令至多有种。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "156",
+    "translation": "",
+    "explanation": "按二地址指令计算，操作码长度为 $16-2\\times 4=8$ 位，共 $2^{8}=256$ 种编码。操作码长度固定意味着三类指令共享这256种编码，不能用空闲地址位扩展。二地址占用50种，一地址占用50种，剩余 $256-50-50=156$ 种可分配给零地址指令。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2025-q023",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2025",
+    "groupTitle": "2025年期末试题（软件，回忆版）",
+    "numberInGroup": 23,
+    "stem": "Cache提高系统访存性能遵循了程序访问的原理。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "局部性原理",
+    "translation": "",
+    "explanation": "程序在一段时间内倾向于重复访问相邻的指令和数据，包括时间局部性和空间局部性。Cache把当前常用的块保留在高速小容量存储器中，正是利用这一规律使绝大多数访问命中，从而提高等效访存速度。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末试题（软件，回忆版）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q001",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 1,
+    "stem": "冯·诺依曼计算机硬件由____、____、____、输入设备和输出设备五大部件组成。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "运算器、控制器、存储器",
+    "translation": "",
+    "explanation": "冯·诺依曼结构把计算机硬件划分为运算器、控制器、存储器、输入设备和输出设备五大部件。其中运算器完成算术和逻辑运算，控制器指挥各部件协调工作，存储器保存程序和数据，输入输出设备负责人机交互。题干已给出输入输出设备，空缺的三项依次为运算器、控制器、存储器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q002",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 2,
+    "stem": "总线判优可以分为____和____两种。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "集中式判优、分布式判优",
+    "translation": "",
+    "explanation": "按仲裁控制权的存放位置，总线判优分为两类：集中式判优由一个中央仲裁器统一裁决，包括链式查询、计数器定时查询和独立请求三种方式；分布式判优把仲裁逻辑分散到各个设备中，由设备自行竞争总线使用权。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q003",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 3,
+    "stem": "计算机内部的三层存储体系按照容量从小到大依次为____、____和____。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "高速缓冲存储器、主存储器、辅助存储器",
+    "translation": "",
+    "explanation": "存储体系按速度从快到慢、容量从小到大排列为高速缓冲存储器、主存储器、辅助存储器三层。高速缓存容量最小但速度最快，用于匹配处理器与主存的速度差；主存存放当前运行的程序和数据；辅存容量最大，用于永久保存海量信息。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q004",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 4,
+    "stem": "DRAM的组成包括____、____和存储矩阵三部分。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "地址译码器、读出放大器",
+    "translation": "",
+    "explanation": "动态随机存储器的芯片内部由存储矩阵、地址译码器和读出放大器三部分组成。存储矩阵以电容形式保存信息，地址译码器选择被访问的行列单元，读出放大器把电容上的微弱信号放大为可识别的电平，并在读出后重写以实现刷新。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q005",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 5,
+    "stem": "主机与外设可以通过____、____、____、____和外围处理机等五种方式进行信息交互。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "程序查询方式、程序中断方式、直接存储器存取方式、通道方式",
+    "translation": "",
+    "explanation": "主机与外设的信息交互方式按处理器干预程度从高到低依次为程序查询方式、程序中断方式、直接存储器存取方式、通道方式和外围处理机方式。查询方式由处理器不断询问状态，中断方式由外设主动请求，直接存储器存取方式在主存与外设间建立直接通路，通道方式和外围处理机方式则由专用部件分担输入输出管理任务。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q006",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 6,
+    "stem": "设机器字长为8位，包含一个符号位，那么10110001如果是原码，其真值为____，如果是反码，其真值是____，如果是补码，其真值为____（以上真值均用十进制表示）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "-49、-78、-79",
+    "translation": "",
+    "explanation": "符号位为1，说明是负数。按原码理解，数值位 $0110001$ 等于49，真值为 $-49$。按反码理解，数值位取反得 $1001110$，等于78，真值为 $-78$。按补码理解，数值位取反加1得 $1001111$，等于79，真值为 $-79$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q007",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 7,
+    "stem": "定点数一位除法可以分为____法和____法。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "恢复余数法、加减交替法",
+    "translation": "",
+    "explanation": "定点原码一位除法按余数处理方式分为两类：恢复余数法在减去除数不够减时先把余数恢复为原值再继续；加减交替法省去恢复步骤，不够减时直接通过下一步加去除数来修正，也称不恢复余数法。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q008",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 8,
+    "stem": "RISC机器相比CISC来说，寻址方式种类____（多/少）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "少",
+    "translation": "",
+    "explanation": "精简指令集计算机追求指令格式规整、译码简单，因此只保留使用频率最高的少数几种寻址方式，一般以寄存器寻址和立即数寻址为主。复杂指令集计算机则提供丰富的寻址方式以增强单条指令的功能，所以RISC的寻址方式种类更少。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q009",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 9,
+    "stem": "已知Cache容量为32块，主存容量为256块，当直接映像时，主存的第195块映像到Cache的第____块。",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "29"
+      },
+      {
+        "key": "C",
+        "text": "18"
+      },
+      {
+        "key": "D",
+        "text": "21"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "3",
+    "translation": "",
+    "explanation": "直接映像的对应关系为Cache块号等于主存块号对Cache块数取模，即 $195 \\bmod 32=3$。B项是 $195-166$ 的误算，C、D两项不符合取模结果。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q010",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 10,
+    "stem": "8位定点补码整数的表示范围是____",
+    "options": [
+      {
+        "key": "A",
+        "text": "-128～+128"
+      },
+      {
+        "key": "B",
+        "text": "-127～+127"
+      },
+      {
+        "key": "C",
+        "text": "-127～+128"
+      },
+      {
+        "key": "D",
+        "text": "-128～+127"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "-128～+127",
+    "translation": "",
+    "explanation": "8位补码共有256种编码。正数部分从 $00000000$ 到 $01111111$，即0到+127。负数部分从 $11111111$ 到 $10000000$，即-1到-128，其中 $10000000$ 被定义为-128而没有对应的正数+128。A、C两项多出了不存在的+128，B项漏掉了-128。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q011",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 11,
+    "stem": "原码一位乘法中，被乘数X的原码为$X_0.X_1X_2\\cdots X_n$，乘数Y的原码为$Y_0.Y_1Y_2\\cdots Y_n$，则乘积的符号为____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "与数值部分一起参加运算"
+      },
+      {
+        "key": "B",
+        "text": "等于$X_0+Y_0$"
+      },
+      {
+        "key": "C",
+        "text": "等于$X_0\\cdot Y_0$"
+      },
+      {
+        "key": "D",
+        "text": "等于$X_0\\oplus Y_0$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "等于$X_0\\oplus Y_0$",
+    "translation": "",
+    "explanation": "原码乘法中符号位与数值位分开处理，数值部分按无符号数相乘，符号由两操作数符号位异或决定：同号得正，异号得负。A项是补码乘法的做法，B项的或运算在两符号都为1时会错误地得到1，C项的与运算在两符号都为0时会错误地得到0。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q012",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 12,
+    "stem": "在Cache的地址映像中，若主存中的任一字块只可映像到Cache内由多个块组成的某个固定的区域上，则这种方式称为____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "全相联映像"
+      },
+      {
+        "key": "B",
+        "text": "直接映像"
+      },
+      {
+        "key": "C",
+        "text": "组相联映像"
+      },
+      {
+        "key": "D",
+        "text": "混合映像"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "组相联映像",
+    "translation": "",
+    "explanation": "组相联映像把Cache分成若干组，主存的每一块只能映像到某个固定的组内，但组内各块可以任意存放，题干描述的正是这一特征。A项允许映像到Cache任意块，B项只能映像到唯一确定的块，D项不是标准的映像方式名称。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q013",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 13,
+    "stem": "以下常用的存储器，哪个是速度仅仅快于硬磁盘存储器的？____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "寄存器组"
+      },
+      {
+        "key": "B",
+        "text": "控制存储器"
+      },
+      {
+        "key": "C",
+        "text": "主存"
+      },
+      {
+        "key": "D",
+        "text": "高速Cache"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "主存",
+    "translation": "",
+    "explanation": "存储器速度从快到慢依次为寄存器组、高速缓存、主存、硬磁盘。寄存器组和控制存储器的速度接近处理器，高速缓存次之，主存再慢一些但仍远快于硬磁盘，因此速度仅仅快于硬磁盘的是主存。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q014",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 14,
+    "stem": "寄存器A中存数是CCH，经过一次____操作，它可以变为E6H。",
+    "options": [
+      {
+        "key": "A",
+        "text": "算术左移"
+      },
+      {
+        "key": "B",
+        "text": "算术右移"
+      },
+      {
+        "key": "C",
+        "text": "逻辑右移"
+      },
+      {
+        "key": "D",
+        "text": "大循环左移"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "算术右移",
+    "translation": "",
+    "explanation": "CCH的二进制为 $11001100$，E6H为 $11100110$。算术右移时符号位保持为1并向右补1，末位丢弃，正好得到 $11100110$。A项算术左移得到 $10011000$，C项逻辑右移高位补0得到 $01100110$，D项大循环左移把高位移到低位得到 $10011001$，都不等于E6H。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q015",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 15,
+    "stem": "在采用DMA方式中的I/O系统中，其基本思想是在____之间建立直接的数据通路。",
+    "options": [
+      {
+        "key": "A",
+        "text": "CPU与外围设备"
+      },
+      {
+        "key": "B",
+        "text": "主存与外围设备"
+      },
+      {
+        "key": "C",
+        "text": "外设与外设"
+      },
+      {
+        "key": "D",
+        "text": "CPU与主存"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "主存与外围设备",
+    "translation": "",
+    "explanation": "直接存储器存取方式的核心是不经过处理器，由DMA控制器接管总线，在主存与外设之间建立直接的数据通路，实现成组数据的高速传送。A项是程序控制方式的通路，C项在常规系统中不存在，D项是处理器访存的通路而非输入输出通路。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q016",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 16,
+    "stem": "动态RAM的特点是____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "不断电的情况下，信息不会自动消失"
+      },
+      {
+        "key": "B",
+        "text": "信息必须在不断刷新的帮助下才能保持"
+      },
+      {
+        "key": "C",
+        "text": "信息在断电后仍能保持"
+      },
+      {
+        "key": "D",
+        "text": "信息不能随便修改"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "信息必须在不断刷新的帮助下才能保持",
+    "translation": "",
+    "explanation": "动态RAM用电容存储电荷，电荷会随时间泄漏，即使不断电也必须周期性刷新才能保持信息。A项是静态RAM的特点，C项是非易失性存储器的特点，D项是只读存储器的特点，均不符合动态RAM。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q017",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 17,
+    "stem": "指令系统中采用不同寻址方式的目的是____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "实现存储程序与程序控制"
+      },
+      {
+        "key": "B",
+        "text": "缩短指令长度，扩大寻址空间，提高编程灵活性"
+      },
+      {
+        "key": "C",
+        "text": "可以直接访问外存"
+      },
+      {
+        "key": "D",
+        "text": "提供扩展操作码的可能并降低指令译码的难度"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "缩短指令长度，扩大寻址空间，提高编程灵活性",
+    "translation": "",
+    "explanation": "多种寻址方式可以用较短的地址码访问更大的地址范围，同时方便数组、指针、过程调用等程序设计。A项是冯·诺依曼结构的基本原理，与寻址方式无关。C项错误，指令一般不能直接访问外存。D项混淆了寻址方式与操作码扩展，前者解决操作数地址问题，后者解决操作码编码问题。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q018",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 18,
+    "stem": "浮点数的表示范围和精度，取决于____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "阶码的位数和尾数的位数"
+      },
+      {
+        "key": "B",
+        "text": "阶码的位数和尾数采用的编码"
+      },
+      {
+        "key": "C",
+        "text": "阶码采用的编码和尾数采用的编码"
+      },
+      {
+        "key": "D",
+        "text": "阶码采用的编码和尾数的位数"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "阶码的位数和尾数的位数",
+    "translation": "",
+    "explanation": "浮点数的表示范围由阶码的位数决定，阶码越长可表示的数量级跨度越大；精度由尾数的位数决定，尾数越长有效数字越多。编码方式只影响数值的表示形式和运算规则，不决定范围与精度。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q019",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 19,
+    "stem": "某SRAM芯片，其容量为64K×16位，该芯片的地址线和数据线的数目为____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "64，16"
+      },
+      {
+        "key": "B",
+        "text": "16，64"
+      },
+      {
+        "key": "C",
+        "text": "64，8"
+      },
+      {
+        "key": "D",
+        "text": "16，16"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "16，16",
+    "translation": "",
+    "explanation": "64K等于 $2^{16}$ 个存储单元，需要16根地址线进行寻址；每个单元16位，需要16根数据线并行传输。A、C两项把64K误当作地址线数，B项把两者颠倒。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q020",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 20,
+    "stem": "在CPU中跟踪指令后继地址的寄存器是____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "主存地址寄存器"
+      },
+      {
+        "key": "B",
+        "text": "程序计数器"
+      },
+      {
+        "key": "C",
+        "text": "指令寄存器"
+      },
+      {
+        "key": "D",
+        "text": "状态条件寄存器"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "程序计数器",
+    "translation": "",
+    "explanation": "程序计数器始终指向下一条要执行的指令，每取出一条指令就自动更新，因此起到跟踪指令后继地址的作用。A项暂存访存地址，C项暂存当前指令，D项保存运算状态标志，都不跟踪后继地址。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q021",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 21,
+    "stem": "下列部件中，不属于控制器的部件是____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "指令寄存器"
+      },
+      {
+        "key": "B",
+        "text": "操作控制器"
+      },
+      {
+        "key": "C",
+        "text": "程序计数器"
+      },
+      {
+        "key": "D",
+        "text": "状态条件寄存器"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "状态条件寄存器",
+    "translation": "",
+    "explanation": "控制器由程序计数器、指令寄存器和操作控制器等组成，负责取指令和产生控制信号。状态条件寄存器保存运算结果的标志位，在逻辑上归属运算器，用于条件转移判断，不属于控制器。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q022",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 22,
+    "stem": "CRT的分辨率为1024×768像素，像素的颜色为256种，则视频存储器的容器为____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "256MB"
+      },
+      {
+        "key": "B",
+        "text": "1MB"
+      },
+      {
+        "key": "C",
+        "text": "768KB"
+      },
+      {
+        "key": "D",
+        "text": "32MB"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "768KB",
+    "translation": "",
+    "explanation": "256种颜色需要8位即1字节表示一个像素。视频存储器容量等于 $1024\\times 768\\times 1\\mathrm{B}=786432\\mathrm{B}=768\\mathrm{KB}$。A项把颜色数误作容量，B项约等于 $1024\\times 1024$ 字节的误算，D项远大于实际需要。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q023",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 23,
+    "stem": "通道是特殊的处理器，它有自己的____，因此具有较强的并行工作能力。",
+    "options": [
+      {
+        "key": "A",
+        "text": "运算器"
+      },
+      {
+        "key": "B",
+        "text": "存储器"
+      },
+      {
+        "key": "C",
+        "text": "指令和程序"
+      },
+      {
+        "key": "D",
+        "text": "以上均有"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "指令和程序",
+    "translation": "",
+    "explanation": "通道有自己的通道指令和通道程序，可以独立地执行输入输出操作，处理器只需给出启动命令即可并行工作。通道并不包含完整的运算器和存储器，A、B、D三项不符合通道的定义。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q024",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 24,
+    "stem": "寄存器间接寻址方式中，操作数处在____中。",
+    "options": [
+      {
+        "key": "A",
+        "text": "通用寄存器"
+      },
+      {
+        "key": "B",
+        "text": "主存单元"
+      },
+      {
+        "key": "C",
+        "text": "程序计数器"
+      },
+      {
+        "key": "D",
+        "text": "堆栈"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "主存单元",
+    "translation": "",
+    "explanation": "寄存器间接寻址时，寄存器中存放的是操作数的有效地址，操作数本身存放在该地址对应的主存单元中，需要访问一次主存才能取得。A项是寄存器寻址的特征，C项与相对寻址相关，D项是堆栈寻址的特征。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q025",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 25,
+    "stem": "已知字符“0”的ASCII码为30H，在字符“9”的ASCII码前加上一个奇校验位后的数据信息为____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "B9H"
+      },
+      {
+        "key": "B",
+        "text": "39H"
+      },
+      {
+        "key": "C",
+        "text": "89H"
+      },
+      {
+        "key": "D",
+        "text": "09H"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "B9H",
+    "translation": "",
+    "explanation": "字符“9”的ASCII码为39H，即 $00111001$，其中1的个数为4个偶数个。奇校验要求加上校验位后1的总数为奇数，因此校验位取1，拼接后为 $10111001$，即B9H。B项是没有加校验位的原码，C项对应偶校验，D项数值不对。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q026",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 26,
+    "stem": "中断隐指令的功能不包括____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "把断点存入内存地址为0处"
+      },
+      {
+        "key": "B",
+        "text": "关中断"
+      },
+      {
+        "key": "C",
+        "text": "中断识别程序入口地址送PC"
+      },
+      {
+        "key": "D",
+        "text": "开中断"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "开中断",
+    "translation": "",
+    "explanation": "中断隐指令由硬件自动完成保护断点、关中断和转向中断服务入口三件事：断点存入指定单元，关中断防止嵌套打断现场保护，把中断服务程序入口送程序计数器。开中断是在服务程序中由软件安排的，不属于中断隐指令的功能。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q027",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 27,
+    "stem": "下列哪个选项不是常用的微指令控制字段编译法？____",
+    "options": [
+      {
+        "key": "A",
+        "text": "字段直接编译法"
+      },
+      {
+        "key": "B",
+        "text": "水平微指令编译法"
+      },
+      {
+        "key": "C",
+        "text": "字段间接编译法"
+      },
+      {
+        "key": "D",
+        "text": "常数源字段"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "水平微指令编译法",
+    "translation": "",
+    "explanation": "常用的微命令编码方式有直接编码、字段直接编码、字段间接编码和常数源字段等。水平微指令与垂直微指令是按并行度划分的微指令格式分类，不是控制字段的编码方法。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q028",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 28,
+    "stem": "下面哪种指令不能够改变程序的状态标志位？____",
+    "options": [
+      {
+        "key": "A",
+        "text": "逻辑与指令"
+      },
+      {
+        "key": "B",
+        "text": "加法指令"
+      },
+      {
+        "key": "C",
+        "text": "跳转指令"
+      },
+      {
+        "key": "D",
+        "text": "比较指令"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "跳转指令",
+    "translation": "",
+    "explanation": "逻辑与指令会影响零标志和符号标志，加法指令会影响进位、溢出、零和符号标志，比较指令实质是做减法同样影响标志位。无条件跳转指令只改变程序计数器，不对操作数运算，因此不改变状态标志位。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q029",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 29,
+    "stem": "需要作CRC编码的原始报文为1100010，生成多项式为$G(X)=X^3+X+1$，试求该报文对应的CRC码？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "1100010000",
+    "translation": "",
+    "explanation": "生成多项式 $X^3+X+1$ 对应二进制1011，最高次为3次，先在7位报文后补3个0得1100010000。用1011对它做模2除法：1100与1011异或得0111，补0得1110，与1011异或得0101，补1得1011，与1011异或得0000，后续位全为0，余数为000。余数000即为3位校验位，附加在原始报文之后，CRC码为1100010000。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q030",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 30,
+    "stem": "试用变形补码计算并判别运算结果的溢出性。已知x=-0.011011，y=-0.000011。[求]x+y=？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$[x+y]_{变补}=11.100010$，无溢出，真值为-0.011110",
+    "translation": "",
+    "explanation": "x的变形补码为11.100101，y的变形补码为11.111101。两者相加：$11.100101+11.111101=11.100010$（小数部分相加的进位计入符号位）。双符号位为11相同，说明运算结果无溢出。11.100010对应的真值为 $-0.011110$，与十进制验算 $-27/64-3/64=-30/64$ 一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q031",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 31,
+    "stem": "某机磁盘组有3个盘片，所有记录面都使用，每个记录面的内磁道直径为22cm，外磁道直径为33cm，最大位密度为1600bit/cm，道密度为80道/cm，转速为3600r/min。问：磁盘组的总存储容量是多少？数据传输率是多少？如果某文件长度超过一个磁道的容量，应如何存放？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "总容量约36474240字节（约34.78MB），传输率约828960字节/秒，超长文件存放在同一圆柱面内",
+    "translation": "",
+    "explanation": "每面的磁道数为 $(33-22)/2\\times 80=440$ 道。位密度在内道处最大，每磁道容量按内道周长计算为 $3.14\\times 22\\times 1600=110528$ 位，即13816字节。3个盘片共6个记录面，总容量为 $6\\times 440\\times 13816=36474240$ 字节，约34.78MB。磁盘每秒转 $3600/60=60$ 圈，每转读出一道，数据传输率为 $60\\times 13816=828960$ 字节/秒。文件超过一道容量时应存放在同一圆柱面的不同盘面上，这样磁头几乎不需寻道移动，只需切换磁头即可连续读写。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q032",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 32,
+    "stem": "已知x=0.1101，y=0.1011，用定点原码一位乘法计算x和y的乘积。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$x\\times y=0.10001111$",
+    "translation": "",
+    "explanation": "符号位异或为0，乘积为正数。数值部分用13乘以11：部分积初值为00000000。乘数最低位为1，加被乘数1101得00001101，右移得00000110；次位为1，加被乘数得00010011，右移得00001001；次位为0不加，右移得00000100；最高位为1，加被乘数得00010001，右移得00001000。最后部分积与乘数拼接为00001000，数值位为10001111，即 $13\\times 11=143$。加上符号位，乘积为0.10001111。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q033",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 33,
+    "stem": "解释流水线的几种相关并各给出一种解决方法？（本题6分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "资源相关、数据相关、控制相关；分别用资源重复配置、数据旁路、分支预测解决",
+    "translation": "",
+    "explanation": "流水线相关分为三类。资源相关是多条指令争用同一部件，可通过设置多个功能部件或分开指令存储器与数据存储器解决。数据相关是后继指令需要等待前序指令的结果，可通过数据旁路把结果直接转发给后续指令，或由编译器调整指令顺序解决。控制相关是条件转移使取指方向不确定，可通过分支预测提前猜测走向，或延迟转移、加快条件判断来减少停顿。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q034",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 34,
+    "stem": "列举5种寻址方式，并简要说明找到操作数的方法。（本题5分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "立即寻址、直接寻址、间接寻址、寄存器寻址、寄存器间接寻址；操作数分别在指令中、主存中、两次访存、寄存器中、寄存器所指主存单元中",
+    "translation": "",
+    "explanation": "立即寻址的操作数就存放在指令的地址码字段中，取指令即取到操作数。直接寻址的地址码是操作数在主存中的地址，访问一次主存即可。间接寻址的地址码指向一个主存单元，该单元中存放的才是操作数地址，需要两次访存。寄存器寻址的操作数存放在指定的通用寄存器中。寄存器间接寻址的寄存器中存放操作数地址，按此地址访问主存得到操作数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q035",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 35,
+    "stem": "列举硬布线控制器的主要设计步骤。（本题4分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "分析指令确定微操作、安排微操作时序、综合组合逻辑、画出逻辑图并验证",
+    "translation": "",
+    "explanation": "硬布线控制器的设计分为四步。第一步分析每条指令的功能，列出它包含的全部微操作。第二步根据时钟周期和节拍安排微操作的执行顺序，形成微操作时间表。第三步以操作码、时序信号和状态条件为输入，以各控制信号为输出，综合出组合逻辑表达式并化简。第四步画出逻辑电路图，并通过仿真或实验验证其正确性。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2016-q036",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2016",
+    "groupTitle": "2016-2017年期末真题（软件学院）",
+    "numberInGroup": 36,
+    "stem": "某机器主存容量为8K×8位，现有RAM存储芯片容量为2K×4位，地址总线$A_{15}$～$A_0$。双向数据总线$D_7$～$D_0$。由$R/\\overline{W}$及$\\overline{MREQ}$信号控制读写。要求：设计该存储系统的逻辑电路图，注意连线方式的正确性。（本题5分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "共需8片RAM，分4组做字扩展、每组2片做位扩展，低11位地址接芯片地址线，高2位地址经2-4译码选组",
+    "translation": "",
+    "explanation": "8K×8位主存用2K×4位芯片构成需要 $(8\\mathrm{K}/2\\mathrm{K})\\times (8/4)=8$ 片。2K容量对应11根片内地址线，把地址总线的 $A_{10}$～$A_0$ 并联到所有芯片的地址端。用 $A_{12}$、$A_{11}$ 经2-4译码器产生4个片选信号，每组2片共用一个片选实现字扩展。每组内一片的数据端接 $D_7$～$D_4$，另一片接 $D_3$～$D_0$，实现位扩展。译码器使能端接 $\\overline{MREQ}$，$R/\\overline{W}$ 接各芯片的读写控制端，高位地址 $A_{15}$～$A_{13}$ 可接地或参与全地址译码。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016.md",
+      "group": "2016-2017年期末真题（软件学院）",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q001",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 1,
+    "stem": "Which I/O technique's speed is the fastest?（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "DMA"
+      },
+      {
+        "key": "B",
+        "text": "Interrupt"
+      },
+      {
+        "key": "C",
+        "text": "Programmed"
+      },
+      {
+        "key": "D",
+        "text": "SSD"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "DMA",
+    "translation": "",
+    "explanation": "直接存储器存取方式在主存与外设之间建立直接通路，成组传送数据且不经过处理器，速度最快。中断方式每次仍需处理器介入，程序查询方式更要不断轮询，两者都慢于直接存储器存取。固态硬盘是一种存储设备，不是输入输出控制技术，不能参与速度比较。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q002",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 2,
+    "stem": "Which is the core component of Von Neumann architecture?（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memory"
+      },
+      {
+        "key": "B",
+        "text": "Input"
+      },
+      {
+        "key": "C",
+        "text": "Output"
+      },
+      {
+        "key": "D",
+        "text": "ALU"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Memory",
+    "translation": "",
+    "explanation": "现代冯·诺依曼计算机以存储器为核心，输入设备的数据先送入存储器，运算器从存储器取数，运算结果也先送回存储器再输出。输入输出设备只是信息的进出通道，算术逻辑单元只负责运算，都不是体系的核心。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q003",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 3,
+    "stem": "Which of the following is not the functionality of OS in memory management?（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memory preemptive"
+      },
+      {
+        "key": "B",
+        "text": "Memory protection"
+      },
+      {
+        "key": "C",
+        "text": "Memory mapping"
+      },
+      {
+        "key": "D",
+        "text": "Memory expansion"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Memory preemptive",
+    "translation": "",
+    "explanation": "操作系统在存储管理方面提供内存保护、地址映射和内存扩充等功能：保护防止进程越界访问，映射实现逻辑地址到物理地址的转换，扩充利用虚拟存储技术扩大可用空间。“内存抢占”不是标准的存储管理功能，抢占式调度属于进程管理范畴。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q004",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 4,
+    "stem": "Which of the following is unsigned?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0 == 0U"
+      },
+      {
+        "key": "B",
+        "text": "-1 > -2"
+      },
+      {
+        "key": "C",
+        "text": "2147483647 > (int)2147483648U"
+      },
+      {
+        "key": "D",
+        "text": "(signed)-1 > -2"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "0 == 0U",
+    "translation": "",
+    "explanation": "按寻常算术转换规则，有符号数与无符号数混合运算时，有符号数先转换为无符号数再比较。A项把0转换为无符号数后与0U比较，属于无符号比较。B项两边都是有符号数，直接按有符号比较。C项中无符号常量先被强制转换为有符号整数，比较按有符号进行。D项两边经转换后都是有符号数。只有A项真正按无符号语义求值。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q005",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 5,
+    "stem": "Which of the following is correct about I/O conflict techniques?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chain query mode is sensitive to faulty and no priority."
+      },
+      {
+        "key": "B",
+        "text": "Counter query mode is sensitive to faulty and increases device addresses."
+      },
+      {
+        "key": "C",
+        "text": "Independent query has massive control buses."
+      },
+      {
+        "key": "D",
+        "text": "None above."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Independent query has massive control buses.",
+    "translation": "",
+    "explanation": "链式查询确实对故障敏感，但它有固定的优先级顺序，离仲裁器越近优先级越高，因此A项后半错误。计数器查询的优先级可以通过初值灵活调整，且它不需要增加设备地址线，B项错误。独立请求方式为每个设备配备独立的请求线和确认线，控制线数量随设备数线性增长，C项正确。既然C项成立，D项不成立。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q006",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 6,
+    "stem": "Which does not belong to the main memory?（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "ROM"
+      },
+      {
+        "key": "B",
+        "text": "DRAM"
+      },
+      {
+        "key": "C",
+        "text": "Flash"
+      },
+      {
+        "key": "D",
+        "text": "SRAM"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Flash",
+    "translation": "",
+    "explanation": "只读存储器存放系统固件，动态随机存储器构成主存的主体，静态随机存储器用作高速缓存，三者都属于主存储器地址空间。闪存属于辅助存储器，用于固态硬盘和优盘等外部存储，不属于主存。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q007",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 7,
+    "stem": "Which of the following is not the component of the system bus?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Address Bus"
+      },
+      {
+        "key": "B",
+        "text": "Data Bus"
+      },
+      {
+        "key": "C",
+        "text": "Signal Bus"
+      },
+      {
+        "key": "D",
+        "text": "Control Bus"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Signal Bus",
+    "translation": "",
+    "explanation": "系统总线由地址总线、数据总线和控制总线三部分组成，分别负责传送地址、数据和控制信号。“信号总线”不是标准名称，控制信号的传送由控制总线承担。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q008",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 8,
+    "stem": "Which instruction does not have an operand?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mov"
+      },
+      {
+        "key": "B",
+        "text": "Call"
+      },
+      {
+        "key": "C",
+        "text": "Add"
+      },
+      {
+        "key": "D",
+        "text": "Ret"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Ret",
+    "translation": "",
+    "explanation": "数据传送指令需要源和目的操作数，加法指令需要两个源操作数，过程调用指令需要目标地址作为操作数。过程返回指令只需从堆栈弹出断点，无须任何显式操作数。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q009",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 9,
+    "stem": "In a 5-level pipeline architecture with a 32-bit fixed-length instruction system, when the address of the executing instruction is 0x9000, what is the address of the instruction being fetched?（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "0x9004"
+      },
+      {
+        "key": "B",
+        "text": "0x9008"
+      },
+      {
+        "key": "C",
+        "text": "0x9002"
+      },
+      {
+        "key": "D",
+        "text": "0x9001"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "0x9008",
+    "translation": "",
+    "explanation": "五级流水线依次为取指、译码、执行、访存、写回，执行段是第3段，取指段是第1段，正在取指的指令比正在执行的指令超前两条。32位定长指令每条占4字节，两条共8字节，因此取指地址为 $0\\mathrm{x}9000+8=0\\mathrm{x}9008$。A项只超前一条，C、D两项不符合4字节对齐。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q010",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 10,
+    "stem": "Which description of IEEE 754 is not true?（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "There are three categories of floating points."
+      },
+      {
+        "key": "B",
+        "text": "For normalized values, exp ≠ 000…0 and exp ≠ 111…1."
+      },
+      {
+        "key": "C",
+        "text": "The Exponent value can be used for ensuring seamless distribution of data."
+      },
+      {
+        "key": "D",
+        "text": "For denormalized values, we have exp = 000…0, frac = 000…0."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "For denormalized values, we have exp = 000…0, frac = 000…0.",
+    "translation": "",
+    "explanation": "非规格化数的阶码域全为0，但尾数域不全为0，它表示接近0的微小数值；当尾数域也全为0时表示的是正负零，而不是非规格化数，因此D项错误。A项正确，浮点数分为规格化数、非规格化数和特殊值三类。B项正确，规格化数的阶码域既不能全0也不能全1。C项正确，指数编码使浮点数在各个数量级上分布均匀。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q011",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 11,
+    "stem": "（10分）Which I/O technique can be regarded as a collaboration of both software and hardware? Please describe its detailed process.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "中断驱动输入输出方式；硬件负责请求检测与断点保护，软件负责数据传送与设备管理",
+    "translation": "",
+    "explanation": "可视为软硬件协作的是中断驱动输入输出方式。硬件部分负责：外设接口在数据就绪时向处理器发出中断请求，处理器在当前指令结束后响应，中断隐指令自动保护断点、关中断并转向中断服务程序。软件部分负责：中断服务程序保存现场，执行数据传送，处理设备状态，恢复现场后开中断返回。这种分工让处理器无须轮询等待，只在数据就绪时介入，比程序查询高效，又比纯硬件的直接存储器存取灵活，是典型的软硬件协同设计。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q012",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 12,
+    "stem": "（5分）Discuss the advantages of the operating system.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "操作系统统一管理资源、屏蔽硬件差异、提高资源利用率并方便用户使用",
+    "translation": "",
+    "explanation": "操作系统的主要优点有四点。第一，统一管理处理器、存储器和输入输出设备，按策略分配资源并回收，避免冲突与浪费。第二，向用户和应用程序提供统一的系统调用接口，屏蔽底层硬件差异，使程序可移植。第三，通过多道程序和虚拟存储等技术提高资源利用率与系统吞吐量。第四，提供文件管理、设备管理和友好的交互界面，大幅降低使用计算机的难度。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2024-bilingual-q013",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2024-bilingual",
+    "groupTitle": "2024年期末真题（双语，部分）",
+    "numberInGroup": 13,
+    "stem": "（5分）Would you believe 99% cache hits is twice as good as 97%? Explain the reason.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不止两倍好；缺失率从3%降到1%，平均访存时间改善远超两倍",
+    "translation": "",
+    "explanation": "99%命中率比97%好得多，远不止两倍。原因要从缺失率看：97%命中对应3%缺失，99%命中对应1%缺失，缺失次数降为原来的三分之一。由于一次缺失要访问主存，代价是命中的几十倍，平均访存时间主要由缺失部分决定。缺失率降为三分之一后，平均访存时间的下降幅度远大于命中率数字上2个百分点的差距，因此不能只看命中率的比值，而要看缺失率的相对变化。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-bilingual.md",
+      "group": "2024年期末真题（双语，部分）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q001",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 1,
+    "stem": "采用小端方式（低位字节地址作为字地址），存储16位变量1234H。假如字地址为2000H，问2001H中存储的字节内容是什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "12H",
+    "translation": "",
+    "explanation": "小端方式把低位字节存放在低地址。16位变量1234H的低字节为34H，存放在字地址2000H处；高字节为12H，存放在高地址2001H处。因此2001H中存储的字节内容是12H。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q002",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 2,
+    "stem": "一个数的原码是0.1010，问这个数的移码是什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "1.1010",
+    "translation": "",
+    "explanation": "原码符号位为0，说明是正数，正数的补码与原码相同，为0.1010。移码等于补码的符号位取反，数值位不变，因此移码为1.1010。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q003",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 3,
+    "stem": "x=9/16，y=-7/32，求[x-y]补。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "0.11001",
+    "translation": "",
+    "explanation": "x减y等于 $9/16+7/32=18/32+7/32=25/32$，即二进制正小数0.11001。正数的补码与原码相同，因此结果为0.11001。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q004",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 4,
+    "stem": "一个浮点数字长为16位，包括数符1位、尾数7位、阶符1位、阶码7位。求能表示的规格化补码的最小正数对应的十进制真值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2^{-129}$",
+    "translation": "",
+    "explanation": "尾数部分共8位补码，最小的正规格化尾数为0.1000000，即 $2^{-1}$。阶码部分共8位补码，最小的阶码为10000000，即 $-128$。两者组合的真值为 $2^{-1}\\times 2^{-128}=2^{-129}$，这就是该格式能表示的最小规格化正数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q005",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 5,
+    "stem": "某存储器芯片有32根地址线，若采用重合法译码驱动，行列地址位数相同，则最少可以使用多少根译码输出选择线？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "131072根（即128K根）",
+    "translation": "",
+    "explanation": "32根地址线均分为行列各16位，每维译码输出 $2^{16}=65536$ 根选择线。行列两个方向相加，最少需要 $2\\times 65536=131072$ 根译码输出选择线，即128K根。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q006",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 6,
+    "stem": "若存储器地址寄存器MAR与存储器数据寄存器MDR的位数都是16位，问主存地址空间大小为多少MB？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "0.125MB（即128KB）",
+    "translation": "",
+    "explanation": "MAR为16位，可寻址 $2^{16}$ 个存储单元；MDR为16位，每个单元存放2字节。主存总容量为 $2^{16}\\times 2\\mathrm{B}=2^{17}\\mathrm{B}=128\\mathrm{KB}$，换算为0.125MB。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q007",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 7,
+    "stem": "对于7级指令流水线，每个时钟周期可以完成一个功能段。对于连续流入的20条指令，至少需要多少个时钟周期才能执行完成？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "26",
+    "translation": "",
+    "explanation": "第一条指令流经7个功能段需要7个周期，之后每周期完成一条指令，剩余19条需要19个周期。总共至少需要 $7+19=26$ 个时钟周期。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q008",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 8,
+    "stem": "保护断点的工作一般由什么完成？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "中断隐指令（由硬件自动完成）",
+    "translation": "",
+    "explanation": "保护断点是在响应中断时把程序计数器的内容保存起来，以便服务结束后返回。中断隐指令在响应瞬间由硬件自动执行保护断点、关中断和转向入口三件事，不需要软件编写指令，因此保护断点一般由中断隐指令即硬件完成。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q009",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 9,
+    "stem": "某系统总线在一个总线周期中并行传输32位信息，一个总线周期内一个时钟周期传输地址、4个时钟周期传输数据。总线的时钟频率是100MHz，则总线的最大传输带宽是多少MBps？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "80",
+    "translation": "",
+    "explanation": "一个总线周期共占 $1+4=5$ 个时钟周期。时钟频率100MHz时，每个总线周期耗时 $5/100\\mathrm{M}=50\\mathrm{ns}$。每个周期传输32位即4字节，带宽为 $4\\mathrm{B}/50\\mathrm{ns}=80\\mathrm{MB/s}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q010",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 10,
+    "stem": "使用满栈递减管理方式（push的时候SP减小），字长为16位，按字节编址。如果SP原本是2000H，入栈一个字之后SP变为多少？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "1FFEH",
+    "translation": "",
+    "explanation": "满栈递减方式下入栈先移动栈顶指针再写入数据。字长16位即2字节，按字节编址时入栈一个字使栈顶指针减小2。$2000\\mathrm{H}-2=1\\mathrm{FFE}H$，因此SP变为1FFEH。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q011",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 11,
+    "stem": "关于冯·诺依曼架构计算机说法不准确的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "指令和数据都用二进制表示和存储."
+      },
+      {
+        "key": "B",
+        "text": "单片机把计算机系统集成到一个芯片上，不属于冯诺依曼结构."
+      },
+      {
+        "key": "C",
+        "text": "目前已由以运算器为核心转变为以存储器为核心."
+      },
+      {
+        "key": "D",
+        "text": "本质特征是存储程序."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "单片机把计算机系统集成到一个芯片上，不属于冯诺依曼结构.",
+    "translation": "",
+    "explanation": "A项正确，二进制表示和存储是冯·诺依曼结构的基本规定。B项错误，单片机只是把处理器、存储器和输入输出集成在一块芯片上，依然遵循存储程序原理，属于冯·诺依曼结构。C项正确，现代计算机的输入输出都经存储器中转，核心已转为存储器。D项正确，存储程序是该体系区别于之前计算机的本质特征。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q012",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 12,
+    "stem": "下列总线标准中不属于系统总线的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "PCI."
+      },
+      {
+        "key": "B",
+        "text": "PCI-E."
+      },
+      {
+        "key": "C",
+        "text": "USB."
+      },
+      {
+        "key": "D",
+        "text": "EISA."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "USB.",
+    "translation": "",
+    "explanation": "PCI、PCI-E和EISA都是连接处理器、存储器与输入输出接口的系统总线标准。USB是连接外部设备的设备总线，用于键盘、优盘等外设，不属于系统总线。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q013",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 13,
+    "stem": "下列关于闪存(Flash Memory)的叙述中，错误的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "信息可读可写，并且读写速度一样快"
+      },
+      {
+        "key": "B",
+        "text": "掉电后信息不丢失，是一种非易失性存储器"
+      },
+      {
+        "key": "C",
+        "text": "可以应用于微型计算机、硬盘等."
+      },
+      {
+        "key": "D",
+        "text": "可分为NOR型和NAND型."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "信息可读可写，并且读写速度一样快",
+    "translation": "",
+    "explanation": "闪存写入前需要先擦除，擦除和编程都很慢，读速度远高于写速度，因此A项错误。B项正确，闪存掉电后信息不丢失，属于非易失性存储器。C项正确，闪存广泛用于优盘、固态硬盘和嵌入式系统。D项正确，按单元结构闪存分为NOR型和NAND型两类。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q014",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 14,
+    "stem": "某计算机存储器按字节编址，主存地址空间大小为32MB，现用4M*8位的RAM芯片组成16MB的主存储器，则存储器地址寄存器MAR的位数至少是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "22."
+      },
+      {
+        "key": "B",
+        "text": "23."
+      },
+      {
+        "key": "C",
+        "text": "24."
+      },
+      {
+        "key": "D",
+        "text": "25."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "25.",
+    "translation": "",
+    "explanation": "MAR的位数由处理器可寻址的主存地址空间决定，而不是由实际安装的芯片容量决定。地址空间32MB等于 $2^{25}$ 个字节，因此MAR至少需要25位。A、B、C三项分别对应4MB、8MB、16MB空间，不满足32MB寻址要求。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q015",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 15,
+    "stem": "关于总线仲裁，下列说法不正确的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "链式查询方式故障敏感性高."
+      },
+      {
+        "key": "B",
+        "text": "计数器定时查询方式的优先级总是固定的."
+      },
+      {
+        "key": "C",
+        "text": "独立请求方式的响应速度快，但仲裁部件设计较复杂."
+      },
+      {
+        "key": "D",
+        "text": "总线仲裁功能可以集成到控制器中来实现."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "计数器定时查询方式的优先级总是固定的.",
+    "translation": "",
+    "explanation": "A项正确，链式查询的授权信号串行传递，任何一处故障都会影响后续设备。B项错误，计数器定时查询可以通过改变计数初值实现循环优先级，优先级并不总是固定。C项正确，独立请求为每设备配备专用请求确认线，响应最快但线路和仲裁逻辑复杂。D项正确，小系统中仲裁逻辑可以集成到总线控制器内部。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q016",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 16,
+    "stem": "下列关于中断I/O方式和DMA方式比较的叙述中，错误的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "中断I/O方式请求的是CPU处理时间，DMA方式请求的是总线控制权."
+      },
+      {
+        "key": "B",
+        "text": "中断I/O方式的过程由软件完成，DMA方式则由纯硬件完成."
+      },
+      {
+        "key": "C",
+        "text": "中断I/O方式下数据传送通过软件完成，DMA方式下数据传送由硬件完成."
+      },
+      {
+        "key": "D",
+        "text": "中断响应发生在一条指令执行结束后，DMA响应发生在一个机器周期结束后."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "中断I/O方式的过程由软件完成，DMA方式则由纯硬件完成.",
+    "translation": "",
+    "explanation": "A项正确，中断向处理器借时间，DMA向总线借控制权。B项错误，DMA的数据传送虽由硬件完成，但传送前的预处理和传送后的后处理仍需软件完成，并非纯硬件。C项正确，中断方式下处理器逐个搬运数据，DMA方式下控制器自动成组传送。D项正确，中断在指令边界响应，DMA在机器周期边界响应。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q017",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 17,
+    "stem": "由4个“1”和4个“0”组成的8位二进制补码，能表示的最小正数是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "-121."
+      },
+      {
+        "key": "B",
+        "text": "-120."
+      },
+      {
+        "key": "C",
+        "text": "120."
+      },
+      {
+        "key": "D",
+        "text": "-15."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "-121.",
+    "translation": "",
+    "explanation": "题干中“最小正数”应为“最小数”之误，因为四个选项中只有一个正数且无法据此比较。按最小数求解：符号位取1，剩下的3个1和4个0组成数值部分最小值 $0000111$，得补码 $10000111$，对应真值 $-(01111000+1)=-121$。B项 $-120$ 的补码只有2个1，C项是正数而非最小，D项 $-15$ 的补码有5个1且绝对值更小，均不符合要求。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q018",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 18,
+    "stem": "下列有关浮点数加减运算的叙述中，正确的是（）.\n①对阶操作不会引起阶码上溢或下溢.\n②右规和尾数舍入都可能引起阶码上溢.\n③左规时可能引起阶码下溢.\n④尾数溢出时结果不一定溢出.",
+    "options": [
+      {
+        "key": "A",
+        "text": "②、③."
+      },
+      {
+        "key": "B",
+        "text": "①、②、④."
+      },
+      {
+        "key": "C",
+        "text": "①、③、④."
+      },
+      {
+        "key": "D",
+        "text": "①、②、③、④."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "①、②、③、④.",
+    "translation": "",
+    "explanation": "①正确，对阶只是小阶向大阶看齐，阶码不会超出原有范围。②正确，右规使阶码加1可能上溢，舍入进位后再右规同样可能上溢。③正确，左规使阶码减小，可能减小到超过最小可表示范围而下溢。④正确，尾数溢出时经右规调整后阶码仍可能在范围内，结果未必溢出。四条叙述全部正确。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q019",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 19,
+    "stem": "偏移寻址通过将某个寄存器内容与一个形式地址相加而生成有效地址。下列寻址方式中，不属于偏移寻址方式的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "寄存器间接寻址."
+      },
+      {
+        "key": "B",
+        "text": "基址寻址."
+      },
+      {
+        "key": "C",
+        "text": "变址寻址."
+      },
+      {
+        "key": "D",
+        "text": "相对寻址."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "寄存器间接寻址.",
+    "translation": "",
+    "explanation": "基址寻址的有效地址等于基址寄存器加形式地址，变址寻址等于变址寄存器加形式地址，相对寻址等于程序计数器加形式地址，三者都符合偏移寻址的定义。寄存器间接寻址的有效地址直接存放在寄存器中，不需要与形式地址相加，不属于偏移寻址。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q020",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 20,
+    "stem": "下列选项中，不会引起指令流水线阻塞的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "冗余部件."
+      },
+      {
+        "key": "B",
+        "text": "数据相关."
+      },
+      {
+        "key": "C",
+        "text": "条件转移."
+      },
+      {
+        "key": "D",
+        "text": "资源冲突."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "冗余部件.",
+    "translation": "",
+    "explanation": "数据相关使后继指令等待前序结果，条件转移使取指方向不确定，资源冲突使多条指令争用同一部件，三者都会引起流水线阻塞。设置冗余部件恰恰是消除资源冲突的手段，它通过提供多份硬件资源减少争用，本身不会引起阻塞。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q021",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 21,
+    "stem": "每个时钟周期并发多条独立指令并配置多个功能部件的多发射技术是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "超流水线技术."
+      },
+      {
+        "key": "B",
+        "text": "超长指令字技术."
+      },
+      {
+        "key": "C",
+        "text": "复杂指令集技术."
+      },
+      {
+        "key": "D",
+        "text": "超标量技术."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "超标量技术.",
+    "translation": "",
+    "explanation": "超标量技术在每个时钟周期同时发射多条独立指令，并配备多个功能部件并行执行。超流水线是通过增加流水级数、缩短时钟周期来提升性能。超长指令字由编译器把多条指令打包成一条长指令，依赖静态调度。复杂指令集是增强单条指令功能的指令集风格，不是多发射技术。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q022",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 22,
+    "stem": "下列哪个处理器采用ARMv8A架构？（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "鲲鹏920处理器."
+      },
+      {
+        "key": "B",
+        "text": "别看我，选A."
+      },
+      {
+        "key": "C",
+        "text": "因为华为鲲鹏是和咱们学校合作的."
+      },
+      {
+        "key": "D",
+        "text": "所以这种选鲲鹏就对了."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "鲲鹏920处理器.",
+    "translation": "",
+    "explanation": "鲲鹏920是华为基于ARMv8架构授权开发的服务器处理器，采用ARMv8A指令集。其余三项是试卷中的趣味干扰项，不是处理器的正式名称，不可能是正确答案。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q023",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 23,
+    "stem": "下列不属于RISC处理器的典型特点的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "寻址方式较少."
+      },
+      {
+        "key": "B",
+        "text": "通用寄存器较多."
+      },
+      {
+        "key": "C",
+        "text": "只有LOAD和STORE指令用来访存."
+      },
+      {
+        "key": "D",
+        "text": "采用微程序控制方法."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "采用微程序控制方法.",
+    "translation": "",
+    "explanation": "精简指令集处理器寻址方式少、通用寄存器多，并采用装入存储体系结构，只有LOAD和STORE指令访问主存，这些都是其典型特征。由于指令规整简单，它一般采用速度更快的硬布线控制，而不是微程序控制。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q024",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 24,
+    "stem": "生成后续的微指令地址的方式不包括（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "由当前微指令的下地址字段给出."
+      },
+      {
+        "key": "B",
+        "text": "根据机器指令的操作码形成."
+      },
+      {
+        "key": "C",
+        "text": "通过增量计数形成."
+      },
+      {
+        "key": "D",
+        "text": "通过软件产生."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "通过软件产生.",
+    "translation": "",
+    "explanation": "微指令地址的后继由硬件逻辑产生：顺序执行时由下地址字段或增量计数器给出，取指结束转执行时由机器指令操作码形成入口地址。微程序是硬件设计的一部分，不由软件逐条产生地址。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q025",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 25,
+    "stem": "如果CU的微指令操作控制字段采用字段直接编码，有34个微命令，构成4个互斥类，分别包含6、7、8、13个微命令，则操作控制字段至少有（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "13位"
+      },
+      {
+        "key": "B",
+        "text": "14位"
+      },
+      {
+        "key": "C",
+        "text": "15位"
+      },
+      {
+        "key": "D",
+        "text": "34位"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "14位",
+    "translation": "",
+    "explanation": "字段直接编码中每类还要留出一种不发任何微命令的状态，各类位数为 $\\lceil\\log_2(n+1)\\rceil$。四类分别需要 $\\lceil\\log_2 7\\rceil=3$、$\\lceil\\log_2 8\\rceil=3$、$\\lceil\\log_2 9\\rceil=4$、$\\lceil\\log_2 14\\rceil=4$ 位，相加得 $3+3+4+4=14$ 位。A项是最大类的命令数，C、D两项不符合编码规则。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q026",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 26,
+    "stem": "已知浮点数$x=2^3\\times \\frac{9}{16}$，$y=2^4\\times \\frac{-13}{16}$，使用补码运算计算x-y的二进制浮点规格化结果，舍入方法采用0舍1入。（阶符取2位，阶码取3位，数符取2位，尾数取6位。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "阶码为00,101，尾数为00.100011，即$2^5\\times (+0.100011)$",
+    "translation": "",
+    "explanation": "x的阶码为00,011，尾数为 $+0.100100$ 即00.100100；y阶为 $+4$ 即00,100，负y的尾数为 $+0.110100$ 即00.110100。对阶时小阶向大阶看齐，x尾右移1位得00.010010，阶变为00,100。尾数相加 $00.010010+00.110100=01.000110$，双符号为01说明溢出，进行右规：尾数右移1位得00.100011，阶码加1得00,101，右移丢出的是0，按0舍1入规则舍去。尾数00.100011符号为00且最高位为1，已是规格化数。最终结果为阶码00,101、尾数00.100011，即 $2^5\\times 0.100011$，对应十进制17.5，与 $4.5-(-13)$ 一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q027",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 27,
+    "stem": "已知有效数据位0111，按配偶校验原则，求海明码。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "0001111",
+    "translation": "",
+    "explanation": "4位数据需要3位校验位，构成7位海明码。把数据位依次放入第3、5、6、7位，校验位放在第1、2、4位。按配偶校验计算：第1位校验第3、5、7位，$0\\oplus 1\\oplus 1=0$；第2位校验第3、6、7位，$0\\oplus 1\\oplus 1=0$；第4位校验第5、6、7位，$1\\oplus 1\\oplus 1=1$。拼接得海明码为0001111。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q028",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 28,
+    "stem": "某CPU主频为2.1GHz，采用6级指令流水线，每个流水段的执行需要1个时钟周期。假设CPU执行了100条指令，在执行过程中没有发生任何流水线阻塞，求流水线的吞吐率。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2.0\\times 10^9$条指令/秒",
+    "translation": "",
+    "explanation": "6级流水线执行100条指令无阻塞时共需 $6+99=105$ 个时钟周期。主频2.1GHz时总耗时 $105/2.1\\mathrm{GHz}=50\\mathrm{ns}$。吞吐率为指令数除以总时间，即 $100/50\\mathrm{ns}=2.0\\times 10^9$ 条指令/秒，约每周期完成0.95条指令。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q029",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 29,
+    "stem": "采用Booth法求x*y的二进制真值。其中x=-0.10101，y=+0.10011。要求写出运算过程。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$x\\times y=-0.0110001111$",
+    "translation": "",
+    "explanation": "x的补码为11.01011，负x的补码为00.10101。部分积初值为00.00000，乘数连同符号位取6位为010011，附加位为0。第一步附加位对为10，部分积加负x补码得00.10101，右移得00.01010、乘数变为101001。第二步为11不加，右移得00.00101、乘数变为010100。第三步为01，部分积加x补码得11.10000，右移得11.11000、乘数变为001010。第四步为00不加，右移得11.11100、乘数变为000101。第五步为10，部分积加负x补码得00.10001，右移得00.01000、乘数变为100010。第六步为01，部分积加x补码得11.11001，右移得11.11001、乘数变为110001。最终乘积补码为1.1001110001，真值为-0.0110001111，与十进制 $-21/32\\times 19/32=-399/1024$ 一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q030",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 30,
+    "stem": "设CPU的地址线与数据线均为16位，并用MREQ（低电平有效）作为访存控制信号，R/W作为读写控制信号。现要设计连接图，要求满足：最大4K地址为系统程序区，相邻8K为用户程序区。有如下存储芯片：RAM：1K*8，4K*16，8K*1. ROM：1K*8，4K*8，8K*16。从上述规格中选择合适的芯片，并使用74138译码器，画出CPU和存储芯片的连接图。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "系统区用2片4K×8位ROM位扩展，用户区用2片4K×16位RAM字扩展，138译码器用高3位地址产生片选",
+    "translation": "",
+    "explanation": "系统程序区位于最高4K即F000H～FFFFH，选用只读存储器：2片4K×8位ROM做位扩展，一片接数据线高8位，另一片接低8位。用户程序区相邻8K即D000H～EFFFH，选用随机存储器：2片4K×16位RAM做字扩展，一片占D000H～DFFFH，另一片占E000H～EFFFH。地址线 $A_{11}$～$A_0$ 并联到各芯片的12根片内地址端。74138译码器的3个输入接 $A_{15}$、$A_{14}$、$A_{13}$，输出Y5选第一片RAM，Y6选第二片RAM，Y7选ROM组。译码器使能端接MREQ以区分访存与访问外设，RAM的读写端接R/W，ROM的读端接读信号。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q031",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 31,
+    "stem": "某机有4个中断源，其响应优先级A->B->C->D降序排列，处理优先级D->C->B->A降序排列。请画出CPU执行程序的轨迹，假定每个中断源的服务时间均为20μs。10μs：B与C请求；60μs：D请求；90μs：B请求；100μs：A请求。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "主程序0～10、B服务10～30、C服务30～50、主程序50～60、D服务60～80、主程序80～90、B服务90～110、A服务110～130微秒",
+    "translation": "",
+    "explanation": "0到10微秒执行主程序。10微秒时B与C同时请求，响应优先级高的B先服务，耗时10到30微秒。30微秒时B结束，尚未处理的C请求得到响应，服务持续到50微秒。50到60微秒返回主程序。60微秒时D请求并得到响应，服务到80微秒。80到90微秒执行主程序。90微秒时B再次请求并开始服务，100微秒时A请求，但A的处理优先级低于正在服务的B，不能抢占，B继续服务到110微秒。110微秒时B结束，A请求得到响应，服务到130微秒后返回主程序。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q032",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 32,
+    "stem": "设某机主存容量为4MB，cache容量为16KB，每个字节块内有8个字，每字32位，设计一个四路组相联映射的cache组织，要求画出主存地址字段中各段的位数。设cache初态为空，CPU依次从主存的第0，1，2…89号单元读出90个字，重复按此次序读8次，求cache命中率。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "标记10位、组号7位、块内字3位、字内字节2位；命中率约98.33%",
+    "translation": "",
+    "explanation": "每字32位即4字节，块内8字即32字节，块内地址需5位，其中块内字索引3位、字内字节2位。cache共 $16\\mathrm{KB}/32\\mathrm{B}=512$ 块，四路组相联时组数为 $512/4=128$，组号需7位。主存4MB按字节寻址共22位地址，标记位为 $22-7-5=10$ 位。90个字分布在12个块中，首轮读取缺失12次、命中78次；cache共512块，12个块常驻不再替换，后7轮全部命中。8轮共访问720次，命中708次，命中率为 $708/720\\approx 98.33\\%$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q033",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 33,
+    "stem": "某CPU主频为500MHz，CPI为5。假定某外设的数据传输率为0.5MB/s，采用中断方式传送数据，以32位为传输单位，对应的中断服务程序包含18条指令，中断服务的其他开销相当于2条指令的执行时间。请回答下列问题并给出计算过程：在中断方式下，CPU用于外设I/O的时间占整个CPU时间的百分比是多少？当该外设的数据传输率达到5MB/s时，改用DMA方式传送数据。假定每次DMA传送块大小为5KB，且DMA预处理和后处理的总开销为500个时钟周期，则CPU用于该外设I/O的时间占整个CPU时间的百分比是多少？（假设DMA与CPU之间没有访存冲突）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "中断方式占2.5%，DMA方式占0.1%",
+    "translation": "",
+    "explanation": "中断方式下每秒中断 $0.5\\mathrm{MB}/4\\mathrm{B}=125000$ 次，每次执行 $18+2=20$ 条指令，按CPI为5折合100个时钟周期，每秒耗用 $125000\\times 100=12.5\\mathrm{M}$ 个周期，占500MHz时钟的 $12.5/500=2.5\\%$。DMA方式下每秒传送 $5\\mathrm{MB}/5\\mathrm{KB}=1000$ 次，每次软件开销500个周期，每秒耗用 $1000\\times 500=0.5\\mathrm{M}$ 个周期，占 $0.5/500=0.1\\%$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-exam-2026-q034",
+    "category": "sophomore-arch",
+    "groupId": "sophomore-arch-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 34,
+    "stem": "设相对寻址的转移指令占2个字节，第一个字节是操作码，第二字节是相对位移量，而且数据在存储器中采用高字节地址为字地址的存放方式。假设PC当前值为4000H，当分别执行“JZ*+35”和“JZ*-17”指令时，该指令的第二字节的机器码分别为什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "21H、EDH",
+    "translation": "",
+    "explanation": "相对寻址的有效地址等于取指后程序计数器的内容加位移量。指令长2字节，取指后程序计数器为 $4000\\mathrm{H}+2=4002\\mathrm{H}$。汇编符号星号代表本条指令第一字节的地址，“JZ*+35”的目标地址为 $4000\\mathrm{H}+35=4023\\mathrm{H}$，位移量为 $4023\\mathrm{H}-4002\\mathrm{H}=21\\mathrm{H}$。“JZ*-17”的目标地址为 $4000\\mathrm{H}-17=3\\mathrm{FEF}H$，位移量为 $-19$，单字节补码为EDH。数据按高字节地址为字地址存放是针对多字节数据的说明，与单字节位移量的计算无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

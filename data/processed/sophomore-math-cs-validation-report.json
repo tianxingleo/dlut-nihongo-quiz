@@ -1,0 +1,27 @@
+{
+  "category": "sophomore-math-cs",
+  "papers": [
+    "exam-2021",
+    "exam-2022",
+    "exam-2025",
+    "exam-2026-subjective",
+    "homework"
+  ],
+  "questions": 108,
+  "groups": [
+    "2021 年期末试题",
+    "2022 年期末试题（回忆版）",
+    "2025 年期末 B 卷（不全）",
+    "2026 年期末主观题",
+    "作业题汇总"
+  ],
+  "questionTypes": {
+    "single": 44,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 64
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T11:26:00.938Z"
+}

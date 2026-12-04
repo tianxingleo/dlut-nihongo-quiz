@@ -1,0 +1,33 @@
+{
+  "category": "sophomore-japanese-ruanguo",
+  "papers": [
+    "zongri-2022",
+    "n3-kadai-rikai",
+    "n3-juten-rikai",
+    "n3-gaiyo-rikai",
+    "n3-gengo-hyogen",
+    "n3-sokuji-outou-1",
+    "n3-sokuji-outou-2",
+    "koushi-wadai"
+  ],
+  "questions": 205,
+  "groups": [
+    "综日2022年期末考试",
+    "N3课题理解预习作业",
+    "N3重点理解预习作业",
+    "N3概要理解预习作业",
+    "N3语言表达预习作业",
+    "N3即时应答预习作业1",
+    "N3即时应答预习作业2",
+    "口试话题与参考表达"
+  ],
+  "questionTypes": {
+    "single": 197,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 8
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T11:43:41.890Z"
+}

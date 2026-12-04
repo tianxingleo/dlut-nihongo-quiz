@@ -1,0 +1,33 @@
+{
+  "category": "sophomore-thermo",
+  "papers": [
+    "exam-2020",
+    "exam-2023",
+    "exam-2024",
+    "exam-2025",
+    "exam-combined",
+    "exam-recall-collection",
+    "exercises-ppt",
+    "review-qa"
+  ],
+  "questions": 253,
+  "groups": [
+    "2020年统计物理试A卷",
+    "2023年2022级A卷回忆版",
+    "2024年A卷及配套答案",
+    "2025年A卷及配套答案",
+    "2008—2015年考试题合集七套",
+    "手写试题回忆合集三套",
+    "各章PPT例题与作业题",
+    "期末复习总结问答"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 253
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T13:29:15.564Z"
+}

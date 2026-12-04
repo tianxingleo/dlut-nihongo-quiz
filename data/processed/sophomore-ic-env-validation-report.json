@@ -1,0 +1,19 @@
+{
+  "category": "sophomore-ic-env",
+  "papers": [
+    "exam-2022"
+  ],
+  "questions": 13,
+  "groups": [
+    "2022 年实验报告"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 13
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T11:41:56.081Z"
+}

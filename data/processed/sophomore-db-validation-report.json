@@ -1,0 +1,33 @@
+{
+  "category": "sophomore-db",
+  "papers": [
+    "hw-2026-bookshop",
+    "hw-2026-hr",
+    "hw-2026-university",
+    "exam-2018",
+    "exam-2019",
+    "exam-2020",
+    "exam-2025",
+    "exam-2026"
+  ],
+  "questions": 162,
+  "groups": [
+    "2026 上机：在线书店 20 题",
+    "2026 上机：人力资源 10 题",
+    "2026 上机：大学数据库 13 题",
+    "2018 年期末真题",
+    "2019 年期末真题",
+    "2020 年双语班线上期末",
+    "2025 年期末真题",
+    "2026 年期末真题"
+  ],
+  "questionTypes": {
+    "single": 49,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 113
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T10:38:53.311Z"
+}

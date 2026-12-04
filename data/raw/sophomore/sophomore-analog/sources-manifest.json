@@ -1,0 +1,38 @@
+{
+ "course": "模拟电路",
+ "key": "sophomore-analog",
+ "files": [
+  {
+   "path": "/00课程资料/02大二基础必修课程/模拟电路/ebook_2020/模拟电子技术基础 第5版 学习辅导与习题解答 (华成英) .pdf",
+   "name": "模拟电子技术基础 第5版 学习辅导与习题解答 (华成英) .pdf",
+   "id": "quew5cmah9dj",
+   "size": 39663026,
+   "local": "data\\downloads\\sophomore\\模拟电路\\ebook_2020\\模拟电子技术基础 第5版 学习辅导与习题解答 (华成英) .pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/模拟电路/ebook_2020/模电课后习题答案（第五版）(1).pdf",
+   "name": "模电课后习题答案（第五版）(1).pdf",
+   "id": "8dcnwpazdzhv",
+   "size": 3843301,
+   "local": "data\\downloads\\sophomore\\模拟电路\\ebook_2020\\模电课后习题答案（第五版）(1).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/模拟电路/note/模电笔记（无水印）.pdf",
+   "name": "模电笔记（无水印）.pdf",
+   "id": "89a65jazdhzh",
+   "size": 4747139,
+   "local": "data\\downloads\\sophomore\\模拟电路\\note\\模电笔记（无水印）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/模拟电路/模电笔记（无水印）.pdf",
+   "name": "模电笔记（无水印）.pdf",
+   "id": "idgapfreszu8",
+   "size": 4747139,
+   "local": "data\\downloads\\sophomore\\模拟电路\\模电笔记（无水印）.pdf",
+   "status": "blocked-skipped"
+  }
+ ]
+}

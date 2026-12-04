@@ -1,0 +1,2644 @@
+[
+  {
+    "id": "sophomore-os-exam-2018-q001",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 1,
+    "stem": "下列功能中，哪一项不是操作系统核心功能（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "CPU管理"
+      },
+      {
+        "key": "B",
+        "text": "内存管理"
+      },
+      {
+        "key": "C",
+        "text": "设备管理"
+      },
+      {
+        "key": "D",
+        "text": "中断管理"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "中断管理",
+    "translation": "",
+    "explanation": "中断是一种硬件与操作系统协作的事件通知机制，是支撑操作系统工作的底层手段，而不是操作系统本身要管理的资源类功能。操作系统的核心功能是进程管理（CPU管理）、存储管理、设备管理、文件管理和作业管理。A、B、C三项都是核心功能，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2018-q002",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 2,
+    "stem": "进程唤醒机制，意味着（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "该进程重新占有CPU"
+      },
+      {
+        "key": "B",
+        "text": "该进程的优先权变为最大"
+      },
+      {
+        "key": "C",
+        "text": "该进程的PCB移至就绪队列队首"
+      },
+      {
+        "key": "D",
+        "text": "该进程的状态变为就绪状态"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "该进程的状态变为就绪状态",
+    "translation": "",
+    "explanation": "唤醒原语的作用是把等待事件的阻塞进程转为就绪状态，等待调度程序选中。它不保证进程立即上处理机（A错），不改变优先级（B错），也不规定插入队首还是队尾（C错，具体插入位置由就绪队列组织方式决定）。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2018-q003",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 3,
+    "stem": "下面关于线程的叙述中，正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "不管用户级线程和内核级线程，其切换都需要内核的支持"
+      },
+      {
+        "key": "B",
+        "text": "在引入线程的系统中，进程是资源分配和调度分派的基本单位"
+      },
+      {
+        "key": "C",
+        "text": "一对一线程模型相对于多对一线程模型，对用户级线程数量没有限制"
+      },
+      {
+        "key": "D",
+        "text": "不管系统中有没有线程，进程都是拥有资源的独立单位"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "不管系统中有没有线程，进程都是拥有资源的独立单位",
+    "translation": "",
+    "explanation": "A项错误：用户级线程的切换在用户空间完成，不需要陷入内核。B项错误：引入线程后，进程仍是资源分配的基本单位，但调度分派的基本单位变成了线程。C项错误：恰恰相反，一对一模型中每个用户线程对应一个内核线程，受内核资源限制，数量有限；多对一模型的用户线程对内核不可见，数量不受内核限制。D项正确：资源始终以进程为单位拥有。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2018-q004",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 4,
+    "stem": "有N个进程竞争使用1个临界资源，使用信号量机制实现对临界资源的互斥访问，则信号量值的变化范围是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1~-(1-N)"
+      },
+      {
+        "key": "B",
+        "text": "0~1"
+      },
+      {
+        "key": "C",
+        "text": "1~-(N-1)"
+      },
+      {
+        "key": "D",
+        "text": "1~0"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "1~-(N-1)",
+    "translation": "",
+    "explanation": "互斥信号量初值为1。每执行一次P操作信号量减1：第一个进程执行P后信号量为0并进入临界区；其余N-1个进程执行P时信号量依次变为-1,…,-(N-1)并阻塞等待。所以信号量取值范围是1到-(N-1)。A项1~-(1-N)即1~(N-1)，上限不对；B、D忽略了等待进程造成的负值。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2018-q005",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 5,
+    "stem": "通过破坏产生死锁的四个必要条件之一，可以保证不让死锁发生。其中采用资源有序分配法是破坏（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "互斥条件"
+      },
+      {
+        "key": "B",
+        "text": "不可剥夺条件"
+      },
+      {
+        "key": "C",
+        "text": "部分分配条件"
+      },
+      {
+        "key": "D",
+        "text": "循环等待条件"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "循环等待条件",
+    "translation": "",
+    "explanation": "资源有序分配法要求对所有资源编号，进程只能按编号递增顺序申请资源。这样资源分配图中不可能出现环路，直接破坏了循环等待条件。互斥条件一般无法破坏（临界资源固有属性）；部分分配条件对应一次性申请或申请失败即释放；不可剥夺条件对应允许抢占。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2018-q006",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 6,
+    "stem": "设计多级页表结构的目的（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "减少缺页中断次数"
+      },
+      {
+        "key": "B",
+        "text": "减少页表项占用字节数"
+      },
+      {
+        "key": "C",
+        "text": "加快地址转换速度"
+      },
+      {
+        "key": "D",
+        "text": "减少页表所占的连续内存空间"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "减少页表所占的连续内存空间",
+    "translation": "",
+    "explanation": "单级页表要求页表在内存中连续存放，地址空间越大页表越大，难以找到足够大的连续内存。多级页表把页表分页存放，不再要求连续，还能把不用的二级页表调出内存。A项错误：多级页表不减少缺页次数。B项错误：页表项总数基本不变，总字节数反而略增。C项错误：多级查表需要多次访存，地址转换更慢（靠快表弥补）。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2018-q007",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 7,
+    "stem": "若文件系统采用索引文件结构，假设文件索引表占用一个磁盘块，文件索引表的每个条目占用2个字节存放一个磁盘的块号（磁盘块的大小为512B），则该文件最大能管理的磁盘空间是（ ）字节？",
+    "options": [
+      {
+        "key": "A",
+        "text": "128KB"
+      },
+      {
+        "key": "B",
+        "text": "64KB"
+      },
+      {
+        "key": "C",
+        "text": "32KB"
+      },
+      {
+        "key": "D",
+        "text": "256KB"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "128KB",
+    "translation": "",
+    "explanation": "一个磁盘块512字节，每个索引项2字节，可存放索引项数为 $512 / 2 = 256$ 项，即一个文件最多拥有256个磁盘块。最大管理空间为 $256 \\times 512\\text{B} = 131072\\text{B} = 128\\text{KB}$。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2018-q008",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 8,
+    "stem": "用户程序发出磁盘I/O请求后，系统的正确处理流程是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "用户程序->系统调用处理程序->设备驱动程序->中断处理程序"
+      },
+      {
+        "key": "B",
+        "text": "用户程序->设备驱动程序->系统调用处理程序->中断处理程序"
+      },
+      {
+        "key": "C",
+        "text": "用户程序->系统调用处理程序->中断处理程序->设备驱动程序"
+      },
+      {
+        "key": "D",
+        "text": "用户程序->设备驱动程序->中断处理程序->系统调用处理程序"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "用户程序->系统调用处理程序->设备驱动程序->中断处理程序",
+    "translation": "",
+    "explanation": "用户程序通过系统调用请求I/O服务；系统调用处理程序整理参数后调用设备驱动程序启动设备；设备完成传输后发出中断，由中断处理程序收尾并唤醒等待进程。B、D两项把设备驱动放在系统调用之前，违反了用户程序只能通过系统调用使用设备的规则；C项把中断处理放在驱动之前，顺序颠倒。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2018-q009",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 9,
+    "stem": "为改善磁盘I/O性能，哪个做法不可取（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "在一个磁盘设置多个分区"
+      },
+      {
+        "key": "B",
+        "text": "重排I/O请求次序"
+      },
+      {
+        "key": "C",
+        "text": "预读和滞后写"
+      },
+      {
+        "key": "D",
+        "text": "优化文件物理分布"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "在一个磁盘设置多个分区",
+    "translation": "",
+    "explanation": "B项重排请求次序（磁盘调度算法）能减少寻道时间；C项预读和滞后写能合并请求、减少实际I/O次数；D项把相关数据连续存放能减少磁头移动，都是改善磁盘性能的有效手段。磁盘分区只是逻辑管理手段，不能减少寻道和旋转延迟，反而可能让相关数据分散，无助于性能。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2018-q010",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 10,
+    "stem": "IO子系统中引入缓冲来应对CPU与外设间速度不匹配的矛盾，哪种缓冲技术可以有效处理I/O burst的场景。（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "单缓冲"
+      },
+      {
+        "key": "B",
+        "text": "双缓冲"
+      },
+      {
+        "key": "C",
+        "text": "环形缓冲"
+      },
+      {
+        "key": "D",
+        "text": "高速缓存"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "环形缓冲",
+    "translation": "",
+    "explanation": "I/O burst指外设在短时间内突发式产生大量数据的场景。单缓冲和双缓冲的缓冲容量固定，只能容纳一两块数据，突发数据到来时会因来不及处理而丢失；环形缓冲由多个缓冲区组成循环队列，可以平滑吸收突发数据，供处理程序从容取用。高速缓存的作用是加速对热点数据的重复访问，不是为应对突发I/O设计的。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2018-q011",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 11,
+    "stem": "说明系统调用与库函数的联系与区别。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "系统调用是操作系统内核向用户程序提供的服务接口，库函数是用户态的代码封装；部分库函数是对系统调用的封装调用，部分是纯用户态功能。二者在运行态、开销和功能上均有区别。",
+    "translation": "",
+    "explanation": "联系：库函数与系统调用都以函数调用的形式供应用程序使用；许多库函数（如输入输出库函数）内部通过系统调用请求内核服务，是系统调用的上层封装。\n\n区别：第一，运行空间不同，系统调用陷入内核态执行，库函数一般在用户态执行；第二，开销不同，系统调用涉及上下文切换，开销较大，普通库函数调用开销小；第三，功能不同，系统调用直接提供文件、进程、通信等内核服务，库函数还提供字符串处理、数学计算等纯用户态功能；第四，可移植性不同，库函数更易跨平台，系统调用与具体操作系统绑定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2018-q012",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 12,
+    "stem": "什么是绝对路径和相对路径？假设当前目录/home/wang/test，需要访问当前目录下的hello.cpp文件，写出绝对路径和相对路径。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "绝对路径是从根目录出发的完整路径，本题为/home/wang/test/hello.cpp；相对路径是从当前工作目录出发的路径，本题为hello.cpp。",
+    "translation": "",
+    "explanation": "绝对路径是从文件系统根目录开始，逐级列出到达目标文件的完整目录序列，不随当前工作目录变化。相对路径是以当前工作目录为起点到达目标文件的路径，随工作目录变化而变化，一般更简短。\n\n本题当前目录为/home/wang/test，目标文件就在该目录下：绝对路径为/home/wang/test/hello.cpp；相对路径为hello.cpp（也可写作./hello.cpp）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2018-q013",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 13,
+    "stem": "某一页式系统，其页表存放在主存中：\n（1）若对主存的一次存取需1.5ms，要实现一次页面访问时存取时间为多少？\n（2）若系统有快表其平均命中率为85%，而页表项在快表中的查找时间可忽略不计，此时的存取时间为多少？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）3.0ms；（2）1.725ms。",
+    "translation": "",
+    "explanation": "（1）页表在主存中时，一次页面访问需要两次访存：第一次访问页表取出物理块号，第二次访问真正的物理单元。存取时间为 $1.5 + 1.5 = 3.0\\text{ms}$。\n\n（2）快表命中（概率85%）时只需一次访存取数据，未命中（概率15%）时仍需两次访存。快表查找时间忽略不计，有效存取时间为 $0.85 \\times 1.5 + 0.15 \\times 3.0 = 1.275 + 0.45 = 1.725\\text{ms}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2018-q014",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 14,
+    "stem": "在磁盘上进行一次读写操作需要哪几部分时间？其中哪部分时间最长？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "一次磁盘读写由寻道时间、旋转延迟时间和数据传输时间三部分组成，其中寻道时间最长。",
+    "translation": "",
+    "explanation": "寻道时间是磁头移动到目标磁道所需的时间；旋转延迟时间是目标扇区旋转到磁头下方所需的等待时间，平均为半圈旋转时间；数据传输时间是磁头与磁盘交换数据的时间，由传输字节数和磁盘传输率决定。在三者中寻道时间通常最大，是磁盘调度算法着力优化的对象，其次是旋转延迟，传输时间最短。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2018-q015",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 15,
+    "stem": "简述硬中断和软中断的概念。缺页中断和Ctrl+C分别属于什么中断？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "硬中断是由外部硬件事件引起的中断，软中断是由处理器内部事件或程序主动触发的中断；缺页中断属于软中断（内中断/异常），Ctrl+C由键盘外中断触发，属于硬中断。",
+    "translation": "",
+    "explanation": "硬中断（外中断）来自处理器外部，如时钟中断、键盘输入、磁盘完成信号，随机发生、与当前执行指令无关。软中断（内中断）来自处理器内部或程序自身，包括程序异常（如缺页、除零、非法指令）和系统调用陷入，具有可再现性。\n\n缺页中断是地址转换时发现页不在内存而由处理器内部产生的异常，属于软中断。Ctrl+C首先由键盘控制器产生外部中断信号，属于硬中断；操作系统接到后把键盘事件解释为中断字符，再通过信号机制通知前台进程。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2018-q016",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 16,
+    "stem": "三（15分）有5个进程Pa、Pb、Pc、Pd和Pe，它们依次进入就绪队列，它们的优先数和需要的处理器时间见下表。\n| 进程 | 需要的处理器时间 | 优先数 |\n| --- | --- | --- |\n| Pa | 10 | 3 |\n| Pb | 1 | 1 |\n| Pc | 2 | 3 |\n| Pd | 1 | 4 |\n| Pe | 5 | 2 |\n忽略进程调度等所花费的时间，请回答下面问题。\n（1）分别写出采用先来先服务调度算法和非抢占式的优先数（数字大的优先级低）调度算法中进程执行的次序。\n（2）分别计算出上述两种算法使各进程在就绪队列中的等待时间及两种算法下的平均等待时间。\n（3）优先数调度算法可能造成低优先级的任务饥饿，如果允许每个进程由用户定一个nice值，同时引入运行时间cpuTime和等待时间waitTime，初值都为0，请根据以上信息，设计一种可以避免低优先级进程饥饿的调度算法，给出详细设计思路、参数初值和调整策略、算法流程。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）先来先服务次序为Pa、Pb、Pc、Pd、Pe，非抢占优先级次序为Pb、Pe、Pa、Pc、Pd。（2）先来先服务平均等待9.6，优先级调度平均等待8.2。（3）采用基于等待时间补偿的动态优先级老化算法，优先级随等待增长、随运行回落，并用nice值调节，保证低优先级进程最终获得处理机。",
+    "translation": "",
+    "explanation": "（1）进程按Pa、Pb、Pc、Pd、Pe的顺序到达。先来先服务按到达顺序执行：Pa、Pb、Pc、Pd、Pe。非抢占优先级调度按优先数从小到大选取（数字小优先级高），Pa与Pc优先数相同（都是3）时按先到达者优先：Pb（1）、Pe（2）、Pa（3）、Pc（3）、Pd（4）。\n\n（2）先来先服务：Pa等待0，Pb等待10，Pc等待11，Pd等待13，Pe等待14，平均等待时间为 $(0+10+11+13+14)/5 = 9.6$。优先级调度：Pb等待0，Pe等待1，Pa等待6，Pc等待16，Pd等待18，平均等待时间为 $(0+1+6+16+18)/5 = 8.2$。各进程等待时间等于它开始执行时刻减去到达时刻（本题到达时刻均为0，即等于前面所有进程执行时间之和）。\n\n（3）设计思路：采用动态优先级老化机制，让进程的有效优先级随等待时间增长而提高、随占用处理机而回落，用户nice值作为静态偏置。参数初值：nice由用户在创建进程时指定（如-20到19，默认0，数值越小越优待）；cpuTime和waitTime初值均为0。调整策略：每个时钟滴答，运行进程的cpuTime加1，就绪队列中每个等待进程的waitTime加1；有效优先级按“基础优先级加等待补偿减运行惩罚”计算，例如每等待一个时间单位优先级提升一级（数字减小），每运行一个时间单位优先级下降一级，同时nice值直接叠加到优先级上。算法流程：调度时选择有效优先级最高的就绪进程投入运行；进程用完时间片或主动让出时重新计算优先级并放回就绪队列；等待足够久的低优先级进程其有效优先级终将超过新到达的高优先级进程，从而获得处理机，饥饿得以避免。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2018-q017",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 17,
+    "stem": "四（15分）假设当前磁盘共有42个柱面，磁头位于柱面号20，此时有多个磁盘请求以下列柱面号顺序送到磁盘驱动器：10、15、18、21、23、3、42、6、38、36。在寻道时，移动一个柱面需要8ms。请详细分析以下的磁盘访问序列，并选择一个磁盘调度算法来进行磁盘调度，请写出详细分析过程以及选择的理由，并采用选择的算法，计算出寻道的次序，计算总寻道时间。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "选择扫描（SCAN）算法，先向柱面号减小方向服务。寻道次序为18、15、10、6、3、21、23、36、38、42，共移动56个柱面，总寻道时间为448ms。",
+    "translation": "",
+    "explanation": "分析过程：请求分布在磁头两侧（小于20的有10、15、18、3、6，大于20的有21、23、42、38、36），两侧各5个，分布均匀。若用先来先服务，总移动量为10+5+3+3+2+20+39+36+32+2=152个柱面，达1216ms，效率太低。若用最短寻道优先，次序为21、23、18、15、10、6、3、36、38、42，总移动62个柱面（496ms），且边缘柱面3和42要等待很久，连续有新请求时可能饥饿。\n\n选择理由：扫描算法沿一个方向服务完一侧请求再折返，兼顾效率与公平，特别适合请求在两侧均匀分布的场景，不会让边缘请求长期等待。\n\n采用扫描算法先向减小方向：20到18移动2，到15移动3，到10移动5，到6移动4，到3移动3，折返到21移动18，到23移动2，到36移动13，到38移动2，到42移动4。共移动 $2+3+5+4+3+18+2+13+2+4 = 56$ 个柱面，总寻道时间为 $56 \\times 8 = 448\\text{ms}$，优于最短寻道优先的496ms。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2018-q018",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 18,
+    "stem": "五（10分）在一个请求分页的虚拟存储管理系统中，每个页面的大小为4096字节，且地址编号和页号均从0开始。假定系统为进程分配了3个物理页框，且系统需要访问的逻辑地址序列为20300,28771,24579,3084,28872,4099,28888,9200,4000,4208,30102,6992,4008。在页面置换算法分别为FIFO、OPT和LRU算法的情况下，请分析内存访问过程，给出每次地址访问后的页表变化情况，并分别计算对应的缺页次数和缺页率。（假设最初所有页面均在外存）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "页面引用串为4、7、6、0、7、1、7、2、0、1、7、1、0。先进先出缺页10次（76.9%），最佳置换缺页7次（53.8%），最近最少使用缺页9次（69.2%）。",
+    "translation": "",
+    "explanation": "先把逻辑地址除以页面大小4096取整得到页号：20300对应4，28771对应7，24579对应6，3084对应0，28872对应7，4099对应1，28888对应7，9200对应2，4000对应0，4208对应1，30102对应7，6992对应1，4008对应0。引用串为4、7、6、0、7、1、7、2、0、1、7、1、0，共13次访问，3个页框。\n\n先进先出按进入顺序淘汰：依次装入4、7、6（缺页3次）；访问0淘汰4；命中7；访问1淘汰7；访问7淘汰6；访问2淘汰0；访问0淘汰1；访问1淘汰7；访问7淘汰2；最后命中1、0。共缺页10次，缺页率 $10/13 \\approx 76.9\\%$。\n\n最佳置换淘汰未来最久不用的页：装入4、7、6；访问0时4和6都不再被使用，淘汰最早进入的4；命中7；访问1淘汰永不再用的6；命中7；访问2时0、7、1未来都要用，7出现最晚，淘汰7；访问0淘汰1；访问1淘汰7；访问7淘汰2；命中1、0。共缺页7次，缺页率 $7/13 \\approx 53.8\\%$。\n\n最近最少使用淘汰最久未访问的页：装入4、7、6；访问0淘汰4；命中7；访问1淘汰6；命中7；访问2淘汰0；访问0淘汰1；访问1淘汰7；访问7淘汰2；命中1、0。共缺页9次，缺页率 $9/13 \\approx 69.2\\%$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2018-q019",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2018",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 19,
+    "stem": "六（15分）复印室里有一个操作员为顾客复印资料，室内有5把椅子供顾客休息等待复印。如果没有顾客，则操作员休息。当顾客来到复印室时，如果有空椅子则坐下来，并唤醒复印操作员；如果没有空椅子则必须离开复印室，请用信号量机制实现上述过程的并发控制。（要求给出进程伪代码，并给出详细分析求解过程）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "这是睡觉理发师问题。设互斥信号量mutex初值1保护等待人数计数waiting，同步信号量customers初值0表示等待的顾客数、operator初值0表示操作员就绪；顾客进程先抢椅子再接受服务，操作员进程无顾客则睡眠、有顾客则逐个服务。",
+    "translation": "",
+    "explanation": "分析过程：等待椅子是临界资源，等待人数waiting是临界区变量，需用mutex保护。顾客与操作员之间有两个同步关系：顾客需要唤醒睡眠的操作员（customers信号量），操作员需要通知下一位顾客前来接受服务（operator信号量）。顾客到达时若waiting已达5则直接离开，否则坐下等待。\n\n信号量定义：mutex初值1，用于保护waiting；customers初值0，记录等待服务的顾客数；operator初值0，表示操作员是否就绪；整型变量waiting初值0，记录已占据的椅子数。\n\n顾客进程伪代码：先执行P(mutex)，若waiting等于5则执行V(mutex)后离开；否则waiting加1，执行V(mutex)，再执行V(customers)唤醒操作员，然后执行P(operator)等待操作员叫号，最后接受复印服务，服务结束时执行P(mutex)把waiting减1并执行V(mutex)。\n\n操作员进程伪代码：循环执行P(customers)等待顾客（无顾客时在此睡眠），然后执行V(operator)通知一位顾客前来，最后为该顾客复印资料。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018.md",
+      "group": "2018年期末A卷",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2024-q001",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 1,
+    "stem": "进程的状态和优先级信息存放在（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "快表"
+      },
+      {
+        "key": "B",
+        "text": "process control block"
+      },
+      {
+        "key": "C",
+        "text": "页表"
+      },
+      {
+        "key": "D",
+        "text": "高速缓存"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "process control block",
+    "translation": "",
+    "explanation": "进程控制块是操作系统描述和管理进程的数据结构，进程状态、优先级、程序计数器、寄存器现场等信息都存放在其中。快表存放的是页表项副本，页表存放的是逻辑页到物理块的映射，高速缓存存放的是近期使用的指令和数据，都不记录进程状态。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q002",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 2,
+    "stem": "用信箱实现进程间互通信息的通信机制要有两个通信原语，它们是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "发送原语和执行原语"
+      },
+      {
+        "key": "B",
+        "text": "就绪原语和执行原语"
+      },
+      {
+        "key": "C",
+        "text": "发送原语和接收原语"
+      },
+      {
+        "key": "D",
+        "text": "就绪原语和接收原语"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "发送原语和接收原语",
+    "translation": "",
+    "explanation": "信箱通信属于间接通信方式，发送进程用发送原语把消息存入信箱，接收进程用接收原语从信箱取出消息，二者缺一不可。就绪和执行是进程状态转换概念，不是通信原语。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q003",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 3,
+    "stem": "下图所示的为文件分配磁盘块的方法是（ ）[原卷附图：目录项指向索引块，索引块中登记了9、16、1、10、25、28等磁盘块号，另有两个空闲项]",
+    "options": [
+      {
+        "key": "A",
+        "text": "连续分配"
+      },
+      {
+        "key": "B",
+        "text": "基于扩展分配"
+      },
+      {
+        "key": "C",
+        "text": "链接分配"
+      },
+      {
+        "key": "D",
+        "text": "索引分配"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "索引分配",
+    "translation": "",
+    "explanation": "图中目录项指向一个专门的索引块，文件占用的各个磁盘块号都登记在这张索引表中，这是典型的索引分配结构。连续分配要求文件占用连续盘块，链接分配用指针把离散盘块串成链，都不需要专门的索引块。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q004",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 4,
+    "stem": "下图所示的目录结构为（ ）[原卷附图：根目录下有两个子目录，两个子目录共享同一个子目录和同一个文件，即存在指向同一节点的多条路径]",
+    "options": [
+      {
+        "key": "A",
+        "text": "单层目录"
+      },
+      {
+        "key": "B",
+        "text": "双层目录"
+      },
+      {
+        "key": "C",
+        "text": "树形目录"
+      },
+      {
+        "key": "D",
+        "text": "无环图目录"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "无环图目录",
+    "translation": "",
+    "explanation": "图中不同目录指向了同一个子目录和同一个文件，存在共享节点和到达同一节点的多条路径，但没有形成环路，这正是无环图目录的特征。单层和双层目录层数固定且无共享，树形目录不允许共享（每个节点只有一个父节点）。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q005",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 5,
+    "stem": "下图中的页引用表（page reference table）的工作集是（ ）[原卷附图：引用序列…26157775162341，t1指向其中的2，窗口Δ覆盖t1之前共10次引用]",
+    "options": [
+      {
+        "key": "A",
+        "text": "WS(t1) = {1,2,5,6,7}"
+      },
+      {
+        "key": "B",
+        "text": "WS(t1) = {1,2,5}"
+      },
+      {
+        "key": "C",
+        "text": "WS(t1) = {1,2,3,4}"
+      },
+      {
+        "key": "D",
+        "text": "WS(t1) = {3,6,7}"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "WS(t1) = {1,2,5,6,7}",
+    "translation": "",
+    "explanation": "工作集是窗口内引用过的不同页面的集合。t1指向引用2，窗口覆盖其前10次引用：6、1、5、7、7、7、5、1、6、2，去重后为{1,2,5,6,7}。B项漏掉了6和7，C项是t1之后窗口对应的集合，D项与窗口内容不符。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q006",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 6,
+    "stem": "以下有关操作系统定义不正确的描述是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "操作系统是资源的管理者和仲裁者"
+      },
+      {
+        "key": "B",
+        "text": "操作系统是资源的分配者"
+      },
+      {
+        "key": "C",
+        "text": "操作系统是无偿管理软资源"
+      },
+      {
+        "key": "D",
+        "text": "操作系统是程序控制器"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "操作系统是无偿管理软资源",
+    "translation": "",
+    "explanation": "操作系统管理计算机的软硬件资源并在竞争进程间仲裁，这是标准定义，A项正确；分配资源是资源管理的核心职能，B项正确；操作系统控制程序执行，可称为程序控制器，D项正确。C项把操作系统限定为无偿管理软件资源，既排除了硬件资源，所谓无偿也不是定义的特征，表述错误。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q007",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 7,
+    "stem": "在用户程序中要将一个字符送到显示器上显示，使用操作系统提供的（ ）接口。",
+    "options": [
+      {
+        "key": "A",
+        "text": "系统调用"
+      },
+      {
+        "key": "B",
+        "text": "函数"
+      },
+      {
+        "key": "C",
+        "text": "原语"
+      },
+      {
+        "key": "D",
+        "text": "子程序"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "系统调用",
+    "translation": "",
+    "explanation": "显示器是系统设备，用户程序不能直接操作硬件，必须通过系统调用请求内核的设备管理服务。函数和子程序是用户态代码组织形式，原语是不可中断的内核操作，都不是操作系统提供给用户程序的正式服务接口。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q008",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 8,
+    "stem": "批处理系统的主要缺点是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "CPU利用率低"
+      },
+      {
+        "key": "B",
+        "text": "不能并发执行"
+      },
+      {
+        "key": "C",
+        "text": "缺乏交互性"
+      },
+      {
+        "key": "D",
+        "text": "以上都不是"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "缺乏交互性",
+    "translation": "",
+    "explanation": "批处理系统把作业成批提交、自动依次执行，资源利用率高、吞吐量大，作业在系统内可以并发执行，但用户在作业运行期间无法干预和交互，这是它相对分时系统的主要缺点。A、B两项与事实相反。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q009",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 9,
+    "stem": "提高单机资源利用率的关键技术是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "脱机技术"
+      },
+      {
+        "key": "B",
+        "text": "虚拟技术"
+      },
+      {
+        "key": "C",
+        "text": "交换技术"
+      },
+      {
+        "key": "D",
+        "text": "多道程序设计技术"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "多道程序设计技术",
+    "translation": "",
+    "explanation": "多道程序设计让多个作业同时驻留内存、交替使用处理机，使处理机与外设并行工作，是提高单机CPU、内存和设备整体利用率最根本、最关键的技术。脱机技术用外围机分担主机负担，虚拟技术主要扩充资源功能（如虚拟存储、虚拟设备），交换技术解决内存不足时的对付手段，三者都建立在多道程序设计的基础之上。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q010",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 10,
+    "stem": "实时操作系统必须在（ ）内处理来自外部的事件。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一个机器周期"
+      },
+      {
+        "key": "B",
+        "text": "被控制对象规定时间"
+      },
+      {
+        "key": "C",
+        "text": "周转时间"
+      },
+      {
+        "key": "D",
+        "text": "时间片"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "被控制对象规定时间",
+    "translation": "",
+    "explanation": "实时系统的根本特征是时限性：必须在被控制对象允许的截止时间前完成响应，错过时限就失去意义。一个机器周期太短而不现实，周转时间和时间片是批处理与分时系统的概念，不适用于实时约束。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q011",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 11,
+    "stem": "操作系统中有一组特殊的程序，它们不能被系统中断，在操作系统中称为（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "初始化程序"
+      },
+      {
+        "key": "B",
+        "text": "原语"
+      },
+      {
+        "key": "C",
+        "text": "子程序"
+      },
+      {
+        "key": "D",
+        "text": "控制模块"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "原语",
+    "translation": "",
+    "explanation": "原语是由若干指令构成的原子操作，执行期间不允许中断，是操作系统实现进程控制、同步互斥等功能的基础。初始化程序只在开机时运行一次，子程序和控制模块都可以被中断。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q012",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 12,
+    "stem": "在单处理机系统中，可并行的是（ ）",
+    "options": [
+      {
+        "key": "I",
+        "text": "进程与进程 II. 处理机与设备 III. 处理机与通道 IV. 设备与设备"
+      },
+      {
+        "key": "A",
+        "text": "I、II、III"
+      },
+      {
+        "key": "B",
+        "text": "I、II、IV"
+      },
+      {
+        "key": "C",
+        "text": "I、III、IV"
+      },
+      {
+        "key": "D",
+        "text": "II、III、IV"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "II、III、IV",
+    "translation": "",
+    "explanation": "单处理机只有一个运算核心，多个进程只能并发（交替占用处理机），不能真正并行，含I的选项都排除。处理机与设备、处理机与通道、设备与设备之间由各自的控制器驱动，可以在同一时刻同时工作，属于真正的并行。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q013",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 13,
+    "stem": "进程有三种基本状态（就绪状态、执行状态、阻塞状态），其中（ ）可以由其他两种基本状态转变而来。",
+    "options": [
+      {
+        "key": "A",
+        "text": "就绪状态"
+      },
+      {
+        "key": "B",
+        "text": "执行状态"
+      },
+      {
+        "key": "C",
+        "text": "阻塞状态"
+      },
+      {
+        "key": "D",
+        "text": "新建状态"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "就绪状态",
+    "translation": "",
+    "explanation": "执行状态的进程时间片用完或被抢占时回到就绪状态，阻塞状态的进程等待的事件完成时被唤醒为就绪状态，所以就绪状态可由另两种状态转变而来。执行状态只能由就绪状态转变而来，阻塞状态只能由执行状态转变而来，新建状态不属于三种基本状态。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2024-q014",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 14,
+    "stem": "在内存管理中，TLB命中率（hit ratio）是80%，TLB查找时间为20ns，一次内存访问时间为100ns。计算一次数据访问的有效时间（the effective time）（3分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "有效访问时间为140ns。",
+    "translation": "",
+    "explanation": "快表命中时先查快表再访问一次内存，耗时 $20 + 100 = 120\\text{ns}$；快表未命中时先查快表，再访问页表，最后访问数据，共两次内存访问，耗时 $20 + 100 + 100 = 220\\text{ns}$。命中率为80%，有效访问时间为 $0.8 \\times 120 + 0.2 \\times 220 = 96 + 44 = 140\\text{ns}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2024-q015",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 15,
+    "stem": "有两个并发进程P1和P2，它们的代码分别如下。P1和P2共享变量x，请分析并列出所有可能的z和c的结果。（4分）\n```\nP1()              P2()\n{ x=3;  // A1     { x=4;  // B1\ny=5;              c=x*x;\nz=x+y;            print c;  // B2\nprint z;  // A2  }\n}\n```",
+    "options": [],
+    "answerKey": "",
+    "answerText": "z的可能取值为8或9，c的可能取值为9或16，可能的结果组合为(z,c)=(8,9)、(8,16)、(9,16)，其中(9,9)不可能出现。",
+    "translation": "",
+    "explanation": "y是P1的局部变量，恒为5。P1中x=3先于z=x+y执行，P2中x=4先于c=x*x执行，所以z只可能是3+5=8或4+5=9，c只可能是9或16。\n\n若A1先于B1执行，则B1之后x恒为4，c必为16，z取决于A1与B1的先后：z取8（A1、B1之间求值）或9（B1之后求值），得到(8,16)和(9,16)。若B1先于A1执行，则A1之后直到程序结束x恒为3，z必为8，c取决于B2与A1的先后：B2在A1之后则c取9，在A1之前则x仍为4而c取16，得到(8,9)和(8,16)。z取9要求B1在A1之后，c取9要求A1在B1之后，二者矛盾，所以(9,9)不可能出现。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2024-q016",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 16,
+    "stem": "什么是临界区？下面给出的实现两个进程互斥的算法是安全的吗？为什么？（4分）\n```\nint flag[2];\nflag[0] = flag[1] = FALSE;\nenter-critsec(i)\nint i;\n{\nwhile(flag[1-i]);\nflag[i] = TRUE;\n}\nleave-critsec(i)\nint i;\n{\nflag[i] = FALSE;\n}\nprocess i: /* i = 0 or i = 1 */\n...\nenter-critsec(i); /* 进入临界区 */\nIN CRITICAL SECTION\nleave-critsec(i); /* 离开临界区 */\n...\n```",
+    "options": [],
+    "answerKey": "",
+    "answerText": "临界区是进程中访问临界资源的程序段；该算法不安全，两个进程可能同时进入临界区，违反互斥要求。",
+    "translation": "",
+    "explanation": "临界区是指进程中访问共享变量、表格等临界资源的程序代码段，一次只允许一个进程进入执行。\n\n该算法先检查对方标志、再设置自己标志，两步之间不是原子操作：当两个进程几乎同时执行进入区代码时，可能都看到对方标志为FALSE而双双跳出等待循环，随后都把自己标志置TRUE并进入临界区，互斥被破坏。因此该算法不能保证互斥，是不安全的。正确的软件算法必须把检查与设置合并为原子动作，或增加轮转变量等仲裁机制。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2024-q017",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 17,
+    "stem": "叙述在中断控制方式中输入请求I/O处理的详细过程。（4分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "用户进程发出输入请求后阻塞等待；驱动程序启动设备后处理机继续执行；设备完成输入后发出中断，处理机转入中断处理程序取走数据并唤醒等待进程。",
+    "translation": "",
+    "explanation": "详细过程：用户进程通过系统调用提出输入请求，操作系统把请求参数送入设备驱动程序并将进程阻塞。驱动程序检查设备状态、登记请求、启动设备进行输入，然后处理机返回执行其他程序。设备完成一个字符或数据块的输入后向处理机发出中断信号，处理机暂停当前工作、保护现场，转入中断处理程序。中断处理程序从设备寄存器取走数据送入缓冲区，判断传输是否完成：若未完成则继续等待下一次中断；若完成则唤醒等待进程，把数据交给用户，恢复现场后返回。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2024-q018",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 18,
+    "stem": "给定段表\n| Segment | Base | Length |\n| --- | --- | --- |\n| 0 | 320 | 517 |\n| 1 | 3418 | 200 |\n| 2 | 1255 | 620 |\n| 3 | 1962 | 96 |\n判断以下逻辑地址是否为有效地址，如果有效就计算其对应的物理地址：（4分）\n(i) 0, 500 (ii) 1, 210 (iii) 2, 880 (iv) 3, 48",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(i)有效，物理地址820；(ii)无效，段内越界；(iii)无效，段内越界；(iv)有效，物理地址2010。",
+    "translation": "",
+    "explanation": "段式地址合法当且仅当段内偏移小于该段长度，物理地址等于段基址加偏移。(i)段0长度517，偏移500小于517，物理地址为 $320 + 500 = 820$。(ii)段1长度200，偏移210超出段界，产生越界中断，地址无效。(iii)段2长度620，偏移880超出段界，地址无效。(iv)段3长度96，偏移48小于96，物理地址为 $1962 + 48 = 2010$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2024-q019",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 19,
+    "stem": "三、综合题（共5题，55分）\n1. 设系统中有三种类型的资源（A，B，C）和五个进程（P1，P2，P3，P4，P5），A资源的数量为17，B资源的数量为5，C资源的数量为20。在T0时刻系统状态如下表所示。系统采用银行家算法来避免死锁。\n（1）T0时刻是否为安全状态？若是，讲出安全序列。（2分）\n（2）在T0时刻，若进程P2请求资源（0,3,4），能否实现资源分配？为什么？（3分）\n（3）在（2）的基础上，若进程P4请求资源（2,0,1），能否实现资源分配？为什么？（3分）\n（4）在（3）的基础上，若进程P1请求资源（0,2,0），能否实现资源分配？为什么？（3分）\n| 进程 | 最大资源需求量 | 已分配资源数量 | 系统剩余资源数量 |\n| --- | --- | --- | --- |\n|  | A B C | A B C | A B C |\n| P1 | 5 6 9 | 2 1 2 | 2 3 3 |\n| P2 | 5 3 6 | 4 0 2 |  |\n| P3 | 4 0 11 | 4 0 5 |  |\n| P4 | 4 2 5 | 2 0 4 |  |\n| P5 | 4 2 4 | 3 1 4 |  |",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）T0不是安全状态，不存在安全序列，因为P1对B的最大需求6超过了系统B资源总数5，P1永远无法完成。（2）不能分配，剩余C资源不足。（3）不能分配，试分配后系统仍不安全。（4）不能分配，试分配后系统仍不安全。",
+    "translation": "",
+    "explanation": "各进程尚需资源为：P1(3,5,7)，P2(1,3,4)，P3(0,0,6)，P4(2,2,1)，P5(1,1,0)，剩余向量为(2,3,3)。\n\n（1）P1的最大需求中B为6，而系统B资源总数只有5，无论其他进程如何释放，P1都不可能凑齐所需资源并运行完毕，因此不存在让所有进程完成的安全序列，T0不是安全状态。\n\n（2）P2请求(0,3,4)不超过它的尚需量，但剩余C只有3个，小于请求的4个，可用资源不足，不能分配，P2必须等待，系统状态保持T0不变。\n\n（3）在状态不变的基础上，P4请求(2,0,1)既不超过尚需也不超过剩余，试分配后剩余变为(0,3,2)。安全性检查：P4可完成并释放，得(4,3,7)；P5可完成，得(7,4,11)；P3可完成，得(11,4,16)；P2可完成，得(15,4,18)；但P1尚需(3,5,7)，B需要5个而剩余只有4个，无法完成。不存在安全序列，所以不能分配。\n\n（4）状态仍为T0，P1请求(0,2,0)通过初步检查，试分配后剩余变为(2,1,3)。安全性检查：P5可完成，得(5,2,7)；P4可完成，得(7,2,11)；P3可完成，得(11,2,16)；此时P2尚需(1,3,4)而B剩余仅2个，P1尚需(3,3,7)同样B不足，都无法推进。不存在安全序列，所以不能分配。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2024-q020",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 20,
+    "stem": "有4个进程P1、P2、P3、P4，进程的到达时间、CPU运行时间（CPU burst time）、和优先级如下表所示。\n| Process | Arrival time | CPU burst (ms) | Priority |\n| --- | --- | --- | --- |\n| P1 | 0 | 8 | 3 |\n| P2 | 3 | 10 | 1 |\n| P3 | 7 | 5 | 4 |\n| P4 | 10 | 25 | 5 |\n（1）如果采用最短作业优先调度算法（非抢占），画出甘特图，计算进程的平均等待时间和平均周转时间。（5分）\n（2）如果采用抢占式优先级调度方法，画出甘特图，计算进程的平均等待时间和平均周转时间。（注：优先级数值越小，调度优先级越高）（5分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）非抢占短作业优先执行次序为P1、P3、P2、P4，平均等待6ms，平均周转18ms。（2）抢占优先级执行分段为P1(0-3)、P2(3-13)、P1(13-18)、P3(18-23)、P4(23-48)，平均等待8.5ms，平均周转20.5ms。",
+    "translation": "",
+    "explanation": "（1）0时刻只有P1到达，先执行P1（0到8）。8时刻已到达P2（运行10）和P3（运行5），选最短的P3（8到13）。13时刻就绪P2（10）和P4（25），选P2（13到23）。最后执行P4（23到48）。等待时间：P1为0，P3为1，P2为10，P4为13，平均等待 $(0+1+10+13)/4 = 6\\text{ms}$。周转时间：P1为8，P3为6，P2为20，P4为38，平均周转 $(8+6+20+38)/4 = 18\\text{ms}$。\n\n（2）0到3执行P1，3时刻P2（优先级1）到达并抢占P1，P2执行到13完成。13时刻就绪P1（优先级3，剩余5）、P3（4）、P4（5），选P1执行到18完成。18时刻选P3执行到23完成。最后P4执行到48完成。周转时间：P1为18，P2为10，P3为16，P4为38，平均周转 $(18+10+16+38)/4 = 20.5\\text{ms}$。等待时间等于周转减去运行时间：P1为10，P2为0，P3为11，P4为13，平均等待 $(10+0+11+13)/4 = 8.5\\text{ms}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2024-q021",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 21,
+    "stem": "3. 某工厂有两个生产车间和一个装配车间，两个生产车间（进程）分别生产A、B两种零件，装配车间（进程）的任务是把A、B两种零件组装成产品。两个生产进程每生产一个零件后都要分别把它们送到装配车间的货架F1、F2上，F1存放零件A，F2存放零件B，F1、F2的容量均可以存放10个零件。装配进程每次从货架上取一个A零件和一个B零件，然后组装成产品。请用P、V操作对生产、装配过程进行正确管理。（12分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设置空位信号量empty1、empty2初值10，产品信号量full1、full2初值0，互斥信号量mutex1、mutex2初值1；两个生产进程分别向货架放入零件，装配进程从两个货架各取一件组装。",
+    "translation": "",
+    "explanation": "信号量定义：empty1和empty2表示货架F1、F2的空位数，初值均为10；full1和full2表示货架上已有的A、B零件数，初值均为0；mutex1和mutex2保护对两个货架的互斥访问，初值均为1。\n\n生产A进程伪代码：循环生产一个A零件，执行P(empty1)申请空位，P(mutex1)进入临界区，把零件放入F1，V(mutex1)退出临界区，V(full1)通知装配车间。生产B进程对称：生产B零件后依次执行P(empty2)、P(mutex2)、放入F2、V(mutex2)、V(full2)。\n\n装配进程伪代码：循环执行P(full1)和P(full2)等待两种零件齐备，P(mutex1)后从F1取一件A并V(mutex1)，P(mutex2)后从F2取一件B并V(mutex2)，然后V(empty1)、V(empty2)归还两个空位，最后把取到的A、B零件组装成产品。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2024-q022",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2024",
+    "groupTitle": "2024年期末B卷（软件）",
+    "numberInGroup": 22,
+    "stem": "4. 给定一个磁盘I/O请求序列，65，68，49，28，100，170，160，48，194。柱面范围为0—199，磁头目前处于柱面110。为了满足I/O请求序列，分别使用以下方法计算磁头移动的距离。（注：写出计算过程）（10分）\n（1）最短寻道时间优先方法。\n[注：原卷B-9页缺失，本题第（2）问无法收录。]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最短寻道优先服务次序为100、68、65、49、48、28、160、170、194，磁头共移动248个柱面。",
+    "translation": "",
+    "explanation": "从柱面110出发：最近的是100（移动10）；从100出发最近的是68（移动32）；从68出发最近的是65（移动3）；从65出发最近的是49（移动16）；从49出发最近的是48（移动1）；从48出发最近的是28（移动20）；从28出发剩余请求都较远，最近的是160（移动132）；从160出发最近的是170（移动10）；最后服务194（移动24）。总移动距离为 $10+32+3+16+1+20+132+10+24 = 248$ 个柱面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末B卷（软件）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2025-q001",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 1,
+    "stem": "一、选择题（请选择最佳答案。共20分，共10道题，每题2分）\n1. 在操作系统中，对信号量S的P操作原语的定义中，使进程进入相应阻塞队列等待的条件是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "S>0"
+      },
+      {
+        "key": "B",
+        "text": "S=0"
+      },
+      {
+        "key": "C",
+        "text": "S<0"
+      },
+      {
+        "key": "D",
+        "text": "S<>0"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "S<0",
+    "translation": "",
+    "explanation": "P操作的定义是先把信号量减1，若结果小于0则把进程阻塞并插入等待队列。S大于0表示还有可用资源，进程可继续执行；S等于0是刚好分配完、尚无等待的临界点；S小于0的绝对值才代表等待进程数。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2025-q002",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 2,
+    "stem": "2. 按照作业到达的先后次序调度作业，排队等待时间最长的作业被优先调度，这是指（ ）调度算法。",
+    "options": [
+      {
+        "key": "A",
+        "text": "先来先服务法"
+      },
+      {
+        "key": "B",
+        "text": "短作业优先法"
+      },
+      {
+        "key": "C",
+        "text": "时间片轮转法"
+      },
+      {
+        "key": "D",
+        "text": "优先级法"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "先来先服务法",
+    "translation": "",
+    "explanation": "按到达先后调度、等待最久者优先，正是先来先服务的定义。短作业优先按运行时间长短选择，时间片轮转按固定片长轮流执行，优先级法按优先级高低选择，都不符合题干描述。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2025-q003",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 3,
+    "stem": "3. 批处理系统的主要缺点是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "CPU的利用率不高"
+      },
+      {
+        "key": "B",
+        "text": "缺少交互性"
+      },
+      {
+        "key": "C",
+        "text": "不具备并行性"
+      },
+      {
+        "key": "D",
+        "text": "系统吞吐量小"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "缺少交互性",
+    "translation": "",
+    "explanation": "批处理系统资源利用率高、吞吐量大，作业之间可以并发执行，但用户把作业提交后在运行期间无法干预，缺少人机交互，这是它最主要的缺点。故A、C、D三项都不成立，选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2025-q004",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 4,
+    "stem": "4. 死锁避免方法中，关于安全状态和非安全状态，下面的描述正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "安全状态是没有死锁的状态，非安全状态是有可能死锁的状态"
+      },
+      {
+        "key": "B",
+        "text": "安全状态是没有死锁的状态，非安全状态是有死锁的状态"
+      },
+      {
+        "key": "C",
+        "text": "安全状态是可能有死锁的状态，非安全状态也可能有死锁的状态"
+      },
+      {
+        "key": "D",
+        "text": "安全状态是可能没有死锁的状态，非安全状态是有死锁的状态"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "安全状态是没有死锁的状态，非安全状态是有可能死锁的状态",
+    "translation": "",
+    "explanation": "安全状态意味着存在一个安全序列让所有进程顺利完成，因此一定不会死锁；非安全状态只是不存在这样的保证，系统可能死锁也可能侥幸完成，并非必然死锁。B、D两项把非安全等同于必然死锁，C项把安全说成可能死锁，都错误。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2025-q005",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 5,
+    "stem": "5. 在UNIX系统中，某文件的使用权限设置为754，则表示（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "文件主可读、写、执行"
+      },
+      {
+        "key": "B",
+        "text": "同组用户仅能读"
+      },
+      {
+        "key": "C",
+        "text": "其他用户可读、写、执行"
+      },
+      {
+        "key": "D",
+        "text": "同组用户仅能写"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "文件主可读、写、执行",
+    "translation": "",
+    "explanation": "754中7对应文件主（读4加写2加执行1），5对应同组用户（读加执行），4对应其他用户（只读）。A项正确描述了文件主的权限；B、D两项对同组用户（应为读和执行）的描述错误；C项错把其他用户（只读）说成全部权限。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2025-q006",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 6,
+    "stem": "6. 在单CPU的系统中，若干程序的并发执行是由（ ）实现的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "用户"
+      },
+      {
+        "key": "B",
+        "text": "调度器"
+      },
+      {
+        "key": "C",
+        "text": "进程"
+      },
+      {
+        "key": "D",
+        "text": "编译程序"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "调度器",
+    "translation": "",
+    "explanation": "单CPU在同一时刻只能执行一个程序，多个程序的并发依靠调度器分时切换处理机来实现。用户不参与底层调度，进程是调度的对象而非调度手段，编译程序只负责翻译代码。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2025-q007",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 7,
+    "stem": "7. 数据库文件的逻辑结构形式是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "字符流式文件"
+      },
+      {
+        "key": "B",
+        "text": "档案文件"
+      },
+      {
+        "key": "C",
+        "text": "记录式文件"
+      },
+      {
+        "key": "D",
+        "text": "只读文件"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "记录式文件",
+    "translation": "",
+    "explanation": "数据库文件由一条条结构相同的记录组成，每条记录又含若干数据项，属于典型的记录式文件结构。字符流式文件是无结构的字节序列，档案文件强调长期保存属性，只读文件说的是存取权限而非逻辑结构。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2025-q008",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 8,
+    "stem": "8. 下列中断中，可能要人工介入的中断是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "程序性中断"
+      },
+      {
+        "key": "B",
+        "text": "时钟中断"
+      },
+      {
+        "key": "C",
+        "text": "输入输出中断"
+      },
+      {
+        "key": "D",
+        "text": "硬件故障中断"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "硬件故障中断",
+    "translation": "",
+    "explanation": "硬件故障（如电源异常、存储器校验错）往往需要人工检修或更换部件才能排除。程序性中断、时钟中断和输入输出中断都由操作系统常规处理，不需要人工介入。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2025-q009",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 9,
+    "stem": "9. 最容易形成很多小碎片的可变分区算法是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "首次适应算法"
+      },
+      {
+        "key": "B",
+        "text": "最佳适应算法"
+      },
+      {
+        "key": "C",
+        "text": "位示图法"
+      },
+      {
+        "key": "D",
+        "text": "最差适应算法"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "最佳适应算法",
+    "translation": "",
+    "explanation": "最佳适应每次选择能容纳请求的最小空闲区，剩下的零头极小且难以再利用，长期运行会积累大量小碎片。首次适应按地址顺序取第一块够用的分区，碎片相对集中；最差适应故意取最大分区，剩余块仍较大；位示图是空闲管理方式而非分区放置算法。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2025-q010",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 10,
+    "stem": "10. 在页式存储管理系统中，整个系统的页表个数是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "与运行的程序数目相同"
+      },
+      {
+        "key": "D",
+        "text": "和装入主存的进程个数相同"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "和装入主存的进程个数相同",
+    "translation": "",
+    "explanation": "页式管理为每个进程建立一张页表，页表是进程地址映射的私有数据。只有已装入主存、拥有地址空间的进程才有对应的页表，因此系统页表总数等于装入主存的进程个数。A、B两项数量固定不对，C项把尚未装入的程序也计入，不准确。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2025-q011",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 11,
+    "stem": "二、简答题（20分，共4题，每题5分）\n1. 什么是文件的物理结构，请简述几种典型的文件物理结构，并分析不同结构的优劣？（5分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "文件物理结构是文件在存储设备上的存放方式，典型结构有连续、链接和索引三种：连续结构读写快但扩展难，链接结构扩展易但只适合顺序访问，索引结构随机访问快但索引本身有开销。",
+    "translation": "",
+    "explanation": "文件的物理结构指文件内容在磁盘等存储设备上的组织和存放方式。连续结构把文件存放在一组连续盘块中，优点是顺序和随机访问都快、支持直接存取，缺点是创建时需预知大小、扩展和紧缩困难。链接结构把离散盘块用指针串成链，优点是无需连续空间、扩展容易、空间利用率高，缺点是只适合顺序访问、随机访问慢且指针损坏会断链。索引结构用专门的索引块登记文件所有盘块号，优点是随机访问快、增删灵活，缺点是索引块本身占用空间、小文件开销相对较大。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2025-q012",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 12,
+    "stem": "2. 什么是虚存管理，请简述其核心思想，以及虚存能带来的好处和优势。（5分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "虚存管理是基于局部性原理、只把部分程序装入内存并在需要时自动调页的技术；它让程序摆脱内存容量限制，提高内存利用率和系统并发度。",
+    "translation": "",
+    "explanation": "虚存管理的核心思想是程序装入时不必全部进入内存，运行时若访问的页不在内存则由操作系统自动调入，不用的页调出到外存。它的理论基础是程序执行的局部性原理，即近期和邻近的代码数据会被反复访问。\n\n虚存的好处：用户可用远大于实际内存的地址空间，不必考虑覆盖和内存容量限制；内存中可同时容纳更多进程，提高了处理机利用率和系统吞吐量；各进程地址空间相互隔离，存储保护和共享都更方便；程序员从手工覆盖中解放出来，编程更简单。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2025-q013",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 13,
+    "stem": "3. 有哪几种典型的I/O控制方式，它们各有什么特点？请简述之。（5分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "四种典型I/O控制方式是程序直接控制、中断控制、直接存储器存取和通道控制，处理机干预逐级减少，效率和硬件代价逐级提高。",
+    "translation": "",
+    "explanation": "程序直接控制方式由处理机循环测试设备状态并逐字传送数据，简单但处理机长期忙等。 中断控制方式允许设备就绪后以中断通知处理机，处理机与设备并行工作，但每次传送仍要经过处理机且中断开销较大。直接存储器存取方式由专用控制器在内存与设备间成批传送数据，处理机只在开始和结束时干预，适合高速块设备。通道控制方式由通道执行通道程序独立完成I/O操作，处理机干预最少，能同时控制多台设备，但硬件最复杂、代价最高。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2025-q014",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 14,
+    "stem": "4. 一个共享变量x，被初始化为0。四个并发进程W，X，Y，Z。其中：\n（1）进程W，X从内存中读取x，对其进行加1操作（x=x+1），并将更新后的x的值写回内存；\n（2）进程Y，Z从内存读取x的值，对其进行减2操作(x=x-2)，并将更新后的值协会内存。\n为此，设置信号量S，并且每个进程在从内存读取x前执行信号量S的P操作，在将更新写回内存后执行S的V操作。信号量S的初值设置为2。请问在四个进程均执行完毕的情况下，可能的x的最大值是多少？请详细分析，给出具体理由。（5分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "x的最大值是2。",
+    "translation": "",
+    "explanation": "每个进程的操作都是读出x、加减、写回三步，信号量初值2允许最多两个进程同时处于读出未写回的临界段，交错执行会丢失更新。加1操作只有W和X两次：第一次加1最多把x从0写成1，第二次加1读到1再写成2，不可能更大，因为写出3需要先读到2而读到2又需要已经写出2，超出两次加1操作的能力。\n\n达到2的执行序列是：W读0、写1后退出；X读1（此时临界段只有X）；Y读1、写负1后退出；Z读负1、写负3后退出；最后X把读到的1加1写成2。整个过程同时处于临界段的进程从未超过2个，符合信号量约束，而Y、Z的减2更新都被X最后的写回覆盖，最终x为2。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2025-q015",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 15,
+    "stem": "三、（10分）系统某时刻的资源分配图如下：[原卷附图：E78403988F0256F19BACA65CF9383DE9.png，图中R1至R5各有1个资源实例；分配关系为R1分配给P2、R2分配给P4、R3分配给P3、R4分配给P5、R5分配给P1；请求关系为P1请求R1、P2请求R2和R3、P3请求R4、P5请求R5，P4无未满足请求]\n（1）请构造资源分配情况的矩阵表示（计算Allocation，Request，Available）\n（2）请给出死锁检测的步骤，并确定是否有死锁。如果存在死锁，请指出参与死锁的进程集合。\n注意：需要给出详细分析过程，否则有丢分风险。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）分配矩阵中P1至P5各占有一个资源，请求矩阵中P1请求R1、P2请求R2和R3、P3请求R4、P5请求R5，可用向量全零。（2）存在死锁，参与死锁的进程集合为{P1,P2,P3,P5}，P4可以顺利完成。",
+    "translation": "",
+    "explanation": "（1）按进程P1到P5、资源R1到R5的顺序，分配矩阵每行依次为：P1占用R5，P2占用R1，P3占用R3，P4占用R2，P5占用R4。请求矩阵每行依次为：P1请求R1，P2请求R2和R3，P3请求R4，P4无请求，P5请求R5。5个资源各只有1个实例且全部被占用，可用向量为(0,0,0,0,0)。\n\n（2）死锁检测：工作向量初值为(0,0,0,0,0)。只有P4的请求为空，不大于工作向量，标记P4完成并归还R2，工作向量变为(0,1,0,0,0)。此时P2还请求R3但R3无可用，P1请求R1无可用，P3请求R4无可用，P5请求R5无可用，没有任何未完成进程的请求能被满足，检测结束。P1、P2、P3、P5处于请求与保持的环路中，存在死锁，死锁进程集合为{P1,P2,P3,P5}。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2025-q016",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 16,
+    "stem": "四、（15分）6个进程的到达时间和执行时间如下表所示：\n| 进程ID | 进程到达时间 | 进程执行时间（Burst time） |\n| --- | --- | --- |\n| P1 | 5 | 5 |\n| P2 | 4 | 6 |\n| P3 | 3 | 7 |\n| P4 | 1 | 9 |\n| P5 | 2 | 2 |\n| P6 | 6 | 3 |\n请分别进行如下调度，给出调度过程和计算依据，计算调度的平均等待时间。\n（1）FCFS调度\n（2）SJF调度\n（3）最短剩余时间优先调度\n（4）轮转调度（时间片=3）\n注意：需给出详细过程和计算依据。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）先来先服务平均等待约12.67。（2）短作业优先平均等待10.5。（3）最短剩余时间优先平均等待约8.17。（4）时间片为3的轮转调度平均等待16。",
+    "translation": "",
+    "explanation": "（1）按到达顺序执行P4、P5、P3、P2、P1、P6。P4在1到10执行，P5在10到12执行，P3在12到19执行，P2在19到25执行，P1在25到30执行，P6在30到33执行。等待时间分别为P4为0、P5为8、P3为9、P2为15、P1为20、P6为24，平均等待 $(0+8+9+15+20+24)/6 \\approx 12.67$。\n\n（2）1时刻只有P4到达，先执行P4到10时刻。此后P5（运行2）最短，10到12执行；接着P6（运行3）最短，12到15执行；接着P1（运行5），15到20执行；接着P2（运行6），20到26执行；最后P3（运行7），26到33执行。等待时间分别为P4为0、P5为8、P6为6、P1为10、P2为16、P3为23，平均等待 $(0+8+6+10+16+23)/6 = 10.5$。\n\n（3）1到2执行P4，2时刻P5（运行2）剩余最短，抢占并在2到4完成。4时刻P2（运行6）最短，执行到6时刻。6时刻P6（运行3）到达且剩余最短，执行到9完成。9时刻P2剩余4最短，执行到13完成。13时刻P1（运行5）最短，执行到18完成。18时刻P3（运行7）最短，执行到25完成。最后P4从25执行到33完成。等待时间为周转减运行：P1为8、P2为3、P3为15、P4为23、P5为0、P6为0，平均等待 $(8+3+15+23+0+0)/6 \\approx 8.17$。其中5时刻P1与P2剩余同为5，按先到达的P2优先，取另一 tie-break 不影响平均值。\n\n（4）时间片为3，新到达进程按到达顺序排在轮转进程之前入队。P4在1到4执行（剩余6），P2在4到7执行（剩余3），P4在7到10执行（剩余3），P5在10到12完成，P3在12到15执行（剩余4），P1在15到18执行（剩余2），P6在18到21完成，P2在21到24完成，P4在24到27完成，P3在27到30执行（剩余1），P1在30到32完成，P3在32到33完成。等待时间分别为P1为22、P2为14、P3为23、P4为17、P5为8、P6为12，平均等待 $(22+14+23+17+8+12)/6 = 16$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2025-q017",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 17,
+    "stem": "五、（10分）某请求分页系统，用户空间为32KB，每个页面1KB，主存16KB。某用户程序分配了4个物理块，采用FIFO置换算法，该程序有7页长，顺序访问了0、1、2、5页之后，该用户进程的页表如下：\n| 逻辑页号 | 物理页号 | 是否在TLB | 是否在内存 |\n| --- | --- | --- | --- |\n| 0 | 8 | 是 | 是 |\n| 1 | 7 | 是 | 是 |\n| 2 | 4 | 否 | 是 |\n| 3 | 10 | 否 | 否 |\n| 4 | 5 | 否 | 否 |\n| 5 | 3 | 是 | 是 |\n| 6 | 2 | 否 | 否 |\n（1）计算两个逻辑地址：0AC5H、1AC5H对应的物理地址。\n（2）已知主存的一次存取为150ns，缺页中断时间25ms，对于TLB表（快表）的查询时间可以忽略，则访问上述两个逻辑地址共耗费多少时间？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）0AC5H对应的物理地址是12C5H，1AC5H发生缺页，调入后物理地址是22C5H。（2）两次访问共耗费约25.0006ms。",
+    "translation": "",
+    "explanation": "页面1KB即1024字节，页号等于逻辑地址除以1024取整，页内偏移为余数。\n\n（1）0AC5H即十进制2757，页号为2，偏移为709。页2在内存，对应物理页4，物理地址为 $4 \\times 1024 + 709 = 4805$，即12C5H。1AC5H即十进制6853，页号为6，偏移为709。页6不在内存，发生缺页中断；按先进先出淘汰最早装入的页0，页6装入物理页8，调入后物理地址为 $8 \\times 1024 + 709 = 8901$，即22C5H。\n\n（2）访问0AC5H时页表项不在快表中，需一次访存查页表加一次访存取数据，共300ns。访问1AC5H时先耗费25ms处理缺页中断，调入后再用300ns查页表并取数据。两次访问共耗费 $25\\text{ms} + 600\\text{ns} \\approx 25.0006\\text{ms}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2025-q018",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 18,
+    "stem": "六、（15分）理发店里有一位理发师、一把理发椅和n把供等候理发的顾客坐的椅子：\n- 如果没有顾客，理发师便在理发椅上睡觉\n- 一个顾客到来时，它必须叫醒理发师\n- 如果理发师正在理发时又有顾客来到，则如果有空椅子可坐，就坐下来等待，否则就离开\n（1）请用信号量及其P/V操作求解该同步问题；\n（2）如果考虑有k位理发师和k把理发椅，请尝试给出基于信号量的同步解决方案。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）设互斥信号量mutex保护等待计数，同步信号量customers唤醒理发师、barber通知顾客就座理发，顾客先抢等候椅再接受服务。（2）把理发椅计数为k的资源信号量与顾客队列结合，多位理发师并发服务，顾客按序就座。",
+    "translation": "",
+    "explanation": "（1）信号量定义：mutex初值1，保护等待人数计数waiting；customers初值0，表示等待的顾客数，用于唤醒理发师；barber初值0，表示理发师就绪，用于通知顾客上理发椅；waiting初值0。\n\n顾客进程：执行P(mutex)，若waiting等于n则V(mutex)后离开；否则waiting加1，V(mutex)，V(customers)唤醒理发师，P(barber)等待上椅，接受理发，结束后P(mutex)把waiting减1并V(mutex)。理发师进程：循环执行P(customers)等待顾客（无顾客时睡眠），V(barber)通知一位顾客上椅，为其理发。\n\n（2）k位理发师方案：增设理发椅资源信号量chairs初值k，表示空闲理发椅数；保留customers计数等待顾客，mutex保护waiting。顾客进程抢到等候椅后执行P(chairs)等待空闲理发椅，再执行V(customers)通知理发师群体，上椅后把waiting减1。理发师进程共k个并发执行，循环执行P(customers)领取一位顾客，为其理发，结束后执行V(chairs)归还理发椅。多位理发师通过customers队列自然分担顾客，互不干扰。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2025-q019",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2025",
+    "groupTitle": "2025年期末B卷（软件）",
+    "numberInGroup": 19,
+    "stem": "七、（10分）请仔细阅读下述程序，假设该程序已经在Linux环境下成功编译并执行。\n```\nmain()\n{\nint x, y, count;\ncount = 1; x = 10; y = 10;\nwhile (count < 3)\n{\nif (x != 0) {\nx = fork(); y = y + 10; }\nelse {\nx = fork(); y = y + 50; }\nprintf(\"y = %d\", y);\ncount = count + 1;\n}\n}\n```\n请问：\n（1）程序执行过程中，包括主进程在内，共有多少个进程被创建？请简要绘制进程的父子关系图。\n（2）程序会输出怎样的信息。请给出详细理由。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）共创建4个进程：主进程创建两个子进程，先创建的子进程又创建一个子进程。（2）共输出6行：两个y=20、两个y=30、两个y=70，行间交错顺序不确定。",
+    "translation": "",
+    "explanation": "（1）主进程第一轮循环时x为10，进入成立分支，创建子进程C1，父子y都变为20。第二轮循环主进程x为子进程号（非零），再创建子进程C2，y变为30；C1的x为0，进入否则分支，创建子进程C3，y变为70。C2和C3创建时count已为2，各执行一轮即退出，不再创建进程。父子关系为：主进程的孩子是C1和C2，C1的孩子是C3，共4个进程。\n\n（2）每个进程每轮循环打印一次。主进程打印y=20和y=30各一次；C1继承y=10，第一轮打印y=20，第二轮走否则分支打印y=70；C2继承主进程第二轮创建时的y=20，加10后打印y=30；C3继承C1第二轮创建时的y=20，加50后打印y=70。合计6行输出，其中y=20、y=30、y=70各出现两次，具体交错顺序取决于进程调度，不确定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末B卷（软件）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2026-q001",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 1,
+    "stem": "一.选择\n1.下列关于进程和线程的说法，错误的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "同一个进程内的多个线程共享该进程的地址空间"
+      },
+      {
+        "key": "B",
+        "text": "线程切换的开销一般小于进程"
+      },
+      {
+        "key": "C",
+        "text": "一个进程至少包含一个线程"
+      },
+      {
+        "key": "D",
+        "text": "线程崩溃不会导致其所属的整个进程崩溃"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "线程崩溃不会导致其所属的整个进程崩溃。",
+    "translation": "",
+    "explanation": "同一进程的线程共享地址空间和打开文件等资源，一个线程崩溃（如非法内存访问）会破坏共享状态，导致整个进程终止，D项错误。A项正确，共享地址空间正是线程区别于进程的特征。B项正确，线程切换无需切换地址空间，开销较小。C项正确，进程创建时至少有一个主线程。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2026-q002",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 2,
+    "stem": "2.下列属于破坏“请求与保持”条件的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "进程在运行前一次性申请所有所需资源"
+      },
+      {
+        "key": "B",
+        "text": "允许进程抢占其他进程正在使用的资源"
+      },
+      {
+        "key": "C",
+        "text": "为所有资源编号，进程按照编号递增来申请资源"
+      },
+      {
+        "key": "D",
+        "text": "当进程申请新资源失败，释放所有已有资源"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "进程在运行前一次性申请所有所需资源。",
+    "translation": "",
+    "explanation": "请求与保持指进程保持已占资源的同时请求新资源。A项静态预分配让进程运行前一次备齐资源，运行期间不再请求，从根本上消除了请求与保持的情形。B项允许抢占破坏的是不可剥夺条件，C项资源编号递增破坏的是循环等待条件。D项申请失败即释放已占资源在部分教材中也归为破坏请求与保持的动态做法，但本题最经典、最无争议的对应是A。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2026-q003",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 3,
+    "stem": "3.下列会产生外部碎片的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "段式存储、固定分区存储"
+      },
+      {
+        "key": "B",
+        "text": "页式存储、动态分区存储"
+      },
+      {
+        "key": "C",
+        "text": "段式存储、动态分区存储"
+      },
+      {
+        "key": "D",
+        "text": "段页式存储、固定分区存储"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "段式存储、动态分区存储",
+    "translation": "",
+    "explanation": "外部碎片是内存中散布的、因不连续而无法利用的小空闲区。段式存储按段分配、段长不等，动态分区按需切割，回收后都会留下离散小空闲区，两者都产生外部碎片。页式和段页式以固定大小的页为单位分配，只在页内留下内部碎片；固定分区只在分区内部产生内部碎片。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2026-q004",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 4,
+    "stem": "4.8个并发进程竞争某类资源，每个进程需要6个此类资源，则最少有（）个资源可以避免死锁？",
+    "options": [
+      {
+        "key": "A",
+        "text": "39"
+      },
+      {
+        "key": "B",
+        "text": "40"
+      },
+      {
+        "key": "C",
+        "text": "41"
+      },
+      {
+        "key": "D",
+        "text": "42"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "41",
+    "translation": "",
+    "explanation": "设进程数为n，每个进程最多需要m个资源，则资源数达到 $n \\times (m-1) + 1$ 时可保证不死锁：即使每个进程都占有了m-1个，还剩1个可让任一进程凑齐并完成，完成后释放的资源又能让其余进程依次完成。代入n=8、m=6，得 $8 \\times 5 + 1 = 41$。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2026-q005",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 5,
+    "stem": "5.位示图法可以用于（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "磁盘空闲盘块的分配与回收"
+      },
+      {
+        "key": "B",
+        "text": "页式存储中主存空闲块的分配与回收"
+      },
+      {
+        "key": "C",
+        "text": "文件目录的查找"
+      },
+      {
+        "key": "D",
+        "text": "页式存储法虚拟内存管理中的页面置换"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "磁盘空闲盘块的分配与回收。",
+    "translation": "",
+    "explanation": "位示图用一位表示一个盘块的占用状态，是管理磁盘空闲块的经典方法，分配回收只需修改对应位。主存空闲块管理常用空闲链表，文件目录查找依赖目录项结构，页面置换由置换算法决定，都不是位示图法的典型用途。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2026-q006",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 6,
+    "stem": "6.Linux操作系统中，要将文件test.sh设为所有者可读、可写、可执行，同组用户可读、可执行，其他用户可读。下列命令正确的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "chmod 764 test.sh"
+      },
+      {
+        "key": "B",
+        "text": "chmod 754 test.sh"
+      },
+      {
+        "key": "C",
+        "text": "chmod 654 test.sh"
+      },
+      {
+        "key": "D",
+        "text": "chmod 755 test.sh"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "chmod 754 test.sh",
+    "translation": "",
+    "explanation": "读为4、写为2、执行为1。所有者可读可写可执行是7，同组可读可执行是5，其他用户可读是4，组合为754。A项同组为读写，C项所有者缺执行，其他用户缺读且多了执行，D项其他用户多了执行，都不符合。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2026-q007",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 7,
+    "stem": "7.下列关于系统调用的说法错误的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "系统调用是应用程序请求操作系统内核服务的接口"
+      },
+      {
+        "key": "B",
+        "text": "进程通过系统调用从用户态转换为内核态"
+      },
+      {
+        "key": "C",
+        "text": "打开文件、创建进程、网络通信都属于系统调用"
+      },
+      {
+        "key": "D",
+        "text": "系统调用和普通函数调用一样，都在用户态执行，效率更高"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "系统调用和普通函数调用一样，都在用户态执行，效率更高。",
+    "translation": "",
+    "explanation": "系统调用通过陷入指令进入内核态执行，涉及上下文切换，开销大于普通函数调用，D项完全说反。A项是系统调用的定义，B项描述了用户态到内核态的转换，C项列举的都是典型系统调用。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2026-q008",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 8,
+    "stem": "8.关于并发和并行，下列说法正确的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "并行是指多个任务在同一时间段交替执行"
+      },
+      {
+        "key": "B",
+        "text": "并发必须依赖多核CPU"
+      },
+      {
+        "key": "C",
+        "text": "并行是指多个任务在同一时刻同时执行"
+      },
+      {
+        "key": "D",
+        "text": "单核CPU既可以实现并行，又可以实现并发"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "并行是指多个任务在同一时刻同时执行。",
+    "translation": "",
+    "explanation": "并行指同一时刻真正同时执行，需要多个处理单元；并发指同一时间段内交替推进，单核靠分时切换即可实现。A项把并行说成并发，B项误以为并发需要多核，D项误以为单核能并行。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2026-q009",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 9,
+    "stem": "9.下列关于操作系统结构，说法正确的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "模块化结构设计简单，各模块间无依赖关系"
+      },
+      {
+        "key": "B",
+        "text": "分层式结构中高层依赖底层，底层不依赖高层"
+      },
+      {
+        "key": "C",
+        "text": "微内核结构将所有功能都放在内核中，执行效率高"
+      },
+      {
+        "key": "D",
+        "text": "整体式结构扩展性强，便于修改与维护"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "分层式结构中高层依赖底层，底层不依赖高层。",
+    "translation": "",
+    "explanation": "分层结构按单向依赖组织，高层调用底层服务而不反向依赖，B项正确。A项错误，模块间通过接口协作，依赖关系依然存在。C项错误，微内核恰恰把大部分功能移到用户态服务，内核只保留最基本机制。D项错误，整体式结构牵一发而动全身，扩展和维护困难。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2026-q010",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 10,
+    "stem": "10.一个阻塞进程等待的事件完成，会变为（）状态",
+    "options": [
+      {
+        "key": "A",
+        "text": "就绪"
+      },
+      {
+        "key": "B",
+        "text": "挂起"
+      },
+      {
+        "key": "C",
+        "text": "运行"
+      },
+      {
+        "key": "D",
+        "text": "终止"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "就绪",
+    "translation": "",
+    "explanation": "阻塞进程被唤醒后只是具备了运行条件，还要进入就绪队列等待调度程序选中，不能直接运行。挂起是换出内存的特殊状态，终止是进程结束，都不符合题意。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-os-exam-2026-q011",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 11,
+    "stem": "二.简答\n1.一个树形文件系统，根目录为/，下面有home,bin等子目录。home中有两个用户目录，alice和bob。\n（1）什么是绝对路径和相对路径？\n（2）如果alice在自己的用户目录下又创建了一个node.txt文件，这个文件的绝对路径是什么？\n（3）如果当前工作目录是/home/bob，想要使用相对路径访问（2）中创建的文件，相对路径是什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）绝对路径从根目录写起，相对路径从当前工作目录写起。（2）/home/alice/node.txt。（3）../alice/node.txt。",
+    "translation": "",
+    "explanation": "（1）绝对路径是从根目录出发的完整路径，与当前工作目录无关；相对路径是以当前工作目录为起点到达目标的路径，随工作目录变化。\n\n（2）alice的用户目录是/home/alice，在其中创建node.txt后，绝对路径为/home/alice/node.txt。\n\n（3）当前目录是/home/bob，先用..回到上级目录/home，再进入alice找到文件，相对路径为../alice/node.txt。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2026-q012",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 12,
+    "stem": "2.简要回答下列关于进程的问题。\n（1）如果一个系统中没有运行态的进程，那么一定没有就绪态的进程吗？\n（2）如果一个系统中既没有运行态的进程又没有就绪态的进程，那么这个系统中一定没有进程吗？\n（3）如果使用优先级调度方式，那么当前运行的进程一定是这个系统中优先级最高的进程吗？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）不一定。（2）不一定，进程可能全部处于阻塞态。（3）不一定，非抢占式调度下低优先级进程可先运行。",
+    "translation": "",
+    "explanation": "（1）不一定。稳定运行时无运行态往往意味着就绪队列也空，但状态转换瞬间（如进程刚阻塞、调度程序尚未选中新进程）会出现有就绪而无运行的情况；多处理机上某处理机空闲时就绪队列也可能非空。\n\n（2）不一定。运行态和就绪态都空，只能说明没有可运行的进程，系统中完全可以存在多个因等待输入输出等事件而阻塞的进程。\n\n（3）不一定。非抢占式优先级调度中，先运行的低优先级进程不会被后到达的高优先级进程抢占；即使抢占式调度，也只保证运行的是已到达进程中优先级最高的，尚未到达的更高优先级进程不在比较范围内。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2026-q013",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 13,
+    "stem": "3.分页式存储。逻辑地址为16位，页面大小为4096个字节，逻辑页面与物理块号的对应关系为：1-10，2-11，3-12。若逻辑地址为2A5FH，对应物理地址是什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "物理地址是BA5FH。",
+    "translation": "",
+    "explanation": "页面4096字节即 $2^{12}$ 字节，页内偏移占12位，16位逻辑地址中高4位为页号。2A5FH的页号为2，偏移为A5FH。页2对应物理块11，物理地址为 $11 \\times 4096 + 0xA5F = 0xB000 + 0xA5F = 0xBA5F$，即BA5FH。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2026-q014",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 14,
+    "stem": "4.分页式存储和段页式存储，在没有缺页的情况下，想要访问一个内存中的指令或数据，分别需要访问几次内存？并简述具体过程。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "分页需访问内存2次，段页式需访问内存3次。",
+    "translation": "",
+    "explanation": "分页存储：第一次访存查页表，用页号找到对应物理块号并与页内偏移拼接成物理地址；第二次访存按物理地址取出指令或数据，共2次。\n\n段页式存储：第一次访存查段表，用段号找到该段页表的基址并做段长检查；第二次访存查该段的页表，用页号找到物理块号并拼接物理地址；第三次访存按物理地址取指令或数据，共3次。若有快表且命中，可省去查表访存。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2026-q015",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 15,
+    "stem": "5.简述DMA方法的基本原理和其相对中断方法的主要优势。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "直接存储器存取由专用控制器在外设与内存间成批搬运数据，处理机只在开始和结束时干预；相比中断方式大幅减少处理机干预次数，适合高速块设备。",
+    "translation": "",
+    "explanation": "基本原理：处理机向DMA控制器写入传送方向、内存地址和字节数后启动传送，此后数据在控制器主持下直接在外设与内存之间成批传输，不经过处理机；全部传完后控制器发出一次中断通知处理机收尾。\n\n相对中断方式的优势：中断方式每传送一个字符或一个字就要中断处理机一次，频繁中断开销大；DMA把一整块数据的传送合并为开始和结束两次干预，处理机可并行执行其他任务，数据传输率更高，特别适合磁盘等高速块设备。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2026-q016",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 16,
+    "stem": "三.有三个进程需要互斥地使用扫描仪来读取数据。扫描仪只有一台。\nP1进程使用扫描仪读取数据m，P2进程使用扫描仪读取数据n，P3进程使用扫描仪读取数据p。\n然后P1进程计算A=m+n，P2进程计算B=m-n，P3进程计算C=A+B+p。\n最后P3进程将ABC都使用打印机输出。\n使用信号量来处理上述互斥和同步关系。写出每个信号量的定义、初始值，并写出每个进程的伪代码。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设互斥信号量mutex初值1保护扫描仪，同步信号量sm、sn、sa、sb初值0分别表示m、n、A、B就绪；三个进程先互斥读数，再按数据依赖先后计算，最后由P3打印。",
+    "translation": "",
+    "explanation": "信号量定义：mutex初值1，保证同时只有一台扫描仪被使用；sm初值0，表示m已读入；sn初值0，表示n已读入；sa初值0，表示A已算出；sb初值0，表示B已算出。\n\nP1进程伪代码：执行P(mutex)，用扫描仪读取m，执行V(mutex)，然后V(sm)通知m就绪；执行P(sn)等待n就绪，计算A=m+n，执行V(sa)通知A就绪。\n\nP2进程伪代码：执行P(mutex)，用扫描仪读取n，执行V(mutex)，然后V(sn)通知n就绪；执行P(sm)等待m就绪，计算B=m-n，执行V(sb)通知B就绪。P1与P2都是先释放自己读到的数据再等待对方数据，不会死锁。\n\nP3进程伪代码：执行P(mutex)，用扫描仪读取p，执行V(mutex)；执行P(sa)等待A，执行P(sb)等待B，计算C=A+B+p，最后用打印机输出A、B、C。打印机只有P3使用，无需另设互斥信号量。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2026-q017",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 17,
+    "stem": "四.请求分页机制。一个页有100个字节。一个进程依次需要访问以下地址：（分配了4个物理块，初始物理块都为空。）\n357 159 675 152 287 963 1325 1527 296 713 412 421 1398 755 145\n（1）写出这个进程需要依次访问的页号序列。\n（2）分别使用FIFO、LRU、OPT算法来进行页面置换，计算每一种的缺页次数和缺页率。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）页号序列为3、1、6、1、2、9、13、15、2、7、4、4、13、7、1。（2）先进先出缺页10次（66.7%），最近最少使用缺页11次（73.3%），最佳置换缺页9次（60%）。",
+    "translation": "",
+    "explanation": "（1）页号等于地址除以100取整：357对应3，159对应1，675对应6，152对应1，287对应2，963对应9，1325对应13，1527对应15，296对应2，713对应7，412对应4，421对应4，1398对应13，755对应7，145对应1。共15次访问。\n\n（2）先进先出按进入顺序淘汰：装入3、1、6，命中1，装入2，访问9淘汰3，访问13淘汰1，访问15淘汰6，命中2，访问7淘汰2，访问4淘汰9，命中4、13、7，访问1淘汰13。共缺页10次，缺页率 $10/15 \\approx 66.7\\%$。\n\n最近最少使用淘汰最久未访问的页：装入3、1、6，命中1，装入2，访问9淘汰3，访问13淘汰6，访问15淘汰1，命中2，访问7淘汰9，访问4淘汰13，命中4，访问13淘汰15，命中7，访问1淘汰2。共缺页11次，缺页率 $11/15 \\approx 73.3\\%$。\n\n最佳置换淘汰未来最久不用的页：装入3、1、6，命中1，装入2，访问9时3和6永不再用而淘汰最早的3，访问13淘汰永不再用的9，访问15淘汰永不再用的6，命中2，访问7淘汰未来不用的15，访问4淘汰未来不用的2，命中4、13、7、1。共缺页9次，缺页率 $9/15 = 60\\%$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-os-exam-2026-q018",
+    "category": "sophomore-os",
+    "groupId": "sophomore-os-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 18,
+    "stem": "六.磁盘调度。初始时磁头刚刚服务完第100号磁道，再前一次服务的是第85号磁道。\n之后依次到达的需求是：\n53 59 15 38 39 155 90 175 186 20\n分别使用FCFS、SSTF、SCAN、CSCAN算法。\n（1）写出每种算法的服务序列。\n（2）计算每种算法磁头需要移动的磁道数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "先来先服务移动564道；最短寻道优先移动256道；扫描算法移动283道；循环扫描算法移动388道（扫描类按磁道范围0到199、到达端点折返计算）。",
+    "translation": "",
+    "explanation": "磁头从85到100，当前移动方向是磁道号递增方向。\n\n先来先服务按到达顺序服务：100到53移动47，到59移动6，到15移动44，到38移动23，到39移动1，到155移动116，到90移动65，到175移动85，到186移动11，到20移动166，共 $47+6+44+23+1+116+65+85+11+166 = 564$ 道。\n\n最短寻道优先每次选最近请求：100到90移动10，到59移动31，到53移动6，到39移动14，到38移动1，到20移动18，到15移动5，到155移动140，到175移动20，到186移动11，服务序列为90、59、53、39、38、20、15、155、175、186，共 $10+31+6+14+1+18+5+140+20+11 = 256$ 道。\n\n扫描算法沿递增方向先服务155、175、186，到达199端点后折返，再服务90、59、53、39、38、20、15，移动距离为 $(199-100) + (199-15) = 283$ 道。循环扫描沿递增方向服务155、175、186后直接返回0号端再从小编号起服务15、20、38、39、53、59、90，移动距离为 $(199-100) + 199 + 90 = 388$ 道。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

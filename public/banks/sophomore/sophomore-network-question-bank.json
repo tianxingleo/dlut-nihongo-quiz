@@ -1,0 +1,601 @@
+[
+  {
+    "id": "sophomore-network-exam-2026-q001",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 1,
+    "stem": "原卷选择题第1题。下列哪个层次不支持差错检查？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "应用层"
+      },
+      {
+        "key": "B",
+        "text": "传输层"
+      },
+      {
+        "key": "C",
+        "text": "网络层"
+      },
+      {
+        "key": "D",
+        "text": "物理层"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "物理层",
+    "translation": "",
+    "explanation": "物理层只负责在物理媒体上传输原始比特流，不识别帧结构，也不做任何差错检查。传输层提供校验和（如传输控制协议与用户数据报协议首部中的校验和字段），网络层提供首部校验和（如网际协议首部校验和），数据链路层普遍使用循环冗余校验做差错检测。应用层一般把差错控制交给传输层实现，但按本课程对各层功能的划分，明确不提供差错检查机制的层次是物理层，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-exam-2026-q002",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 2,
+    "stem": "原卷选择题第2、3题。传输控制协议拥塞控制中，发送方遇到超时时，拥塞控制窗口cwnd的变化是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "不变"
+      },
+      {
+        "key": "B",
+        "text": "减少到当前cwnd的一半"
+      },
+      {
+        "key": "C",
+        "text": "变为1个MSS"
+      },
+      {
+        "key": "D",
+        "text": "变为3个MSS"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "变为1个MSS",
+    "translation": "",
+    "explanation": "发送方遇到超时意味着网络可能出现严重拥塞，此时把慢启动阈值降为当前拥塞控制窗口的一半，同时把拥塞控制窗口重置为1个最大报文段长度，重新进入慢启动阶段，让发送速率从最小值开始指数增长探测可用带宽。A项不变不符合任何拥塞响应动作。B项降为一半是收到3个重复确认（快重传）时的快速恢复动作，不是超时动作。D项3个最大报文段长度没有对应的协议规定。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-exam-2026-q003",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 3,
+    "stem": "原卷选择题第2、3题。传输控制协议拥塞控制中，发送方收到3个重复确认（快重传）时，拥塞控制窗口cwnd的变化是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "不变"
+      },
+      {
+        "key": "B",
+        "text": "减少到当前cwnd的一半"
+      },
+      {
+        "key": "C",
+        "text": "变为1个MSS"
+      },
+      {
+        "key": "D",
+        "text": "变为3个MSS"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "减少到当前cwnd的一半",
+    "translation": "",
+    "explanation": "收到3个重复确认说明只是个别报文段丢失、后续报文段仍能到达，网络尚未严重拥塞，因此执行快重传与快速恢复：重传丢失的报文段，并把拥塞控制窗口降为当前值的一半（同时慢启动阈值也设为该值），然后进入拥塞避免阶段线性增长。A项不变起不到缓解拥塞的作用。C项降为1个最大报文段长度是超时时的慢启动动作，比快重传激进得多。D项没有协议依据。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-exam-2026-q004",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 4,
+    "stem": "原卷选择题第4题。下列应用层协议中，基于用户数据报协议进行数据传输的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "FTP"
+      },
+      {
+        "key": "B",
+        "text": "SMTP"
+      },
+      {
+        "key": "C",
+        "text": "HTTP/3"
+      },
+      {
+        "key": "D",
+        "text": "HTTP/2"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "HTTP/3",
+    "translation": "",
+    "explanation": "超文本传输协议第三版基于快速用户数据报协议互联网连接，该连接直接运行在用户数据报协议之上，用应用层机制实现可靠传输与拥塞控制。文件传输协议与简单邮件传输协议都依赖传输控制协议的可靠字节流。超文本传输协议第二版同样运行在传输控制协议之上，只有第三版切换到了用户数据报协议。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-exam-2026-q005",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 5,
+    "stem": "原卷选择题第6题（原卷D项暂缺）。下列关于路由追踪的说法，错误的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "路由追踪通过发送一系列探测包，并逐步递增初始TTL值来实现追踪"
+      },
+      {
+        "key": "B",
+        "text": "当数据报到达沿途路由器且TTL减为0时，路由器会丢弃该数据包，并向源主机发送报文，源主机借此即可获得该路由器的IP地址"
+      },
+      {
+        "key": "C",
+        "text": "路由追踪属于较早期的网络诊断工具，仅支持IPv4"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "路由追踪属于较早期的网络诊断工具，仅支持IPv4",
+    "translation": "",
+    "explanation": "A项正确，路由追踪正是从TTL为1开始逐个递增发送探测包，让沿途各路由器依次超时，从而逐跳发现路径。B项正确，路由器丢弃TTL归零的数据报后会向源主机返回超时差错报文，源主机从该报文的源地址即可得知该路由器的地址。C项错误，路由追踪同样支持第六版网际协议，例如第六版的路由追踪工具与带相关参数的追踪命令，原卷D项暂缺不影响C为本题的错误陈述。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-exam-2026-q006",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 6,
+    "stem": "原卷选择题第7题。在TCP/IP网络体系结构中，为了唯一地标识一个全双工的TCP连接（即TCP套接字及其两端的通信端点），系统使用了四个部分组成的“四元组”来进行确认。这四个部分具体指的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "源IP地址、目的IP地址、源MAC地址、目的MAC地址"
+      },
+      {
+        "key": "B",
+        "text": "源IP地址、目的IP地址、源端口号、目的端口号"
+      },
+      {
+        "key": "C",
+        "text": "源MAC地址、目的MAC地址、源端口号、目的端口号"
+      },
+      {
+        "key": "D",
+        "text": "源IP地址、目的IP地址、传输层协议号、TCP序列号"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "源IP地址、目的IP地址、源端口号、目的端口号",
+    "translation": "",
+    "explanation": "标识一条传输控制协议连接需要两端的网络层地址与传输层端口号共同组成四元组：源地址与目的地址确定通信的两台主机，源端口与目的端口确定两端的进程，缺少任何一个都可能把不同连接混淆。A项与C项混入了只在局域网内有效的媒体接入控制地址，它不参与传输层连接标识。D项中的协议号与序列号分别用于区分上层协议和保证可靠传输，不属于连接四元组。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-exam-2026-q007",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 7,
+    "stem": "原卷选择题第8题。下列IP地址中，能够与10.5.32.0/19这一路由表项匹配的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "10.5.25.200"
+      },
+      {
+        "key": "B",
+        "text": "10.5.45.100"
+      },
+      {
+        "key": "C",
+        "text": "10.5.150.150"
+      },
+      {
+        "key": "D",
+        "text": "10.5.64.75"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "10.5.45.100",
+    "translation": "",
+    "explanation": "/19表示前19位为网络前缀，即第三字节的前3位固定。32的二进制是$00100000$，掩码第三字节$224$的二进制是$11100000$，因此第三字节必须形如$001xxxxx$，取值范围是32到63。A项第三字节25为$00011001$，前3位是$000$，不匹配。B项45为$00101101$，前3位是$001$且前两字节相同，匹配。C项150与D项64的第三字节都不在32到63之间，不匹配。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-exam-2026-q008",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 8,
+    "stem": "原卷选择题第9题。以太网MAC地址、IPv4地址和IPv6地址的长度分别是多少个字节？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "48字节、32字节、128字节"
+      },
+      {
+        "key": "B",
+        "text": "12字节、4字节、32字节"
+      },
+      {
+        "key": "C",
+        "text": "6字节、4字节、32字节"
+      },
+      {
+        "key": "D",
+        "text": "6字节、4字节、16字节"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "6字节、4字节、16字节",
+    "translation": "",
+    "explanation": "以太网媒体接入控制地址长48位，即$48/8=6$字节；第四版网际协议地址长32位，即$32/8=4$字节；第六版网际协议地址长128位，即$128/8=16$字节。A项把位直接当成了字节。B项第一项12字节与C项第三项32字节都不符合位到字节的换算。只有D项三处换算全部正确，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-exam-2026-q009",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 9,
+    "stem": "原卷专业术语辨析第1题。辨析：链路状态与距离向量。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "链路状态是全局式路由算法，每个路由器掌握完整拓扑后独立计算最短路；距离向量是分散式路由算法，每个路由器只与邻居交换距离估计后迭代收敛。",
+    "translation": "",
+    "explanation": "链路状态算法要求每台路由器通过洪泛链路状态分组获知全网拓扑，再用最短路算法独立算出到各目的地的最短路径，收敛快但开销大，开放最短路径优先协议是典型代表。距离向量算法中路由器只知道到邻居的代价和邻居通告的距离向量，用 Bellman-Ford 思想迭代更新，配置简单但收敛慢，还可能出现计数到无穷问题，路由信息协议是典型代表。两者的根本区别在于掌握的是全局拓扑还是邻居传来的距离估计。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-exam-2026-q010",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 10,
+    "stem": "原卷专业术语辨析第2题。辨析：递归查询与迭代查询。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "递归查询由被查询的服务器代为查到底并返回最终结果；迭代查询的服务器只返回下一步线索，由查询方继续追问。",
+    "translation": "",
+    "explanation": "域名解析中，主机向本地解析服务器一般使用递归查询：主机只发一次请求，本地服务器负责逐级问到底，最后把解析出的地址直接交回主机。本地解析服务器向根服务器、顶级域服务器和权威服务器查询时一般使用迭代查询：各级服务器只回答自己知道的下一步服务器地址，由本地服务器顺着线索一路追问，直到拿到权威服务器给出的最终结果。简单说，递归是交办到底，迭代是逐级指路。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-exam-2026-q011",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 11,
+    "stem": "原卷专业术语辨析第3题。辨析：双栈与隧道。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "双栈让节点同时运行第四版与第六版两套协议栈；隧道把第六版分组封装在第四版分组中穿越第四版网络。",
+    "translation": "",
+    "explanation": "双栈要求主机或路由器同时具备两套地址与两套协议处理能力，与对方通信时按需选用其中一套，是第四版向第六版过渡的基础方式。隧道技术用于两个第六版站点被中间第四版网络隔开的场景：入口节点把整个第六版分组作为载荷装进第四版分组，出口节点再拆封还原，使第六版流量能穿过不支持第六版的区域。双栈是两套都装，隧道是借道穿越。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-exam-2026-q012",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 12,
+    "stem": "原卷专业术语辨析第4题。辨析：回退N步与选择重传。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "回退N步出错后重发窗口内全部未确认帧；选择重传只重传真正丢失或出错的帧。",
+    "translation": "",
+    "explanation": "回退N步使用累积确认，接收窗口为1，接收方只按序接收，某一帧出错或丢失后其后续帧一律丢弃，发送方超时后回退并重发该帧及其之后全部已发帧，实现简单但浪费带宽。选择重传对每一帧逐个确认，接收窗口大于1，接收方缓存乱序到达的正确帧，发送方只重传超时或被否定的帧，效率更高但收发双方都要维护更大的窗口与缓存。两者都是滑动窗口可靠传输机制，区别在于重传粒度与接收窗口大小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-exam-2026-q013",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 13,
+    "stem": "原卷简答题第1题。某网段需要连接最多1500台主机，要求使地址利用率尽可能高。（1）从A、B、C类中选择一类网络来容纳这些主机，应选择哪类网络？地址利用率为多少？（2）采用可变长子网掩码方法，写出对应的子网掩码。地址利用率为多少？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）应选B类网络，利用率约百分之2.29。（2）子网掩码为255.255.248.0，利用率约百分之73.31。",
+    "translation": "",
+    "explanation": "（1）C类网络主机位8位，最多容纳$2^8-2=254$台主机，不够1500台。A类与B类都够用，但A类主机位24位、可容纳约一千六百万台，浪费远大于B类，因此选B类。B类主机位16位，可用地址$2^{16}-2=65534$个，利用率为$1500/65534 \\approx 2.29\\%$。\n\n（2）需要主机位数满足$2^n-2 \\geq 1500$，$n=10$时只有1022个可用地址不够，$n=11$时有$2^{11}-2=2046$个可用地址，刚好够用，因此主机位取11位，网络前缀为$32-11=21$位，即/21，子网掩码第三字节为$11111000$即248，完整掩码为$255.255.248.0$，利用率为$1500/2046 \\approx 73.31\\%$，远高于整类地址划分。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-exam-2026-q014",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 14,
+    "stem": "原卷简答题第2题。某IP数据报首部长度为20字节，数据载荷长度为1800字节。先后经过两个网络，最大传输单元分别为1500字节和576字节。（1）数据报到达目标主机时，一共会被分为几片？写出每个分片的长度和片偏移字段。（2）数据报头部包含以下信息：版本号、生存时间、源IP地址、目的IP地址、头部校验和等字段。问到达目的地后重组的IP数据报和发出的IP数据包相同吗？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）共4片，总长与片偏移依次为572与0、572与69、396与138、340与185。（2）不相同，生存时间变小且首部校验和随之重算。",
+    "translation": "",
+    "explanation": "（1）原数据报总长$20+1800=1820$字节。第一个网络最大传输单元1500字节，每个分片最多装载$1500-20=1480$字节数据（1480是8的倍数），切为两片：分片1总长1500、片偏移0，分片2数据长$1800-1480=320$、总长340、片偏移$1480/8=185$。第二个网络最大传输单元576字节，每片最多装载$576-20=556$字节，取8的倍数552字节。分片1的数据1480字节再切为$552+552+376$三片：总长572、片偏移0，总长572、片偏移$552/8=69$，数据长376、总长396、片偏移$1104/8=138$。分片2总长340字节小于576字节不再切分。到目的主机时共4片：总长572与片偏移0、总长572与片偏移69、总长396与片偏移138、总长340与片偏移185。\n\n（2）不相同。版本号与源、目的地址在转发中保持不变，数据载荷重组后也与原来一致，但生存时间每经过一台路由器减1，到达目的地时必然小于发出值，首部校验和覆盖整个首部、因生存时间变化必须重算，分片标志等字段也与发出时不同，因此重组的数据报与发出的数据报首部并不完全相同。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-exam-2026-q015",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 15,
+    "stem": "原卷简答题第3题。某采用带碰撞检测的载波侦听多路接入协议的局域网的数据传输速率为10兆比特每秒，信号在电缆中的传播速度为$2 \\times 10^8$米每秒，总线缆的物理长度为2560米。（1）求该局域网的单向传播时延。（2）求该局域网的最小帧长。（3）如果多次检测到冲突，应当进行等待。写出等待使用的算法名称。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）单向传播时延为12.8微秒。（2）最小帧长为256比特，即32字节。（3）截断二进制指数退避算法。",
+    "translation": "",
+    "explanation": "（1）单向传播时延等于缆长除以传播速度：$2560/(2 \\times 10^8)=1.28 \\times 10^{-5}$秒，即$12.8$微秒。\n\n（2）带碰撞检测的载波侦听多路接入要求发送一帧的时间不小于两倍单向传播时延（争用期），以便最坏情况下的碰撞能在发完之前被发现。争用期为$2 \\times 12.8=25.6$微秒，最小帧长为争用期与速率之积：$25.6 \\times 10^{-6} \\times 10 \\times 10^6=256$比特，即32字节。\n\n（3）多次检测到冲突后，站点按截断二进制指数退避算法随机等待一段时间再重发：第$n$次冲突后在$0$到$2^k-1$（$k$取$n$与10的较小者）之间随机选一个争用期倍数作为退避时间，重试16次仍失败则放弃发送。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-exam-2026-q016",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 16,
+    "stem": "原卷简答题第4题。采用循环冗余校验技术进行差错检测。接收端收到二进制比特流11010110111110，生成多项式为$G(x)=x^5+x^3+x+1$。判断该数据在传输过程中是否出现了错误？写出完整判断过程。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "余数为01010，不为零，传输过程中出现了错误。",
+    "translation": "",
+    "explanation": "生成多项式$G(x)=x^5+x^3+x+1$对应二进制$101011$（6位，校验位5位）。把收到的14位比特流$11010110111110$对$101011$做模2除法，逐位对齐做异或：第一步$110101 \\oplus 101011=011110$，落位后$111101 \\oplus 101011=010110$，再$101100 \\oplus 101011=000111$，中间两位为零直接跳过，接着$111111 \\oplus 101011=010100$，最后$101001 \\oplus 101011=000010$，商为$111001100$，最后5位余数为$01010$。余数不全为零，说明收到的比特流不能被生成多项式整除，传输过程中出现了错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-exam-2026-q017",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 17,
+    "stem": "原卷简答题第5题。回答下列问题：（1）主机接入网络时，会被分配IP地址、子网掩码等。这个过程是通过什么协议进行的？（2）在向准备通过默认网关发送数据前，必须先获取默认网关的MAC地址。简要叙述这个过程。（3）访问网页时，简要叙述如何从网页域名获得其IP地址。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）动态主机配置协议。（2）用地址解析协议广播请求、单播应答获得网关的媒体接入控制地址。（3）用域名系统自顶向下逐级查询域名对应的地址。",
+    "translation": "",
+    "explanation": "（1）主机接入网络后通过动态主机配置协议自动获取地址：主机广播发现报文，服务器回应提供报文，主机请求确认后服务器正式分配地址、掩码、网关与域名服务器等参数并附带租期。\n\n（2）主机先查本地解析缓存，未命中则广播地址解析请求，报文中写明默认网关的协议地址并询问其对应的媒体接入控制地址，网关收到后单播返回自己的硬件地址，主机缓存该映射后即可封装数据帧发往网关。\n\n（3）访问网页时主机先查本地缓存与主机文件，未命中则向本地解析服务器发起域名查询，本地服务器按根服务器、顶级域服务器、权威服务器的顺序逐级追问，最终把权威服务器返回的地址交给主机，主机拿到地址后再建立传输层连接获取网页。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-exam-2026-q018",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 18,
+    "stem": "原卷计算题第1题。某网络结构如图所示，据此回答下列问题：[原卷附图：2026年(2024级)计算机网络期末试题.pdf第7页拓扑图]拓扑为：路由器R1与R2经10.0.12.0/30相连（R1侧10.0.12.1，R2侧10.0.12.2），R1与R4经10.0.14.0/30相连（R1侧10.0.14.2，R4侧10.0.14.1），R2与R3经10.0.23.0/30相连（R2侧10.0.23.1，R3侧10.0.23.2），R3与R4经10.0.34.0/30相连（R3侧10.0.34.1，R4侧10.0.34.2），R4与R5经10.0.45.0/30相连（R4侧10.0.45.1，R5侧10.0.45.2）；R4另直连192.168.46.0/24、192.168.47.0/24、192.168.48.0/24、192.168.49.0/24四个网段；R5下游为自治系统200。（1）写出R2的路由表，要求包含：目的网络、子网掩码、下一跳地址。（若直连，则下一跳地址记为C）。（2）指出哪些网段可以做路由聚合，并写出聚合的结果。（3）若R3是R2的默认网关，写出R2的默认路由IP。（4）若要访问外部网络，需要使用什么协议？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）R2直连10.0.12.0/30与10.0.23.0/30，去10.0.14.0/30走10.0.12.1，其余经10.0.23.2。（2）192.168.46.0/24与47.0聚成46.0/23，48.0与49.0聚成48.0/23。（3）默认路由下一跳为10.0.23.2。（4）边界网关协议。",
+    "translation": "",
+    "explanation": "（1）R2的直连网段是10.0.12.0/30（掩码255.255.255.252，下一跳记为C）与10.0.23.0/30（掩码相同，下一跳记为C）。去10.0.14.0/30经R1最近，下一跳10.0.12.1。去10.0.34.0/30经R3最近，下一跳10.0.23.2。去10.0.45.0/30与192.168.46.0/24、47.0/24、48.0/24、49.0/24时，经R1到R4与经R3到R4都是两跳的等价路径，取其中一条即可，此处统一走10.0.23.2方向。\n\n（2）R4下挂的四个网段中，46（$00101110$）与47（$00101111$）第三字节前7位相同，可聚合成192.168.46.0/23；48（$00110000$）与49（$00110001$）第三字节前7位相同，可聚合成192.168.48.0/23。四者合在一起前6位并不相同，无法再聚成一条。各10.0点0网段的地址不连续且在R2看来下一跳不同，不做聚合。\n\n（3）R3是R2的默认网关意味着未知目的都交给R3，R2的默认路由为$0.0.0.0/0$，下一跳地址即R3与R2相连接口的地址10.0.23.2。\n\n（4）R5下游的自治系统200属于另一个自治系统，访问外部网络要在自治系统之间交换可达信息，需要使用外部网关协议，即边界网关协议。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-exam-2026-q019",
+    "category": "sophomore-network",
+    "groupId": "sophomore-network-exam-2026",
+    "groupTitle": "2026年期末试题（2024级）",
+    "numberInGroup": 19,
+    "stem": "原卷计算题第2题第（1）问（第（2）（3）问原卷省略未给出）。哪个应用层协议使用端口号25？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "简单邮件传输协议。",
+    "translation": "",
+    "explanation": "端口号25是简单邮件传输协议的熟知端口，邮件服务器之间转发邮件以及客户端向服务器提交外发邮件都使用该协议与该端口。域名系统使用53端口，超文本传输用80端口，文件传输用20与21端口，都与25无关，故答案为简单邮件传输协议。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末试题（2024级）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+ "course": "FPGA理论实验课",
+ "key": "sophomore-fpga",
+ "files": [
+  {
+   "path": "/00课程资料/02大二基础必修课程/FPGA理论实验课/exam_2020/FPGA.pdf",
+   "name": "FPGA.pdf",
+   "id": "75wd9z9hr5yf",
+   "size": 9540531,
+   "local": "data\\downloads\\sophomore\\FPGA理论实验课\\exam_2020\\FPGA.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/FPGA理论实验课/exam_2020/FPGA设计及应用_答题模板_按实际大小打印(1).pdf",
+   "name": "FPGA设计及应用_答题模板_按实际大小打印(1).pdf",
+   "id": "78s7hs9hqm78",
+   "size": 108831,
+   "local": "data\\downloads\\sophomore\\FPGA理论实验课\\exam_2020\\FPGA设计及应用_答题模板_按实际大小打印(1).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/FPGA理论实验课/exam_2020/ks_FPGA设计及应用.pdf",
+   "name": "ks_FPGA设计及应用.pdf",
+   "id": "789em49hqdft",
+   "size": 115027,
+   "local": "data\\downloads\\sophomore\\FPGA理论实验课\\exam_2020\\ks_FPGA设计及应用.pdf",
+   "status": "blocked-skipped"
+  }
+ ]
+}

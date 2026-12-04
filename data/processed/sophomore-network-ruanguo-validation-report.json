@@ -1,0 +1,25 @@
+{
+  "category": "sophomore-network-ruanguo",
+  "papers": [
+    "midterm-2023",
+    "midterm-2024",
+    "midterm-2025",
+    "shangji"
+  ],
+  "questions": 169,
+  "groups": [
+    "2023 年期中",
+    "2024 年期中",
+    "2025 年期中讲解",
+    "上机题"
+  ],
+  "questionTypes": {
+    "single": 127,
+    "multi": 1,
+    "judgement": 32,
+    "fill": 9
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T09:36:33.967Z"
+}

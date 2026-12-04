@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q001",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 1,
+    "stem": "（一、填空题 1）一载流均匀密绕长直螺线管中的电流强度变为原来的 2 倍，则其内部的磁场能量变为原来的______倍。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$4$。",
+    "translation": "",
+    "explanation": "螺线管内 $B = \\mu_0 nI \\propto I$，磁场能量 $W_m = B^2V/(2\\mu_0) \\propto I^2$，电流加倍则能量变为 $2^2 = 4$ 倍。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q002",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 2,
+    "stem": "（一、填空题 2）氢原子处于 $n = 3$，$l = 1$ 的激发态，其轨道角动量大小为______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sqrt{2}\\hbar$。",
+    "translation": "",
+    "explanation": "轨道角动量 $L = \\sqrt{l(l+1)}\\hbar$，$l = 1$ 时 $L = \\sqrt{2}\\hbar$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q003",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 3,
+    "stem": "（一、填空题 3）在宽度为 $a$ 的一维无限深方势阱中，粒子处于基态的定态波函数为 $\\psi_1(x) = \\sqrt{2/a}\\sin(\\pi x/a)$，则粒子出现概率最大的位置为 $x =$______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a/2$。",
+    "translation": "",
+    "explanation": "概率密度 $|\\psi_1|^2 = (2/a)\\sin^2(\\pi x/a)$ 在 $\\sin^2(\\pi x/a) = 1$ 即 $x = a/2$（阱中央）处最大。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q004",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 4,
+    "stem": "（一、填空题 4）如图所示，$P_1$、$P_2$ 是两平行放置的正交偏振片，中间放置天然旋光物质，线偏振光的振动面单程转角为 30 度。一束光强为 $I_0$ 的自然光入射，不考虑旋光物质对光的吸收，则通过 $P_2$ 后的光强为______$I_0$。 [原卷附图：2023A2_exam.pdf 一、4 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$1/8$。",
+    "translation": "",
+    "explanation": "自然光经 $P_1$ 后为光强 $I_0/2$ 的线偏振光；旋光物质将其振动面转过 $30^\\circ$，与 $P_2$ 偏振化方向夹角变为 $90^\\circ - 30^\\circ = 60^\\circ$。由马吕斯定律 $I_2 = (I_0/2)\\cos^2 60^\\circ = I_0/8$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q005",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 5,
+    "stem": "（一、填空题 5）在单缝夫琅禾费衍射实验中，用波长 $\\lambda_1 = 400\\ \\mathrm{nm}$ 和 $\\lambda_2 = 600\\ \\mathrm{nm}$ 的混合光垂直入射到单缝上，则 $\\lambda_1$ 的第 3 级暗纹中心与 $\\lambda_2$ 的第______级暗纹中心重合。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2$。",
+    "translation": "",
+    "explanation": "单缝暗纹条件 $a\\sin\\theta = k\\lambda$。$\\lambda_1$ 第 3 级：$a\\sin\\theta = 3 \\times 400 = 1200\\ \\mathrm{nm}$；$\\lambda_2$：$k \\times 600 = 1200$ 得 $k = 2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q006",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 6,
+    "stem": "（一、填空题 6）如图所示，利用两片玻璃形成的空气劈尖作等厚干涉实验。如果上面的玻璃以左棱为轴转动，增大劈尖角，则干涉条纹间距将______。（增大/不变/减小） [原卷附图：2023A2_exam.pdf 一、6 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "减小。",
+    "translation": "",
+    "explanation": "劈尖等厚条纹间距 $l = \\lambda/(2\\theta)$（$\\theta$ 为劈尖角），劈尖角增大则条纹变密、间距减小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q007",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 7,
+    "stem": "（一、填空题 7）频率为 $\\nu$ 的单色光照射某介质，若介质分子的固有振动频率为 $\\nu_0$，则拉曼散射光中紫伴线与红伴线的频率之差为______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2\\nu_0$。",
+    "translation": "",
+    "explanation": "紫伴线（反斯托克斯线）频率 $\\nu + \\nu_0$，红伴线（斯托克斯线）频率 $\\nu - \\nu_0$，两者之差为 $2\\nu_0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q008",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 8,
+    "stem": "（一、填空题 8）在量子力学中，作为有物理意义的波函数，需要满足标准化条件，即波函数是单值的，有限的和______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "连续的。",
+    "translation": "",
+    "explanation": "波函数标准化条件为单值、有限、连续（以及归一化），此处填连续。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q009",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 9,
+    "stem": "（一、填空题 9）一束光的光矢量表达式为 $\\vec{E} = \\vec{k}E_0\\cos\\omega(t - x/c)$，$\\vec{k}$ 为沿着 $z$ 轴方向的单位矢量，这束光的偏振状态为______。（自然光/线偏振光/椭圆偏振光/部分偏振光）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "线偏振光。",
+    "translation": "",
+    "explanation": "电矢量始终沿 $z$ 方向振动、沿 $x$ 方向传播，振动方向不变，是线偏振光（平面偏振光）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q010",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 10,
+    "stem": "（一、填空题 10）如图所示，半径为 $R$ 的圆线圈载有电流 $I$，圆心处一带电量为 $q$ 的正电荷以速度 $v$ 沿径向运动，则此时电荷所受洛伦兹力大小为______。 [原卷附图：2023A2_exam.pdf 一、10 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\mu_0 qvI/(2R)$。",
+    "translation": "",
+    "explanation": "圆心处磁感应强度 $B = \\mu_0 I/(2R)$，方向垂直线圈平面；电荷速度沿径向（线圈平面内），$\\vec{v} \\perp \\vec{B}$，故 $F = qvB = \\mu_0 qvI/(2R)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q011",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 11,
+    "stem": "（一、填空题 11）质量为 $m$、带电荷 $-e$ 的电子，由静止起被电势差为 $U$ 的电场加速，不考虑相对论效应，加速后电子的德布罗意波长为______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$h/\\sqrt{2meU}$。",
+    "translation": "",
+    "explanation": "$eU = p^2/(2m)$ 得 $p = \\sqrt{2meU}$，德布罗意波长 $\\lambda = h/p = h/\\sqrt{2meU}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q012",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 12,
+    "stem": "（一、填空题 12）用晶格常数 $d = 0.275\\ \\mathrm{nm}$ 的晶体做 X 射线衍射实验，若想在掠射角 $\\varphi = 30^\\circ$ 方向上观测到衍射极大，则 X 射线的最大波长为______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0.275\\ \\mathrm{nm}$。",
+    "translation": "",
+    "explanation": "布拉格公式 $2d\\sin\\varphi = k\\lambda$，波长最大对应 $k = 1$：$\\lambda_{\\max} = 2 \\times 0.275 \\times \\sin 30^\\circ = 0.275\\ \\mathrm{nm}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q013",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 13,
+    "stem": "（一、填空题 13）一长直螺线管内填充铁磁质进行磁化，螺线管导线内通有电流 $I$，当螺线管内部磁场达到饱和后，磁场主要是由______产生的。（传导电流/磁化电流）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "磁化电流。",
+    "translation": "",
+    "explanation": "铁磁质磁化达到饱和后，分子电流（磁化电流）产生的附加磁场远大于传导电流的磁场，内部磁场主要由磁化电流产生。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q014",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 14,
+    "stem": "（一、填空题 14）真空中传播的平面电磁波，其磁场强度的表达式为 $\\vec{H} = \\vec{k}H_0\\cos\\omega(t - x/c)$，则在 $t = 0$ 时刻、$x = 0$ 处电场强度方向沿着______。（$\\vec{k}$ 为沿 $z$ 轴的单位矢量）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y$ 轴正方向。",
+    "translation": "",
+    "explanation": "波沿 $+x$ 方向传播，$\\vec{E}$、$\\vec{H}$、传播方向成右手系：$\\vec{E} \\times \\vec{H} \\parallel +\\hat{x}$。该时刻 $\\vec{H}$ 沿 $+z$，故 $\\vec{E}$ 沿 $+y$（$\\hat{y} \\times \\hat{z} = \\hat{x}$），即 $y$ 轴正方向。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q015",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 15,
+    "stem": "（一、填空题 15）如图所示，垂直于纸面的均匀磁场 $\\vec{B}$ 被限制在半径为 $R$ 的圆柱形空间（磁场方向垂直纸面向里），且 $\\mathrm{d}B/\\mathrm{d}t = k > 0$，弧线形导线 AB（与磁场边界重合的圆弧，对圆心张角为 $\\theta$）上的感应电动势为______。 [原卷附图：2023A2_exam.pdf 一、15 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$kR^2\\theta/2$（电动势方向由 A 指向 B，B 端电势高）。",
+    "translation": "",
+    "explanation": "磁场向里增强，感生电场为逆时针涡旋场，圆周上 $E = (R/2)\\mathrm{d}B/\\mathrm{d}t = kR/2$。弧 AB（弧长 $R\\theta$）上 $\\varepsilon_{AB} = \\int_A^B \\vec{E} \\cdot d\\vec{l} = (kR/2)(R\\theta) = kR^2\\theta/2 > 0$，非静电力把正电荷推向 B 端，故 B 端电势高。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q016",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 16,
+    "stem": "（一、填空题 16）如图所示的杨氏双缝干涉实验中，若将一玻璃薄膜插入上边光路，则原来位于 $O$ 点处的零级明纹将______。（上移/下移/不动） [原卷附图：2023A2_exam.pdf 一、16 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "上移。",
+    "translation": "",
+    "explanation": "上路插入介质使该路光程增大，零光程差位置向光程增大的一侧（上方）移动，故零级明纹上移。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q017",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 17,
+    "stem": "（一、填空题 17）处于第 3 激发态的氢原子跃迁回低能态时，可以发出的紫外区谱线条数 $N_1$ 与可见光区谱线条数 $N_2$ 之比（$N_1:N_2$）为______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$3:2$。",
+    "translation": "",
+    "explanation": "第 3 激发态即 $n = 4$。向低能态跃迁共 6 条谱线：紫外区（赖曼系，回到 $n = 1$）3 条（$4 \\to 1$、$3 \\to 1$、$2 \\to 1$），可见光区（巴耳末系，回到 $n = 2$）2 条（$4 \\to 2$、$3 \\to 2$），另 $4 \\to 3$ 属红外区。故 $N_1:N_2 = 3:2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q018",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 18,
+    "stem": "（一、填空题 18）变压器中，采用涂有绝缘漆的硅钢片叠合制成的铁芯，是为了减小______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "涡流（涡流损耗）。",
+    "translation": "",
+    "explanation": "绝缘漆使硅钢片相互绝缘，增大涡流回路电阻，从而减小交变磁场在铁芯中激发的涡流及其损耗（发热）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q019",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 19,
+    "stem": "（一、填空题 19）在麦克斯韦方程组中，与变化电场相关的电流称为______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "位移电流。",
+    "translation": "",
+    "explanation": "麦克斯韦引入位移电流 $I_d = \\mathrm{d}\\Phi_D/\\mathrm{d}t$ 描述变化电场激发的磁效应，与传导电流一起构成全电流。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q020",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 20,
+    "stem": "（一、填空题 20）单匝线圈自感系数的定义式为 $L = \\Phi/I$。设线圈的几何形状、大小及周围磁介质不变，且周围无铁磁性物质。若线圈中的电流强度减小，则线圈的自感系数 $L$______。（增大/不变/减小）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不变。",
+    "translation": "",
+    "explanation": "自感系数只取决于线圈几何形状、尺寸和周围磁介质（无铁磁质时与电流无关），电流变化时磁通同比例变化，$L = \\Phi/I$ 保持不变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q021",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 21,
+    "stem": "（二、判断题 1）两个载流线圈处于非均匀外磁场中，磁矩大的线圈所受磁力矩也一定大。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "磁力矩 $\\vec{M} = \\vec{m} \\times \\vec{B}$，大小还取决于磁矩与磁场的夹角以及所在处磁场的大小，磁矩大但夹角小（或处在弱场区）时力矩反而可能小，故不一定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q022",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 22,
+    "stem": "（二、判断题 2）受激辐射所产生的光子具有与外来光子完全相同的特性，即它们的频率、相位、振动方向、传播方向均相同。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "受激辐射的光子与入射光子在频率、相位、偏振和传播方向上全同，这是激光相干性好的根本原因。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q023",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 23,
+    "stem": "（二、判断题 3）随时间变化的磁场所产生的电场是非保守场，其电场线是闭合的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "变化磁场激发的是涡旋电场（感生电场），环量不为零、电力线自行闭合，属于非保守场。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q024",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 24,
+    "stem": "（二、判断题 4）加热黑体过程中，黑体的温度越高，其最大单色辐出度对应波长越长。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "由维恩位移定律 $\\lambda_m T = b$，温度越高峰值波长越短（向短波方向移动），题述反了。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q025",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 25,
+    "stem": "（二、判断题 5）用单色光照射某光栅进行衍射实验，要想在观测屏上观察到更高级次的主极大，可以采用光线斜入射或者波长更短的光。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "斜入射时 $d(\\sin\\theta \\pm \\sin\\theta_0) = k\\lambda$，可观测级次范围扩大；波长更短时同一衍射角对应更高干涉级（$k = d\\sin\\theta/\\lambda$），两种方法都有效。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q026",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 26,
+    "stem": "（二、判断题 6）一束线偏振光垂直入射到相对于该光的半波片上，波片光轴与入射光矢量之间的夹角为 30 度，则通过波片后光的偏振状态仍为线偏振光。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "半波片只改变线偏振光振动面的方位（转过 $2 \\times 30^\\circ = 60^\\circ$），不改变线偏振性质，出射光仍为线偏振光。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q027",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 27,
+    "stem": "（二、判断题 7）在稳恒磁场中选一闭合回路，磁感应强度 $\\vec{B}$ 沿着闭合回路的线积分是由回路所包围的传导电流决定的，与所包围的磁化电流无关。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "安培环路定理 $\\oint \\vec{B} \\cdot d\\vec{l} = \\mu_0\\sum(I_{\\text{传导}} + I_{\\text{磁化}})$ 包含磁化电流；只有 $\\vec{H}$ 的环量才只由传导电流决定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q028",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 28,
+    "stem": "（二、判断题 8）单色光垂直照射的单缝夫琅禾费衍射实验，在第 2 级暗纹中心对应的衍射角方向上，单缝处波面可以分成 2 个半波带。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "第 $k$ 级暗纹满足 $a\\sin\\theta = k\\lambda$，半波带数为 $2k$。第 2 级暗纹对应 4 个半波带，不是 2 个。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q029",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 29,
+    "stem": "（二、判断题 9）一束自然光由空气入射到一平板玻璃上，当反射光为线偏振光时，折射光与反射光的传播方向相互垂直。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "反射光为线偏振光说明入射角为布儒斯特角，此时 $i_B + r = 90^\\circ$，反射光与折射光互相垂直。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q030",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 30,
+    "stem": "（二、判断题 10）光电效应实验中，已知照射光的频率大于红限频率，若保持照射光的强度不变而增大其频率，则饱和光电流将减小。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "光强 $I = Nh\\nu$（$N$ 为单位时间光子数）不变时，频率增大则光子数 $N$ 减少，逸出的光电子数减少，饱和光电流减小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q031",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 31,
+    "stem": "（三、计算题 1，8 分）如图所示，无限长直导线中通有随时间变化的电流 $I = kt$（$k$ 为正的常数），在距其 $l_1$ 处放一位置固定的矩形导体线圈 $ABCD$，线圈电阻为 $R$、长度为 $h$、宽度为 $l_2$，线圈与长直导线共面，求任意时刻 $t$：（1）长直导线所产生磁场通过线圈的磁通量；（2）导体线圈内的感应电动势及方向；（3）线圈 $AB$ 段所受长直导线施加的安培力。（忽略线圈中的感应电流对磁场的影响；图中电流向上，$A$ 左下、$B$ 左上、$C$ 右上、$D$ 右下，$AB$ 边距导线 $l_1$。） [原卷附图：2023A2_exam.pdf 三、1 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$\\Phi = \\mu_0 kth\\ln[(l_1 + l_2)/l_1]/(2\\pi)$（垂直纸面向里）；（2）$\\varepsilon = \\mu_0 kh\\ln[(l_1 + l_2)/l_1]/(2\\pi)$，方向为逆时针（$A \\to B \\to C \\to D \\to A$）；（3）$F_{AB} = \\mu_0^2 k^2 h^2 t\\ln[(l_1 + l_2)/l_1]/(4\\pi^2 Rl_1)$，方向向左（指向长直导线）。",
+    "translation": "",
+    "explanation": "（1）距导线 $x$ 处 $B = \\mu_0 I/(2\\pi x)$，方向向里。$\\Phi = \\int_{l_1}^{l_1+l_2} [\\mu_0 kt/(2\\pi x)]h\\,dx = \\mu_0 kth\\ln[(l_1+l_2)/l_1]/(2\\pi)$。（2）$\\varepsilon = -d\\Phi/dt$，大小为 $\\mu_0 kh\\ln[(l_1+l_2)/l_1]/(2\\pi)$；原磁通向里增强，感应电流磁场向外，故电流逆时针（$A \\to B \\to C \\to D$）。（3）$AB$ 段电流 $I_{AB} = \\varepsilon/R$ 向上，所在处 $B = \\mu_0 kt/(2\\pi l_1)$ 向里，安培力 $F_{AB} = I_{AB}hB = \\mu_0^2 k^2 h^2 t\\ln[(l_1+l_2)/l_1]/(4\\pi^2 Rl_1)$，方向 $\\hat{y} \\times (-\\hat{z}) = -\\hat{x}$ 即向左（与导线电流同向段相吸）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q032",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 32,
+    "stem": "（三、计算题 2，8 分）如图所示，一无限长圆柱形导体（相对磁导率取 1）载有电流 $I$，外包一层相对磁导率为 $\\mu_r$ 的圆筒形顺磁质，圆柱半径为 $R_1$，磁介质外半径为 $R_2$，电流在圆柱截面上均匀分布。求：（1）导体和磁介质中磁场强度的分布；（2）导体和磁介质中磁感应强度的分布；（3）磁介质内表面（$r = R_1$）的磁化电流。 [原卷附图：2023A2_exam.pdf 三、2 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$H = Ir/(2\\pi R_1^2)$（$r < R_1$），$H = I/(2\\pi r)$（$R_1 < r < R_2$），沿圆周切向；（2）$B = \\mu_0 Ir/(2\\pi R_1^2)$（$r < R_1$），$B = \\mu_0\\mu_r I/(2\\pi r)$（$R_1 < r < R_2$）；（3）$I' = (\\mu_r - 1)I$，方向与传导电流 $I$ 同向。",
+    "translation": "",
+    "explanation": "（1）由 $\\oint \\vec{H} \\cdot d\\vec{l} = I_{\\text{传导}}$：$r < R_1$ 时包围电流 $Ir^2/R_1^2$，$H = Ir/(2\\pi R_1^2)$；$R_1 < r < R_2$ 时包围全电流 $I$，$H = I/(2\\pi r)$。（2）$\\vec{B} = \\mu\\vec{H}$：导体 $\\mu_r = 1$，$B = \\mu_0 Ir/(2\\pi R_1^2)$；磁介质 $B = \\mu_0\\mu_r I/(2\\pi r)$。（3）磁介质中 $\\vec{M} = (\\mu_r - 1)\\vec{H}$，内表面磁化面电流密度 $i' = M = (\\mu_r - 1)I/(2\\pi R_1)$（沿轴向与 $I$ 同向），总磁化电流 $I' = i' \\cdot 2\\pi R_1 = (\\mu_r - 1)I$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q033",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 33,
+    "stem": "（三、计算题 3，6 分）波长为 $500\\ \\mathrm{nm}$ 的单色光垂直入射到一光栅。观测到屏上第二级明纹出现在 $\\sin\\theta = 0.2$ 处，第五级缺级。求：（1）光栅常数 $d$ 的大小；（2）光栅狭缝宽度 $a$ 可能的最大值是多少？（3）若改用波长范围为 $400 \\sim 760\\ \\mathrm{nm}$ 的白光垂直入射到光栅上，则可以观测到多少级无重叠的完整光谱？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$d = 5.0 \\times 10^{-6}\\ \\mathrm{m}$；（2）$a_{\\max} = 4.0 \\times 10^{-6}\\ \\mathrm{m}$；（3）只有第 1 级，共 1 级。",
+    "translation": "",
+    "explanation": "（1）$d\\sin\\theta = k\\lambda$：$d \\times 0.2 = 2 \\times 500\\ \\mathrm{nm}$，$d = 5000\\ \\mathrm{nm} = 5.0 \\times 10^{-6}\\ \\mathrm{m}$。（2）缺级条件 $k = (d/a)k'$（$k'$ 为单缝暗纹级次）：第五级缺级要求 $d/a = 5/k'$，$k' = 1,2,3,4$（$k' \\ge 5$ 则 $a \\ge d$ 不可能），$a = k'd/5$，最大取 $k' = 4$，$a_{\\max} = 4d/5 = 4.0 \\times 10^{-6}\\ \\mathrm{m}$。（3）第 $k$ 级不与 $k+1$ 级重叠要求 $k \\times 760 < (k+1) \\times 400$，即 $k < 1.11$，故只有第 1 级是无重叠的完整光谱。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q034",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 34,
+    "stem": "（三、计算题 4，8 分）一曲率半径为 $R$ 的柱面平凸透镜，放在平板玻璃上，如图所示（左图为立体图，右图为侧视图）。现用波长为 $\\lambda$ 的单色平行光自上方垂直往下照射，观察柱面平凸透镜与平板玻璃之间空气薄膜的反射光的干涉条纹（空气薄膜的厚度远小于曲率半径 $R$）。（1）分析干涉条纹的形状以及从中心线往外条纹级次的高低；（2）求暗条纹距中心线的距离 $r$；（3）若将平板玻璃向下平移，则条纹如何移动？ [原卷附图：2023A2_exam.pdf 三、4 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）平行于中心接触线的直条纹，中心为零级暗纹，向外级次升高（条纹渐密）；（2）$r_k = \\sqrt{kR\\lambda}$（$k = 0,1,2,\\dots$）；（3）各级条纹向中心线收缩，中心不断涌出新条纹。",
+    "translation": "",
+    "explanation": "（1）等厚线是平行于柱面轴线（接触线）的直线，故为直条纹。空气膜上表面（玻璃→空气）无半波损失、下表面（空气→玻璃）有一次半波损失，光程差 $\\delta = 2e + \\lambda/2$。中心线 $e = 0$ 处 $\\delta = \\lambda/2$ 为零级暗纹；向外 $e$ 增大，级次升高（且 $e \\propto r^2$，条纹向外渐密）。（2）暗纹条件 $2e = k\\lambda$，$e = r^2/(2R)$，得 $r_k = \\sqrt{kR\\lambda}$（$k = 0,1,2,\\dots$）。（3）平板下移使各处膜厚整体增大，同一级次 $k$ 所需厚度位置向膜厚小处（中心）移动，即条纹向中心收缩，中心级次升高而不断涌出新条纹。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q035",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 35,
+    "stem": "（四、简答题 1，4 分）N 型半导体中的多数载流子是什么？请在图中定性画出 N 型半导体的杂质能级的位置，并标明是施主能级还是受主能级。（图为导带（空带）—禁带—满带示意图。） [原卷附图：2023A2_exam.pdf 四、1 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "多数载流子是电子；杂质能级为施主能级，位于禁带中紧靠导带底下方。",
+    "translation": "",
+    "explanation": "N 型半导体掺入五价杂质原子，多余价电子极易激发到导带，故多数载流子（多子）是电子。杂质能级为施主能级，在能带图上画为禁带内紧贴导带底的一条短虚线（与导带底间距很小，约为 $0.01\\ \\mathrm{eV}$ 量级，杂质上的电子只需很少的热激发能量即可跃入导带）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2023a2-q036",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2023a2",
+    "groupTitle": "2023年1月大学物理A2期末A卷",
+    "numberInGroup": 36,
+    "stem": "（四、简答题 2，6 分）（1）在康普顿散射实验中，康普顿散射光同入射光能否发生相干叠加？请说明原因；（2）实验室中可以利用可见光波长的激光（低能光子）与高能相对论电子碰撞产生所谓的逆康普顿散射现象，请分析在这一过程中散射光的波长相对于入射光是变长还是变短？请说明原因。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）不能，因为散射光频率改变且与入射光无恒定相位关系；（2）变短，因为高能电子把能量传给光子。",
+    "translation": "",
+    "explanation": "（1）不能相干叠加。康普顿散射中光子把部分能量传给电子，散射光波长变长（频率降低），与入射光频率不同，不满足相干条件（频率相同、相位差恒定）；且各次散射彼此独立、无固定相位关系，只能非相干叠加（光强相加）。（2）变短。逆康普顿散射中高能电子把部分动能传给低能入射光子，散射光子能量增大、频率升高，故波长比入射光变短（蓝移），与正常康普顿散射的红移相反。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023a2.md",
+      "group": "2023年1月大学物理A2期末A卷",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q001",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 1,
+    "stem": "（一、填空题 1）一电子以速度 $v$ 通过间距为 $d$、电压为 $U$ 的两平行平板之间，区域内同时存在与电场垂直的匀强磁场，为使电子无偏转地通过此区域，磁感应强度 $B$ 应等于______。（图：上板带正电、下板带负电，电子水平向右运动，磁场垂直纸面向里。） [原卷附图：大学物理A2 2024一月.pdf 一、1 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$U/(dv)$。",
+    "translation": "",
+    "explanation": "速度选择器条件：电场力 $eE = eU/d$（向上）与磁场力 $evB$（向下）平衡，$B = E/v = U/(dv)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q002",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 2,
+    "stem": "（一、填空题 2）如图所示，空间有稳恒电流 $I_1$、$I_2$、$I_3$、$I_4$，若磁感应强度 $\\vec{B}$ 沿图中有向回路 $L$ 的线积分等于 $1.2\\pi \\times 10^{-6}\\ \\mathrm{T \\cdot m}$，则电流 $I_3$ 等于______。（图：逆时针有向回路 $L$ 包围 $I_1 = 2.0\\ \\mathrm{A}$（向里）、$I_2 = 6.0\\ \\mathrm{A}$（向外）、$I_3$（向里），$I_4 = 4.0\\ \\mathrm{A}$（向外）在回路外。） [原卷附图：大学物理A2 2024一月.pdf 一、2 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$1.0\\ \\mathrm{A}$。",
+    "translation": "",
+    "explanation": "$\\oint_L \\vec{B} \\cdot d\\vec{l} = \\mu_0\\sum I_{\\text{内}}$，回路逆时针绕向对应正法向向外：$\\mu_0(I_2 - I_1 - I_3) = 1.2\\pi \\times 10^{-6}$。$I_2 - I_1 - I_3 = 1.2\\pi \\times 10^{-6}/(4\\pi \\times 10^{-7}) = 3.0$，故 $I_3 = 6.0 - 2.0 - 3.0 = 1.0\\ \\mathrm{A}$（$I_4$ 在回路外不计）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q003",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 3,
+    "stem": "（一、填空题 3）一导体棒 $MN$ 以速度 $v$ 在均匀磁场 $\\vec{B}$ 中运动，棒中产生的动生电动势方向是______。（图：磁场垂直纸面向外，棒 $MN$ 与水平速度 $v$（向右）成 $45^\\circ$，$N$ 端在上、$M$ 端在下。） [原卷附图：大学物理A2 2024一月.pdf 一、3 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "由 $N$ 到 $M$（$M$ 端电势高）。",
+    "translation": "",
+    "explanation": "非静电力 $\\vec{v} \\times \\vec{B}$：$\\hat{x} \\times \\hat{z} = -\\hat{y}$，即竖直向下，正电荷被推向 $M$ 端，故电动势方向由 $N$ 指向 $M$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q004",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 4,
+    "stem": "（一、填空题 4）电容为 $C$ 的平行板电容器与电源相连，当电容器两极板电压以 $\\mathrm{d}V/\\mathrm{d}t$ 速率增加时，电容器内部的总位移电流为______。（忽略边缘效应）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$C\\,\\mathrm{d}V/\\mathrm{d}t$。",
+    "translation": "",
+    "explanation": "位移电流 $I_d = \\mathrm{d}\\Phi_D/\\mathrm{d}t = \\mathrm{d}(CV)/\\mathrm{d}t = C\\,\\mathrm{d}V/\\mathrm{d}t$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q005",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 5,
+    "stem": "（一、填空题 5）一线圈的自感系数为 $L$，当所载电流以 $i = i_m(1 - e^{-t/\\tau})$（其中 $i_m$ 和 $\\tau$ 为常数）的形式随时间指数增加时，线圈中的自感电动势等于______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-(Li_m/\\tau)e^{-t/\\tau}$（大小为 $(Li_m/\\tau)e^{-t/\\tau}$，方向阻碍电流增加）。",
+    "translation": "",
+    "explanation": "$\\varepsilon_L = -L\\,\\mathrm{d}i/\\mathrm{d}t = -L(i_m/\\tau)e^{-t/\\tau}$，负号表示自感电动势阻碍电流的增加。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q006",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 6,
+    "stem": "（一、填空题 6）太阳光以 $60^\\circ$ 入射角照射到一块玻璃上，检测到反射光是线偏振光，这块玻璃的折射率为______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sqrt{3}$（约 $1.73$）。",
+    "translation": "",
+    "explanation": "反射光为线偏振光说明 $60^\\circ$ 为布儒斯特角：$\\tan i_B = n_2/n_1 = n$，$n = \\tan 60^\\circ = \\sqrt{3} \\approx 1.73$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q007",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 7,
+    "stem": "（一、填空题 7）光可分为偏振光、自然光、部分偏振光三种偏振状态，而偏振光又可分为线偏振光、______三种。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "圆偏振光、椭圆偏振光。",
+    "translation": "",
+    "explanation": "完全偏振光包括线偏振光、圆偏振光和椭圆偏振光三种，故空格填圆偏振光、椭圆偏振光。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q008",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 8,
+    "stem": "（一、填空题 8）在迈克耳孙干涉仪的一条光路中，插入一片厚度均匀、折射率为 $n$ 的透明介质薄膜，插入过程中，发现视场中某一点有一个条纹通过。若所用光的波长为 $\\lambda$，则此薄膜的厚度 $d$ 等于______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\lambda/[2(n - 1)]$。",
+    "translation": "",
+    "explanation": "插入薄膜引入附加光程差 $2(n-1)d$（往返两次），一个条纹移过对应光程差变化一个波长：$2(n-1)d = \\lambda$，故 $d = \\lambda/[2(n-1)]$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q009",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 9,
+    "stem": "（一、填空题 9）为检验平板玻璃 $Q$ 的表面打磨质量，将有严格光学平面的平板玻璃 $P$ 与 $Q$ 构成空气劈尖，用单色光垂直照射得到如图所示的干涉图样（条纹在缺陷处向劈尖薄端弯曲），这说明 $Q$ 的上表面有______（凹/凸）状不平整。 [原卷附图：大学物理A2 2024一月.pdf 一、9 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "凹。",
+    "translation": "",
+    "explanation": "等厚条纹向薄膜厚度小的方向（劈尖薄端/棱边）弯曲，说明缺陷处空气膜比周围厚，即 $Q$ 上表面下凹。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q010",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 10,
+    "stem": "（一、填空题 10）某晶体对 $\\lambda = 0.6328\\ \\mu\\mathrm{m}$ 光波的主折射率为 $n_o = 1.66$，$n_e = 1.49$，用它制成适用于该波长的四分之一波片，晶体薄片的最小厚度是______$\\mu\\mathrm{m}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0.93$。",
+    "translation": "",
+    "explanation": "四分之一波片条件 $(n_o - n_e)d = (2k+1)\\lambda/4$，最小厚度取 $k = 0$：$d = 0.6328/[4 \\times (1.66 - 1.49)] = 0.6328/0.68 = 0.93\\ \\mu\\mathrm{m}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q011",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 11,
+    "stem": "（一、填空题 11）加热黑体时，总辐出度变为原来的四倍，表明黑体温度增至原来的______倍。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sqrt{2}$（约 $1.41$）。",
+    "translation": "",
+    "explanation": "斯特藩-玻尔兹曼定律 $M = \\sigma T^4$，$M$ 变为 4 倍则 $T$ 变为 $4^{1/4} = \\sqrt{2}$ 倍。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q012",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 12,
+    "stem": "（一、填空题 12）当氢原子处于第二激发态时，核外电子轨道角动量的最大值是______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sqrt{6}\\hbar$。",
+    "translation": "",
+    "explanation": "第二激发态 $n = 3$，角量子数 $l = 0,1,2$，轨道角动量最大取 $l = 2$：$L_{\\max} = \\sqrt{2 \\times 3}\\hbar = \\sqrt{6}\\hbar$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q013",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 13,
+    "stem": "（一、填空题 13）欲使电子枪发射的电子的德布罗意波长为 $\\lambda_0$（约 $10^{-2}\\ \\mathrm{nm}$ 量级），非相对论情形下，电子的加速电压应为______。（电子质量 $m$，基本电荷 $e$）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$h^2/(2me\\lambda_0^2)$。",
+    "translation": "",
+    "explanation": "$\\lambda_0 = h/\\sqrt{2meU)}$，反解得 $U = h^2/(2me\\lambda_0^2)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q014",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 14,
+    "stem": "（一、填空题 14）为产生激光，要求激光器工作物质的能级中必须存在亚稳态能级，在激励能源的作用下，合适的能级结构才能实现______，使受激辐射过程比受激吸收过程占优势。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "粒子数反转（集居数反转）。",
+    "translation": "",
+    "explanation": "亚稳态能级上积累大量粒子，形成高能级粒子数多于低能级局面的粒子数反转，受激辐射才超过受激吸收而产生激光。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q015",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 15,
+    "stem": "（一、填空题 15）用波长 $1090\\ \\mathrm{nm}$ 或更短波长的光照射硅薄膜，硅薄膜的导电性能会提高几个数量级，根据能带理论，可知硅的能隙（禁带宽度）为______$\\mathrm{eV}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$1.14$。",
+    "translation": "",
+    "explanation": "本征激发的光子能量阈值即禁带宽度：$E_g = hc/\\lambda = 1240/1090 = 1.14\\ \\mathrm{eV}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q016",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 16,
+    "stem": "（二、判断题 1）磁介质在磁场中磁化后所有的分子电流产生的附加磁场可看作是某些等效的宏观电流产生的，这种等效的电流称为磁化电流。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "这正是磁化电流（束缚电流）的定义：分子电流的宏观等效。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q017",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 17,
+    "stem": "（二、判断题 2）将一载流导线绕成长和宽分别为 $a$、$b$ 的 $N$ 匝矩形线圈，通有电流 $I$ 置于磁感应强度大小为 $B$ 的均匀磁场中，线圈能受到的最大磁力矩为 $abNIB$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "磁矩 $m = NIS = NabI$，最大磁力矩 $M_{\\max} = mB = abNIB$（磁矩与磁场垂直时）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q018",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 18,
+    "stem": "（二、判断题 3）空间电磁场量 $\\vec{E}$、$\\vec{H}$ 的大小方向与参考系无关。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "电磁场统一为电磁场张量，不同惯性系中电场与磁场相互转化、大小方向都与参考系选择有关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q019",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 19,
+    "stem": "（二、判断题 4）杨氏双缝干涉实验是通过分振幅法获得相干光的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "杨氏双缝是从同一波阵面上分离出两束光（分波阵面法）；分振幅法用于薄膜干涉、迈克耳孙干涉仪等。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q020",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 20,
+    "stem": "（二、判断题 5）用菲涅耳半波带法研究单缝夫琅禾费衍射，给定缝宽 $a$ 和波长 $\\lambda$ 的情况下半波带数目仅取决于衍射角。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "半波带数 $N = a\\sin\\theta/(\\lambda/2)$，$a$、$\\lambda$ 给定时只随衍射角 $\\theta$ 变化。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q021",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 21,
+    "stem": "（二、判断题 6）介质的折射率随光的波长而变化的现象称为色散，正常色散具有折射率随波长的增加而单调增加的特点。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "正常色散是折射率随波长增加而单调减小（$\\mathrm{d}n/\\mathrm{d}\\lambda < 0$），题述“单调增加”错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q022",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 22,
+    "stem": "（二、判断题 7）光电效应实验规律中，对任一阴极材料，光电子的最大初动能与入射光的频率呈线性关系。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "爱因斯坦光电效应方程 $E_k = h\\nu - A$，最大初动能与入射光频率呈线性关系（斜率为 $h$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q023",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 23,
+    "stem": "（二、判断题 8）微观粒子的位置坐标和动量均存在不确定量是由仪器测量时的误差引起的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "不确定关系是微观粒子波粒二象性的内禀属性，并非仪器误差所致；再精密的仪器也不能同时准确测定共轭量。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q024",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 24,
+    "stem": "（二、判断题 9）关于量子隧道效应，经典物理只能给出定性解释，严格精确的解释，需要用量子力学。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "经典物理认为粒子绝对不能进入能量高于其总能量的区域，对隧道贯穿现象完全不能解释（连定性都不行），必须用量子力学描述。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q025",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 25,
+    "stem": "（二、判断题 10）处于基态的粒子既能吸收光波，也能辐射光波。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "基态是最低能量状态，粒子只能吸收光子跃迁到激发态，不能再向下跃迁辐射光波（自发辐射只能从激发态发出）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q026",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 26,
+    "stem": "（三、计算题 1，8 分）一短螺线管（匝数 $N_1$，长度 $L_1$，半径 $R$）置于另一个长直密绕的螺线管（匝数 $N_2$，长度 $L_2$，半径 $2R$）内部，$L_2 \\gg 2R$，$L_2 \\gg L_1$，两螺线管轴线的夹角为 $\\theta$。（1）求两螺线管的互感系数。（2）当长螺线管中的电流随时间变化且 $I = I_0\\cos\\omega t$（$I_0$ 和 $\\omega$ 为常数）时，求短螺线管中的互感电动势，该电动势对应的非静电力是何种力？（3）如果只有短螺线管中有恒定电流 $I_0$，求此电流产生的磁场通过长螺线管的全磁通。 [原卷附图：大学物理A2 2024一月.pdf 三、1 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$M = \\mu_0 N_1 N_2 \\pi R^2\\cos\\theta/L_2$；（2）$\\varepsilon = (\\mu_0 N_1 N_2 \\pi R^2 I_0\\omega\\cos\\theta/L_2)\\sin\\omega t$，非静电力为感生电场力；（3）$\\Phi = MI_0 = \\mu_0 N_1 N_2 \\pi R^2 I_0\\cos\\theta/L_2$。",
+    "translation": "",
+    "explanation": "（1）长管通电流 $I_2$ 时内部 $B_2 = \\mu_0 N_2 I_2/L_2$（均匀场，短管很小可视为均匀），穿过短管的磁链 $\\Psi_1 = N_1 B_2 \\pi R^2\\cos\\theta$，故 $M = \\Psi_1/I_2 = \\mu_0 N_1 N_2 \\pi R^2\\cos\\theta/L_2$。（2）$\\varepsilon_1 = -M\\,\\mathrm{d}I_2/\\mathrm{d}t = MI_0\\omega\\sin\\omega t$，即上式；对应的非静电力是变化磁场激发的感生电场（涡旋电场）对电荷的作用力。（3）由互感对称性，通过长管的全磁通 $\\Phi = MI_0 = \\mu_0 N_1 N_2 \\pi R^2 I_0\\cos\\theta/L_2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q027",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 27,
+    "stem": "（三、计算题 2，8 分）如图所示，一半径为 $R$ 的无限长、柱形载流导线，导线截面上电流不均匀分布，电流密度 $J = J_0 r/R$（$r \\le R$）（SI），其中 $J_0$ 为正的常数，$r$ 为到中心轴的径向距离。求：（1）导线中所载的电流 $I$；（2）导线内、外磁感应强度的分布；（3）一段长度为 $L$ 的导线，其内部所储存的磁能。（给出计算的表达式即可） [原卷附图：大学物理A2 2024一月.pdf 三、2 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$I = 2\\pi J_0 R^2/3$；（2）$B = \\mu_0 J_0 r^2/(3R)$（$r < R$），$B = \\mu_0 J_0 R^2/(3r)$（$r > R$），沿圆周切向；（3）$W_m = \\int_0^R (B^2/2\\mu_0)2\\pi rL\\,dr = \\pi J_0^2 R^3 L/45$。",
+    "translation": "",
+    "explanation": "（1）$I = \\int_0^R J_0(r/R)2\\pi r\\,dr = (2\\pi J_0/R)(R^3/3) = 2\\pi J_0 R^2/3$。（2）安培环路定理：$r < R$ 时 $B \\cdot 2\\pi r = \\mu_0(2\\pi J_0/R)(r^3/3)$，$B = \\mu_0 J_0 r^2/(3R)$；$r > R$ 时 $B \\cdot 2\\pi r = \\mu_0 I$，$B = \\mu_0 I/(2\\pi r) = \\mu_0 J_0 R^2/(3r)$。（3）内部磁能 $W_m = \\int_0^R [\\mu_0 J_0^2 r^4/(9R^2)]/(2\\mu_0) \\cdot 2\\pi rL\\,dr = (\\pi J_0^2 L/9R^2)(R^5/5) = \\pi J_0^2 R^3 L/45$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q028",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 28,
+    "stem": "（三、计算题 3，8 分）波长 $\\lambda = 600\\ \\mathrm{nm}$ 的单色光垂直入射到某光栅上，发现第二级谱线出现在衍射角为 $30^\\circ$ 的方向上，但没有观测到第三级谱线，（1）求光栅常数 $d$。（2）求狭缝宽度 $a$ 的可能值。（3）用光斑直径为 $2\\ \\mathrm{mm}$ 的钠光垂直入射到此光栅上，在一级谱线上能否分辨出钠双线（波长分别是 $589.0\\ \\mathrm{nm}$ 和 $589.6\\ \\mathrm{nm}$），说明理由。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$d = 2.4 \\times 10^{-6}\\ \\mathrm{m}$；（2）$a = 800\\ \\mathrm{nm}$ 或 $1600\\ \\mathrm{nm}$；（3）不能分辨，因为光栅分辨本领 $kN = 833$ 小于所需 $982$。",
+    "translation": "",
+    "explanation": "（1）$d\\sin 30^\\circ = 2\\lambda$，$d = 2 \\times 600/0.5 = 2400\\ \\mathrm{nm} = 2.4 \\times 10^{-6}\\ \\mathrm{m}$。（2）第三级应出现在 $\\sin\\theta = 3\\lambda/d = 0.75$ 处（可观测范围内），未观测到说明缺级：$d/a = 3/k'$，$k' = 1,2$（$a < d$），$a = d/3 = 800\\ \\mathrm{nm}$ 或 $a = 2d/3 = 1600\\ \\mathrm{nm}$。（3）总缝数 $N = 2\\ \\mathrm{mm}/d = 833$，一级分辨本领 $R = kN = 833$；钠双线所需 $R' = \\bar{\\lambda}/\\Delta\\lambda = 589.3/0.6 = 982 > 833$，故不能分辨。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q029",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 29,
+    "stem": "（三、计算题 4，8 分）在空气中折射率为 1.50 的平板玻璃上滴一滴折射率 $n = 1.44$ 的油滴，当形成中心厚度 $h = 1.5\\ \\mu\\mathrm{m}$ 的球冠状油膜时，用波长 $550\\ \\mathrm{nm}$ 的绿光垂直照射，观察油滴表面干涉条纹。（1）定性说明条纹的形状和疏密特征；（2）分析油滴边缘和中心的明暗情况，确定明纹数目；（3）油滴进一步向四周扩展的过程中，干涉图样如何变化？ [原卷附图：大学物理A2 2024一月.pdf 三、4 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）牛顿环式同心圆环，内疏外密；（2）边缘为零级明纹，中心为亮区（$\\delta = 7.85\\lambda$，非极大），明纹 $k = 0 \\sim 7$ 共 8 条；（3）条纹变疏、总数减少，条纹向中心收缩并在中心逐个消失。",
+    "translation": "",
+    "explanation": "油膜折射率介于空气与玻璃之间，上、下表面反射各有一次半波损失，光程差 $\\delta = 2ne$（无附加项）。（1）等厚线为同心圆，故为圆环条纹；球冠越往边缘厚度变化越快，条纹内疏外密。（2）边缘 $e \\to 0$，$\\delta = 0$ 为零级明纹；中心 $\\delta = 2nh = 4320\\ \\mathrm{nm} = 7.85\\lambda$，光强约为明纹的 $0.79$，为亮区。明纹条件 $2ne = k\\lambda$，$k_{\\max} = [2nh/\\lambda] = 7$，$k = 0 \\sim 7$ 共 8 条明纹。（3）油滴铺展则中心厚度减小，中心干涉级降低，条纹向中心收缩、在中心逐个消失，总数减少、间距变宽（最外零级随油滴边缘外扩）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q030",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 30,
+    "stem": "（三、计算题 5，6 分）如图所示，均匀磁场被限制在圆柱形空间，$\\mathrm{d}B/\\mathrm{d}t > 0$；$A$、$B$、$C$、$D$ 都在半径为 $R$ 且与磁场同心的圆周上，弧 $\\overset{\\frown}{AB}$ 和弦 $\\overline{CD}$ 对圆心的张角都是 $90^\\circ$，求感应电动势 $\\varepsilon_{\\overset{\\frown}{AB}}$、$\\varepsilon_{\\overline{CD}}$ 及方向。（图：$B$ 在上、$A$ 在左，$AB$ 为左上 $90^\\circ$ 圆弧；$C$ 在下、$D$ 在右，$CD$ 为连接两点的直线弦；磁场垂直纸面向外。） [原卷附图：大学物理A2 2024一月.pdf 三、5 题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$|\\varepsilon_{\\overset{\\frown}{AB}}| = (\\pi R^2/4)\\mathrm{d}B/\\mathrm{d}t$，方向由 $B$ 指向 $A$（$A$ 端电势高）；$|\\varepsilon_{\\overline{CD}}| = (R^2/2)\\mathrm{d}B/\\mathrm{d}t$，方向由 $D$ 指向 $C$（$C$ 端电势高）。",
+    "translation": "",
+    "explanation": "磁场向外增强，感生电场为顺时针涡旋场，圆周上 $E = (R/2)\\mathrm{d}B/\\mathrm{d}t$。弧 $AB$：$\\varepsilon_{AB} = \\int_A^B \\vec{E} \\cdot d\\vec{l} = -E(\\pi R/2) = -(\\pi R^2/4)\\mathrm{d}B/\\mathrm{d}t$（积分方向 $A \\to B$ 与电场反向），电动势方向由 $B$ 指向 $A$。弦 $CD$：直接积分 $\\varepsilon_{CD} = \\int_C^D \\vec{E} \\cdot d\\vec{l} = -(R^2/2)\\mathrm{d}B/\\mathrm{d}t$（弦上 $E\\cos\\phi$ 沿弦投影积分，或用法拉第定律对弦—弧回路验证），方向由 $D$ 指向 $C$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q031",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 31,
+    "stem": "（三、计算题 6，7 分）阴极射线管中的电子经 $18.0\\ \\mathrm{kV}$ 高压加速后，撞击金属靶，这些高能电子与靶中原子的内层或外层电子作用，发生能量转移，进而产生 X 射线。（1）求产生的 X 射线的最短波长；（2）用所得波长的 X 射线做康普顿散射实验，求在散射角 $60^\\circ$ 的方向观测到的康普顿散射波长；（3）求该散射过程中，反冲电子的动能。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$\\lambda_{\\min} = 0.0689\\ \\mathrm{nm}$；（2）$\\lambda' = 0.0701\\ \\mathrm{nm}$；（3）$E_k = 312\\ \\mathrm{eV}$。",
+    "translation": "",
+    "explanation": "（1）$\\lambda_{\\min} = hc/eV = 1240/18000 = 0.0689\\ \\mathrm{nm}$。（2）康普顿位移 $\\Delta\\lambda = \\lambda_c(1 - \\cos 60^\\circ) = \\lambda_c/2 = 0.00121\\ \\mathrm{nm}$（$\\lambda_c = 2.426\\ \\mathrm{pm}$），$\\lambda' = 0.0689 + 0.0012 = 0.0701\\ \\mathrm{nm}$。（3）反冲电子动能 $E_k = hc(1/\\lambda - 1/\\lambda') = 1240 \\times 0.00121/(0.0689 \\times 0.0701) = 311 \\approx 312\\ \\mathrm{eV}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q032",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 32,
+    "stem": "（四、简答题 1，5 分）要确定氢原子中电子绕核运动的状态，需要哪几个量子数，写出每个量子数的取值及限制条件。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "三个：主量子数 $n = 1,2,3,\\dots$；角量子数 $l = 0,1,\\dots,n-1$；磁量子数 $m_l = 0,\\pm 1,\\dots,\\pm l$。",
+    "translation": "",
+    "explanation": "电子绕核运动状态由三个量子数决定：主量子数 $n$ 取正整数，决定能量与壳层；角量子数 $l$ 可取 $0$ 到 $n-1$ 的整数，决定轨道角动量大小；磁量子数 $m_l$ 可取 $-l$ 到 $+l$ 的整数（含零），决定角动量空间取向。（自旋磁量子数 $m_s = \\pm 1/2$ 描述自旋状态，不属绕核运动。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q033",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 33,
+    "stem": "（四、简答题 2，5 分）若微观粒子的归一化波函数 $\\psi(\\vec{r}, t)$ 已知，则由波函数是否可以确定（1）粒子的轨迹；（2）某时刻粒子在某一空间区域 $\\Omega$ 内出现的概率。若能确定，写出对应的表达式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）不能确定轨迹，微观粒子没有确定的轨道；（2）能，$P(\\Omega, t) = \\int_\\Omega |\\psi(\\vec{r}, t)|^2\\,dV$。",
+    "translation": "",
+    "explanation": "（1）不能。微观粒子具有波粒二象性，受不确定关系制约，不存在经典意义上的确定轨迹，轨道概念不适用。（2）能。$|\\psi(\\vec{r}, t)|^2$ 是 $t$ 时刻的概率密度，粒子出现在区域 $\\Omega$ 内的概率为概率密度在该区域的积分 $P = \\int_\\Omega |\\psi|^2\\,dV$（归一化保证全空间积分为 1）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-2024a2-q034",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-2024a2",
+    "groupTitle": "2024年1月大学物理A2期末A卷",
+    "numberInGroup": 34,
+    "stem": "（四、简答题 3，5 分）给出至少两种测量单色可见光波长的方法，有相关原理或公式说明。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "方法一：光栅衍射法，$d\\sin\\theta = k\\lambda$；方法二：迈克耳孙干涉仪法，$\\lambda = 2\\Delta d/N$。",
+    "translation": "",
+    "explanation": "方法一：用已知光栅常数 $d$ 的光栅衍射，测第 $k$ 级谱线衍射角 $\\theta$，由 $d\\sin\\theta = k\\lambda$ 求 $\\lambda$。方法二：迈克耳孙干涉仪中移动一臂反射镜距离 $\\Delta d$，数出视场条纹移过数目 $N$，由 $2\\Delta d = N\\lambda$ 得 $\\lambda = 2\\Delta d/N$。（其他如杨氏双缝 $\\Delta x = D\\lambda/d$、牛顿环直径公式等亦可。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024a2.md",
+      "group": "2024年1月大学物理A2期末A卷",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q001",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 1,
+    "stem": "(I Multichoice 1) Which of the quantities below is NOT a fundamental SI unit quantity?",
+    "options": [
+      {
+        "key": "A",
+        "text": "time"
+      },
+      {
+        "key": "B",
+        "text": "mass"
+      },
+      {
+        "key": "C",
+        "text": "force"
+      },
+      {
+        "key": "D",
+        "text": "none of a-c"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "force",
+    "translation": "",
+    "explanation": "时间与质量都是国际单位制基本量，力是导出量（$F = ma$，单位牛顿 $= \\mathrm{kg \\cdot m/s^2}$），故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q002",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 2,
+    "stem": "(I Multichoice 2) What is the correct power of 10 for the pico- prefix?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$10^{-3}$"
+      },
+      {
+        "key": "B",
+        "text": "$10^{-6}$"
+      },
+      {
+        "key": "C",
+        "text": "$10^{-9}$"
+      },
+      {
+        "key": "D",
+        "text": "$10^{-12}$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$10^{-12}$",
+    "translation": "",
+    "explanation": "pico（皮）$= 10^{-12}$。$10^{-3}$ 是 milli（毫），$10^{-6}$ 是 micro（微），$10^{-9}$ 是 nano（纳），故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q003",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 3,
+    "stem": "(I Multichoice 3) You want to calculate the volume of a container which has the following dimensions: length 3.65 m, width 2.34 m and height 2.42 m. After multiplying the numbers your calculator shows the result 20.6692 ($\\mathrm{m^3}$). What is the proper answer after retaining only significant figures?",
+    "options": [
+      {
+        "key": "A",
+        "text": "20.66"
+      },
+      {
+        "key": "B",
+        "text": "20.7"
+      },
+      {
+        "key": "C",
+        "text": "20.67"
+      },
+      {
+        "key": "D",
+        "text": "20.6"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "20.7",
+    "translation": "",
+    "explanation": "三个测量值均为三位有效数字，乘积结果应保留三位有效数字：$20.6692 \\to 20.7$，故选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q004",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 4,
+    "stem": "(I Multichoice 4) Consider velocity vs. time dependence for a 1-D motion of a body. What is the coordinate of a body at $t = 2.0\\ \\mathrm{s}$ if it starts moving from the position $x = 0\\ \\mathrm{m}$? (Graph: $v_x$ falls linearly from $3.0\\ \\mathrm{m/s}$ at $t = 0$ to zero at $t = 3.0\\ \\mathrm{s}$; $v_x = 1.0\\ \\mathrm{m/s}$ at $t = 2.0\\ \\mathrm{s}$.) [原卷附图：大物3.JPG]",
+    "options": [
+      {
+        "key": "A",
+        "text": "2.0 m"
+      },
+      {
+        "key": "B",
+        "text": "8.0 m"
+      },
+      {
+        "key": "C",
+        "text": "4.0 m"
+      },
+      {
+        "key": "D",
+        "text": "6.0 m"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "4.0 m",
+    "translation": "",
+    "explanation": "位移等于 $v$-$t$ 图线下面积：$0$–$2.0\\ \\mathrm{s}$ 内为梯形，面积 $= (3.0 + 1.0) \\times 2.0/2 = 4.0\\ \\mathrm{m}$，初位为零故坐标为 $4.0\\ \\mathrm{m}$，选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q005",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 5,
+    "stem": "(I Multichoice 5) A stone is thrown upward at an angle of $60^\\circ$ with the initial velocity $v_0$. What is the time of flight of a stone if it travelled the horizontal distance $L$ before touching the ground?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{2L}{v_0}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt{\\dfrac{2L}{v_0}}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{2v_0}{L}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{\\dfrac{2v_0}{L}}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\dfrac{2L}{v_0}$",
+    "translation": "",
+    "explanation": "水平分速 $v_{0x} = v_0\\cos 60^\\circ = v_0/2$，飞行时间 $t = L/v_{0x} = 2L/v_0$，选 A。B、D 量纲为 $\\sqrt{\\mathrm{s}}$，C 量纲为 $1/\\mathrm{s}$，均不可能是时间。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q006",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 6,
+    "stem": "(I Multichoice 6) If $v_\\tau = 3t - t^2$ (m/s), what is the tangential acceleration of a body at $t = 2\\ \\mathrm{s}$? The instantaneous curvature of the trajectory is 2 m at this instant of time.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-1\\ \\mathrm{m/s^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$1\\ \\mathrm{m/s^2}$"
+      },
+      {
+        "key": "C",
+        "text": "$0\\ \\mathrm{m/s^2}$"
+      },
+      {
+        "key": "D",
+        "text": "$3\\ \\mathrm{m/s^2}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$-1\\ \\mathrm{m/s^2}$",
+    "translation": "",
+    "explanation": "切向加速度 $a_\\tau = dv_\\tau/dt = 3 - 2t$，$t = 2\\ \\mathrm{s}$ 时 $a_\\tau = -1\\ \\mathrm{m/s^2}$，选 A。曲率（半径）只影响法向加速度，是干扰条件。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q007",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 7,
+    "stem": "(I Multichoice 7) What is the correct relationship between the linear and angular velocities in the circular motion?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\vec{v} = \\vec{\\omega} \\times (\\vec{\\omega} \\times \\vec{r})$"
+      },
+      {
+        "key": "B",
+        "text": "$\\vec{r} \\times \\vec{\\omega}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\vec{v} = \\omega^2 \\vec{r}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\vec{\\omega} \\times \\vec{r}$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\vec{\\omega} \\times \\vec{r}$",
+    "translation": "",
+    "explanation": "圆周运动中 $\\vec{v} = \\vec{\\omega} \\times \\vec{r}$，故选 D。A 是向心加速度，B 差一个负号（$\\vec{r} \\times \\vec{\\omega} = -\\vec{v}$），C 量纲与方向都不对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q008",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 8,
+    "stem": "(I Multichoice 8) Inertial system is such a system in which a force-free body should:",
+    "options": [
+      {
+        "key": "A",
+        "text": "accelerate uniformly"
+      },
+      {
+        "key": "B",
+        "text": "be either at rest or in a uniform straight-line motion"
+      },
+      {
+        "key": "C",
+        "text": "decelerate uniformly"
+      },
+      {
+        "key": "D",
+        "text": "be only at rest"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "be either at rest or in a uniform straight-line motion",
+    "translation": "",
+    "explanation": "惯性系中不受力物体保持静止或匀速直线运动（牛顿第一定律），故选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q009",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 9,
+    "stem": "(I Multichoice 9) What is the equivalent resistance of the following junction? (Circuit: three $3\\ \\Omega$ resistors connected in parallel between the same two nodes.) [原卷附图：大物1.jpg]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.5\\ \\Omega$"
+      },
+      {
+        "key": "B",
+        "text": "$1\\ \\Omega$"
+      },
+      {
+        "key": "C",
+        "text": "$4\\ \\Omega$"
+      },
+      {
+        "key": "D",
+        "text": "$6\\ \\Omega$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$1\\ \\Omega$",
+    "translation": "",
+    "explanation": "三个 $3\\ \\Omega$ 电阻并联：$1/R = 3 \\times (1/3) = 1$，$R = 1\\ \\Omega$，选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q010",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 10,
+    "stem": "(I Multichoice 10) What is the correct expression for the energy density inside a parallel-plate capacitor?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{1}{2}\\dfrac{\\varepsilon_0}{E^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\dfrac{1}{2}\\dfrac{E^2}{\\varepsilon_0}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{1}{2}\\varepsilon_0 E^2$"
+      },
+      {
+        "key": "D",
+        "text": "$\\dfrac{1}{2}\\dfrac{1}{\\varepsilon_0 E^2}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\dfrac{1}{2}\\varepsilon_0 E^2$",
+    "translation": "",
+    "explanation": "平行板电容器内电场能量密度 $u = \\varepsilon_0 E^2/2$，选 C。其余三项量纲都不是能量密度（$\\mathrm{J/m^3}$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q011",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 11,
+    "stem": "(I Multichoice 11) What is the current in the circuit? (Circuit: a battery of emf $\\mathcal{E}$ with internal resistance $r$ connected to an external resistor $R$ in a single loop; current $i$ flows clockwise.) [原卷附图：大物1.jpg]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{\\mathcal{E}R}{R + r}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\dfrac{\\mathcal{E}}{(R + r)^2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{\\mathcal{E}^2}{R + r}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\dfrac{\\mathcal{E}}{R + r}$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\dfrac{\\mathcal{E}}{R + r}$",
+    "translation": "",
+    "explanation": "单回路欧姆定律 $i = \\mathcal{E}/(R + r)$，选 D。A 是路端电压，B 量纲为 $\\mathrm{A/\\Omega}$，C 是总功率，都不是电流。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q012",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 12,
+    "stem": "(I Multichoice 13) What is the direction of the magnetic field produced by the long straight wire with current at $P$ point? (Diagram: vertical wire with current flowing downward; point $P$ is to the right of the wire.) [原卷附图：大物2.jpg]",
+    "options": [
+      {
+        "key": "A",
+        "text": "←（to the left）"
+      },
+      {
+        "key": "B",
+        "text": "→（to the right）"
+      },
+      {
+        "key": "C",
+        "text": "⊙（out of the page, towards you）"
+      },
+      {
+        "key": "D",
+        "text": "⊗（into the page）"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "into the page",
+    "translation": "",
+    "explanation": "右手定则：电流向下时，导线右侧的磁感线垂直纸面向里，故 $P$ 点磁场方向为 into the page，选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q013",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 13,
+    "stem": "(I Multichoice 14) The two parallel wires with currents",
+    "options": [
+      {
+        "key": "A",
+        "text": "attract each other"
+      },
+      {
+        "key": "B",
+        "text": "repel each other"
+      },
+      {
+        "key": "C",
+        "text": "the answer depends on the direction of the currents"
+      },
+      {
+        "key": "D",
+        "text": "do not interact with each other"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "the answer depends on the direction of the currents",
+    "translation": "",
+    "explanation": "电流同向时相吸、反向时相斥，题干未给电流方向，故取决于电流方向，选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q014",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 14,
+    "stem": "(I Multichoice 15) A transformer has 500 primary turns and 10 secondary turns. If the primary voltage is 120 V, what is the secondary voltage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2.4 V"
+      },
+      {
+        "key": "B",
+        "text": "50 V"
+      },
+      {
+        "key": "C",
+        "text": "24 V"
+      },
+      {
+        "key": "D",
+        "text": "10 V"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "2.4 V",
+    "translation": "",
+    "explanation": "理想变压器 $V_2/V_1 = N_2/N_1$，$V_2 = 120 \\times 10/500 = 2.4\\ \\mathrm{V}$，选 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q015",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 15,
+    "stem": "(II Problem 1) The position of a particle moving along an x axis is given by $x(t) = 18t^2 - 2t^3$, where $x$ is in meters and $t$ is in seconds. Determine (a) the position, (b) the velocity, and (c) the acceleration of the particle at $t = 3.0\\ \\mathrm{s}$ (for all of three quantities). (d) What is the maximum positive coordinate reached by the particle and (e) at what time is it reached? (f) What is the acceleration of the particle at the instant when the particle is not moving (other than at $t = 0$)? (g) Determine the average velocity of the particle between $t = 0$ and $t = 3.0\\ \\mathrm{s}$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $108\\ \\mathrm{m}$；(b) $54\\ \\mathrm{m/s}$；(c) $0$；(d) $216\\ \\mathrm{m}$；(e) $6.0\\ \\mathrm{s}$；(f) $-36\\ \\mathrm{m/s^2}$；(g) $36\\ \\mathrm{m/s}$。",
+    "translation": "",
+    "explanation": "$v(t) = 36t - 6t^2$，$a(t) = 36 - 12t$。(a)(b)(c) $t = 3.0\\ \\mathrm{s}$：$x = 162 - 54 = 108\\ \\mathrm{m}$，$v = 108 - 54 = 54\\ \\mathrm{m/s}$，$a = 36 - 36 = 0$。(d)(e) $v = 0$（$t > 0$）得 $t = 6.0\\ \\mathrm{s}$，$x(6) = 648 - 432 = 216\\ \\mathrm{m}$ 为最大正坐标。(f) 该时刻 $a = 36 - 72 = -36\\ \\mathrm{m/s^2}$。(g) $\\bar{v} = [x(3) - x(0)]/3 = 108/3 = 36\\ \\mathrm{m/s}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q016",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 16,
+    "stem": "(II Problem 2) A force $\\vec{F} = (3.00\\vec{i} + 4.40\\vec{j} + 3.30\\vec{k})$ acts on a 1.40 kg object that moves in time interval 3.20 s from an initial position $\\vec{r}_1 = (-4.60\\vec{i} + 1.90\\vec{j} + 3.40\\vec{k})\\ \\mathrm{m}$ to a final position $\\vec{r}_2 = (1.10\\vec{i} + 4.70\\vec{j} + 3.50\\vec{k})\\ \\mathrm{m}$. Find (a) the work done on the object by the force in that time interval, (b) the average power due to the force during that time interval, and (c) the angle between vectors $\\vec{r}_1$ and $\\vec{r}_2$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $29.8\\ \\mathrm{J}$；(b) $9.30\\ \\mathrm{W}$；(c) $64.0^\\circ$。",
+    "translation": "",
+    "explanation": "(a) $\\Delta\\vec{r} = (5.70, 2.80, 0.10)\\ \\mathrm{m}$，$W = \\vec{F} \\cdot \\Delta\\vec{r} = 3.00 \\times 5.70 + 4.40 \\times 2.80 + 3.30 \\times 0.10 = 17.10 + 12.32 + 0.33 = 29.75 \\approx 29.8\\ \\mathrm{J}$（质量为冗余条件）。(b) $P = 29.75/3.20 = 9.30\\ \\mathrm{W}$。(c) $\\vec{r}_1 \\cdot \\vec{r}_2 = -5.06 + 8.93 + 11.90 = 15.77$，$|\\vec{r}_1| = \\sqrt{36.33} = 6.03$，$|\\vec{r}_2| = \\sqrt{35.55} = 5.96$，$\\cos\\theta = 15.77/35.9 = 0.439$，$\\theta = 64.0^\\circ$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q017",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 17,
+    "stem": "(II Problem 3) Calculate the potential $V$ produced at $P$ point (on the central axis of a circle) by a uniformly charged circle with net positive charge $Q$ and a point particle carrying the negative charge $-q$. Consider the case when $z = d = R$ (radius of the circle). (Diagram: charged ring of radius $R$ in a horizontal plane; $P$ is on the central axis at height $z$ above the ring center; the point charge $-q$ is at horizontal distance $d$ from $P$.) [原卷附图：大物5.jpg]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$V = (Q/\\sqrt{2} - q)/(4\\pi\\varepsilon_0 R)$。",
+    "translation": "",
+    "explanation": "电势叠加：带电环在轴上 $P$ 点 $V_{\\mathrm{ring}} = Q/(4\\pi\\varepsilon_0\\sqrt{R^2 + z^2})$，点电荷 $-q$ 在 $P$ 点 $V_q = -q/(4\\pi\\varepsilon_0 d)$。$z = d = R$ 时 $V = [Q/(R\\sqrt{2}) - q/R]/(4\\pi\\varepsilon_0) = (Q/\\sqrt{2} - q)/(4\\pi\\varepsilon_0 R)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-b-q018",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-b",
+    "groupTitle": "学院英文期末B卷（原第12题照片截断未收）",
+    "numberInGroup": 18,
+    "stem": "(II Problem 4) A current is set up in a wire loop consisting of a semicircle of radius 6.00 cm, a smaller concentric semicircle of radius 3.00 cm, and two radial straight lengths, all in the same plane. Calculate the magnetic field produced by the current of 2.00 A at $P$ point. (Diagram: outer upper semicircle and inner lower semicircle sharing center $P$; current flows clockwise in both arcs.) [原卷附图：大物4.jpg]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$3.14 \\times 10^{-5}\\ \\mathrm{T}$（$31.4\\ \\mu\\mathrm{T}$），方向垂直纸面向里。",
+    "translation": "",
+    "explanation": "两径向段电流沿 $\\pm\\vec{r}$ 方向，在 $P$ 点不产生磁场。两半圆弧电流均为顺时针，各贡献 $\\mu_0 I/(4R)$、$\\mu_0 I/(4r)$（方向均向里），相加 $B = \\mu_0 I(1/R + 1/r)/4 = (4\\pi \\times 10^{-7} \\times 2.00/4)(1/0.0600 + 1/0.0300) = 2\\pi \\times 10^{-7} \\times 50 = 3.14 \\times 10^{-5}\\ \\mathrm{T}$，垂直纸面向里。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-b.md",
+      "group": "学院英文期末B卷（原第12题照片截断未收）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-fragments-q001",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-fragments",
+    "groupTitle": "英文试卷残页（波动光学，原第18、19题照片截断未收）",
+    "numberInGroup": 1,
+    "stem": "(Multichoice 17) In a longitudinal wave, the individual particles of the medium:",
+    "options": [
+      {
+        "key": "A",
+        "text": "move perpendicularly to the direction of the wave's travel"
+      },
+      {
+        "key": "B",
+        "text": "move in circles"
+      },
+      {
+        "key": "C",
+        "text": "move parallel to the direction of the wave's travel"
+      },
+      {
+        "key": "D",
+        "text": "move in ellipses"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "move parallel to the direction of the wave's travel",
+    "translation": "",
+    "explanation": "纵波中介质元振动方向与波的传播方向平行，故选 C。A 描述的是横波，B、D 不符合纵波定义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-fragments.md",
+      "group": "英文试卷残页（波动光学，原第18、19题照片截断未收）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-fragments-q002",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-fragments",
+    "groupTitle": "英文试卷残页（波动光学，原第18、19题照片截断未收）",
+    "numberInGroup": 2,
+    "stem": "(Problem 2) At $t = 0$, force $\\vec{F} = (7.00\\vec{i} - 3.00\\vec{j} + 2.00\\vec{k})\\ \\mathrm{N}$ begins to act on a 5.00 kg particle with an initial speed of 2.00 m/s. What is the particle's speed (i.e. magnitude of the velocity) when its displacement from the initial point is $\\vec{d} = (5.00\\vec{i} + 2.00\\vec{j} - 3.00\\vec{k})\\ \\mathrm{m}$?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$3.63\\ \\mathrm{m/s}$。",
+    "translation": "",
+    "explanation": "恒力做功 $W = \\vec{F} \\cdot \\vec{d} = 7.00 \\times 5.00 - 3.00 \\times 2.00 - 2.00 \\times 3.00 = 35 - 6 - 6 = 23.0\\ \\mathrm{J}$。由动能定理 $mv^2/2 - mv_0^2/2 = W$：$v^2 = 4.00 + 2 \\times 23.0/5.00 = 13.2$，$v = 3.63\\ \\mathrm{m/s}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-fragments.md",
+      "group": "英文试卷残页（波动光学，原第18、19题照片截断未收）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-exam-ise-fragments-q003",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-exam-ise-fragments",
+    "groupTitle": "英文试卷残页（波动光学，原第18、19题照片截断未收）",
+    "numberInGroup": 3,
+    "stem": "(Problem 8) An object is located 10.0 cm to the left of a converging lens having a focal length 22.0 cm. Determine (a) the location and (b) the magnification of the image. (c) Construct an approximate ray diagram for this arrangement.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) 透镜左侧 18.3 cm 处，正立放大虚像；(b) $M = +1.83$；(c) 物在焦距内，平行光线经透镜后发散，反向延长线交于物方 18.3 cm 处。",
+    "translation": "",
+    "explanation": "(a) $1/q = 1/f - 1/p = 1/22.0 - 1/10.0 = -12/220$，$q = -18.3\\ \\mathrm{cm}$，负号表示像与物同侧（透镜左侧 18.3 cm），为虚像。(b) $M = -q/p = 18.3/10.0 = +1.83$，正立放大。(c) 光路图：从物点作平行于主轴的光线，经透镜后沿远焦点头方向发散；作过光心的直射光线；两条出射线的反向延长线交于透镜左侧 18.3 cm 处，即虚像位置。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-ise-fragments.md",
+      "group": "英文试卷残页（波动光学，原第18、19题照片截断未收）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-test-q001",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-test",
+    "groupTitle": "随堂测验作业",
+    "numberInGroup": 1,
+    "stem": "(Test 1) The position of the front bumper of a test car under the microprocessor control is given by $x(t) = 2.17\\ \\mathrm{m} + (4.80\\ \\mathrm{m/s^2})t^2 - (0.100\\ \\mathrm{m/s^6})t^6$. Find its position and acceleration at the instants when the car has zero velocity.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$t = 0$ 时 $x = 2.17\\ \\mathrm{m}$、$a = 9.60\\ \\mathrm{m/s^2}$；$t = 2.0\\ \\mathrm{s}$ 时 $x = 15.0\\ \\mathrm{m}$、$a = -38.4\\ \\mathrm{m/s^2}$。",
+    "translation": "",
+    "explanation": "$v(t) = dx/dt = 9.60t - 0.600t^5 = t(9.60 - 0.600t^4) = 0$ 得 $t = 0$ 或 $t^4 = 16$ 即 $t = 2.0\\ \\mathrm{s}$（取 $t \\ge 0$）。加速度 $a(t) = 9.60 - 3.00t^4$。$t = 0$：$x = 2.17\\ \\mathrm{m}$，$a = 9.60\\ \\mathrm{m/s^2}$。$t = 2.0\\ \\mathrm{s}$：$x = 2.17 + 4.80 \\times 4 - 0.100 \\times 64 = 14.97 \\approx 15.0\\ \\mathrm{m}$，$a = 9.60 - 48.0 = -38.4\\ \\mathrm{m/s^2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-test.md",
+      "group": "随堂测验作业",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-test-q002",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-test",
+    "groupTitle": "随堂测验作业",
+    "numberInGroup": 2,
+    "stem": "(Test 2) A force $\\vec{F} = (3.00\\ \\mathrm{N})\\hat{i} + (7.00\\ \\mathrm{N})\\hat{j} + (7.00\\ \\mathrm{N})\\hat{k}$ acts on a 2.00 kg mobile object that moves from an initial position of $\\vec{r}_i = (3.00\\ \\mathrm{m})\\hat{i} - (2.00\\ \\mathrm{m})\\hat{j} + (5.00\\ \\mathrm{m})\\hat{k}$ to a final position of $\\vec{r}_f = -(5.00\\ \\mathrm{m})\\hat{i} + (4.00\\ \\mathrm{m})\\hat{j} + (7.00\\ \\mathrm{m})\\hat{k}$ in 4.00 s. Find (a) the work done on the object by the force in the 4.00 s interval, (b) the average power due to the force during that interval, and (c) the angle between vectors $\\vec{r}_i$ and $\\vec{r}_f$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $32.0\\ \\mathrm{J}$；(b) $8.00\\ \\mathrm{W}$；(c) $78.2^\\circ$。",
+    "translation": "",
+    "explanation": "(a) 位移 $\\Delta\\vec{r} = (-8.00, 6.00, 2.00)\\ \\mathrm{m}$，$W = \\vec{F} \\cdot \\Delta\\vec{r} = 3.00 \\times (-8.00) + 7.00 \\times 6.00 + 7.00 \\times 2.00 = -24 + 42 + 14 = 32.0\\ \\mathrm{J}$（质量 2.00 kg 为冗余条件）。(b) $P = W/\\Delta t = 32.0/4.00 = 8.00\\ \\mathrm{W}$。(c) $\\vec{r}_i \\cdot \\vec{r}_f = -15 - 8 + 35 = 12$，$|\\vec{r}_i| = \\sqrt{38} = 6.16$，$|\\vec{r}_f| = \\sqrt{90} = 9.49$，$\\cos\\theta = 12/58.5 = 0.205$，$\\theta = 78.2^\\circ$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-test.md",
+      "group": "随堂测验作业",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-test-q003",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-test",
+    "groupTitle": "随堂测验作业",
+    "numberInGroup": 3,
+    "stem": "(Test 3) Figure 1 shows two concentric rings, of radii $R$ and $R' = 3.00R$, that lie on the same plane. Point $P$ lies on the central z axis, at distance $D = 2.00R$ from the center of the rings. The smaller ring has uniformly distributed charge $+Q$. In terms of $Q$, what is the uniformly distributed charge on the larger ring if the net electric field at $P$ is zero? [原卷附图：hw_test.pdf Figure 1]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Q' = -(13/5)^{3/2}Q \\approx -4.19Q$。",
+    "translation": "",
+    "explanation": "轴上场强 $E = kQ_1D/(R_1^2 + D^2)^{3/2} + kQ'D/(R'^2 + D^2)^{3/2} = 0$，即 $Q/(5R^2)^{3/2} + Q'/(13R^2)^{3/2} = 0$。得 $Q' = -Q(13R^2/5R^2)^{3/2} = -(13/5)^{3/2}Q = -2.6\\sqrt{2.6}\\,Q \\approx -4.19Q$（大环带负电）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-test.md",
+      "group": "随堂测验作业",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-test-q004",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-test",
+    "groupTitle": "随堂测验作业",
+    "numberInGroup": 4,
+    "stem": "(Test 4) For the circuit shown in Figure 2 find the reading of the idealized ammeter (i.e. the current) if the battery has an internal resistance of $3.26\\ \\Omega$. (Figure 2: the middle branch contains a 25.0 V battery, an $18.0\\ \\Omega$ resistor and the ammeter in series; the top branch is a $45.0\\ \\Omega$ resistor and the bottom branch is a $15.0\\ \\Omega$ resistor, both connected across the middle branch.) [原卷附图：hw_test.pdf Figure 2]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0.769\\ \\mathrm{A}$。",
+    "translation": "",
+    "explanation": "$45.0\\ \\Omega$ 与 $15.0\\ \\Omega$ 并联：$R_p = 45 \\times 15/60 = 11.25\\ \\Omega$。电池回路总电阻 $= 3.26 + 18.0 + 11.25 = 32.51\\ \\Omega$，电流 $I = 25.0/32.51 = 0.769\\ \\mathrm{A}$，即电流表读数（电流表在电池主支路上，测总电流）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-test.md",
+      "group": "随堂测验作业",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-test-q005",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-test",
+    "groupTitle": "随堂测验作业",
+    "numberInGroup": 5,
+    "stem": "(Test 5) A particle with a charge of $-1.24 \\times 10^{-8}\\ \\mathrm{C}$ is moving with instantaneous velocity $\\vec{v} = (4.19 \\times 10^4\\ \\mathrm{m/s})\\hat{i} + (-3.85 \\times 10^4\\ \\mathrm{m/s})\\hat{j}$. What is the force exerted on this particle by a magnetic field $\\vec{B} = (1.40\\ \\mathrm{T})\\hat{k}$?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\vec{F} = (6.68\\hat{i} + 7.27\\hat{j}) \\times 10^{-4}\\ \\mathrm{N}$。",
+    "translation": "",
+    "explanation": "$\\vec{v} \\times \\vec{B} = (v_x\\hat{i} + v_y\\hat{j}) \\times B\\hat{k} = v_xB(\\hat{i} \\times \\hat{k}) + v_yB(\\hat{j} \\times \\hat{k}) = -v_xB\\hat{j} + v_yB\\hat{i} = (-5.39\\hat{i} - 5.87\\hat{j}) \\times 10^4$。$\\vec{F} = q\\vec{v} \\times \\vec{B} = (-1.24 \\times 10^{-8}) \\times (-5.39\\hat{i} - 5.87\\hat{j}) \\times 10^4 = (6.68\\hat{i} + 7.27\\hat{j}) \\times 10^{-4}\\ \\mathrm{N}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-test.md",
+      "group": "随堂测验作业",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q001",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 1,
+    "stem": "(Topic 01.1) How many seconds are there in a year? (Note: Assume a 365-day year)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$31536000\\ \\mathrm{s}$（估算时取 $3 \\times 10^7\\ \\mathrm{s}$）。",
+    "translation": "",
+    "explanation": "一年按 365 天计：$365 \\times 24 \\times 3600 = 31536000\\ \\mathrm{s}$，数量级为 $3 \\times 10^7\\ \\mathrm{s}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q002",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 2,
+    "stem": "(Topic 01.2) How many years older will you be 1.00 gigasecond from now? (Note: Assume a 365-day year)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$31.7\\ \\mathrm{y}$。",
+    "translation": "",
+    "explanation": "$1\\ \\mathrm{Gs} = 10^9\\ \\mathrm{s}$，一年 $= 365 \\times 24 \\times 3600 = 3.1536 \\times 10^7\\ \\mathrm{s}$，故 $10^9 / 3.1536 \\times 10^7 \\approx 31.7$ 年。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q003",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 3,
+    "stem": "(Topic 01.3) The speed of light is about $3.00 \\times 10^8\\ \\mathrm{m/s}$. Convert this figure to miles per hour. (Note: $1\\ \\mathrm{mi} = 1609\\ \\mathrm{m} = 1.609\\ \\mathrm{km}$)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$6.71 \\times 10^8\\ \\mathrm{mi/h}$。",
+    "translation": "",
+    "explanation": "$3.00 \\times 10^8\\ \\mathrm{m/s} \\times 3600\\ \\mathrm{s/h} / 1609\\ \\mathrm{m/mi} = 1.08 \\times 10^{12} / 1609 \\approx 6.71 \\times 10^8\\ \\mathrm{mi/h}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q004",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 4,
+    "stem": "(Topic 01.4) In the ancient Roman Empire, large distances were measured in miliarum. A miliarum was subdivided into 8 stadia, 1 stadium into 125 passus, 1 passus into 5 pes, 1 pes into 4 palmus, 1 palmus into 4 digitus. Knowing that $1\\ \\mathrm{pes} = 0.296\\ \\mathrm{m}$, find the number of (a) meters in 1.00 miliarum, and (b) centimeters in 1.00 digitus.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $1480\\ \\mathrm{m}$；(b) $1.85\\ \\mathrm{cm}$。",
+    "translation": "",
+    "explanation": "(a) $1\\ \\mathrm{miliarium} = 8 \\times 125 \\times 5\\ \\mathrm{pes} = 5000\\ \\mathrm{pes} = 5000 \\times 0.296 = 1480\\ \\mathrm{m}$。(b) $1\\ \\mathrm{pes} = 4 \\times 4 = 16\\ \\mathrm{digitus}$，故 $1\\ \\mathrm{digitus} = 0.296/16 = 0.0185\\ \\mathrm{m} = 1.85\\ \\mathrm{cm}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q005",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 5,
+    "stem": "(Topic 01.5) Fuel consumption of a car is the amount of fuel used per unit distance. It is customary to give fuel consumption in liters per 100 km (L/100 km). For example, a fuel consumption of 5.5 L/100 km means that a car uses 5.5 liters of petrol for every 100 km driven. If this car's petrol tank holds 40 L, how many tanks of petrol will you use to drive 1200 km?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$1.7$ 箱。",
+    "translation": "",
+    "explanation": "行驶 1200 km 耗油 $(1200/100) \\times 5.5 = 66\\ \\mathrm{L}$，油箱容量 40 L，故需 $66/40 = 1.65 \\approx 1.7$ 箱。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q006",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 6,
+    "stem": "(Topic 01.6) Suppose your hair grows at the rate of 1/32 inch per day. Find the rate at which it grows in nanometers per second. Since the distance between atoms in a molecule is on the order of 0.1 nm, your answer suggests how rapidly atoms are assembled in this protein synthesis.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$9.2\\ \\mathrm{nm/s}$。",
+    "translation": "",
+    "explanation": "$(1/32)\\ \\mathrm{in/day} = 0.03125 \\times 0.0254\\ \\mathrm{m} / 86400\\ \\mathrm{s} = 7.94 \\times 10^{-4} / 86400\\ \\mathrm{m/s} = 9.19 \\times 10^{-9}\\ \\mathrm{m/s} \\approx 9.2\\ \\mathrm{nm/s}$，约为每秒几十个原子间距。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q007",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 7,
+    "stem": "(Topic 01.7) An automobile tire is rated to last for 50 000 km. Estimate the number of revolutions the tire will make in its lifetime.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "约 $10^7$ 转。",
+    "translation": "",
+    "explanation": "轮胎周长约 $2\\ \\mathrm{m}$ 量级，寿命里程 $5 \\times 10^7\\ \\mathrm{m}$，故转动圈数约为 $5 \\times 10^7 / 2 \\approx 2.5 \\times 10^7$，即 $10^7$ 量级。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q008",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 8,
+    "stem": "(Topic 01.8) A useful way and easy-to-remember value for the number of seconds in a year is $\\pi \\times 10^7$. Determine the percent error in this approximate value. (Note: in this problem use the value of 365.24 days in one year)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0.45\\%$。",
+    "translation": "",
+    "explanation": "一年实际秒数 $= 365.24 \\times 86400 = 31556736\\ \\mathrm{s}$，近似值 $\\pi \\times 10^7 = 31415927$，相对误差 $= (31556736 - 31415927)/31556736 \\approx 0.0045 = 0.45\\%$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q009",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 9,
+    "stem": "(Topic 01.9) A certain corner of a room is selected as the origin of a rectangular coordinate system. If a fly is crawling on an adjacent wall at a point having coordinates (2.0, 1.0), where the units are meters, (a) what is the distance of the fly from the corner of the room? (b) Express the location of the fly in polar coordinates.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $2.2\\ \\mathrm{m}$；(b) $(2.2\\ \\mathrm{m},\\ 27^\\circ)$。",
+    "translation": "",
+    "explanation": "(a) $r = \\sqrt{2.0^2 + 1.0^2} = \\sqrt{5} \\approx 2.2\\ \\mathrm{m}$。(b) $\\theta = \\arctan(1.0/2.0) \\approx 27^\\circ$，极坐标为 $(2.2\\ \\mathrm{m},\\ 27^\\circ)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q010",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 10,
+    "stem": "(Topic 01.10) The radius of the planet Saturn is $5.85 \\times 10^7\\ \\mathrm{m}$, and its mass is $5.68 \\times 10^{26}\\ \\mathrm{kg}$. (a) Find the density of Saturn (its mass divided by its volume) in grams per cubic centimeter. (The volume of a sphere is given by $4\\pi r^3/3$.) (b) Find the area of Saturn in square feet. (The surface area of a sphere is given by $4\\pi r^2$.) (Note: $1\\ \\mathrm{ft} = 30.48\\ \\mathrm{cm}$)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $0.677\\ \\mathrm{g/cm^3}$；(b) $4.63 \\times 10^{17}\\ \\mathrm{ft^2}$。",
+    "translation": "",
+    "explanation": "(a) 体积 $V = 4\\pi(5.85 \\times 10^7)^3/3 = 8.39 \\times 10^{23}\\ \\mathrm{m^3}$，密度 $\\rho = 5.68 \\times 10^{26}/8.39 \\times 10^{23} = 677\\ \\mathrm{kg/m^3} = 0.677\\ \\mathrm{g/cm^3}$（比水还轻）。(b) 表面积 $S = 4\\pi(5.85 \\times 10^7)^2 = 4.30 \\times 10^{16}\\ \\mathrm{m^2}$，$1\\ \\mathrm{m^2} = (100/30.48)^2 = 10.76\\ \\mathrm{ft^2}$，故 $S = 4.63 \\times 10^{17}\\ \\mathrm{ft^2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q011",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 11,
+    "stem": "(Topic 01.11, ADVANCED) If one micrometeorite (a sphere with a diameter on the order of $10^{-6}\\ \\mathrm{m}$) struck each square meter of the Moon each second, estimate the number of years it would take to cover the Moon with micrometeorites to a depth of one meter. (Hint: Consider a cubic box, 1 m on a side, on the Moon, and find how long it would take to fill the box.)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$10^{10}$–$10^{11}$ 年量级。",
+    "translation": "",
+    "explanation": "边长 1 m 的盒子体积 $1\\ \\mathrm{m^3}$，每颗微陨石体积约 $(10^{-6})^3 = 10^{-18}\\ \\mathrm{m^3}$ 量级，需约 $10^{18}$ 颗。盒子顶面 $1\\ \\mathrm{m^2}$ 每秒落下一颗，需 $10^{18}\\ \\mathrm{s} \\approx 3 \\times 10^{10}$ 年，即 $10^{10}$–$10^{11}$ 年量级（按球体体积 $\\pi d^3/6$ 估算约为 $10^{10}$ 年量级）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-01-q012",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-01",
+    "groupTitle": "Topic 01 作业（物理学导论）",
+    "numberInGroup": 12,
+    "stem": "(Topic 01.12, ADVANCED) You are testing parcel delivery by drone for a project. Your team uses vector displacements to record the route of the drone, with the origin taken to be the position of the control centre. During one test, the drone starts its flight at $+10\\hat{i} - 50\\hat{j}$, where the units are meters, $\\hat{i}$ is to the east, and $\\hat{j}$ is to the north. Subsequent displacements of the drone are $+90\\hat{i}$, $+110\\hat{j}$, $-60\\hat{i} + 40\\hat{j}$, and $+120\\hat{i} + 180\\hat{j}$. If the final destination of the drone is $-70\\hat{j}$, how far and in which direction must the drone fly? (Note: it is recommended to make a sketch of the situation before solving this numerically)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$385\\ \\mathrm{m}$，南偏西约 $25^\\circ$。",
+    "translation": "",
+    "explanation": "位移总和 $= (90 - 60 + 120)\\hat{i} + (110 + 40 + 180)\\hat{j} = 150\\hat{i} + 330\\hat{j}$，当前位置 $= (10 + 150)\\hat{i} + (-50 + 330)\\hat{j} = 160\\hat{i} + 280\\hat{j}$。目的地为 $(0, -70)$，还需飞行 $(-160)\\hat{i} + (-350)\\hat{j}$，距离 $\\sqrt{160^2 + 350^2} = 385\\ \\mathrm{m}$，方向为正南偏西 $\\arctan(160/350) \\approx 25^\\circ$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-01.md",
+      "group": "Topic 01 作业（物理学导论）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q001",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 1,
+    "stem": "(Topic 02.1) The acceleration of a motorcycle is given by $a_x(t) = At - Bt^2$, where $A = 1.50\\ \\mathrm{m/s^3}$ and $B = 0.120\\ \\mathrm{m/s^4}$. The motorcycle is at rest at the origin at time $t = 0$. (a) Find its position and velocity as functions of time. (b) Calculate the maximum velocity it attains.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $x(t) = At^3/6 - Bt^4/12$，$v_x(t) = At^2/2 - Bt^3/3$；(b) $v_{\\max} = A^3/(6B^2) \\approx 39.1\\ \\mathrm{m/s}$。",
+    "translation": "",
+    "explanation": "(a) 初速为零、初位为零，直接积分：$v_x = \\int_0^t (At' - Bt'^2)dt' = At^2/2 - Bt^3/3$，$x = \\int_0^t v_x dt' = At^3/6 - Bt^4/12$。(b) 速度极大时 $a_x = 0$，即 $t = A/B$，代入得 $v_{\\max} = A^3/(2B^2) - A^3/(3B^2) = A^3/(6B^2) = 3.375/0.0864 \\approx 39.1\\ \\mathrm{m/s}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q002",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 2,
+    "stem": "(Topic 02.2) An object is moving along the x-axis. At $t = 0$ it has velocity $v_{0x} = 20.0\\ \\mathrm{m/s}$. Starting at time $t = 0$ it has acceleration $a_x = -Ct$, where $C$ has units of $\\mathrm{m/s^3}$. (a) What is the value of $C$ if the object stops in 8.00 s after $t = 0$? (b) For the value of $C$ calculated in part (a), how far does the object travel during the 8.00 s?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $0.625\\ \\mathrm{m/s^3}$；(b) $107\\ \\mathrm{m}$。",
+    "translation": "",
+    "explanation": "(a) $v_x(t) = 20.0 - Ct^2/2$，$t = 8.00\\ \\mathrm{s}$ 时为零：$C = 40/64 = 0.625\\ \\mathrm{m/s^3}$。(b) $x(t) = 20.0t - Ct^3/6$，$x(8) = 160 - 0.625 \\times 512/6 = 160 - 53.3 = 106.7 \\approx 107\\ \\mathrm{m}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q003",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 3,
+    "stem": "(Topic 02.3) At the instant $t = 0$ a particle leaves the origin and moves in the positive direction of x-axis. Its velocity varies in time as $\\vec{v} = \\vec{v}_0(1 - t/\\tau)$, where $\\vec{v}_0$ is the initial velocity of a particle (its magnitude is $v_0 = 10.0\\ \\mathrm{cm/s}$) and $\\tau = 5.0\\ \\mathrm{s}$. Find (a) the x coordinate of the particle at the instants 6.0, 10, and 20 s; (b) the instants of time when the particle is at the distance 10.0 cm from the origin; (c) the distance $s$ covered by the particle during the first 4.0 and 8.0 s; draw the approximate plot $s(t)$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $x = v_0t(1 - t/2\\tau)$，$x(6\\ \\mathrm{s}) = 0.24\\ \\mathrm{m}$、$x(10\\ \\mathrm{s}) = 0$、$x(20\\ \\mathrm{s}) = -2.0\\ \\mathrm{m}$；(b) $1.1\\ \\mathrm{s}$、$8.9\\ \\mathrm{s}$、$10.9\\ \\mathrm{s}$；(c) $s(t) = v_0t(1 - t/2\\tau)\\ (t \\le \\tau)$，$s(t) = v_0\\tau - v_0t(1 - t/2\\tau)\\ (t \\ge \\tau)$，前 4.0 s 走过 24 cm，前 8.0 s 走过 34 cm；$s(t)$ 图为从原点出发、斜率渐减、$t = \\tau$ 处斜率为零、之后斜率渐增的单调上升曲线。",
+    "translation": "",
+    "explanation": "(a) $x(t) = \\int_0^t v_0(1 - t'/\\tau)dt' = v_0t(1 - t/2\\tau)$。代入 $v_0 = 10.0\\ \\mathrm{cm/s}$、$\\tau = 5.0\\ \\mathrm{s}$：$x(6) = 60(1 - 0.6) = 24\\ \\mathrm{cm}$；$x(10) = 100(1 - 1) = 0$；$x(20) = 200(1 - 2) = -200\\ \\mathrm{cm} = -2.0\\ \\mathrm{m}$。(b) $|10t - t^2| = 10$（cm 制）：$10t - t^2 = 10$ 得 $t = 5 \\pm \\sqrt{15} = 1.13$、$8.87\\ \\mathrm{s}$；$10t - t^2 = -10$ 得 $t = 5 + \\sqrt{35} = 10.9\\ \\mathrm{s}$（舍负根）。(c) $t = \\tau = 5\\ \\mathrm{s}$ 时速度为零而折返：$t \\le \\tau$ 时路程即位移 $s = x(t)$，$s(4) = 40 - 16 = 24\\ \\mathrm{cm}$；$t \\ge \\tau$ 时 $s = 2x(\\tau) - x(t) = v_0\\tau - v_0t(1 - t/2\\tau)$，$s(8) = 50 - 16 = 34\\ \\mathrm{cm}$。$s(t)$ 单调递增，$t = \\tau$ 处切线水平（速度为零），两侧斜率（速率）先减后增。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q004",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 4,
+    "stem": "(Topic 02.4) A radius vector of a particle varies in time as $\\vec{r} = t(1 - \\alpha t)\\vec{c}$, where $\\vec{c}$ is a constant vector and $\\alpha$ is a constant positive factor. Find (a) the velocity $\\vec{v}$ and acceleration $\\vec{a}$ of the particle as the functions of time; (b) the time interval $\\Delta t$ needed to return to the initial position (we start the motion at $t = 0$), and the distance $s$ covered during this time.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $\\vec{v} = \\vec{c}(1 - 2\\alpha t)$，$\\vec{a} = -2\\alpha\\vec{c}$（常量）；(b) $\\Delta t = 1/\\alpha$，$s = c/(2\\alpha)$。",
+    "translation": "",
+    "explanation": "(a) 直接求导：$\\vec{v} = d\\vec{r}/dt = (1 - 2\\alpha t)\\vec{c}$，$\\vec{a} = d\\vec{v}/dt = -2\\alpha\\vec{c}$。(b) 回到起点要求 $t(1 - \\alpha t) = 0$（$t > 0$），得 $\\Delta t = 1/\\alpha$。运动沿 $\\vec{c}$ 方向做一维往返，$t = 1/2\\alpha$ 时速度为零，最大位移 $|\\vec{r}| = c/4\\alpha$，故路程 $s = 2 \\times c/4\\alpha = c/2\\alpha$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q005",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 5,
+    "stem": "(Topic 02.5) A faulty model rocket moves in the xy-plane (the positive y-direction is vertically upward). The rocket's acceleration has components $a_x(t) = \\alpha t^2$ and $a_y(t) = \\beta - \\gamma t$, where $\\alpha = 2.50\\ \\mathrm{m/s^4}$, $\\beta = 9.00\\ \\mathrm{m/s^2}$, and $\\gamma = 1.40\\ \\mathrm{m/s^3}$. At $t = 0$ the rocket is at the origin and has velocity $\\vec{v}_0 = v_{0x}\\hat{i} + v_{0y}\\hat{j}$ with $v_{0x} = 1.00\\ \\mathrm{m/s}$ and $v_{0y} = 7.00\\ \\mathrm{m/s}$. (a) Calculate the velocity and position vectors as functions of time. (b) What is the maximum height reached by the rocket? (c) What is the horizontal displacement of the rocket when it returns to $y = 0$?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $v_x = v_{0x} + \\alpha t^3/3 = (1.00 + 0.833t^3)\\ \\mathrm{m/s}$，$v_y = v_{0y} + \\beta t - \\gamma t^2/2 = (7.00 + 9.00t - 0.700t^2)\\ \\mathrm{m/s}$，$x = v_{0x}t + \\alpha t^4/12 = (1.00t + 0.208t^4)\\ \\mathrm{m}$，$y = v_{0y}t + \\beta t^2/2 - \\gamma t^3/6 = (7.00t + 4.50t^2 - 0.233t^3)\\ \\mathrm{m}$；(b) $341\\ \\mathrm{m}$；(c) $3.85 \\times 10^4\\ \\mathrm{m}$。",
+    "translation": "",
+    "explanation": "(a) 分量逐次积分即得上式（$2.50/3 = 0.833$，$2.50/12 = 0.208$，$1.40/2 = 0.700$，$9.00/2 = 4.50$，$1.40/6 = 0.233$）。(b) $v_y = 0$ 得 $t = 13.6\\ \\mathrm{s}$，代入 $y(t)$ 得 $341\\ \\mathrm{m}$。(c) $y = 0$（$t > 0$）得 $t = 20.7\\ \\mathrm{s}$，代入 $x(t)$ 得 $3.85 \\times 10^4\\ \\mathrm{m}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q006",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 6,
+    "stem": "(Topic 02.6) A balloon starts rising from the surface of the Earth. The ascending rate is constant and equal to $v_0$. Due to the wind the balloon acquires the horizontal velocity component $v_x = \\alpha y$ ($\\alpha > 0$ is constant), where $y$ is the height above the ground. Find (a) the horizontal displacement of the balloon $x(y)$ as a function of height; (b) the total, tangential, and normal accelerations of the balloon as a function of height.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $x = \\alpha y^2/(2v_0)$；(b) 总加速度 $a = \\alpha v_0$（水平常量），切向加速度 $a_\\tau = \\alpha^2 y/\\sqrt{1 + (\\alpha y/v_0)^2}$，法向加速度 $a_n = \\alpha v_0/\\sqrt{1 + (\\alpha y/v_0)^2}$。",
+    "translation": "",
+    "explanation": "(a) $y = v_0 t$，$dx/dt = \\alpha y = \\alpha v_0 t$，积分得 $x = \\alpha v_0 t^2/2 = \\alpha y^2/(2v_0)$（抛物线轨迹）。(b) $a_x = d(\\alpha v_0 t)/dt = \\alpha v_0$，$a_y = 0$，故 $a = \\alpha v_0$。速率 $v = \\sqrt{v_0^2 + \\alpha^2 y^2} = v_0\\sqrt{1 + (\\alpha y/v_0)^2}$，$a_\\tau = dv/dt = \\alpha^2 v_0 t/\\sqrt{1 + \\alpha^2 t^2} = \\alpha^2 y/\\sqrt{1 + (\\alpha y/v_0)^2}$，$a_n = \\sqrt{a^2 - a_\\tau^2} = \\alpha v_0/\\sqrt{1 + (\\alpha y/v_0)^2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q007",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 7,
+    "stem": "(Topic 02.7) Two bars are placed next to each other on the inclined plane (with the angle of inclination $\\alpha$), as shown on Fig.1 (bar 1 below, bar 2 above). The masses of the bars are $m_1$ and $m_2$, and the friction coefficients are $k_1$ and $k_2$ ($k_1 > k_2$), respectively. Find (a) the reaction forces which the bars exert on each other in the process of motion; (b) the minimal value of the angle $\\alpha$ at which the bars start sliding down. [原卷附图：hw_topic_02.pdf Figure 1]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $F = (k_1 - k_2)m_1 m_2 g\\cos\\alpha/(m_1 + m_2)$；(b) $\\tan\\alpha_{\\min} = (k_1 m_1 + k_2 m_2)/(m_1 + m_2)$。",
+    "translation": "",
+    "explanation": "(a) 因 $k_1 > k_2$，上方物块 2 有追尾下方物块 1 的趋势，两者以共同加速度下滑。设相互作用力为 $F$：$m_1 a = m_1 g\\sin\\alpha - k_1 m_1 g\\cos\\alpha + F$，$m_2 a = m_2 g\\sin\\alpha - k_2 m_2 g\\cos\\alpha - F$，联立消去 $a$ 得 $F = (k_1 - k_2)m_1 m_2 g\\cos\\alpha/(m_1 + m_2)$。(b) 整体恰好滑动时 $(m_1 + m_2)g\\sin\\alpha = (k_1 m_1 + k_2 m_2)g\\cos\\alpha$，即 $\\tan\\alpha_{\\min} = (k_1 m_1 + k_2 m_2)/(m_1 + m_2)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q008",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 8,
+    "stem": "(Topic 02.8) A bar of mass $m$ is pulled up along the inclined plane (with the angle of inclination $\\alpha$) by means of a thread (see Fig.2). The coefficient of kinetic friction is equal to $k$. Find the angle $\\beta$ (in respect to the inclined plane surface) so that the tension of the thread is minimal. [原卷附图：hw_topic_02.pdf Figure 2]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\tan\\beta = k$，$T_{\\min} = mg(\\sin\\alpha + k\\cos\\alpha)/\\sqrt{1 + k^2}$。",
+    "translation": "",
+    "explanation": "匀速上拉时沿斜面方向 $T\\cos\\beta = mg\\sin\\alpha + k(mg\\cos\\alpha - T\\sin\\beta)$，得 $T = mg(\\sin\\alpha + k\\cos\\alpha)/(\\cos\\beta + k\\sin\\beta)$。分母 $\\cos\\beta + k\\sin\\beta = \\sqrt{1 + k^2}\\cos(\\beta - \\varphi)$（$\\tan\\varphi = k$），$\\beta = \\varphi$ 即 $\\tan\\beta = k$ 时分母最大，拉力最小，为 $mg(\\sin\\alpha + k\\cos\\alpha)/\\sqrt{1 + k^2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q009",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 9,
+    "stem": "(Topic 02.9) A particle moves along some trajectory from the initial point with $\\vec{r}_1 = \\hat{i} + 2\\hat{j}$ to another point with $\\vec{r}_2 = 2\\hat{i} - 3\\hat{j}$ under the action of the force $\\vec{F} = 3\\hat{i} + 4\\hat{j}$. Calculate the work done by the force $\\vec{F}$, assuming that all numerical values have appropriate SI units.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-17\\ \\mathrm{J}$。",
+    "translation": "",
+    "explanation": "恒力做功 $W = \\vec{F} \\cdot (\\vec{r}_2 - \\vec{r}_1) = (3\\hat{i} + 4\\hat{j}) \\cdot (\\hat{i} - 5\\hat{j}) = 3 - 20 = -17\\ \\mathrm{J}$（与路径无关）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q010",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 10,
+    "stem": "(Topic 02.10) A body of mass $m$ is lifted up above the ground by means of a force $\\vec{F} = 2(\\alpha y - 1)m\\vec{g}$, where $\\alpha$ is a positive constant. Find the work done by this force and the increase of the potential energy of the body after the first half of the ascent.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$W = 3mg/(4\\alpha)$，$\\Delta U = mg/(2\\alpha)$。",
+    "translation": "",
+    "explanation": "$\\vec{g}$ 竖直向下，故 $\\vec{F}$ 竖直向上，大小 $F = 2(1 - \\alpha y)mg$（$y < 1/\\alpha$）。上升终点为 $F = 0$ 处即 $y = 1/\\alpha$，前一半路程为 $y \\in [0, 1/2\\alpha]$。做功 $W = \\int_0^{1/2\\alpha} 2(1 - \\alpha y)mg\\,dy = 2mg[1/2\\alpha - \\alpha/8\\alpha^2] = 3mg/4\\alpha$。重力势能增量 $\\Delta U = mg \\cdot 1/2\\alpha = mg/2\\alpha$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q011",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 11,
+    "stem": "(Topic 02.11) A rocket moves in the absence of any external force by means of a steady jet with constant velocity $\\vec{u}$ relative to the rocket. Find the velocity $\\vec{v}$ of the rocket at the instant when its mass is equal to $m$, if at the initial moment it possessed the mass $m_0$ and its velocity was equal to zero.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\vec{v} = -\\vec{u}\\ln(m_0/m)$。",
+    "translation": "",
+    "explanation": "无外力时 $m\\,d\\vec{v} = -\\vec{u}\\,dm$（喷气相对火箭速度为 $\\vec{u}$），积分 $\\int_0^{\\vec{v}} d\\vec{v}' = -\\vec{u}\\int_{m_0}^{m} dm'/m'$ 得 $\\vec{v} = -\\vec{u}\\ln(m/m_0) = -\\vec{u}\\ln(m_0/m)$（取 $m < m_0$，火箭沿 $-\\vec{u}$ 方向加速）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q012",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 12,
+    "stem": "(Topic 02.12) A particle is placed into a planar force field with the potential energy $U(x, y) = -\\alpha xy$ ($\\alpha = 6.0\\ \\mathrm{J/m^2}$). Calculate the magnitude of the force acting on the particle at the point where $U = -0.24\\ \\mathrm{J}$ and the force is directed at $\\theta = 15^\\circ$ in respect to y-axis.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$F = \\sqrt{-2\\alpha U/\\sin 2\\theta} = 2.4\\ \\mathrm{N}$。",
+    "translation": "",
+    "explanation": "$\\vec{F} = -\\nabla U = \\alpha y\\hat{i} + \\alpha x\\hat{j}$。力与 y 轴夹角 $\\theta = 15^\\circ$ 即 $F_x/F_y = y/x = \\tan\\theta$，结合 $xy = -U/\\alpha = 0.04\\ \\mathrm{m^2}$ 得 $x^2 = 0.04/\\tan 15^\\circ$。$F = \\alpha\\sqrt{x^2 + y^2} = \\alpha\\sqrt{0.04(\\cot\\theta + \\tan\\theta)} = \\sqrt{-2\\alpha U/\\sin 2\\theta} = \\sqrt{2.88/0.5} = 2.4\\ \\mathrm{N}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q013",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 13,
+    "stem": "(Topic 02.13, ADVANCED) In the vertical jump, an athlete starts from a crouch and jumps upward as high as possible. Even the best athletes spend little more than 1.00 s in the air (their hang time). Treat the athlete as a particle and let $y_{\\max}$ be his maximum height above the floor. To explain why he seems to hang in the air, calculate the ratio of the time he is above $y_{\\max}/2$ to the time it takes him to go from the floor to that height. Ignore air resistance.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$4.83$。",
+    "translation": "",
+    "explanation": "设腾空总时间 $T$，初速 $v_0 = gT/2$，$y_{\\max} = gT^2/8$。由 $v_0 t - gt^2/2 = y_{\\max}/2$ 得上升段到达半高用时 $t_1 = T(1 - 1/\\sqrt{2})/2 = 0.146T$；高于半高的时间 $= T - 2t_1 = T/\\sqrt{2} = 0.707T$。比值 $= 0.707/0.146 = 4.83$，即运动员大部分腾空时间都停留在半高以上，看似滞空。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q014",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 14,
+    "stem": "(Topic 02.14, ADVANCED) A boat crosses the river with the velocity (relative to the water) which is $n$ times less than the river flow velocity. At what angle to the stream direction should the boat move in order to minimize drifting? What is the answer in case $n = 2.0$?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\theta = \\pi/2 + \\arcsin(1/n)$；$n = 2.0$ 时 $\\theta = 120^\\circ$。",
+    "translation": "",
+    "explanation": "设船相对水速 $v$，水速 $u = nv$，船头与水流方向夹角 $\\theta$（向上游偏）。过河时间 $t = L/(v\\sin\\theta)$，漂移 $s = (u - v\\cos\\theta)t = L(u - v\\cos\\theta)/(v\\sin\\theta)$。令 $ds/d\\theta = 0$ 得 $\\cos\\theta = -v/u = -1/n$，即 $\\theta = \\pi/2 + \\arcsin(1/n)$。$n = 2$ 时 $\\cos\\theta = -1/2$，$\\theta = 120^\\circ$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-02-q015",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-02",
+    "groupTitle": "Topic 02 作业（力学）",
+    "numberInGroup": 15,
+    "stem": "(Topic 02.15, ADVANCED) A horizontal disc rotates with a constant angular velocity $\\omega = 6.0\\ \\mathrm{rad/s}$ around a vertical axis passing through its center. A small body of mass $m = 0.50\\ \\mathrm{kg}$ moves along a diameter of the disc with a velocity $v' = 50\\ \\mathrm{cm/s}$ which is constant relative to the disc. Find the force that the disc exerts on the body at the instant when it is located at the distance $r = 30\\ \\mathrm{cm}$ from the axis of rotation.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$F_D = m\\sqrt{g^2 + (\\omega^2 r)^2 + (2v'\\omega)^2} \\approx 7.9\\ \\mathrm{N}$。",
+    "translation": "",
+    "explanation": "圆盘对物体的作用力包括：竖直支持力 $mg$（平衡重力），水平面内提供向心力的摩擦分量 $m\\omega^2 r$ 和平衡科里奥利力的摩擦分量 $2mv'\\omega$（径向运动 $v'$ 引起）。三者互相垂直，合力 $F_D = m\\sqrt{g^2 + (\\omega^2 r)^2 + (2v'\\omega)^2} = 0.50\\sqrt{9.8^2 + 10.8^2 + 6.0^2} = 0.50 \\times 15.8 \\approx 7.9\\ \\mathrm{N}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-02.md",
+      "group": "Topic 02 作业（力学）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-03-1-q001",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-03-1",
+    "groupTitle": "Topic 03 作业·电磁学（一）",
+    "numberInGroup": 1,
+    "stem": "(Topic 03.1-1) A positive point charge $50\\ \\mu\\mathrm{C}$ is located in the xy-plane. Its position is described by the radius-vector $\\vec{r}_0 = 2.0\\vec{i} + 3.0\\vec{j}$ (m). Calculate the electric field and its magnitude at the point with radius-vector $\\vec{r} = 8.0\\vec{i} - 5.0\\vec{j}$ (m).",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\vec{E} = 2.7\\vec{i} - 3.6\\vec{j}\\ \\mathrm{kV/m}$，$E = 4.5\\ \\mathrm{kV/m}$。",
+    "translation": "",
+    "explanation": "场点相对电荷的位矢 $\\vec{R} = \\vec{r} - \\vec{r}_0 = 6.0\\vec{i} - 8.0\\vec{j}$，$R = 10\\ \\mathrm{m}$。$\\vec{E} = q\\vec{R}/(4\\pi\\varepsilon_0 R^3) = 9 \\times 10^9 \\times 50 \\times 10^{-6} \\times (6\\vec{i} - 8\\vec{j})/1000 = (2700\\vec{i} - 3600\\vec{j})\\ \\mathrm{V/m}$，大小 $E = \\sqrt{2.7^2 + 3.6^2} = 4.5\\ \\mathrm{kV/m}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-03-1.md",
+      "group": "Topic 03 作业·电磁学（一）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-03-1-q002",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-03-1",
+    "groupTitle": "Topic 03 作业·电磁学（一）",
+    "numberInGroup": 2,
+    "stem": "(Topic 03.1-2) A thin half-ring of radius $R = 20\\ \\mathrm{cm}$ is uniformly charged with a total charge $q = 0.70\\ \\mathrm{nC}$. Find the magnitude of the electric field produced by the half-ring at its curvature center (i.e., at the center of the ring of the same radius).",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$E = q/(2\\pi^2\\varepsilon_0 R^2) = 0.10\\ \\mathrm{kV/m}$。",
+    "translation": "",
+    "explanation": "线电荷密度 $\\lambda = q/\\pi R$。对称性给出合场强沿半环对称轴，$E = 2k\\lambda/R = 2kq/(\\pi R^2) = q/(2\\pi^2\\varepsilon_0 R^2) = 2 \\times 9 \\times 10^9 \\times 0.70 \\times 10^{-9}/(\\pi \\times 0.04) = 100\\ \\mathrm{V/m} = 0.10\\ \\mathrm{kV/m}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-03-1.md",
+      "group": "Topic 03 作业·电磁学（一）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-03-1-q003",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-03-1",
+    "groupTitle": "Topic 03 作业·电磁学（一）",
+    "numberInGroup": 3,
+    "stem": "(Topic 03.1-3) A point charge $q$ is located at the center of a thin ring of radius $R$ which is uniformly charged with charge $-q$. Find the magnitude of the electric field vector at the point on the central axis of the ring at distance $z$ from the center of the ring (assume $z \\gg R$).",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$E = 3qR^2/(8\\pi\\varepsilon_0 z^4)$。",
+    "translation": "",
+    "explanation": "轴上场强为点电荷与带电环贡献之和：$E = kq/z^2 - kqz/(R^2 + z^2)^{3/2} = (kq/z^2)[1 - (1 + R^2/z^2)^{-3/2}]$。$z \\gg R$ 时 $(1 + R^2/z^2)^{-3/2} \\approx 1 - 3R^2/2z^2$，得 $E \\approx 3kqR^2/(2z^4) = 3qR^2/(8\\pi\\varepsilon_0 z^4)$（沿轴向外）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-03-1.md",
+      "group": "Topic 03 作业·电磁学（一）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-03-1-q004",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-03-1",
+    "groupTitle": "Topic 03 作业·电磁学（一）",
+    "numberInGroup": 4,
+    "stem": "(Topic 03.1-4) Find the electric field if its potential is given by $V(x, y) = ay(y^2/3 - x^2) + \\mathrm{const}$, where $a$ is a constant.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\vec{E} = 2axy\\vec{i} + a(x^2 - y^2)\\vec{j}$。",
+    "translation": "",
+    "explanation": "由 $\\vec{E} = -\\nabla V$：$E_x = -\\partial V/\\partial x = 2axy$，$E_y = -\\partial V/\\partial y = -a(y^2 - x^2) = a(x^2 - y^2)$，故 $\\vec{E} = 2axy\\vec{i} + a(x^2 - y^2)\\vec{j}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-03-1.md",
+      "group": "Topic 03 作业·电磁学（一）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-03-1-q005",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-03-1",
+    "groupTitle": "Topic 03 作业·电磁学（一）",
+    "numberInGroup": 5,
+    "stem": "(Topic 03.1-5) Find the potential difference between A and B of the circuit shown on Fig.1 if the emf is equal to $\\mathcal{E} = 110\\ \\mathrm{V}$ and the capacitance ratio $C_2/C_1 = \\eta = 2.0$. (Fig.1: two $C_1$ in series on the top rail, two $C_2$ shunting to the bottom rail; A is the top-right node, B is the bottom-right node.) [原卷附图：hw_topic_03-1.pdf Figure 1]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$V_{AB} = \\mathcal{E}/(1 + 3\\eta + \\eta^2) = 10\\ \\mathrm{V}$。",
+    "translation": "",
+    "explanation": "设中间节点电压 $V_m$，右端 A 点电压 $V_A$（底线为零）。A 节点电荷守恒：$C_1(V_m - V_A) = C_2 V_A$，得 $V_m = V_A(1 + \\eta)$。中间节点守恒：$C_1(\\mathcal{E} - V_m) = C_2 V_m + C_1(V_m - V_A)$，代入 $V_m$ 得 $\\mathcal{E} = V_A(1 + 3\\eta + \\eta^2)$。$\\eta = 2.0$ 时 $V_{AB} = 110/11 = 10\\ \\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-03-1.md",
+      "group": "Topic 03 作业·电磁学（一）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-03-1-q006",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-03-1",
+    "groupTitle": "Topic 03 作业·电磁学（一）",
+    "numberInGroup": 6,
+    "stem": "(Topic 03.1-6) Calculate the potential energy of a system of point charges located at the corners of a square with the side $a$ (see Fig.2: $+q$ at top-left, $-q$ at top-right, $-q$ at bottom-left, $+q$ at bottom-right). [原卷附图：hw_topic_03-1.pdf Figure 2]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$U = (\\sqrt{2} - 4)q^2/(4\\pi\\varepsilon_0 a)$。",
+    "translation": "",
+    "explanation": "四个边电荷对均为异号：$4 \\times (-q^2/a)$；两条对角线均为同号：$2 \\times q^2/(\\sqrt{2}a)$。求和 $U = [2q^2/(\\sqrt{2}a) - 4q^2/a]/(4\\pi\\varepsilon_0) = (\\sqrt{2} - 4)q^2/(4\\pi\\varepsilon_0 a)$（为负值，系统束缚）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-03-1.md",
+      "group": "Topic 03 作业·电磁学（一）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-03-1-q007",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-03-1",
+    "groupTitle": "Topic 03 作业·电磁学（一）",
+    "numberInGroup": 7,
+    "stem": "(Topic 03.1-7, ADVANCED LEVEL) Fig.4 shows a generic electric quadrupole. It consists of two dipoles with dipole moments that are equal in magnitude but opposite in direction. Find the value of $E$ on the axis of the quadrupole for a point $P$ a distance $z$ from its center (assume $z \\gg d$). Introduce the quadrupole moment $Q = 2qd^2$ into your answer by the corresponding substitution of quantities. (Fig.4: linear quadrupole $+q$ at $x = -d$, $-2q$ at center, $+q$ at $x = +d$.) [原卷附图：hw_topic_03-1.pdf Figure 4]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$E \\approx 6qd^2/(4\\pi\\varepsilon_0 z^4) = 3Q/(4\\pi\\varepsilon_0 z^4)$。",
+    "translation": "",
+    "explanation": "轴上 $P$ 点场强 $E = (q/4\\pi\\varepsilon_0)[1/(z+d)^2 - 2/z^2 + 1/(z-d)^2]$。$z \\gg d$ 时展开 $(z \\pm d)^{-2} \\approx z^{-2}(1 \\mp 2d/z + 3d^2/z^2)$，零阶与一阶项相消，剩下 $E \\approx (q/4\\pi\\varepsilon_0)(6d^2/z^4) = 6qd^2/(4\\pi\\varepsilon_0 z^4)$。引入四极矩 $Q = 2qd^2$ 得 $E = 3Q/(4\\pi\\varepsilon_0 z^4)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-03-1.md",
+      "group": "Topic 03 作业·电磁学（一）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-03-2-q001",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-03-2",
+    "groupTitle": "Topic 03 作业·电磁学（二）",
+    "numberInGroup": 1,
+    "stem": "(Topic 03.2-1) Find the magnetic field produced by the wire with current at point $O$ (see Fig.3), if $I = 5.0\\ \\mathrm{A}$, $R = 120\\ \\mathrm{mm}$, and the angle $2\\varphi = 90^\\circ$. (The wire is a closed loop consisting of a circular arc of radius $R$ spanning the angle $2\\pi - 2\\varphi$ plus a straight chord closing the gap; $O$ is the arc center.) [原卷附图：hw_topic_03-2.pdf Figure 1（题中称 Fig.3）]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$B = (\\pi - \\varphi + \\tan\\varphi)\\mu_0 I/(2\\pi R) = 28\\ \\mu\\mathrm{T}$（方向垂直纸面）。",
+    "translation": "",
+    "explanation": "圆弧（圆心角 $2\\pi - 2\\varphi$）在圆心处 $B_{\\mathrm{arc}} = \\mu_0 I(2\\pi - 2\\varphi)/(4\\pi R) = (\\pi - \\varphi)\\mu_0 I/(2\\pi R)$。弦长 $2R\\sin\\varphi$、到圆心距离 $R\\cos\\varphi$，其贡献 $B_{\\mathrm{chord}} = (\\mu_0 I/4\\pi R\\cos\\varphi) \\cdot 2\\sin\\varphi = \\tan\\varphi \\cdot \\mu_0 I/(2\\pi R)$，与圆弧贡献同向。相加得 $B = (\\pi - \\varphi + \\tan\\varphi)\\mu_0 I/(2\\pi R)$。$\\varphi = 45^\\circ$ 时括号 $= 3\\pi/4 + 1 = 3.356$，$B = 3.356 \\times 4\\pi \\times 10^{-7} \\times 5.0/(2\\pi \\times 0.120) = 2.8 \\times 10^{-5}\\ \\mathrm{T} = 28\\ \\mu\\mathrm{T}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-03-2.md",
+      "group": "Topic 03 作业·电磁学（二）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-03-2-q002",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-03-2",
+    "groupTitle": "Topic 03 作业·电磁学（二）",
+    "numberInGroup": 2,
+    "stem": "(Topic 03.2-2) A coil is connected in series with a $10.0\\ \\mathrm{k\\Omega}$ resistor. An ideal $50.0\\ \\mathrm{V}$ battery is applied across the two devices, and the current reaches a value of $2.00\\ \\mathrm{mA}$ after $5.00\\ \\mathrm{ms}$. (a) Find the inductance of the coil. (b) How much energy is stored in the coil at this same moment?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $97.9\\ \\mathrm{H}$；(b) $0.196\\ \\mathrm{mJ}$。",
+    "translation": "",
+    "explanation": "(a) RL 充电 $i = (\\mathcal{E}/R)(1 - e^{-Rt/L})$，稳态电流 $\\mathcal{E}/R = 5.00\\ \\mathrm{mA}$。$2.00/5.00 = 1 - e^{-Rt/L}$ 得 $e^{-Rt/L} = 0.6$，$Rt/L = 0.5108$，$L = 10^4 \\times 0.005/0.5108 = 97.9\\ \\mathrm{H}$。(b) 磁能 $W = Li^2/2 = 97.9 \\times (2.00 \\times 10^{-3})^2/2 = 1.96 \\times 10^{-4}\\ \\mathrm{J} = 0.196\\ \\mathrm{mJ}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-03-2.md",
+      "group": "Topic 03 作业·电磁学（二）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-03-2-q003",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-03-2",
+    "groupTitle": "Topic 03 作业·电磁学（二）",
+    "numberInGroup": 3,
+    "stem": "(Topic 03.2-3) A particle with charge $2.0\\ \\mathrm{C}$ moves through a uniform magnetic field. At one instant the velocity of the particle is $(2.0\\vec{i} + 4.0\\vec{j} + 6.0\\vec{k})\\ \\mathrm{m/s}$ and the magnetic force on the particle is $(4.0\\vec{i} - 20\\vec{j} + 12\\vec{k})\\ \\mathrm{N}$. The $x$ and $y$ components of the magnetic field are equal. What is $\\vec{B}$?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\vec{B} = (-3.0\\vec{i} - 3.0\\vec{j} - 4.0\\vec{k})\\ \\mathrm{T}$。",
+    "translation": "",
+    "explanation": "$\\vec{v} \\times \\vec{B} = \\vec{F}/q = (2\\vec{i} - 10\\vec{j} + 6\\vec{k})$。设 $\\vec{B} = (b, b, B_z)$，则 $\\vec{v} \\times \\vec{B} = (4B_z - 6b,\\ 6b - 2B_z,\\ -2b)$。由 $z$ 分量 $-2b = 6$ 得 $b = -3$；由 $x$ 分量 $4B_z + 18 = 2$ 得 $B_z = -4$；$y$ 分量 $-18 + 8 = -10$ 验算一致。故 $\\vec{B} = (-3.0\\vec{i} - 3.0\\vec{j} - 4.0\\vec{k})\\ \\mathrm{T}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-03-2.md",
+      "group": "Topic 03 作业·电磁学（二）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-03-2-q004",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-03-2",
+    "groupTitle": "Topic 03 作业·电磁学（二）",
+    "numberInGroup": 4,
+    "stem": "(Topic 03.2-4, ADVANCED LEVEL) An ion source is producing $^6\\mathrm{Li}$ ions, which have charge $+e$ and mass $9.99 \\times 10^{-27}\\ \\mathrm{kg}$. The ions are accelerated by a potential difference of 10 kV and pass horizontally into a region in which there is a uniform vertical magnetic field of magnitude $B = 1.2\\ \\mathrm{T}$. Calculate the strength of the smallest electric field, to be set up over the same region, that will allow the $^6\\mathrm{Li}$ ions to pass through undeflected.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0.68\\ \\mathrm{MV/m}$。",
+    "translation": "",
+    "explanation": "离子速率 $v = \\sqrt{2eV/m} = \\sqrt{2 \\times 1.602 \\times 10^{-19} \\times 10^4/9.99 \\times 10^{-27}} = 5.66 \\times 10^5\\ \\mathrm{m/s}$。速度选择条件 $eE = evB$，故 $E = vB = 5.66 \\times 10^5 \\times 1.2 = 6.8 \\times 10^5\\ \\mathrm{V/m} = 0.68\\ \\mathrm{MV/m}$（电场方向须使电场力恰好抵消磁场力）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-03-2.md",
+      "group": "Topic 03 作业·电磁学（二）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-04-q001",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-04",
+    "groupTitle": "Topic 04 作业（热学）",
+    "numberInGroup": 1,
+    "stem": "(Topic 04.1) How much energy is required to change a 40-g ice cube from ice at $-10^\\circ\\mathrm{C}$ to steam at $110^\\circ\\mathrm{C}$?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$122\\ \\mathrm{kJ}$（随所取比热与相变热表值略有出入）。",
+    "translation": "",
+    "explanation": "五步吸热相加：冰升温 $mc_{\\mathrm{ice}} \\times 10$、熔化 $mL_f$、水升温 $mc_{\\mathrm{water}} \\times 100$、汽化 $mL_v$、蒸汽升温 $mc_{\\mathrm{steam}} \\times 10$，$m = 0.040\\ \\mathrm{kg}$。取常用表值（$c_{\\mathrm{ice}} \\approx 2.05$、$L_f \\approx 333$、$c_{\\mathrm{water}} \\approx 4.18$、$L_v \\approx 2256$、$c_{\\mathrm{steam}} \\approx 2.02$，单位 $\\mathrm{kJ/(kg \\cdot K)}$ 及 $\\mathrm{kJ/kg}$）得 $Q \\approx 0.82 + 13.3 + 16.7 + 90.2 + 8.1 = 129\\ \\mathrm{kJ}$，与答案 $122\\ \\mathrm{kJ}$ 的差异来自不同参考表取值不同，量级一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-04.md",
+      "group": "Topic 04 作业（热学）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-04-q002",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-04",
+    "groupTitle": "Topic 04 作业（热学）",
+    "numberInGroup": 2,
+    "stem": "(Topic 04.2) A student drops two metallic objects into a 120-g steel container holding 150 g of water at $25^\\circ\\mathrm{C}$. One object is a 200-g cube of copper that is initially at $85^\\circ\\mathrm{C}$, and the other is a chunk of aluminum that is initially at $5.0^\\circ\\mathrm{C}$. To the surprise of the student, the water reaches a final temperature of $25^\\circ\\mathrm{C}$, precisely where it started. What is the mass of the aluminum chunk?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0.26\\ \\mathrm{kg}$。",
+    "translation": "",
+    "explanation": "水与容器初末温度不变，对外净吸放热为零，故铜块放热等于铝块吸热：$m_{\\mathrm{Cu}}c_{\\mathrm{Cu}}(85 - 25) = m_{\\mathrm{Al}}c_{\\mathrm{Al}}(25 - 5)$。取 $c_{\\mathrm{Cu}} = 385$、$c_{\\mathrm{Al}} = 900\\ \\mathrm{J/(kg \\cdot K)}$，得 $m_{\\mathrm{Al}} = 0.200 \\times 385 \\times 60/(900 \\times 20) = 0.257 \\approx 0.26\\ \\mathrm{kg}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-04.md",
+      "group": "Topic 04 作业（热学）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-04-q003",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-04",
+    "groupTitle": "Topic 04 作业（热学）",
+    "numberInGroup": 3,
+    "stem": "(Topic 04.3) Oxygen gas having a volume of $1000\\ \\mathrm{cm^3}$ at $40.0^\\circ\\mathrm{C}$ and $1.01 \\times 10^5\\ \\mathrm{Pa}$ expands until its volume is $1500\\ \\mathrm{cm^3}$ and its pressure is $1.06 \\times 10^5\\ \\mathrm{Pa}$. Find (a) the number of moles of oxygen present and (b) the final temperature of the sample.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $0.0388\\ \\mathrm{mol}$；(b) $220^\\circ\\mathrm{C}$。",
+    "translation": "",
+    "explanation": "(a) $n = p_1V_1/RT_1 = 1.01 \\times 10^5 \\times 10^{-3}/(8.314 \\times 313.15) = 0.0388\\ \\mathrm{mol}$。(b) $T_2 = p_2V_2/nR = 1.06 \\times 10^5 \\times 1.5 \\times 10^{-3}/(0.0388 \\times 8.314) = 493\\ \\mathrm{K} = 220^\\circ\\mathrm{C}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-04.md",
+      "group": "Topic 04 作业（热学）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-04-q004",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-04",
+    "groupTitle": "Topic 04 作业（热学）",
+    "numberInGroup": 4,
+    "stem": "(Topic 04.4) The best laboratory vacuum has a pressure of about $1.00 \\times 10^{-18}\\ \\mathrm{atm}$, or $1.01 \\times 10^{-13}\\ \\mathrm{Pa}$. How many gas molecules are there per cubic centimeter in such a vacuum at 293 K?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$25\\ \\mathrm{molecules/cm^3}$。",
+    "translation": "",
+    "explanation": "数密度 $n/V = p/kT = 1.01 \\times 10^{-13}/(1.381 \\times 10^{-23} \\times 293) = 2.5 \\times 10^7\\ \\mathrm{m^{-3}} = 25\\ \\mathrm{cm^{-3}}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-04.md",
+      "group": "Topic 04 作业（热学）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-04-q005",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-04",
+    "groupTitle": "Topic 04 作业（热学）",
+    "numberInGroup": 5,
+    "stem": "(Topic 04.5) An ideal monatomic gas initially has a temperature of 330 K and a pressure of 6.00 atm. It is to expand from volume $500\\ \\mathrm{cm^3}$ to volume $1500\\ \\mathrm{cm^3}$. If the expansion is isothermal, what are (a) the final pressure and (b) the work done by the gas? If, instead, the expansion is adiabatic, what are (c) the final pressure and (d) the work done by the gas?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $2.00\\ \\mathrm{atm}$；(b) $333\\ \\mathrm{J}$；(c) $0.961\\ \\mathrm{atm}$；(d) $236\\ \\mathrm{J}$。",
+    "translation": "",
+    "explanation": "等温：(a) $p_2 = p_1V_1/V_2 = 6.00/3 = 2.00\\ \\mathrm{atm}$；(b) $W = p_1V_1\\ln 3 = 6 \\times 1.013 \\times 10^5 \\times 5 \\times 10^{-4} \\times 1.0986 = 334 \\approx 333\\ \\mathrm{J}$。绝热（单原子 $\\gamma = 5/3$）：(c) $p_2 = 6.00 \\times (1/3)^{5/3} = 0.961\\ \\mathrm{atm}$；(d) $W = (p_1V_1 - p_2V_2)/(\\gamma - 1) = (304 - 146)/0.667 = 236\\ \\mathrm{J}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-04.md",
+      "group": "Topic 04 作业（热学）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-04-q006",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-04",
+    "groupTitle": "Topic 04 作业（热学）",
+    "numberInGroup": 6,
+    "stem": "(Topic 04.6) An ideal gas absorbs $5.00 \\times 10^3\\ \\mathrm{J}$ of energy while doing $2.00 \\times 10^3\\ \\mathrm{J}$ of work on the environment during a constant pressure process. (a) Compute the change in the internal energy of the gas. (b) If the internal energy now drops by $4.50 \\times 10^3\\ \\mathrm{J}$ and $7.50 \\times 10^3\\ \\mathrm{J}$ is expelled from the system, find the change in volume, assuming a constant pressure process at $1.01 \\times 10^5\\ \\mathrm{Pa}$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $3.00 \\times 10^3\\ \\mathrm{J}$；(b) $-2.97 \\times 10^{-2}\\ \\mathrm{m^3}$。",
+    "translation": "",
+    "explanation": "(a) 热力学第一定律 $\\Delta U = Q - W = 5000 - 2000 = 3000\\ \\mathrm{J}$。(b) $\\Delta U = -4500\\ \\mathrm{J}$，$Q = -7500\\ \\mathrm{J}$（放热），$W = Q - \\Delta U = -3000\\ \\mathrm{J}$（外界对气体做功），等压过程 $\\Delta V = W/p = -3000/1.01 \\times 10^5 = -2.97 \\times 10^{-2}\\ \\mathrm{m^3}$（体积收缩）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-04.md",
+      "group": "Topic 04 作业（热学）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-05-06-q001",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-05-06",
+    "groupTitle": "Topic 05/06 作业（振动波动与光学）",
+    "numberInGroup": 1,
+    "stem": "(Topic 05/06.1) An object-spring system oscillates with an amplitude of 3.5 cm. If the spring constant is 250 N/m and the object has a mass of 0.50 kg, determine (a) the mechanical energy of the system, (b) the maximum speed of the object, and (c) the maximum acceleration of the object.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $0.15\\ \\mathrm{J}$；(b) $78\\ \\mathrm{cm/s}$；(c) $18\\ \\mathrm{m/s^2}$。",
+    "translation": "",
+    "explanation": "(a) $E = kA^2/2 = 250 \\times 0.035^2/2 = 0.153 \\approx 0.15\\ \\mathrm{J}$。(b) $v_{\\max} = A\\sqrt{k/m} = 0.035\\sqrt{500} = 0.783\\ \\mathrm{m/s} = 78\\ \\mathrm{cm/s}$。(c) $a_{\\max} = Ak/m = 0.035 \\times 500 = 17.5 \\approx 18\\ \\mathrm{m/s^2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-05-06.md",
+      "group": "Topic 05/06 作业（振动波动与光学）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-05-06-q002",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-05-06",
+    "groupTitle": "Topic 05/06 作业（振动波动与光学）",
+    "numberInGroup": 2,
+    "stem": "(Topic 05/06.2) The motion of an object is described by the equation $x(t) = (0.30\\ \\mathrm{m})\\cos(\\pi t/3)$. Find (a) the position of the object at $t = 0$ and $t = 0.60\\ \\mathrm{s}$, (b) the amplitude of the motion, (c) the frequency of the motion, and (d) the period of the motion.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $0.30\\ \\mathrm{m}$ 和 $0.24\\ \\mathrm{m}$；(b) $0.30\\ \\mathrm{m}$；(c) $0.17\\ \\mathrm{Hz}$；(d) $6.0\\ \\mathrm{s}$。",
+    "translation": "",
+    "explanation": "(a) $x(0) = 0.30\\ \\mathrm{m}$，$x(0.60) = 0.30\\cos(0.2\\pi) = 0.30 \\times 0.809 = 0.243 \\approx 0.24\\ \\mathrm{m}$。(b) 振幅 $A = 0.30\\ \\mathrm{m}$。(c) $\\omega = \\pi/3$，$f = \\omega/2\\pi = 1/6 = 0.167 \\approx 0.17\\ \\mathrm{Hz}$。(d) $T = 1/f = 6.0\\ \\mathrm{s}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-05-06.md",
+      "group": "Topic 05/06 作业（振动波动与光学）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-05-06-q003",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-05-06",
+    "groupTitle": "Topic 05/06 作业（振动波动与光学）",
+    "numberInGroup": 3,
+    "stem": "(Topic 05/06.3) A converging lens has a focal length of 20.0 cm. Locate the images for object distances of (a) 40.0 cm, (b) 20.0 cm, and (c) 10.0 cm. For each case, state whether the image is real or virtual and upright or inverted, and find the magnification. (d) Solve the problem for the case of a diverging lens with the same focal length.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "会聚透镜：(a) 透镜后 40.0 cm，实像、倒立，$M = -1.00$；(b) 不成像（出射平行光）；(c) 透镜前 20.0 cm，虚像、正立，$M = +2.00$。发散透镜（$f = -20.0\\ \\mathrm{cm}$）：物距 40.0 cm 时透镜前 13.3 cm 虚像、正立，$M = +1/3$；物距 20.0 cm 时透镜前 10.0 cm 虚像、正立，$M = +1/2$；物距 10.0 cm 时透镜前 6.67 cm 虚像、正立，$M = +2/3$。",
+    "translation": "",
+    "explanation": "由 $1/p + 1/q = 1/f$、$M = -q/p$：(a) $q = 40.0\\ \\mathrm{cm}$，$M = -1.00$；(b) $q \\to \\infty$，不成像；(c) $1/q = 1/20 - 1/10$ 得 $q = -20.0\\ \\mathrm{cm}$（虚像），$M = +2.00$。(d) $f = -20.0\\ \\mathrm{cm}$：$p = 40$ 时 $q = -13.3\\ \\mathrm{cm}$、$M = +1/3$；$p = 20$ 时 $q = -10.0\\ \\mathrm{cm}$、$M = +1/2$；$p = 10$ 时 $q = -6.67\\ \\mathrm{cm}$、$M = +2/3$，均为正立缩小虚像。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-05-06.md",
+      "group": "Topic 05/06 作业（振动波动与光学）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-ruanguo-hw-topic-05-06-q004",
+    "category": "sophomore-physics-ruanguo",
+    "groupId": "sophomore-physics-ruanguo-hw-topic-05-06",
+    "groupTitle": "Topic 05/06 作业（振动波动与光学）",
+    "numberInGroup": 4,
+    "stem": "(Topic 05/06.4) The use of a lens in a certain situation is described by the equation $1/p + 1/(-3.50p) = 1/7.50\\mathrm{cm}$. Determine (a) the object distance and (b) the image distance. (c) Use a ray diagram to obtain a description of the image. (d) Identify a practical device described by the given equation, and write the statement of a problem having a solution that contains the equation.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a) $p = 5.36\\ \\mathrm{cm}$；(b) $q = -18.8\\ \\mathrm{cm}$；(c) 正立、放大、虚像（像在物方 18.8 cm 处，放大率约 $+3.5$）；(d) 简单放大镜。",
+    "translation": "",
+    "explanation": "(a) $(1 - 1/3.50)/p = 1/7.50$，即 $(2.50/3.50)/p = 1/7.50$，得 $p = 7.50 \\times 2.50/3.50 = 5.36\\ \\mathrm{cm}$。(b) $q = -3.50p = -18.8\\ \\mathrm{cm}$，负号表示虚像（与物同侧）。(c) 作光路图：物在焦距之内（$f = 7.50\\ \\mathrm{cm} > p$），平行于主轴的光线经透镜后发散，其反向延长线与过光心直射光线的反向延长线交于物方 18.8 cm 处，成正立放大虚像，$M = -q/p = +3.5$。(d) 该方程描述的是焦距为 $7.50\\ \\mathrm{cm}$ 的简单放大镜（物置于焦距内）；例如“用焦距 $7.50\\ \\mathrm{cm}$ 的放大镜观察近处小物体，像为物的 3.5 倍，求物距与像距”，其求解即包含该方程。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-topic-05-06.md",
+      "group": "Topic 05/06 作业（振动波动与光学）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "category": "sophomore-arch",
+  "papers": [
+    "exam-2025",
+    "exam-2016",
+    "exam-2024-bilingual",
+    "exam-2026"
+  ],
+  "questions": 106,
+  "groups": [
+    "2025年期末试题（软件，回忆版）",
+    "2016-2017年期末真题（软件学院）",
+    "2024年期末真题（双语，部分）",
+    "2026年期末试题（2024级）"
+  ],
+  "questionTypes": {
+    "single": 58,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 48
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T10:56:20.918Z"
+}

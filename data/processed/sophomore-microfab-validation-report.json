@@ -1,0 +1,19 @@
+{
+  "category": "sophomore-microfab",
+  "papers": [
+    "final-recall"
+  ],
+  "questions": 22,
+  "groups": [
+    "期末正考回忆版"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 22
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T11:45:02.712Z"
+}

@@ -1,0 +1,54 @@
+{
+ "course": "计算机组成与结构（软国）",
+ "key": "sophomore-arch-ruanguo",
+ "files": [
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/演習/习题.pdf",
+   "name": "习题.pdf",
+   "id": "7vac7nrt6cy2",
+   "size": 15423063,
+   "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\演習\\习题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/试题/19计组期中题_202510222329_59698.pdf",
+   "name": "19计组期中题_202510222329_59698.pdf",
+   "id": "x9yarv4rjk97",
+   "size": 548172,
+   "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\试题\\19计组期中题_202510222329_59698.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/试题/2021A_exam.pdf",
+   "name": "2021A_exam.pdf",
+   "id": "xeiafn4rme9q",
+   "size": 2180495,
+   "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\试题\\2021A_exam.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/试题/2021B_exam.pdf",
+   "name": "2021B_exam.pdf",
+   "id": "wqvp5k4rijde",
+   "size": 2006378,
+   "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\试题\\2021B_exam.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/试题/2024_exam.pdf",
+   "name": "2024_exam.pdf",
+   "id": "wpdz824riakq",
+   "size": 942397,
+   "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\试题\\2024_exam.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/试题/2026期中_exam.pdf",
+   "name": "2026期中_exam.pdf",
+   "id": "x2mynjym158a",
+   "size": 247351,
+   "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\试题\\2026期中_exam.pdf",
+   "status": "downloaded"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "category": "sophomore-mathphys-ruanguo",
+  "papers": [
+    "exam-2022",
+    "exam-2023",
+    "exam-2024",
+    "hw-2025-1",
+    "hw-2025-2",
+    "hw-2025-3",
+    "hw-2025-4",
+    "hw-2025-5",
+    "hw-2025-6"
+  ],
+  "questions": 78,
+  "groups": [
+    "2022 年真题",
+    "2023 年真题 A 卷",
+    "2024 年真题 B 卷",
+    "2025 作业 HW1",
+    "2025 作业 HW2",
+    "2025 作业 HW3",
+    "2025 作业 HW4",
+    "2025 作业 HW5",
+    "2025 作业 HW6"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 78
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T09:34:07.867Z"
+}

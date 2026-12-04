@@ -1,0 +1,25 @@
+{
+  "category": "sophomore-se-ruanguo",
+  "papers": [
+    "exam-2020",
+    "exam-2021",
+    "exam-2022",
+    "exam-2025"
+  ],
+  "questions": 246,
+  "groups": [
+    "2020年期末真题",
+    "2021年期末真题（含手写答案）",
+    "2022年期末真题",
+    "2025年期末真题"
+  ],
+  "questionTypes": {
+    "single": 171,
+    "multi": 0,
+    "judgement": 75,
+    "fill": 0
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T09:33:56.005Z"
+}

@@ -1,0 +1,39 @@
+{
+  "category": "sophomore-mao",
+  "papers": [
+    "paper1",
+    "paper2",
+    "paper3-a",
+    "paper3-b",
+    "xuanze-bank",
+    "final-2023",
+    "jikao-2023-kaifaqu",
+    "moni-jifang",
+    "moni-2014",
+    "final-2009-maogai",
+    "old-bank"
+  ],
+  "questions": 1016,
+  "groups": [
+    "试卷1：2010-2011毛中特（上）A卷",
+    "试卷2：毛中特期末卷（含样卷问答）",
+    "试卷3A卷",
+    "试卷3B卷",
+    "分章选择题集（一至五章）",
+    "2023年毛概期末考试真题",
+    "2023开发区机考补充判断题",
+    "机房模拟题截图版",
+    "2014机房模拟题",
+    "2009-2010毛泽东思想概论期末卷",
+    "旧考纲题库（优印堂54页）"
+  ],
+  "questionTypes": {
+    "single": 525,
+    "multi": 347,
+    "judgement": 49,
+    "fill": 95
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T12:20:47.405Z"
+}

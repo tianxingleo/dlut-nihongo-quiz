@@ -1,0 +1,510 @@
+{
+ "course": "数据库系统",
+ "key": "sophomore-db",
+ "files": [
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/2026上机/BookShop_SQL答案学生讲解版(1).md",
+   "name": "BookShop_SQL答案学生讲解版(1).md",
+   "id": "8jxtcpsesh7t",
+   "size": 32635,
+   "local": "data\\downloads\\sophomore\\数据库系统\\2026上机\\BookShop_SQL答案学生讲解版(1).md",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/2026上机/数据库课程在线测试题目整理.md",
+   "name": "数据库课程在线测试题目整理.md",
+   "id": "8jn3e4sesdd7",
+   "size": 36181,
+   "local": "data\\downloads\\sophomore\\数据库系统\\2026上机\\数据库课程在线测试题目整理.md",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2018_拍摄真题/1.jpg",
+   "name": "1.jpg",
+   "id": "erqrmyi9c5j1",
+   "size": 1759185,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2018_拍摄真题\\1.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2018_拍摄真题/2.jpg",
+   "name": "2.jpg",
+   "id": "er81yji9cf7y",
+   "size": 3205969,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2018_拍摄真题\\2.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2018_拍摄真题/3.jpg",
+   "name": "3.jpg",
+   "id": "eupadri9dpgn",
+   "size": 4016568,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2018_拍摄真题\\3.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2018_拍摄真题/4.jpg",
+   "name": "4.jpg",
+   "id": "evuf94i9dxrk",
+   "size": 2041063,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2018_拍摄真题\\4.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2018_拍摄真题/5.jpg",
+   "name": "5.jpg",
+   "id": "epcqxxi9d6zs",
+   "size": 3426780,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2018_拍摄真题\\5.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2018_拍摄真题/6.jpg",
+   "name": "6.jpg",
+   "id": "e9v88ei95k72",
+   "size": 3273877,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2018_拍摄真题\\6.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2018_拍摄真题/7.jpg",
+   "name": "7.jpg",
+   "id": "e99guhi95ugd",
+   "size": 1801524,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2018_拍摄真题\\7.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2018_拍摄真题/8.jpg",
+   "name": "8.jpg",
+   "id": "edsqgyi953qx",
+   "size": 1766554,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2018_拍摄真题\\8.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2018_拍摄真题/数据库18.pdf",
+   "name": "数据库18.pdf",
+   "id": "54mjvxturvnf",
+   "size": 6437576,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2018_拍摄真题\\数据库18.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2019_数据库原题/2019年数据库系统期末考试野生答案（完整版）.pdf",
+   "name": "2019年数据库系统期末考试野生答案（完整版）.pdf",
+   "id": "ed156xi95gte",
+   "size": 1249564,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2019_数据库原题\\2019年数据库系统期末考试野生答案（完整版）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2019_数据库原题/DB1.jpg",
+   "name": "DB1.jpg",
+   "id": "egqcqki96r28",
+   "size": 50167,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2019_数据库原题\\DB1.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2019_数据库原题/DB2.jpg",
+   "name": "DB2.jpg",
+   "id": "eg5ptpi96zr3",
+   "size": 50077,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2019_数据库原题\\DB2.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2019_数据库原题/DB3.jpg",
+   "name": "DB3.jpg",
+   "id": "eap2pei968z9",
+   "size": 50631,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2019_数据库原题\\DB3.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2019_数据库原题/DB4.jpg",
+   "name": "DB4.jpg",
+   "id": "eafp8ci96e7q",
+   "size": 33720,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2019_数据库原题\\DB4.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2019_数据库原题/DB5.jpg",
+   "name": "DB5.jpg",
+   "id": "eemhtxi97ngw",
+   "size": 32367,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2019_数据库原题\\DB5.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2019_数据库原题/DB6.jpg",
+   "name": "DB6.jpg",
+   "id": "ee38dzi97wqd",
+   "size": 40330,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2019_数据库原题\\DB6.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2019_数据库原题/DB7.jpg",
+   "name": "DB7.jpg",
+   "id": "ehmx12i975y2",
+   "size": 31602,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2019_数据库原题\\DB7.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2019_数据库原题/DB8.jpg",
+   "name": "DB8.jpg",
+   "id": "eh3qmmi97f6z",
+   "size": 33873,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2019_数据库原题\\DB8.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2019_数据库原题/数据库19.pdf",
+   "name": "数据库19.pdf",
+   "id": "533p53tur4ha",
+   "size": 4712753,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2019_数据库原题\\数据库19.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2020_期末真题/2020-线上-数据库系统-A-双语班.pdf",
+   "name": "2020-线上-数据库系统-A-双语班.pdf",
+   "id": "ek9diwi98tai",
+   "size": 189480,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2020_期末真题\\2020-线上-数据库系统-A-双语班.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2020_期末真题/2020-线上-数据库系统.pdf",
+   "name": "2020-线上-数据库系统.pdf",
+   "id": "efswdci982yq",
+   "size": 308535,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2020_期末真题\\2020-线上-数据库系统.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2020_期末真题/2020年数据库系统期末考试野生答案（(国语&双语).pdf",
+   "name": "2020年数据库系统期末考试野生答案（(国语&双语).pdf",
+   "id": "ef9rgxi98ar4",
+   "size": 783134,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2020_期末真题\\2020年数据库系统期末考试野生答案（(国语&双语).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2022_期末真题/2022DB.pdf",
+   "name": "2022DB.pdf",
+   "id": "m39ayfkh61h5",
+   "size": 994444,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2022_期末真题\\2022DB.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2024_学习通测试/exam_2024_学习通测试.pdf",
+   "name": "exam_2024_学习通测试.pdf",
+   "id": "11rnudavp2mk",
+   "size": 3436917,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2024_学习通测试\\exam_2024_学习通测试.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2024_期末真题/~$库试卷2024.docx",
+   "name": "~$库试卷2024.docx",
+   "id": "c1j18zskf8m1",
+   "size": 162,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2024_期末真题\\~$库试卷2024.docx",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2024_期末真题/数据库试卷2024.docx",
+   "name": "数据库试卷2024.docx",
+   "id": "m6a3iekh4jmu",
+   "size": 5037862,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2024_期末真题\\数据库试卷2024.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/06EDA369D13C5BA7E9BF43B3DD7A30B4.png",
+   "name": "06EDA369D13C5BA7E9BF43B3DD7A30B4.png",
+   "id": "j5vvcw11fxxm",
+   "size": 298306,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\06EDA369D13C5BA7E9BF43B3DD7A30B4.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/2E15085B710A71DAEA44F9789152EFEA.png",
+   "name": "2E15085B710A71DAEA44F9789152EFEA.png",
+   "id": "iwhz4411k6pa",
+   "size": 193812,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\2E15085B710A71DAEA44F9789152EFEA.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/5A5298DE5CCC96754146064941E330D2.png",
+   "name": "5A5298DE5CCC96754146064941E330D2.png",
+   "id": "iw8uak11k2tq",
+   "size": 344674,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\5A5298DE5CCC96754146064941E330D2.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/6433D5691DAA8A681642EC4886464184.png",
+   "name": "6433D5691DAA8A681642EC4886464184.png",
+   "id": "j48pfj11fn6p",
+   "size": 187891,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\6433D5691DAA8A681642EC4886464184.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/761C74E9C2B9BC7D6560A31A09DD8407.png",
+   "name": "761C74E9C2B9BC7D6560A31A09DD8407.png",
+   "id": "j4ht4v11fs2i",
+   "size": 203659,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\761C74E9C2B9BC7D6560A31A09DD8407.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/B796FB85A4D061F596674F801F0AE423.png",
+   "name": "B796FB85A4D061F596674F801F0AE423.png",
+   "id": "j4ygqz11ficc",
+   "size": 174461,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\B796FB85A4D061F596674F801F0AE423.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/E4EAE2E1647A6F895ABD2CE735A93C08.png",
+   "name": "E4EAE2E1647A6F895ABD2CE735A93C08.png",
+   "id": "j4qcii11fegh",
+   "size": 155354,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\E4EAE2E1647A6F895ABD2CE735A93C08.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2026_期末真题/2026年(2024级)数据库系统期末试题.pdf",
+   "name": "2026年(2024级)数据库系统期末试题.pdf",
+   "id": "4gi7ic4t6rxj",
+   "size": 1109786,
+   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2026_期末真题\\2026年(2024级)数据库系统期末试题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/hw_2021_单世民_上机/关系数据库理论-作业题-净.pdf",
+   "name": "关系数据库理论-作业题-净.pdf",
+   "id": "hg93n8js5g97",
+   "size": 49336,
+   "local": "data\\downloads\\sophomore\\数据库系统\\hw_2021_单世民_上机\\关系数据库理论-作业题-净.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/hw_2024_上机/2024-20222241379-林洋-数据库实验手册.docx",
+   "name": "2024-20222241379-林洋-数据库实验手册.docx",
+   "id": "deiaez9zfrwp",
+   "size": 6518801,
+   "local": "data\\downloads\\sophomore\\数据库系统\\hw_2024_上机\\2024-20222241379-林洋-数据库实验手册.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/hw_2024_上机/2024资料-使用docker安装opengauss.pdf",
+   "name": "2024资料-使用docker安装opengauss.pdf",
+   "id": "df1g969zfznz",
+   "size": 1337778,
+   "local": "data\\downloads\\sophomore\\数据库系统\\hw_2024_上机\\2024资料-使用docker安装opengauss.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/hw_2024_学习通作业/关系代数作业.pdf",
+   "name": "关系代数作业.pdf",
+   "id": "dh2jze9zgyn9",
+   "size": 200237,
+   "local": "data\\downloads\\sophomore\\数据库系统\\hw_2024_学习通作业\\关系代数作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/hw_2024_学习通作业/关系数据库理论.pdf",
+   "name": "关系数据库理论.pdf",
+   "id": "dfkrvp9zg7fy",
+   "size": 133025,
+   "local": "data\\downloads\\sophomore\\数据库系统\\hw_2024_学习通作业\\关系数据库理论.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/hw_2024_学习通作业/数据库设计作业.pdf",
+   "name": "数据库设计作业.pdf",
+   "id": "dg41j99zgg55",
+   "size": 810951,
+   "local": "data\\downloads\\sophomore\\数据库系统\\hw_2024_学习通作业\\数据库设计作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库复习重点(试题).doc",
+   "name": "数据库复习重点(试题).doc",
+   "id": "9i9hdexh4rvp",
+   "size": 395264,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库复习重点(试题).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库期末考试复习题与答案.pdf",
+   "name": "数据库期末考试复习题与答案.pdf",
+   "id": "aghxfcxh1wks",
+   "size": 13093166,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库期末考试复习题与答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/复习题/E-R.doc",
+   "name": "E-R.doc",
+   "id": "9wcsggxhaped",
+   "size": 372736,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\复习题\\E-R.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/复习题/~$库复习重点(试题).doc",
+   "name": "~$库复习重点(试题).doc",
+   "id": "9ctun4xhgcf5",
+   "size": 162,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\复习题\\~$库复习重点(试题).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/复习题/~$库考试经典试题.doc",
+   "name": "~$库考试经典试题.doc",
+   "id": "99vkzfxhhd1y",
+   "size": 162,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\复习题\\~$库考试经典试题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/复习题/数据库复习重点(试题).doc",
+   "name": "数据库复习重点(试题).doc",
+   "id": "96wu6wxhewpr",
+   "size": 419840,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\复习题\\数据库复习重点(试题).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/复习题/数据库系统复习题.doc",
+   "name": "数据库系统复习题.doc",
+   "id": "95qp5zxhfjgt",
+   "size": 3382272,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\复习题\\数据库系统复习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/复习题/数据库系统总结第一版.doc",
+   "name": "数据库系统总结第一版.doc",
+   "id": "drsxwyxhmr45",
+   "size": 840192,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\复习题\\数据库系统总结第一版.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/复习题/数据库考试经典试题.doc",
+   "name": "数据库考试经典试题.doc",
+   "id": "9gg66kxhin3w",
+   "size": 103936,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\复习题\\数据库考试经典试题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2018/2018.docx",
+   "name": "2018.docx",
+   "id": "dr6mygxhn6j6",
+   "size": 11947486,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2018\\2018.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2018/2018.pdf",
+   "name": "2018.pdf",
+   "id": "dy75mmxhsn3z",
+   "size": 2284405,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2018\\2018.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2018/IMG20180711151746.jpg",
+   "name": "IMG20180711151746.jpg",
+   "id": "dadcixxhyuey",
+   "size": 1759185,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2018\\IMG20180711151746.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2018/IMG20180711151751.jpg",
+   "name": "IMG20180711151751.jpg",
+   "id": "d9qeqtxhz9sw",
+   "size": 3205969,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2018\\IMG20180711151751.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2018/IMG20180711151924.jpg",
+   "name": "IMG20180711151924.jpg",
+   "id": "ddm62fxhxqym",
+   "size": 4016568,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2018\\IMG20180711151924.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2018/IMG20180711151927.jpg",
+   "name": "IMG20180711151927.jpg",
+   "id": "gk2d18xg4ems",
+   "size": 2041063,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2018\\IMG20180711151927.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2018/IMG20180711151934.jpg",
+   "name": "IMG20180711151934.jpg",
+   "id": "gv76huxg7y3w",
+   "size": 3426780,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2018\\IMG20180711151934.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2018/IMG20180711151937.jpg",
+   "name": "IMG20180711151937.jpg",
+   "id": "gurjc2xg86si",
+   "size": 3273877,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2018\\IMG20180711151937.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2018/IMG20180711151944.jpg",
+   "name": "IMG20180711151944.jpg",
+   "id": "gpyknixg6m3j",
+   "size": 2285760,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2018\\IMG20180711151944.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2018/IMG20180711151946.jpg",
+   "name": "IMG20180711151946.jpg",
+   "id": "gw3hj9xgccej",
+   "size": 1766554,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2018\\IMG20180711151946.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2020-线上-数据库系统-A-双语班.pdf",
+   "name": "2020-线上-数据库系统-A-双语班.pdf",
+   "id": "9ea7rcxhjj4p",
+   "size": 189480,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2020-线上-数据库系统-A-双语班.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2021-数据库系统知识点.pdf",
+   "name": "2021-数据库系统知识点.pdf",
+   "id": "dtczejxhqyf3",
+   "size": 1008165,
+   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2021-数据库系统知识点.pdf",
+   "status": "blocked-skipped"
+  }
+ ]
+}

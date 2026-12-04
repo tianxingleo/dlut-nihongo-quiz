@@ -1,0 +1,134 @@
+{
+ "course": "数字电路与系统",
+ "key": "sophomore-digital",
+ "files": [
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/exam/前四章的习题总结.docx",
+   "name": "前四章的习题总结.docx",
+   "id": "ztahzvamt213",
+   "size": 296313,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\exam\\前四章的习题总结.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/exam/复习.pdf",
+   "name": "复习.pdf",
+   "id": "zy1jvxamspwv",
+   "size": 210275,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\exam\\复习.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/exam/数电试卷.pdf",
+   "name": "数电试卷.pdf",
+   "id": "1wiy1vz9rxah",
+   "size": 7121451,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\exam\\数电试卷.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/exam/第七章典型题.doc",
+   "name": "第七章典型题.doc",
+   "id": "zz941xams32t",
+   "size": 515584,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\exam\\第七章典型题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/exam/第五章典型题.doc",
+   "name": "第五章典型题.doc",
+   "id": "zryij8amvv9r",
+   "size": 465408,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\exam\\第五章典型题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/exam/第六章典型题.doc",
+   "name": "第六章典型题.doc",
+   "id": "zph7w7amv41k",
+   "size": 1295360,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\exam\\第六章典型题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/exam/第六章典型题的补充.doc",
+   "name": "第六章典型题的补充.doc",
+   "id": "zuhndtamumi7",
+   "size": 218624,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\exam\\第六章典型题的补充.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/exam/题库.pdf",
+   "name": "题库.pdf",
+   "id": "zv26wmamu5ht",
+   "size": 6245204,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\exam\\题库.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/hw_2018/2章 门电路 作业.pdf",
+   "name": "2章 门电路 作业.pdf",
+   "id": "dvu7w9axnmmx",
+   "size": 188961,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\hw_2018\\2章 门电路 作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/hw_2018/3章 逻辑函数 作业.pdf",
+   "name": "3章 逻辑函数 作业.pdf",
+   "id": "dungzhaxpce4",
+   "size": 432425,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\hw_2018\\3章 逻辑函数 作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/hw_2018/4章 组合电路 作业.pdf",
+   "name": "4章 组合电路 作业.pdf",
+   "id": "dvcy2kaxnvvr",
+   "size": 269634,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\hw_2018\\4章 组合电路 作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/hw_2018/5章 触发器 作业 .pdf",
+   "name": "5章 触发器 作业 .pdf",
+   "id": "dt67e1axn4ej",
+   "size": 294613,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\hw_2018\\5章 触发器 作业 .pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/hw_2018/6章 时序电路 作业.pdf",
+   "name": "6章 时序电路 作业.pdf",
+   "id": "dsnti3axnd5v",
+   "size": 534553,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\hw_2018\\6章 时序电路 作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/hw_2018/7章 脉冲波形的产生与变换  作业.pdf",
+   "name": "7章 脉冲波形的产生与变换  作业.pdf",
+   "id": "dq8jnnaxrix6",
+   "size": 409016,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\hw_2018\\7章 脉冲波形的产生与变换  作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/hw_2018/8章 系统 作业 修改.pdf",
+   "name": "8章 系统 作业 修改.pdf",
+   "id": "djrqhgaxrspg",
+   "size": 664446,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\hw_2018\\8章 系统 作业 修改.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/hw_2018/8章 系统 作业.pdf",
+   "name": "8章 系统 作业.pdf",
+   "id": "dr72ssaxr1fs",
+   "size": 624235,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\hw_2018\\8章 系统 作业.pdf",
+   "status": "blocked-skipped"
+  }
+ ]
+}

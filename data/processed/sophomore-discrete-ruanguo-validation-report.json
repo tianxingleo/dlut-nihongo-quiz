@@ -1,0 +1,23 @@
+{
+  "category": "sophomore-discrete-ruanguo",
+  "papers": [
+    "exam-2022",
+    "exam-2024",
+    "review-final"
+  ],
+  "questions": 98,
+  "groups": [
+    "2022 年真题",
+    "2024 年真题 B 卷",
+    "期末复习题"
+  ],
+  "questionTypes": {
+    "single": 20,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 78
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T09:53:05.686Z"
+}

@@ -1,0 +1,27 @@
+{
+  "category": "sophomore-analog",
+  "papers": [
+    "midterm-2015",
+    "final-2016",
+    "final-2020",
+    "final-2021",
+    "final-2022"
+  ],
+  "questions": 124,
+  "groups": [
+    "2015 年期中真题",
+    "2016 年期末真题（回忆版）",
+    "2020 年期末真题",
+    "2021 年期末真题（回忆版）",
+    "2022 年期末真题"
+  ],
+  "questionTypes": {
+    "single": 18,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 106
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T12:54:18.034Z"
+}

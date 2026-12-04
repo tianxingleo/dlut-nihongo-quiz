@@ -44,14 +44,95 @@
   "military": {
     "count": 753
   },
-  "japanese3-classroom-words": {
-    "count": 67
+  "sophomore-network-ruanguo": {
+    "count": 169
   },
-  "japanese3-classroom-grammar": {
-    "count": 72
+  "sophomore-se-ruanguo": {
+    "count": 246
   },
-  "japanese3-final-vocabulary": {
-    "count": 168
+  "sophomore-mathphys-ruanguo": {
+    "count": 78
+  },
+  "sophomore-numerical-ruanguo": {
+    "count": 41
+  },
+  "sophomore-discrete-ruanguo": {
+    "count": 98
+  },
+  "sophomore-db-ruanguo": {
+    "count": 50
+  },
+  "sophomore-arch-ruanguo": {
+    "count": 366
+  },
+  "sophomore-os-ruanguo": {
+    "count": 292
+  },
+  "sophomore-prob-ruanguo": {
+    "count": 169
+  },
+  "sophomore-ds": {
+    "count": 39
+  },
+  "sophomore-db": {
+    "count": 162
+  },
+  "sophomore-os": {
+    "count": 78
+  },
+  "sophomore-java": {
+    "count": 270
+  },
+  "sophomore-physics-ruanguo": {
+    "count": 144
+  },
+  "sophomore-network": {
+    "count": 19
+  },
+  "sophomore-arch": {
+    "count": 106
+  },
+  "sophomore-math-cs": {
+    "count": 108
+  },
+  "sophomore-ic-env": {
+    "count": 13
+  },
+  "sophomore-japanese-ruanguo": {
+    "count": 205
+  },
+  "sophomore-solid": {
+    "count": 50
+  },
+  "sophomore-microfab": {
+    "count": 22
+  },
+  "sophomore-mao": {
+    "count": 1016
+  },
+  "sophomore-digital": {
+    "count": 52
+  },
+  "sophomore-analog": {
+    "count": 124
+  },
+  "sophomore-semiconductor": {
+    "count": 187
+  },
+  "sophomore-prob": {
+    "count": 268
+  },
+  "sophomore-thermo": {
+    "count": 253
+  },
+  "sophomore-discrete-2": {
+    "count": 358
+  },
+  "sophomore-physics-a2": {
+    "count": 523
+  },
+  "ai-basics": {
+    "count": 159
   },
   "computer-2021-final": {
     "count": 43
@@ -71,6 +152,18 @@
   "creativity": {
     "count": 128
   },
+  "japanese3-classroom-grammar": {
+    "count": 72
+  },
+  "japanese3-classroom-words": {
+    "count": 67
+  },
+  "japanese3-final-vocabulary": {
+    "count": 168
+  },
+  "japanese3-n3": {
+    "count": 519
+  },
   "jp-3": {
     "count": 63
   },
@@ -79,9 +172,6 @@
   },
   "jp-3-2024": {
     "count": 80
-  },
-  "japanese3-n3": {
-    "count": 519
   },
   "marxism-1": {
     "count": 22

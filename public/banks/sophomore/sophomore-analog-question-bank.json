@@ -1,0 +1,3390 @@
+[
+  {
+    "id": "sophomore-analog-midterm-2015-q001",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 1,
+    "stem": "（原卷第 1 大题第（1）小题）$(101110)_{\\mathrm{B}}=(\\_\\_\\_\\_)_{\\mathrm{D}}=(\\_\\_\\_\\_)_{\\mathrm{H}}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "46，2E",
+    "translation": "",
+    "explanation": "$(101110)_2=32+8+4+2=46$；$46$ 除以 $16$ 得商 $2$ 余 $14$，即十六进制 $2\\mathrm{E}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q002",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 2,
+    "stem": "（原卷第 1 大题第（2）小题）$(0010)_{\\mathrm{B}}=(\\_\\_\\_\\_)_{\\mathrm{Gray}}$；$(15)_{\\mathrm{D}}=(\\_\\_\\_\\_)_{8421\\mathrm{BCD}}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "0011，00010101",
+    "translation": "",
+    "explanation": "二进制转格雷码：最高位不变，其余各位等于相邻两位异或。$(0010)_2$ 对应格雷码为 $0011$。十进制 $15$ 的每位数字用 $4$ 位二进制表示：$1\\to 0001$，$5\\to 0101$，故 $8421\\mathrm{BCD}$ 码为 $00010101$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q003",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 3,
+    "stem": "（原卷第 1 大题第（3）小题）$1010101$，偶校验，校验位为\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "0",
+    "translation": "",
+    "explanation": "信息位 $1010101$ 中共有 $4$ 个 $1$，已为偶数。偶校验要求加上校验位后 $1$ 的个数为偶数，故校验位取 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q004",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 4,
+    "stem": "（原卷第 1 大题第（4）小题）P 型半导体中，多子是\\_\\_\\_\\_；PN 结中内电场方向为\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "空穴；由 N 区指向 P 区",
+    "translation": "",
+    "explanation": "P 型半导体掺入三价元素，空穴为多数载流子。PN 结形成时 N 区电子向 P 区扩散、P 区空穴向 N 区扩散，N 区剩下正离子、P 区剩下负离子，故内电场由 N 区指向 P 区。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q005",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 5,
+    "stem": "（原卷第 1 大题第（5）小题）\\_\\_\\_\\_类功率放大器效率最高。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "乙",
+    "translation": "",
+    "explanation": "甲类功放导通角 $360^{\\circ}$，效率最高约 $50\\%$（变压器耦合）或 $25\\%$（直接耦合）；乙类功放导通角 $180^{\\circ}$，理想效率可达 $78.5\\%$；甲乙类介于两者之间。故乙类效率最高。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q006",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 6,
+    "stem": "（原卷第 1 大题第（6）小题）电压反馈可以稳定输出\\_\\_\\_\\_；引入串联反馈，输入电阻\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "电压；增大（变大）",
+    "translation": "",
+    "explanation": "电压负反馈采样输出电压并稳定之；串联负反馈在输入端以电压相减，使输入电阻增大（并联负反馈则使输入电阻减小）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q007",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 7,
+    "stem": "（原卷第 1 大题第（7）小题）直流稳压电源一般包括变压、\\_\\_\\_\\_、\\_\\_\\_\\_与\\_\\_\\_\\_环节。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "整流；滤波；稳压",
+    "translation": "",
+    "explanation": "直流稳压电源的四个环节依次为：电源变压器、整流电路、滤波电路、稳压电路。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q008",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 8,
+    "stem": "（原卷第 1 大题第（8）小题）差分放大电路，共模抑制比越\\_\\_\\_\\_越好。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "大",
+    "translation": "",
+    "explanation": "共模抑制比 $K_{\\mathrm{CMR}}=|A_{vd}/A_{vc}|$ 表征放大差模信号、抑制共模信号（零点漂移）的能力，比值越大，抑制共模干扰的能力越强。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q009",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 9,
+    "stem": "（原卷第 1 大题第（9）小题）变压器二次侧电压有效值 $U$，全波整流电压平均值为\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0.9U$",
+    "translation": "",
+    "explanation": "单相全波（桥式）整流无滤波时，输出平均值 $U_O=0.9U_2$，其中 $U_2$ 为变压器二次侧电压有效值，故为 $0.9U$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q010",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 10,
+    "stem": "（原卷第 2 大题，5%）$E_1=40\\mathrm{V}$，$E_2=20\\mathrm{V}$，$R_1=R_2=4\\Omega$，$R_3=13\\Omega$，试用戴维宁定理求电流 $I_3$。[原卷附图：2015模电期中.pdf 第 2 页，$E_1$ 与 $R_1$ 串联支路、$E_2$ 与 $R_2$ 串联支路并联后接负载 $R_3$，两电源正极均在上方]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_3=2\\mathrm{A}$（方向与图示参考方向一致）",
+    "translation": "",
+    "explanation": "将 $R_3$ 断开，求开路电压。两电源回路电流 $I=(E_1-E_2)/(R_1+R_2)=(40-20)/8=2.5\\mathrm{A}$，开路电压 $U_{oc}=E_1-IR_1=40-2.5\\times 4=30\\mathrm{V}$。等效内阻 $R_0=R_1\\parallel R_2=2\\Omega$。接上 $R_3$ 后 $I_3=U_{oc}/(R_0+R_3)=30/(2+13)=2\\mathrm{A}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q011",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 11,
+    "stem": "（原卷第 3 大题，5%）$E=10\\mathrm{V}$、$I_S=1\\mathrm{A}$，$R_1=10\\Omega$，$R_2=R_3=5\\Omega$，用叠加原理求 $R_2$ 的电流 $I_2$。[原卷附图：2015模电期中.pdf 第 2 页，电压源 $E$（上正下负）与 $R_1$ 并联于左侧，$R_2$ 横接于上部、电流 $I_2$ 参考方向向右，$R_3$ 与电流源 $I_S$（向上）并联于右侧]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_2=0.5\\mathrm{A}$（方向与图示参考方向一致）",
+    "translation": "",
+    "explanation": "电压源 $E$ 单独作用（电流源开路）：$I_2'=E/(R_2+R_3)=10/10=1\\mathrm{A}$，方向向右。电流源 $I_S$ 单独作用（电压源短路）：$R_2$ 与 $R_3$ 并联分流，$I_S$ 经 $R_2$ 的分量为 $0.5\\mathrm{A}$，方向由右向左，即 $I_2''=-0.5\\mathrm{A}$。叠加得 $I_2=I_2'+I_2''=1-0.5=0.5\\mathrm{A}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q012",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 12,
+    "stem": "（原卷第 4 大题，5%）输入电压 $U_I=15\\mathrm{V}$ 存在 $\\pm 20\\%$ 波动，稳压二极管 $U_Z=6\\mathrm{V}$，$I_{Zmin}=10\\mathrm{mA}$，$I_{Zmax}=40\\mathrm{mA}$，$R_L=100\\sim 250\\Omega$，求限流电阻 $R$。[原卷附图：2015模电期中.pdf 第 3 页，$R$ 串联于输入回路，稳压管 $D_Z$ 与负载 $R_L$ 并联输出 $U_O$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$R$ 须同时满足 $R\\le 85.7\\Omega$ 与 $R\\ge 187.5\\Omega$，所给参数下不存在能正常稳压的 $R$（无可行解）",
+    "translation": "",
+    "explanation": "输入 extremes：$U_{Imax}=18\\mathrm{V}$，$U_{Imin}=12\\mathrm{V}$；负载电流 extremes：$I_{Lmax}=U_Z/100=60\\mathrm{mA}$，$I_{Lmin}=U_Z/250=24\\mathrm{mA}$。为保证输入最低、负载最重时稳压管电流不小于 $I_{Zmin}$，要求 $R\\le (U_{Imin}-U_Z)/(I_{Zmin}+I_{Lmax})=6/70=85.7\\Omega$；为保证输入最高、负载最轻时稳压管电流不超过 $I_{Zmax}$，要求 $R\\ge (U_{Imax}-U_Z)/(I_{Zmax}+I_{Lmin})=12/64=187.5\\Omega$。下限大于上限，故所给参数相互矛盾，无可行解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q013",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 13,
+    "stem": "（原卷第 5 大题第（1）小题，$R_b=565\\mathrm{k}\\Omega$，$R_c=R_L=4\\mathrm{k}\\Omega$，$\\beta=50$，$U_{BE}=0.7\\mathrm{V}$，$V_{cc}=12\\mathrm{V}$）画直流通路。[原卷附图：2015模电期中.pdf 第 3 页，基极偏置电阻 $R_b$ 接 $V_{cc}$ 的共射放大电路，发射极直接接地，输入经 $C_1$ 接基极，输出经 $C_2$ 由集电极接 $R_L$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "直流通路为：$V_{cc}$ 经 $R_b$ 接基极、经 $R_c$ 接集电极，发射极接地，耦合电容 $C_1$、$C_2$ 及信号源、负载开路",
+    "translation": "",
+    "explanation": "画直流通路时将电容视为开路、电感视为短路，交流信号源短路但保留内阻。此处 $C_1$、$C_2$ 开路后，基极回路为 $V_{cc}$、$R_b$、发射结，集电极回路为 $V_{cc}$、$R_c$、管压降 $U_{CE}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q014",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 14,
+    "stem": "（原卷第 5 大题第（2）小题，电路条件同第 13 题）计算静态工作点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_B=0.02\\mathrm{mA}$，$I_C=1\\mathrm{mA}$，$U_{CE}=8\\mathrm{V}$",
+    "translation": "",
+    "explanation": "基极回路：$I_B=(V_{cc}-U_{BE})/R_b=(12-0.7)/565=0.02\\mathrm{mA}$。$I_C=\\beta I_B=50\\times 0.02=1\\mathrm{mA}$。$U_{CE}=V_{cc}-I_CR_c=12-1\\times 4=8\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q015",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 15,
+    "stem": "（原卷第 5 大题第（3）小题，电路条件同第 13 题）画交流通路、微变等效电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "交流通路为：$V_{cc}$ 接地，$C_1$、$C_2$ 短路，$R_c$ 与 $R_L$ 并联接于集电极与地之间，信号源接基极；微变等效电路为：基极与发射极之间接 $r_{be}$，集电极与发射极之间接受控电流源 $\\beta\\dot I_b$（由集电极指向发射极），$R_b$ 跨接于基极与地之间，$R_c\\parallel R_L$ 接于集电极与地之间",
+    "translation": "",
+    "explanation": "交流通路将大电容短路、直流电源短路。微变等效时三极管用 $r_{be}$ 与 $\\beta\\dot I_b$ 受控源代替，即可得到共射放大电路的标准微变等效电路。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q016",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 16,
+    "stem": "（原卷第 5 大题第（4）小题，电路条件同第 13 题，已知 $r_{be}=200+(1+\\beta)\\times 26(\\mathrm{mV})/I_{EQ}$）计算 $A_u$、$R_i$、$R_o$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$r_{be}\\approx 1.53\\mathrm{k}\\Omega$，$A_u\\approx -65.5$，$R_i\\approx 1.52\\mathrm{k}\\Omega$，$R_o=4\\mathrm{k}\\Omega$",
+    "translation": "",
+    "explanation": "$I_{EQ}\\approx I_C=1\\mathrm{mA}$，$r_{be}=200+51\\times 26/1=1526\\Omega\\approx 1.53\\mathrm{k}\\Omega$。交流负载 $R_L'=R_c\\parallel R_L=2\\mathrm{k}\\Omega$。电压放大倍数 $A_u=-\\beta R_L'/r_{be}=-50\\times 2/1.53\\approx -65.5$。输入电阻 $R_i=R_b\\parallel r_{be}\\approx 1.52\\mathrm{k}\\Omega$。输出电阻 $R_o=R_c=4\\mathrm{k}\\Omega$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q017",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 17,
+    "stem": "（原卷第 6 大题第（1）小题）判断反馈类型，计算 $u_o$。[原卷附图：2015模电期中.pdf 第 4 页，运放同相端接地，输入 $u_i$ 经 $R_i$ 接反相端，反馈电阻 $R_1$ 接反相端与 $u'$ 节点之间，负载 $R_L$ 接运放输出与 $u'$ 节点之间，$R_2$ 由 $u'$ 节点接地，输出 $u_o$ 取运放输出与 $u'$ 节点之间电压]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "并联电流负反馈；$u_o=-\\dfrac{(R_2+R_L)R_1}{R_iR_2}u_i$",
+    "translation": "",
+    "explanation": "反馈信号经 $R_1$ 并联引回输入端，反馈量正比于负载电流（$R_2$ 上电压反映负载电流大小），且引回反相端，故为并联电流负反馈。由虚短虚断：反相端电位约 $0$，输入电流 $u_i/R_i$ 约等于反馈电流 $-u'/R_1$，得 $u'=-(R_1/R_i)u_i$；$R_L$ 与 $R_2$ 近似分压，$u'=[R_2/(R_2+R_L)]u_o$，故 $u_o=-[(R_2+R_L)R_1/(R_iR_2)]u_i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q018",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 18,
+    "stem": "（原卷第 6 大题第（2）小题）计算 $u_o$。[原卷附图：2015模电期中.pdf 第 4 页，三运放仪用放大器：$A_1$、$A_2$ 同相输入 $u_{i1}$、$u_{i2}$，$R_1$、$R_2$、$R_1$ 串联于两输出 $u_{o1}$、$u_{o2}$ 之间，$A_3$ 与 $R$、$R_f$ 构成减法器]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$u_o=-\\dfrac{R_f}{R}\\left(1+\\dfrac{2R_1}{R_2}\\right)(u_{i1}-u_{i2})$",
+    "translation": "",
+    "explanation": "前级为差分输入级：$R_2$ 上电流 $i=(u_{i1}-u_{i2})/R_2$，$u_{o1}-u_{o2}=(1+2R_1/R_2)(u_{i1}-u_{i2})$。后级 $A_3$ 为减法器，$u_o=-(R_f/R)(u_{o1}-u_{o2})$。联立得 $u_o=-(R_f/R)(1+2R_1/R_2)(u_{i1}-u_{i2})$，即三运放仪用放大器的标准增益公式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q019",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 19,
+    "stem": "（原卷第 7 大题第（1）小题）开环放大倍数 $A=-1000$，反馈系数 $F=-0.099$，$dA/A=20\\%$。求闭环放大倍数 $A_F$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$A_F=-10$",
+    "translation": "",
+    "explanation": "闭环放大倍数 $A_F=A/(1+AF)=-1000/[1+(-1000)(-0.099)]=-1000/100=-10$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q020",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 20,
+    "stem": "（原卷第 7 大题第（2）小题，条件同第 19 题）计算 $dA_F/A_F$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0.002$（即 $0.2\\%$，或 $1/500$）",
+    "translation": "",
+    "explanation": "负反馈将放大倍数相对变化量压缩为原来的 $1/(1+AF)$：$dA_F/A_F=[1/(1+AF)]\\cdot(dA/A)=(1/100)\\times 0.2=0.002$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q021",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 21,
+    "stem": "（原卷第 8 大题，5%）CW117 输出电压 $U_{12}=1.5\\mathrm{V}$，求 $u_o$ 变化范围。[原卷附图：2015模电期中.pdf 第 5 页，CW117 三端可调稳压器，$R_1=240\\Omega$ 接输出端与调整端之间，$R_2$ 为电位器接调整端与地之间]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$u_o=1.5(R_1+R_2)/R_1$（$R_1=240\\Omega$），随 $R_2$ 增大而增大；$R_2=0$ 时输出最小值 $1.5\\mathrm{V}$",
+    "translation": "",
+    "explanation": "CW117 输出端与调整端之间电压恒为 $U_{12}$，故 $u_o=U_{12}(R_1+R_2)/R_1=1.5(R_1+R_2)/R_1$。$R_2$ 调至零时输出最小 $1.5\\mathrm{V}$；卷面未给出 $R_2$ 调节上限，输出上限取决于 $R_2$ 最大值（受器件极限约 $37\\mathrm{V}$ 约束）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-midterm-2015-q022",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-midterm-2015",
+    "groupTitle": "2015 年期中真题",
+    "numberInGroup": 22,
+    "stem": "（原卷第 9 大题，5%）回滞比较器，$R_1=10\\mathrm{k}\\Omega$，$R_2=20\\mathrm{k}\\Omega$，$U_Z=6\\mathrm{V}$，画 $u_o$。[原卷附图：2015模电期中.pdf 第 6 页，输入 $u_i$ 接反相端，同相端经 $R_1$ 接地、经 $R_2$ 接输出，输出端经限流电阻与双向稳压管 $D_Z(\\pm U_Z)$ 接地；输入为峰值约 $5\\mathrm{V}$ 的起伏波形，多次穿越门限电压]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "门限电压 $U_{T+}=+2\\mathrm{V}$、$U_{T-}=-2\\mathrm{V}$，输出高低电平为 $\\pm 6\\mathrm{V}$；$u_i$ 上升超过 $+2\\mathrm{V}$ 时 $u_o$ 由 $+6\\mathrm{V}$ 跳变为 $-6\\mathrm{V}$，$u_i$ 下降低于 $-2\\mathrm{V}$ 时 $u_o$ 由 $-6\\mathrm{V}$ 跳变为 $+6\\mathrm{V}$",
+    "translation": "",
+    "explanation": "门限电压 $U_T=\\pm U_ZR_1/(R_1+R_2)=\\pm 6\\times 10/30=\\pm 2\\mathrm{V}$，输出受双向稳压管钳位为 $\\pm 6\\mathrm{V}$。这是反相输入回滞比较器：输入低于下门限时输出高电平，输入高于上门限时输出低电平，介于门限之间时保持原状态。按输入波形每次穿越门限的时刻画出 $u_o$ 的跳变沿即可。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2015.md",
+      "group": "2015 年期中真题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q001",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 1,
+    "stem": "（原卷第一大题第 1 小题）函数 $F=(A+B)(\\bar A+C)$ 的对偶函数 $F'=$\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$AB+\\bar AC$",
+    "translation": "",
+    "explanation": "对偶规则将与、或互换：$F'=(A\\cdot B)+(\\bar A\\cdot C)=AB+\\bar AC$。注意取反符号保持不变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q002",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 2,
+    "stem": "（原卷第一大题第 2 小题）引起三极管静态工作点 Q 不稳定的最重要因素为\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "温度（温度变化）",
+    "translation": "",
+    "explanation": "温度变化会引起 $U_{BE}$、$\\beta$、$I_{CBO}$ 等参数漂移，是静态工作点不稳定的最重要因素，分压式偏置等稳定措施主要就是针对温度漂移设计的。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q003",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 3,
+    "stem": "（原卷第一大题第 3 小题）下图稳压电路中，已知 $U_Z=6\\mathrm{V}$，则 $U_O\\approx$\\_\\_\\_\\_。[原卷附图：2016模电期末.pdf 第 1 页，W7815 三端稳压器公共端经稳压管 $D_Z$ 接地，电阻 $R$ 跨接于输出端与公共端之间]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$21\\mathrm{V}$",
+    "translation": "",
+    "explanation": "W7815 输出端与公共端之间固定 $15\\mathrm{V}$，公共端又被稳压管抬高 $U_Z=6\\mathrm{V}$，故 $U_O=15+6=21\\mathrm{V}$。这是三端稳压器扩大输出电压的典型接法。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q004",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 4,
+    "stem": "（原卷第一大题第 4 小题）$256\\mathrm{M}\\times 32\\mathrm{bit}$ 的 RAM 存储器，地址线为\\_\\_\\_\\_根。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "28",
+    "translation": "",
+    "explanation": "存储单元数 $256\\mathrm{M}=2^{28}$，故地址线 $28$ 根；$32\\mathrm{bit}$ 为数据线位数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q005",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 5,
+    "stem": "（原卷第一大题第 5 小题）直流电源一般由以下几部分组成：电源变压器、整流电路、滤波电路和\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "稳压电路",
+    "translation": "",
+    "explanation": "直流稳压电源的四个环节依次为：电源变压器、整流电路、滤波电路、稳压电路。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q006",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 6,
+    "stem": "（原卷第二大题第 2 小题）存储 8 位二进制信息需要\\_\\_\\_\\_个触发器。",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "2"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "8",
+    "translation": "",
+    "explanation": "一个触发器存储一位二进制信息，存储 8 位信息需要 8 个触发器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2016-q007",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 7,
+    "stem": "（原卷第二大题第 3 小题）振荡电路的输出信号最初是由\\_\\_\\_\\_而来的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "放大器"
+      },
+      {
+        "key": "B",
+        "text": "选频网络"
+      },
+      {
+        "key": "C",
+        "text": "干扰或噪声信号"
+      },
+      {
+        "key": "D",
+        "text": "示波器"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "干扰或噪声信号",
+    "translation": "",
+    "explanation": "正弦波振荡电路没有外加输入信号，起振依靠电路中的微小扰动或噪声，经选频放大、正反馈不断增强而建立振荡。放大器和选频网络只负责放大与选频，不产生最初的激励。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2016-q008",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 8,
+    "stem": "（原卷第二大题第 4 小题）下列功率放大电路效率最高的是\\_\\_\\_\\_。",
+    "options": [
+      {
+        "key": "A",
+        "text": "甲类功率放大电路"
+      },
+      {
+        "key": "B",
+        "text": "乙类功率放大电路"
+      },
+      {
+        "key": "C",
+        "text": "甲乙类功率放大电路"
+      },
+      {
+        "key": "D",
+        "text": "不确定"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "乙类功率放大电路",
+    "translation": "",
+    "explanation": "乙类功放导通角 $180^{\\circ}$，理想效率可达 $78.5\\%$，高于甲类（约 $50\\%$）和甲乙类。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2016-q009",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 9,
+    "stem": "（原卷第二大题第 5 小题）差分放大电路是为了\\_\\_\\_\\_而设置的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "稳定放大倍数"
+      },
+      {
+        "key": "B",
+        "text": "放大信号"
+      },
+      {
+        "key": "C",
+        "text": "抑制零点漂移"
+      },
+      {
+        "key": "D",
+        "text": "扩展通频带"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "抑制零点漂移",
+    "translation": "",
+    "explanation": "差分放大电路利用对称结构抵消温漂等共模变化，主要目的就是抑制直接耦合放大电路的零点漂移。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2016-q010",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 10,
+    "stem": "（原卷第三大题第 1 小题，15'，$V_{cc}=12\\mathrm{V}$，$R_s=500\\Omega$，$R_b=300\\mathrm{k}\\Omega$，$R_e=R_L=1\\mathrm{k}\\Omega$，$U_{BE}=0.7\\mathrm{V}$，$\\beta=100$）估算静态工作点 Q（$I_B$、$I_C$、$U_{CE}$）。[原卷附图：2016模电期末.pdf 第 1 页，集电极直接接 $V_{cc}$、发射极经 $R_e$ 接地的共集电极放大电路（射极跟随器），基极经 $R_b$ 接 $V_{cc}$，输出由发射极经电容接 $R_L$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_B\\approx 28.2\\mu\\mathrm{A}$，$I_C\\approx 2.85\\mathrm{mA}$，$U_{CE}\\approx 9.15\\mathrm{V}$",
+    "translation": "",
+    "explanation": "基极回路：$I_B=(V_{cc}-U_{BE})/[R_b+(1+\\beta)R_e]=(12-0.7)/(300+101\\times 1)=28.2\\mu\\mathrm{A}$。$I_C\\approx I_E=(1+\\beta)I_B=101\\times 0.0282=2.85\\mathrm{mA}$。$U_{CE}=V_{cc}-I_ER_e=12-2.85\\times 1=9.15\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q011",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 11,
+    "stem": "（原卷第三大题第 2 小题，电路条件同第 10 题）估算 $r_{be}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$r_{be}\\approx 1.12\\mathrm{k}\\Omega$",
+    "translation": "",
+    "explanation": "$r_{be}=200+(1+\\beta)\\times 26/I_E=200+101\\times 26/2.85=1123\\Omega\\approx 1.12\\mathrm{k}\\Omega$（$I_E$ 以毫安为单位）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q012",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 12,
+    "stem": "（原卷第三大题第 3 小题，电路条件同第 10 题）画出该电路的微变等效电路图。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "微变等效电路为：基极与发射极之间接 $r_{be}$，集电极（交流接地）与发射极之间接受控电流源 $\\beta\\dot I_b$（由集电极指向发射极），$R_b$ 跨接于基极与地之间，$R_e\\parallel R_L$ 接于发射极与地之间，信号源 $u_s$ 经 $R_s$ 接基极，输出 $u_o$ 取自发射极",
+    "translation": "",
+    "explanation": "共集电极电路的集电极交流接地。发射极负载为 $R_e$ 与 $R_L$ 并联，受控源接于集电极与发射极之间，输入回路串入信号源内阻 $R_s$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q013",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 13,
+    "stem": "（原卷第三大题第 4 小题，电路条件同第 10 题）求电压放大倍数 $A_u$、源电压放大倍数 $A_{us}$、输入电阻 $R_i$、输出电阻 $R_o$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$A_u\\approx 0.978$，$R_i\\approx 44\\mathrm{k}\\Omega$，$A_{us}\\approx 0.967$，$R_o\\approx 16\\Omega$",
+    "translation": "",
+    "explanation": "交流发射极负载 $R_L'=R_e\\parallel R_L=0.5\\mathrm{k}\\Omega$。$A_u=(1+\\beta)R_L'/[r_{be}+(1+\\beta)R_L']=101\\times 0.5/(1.12+50.5)=0.978$。$R_i=R_b\\parallel[r_{be}+(1+\\beta)R_L']=300\\parallel 51.6=44\\mathrm{k}\\Omega$。$A_{us}=A_uR_i/(R_i+R_s)=0.978\\times 44/44.5=0.967$。$R_o=R_e\\parallel[(R_s\\parallel R_b+r_{be})/(1+\\beta)]\\approx 16\\Omega$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q014",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 14,
+    "stem": "（原卷第四大题，10'）已知 $U_I=16\\mathrm{V}$，波动范围为 $\\pm 10\\%$，稳压管的稳定电压 $U_Z=6\\mathrm{V}$，最小稳定电流 $I_{Zmin}=5\\mathrm{mA}$，最大稳定电流 $I_{Zmax}=40\\mathrm{mA}$，负载电阻 $R_L=200\\sim 400\\Omega$，试选择限流电阻 $R$。[原卷附图：2016模电期末.pdf 第 2 页，变压器、桥式整流、电容滤波后接 $R$ 与稳压管、负载组成的稳压电路]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$R$ 应取 $210.9\\sim 240\\Omega$ 之间，实际可选用标称值 $220\\Omega$",
+    "translation": "",
+    "explanation": "输入 extremes：$U_{Imax}=17.6\\mathrm{V}$，$U_{Imin}=14.4\\mathrm{V}$；负载电流 extremes：$I_{Lmax}=6/200=30\\mathrm{mA}$，$I_{Lmin}=6/400=15\\mathrm{mA}$。上限 $R_{max}=(U_{Imin}-U_Z)/(I_{Zmin}+I_{Lmax})=(14.4-6)/35=240\\Omega$，下限 $R_{min}=(U_{Imax}-U_Z)/(I_{Zmax}+I_{Lmin})=(17.6-6)/55=210.9\\Omega$，故 $R$ 可选 $210.9\\sim 240\\Omega$，取标称值 $220\\Omega$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q015",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 15,
+    "stem": "（原卷第五大题）用戴维宁定理求下图所示电路中的电流 $I_1$。[原卷附图：2016模电期末.pdf 第 2 页，左侧支路为 $U_S=10\\mathrm{V}$（上正下负）与 $R_1=2\\Omega$ 串联、电流 $I_1$ 参考方向向右，中间支路为 $2\\mathrm{A}$ 向上电流源，右侧支路为 $R_2=1\\Omega$ 与 $2I_1$ 受控电压源（上正下负）串联，下方为公共线]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_1=1.6\\mathrm{A}$（方向与图示参考方向一致）",
+    "translation": "",
+    "explanation": "设中间节点电压为 $U_M$。右侧支路电流 $I_3=I_1+2$（由节点电流定律），$U_M=I_3R_2+2I_1=(I_1+2)+2I_1=3I_1+2$。左侧回路 $U_S=I_1R_1+U_M$，即 $10=2I_1+3I_1+2$，解得 $I_1=8/5=1.6\\mathrm{A}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q016",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 16,
+    "stem": "（原卷第六大题第（1）小题，10'，卡诺图化简法）$Y=A+\\bar AB+\\bar A\\bar BC+\\bar A\\bar B\\bar CD$，写出最简“与—或”表达式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y=A+B+C+D$",
+    "translation": "",
+    "explanation": "画四变量卡诺图：$A$ 覆盖 $A=1$ 的 $8$ 格，$\\bar AB$ 覆盖 $A=0$、$B=1$ 的 $4$ 格，$\\bar A\\bar BC$ 覆盖 $0010$、$0011$ 两格，$\\bar A\\bar B\\bar CD$ 覆盖 $0001$ 格。除 $0000$ 外全图皆为 $1$，故 $Y$ 为除最小项 $m_0$ 外的或，即 $Y=A+B+C+D$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q017",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 17,
+    "stem": "（原卷第六大题第（2）小题，公式化简法）$F=B\\bar C+AB\\bar CE+\\bar BC\\overline{\\bar A\\bar D}+A\\bar D+B(A\\bar D+\\bar AD)$，写出最简“与—或”表达式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$F=B\\bar C+A\\bar D+\\bar BCD+\\bar ABD$",
+    "translation": "",
+    "explanation": "先化简含双重非的项：$\\overline{\\bar A\\bar D}=A+D$，故第三项 $\\bar BC(A+D)=A\\bar BC+\\bar BCD$。展开 $B(A\\bar D+\\bar AD)=AB\\bar D+\\bar ABD$。于是 $F=B\\bar C+AB\\bar CE+A\\bar BC+\\bar BCD+A\\bar D+AB\\bar D+\\bar ABD$。其中 $AB\\bar CE$ 被 $B\\bar C$ 吸收，$AB\\bar D$ 被 $A\\bar D$ 吸收，$A\\bar BC$ 是 $A\\bar D$ 与 $\\bar BCD$ 的冗余一致项可消去，得最简与或式 $F=B\\bar C+A\\bar D+\\bar BCD+\\bar ABD$。经全体最小项验证与原函数等价，且四项均为必要质蕴涵。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q018",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 18,
+    "stem": "（原卷第七大题）试用 CT74LS161 构成 12 进制计数器，请写出设计步骤并连接电路图。[原卷附图：2016模电期末.pdf，CT74LS161 逻辑符号，$Q_3Q_2Q_1Q_0$ 为输出（$Q_3$ 为最高位），$CT_T$、$CT_P$ 为计数使能，$\\overline{CR}$ 为异步清零，$\\overline{LD}$ 为同步置数，$D_3D_2D_1D_0$ 为置数输入，$CO$ 为进位输出]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "采用反馈清零法：$CT_T=CT_P=1$，$\\overline{LD}=1$，$\\overline{CR}=\\overline{Q_3Q_2}$（$Q_3$、$Q_2$ 经与非门接 $\\overline{CR}$），$CP$ 接计数脉冲；计数状态为 $0000\\sim 1011$，到 $1100$ 瞬间清零，共 12 个状态",
+    "translation": "",
+    "explanation": "设计步骤：161 为异步清零同步十六进制计数器，采用反馈清零法构成 $M=12$ 计数器。$12$ 的二进制为 $1100$，即 $Q_3Q_2Q_1Q_0=1100$，取其中为 $1$ 的两端 $Q_3$、$Q_2$ 经与非门产生清零信号 $\\overline{CR}=\\overline{Q_3Q_2}$。计数使能 $CT_T$、$CT_P$ 接高电平，$\\overline{LD}$ 接高电平（不置数），$D$ 端任意。电路从 $0000$ 计到 $1011$，$S_{12}$ 状态一出现即被异步清零回到 $0000$，共 $12$ 个有效状态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q019",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 19,
+    "stem": "（原卷第八大题第 1 小题，4'，$R_1=R_2=4\\mathrm{k}\\Omega$，$R_F=R_3=20\\mathrm{k}\\Omega$，$u_{i1}=1.5\\mathrm{V}$，$u_{i2}=1\\mathrm{V}$）找出反馈元件，判断反馈形态。[原卷附图：2016模电期末.pdf 第 2 页，$u_{i1}$ 经 $R_1$ 接反相端，$u_{i2}$ 经 $R_2$ 接同相端，$R_3$ 由同相端接地，$R_F$ 跨接于输出与反相端之间]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "反馈元件为 $R_F$；对 $u_{i1}$ 为电压并联负反馈，对 $u_{i2}$ 为电压串联负反馈",
+    "translation": "",
+    "explanation": "$R_F$ 将输出电压分量引回反相输入端，采样对象为输出电压，对反相输入端构成并联反馈、对同相输入端构成串联反馈，极性均为负反馈。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2016-q020",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2016",
+    "groupTitle": "2016 年期末真题（回忆版）",
+    "numberInGroup": 20,
+    "stem": "（原卷第八大题第 2 小题，6'，电路条件同第 19 题）计算输出电压 $u_O$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$u_O=-2.5\\mathrm{V}$",
+    "translation": "",
+    "explanation": "由虚短虚断：$u_+=u_{i2}R_3/(R_2+R_3)=1\\times 20/24=5/6\\mathrm{V}=u_-$。反相端电流 $(u_{i1}-u_-)/R_1$ 流过 $R_F$，$u_O=u_--[(u_{i1}-u_-)/R_1]R_F=5/6-(1.5-5/6)\\times 5=-2.5\\mathrm{V}$。也可直接用减法器公式 $u_O=(R_F/R_1)(u_{i2}-u_{i1})=5\\times(1-1.5)=-2.5\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2016.md",
+      "group": "2016 年期末真题（回忆版）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q001",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 1,
+    "stem": "（原卷第一大题第 1 小题，每题 2 分）直流电源一般由下列四部分组成：电源变压器、整流电路、\\_\\_\\_\\_\\_\\_电路和稳压电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "滤波",
+    "translation": "",
+    "explanation": "直流稳压电源的四个环节依次为：电源变压器、整流电路、滤波电路、稳压电路。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q002",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 2,
+    "stem": "（原卷第一大题第 2 小题）在本征半导体中掺入\\_\\_\\_\\_\\_\\_价元素，可形成 N 型半导体。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "五（5）",
+    "translation": "",
+    "explanation": "掺入五价元素（如磷、砷）后多余电子成为多数载流子，形成 N 型半导体；掺入三价元素则形成 P 型半导体。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q003",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 3,
+    "stem": "（原卷第一大题第 3 小题）引起三极管静态工作点 Q 不稳定的最重要因素为\\_\\_\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "温度（温度变化）",
+    "translation": "",
+    "explanation": "温度变化会引起 $U_{BE}$、$\\beta$、$I_{CBO}$ 等参数漂移，是静态工作点不稳定的最重要因素。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q004",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 4,
+    "stem": "（原卷第一大题第 4 小题）函数 $F=(A+B)(\\bar A+C)$ 的对偶函数 $F'=$\\_\\_\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$AB+\\bar AC$",
+    "translation": "",
+    "explanation": "对偶规则将与、或互换：$F'=(A\\cdot B)+(\\bar A\\cdot C)=AB+\\bar AC$，取反符号保持不变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q005",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 5,
+    "stem": "（原卷第一大题第 5 小题）在逻辑关系 $F=A\\bar B+BC$ 中\\_\\_\\_\\_\\_\\_（存在/不存在）冒险现象。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "存在",
+    "translation": "",
+    "explanation": "取 $A=1$、$C=1$，则 $F=\\bar B+B\\equiv 1$。当 $B$ 跳变时，两个与项 $\\bar B$、$B$ 不能同时为 $1$，输出会出现 $1\\to 0\\to 1$ 的毛刺，即存在静态 $1$ 型冒险。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q006",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 6,
+    "stem": "（原卷第二大题第 1 小题，每题 2 分）差分放大电路是为了\\_\\_\\_\\_\\_\\_而设置的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "稳定放大倍数"
+      },
+      {
+        "key": "B",
+        "text": "放大信号"
+      },
+      {
+        "key": "C",
+        "text": "抑制零点漂移"
+      },
+      {
+        "key": "D",
+        "text": "扩展通频带"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "抑制零点漂移",
+    "translation": "",
+    "explanation": "差分放大电路利用对称结构抵消温漂等共模变化，主要目的是抑制直接耦合放大电路的零点漂移，而非稳定倍数、放大信号或扩展频带。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2020-q007",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 7,
+    "stem": "（原卷第二大题第 2 小题）下列功率放大电路效率最高的是\\_\\_\\_\\_\\_\\_。",
+    "options": [
+      {
+        "key": "A",
+        "text": "甲类功率放大电路"
+      },
+      {
+        "key": "B",
+        "text": "乙类功率放大电路"
+      },
+      {
+        "key": "C",
+        "text": "甲乙类功率放大电路"
+      },
+      {
+        "key": "D",
+        "text": "不确定"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "乙类功率放大电路",
+    "translation": "",
+    "explanation": "乙类功放导通角 $180^{\\circ}$，理想效率可达 $78.5\\%$，高于甲类（约 $50\\%$）和甲乙类。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2020-q008",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 8,
+    "stem": "（原卷第二大题第 3 小题）用异步二进制计数器从 0 做加法，计到十进制数 123 最少需要\\_\\_\\_\\_\\_\\_个触发器。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "9"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "7",
+    "translation": "",
+    "explanation": "$n$ 个触发器最多表示 $2^n-1$（从 $0$ 计数）。$2^6=64<123<128=2^7$，故最少需要 $7$ 个触发器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2020-q009",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 9,
+    "stem": "（原卷第二大题第 4 小题）“相同为 1，相异为 0”是\\_\\_\\_\\_\\_\\_电路实现的逻辑功能。",
+    "options": [
+      {
+        "key": "A",
+        "text": "或非"
+      },
+      {
+        "key": "B",
+        "text": "异或"
+      },
+      {
+        "key": "C",
+        "text": "同或"
+      },
+      {
+        "key": "D",
+        "text": "与非"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "同或",
+    "translation": "",
+    "explanation": "同或门输入相同输出 $1$、相异输出 $0$；异或门恰好相反。或非、与非门不具备这种对应关系。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2020-q010",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 10,
+    "stem": "（原卷第二大题第 5 小题）正弦波振荡电路的振荡频率由\\_\\_\\_\\_\\_\\_而定。",
+    "options": [
+      {
+        "key": "A",
+        "text": "放大器"
+      },
+      {
+        "key": "B",
+        "text": "反馈网络"
+      },
+      {
+        "key": "C",
+        "text": "选频网络"
+      },
+      {
+        "key": "D",
+        "text": "噪声频率"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "选频网络",
+    "translation": "",
+    "explanation": "振荡频率由相位平衡条件决定，即选频网络相移为零（或满足环路相移 $2n\\pi$）的频率点；放大器只提供增益，噪声只提供起振激励。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2020-q011",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 11,
+    "stem": "（原卷第三大题，5 分）在下图所示电路中，已知 $E=15\\mathrm{V}$，$R_1=10\\Omega$，$R_2=10\\Omega$，$R_3=20\\Omega$，$R_4=10\\Omega$，$R_G=20\\Omega$，试用戴维宁定理求检流计 G 中的电流 $I_G$。[原卷附图：2020模电期末.pdf 第 2 页，电桥电路：电源 $E$ 接左右两顶点，$R_1$、$R_2$ 为上两臂，$R_3$、$R_4$ 为下两臂，检流计 G（含内阻 $R_G$）接上下两顶点，$I_G$ 参考方向向下]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_G\\approx 78.9\\mathrm{mA}$（方向向下，与图示参考方向一致）",
+    "translation": "",
+    "explanation": "断开 G 支路。上支路电流 $I_{上}=E/(R_1+R_2)=15/20=0.75\\mathrm{A}$，上顶点对电源负端电压 $U_{上}=I_{上}R_2=7.5\\mathrm{V}$；下支路电流 $I_{下}=E/(R_3+R_4)=15/30=0.5\\mathrm{A}$，下顶点对电源负端电压 $U_{下}=I_{下}R_4=5\\mathrm{V}$。开路电压 $U_{oc}=U_{上}-U_{下}=2.5\\mathrm{V}$（上正下负）。等效内阻 $R_0=(R_1\\parallel R_2)+(R_3\\parallel R_4)=5+20/3=35/3\\Omega$。$I_G=U_{oc}/(R_0+R_G)=2.5/(35/3+20)=0.0789\\mathrm{A}\\approx 78.9\\mathrm{mA}$，由上顶点流向下顶点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q012",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 12,
+    "stem": "（原卷第四大题第 1 小题，15 分，已知 $V_{CC}=12\\mathrm{V}$，$R_S=500\\Omega$，$R_b=300\\mathrm{k}\\Omega$，$R_e=R_L=1\\mathrm{k}\\Omega$，$U_{BE}=0.7\\mathrm{V}$，$\\beta=100$）估算静态工作点 Q（$I_B$、$I_C$、$U_{CE}$）。（3 分）[原卷附图：2020模电期末.pdf 第 2 页，集电极直接接 $V_{CC}$、发射极经 $R_e$ 接地的共集电极放大电路，基极经 $R_b$ 接 $V_{CC}$，输出由发射极经 $C_2$ 接 $R_L$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_B\\approx 28.2\\mu\\mathrm{A}$，$I_C\\approx 2.85\\mathrm{mA}$，$U_{CE}\\approx 9.15\\mathrm{V}$",
+    "translation": "",
+    "explanation": "基极回路：$I_B=(V_{CC}-U_{BE})/[R_b+(1+\\beta)R_e]=(12-0.7)/(300+101\\times 1)=28.2\\mu\\mathrm{A}$。$I_C\\approx I_E=(1+\\beta)I_B=2.85\\mathrm{mA}$。$U_{CE}=V_{CC}-I_ER_e=12-2.85\\times 1=9.15\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q013",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 13,
+    "stem": "（原卷第四大题第 2 小题，电路条件同第 12 题）估算 $r_{be}$。（2 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$r_{be}\\approx 1.12\\mathrm{k}\\Omega$",
+    "translation": "",
+    "explanation": "$r_{be}=200+(1+\\beta)\\times 26/I_E=200+101\\times 26/2.85=1123\\Omega\\approx 1.12\\mathrm{k}\\Omega$（$I_E$ 以毫安为单位）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q014",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 14,
+    "stem": "（原卷第四大题第 3 小题，电路条件同第 12 题）画出该电路的微变等效电路图。（3 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "微变等效电路为：基极与发射极之间接 $r_{be}$，集电极（交流接地）与发射极之间接受控电流源 $\\beta\\dot I_b$（由集电极指向发射极），$R_b$ 跨接于基极与地之间，$R_e\\parallel R_L$ 接于发射极与地之间，信号源 $u_s$ 经 $R_s$ 接基极，输出 $u_o$ 取自发射极",
+    "translation": "",
+    "explanation": "共集电极电路的集电极交流接地。发射极负载为 $R_e$ 与 $R_L$ 并联，受控源接于集电极与发射极之间，输入回路串入信号源内阻 $R_s$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q015",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 15,
+    "stem": "（原卷第四大题第 4 小题，电路条件同第 12 题）求电压放大倍数 $A_u$、源电压放大倍数 $A_{us}$、输入电阻 $R_i$、输出电阻 $R_o$。（7 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$A_u\\approx 0.978$，$R_i\\approx 44\\mathrm{k}\\Omega$，$A_{us}\\approx 0.967$，$R_o\\approx 16\\Omega$",
+    "translation": "",
+    "explanation": "交流发射极负载 $R_L'=R_e\\parallel R_L=0.5\\mathrm{k}\\Omega$。$A_u=(1+\\beta)R_L'/[r_{be}+(1+\\beta)R_L']=101\\times 0.5/(1.12+50.5)=0.978$。$R_i=R_b\\parallel[r_{be}+(1+\\beta)R_L']=300\\parallel 51.6=44\\mathrm{k}\\Omega$。$A_{us}=A_uR_i/(R_i+R_s)=0.978\\times 44/44.5=0.967$。$R_o=R_e\\parallel[(R_s\\parallel R_b+r_{be})/(1+\\beta)]\\approx 16\\Omega$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q016",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 16,
+    "stem": "（原卷第五大题第 1 小题，10 分，$R_1=R_2=4\\mathrm{k}\\Omega$，$R_F=R_3=20\\mathrm{k}\\Omega$，$u_{i1}=1.5\\mathrm{V}$，$u_{i2}=1\\mathrm{V}$）请找出反馈元件，并判断反馈形态。（4 分）[原卷附图：2020模电期末.pdf 第 2 页，$u_{i1}$ 经 $R_1$ 接反相端，$u_{i2}$ 经 $R_2$ 接同相端，$R_3$ 由同相端接地，$R_F$ 跨接于输出与反相端之间]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "反馈元件为 $R_F$；对 $u_{i1}$ 为电压并联负反馈，对 $u_{i2}$ 为电压串联负反馈",
+    "translation": "",
+    "explanation": "$R_F$ 将输出电压分量引回反相输入端，采样对象为输出电压，对反相输入端构成并联反馈、对同相输入端构成串联反馈，极性均为负反馈。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q017",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 17,
+    "stem": "（原卷第五大题第 2 小题，电路条件同第 16 题）请计算输出电压 $u_O$ 的值。（6 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$u_O=-2.5\\mathrm{V}$",
+    "translation": "",
+    "explanation": "由虚短虚断：$u_+=u_{i2}R_3/(R_2+R_3)=1\\times 20/24=5/6\\mathrm{V}=u_-$。反相端电流 $(u_{i1}-u_-)/R_1$ 流过 $R_F$，$u_O=u_--[(u_{i1}-u_-)/R_1]R_F=5/6-(1.5-5/6)\\times 5=-2.5\\mathrm{V}$。也可直接用减法器公式 $u_O=(R_F/R_1)(u_{i2}-u_{i1})=5\\times(1-1.5)=-2.5\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q018",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 18,
+    "stem": "（原卷第六大题第（1）小题，10 分，已知交流电源频率为 $50\\mathrm{Hz}$，变压器副边电压有效值 $U_2=20\\mathrm{V}$，$R_L=50\\Omega$，$C=2000\\mu\\mathrm{F}$）输出电压平均值 $U_O=$？（给出计算依据）（4 分）[原卷附图：2020模电期末.pdf 第 3 页，变压器副边接桥式整流 $D_1\\sim D_4$，电容 $C$ 与负载 $R_L$ 并联输出 $u_o$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$U_O=24\\mathrm{V}$",
+    "translation": "",
+    "explanation": "时间常数 $R_LC=50\\times 2000\\times 10^{-6}=0.1\\mathrm{s}$，电源周期 $T=1/50=0.02\\mathrm{s}$，$R_LC=10\\times(T/2)$，满足 $R_LC\\ge(3\\sim 5)T/2$ 即电容足够大的条件，故适用公式 $U_O=1.2U_2=1.2\\times 20=24\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q019",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 19,
+    "stem": "（原卷第六大题第（2）小题，电路条件同第 18 题）$R_L$ 开路时，$U_O=$？（2 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$U_O=28.28\\mathrm{V}$",
+    "translation": "",
+    "explanation": "负载开路后电容无放电回路，输出电压充至变压器副边峰值并保持：$U_O=\\sqrt{2}U_2=1.414\\times 20=28.28\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q020",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 20,
+    "stem": "（原卷第六大题第（3）小题，电路条件同第 18 题）$C$ 开路时，$U_O=$？（2 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$U_O=18\\mathrm{V}$",
+    "translation": "",
+    "explanation": "电容开路即无滤波，电路退化为普通全波桥式整流：$U_O=0.9U_2=0.9\\times 20=18\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q021",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 21,
+    "stem": "（原卷第六大题第（4）小题，电路条件同第 18 题）二极管 $D_3$ 开路时，$U_O=$？（2 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$U_O=20\\mathrm{V}$",
+    "translation": "",
+    "explanation": "一只二极管开路后桥式整流变为半波整流，带电容滤波时输出平均值 $U_O=1.0U_2=20\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q022",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 22,
+    "stem": "（原卷第七大题第 1 小题，10 分，卡诺图化简法）$Y=A+\\bar AB+\\bar A\\bar BC+\\bar A\\bar B\\bar CD$，写出最简“与—或”表达式。（5 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y=A+B+C+D$",
+    "translation": "",
+    "explanation": "画四变量卡诺图：$A$ 覆盖 $A=1$ 的 $8$ 格，$\\bar AB$ 覆盖 $A=0$、$B=1$ 的 $4$ 格，$\\bar A\\bar BC$ 覆盖 $0010$、$0011$ 两格，$\\bar A\\bar B\\bar CD$ 覆盖 $0001$ 格。除 $0000$ 外全图皆为 $1$，故 $Y$ 为除最小项 $m_0$ 外的或，即 $Y=A+B+C+D$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q023",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 23,
+    "stem": "（原卷第七大题第 2 小题，公式化简法）$F=B\\bar C+AB\\bar CE+\\bar BC\\overline{\\bar A\\bar D}+A\\bar D+B(A\\bar D+\\bar AD)$，写出最简“与—或”表达式。（5 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$F=B\\bar C+A\\bar D+\\bar BCD+\\bar ABD$",
+    "translation": "",
+    "explanation": "先化简含双重非的项：$\\overline{\\bar A\\bar D}=A+D$，故第三项 $\\bar BC(A+D)=A\\bar BC+\\bar BCD$。展开 $B(A\\bar D+\\bar AD)=AB\\bar D+\\bar ABD$。于是 $F=B\\bar C+AB\\bar CE+A\\bar BC+\\bar BCD+A\\bar D+AB\\bar D+\\bar ABD$。其中 $AB\\bar CE$ 被 $B\\bar C$ 吸收，$AB\\bar D$ 被 $A\\bar D$ 吸收，$A\\bar BC$ 是 $A\\bar D$ 与 $\\bar BCD$ 的冗余一致项可消去，得最简与或式 $F=B\\bar C+A\\bar D+\\bar BCD+\\bar ABD$。经全体最小项验证与原函数等价，且四项均为必要质蕴涵。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q024",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 24,
+    "stem": "（原卷第八大题，10 分）某汽车驾驶员培训班进行结业考试，有三名评判员，其中 A 为主评判员，B 和 C 为副评判员。评判时，按少数服从多数原则，但主评判员认为合格，亦可通过。试用 8 选 1 数据选择器 74LS151 实现上述要求逻辑电路，请写出设计步骤，并连接电路图。[原卷附图：2020模电期末.pdf 第 3 页，74LS151 逻辑符号，$D_0\\sim D_7$ 为数据输入，$A_2A_1A_0$ 为地址，$W$、$\\bar W$ 为输出]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设 $1$ 表示合格、$0$ 表示不合格，输出 $W=A+BC=m_3+m_4+m_5+m_6+m_7$；连接方法：地址 $A_2=A$、$A_1=B$、$A_0=C$，数据端 $D_0=D_1=D_2=0$、$D_3=D_4=D_5=D_6=D_7=1$，使能端接有效电平，$W$ 即为所求输出",
+    "translation": "",
+    "explanation": "设计步骤：以 $A$、$B$、$C$ 是否合格为输入，是否通过 $W$ 为输出列真值表。$A=1$ 时恒通过（主评判员认可即可），$A=0$ 时需 $B=C=1$（多数通过），故 $W=A+BC$，对应最小项 $m_3$、$m_4$、$m_5$、$m_6$、$m_7$。用 8 选 1 选择器实现：将 $A$、$B$、$C$ 依次接地址端 $A_2$、$A_1$、$A_0$，$W$ 为 $1$ 的最小项对应数据端接 $1$，其余接 $0$，即使能有效后 $W$ 输出即实现该函数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q025",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 25,
+    "stem": "（原卷第九大题，5 分）试用 CT74LS161 构成 10 进制计数器，请写出设计步骤，并连接电路图。[原卷附图：2020模电期末.pdf 第 4 页，CT74LS161 逻辑符号，$Q_3Q_2Q_1Q_0$ 为输出（$Q_3$ 为最高位），$CT_T$、$CT_P$ 为计数使能，$\\overline{CR}$ 为异步清零，$\\overline{LD}$ 为同步置数，$D_3D_2D_1D_0$ 为置数输入，$CO$ 为进位输出]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "采用反馈清零法：$CT_T=CT_P=1$，$\\overline{LD}=1$，$\\overline{CR}=\\overline{Q_3Q_1}$（$Q_3$、$Q_1$ 经与非门接 $\\overline{CR}$），$CP$ 接计数脉冲；计数状态为 $0000\\sim 1001$，到 $1010$ 瞬间清零，共 10 个状态",
+    "translation": "",
+    "explanation": "设计步骤：161 为异步清零同步十六进制计数器，采用反馈清零法构成 $M=10$ 计数器。$10$ 的二进制为 $1010$，即 $Q_3Q_2Q_1Q_0=1010$，取其中为 $1$ 的两端 $Q_3$、$Q_1$ 经与非门产生清零信号 $\\overline{CR}=\\overline{Q_3Q_1}$。计数使能 $CT_T$、$CT_P$ 接高电平，$\\overline{LD}$ 接高电平（不置数），$D$ 端任意。电路从 $0000$ 计到 $1001$，$S_{10}$ 状态一出现即被异步清零回到 $0000$，共 $10$ 个有效状态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q026",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 26,
+    "stem": "（原卷第十大题第 1 小题，15 分）写出输出方程、驱动方程、状态方程。（6 分）[原卷附图：2020模电期末.pdf 第 4 页，$F_0$、$F_1$、$F_2$ 为下降沿 JK 触发器，$J_0=K_0=1$，$F_1$ 的 $J_1$、$K_1$ 均为 $Q_0$ 与 $\\bar Q_2$ 相与，$F_2$ 的 $J_2$ 为 $Q_0$ 与 $Q_1$ 相与、$K_2$ 为 $Q_0$，输出 $Y$ 为 $Q_0$ 与 $Q_2$ 相与（经与非门加非门），三触发器共用 $CP$ 与异步复位 $\\bar R_D$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "输出方程 $Y=Q_0^nQ_2^n$；驱动方程 $J_0=K_0=1$，$J_1=K_1=Q_0^n\\bar Q_2^n$，$J_2=Q_0^nQ_1^n$、$K_2=Q_0^n$；状态方程 $Q_0^{n+1}=\\bar Q_0^n$，$Q_1^{n+1}=Q_0^n\\bar Q_1^n\\bar Q_2^n+(\\bar Q_0^n+Q_2^n)Q_1^n$，$Q_2^{n+1}=Q_0^nQ_1^n\\bar Q_2^n+\\bar Q_0^nQ_2^n$",
+    "translation": "",
+    "explanation": "由电路连线直接写出输出方程与各触发器 $J$、$K$ 驱动方程，再代入 JK 触发器特性方程 $Q^{n+1}=J\\bar Q^n+\\bar KQ^n$ 即得状态方程。其中 $J_1=K_1=Q_0\\bar Q_2$，故 $\\bar K_1=\\bar Q_0+Q_2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q027",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 27,
+    "stem": "（原卷第十大题第 2 小题，电路条件同第 26 题）列出状态转换真值表。（3 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "状态转换真值表（现态 $Q_2^nQ_1^nQ_0^n\\to$ 次态 $Q_2^{n+1}Q_1^{n+1}Q_0^{n+1}$，$Y$）：$000\\to 001$（$Y=0$），$001\\to 010$（$Y=0$），$010\\to 011$（$Y=0$），$011\\to 100$（$Y=0$），$100\\to 101$（$Y=0$），$101\\to 000$（$Y=1$），$110\\to 111$（$Y=0$），$111\\to 010$（$Y=0$）",
+    "translation": "",
+    "explanation": "将 $8$ 种现态取值代入状态方程计算次态，并由 $Y=Q_0Q_2$ 求输出。例如现态 $011$：$Q_0^{n+1}=0$，$J_1=K_1=1\\cdot 1=1$ 故 $Q_1^{n+1}=0$，$J_2=1$、$K_2=1$ 故 $Q_2^{n+1}=1$，得次态 $100$。其余类推。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q028",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 28,
+    "stem": "（原卷第十大题第 3 小题，电路条件同第 26 题）画出状态转换图。（3 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "主循环为 $000\\to 001\\to 010\\to 011\\to 100\\to 101\\to 000$（$Q_2Q_1Q_0$ 顺序），其中 $101\\to 000$ 的转换输出 $Y=1$，其余转换输出 $Y=0$；无效状态 $110\\to 111\\to 010$ 进入主循环",
+    "translation": "",
+    "explanation": "按真值表将 $6$ 个有效状态连成环，转换弧上标注输出 $Y$；两个无效状态 $110$、$111$ 经一至两拍进入主循环，图上另行画出归入分支。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2020-q029",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2020",
+    "groupTitle": "2020 年期末真题",
+    "numberInGroup": 29,
+    "stem": "（原卷第十大题第 4 小题，电路条件同第 26 题）说明该电路实现的功能。（3 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "同步六进制加法计数器，具有自启动功能，$Y$ 为进位输出",
+    "translation": "",
+    "explanation": "电路在 $6$ 个状态间循环，每接收 $6$ 个计数脉冲回到初始状态，同时在 $101$ 状态（回到 $000$ 的同时）由 $Y$ 输出一个进位脉冲；无效状态能自动进入主循环，故为能自启动的同步六进制加法计数器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2020.md",
+      "group": "2020 年期末真题",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q001",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 1,
+    "stem": "（原卷第一大题第 1 小题）当 NPN 型三极管处于放大状态时，基极电位 $V_B$、发射极电位 $V_E$、集电极电位 $V_C$ 之间的大小关系为\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$V_C>V_B>V_E$",
+    "translation": "",
+    "explanation": "NPN 管放大时发射结正偏、集电结反偏：$V_B>V_E$（约高 $0.7\\mathrm{V}$），$V_C>V_B$（集电结反偏），故 $V_C>V_B>V_E$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q002",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 2,
+    "stem": "（原卷第一大题第 2 小题）将放大电路的前级输出端通过电容连接到后一级输入端，称为\\_\\_\\_\\_耦合。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "阻容",
+    "translation": "",
+    "explanation": "级间通过电容连接、利用电阻传递信号的耦合方式称为阻容耦合，它能隔断前后级直流通路、只传输交流信号。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q003",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 3,
+    "stem": "（原卷第一大题第 3 小题）电压负反馈对放大电路输出电阻的影响为\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "减小（使输出电阻减小）",
+    "translation": "",
+    "explanation": "电压负反馈稳定输出电压，相当于提高了带负载能力，从输出端看进去的等效电阻减小；电流负反馈则增大输出电阻。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q004",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 4,
+    "stem": "（原卷第一大题第 4 小题）正弦波振荡电路的振荡平衡条件为\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dot A\\dot F=1$（振幅平衡 $|\\dot A\\dot F|=1$，相位平衡 $\\varphi_A+\\varphi_F=2n\\pi$）",
+    "translation": "",
+    "explanation": "振荡平衡要求环路增益为 $1$：振幅上 $|\\dot A\\dot F|=1$ 使振荡幅度稳定，相位上 $\\varphi_A+\\varphi_F=2n\\pi$ 使反馈信号与输入同相位。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q005",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 5,
+    "stem": "（原卷第一大题第 5 小题）函数 $F=AB+\\bar BC+A\\bar C$，其对偶函数 $F'$ 为\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(A+B)(\\bar B+C)(A+\\bar C)$",
+    "translation": "",
+    "explanation": "对偶规则将与、或互换：$F'=(A+B)(\\bar B+C)(A+\\bar C)$，取反符号保持不变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q006",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 6,
+    "stem": "（原卷第二大题第 1 小题）下列属时序逻辑电路的是\\_\\_\\_\\_。",
+    "options": [
+      {
+        "key": "A",
+        "text": "译码器"
+      },
+      {
+        "key": "B",
+        "text": "寄存器"
+      },
+      {
+        "key": "C",
+        "text": "全加器"
+      },
+      {
+        "key": "D",
+        "text": "数据选择器"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "寄存器",
+    "translation": "",
+    "explanation": "寄存器由触发器构成、具有记忆功能，输出与历史状态有关，属时序逻辑电路；译码器、全加器、数据选择器输出仅取决于当前输入，属组合逻辑电路。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2021-q007",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 7,
+    "stem": "（原卷第二大题第 2 小题）P 型半导体多数载流子是\\_\\_\\_\\_。",
+    "options": [
+      {
+        "key": "A",
+        "text": "自由电子"
+      },
+      {
+        "key": "B",
+        "text": "正离子"
+      },
+      {
+        "key": "C",
+        "text": "负离子"
+      },
+      {
+        "key": "D",
+        "text": "空穴"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "空穴",
+    "translation": "",
+    "explanation": "P 型半导体掺入三价元素，空穴为多数载流子（自由电子为少数载流子）；正、负离子是不能移动的杂质离子，不参与导电。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2021-q008",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 8,
+    "stem": "（原卷第二大题第 4 小题）桥式整流电路采用电容滤波后，负载电阻 $R_L$ 上的平均电压为\\_\\_\\_\\_（$U_2$ 为二次侧输入电压有效值）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.9U_2$"
+      },
+      {
+        "key": "B",
+        "text": "$1.2U_2$"
+      },
+      {
+        "key": "C",
+        "text": "$1.4U_2$"
+      },
+      {
+        "key": "D",
+        "text": "$0.45U_2$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$1.2U_2$",
+    "translation": "",
+    "explanation": "电容足够大时，桥式整流电容滤波输出平均值 $U_O\\approx 1.2U_2$。$0.9U_2$ 是无滤波全波整流值，$1.4U_2$ 是空载峰值，$0.45U_2$ 是无滤波半波整流值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2021-q009",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 9,
+    "stem": "（原卷第二大题第 5 小题）放大电路开环放大倍数为 1000，引入负反馈后，放大倍数稳定性提高到了原来的 100 倍，则闭环放大倍数为\\_\\_\\_\\_。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "20"
+      },
+      {
+        "key": "C",
+        "text": "100"
+      },
+      {
+        "key": "D",
+        "text": "50"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "10",
+    "translation": "",
+    "explanation": "稳定性提高 $100$ 倍即反馈深度 $1+AF=100$，闭环放大倍数 $A_F=A/(1+AF)=1000/100=10$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2021-q010",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 10,
+    "stem": "（原卷第三大题）有如下电路，其中 $E=5\\mathrm{V}$，$I_S=2\\mathrm{A}$，$R_1=4\\Omega$，$R_2=6\\Omega$，求电流 $I_1$ 与 $I_2$。[原卷附图：2021模电期末.pdf 第 1 页，左支路为电压源 $E$（上正下负）与 $R_1$ 串联、$I_1$ 参考方向向上，中支路为 $2\\mathrm{A}$ 向上电流源，右支路为 $R_2$、$I_2$ 参考方向向下，三支路上下共线并联]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_1=-0.7\\mathrm{A}$，$I_2=1.3\\mathrm{A}$（负号表示 $I_1$ 实际方向与参考方向相反，即向下 $0.7\\mathrm{A}$）",
+    "translation": "",
+    "explanation": "用叠加原理。$E$ 单独作用（电流源开路）：$I_1'=I_2'=E/(R_1+R_2)=5/10=0.5\\mathrm{A}$。$I_S$ 单独作用（电压源短路）：$R_1$、$R_2$ 并联分流，$I_2''=2\\times 4/(4+6)=0.8\\mathrm{A}$（向下），$I_1''=-2\\times 6/(4+6)=-1.2\\mathrm{A}$（向上为正）。叠加得 $I_1=0.5-1.2=-0.7\\mathrm{A}$，$I_2=0.5+0.8=1.3\\mathrm{A}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q011",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 11,
+    "stem": "（原卷第四大题）有如下电路图，试问输出电压 $U_O$ 的可调范围是多少？[原卷附图：2021模电期末.pdf 第 2 页，变压器、桥式整流、电容滤波（电压 $U_1$）后接 W7805；$R_1=3.3\\mathrm{k}\\Omega$、$R_P=5.1\\mathrm{k}\\Omega$ 电位器、$R_2=3.3\\mathrm{k}\\Omega$ 依次串联于 $U_O$ 输出端与地之间；$R_P$ 滑动端经电压跟随器接 W7805 公共端]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$U_O$ 可调范围为 $6.96\\sim 17.73\\mathrm{V}$",
+    "translation": "",
+    "explanation": "W7805 输出端与公共端之间固定 $5\\mathrm{V}$，设跟随器输出（即公共端电位）为 $X$，则 $U_O=X+5$。$X$ 为 $U_O$ 经 $R_1$、$R_P$、$R_2$ 分压后滑动端电压。滑动端在最上端时 $X=[(5.1+3.3)/(3.3+5.1+3.3)]U_O=0.718U_O$，解 $U_O=0.718U_O+5$ 得 $U_O=17.73\\mathrm{V}$；滑动端在最下端时 $X=[3.3/(3.3+5.1+3.3)]U_O=0.282U_O$，解得 $U_O=6.96\\mathrm{V}$。故可调范围 $6.96\\sim 17.73\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q012",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 12,
+    "stem": "（原卷第五大题第 1 小题，已知 $R_s=500\\Omega$，$R_b=560\\mathrm{k}\\Omega$，$R_c=R_L=4\\mathrm{k}\\Omega$，$\\beta=50$，$U_{BE}=0.7\\mathrm{V}$，$V_{CC}=18\\mathrm{V}$）估算静态工作点 Q（$I_B$、$I_C$、$U_{CE}$）。[原卷附图：2021模电期末.pdf 第 2 页，基极偏置电阻 $R_b$ 接 $V_{CC}$ 的共射放大电路，发射极直接接地，输出由集电极经 $C_2$ 接 $R_L$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_B\\approx 0.031\\mathrm{mA}$，$I_C\\approx 1.545\\mathrm{mA}$，$U_{CE}\\approx 11.82\\mathrm{V}$",
+    "translation": "",
+    "explanation": "基极回路：$I_B=(V_{CC}-U_{BE})/R_b=(18-0.7)/560=0.0309\\mathrm{mA}$。$I_C=\\beta I_B=50\\times 0.0309=1.545\\mathrm{mA}$。$U_{CE}=V_{CC}-I_CR_c=18-1.545\\times 4=11.82\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q013",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 13,
+    "stem": "（原卷第五大题第 2 小题，电路条件同第 12 题）估算 $r_{be}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$r_{be}\\approx 1041\\Omega$",
+    "translation": "",
+    "explanation": "$I_E=(1+\\beta)I_B=51\\times 0.0309=1.576\\mathrm{mA}$，$r_{be}=200+(1+\\beta)\\times 26/I_E=200+51\\times 26/1.576=1041\\Omega$（$I_E$ 以毫安为单位）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q014",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 14,
+    "stem": "（原卷第五大题第 3 小题，电路条件同第 12 题）画出该电路的微变等效电路图。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "微变等效电路为：基极与发射极（地）之间接 $r_{be}$，集电极与地之间接受控电流源 $\\beta\\dot I_b$（由集电极指向发射极），$R_b$ 跨接于基极与地之间，$R_c\\parallel R_L$ 接于集电极与地之间，信号源 $u_s$ 经 $R_s$ 接基极，输出 $u_o$ 取自集电极",
+    "translation": "",
+    "explanation": "共射电路发射极交流接地。耦合电容短路、$V_{CC}$ 接地后，$R_c$ 与 $R_L$ 并联为集电极负载，三极管用 $r_{be}$ 与 $\\beta\\dot I_b$ 受控源代替。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q015",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 15,
+    "stem": "（原卷第五大题第 4 小题，电路条件同第 12 题）求电压放大倍数 $A_u$、源电压放大倍数 $A_{us}$、输入电阻 $R_i$、输出电阻 $R_o$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$A_u\\approx -96.06$，$R_i\\approx 1039\\Omega$，$A_{us}\\approx -64.85$，$R_o=4\\mathrm{k}\\Omega$",
+    "translation": "",
+    "explanation": "交流负载 $R_L'=R_c\\parallel R_L=2\\mathrm{k}\\Omega$。$A_u=-\\beta R_L'/r_{be}=-50\\times 2/1.041=-96.06$。$R_i=R_b\\parallel r_{be}\\approx 1039\\Omega$。$A_{us}=A_uR_i/(R_i+R_s)=-96.06\\times 1039/1539=-64.85$。$R_o=R_c=4\\mathrm{k}\\Omega$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q016",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 16,
+    "stem": "（原卷第六大题第 1 小题）有如下电路，说明反馈元件及反馈形态。[原卷附图：2021模电期末.pdf 第 2 页，运放同相端接地，输入 $u_i$ 经 $R_1$ 接反相端，反馈电阻 $R_2$ 接反相端与 $u'$ 节点之间，负载 $R_L$ 接运放输出与 $u'$ 节点之间，$R_3$ 由 $u'$ 节点接地，输出 $u_o$ 取运放输出与 $u'$ 节点之间电压]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "反馈元件为 $R_2$；电流并联负反馈",
+    "translation": "",
+    "explanation": "反馈信号经 $R_2$ 并联引回输入端，反馈量正比于负载电流（$R_3$ 上电压反映负载电流大小），且引回反相端，故为电流并联负反馈。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q017",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 17,
+    "stem": "（原卷第六大题第 2 小题，电路条件同第 16 题）求 $u_i$ 与 $u_o$ 的关系。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$u_o=-\\dfrac{R_L(R_2+R_3)}{R_1R_3}u_i$",
+    "translation": "",
+    "explanation": "由虚短虚断：反相端电位约 $0$，输入电流 $u_i/R_1$ 约等于经 $R_2$ 的反馈电流，$u'$ 节点电压 $U_3=-(R_2/R_1)u_i$。$R_3$ 上电流 $i_{R3}=U_3/R_3$，由 $u'$ 节点电流关系得负载电流 $i_{RL}=i_{R3}-u_i/R_1=-u_i(R_2+R_3)/(R_1R_3)$，输出电压 $u_o=i_{RL}R_L=-[R_L(R_2+R_3)/(R_1R_3)]u_i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q018",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 18,
+    "stem": "（原卷第七大题）甲、乙两校举行联欢会，入场券分为红、黄两种，甲校学生持红票入场，乙校学生持黄票入场。会场入口处加设一自动检票机：符合条件者可放行，否则不准入场。试用“与非门”实现此检票机的放行逻辑电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设 $A$ 为学校（$1$ 为甲校、$0$ 为乙校），$B$ 为票色（$1$ 为红票、$0$ 为黄票），放行 $Y=AB+\\bar A\\bar B=\\overline{\\overline{AB}\\cdot\\overline{\\bar A\\bar B}}$；用三个与非门实现：两个两输入与非门分别产生 $\\overline{AB}$、$\\overline{\\bar A\\bar B}$（$\\bar A$、$\\bar B$ 各用一个与非门接成非门产生），再经一个两输入与非门输出 $Y$",
+    "translation": "",
+    "explanation": "真值表：$AB=11$ 放行，$00$ 放行，$10$、$01$ 不放行，故 $Y=AB+\\bar A\\bar B$（同或函数）。化为与非—与非式 $Y=\\overline{\\overline{AB}\\cdot\\overline{\\bar A\\bar B}}$。$\\bar A$、$\\bar B$ 可由与非门输入端并联接成非门得到，整个电路只用与非门实现。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q019",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 19,
+    "stem": "（原卷第八大题）试用 74LS138 译码器设计一位全加器。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设加数 $A$、$B$ 及进位 $C$ 接地址端 $A_2$、$A_1$、$A_0$，和 $Y_1$ 为 $Y_1$、$Y_2$、$Y_4$、$Y_7$ 经与非门输出，进位 $Y_2$ 为 $Y_3$、$Y_5$、$Y_6$、$Y_7$ 经与非门输出；使能端 $G_1=1$、$\\bar G_{2A}=\\bar G_{2B}=0$",
+    "translation": "",
+    "explanation": "全加器真值表：和 $Y_1=m_1+m_2+m_4+m_7$，进位 $Y_2=AB+AC+BC=m_3+m_5+m_6+m_7$。74LS138 输出低电平有效，即 $Y_i=\\bar m_i$，故 $Y_1=\\overline{\\bar m_1\\bar m_2\\bar m_4\\bar m_7}$、$Y_2=\\overline{\\bar m_3\\bar m_5\\bar m_6\\bar m_7}$，各用一个与非门实现。$A$、$B$、$C$ 依次接 $A_2$、$A_1$、$A_0$，使能端接有效电平后电路即实现一位全加器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q020",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 20,
+    "stem": "（原卷第九大题）试用两片 74LS160 实现 76 进制计数器。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两片 160 先级联成 100 进制（低位片 $CT_T=CT_P=1$，高位片 $CT_T=CT_P=CO_{低}$，$CP$ 并联，$\\overline{LD}=1$），再用整体反馈清零法：$\\overline{CR_1}=\\overline{CR_2}=\\overline{Q_{2H}Q_{1H}Q_{0H}Q_{2L}Q_{1L}}$（高位片 $Q_2Q_1Q_0$ 与低位片 $Q_2Q_1$ 经与非门接两片清零端）",
+    "translation": "",
+    "explanation": "74LS160 为异步清零同步十进制计数器。两片级联为 $100$ 进制后，$76$ 对应状态 $0111\\,0110$（高位 $7$、低位 $6$）。当 $Q_{2H}Q_{1H}Q_{0H}Q_{2L}Q_{1L}$ 全为 $1$（即 $S_{76}$ 到达）时异步清零端有效，电路回到 $00$。$00\\sim 75$ 共 $76$ 个状态，且 $S_{76}$ 之前 $Q_{2H}Q_{1H}Q_{0H}Q_{2L}Q_{1L}$ 不会全 $1$（高位 $7$ 仅在 $70$ 以上出现，低位 $Q_2Q_1=11$ 仅为 $6$、$7$），不会误清零，故实现 $76$ 进制。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q021",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 21,
+    "stem": "（原卷第十大题第 1 小题）写出输出方程、驱动方程、状态方程。[原卷附图：2021模电期末.pdf 第 2 页，$F_0$、$F_1$、$F_2$ 为 JK 触发器，$J_0=K_0=1$，$J_1=K_1=Q_0$，$J_2=K_2=Q_0Q_1$（两输入与），$Y=Q_0Q_1Q_2$（三输入与门），三触发器共用 $CP$ 与复位端]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "输出方程 $Y=Q_0^nQ_1^nQ_2^n$；驱动方程 $J_0=K_0=1$，$J_1=K_1=Q_0^n$，$J_2=K_2=Q_0^nQ_1^n$；状态方程 $Q_0^{n+1}=\\bar Q_0^n$，$Q_1^{n+1}=Q_0^n\\bar Q_1^n+\\bar Q_0^nQ_1^n$，$Q_2^{n+1}=Q_0^nQ_1^n\\bar Q_2^n+\\overline{Q_0^nQ_1^n}Q_2^n$",
+    "translation": "",
+    "explanation": "由电路连线直接写出输出方程与各触发器 $J$、$K$ 驱动方程，再代入 JK 触发器特性方程 $Q^{n+1}=J\\bar Q^n+\\bar KQ^n$ 即得状态方程。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q022",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 22,
+    "stem": "（原卷第十大题第 2 小题，电路条件同第 21 题）列出状态转换真值表。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "状态转换真值表（现态 $Q_2^nQ_1^nQ_0^n\\to$ 次态 $Q_2^{n+1}Q_1^{n+1}Q_0^{n+1}$，$Y$）：$000\\to 001$（$Y=0$），$001\\to 010$（$Y=0$），$010\\to 011$（$Y=0$），$011\\to 100$（$Y=0$），$100\\to 101$（$Y=0$），$101\\to 110$（$Y=0$），$110\\to 111$（$Y=0$），$111\\to 000$（$Y=1$）",
+    "translation": "",
+    "explanation": "将 $8$ 种现态取值代入状态方程计算次态，并由 $Y=Q_0Q_1Q_2$ 求输出。电路按二进制递增顺序转换，仅在 $111$ 状态输出 $Y=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q023",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 23,
+    "stem": "（原卷第十大题第 3 小题，电路条件同第 21 题）画出状态转换图。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "状态转换图为 $000\\to 001\\to 010\\to 011\\to 100\\to 101\\to 110\\to 111\\to 000$（$Q_2Q_1Q_0$ 顺序）的单循环，其中 $111\\to 000$ 的转换输出 $Y=1$，其余转换输出 $Y=0$；无无效状态",
+    "translation": "",
+    "explanation": "$8$ 个状态全部在主循环中，转换弧上标注输出 $Y$ 即可。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2021-q024",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2021",
+    "groupTitle": "2021 年期末真题（回忆版）",
+    "numberInGroup": 24,
+    "stem": "（原卷第十大题第 4 小题，电路条件同第 21 题）说明该电路实现的功能。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "同步八进制加法计数器，具有自启动功能，$Y$ 为进位输出",
+    "translation": "",
+    "explanation": "电路在 $8$ 个状态间按二进制加法顺序循环，每接收 $8$ 个计数脉冲回到初始状态，同时在 $111$ 状态由 $Y$ 输出一个进位脉冲；无无效状态，故为能自启动的同步八进制加法计数器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2021.md",
+      "group": "2021 年期末真题（回忆版）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q001",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 1,
+    "stem": "（原卷第一大题第 1 小题，每题 2 分）在本征半导体中掺入\\_\\_\\_\\_价元素，可形成 P 型半导体。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "三（3）",
+    "translation": "",
+    "explanation": "掺入三价元素（如硼、铝）后空穴成为多数载流子，形成 P 型半导体；掺入五价元素则形成 N 型半导体。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q002",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 2,
+    "stem": "（原卷第一大题第 2 小题）对于放大电路来说，输出电阻应该\\_\\_\\_\\_越好。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "越小",
+    "translation": "",
+    "explanation": "输出电阻越小，带负载能力越强，输出电压受负载变化的影响越小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q003",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 3,
+    "stem": "（原卷第一大题第 3 小题）放大电路引入反馈后，增强了净输入信号，使电路增益提高，这称为\\_\\_\\_\\_反馈。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "正",
+    "translation": "",
+    "explanation": "反馈信号增强净输入、使增益提高的为正反馈；减弱净输入、使增益下降的为负反馈。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q004",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 4,
+    "stem": "（原卷第一大题第 4 小题）三端集成稳压器 W7805 输出电压\\_\\_\\_\\_伏。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "5",
+    "translation": "",
+    "explanation": "W78×× 系列为正电压三端稳压器，×× 即输出电压值，W7805 输出 $5\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q005",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 5,
+    "stem": "（原卷第一大题第 5 小题）十进制 7 的 8421BCD 码为\\_\\_\\_\\_。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "0111",
+    "translation": "",
+    "explanation": "十进制数字 $7$ 用 $4$ 位二进制表示即 $0111$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q006",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 6,
+    "stem": "（原卷第二大题第 1 小题，每题 2 分）当温度升高后，二极管的反向饱和电流将\\_\\_\\_\\_。",
+    "options": [
+      {
+        "key": "A",
+        "text": "增大"
+      },
+      {
+        "key": "B",
+        "text": "减小"
+      },
+      {
+        "key": "C",
+        "text": "不变"
+      },
+      {
+        "key": "D",
+        "text": "不能判断"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "增大",
+    "translation": "",
+    "explanation": "温度升高使本征激发增强，少数载流子浓度上升，反向饱和电流随之增大（温度每升高 $10^{\\circ}\\mathrm{C}$ 约增大一倍）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2022-q007",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 7,
+    "stem": "（原卷第二大题第 2 小题）共模抑制比越小，差分放大电路对共模信号的抑制作用\\_\\_\\_\\_。",
+    "options": [
+      {
+        "key": "A",
+        "text": "越强"
+      },
+      {
+        "key": "B",
+        "text": "越弱"
+      },
+      {
+        "key": "C",
+        "text": "与共模抑制比无关"
+      },
+      {
+        "key": "D",
+        "text": "不能判断"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "越弱",
+    "translation": "",
+    "explanation": "共模抑制比 $K_{\\mathrm{CMR}}=|A_{vd}/A_{vc}|$ 直接表征抑制共模信号的能力，比值越小，抑制作用越弱。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2022-q008",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 8,
+    "stem": "（原卷第二大题第 3 小题）“相同为 0，相异为 1”是\\_\\_\\_\\_电路实现的逻辑功能。",
+    "options": [
+      {
+        "key": "A",
+        "text": "或非"
+      },
+      {
+        "key": "B",
+        "text": "异或"
+      },
+      {
+        "key": "C",
+        "text": "同或"
+      },
+      {
+        "key": "D",
+        "text": "与非"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "异或",
+    "translation": "",
+    "explanation": "异或门输入相异输出 $1$、相同输出 $0$；同或门恰好相反。或非、与非门不具备这种对应关系。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2022-q009",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 9,
+    "stem": "（原卷第二大题第 4 小题）在译码电路中，如果有 $N$ 个输入端，则输出信号有\\_\\_\\_\\_个。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2^N$"
+      },
+      {
+        "key": "B",
+        "text": "$2N$"
+      },
+      {
+        "key": "C",
+        "text": "$\\log_2 N$"
+      },
+      {
+        "key": "D",
+        "text": "$N^2$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$2^N$",
+    "translation": "",
+    "explanation": "$N$ 位二进制代码共有 $2^N$ 种组合，完全译码器为每种组合提供一个输出端，故输出 $2^N$ 个。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2022-q010",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 10,
+    "stem": "（原卷第二大题第 5 小题）如 $Q=1$、$\\bar Q=0$，触发器为\\_\\_\\_\\_。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 态"
+      },
+      {
+        "key": "B",
+        "text": "0 态"
+      },
+      {
+        "key": "C",
+        "text": "稳态"
+      },
+      {
+        "key": "D",
+        "text": "暂态"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "1 态",
+    "translation": "",
+    "explanation": "触发器的状态以 $Q$ 端为准：$Q=1$ 为 $1$ 态，$Q=0$ 为 $0$ 态。稳态、暂态是单稳态电路的概念，与此无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-analog-final-2022-q011",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 11,
+    "stem": "（原卷第三大题，5 分）请利用叠加原理计算下图所示电路中的电流 $I$ 和电压 $U$。[原卷附图：2022模电期末.pdf 第 2 页，左支路为 $I_S=6\\mathrm{A}$ 向下电流源、端电压 $U$（上正下负），顶部左侧 $R_1=2\\Omega$、中部 $R=1\\Omega$ 接地（电流 $I$ 参考方向向下）、顶部右侧 $R_2=2\\Omega$，右支路为 $U_S=6\\mathrm{V}$（上正下负）电压源，下方为公共线]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I=-2\\mathrm{A}$，$U=-14\\mathrm{V}$（负号表示实际方向与参考方向相反）",
+    "translation": "",
+    "explanation": "电流源 $I_S$ 单独作用（电压源短路）：$R_1$ 与 $R\\parallel R_2=2/3\\Omega$ 串联分担，$U'=-6\\times(2+2/3)=-16\\mathrm{V}$，$R$ 上电流由下向上 $4\\mathrm{A}$，即 $I'=-4\\mathrm{A}$。电压源 $U_S$ 单独作用（电流源开路）：$R_1$ 支路开路无电流，$R_2$、$R$ 串联分压，$I''=6/(2+1)=2\\mathrm{A}$（向下），$U''=I''R=2\\mathrm{V}$。叠加得 $I=I'+I''=-4+2=-2\\mathrm{A}$，$U=U'+U''=-16+2=-14\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q012",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 12,
+    "stem": "（原卷第四大题第 1 小题，10 分）放大电路如下图所示，其中 A 为理想集成运放，请找出反馈元件，并判断反馈形态。（4 分）[原卷附图：2022模电期末.pdf 第 2 页，$u_{i1}$ 经 $R_1$、$u_{i2}$ 经 $R_2$ 接反相端，$R_f$ 跨接于输出与反相端之间，同相端经平衡电阻 $R$ 接地]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "反馈元件为 $R_f$；电压并联负反馈",
+    "translation": "",
+    "explanation": "$R_f$ 将输出电压引回反相输入端，采样对象为输出电压、输入端为并联比较、极性为负，故为电压并联负反馈。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q013",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 13,
+    "stem": "（原卷第四大题第 2 小题，电路条件同第 12 题）请推导输入电压 $u_{i1}$、$u_{i2}$ 与输出电压 $u_o$ 之间的关系。（4 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$u_o=-\\left(\\dfrac{R_f}{R_1}u_{i1}+\\dfrac{R_f}{R_2}u_{i2}\\right)$",
+    "translation": "",
+    "explanation": "由虚短虚断：反相端电位 $u_-\\approx u_+=0$。两输入电流 $(u_{i1}-u_-)/R_1$、$(u_{i2}-u_-)/R_2$ 全部流过 $R_f$，$u_o=u_--R_f(u_{i1}/R_1+u_{i2}/R_2)=-(R_fu_{i1}/R_1+R_fu_{i2}/R_2)$，即反相加法器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q014",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 14,
+    "stem": "（原卷第四大题第 3 小题，电路条件同第 12 题）请写出平衡电阻 $R$ 与电阻 $R_1$、$R_2$、$R_f$ 之间的关系。（2 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$R=R_1\\parallel R_2\\parallel R_f$",
+    "translation": "",
+    "explanation": "平衡电阻取反相端对地等效电阻：$R_1$、$R_2$、$R_f$ 均一端接反相虚地点、一端接信号源或输出（交流地），故 $R=R_1\\parallel R_2\\parallel R_f$，用于减小输入偏置电流引起的失调。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q015",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 15,
+    "stem": "（原卷第五大题第 1 小题，15 分，三极管 $\\beta=50$，信号源内阻 $R_s=100\\Omega$，$U_{BE}=0.7\\mathrm{V}$）估算静态工作点 Q（$I_B$、$I_C$、$U_{CE}$）。（3 分）[原卷附图：2022模电期末.pdf 第 3 页，分压偏置共射电路：$V_{CC}=16\\mathrm{V}$，$R_{b1}=60\\mathrm{k}\\Omega$，$R_{b2}=20\\mathrm{k}\\Omega$，$R_c=3\\mathrm{k}\\Omega$，$R_e=3\\mathrm{k}\\Omega$（无旁路电容），$R_L=6\\mathrm{k}\\Omega$ 经 $C_2$ 接集电极]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_B\\approx 21.6\\mu\\mathrm{A}$，$I_C\\approx 1.08\\mathrm{mA}$，$U_{CE}\\approx 9.47\\mathrm{V}$",
+    "translation": "",
+    "explanation": "基极电位 $V_B=V_{CC}R_{b2}/(R_{b1}+R_{b2})=16\\times 20/80=4\\mathrm{V}$，发射极电位 $V_E=V_B-0.7=3.3\\mathrm{V}$，$I_E=V_E/R_e=3.3/3=1.1\\mathrm{mA}$。$I_B=I_E/(1+\\beta)=1.1/51=21.6\\mu\\mathrm{A}$，$I_C=\\beta I_B=1.08\\mathrm{mA}$。$U_{CE}=V_{CC}-I_CR_c-I_ER_e=16-1.08\\times 3-1.1\\times 3=9.47\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q016",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 16,
+    "stem": "（原卷第五大题第 2 小题，电路条件同第 15 题）估算 $r_{be}$。（2 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$r_{be}\\approx 1.41\\mathrm{k}\\Omega$",
+    "translation": "",
+    "explanation": "$r_{be}=200+(1+\\beta)\\times 26/I_E=200+51\\times 26/1.1=1405.5\\Omega\\approx 1.41\\mathrm{k}\\Omega$（$I_E$ 以毫安为单位）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q017",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 17,
+    "stem": "（原卷第五大题第 3 小题，电路条件同第 15 题）画出该电路的微变等效电路。（3 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "微变等效电路为：基极与发射极之间接 $r_{be}$，集电极与发射极之间接受控电流源 $\\beta\\dot I_b$（由集电极指向发射极），发射极经未旁路的 $R_e$ 接地，$R_{b1}\\parallel R_{b2}$ 跨接于基极与地之间，$R_c\\parallel R_L$ 接于集电极与地之间，信号源 $u_s$ 经 $R_s$ 接基极，输出 $u_o$ 取自集电极",
+    "translation": "",
+    "explanation": "注意发射极电阻 $R_e$ 无旁路电容，交流等效时必须保留在发射极回路中，它引入串联电流负反馈，使电压增益显著下降。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q018",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 18,
+    "stem": "（原卷第五大题第 4 小题，电路条件同第 15 题）计算电压放大倍数 $A_u$、源电压放大倍数 $A_{us}$、输入电阻 $R_i$、输出电阻 $R_o$。（7 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$A_u\\approx -0.648$，$R_i\\approx 13.67\\mathrm{k}\\Omega$，$A_{us}\\approx -0.643$，$R_o=3\\mathrm{k}\\Omega$",
+    "translation": "",
+    "explanation": "$R_e$ 未被旁路。交流负载 $R_L'=R_c\\parallel R_L=3\\parallel 6=2\\mathrm{k}\\Omega$。$A_u=-\\beta R_L'/[r_{be}+(1+\\beta)R_e]=-50\\times 2/(1.41+51\\times 3)=-100/154.4=-0.648$。$R_i=R_{b1}\\parallel R_{b2}\\parallel[r_{be}+(1+\\beta)R_e]=60\\parallel 20\\parallel 154.4=13.67\\mathrm{k}\\Omega$。$A_{us}=A_uR_i/(R_i+R_s)=-0.648\\times 13.67/13.77=-0.643$。$R_o=R_c=3\\mathrm{k}\\Omega$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q019",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 19,
+    "stem": "（原卷第六大题第 1 小题，10 分，变压器副边电压有效值 $U_2=20\\mathrm{V}$，$R_L=60\\Omega$，$C=1000\\mu\\mathrm{F}$，交流电源频率为 $50\\mathrm{Hz}$）输出电压平均值 $U_{O(AV)}$ 等于多少？（给出计算依据）（4 分）[原卷附图：2022模电期末.pdf 第 4 页，变压器副边接桥式整流 $D_1\\sim D_4$，电容 $C$ 与负载 $R_L$ 并联输出 $u_o$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$U_{O(AV)}=24\\mathrm{V}$",
+    "translation": "",
+    "explanation": "时间常数 $R_LC=60\\times 1000\\times 10^{-6}=0.06\\mathrm{s}$，电源周期 $T=1/50=0.02\\mathrm{s}$，$R_LC=6\\times(T/2)$，满足 $R_LC\\ge(3\\sim 5)T/2$ 即电容足够大的条件，故适用公式 $U_O=1.2U_2=1.2\\times 20=24\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q020",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 20,
+    "stem": "（原卷第六大题第 2 小题，电路条件同第 19 题）如果测得 $U_{O(AV)}=18\\mathrm{V}$，电路处于何种状态，可能是什么原因导致？（2 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "电路处于无滤波的全波桥式整流状态，可能是滤波电容 $C$ 开路（失效、脱焊）所致",
+    "translation": "",
+    "explanation": "$18\\mathrm{V}=0.9U_2$ 恰为无滤波全波桥式整流的输出特征值，说明滤波环节失效，最可能的原因是电容 $C$ 开路。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q021",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 21,
+    "stem": "（原卷第六大题第 3 小题，电路条件同第 19 题）如果测得 $U_{O(AV)}=28\\mathrm{V}$，电路处于何种状态，可能是什么原因导致？（2 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "电路处于近似空载的峰值保持状态，可能是负载 $R_L$ 开路所致",
+    "translation": "",
+    "explanation": "$28\\mathrm{V}\\approx 1.414U_2=28.28\\mathrm{V}$ 为变压器副边峰值，说明电容无放电回路、输出保持峰值，最可能的原因是负载 $R_L$ 开路。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q022",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 22,
+    "stem": "（原卷第六大题第 4 小题，电路条件同第 19 题）如果测得 $U_{O(AV)}=9\\mathrm{V}$，电路处于何种状态，可能是什么原因导致？（2 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "电路处于半波整流且无滤波的状态，可能是一只整流二极管开路的同时滤波电容 $C$ 也开路所致",
+    "translation": "",
+    "explanation": "$9\\mathrm{V}=0.45U_2$ 是无滤波半波整流的输出特征值：二极管开路使桥式变为半波，电容开路使滤波失效，两者同时发生时输出 $0.45U_2=9\\mathrm{V}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q023",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 23,
+    "stem": "（原卷第七大题，5 分）试用 CT74LS161 构成 7 进制计数器，请写出设计步骤并连接电路图。[原卷附图：2022模电期末.pdf 第 5 页，CT74LS161 逻辑符号，$Q_3Q_2Q_1Q_0$ 为输出（$Q_3$ 为最高位），$CT_T$、$CT_P$ 为计数使能，$\\overline{CR}$ 为异步清零，$\\overline{LD}$ 为同步置数，$D_3D_2D_1D_0$ 为置数输入，$CO$ 为进位输出]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "采用反馈清零法：$CT_T=CT_P=1$，$\\overline{LD}=1$，$\\overline{CR}=\\overline{Q_2Q_1Q_0}$（$Q_2$、$Q_1$、$Q_0$ 经与非门接 $\\overline{CR}$），$CP$ 接计数脉冲；计数状态为 $0000\\sim 0110$，到 $0111$ 瞬间清零，共 7 个状态",
+    "translation": "",
+    "explanation": "设计步骤：161 为异步清零同步十六进制计数器，采用反馈清零法构成 $M=7$ 计数器。$7$ 的二进制为 $0111$，即 $Q_3Q_2Q_1Q_0=0111$，取其中为 $1$ 的三端 $Q_2$、$Q_1$、$Q_0$ 经与非门产生清零信号 $\\overline{CR}=\\overline{Q_2Q_1Q_0}$。计数使能 $CT_T$、$CT_P$ 接高电平，$\\overline{LD}$ 接高电平（不置数），$D$ 端任意。电路从 $0000$ 计到 $0110$，$S_7$ 状态一出现即被异步清零回到 $0000$，共 $7$ 个有效状态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q024",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 24,
+    "stem": "（原卷第八大题，10 分）某同学参加四门课程考试，规定如下：①课程 A 及格得 1 分，不及格得 0 分；②课程 B 及格得 2 分，不及格得 0 分；③课程 C 及格得 4 分，不及格得 0 分；④课程 D 及格得 5 分，不及格得 0 分；若总得分大于 8 分（含 8 分），就可结业。试用“与非门”实现上述要求逻辑电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设 $1$ 表示及格、$0$ 表示不及格，结业 $Y=CD+ABD=\\overline{\\overline{CD}\\cdot\\overline{ABD}}$；用三个与非门实现：两个与非门分别产生 $\\overline{CD}$、$\\overline{ABD}$，再经一个两输入与非门输出 $Y$",
+    "translation": "",
+    "explanation": "列真值表：$D=0$ 时最高 $7$ 分恒不结业；$D=1$ 时 $C=1$（$5+4=9$）或 $A=B=1$（$5+1+2=8$）即结业，故 $Y=CD+ABD$。化为与非—与非式 $Y=\\overline{\\overline{CD}\\cdot\\overline{ABD}}$，输入均为原变量，无需非门，三个与非门即可实现。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q025",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 25,
+    "stem": "（原卷第九大题，10 分）试用 8 选 1 数据选择器 74LS151 设计一个三变量奇校验器，要求：当输入变量 A、B、C 中有奇数个同时为“1”时，输出为“1”，否则为“0”。（给出分析过程，并连接电路图）[原卷附图：2022模电期末.pdf 第 7 页，74LS151 逻辑符号，$D_0\\sim D_7$ 为数据输入，$A_2A_1A_0$ 为地址，$W$、$\\bar W$ 为输出]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "输出 $Y=A\\oplus B\\oplus C=m_1+m_2+m_4+m_7$；连接方法：地址 $A_2=A$、$A_1=B$、$A_0=C$，数据端 $D_1=D_2=D_4=D_7=1$、$D_0=D_3=D_5=D_6=0$，使能端接有效电平，$W$ 即为所求输出",
+    "translation": "",
+    "explanation": "分析过程：奇数个 $1$ 即三变量异或，$Y=A\\oplus B\\oplus C$，对应最小项 $m_1$（$001$）、$m_2$（$010$）、$m_4$（$100$）、$m_7$（$111$）。用 8 选 1 选择器实现：将 $A$、$B$、$C$ 依次接地址端 $A_2$、$A_1$、$A_0$，$Y$ 为 $1$ 的最小项对应数据端接 $1$，其余接 $0$，即使能有效后 $W$ 输出即实现奇校验函数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q026",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 26,
+    "stem": "（原卷第十大题第 1 小题，15 分）写出输出方程、驱动方程、状态方程。（6 分）[原卷附图：2022模电期末.pdf 第 8 页，$F_0$、$F_1$、$F_2$ 为下降沿 JK 触发器，$J_0=K_0=\\bar Q_2$，$J_1=K_1=Q_0$，$F_2$ 的 $J_2$ 为 $Q_0$ 与 $Q_1$ 相与、$K_2=Q_2$，输出 $Y=Q_2$，三触发器共用 $CP$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "输出方程 $Y=Q_2^n$；驱动方程 $J_0=K_0=\\bar Q_2^n$，$J_1=K_1=Q_0^n$，$J_2=Q_0^nQ_1^n$、$K_2=Q_2^n$；状态方程 $Q_0^{n+1}=\\bar Q_2^n\\bar Q_0^n+Q_2^nQ_0^n$，$Q_1^{n+1}=Q_0^n\\bar Q_1^n+\\bar Q_0^nQ_1^n$，$Q_2^{n+1}=Q_0^nQ_1^n\\bar Q_2^n+\\bar Q_2^nQ_2^n$",
+    "translation": "",
+    "explanation": "由电路连线直接写出输出方程与各触发器 $J$、$K$ 驱动方程，再代入 JK 触发器特性方程 $Q^{n+1}=J\\bar Q^n+\\bar KQ^n$ 即得状态方程。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q027",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 27,
+    "stem": "（原卷第十大题第 2 小题，电路条件同第 26 题）列出状态转换真值表。（3 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "状态转换真值表（现态 $Q_2^nQ_1^nQ_0^n\\to$ 次态 $Q_2^{n+1}Q_1^{n+1}Q_0^{n+1}$，$Y$）：$000\\to 001$（$Y=0$），$001\\to 010$（$Y=0$），$010\\to 011$（$Y=0$），$011\\to 100$（$Y=0$），$100\\to 000$（$Y=1$），$101\\to 011$（$Y=1$），$110\\to 010$（$Y=1$），$111\\to 001$（$Y=1$）",
+    "translation": "",
+    "explanation": "将 $8$ 种现态取值代入状态方程计算次态，并由 $Y=Q_2$ 求输出。例如现态 $011$：$J_0=K_0=1$ 故 $Q_0^{n+1}=0$，$J_1=K_1=1$ 故 $Q_1^{n+1}=0$，$J_2=1$、$K_2=0$ 故 $Q_2^{n+1}=1$，得次态 $100$。其余类推。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q028",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 28,
+    "stem": "（原卷第十大题第 3 小题，电路条件同第 26 题）画出状态转换图。（3 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "主循环为 $000\\to 001\\to 010\\to 011\\to 100\\to 000$（$Q_2Q_1Q_0$ 顺序），其中 $100$ 状态输出 $Y=1$、其余状态输出 $Y=0$；无效状态 $101\\to 011$、$110\\to 010$、$111\\to 001$ 进入主循环",
+    "translation": "",
+    "explanation": "按真值表将 $5$ 个有效状态连成环，各状态旁标注输出 $Y$（$Y$ 仅在 $100$ 状态为 $1$）；三个无效状态各经一拍进入主循环，图上另行画出归入分支。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-analog-final-2022-q029",
+    "category": "sophomore-analog",
+    "groupId": "sophomore-analog-final-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 29,
+    "stem": "（原卷第十大题第 4 小题，电路条件同第 26 题）说明该电路实现的功能。（3 分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "同步五进制加法计数器，具有自启动功能，$Y$ 为进位输出",
+    "translation": "",
+    "explanation": "电路在 $5$ 个状态间按二进制加法顺序循环，每接收 $5$ 个计数脉冲回到初始状态，同时在 $100$ 状态由 $Y$ 输出高电平（进位脉冲）；无效状态能自动进入主循环，故为能自启动的同步五进制加法计数器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2022.md",
+      "group": "2022 年期末真题",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

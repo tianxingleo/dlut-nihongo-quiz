@@ -1,0 +1,6996 @@
+[
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q001",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 1,
+    "stem": "（原卷第3问）以下の説明文が表す用語として最も適切なものを以下の選択肢の中から1つ選べ。（1分）家庭内LANからインターネット側へ向かうパケットのIPヘッダ中のプライベートIPアドレスをグローバルIPアドレスへ書き換え、外から内へのパケットについてはその逆の書き換えを行うルータの機能。",
+    "options": [
+      {
+        "key": "A",
+        "text": "Firewall"
+      },
+      {
+        "key": "B",
+        "text": "TCP"
+      },
+      {
+        "key": "C",
+        "text": "NAT"
+      },
+      {
+        "key": "D",
+        "text": "DNS"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "NAT",
+    "translation": "",
+    "explanation": "把私有地址与全局地址相互改写的路由器功能就是网络地址转换（NAT）；防火墙用于访问控制，TCP是传输协议，DNS负责域名解析。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q002",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 2,
+    "stem": "（原卷第4问）垂直パリティについて、以下の空欄に適したビット列を選択せよ。(0011 0001)のビット列に偶数パリティを適用した場合、送信されるビット列は(a)となる。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "001100000"
+      },
+      {
+        "key": "B",
+        "text": "001100010"
+      },
+      {
+        "key": "C",
+        "text": "001100011"
+      },
+      {
+        "key": "D",
+        "text": "001100001"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "001100011",
+    "translation": "",
+    "explanation": "0011 0001中1的个数是3个（奇数），偶校验要求1的个数为偶数，因此校验位取1，发送比特列为0011 0001 1。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q003",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 3,
+    "stem": "（原卷第5问）以下の選択肢のIPアドレスから、プライベートIPアドレスに対応するものを選択せよ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "127.0.0.1"
+      },
+      {
+        "key": "B",
+        "text": "169.254.0.1"
+      },
+      {
+        "key": "C",
+        "text": "10.0.2.2"
+      },
+      {
+        "key": "D",
+        "text": "172.0.0.1"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "10.0.2.2",
+    "translation": "",
+    "explanation": "10.0.0.0/8是私有地址段；127.0.0.1是环回地址，169.254.0.1是链路本地地址，172.0.0.1不在172.16.0.0/12私有段内。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q004",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 4,
+    "stem": "（原卷第6问）以下の説明文に対応する手法の名称を選択せよ。（1分）送信者は、送りたい情報を小さな単位に分割して送信する。この小さな単位の情報は、次々にコンピュータを経由し、最終的に受信者に届けられる。",
+    "options": [
+      {
+        "key": "A",
+        "text": "パケット交換"
+      },
+      {
+        "key": "B",
+        "text": "回線交換"
+      },
+      {
+        "key": "C",
+        "text": "ARPANET"
+      },
+      {
+        "key": "D",
+        "text": "OSI"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "パケット交換",
+    "translation": "",
+    "explanation": "把信息分割成小单位、逐站转发最终送达接收方的是分组交换；线路交换需要预先建立专用线路，ARPANET是网络名，OSI是参考模型。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q005",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 5,
+    "stem": "（原卷第7问）TCPによる通信を開始する前に、コネクションの確立を要求するクライアントから最初に送信されるセグメント（トランスポート層でのPDUの呼び方）を選択せよ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "SYNフラグのみが設定されたセグメント"
+      },
+      {
+        "key": "B",
+        "text": "SYNフラグとACKフラグの両方が設定されたセグメント"
+      },
+      {
+        "key": "C",
+        "text": "ACKフラグのみが設定されたセグメント"
+      },
+      {
+        "key": "D",
+        "text": "FINフラグのみが設定されたセグメント"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "SYNフラグのみが設定されたセグメント",
+    "translation": "",
+    "explanation": "三次握手的第一步由客户端发送仅设置SYN标志的段来请求建立连接；SYN+ACK是第二步服务端回复的段，ACK是第三步，FIN用于断开连接。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q006",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 6,
+    "stem": "（原卷第8问）以下の問題文の空欄(a)に適した語句を選択せよ。1組の送信側と受信側のサービスの間で、TCPによりデータが送信されている。ある時、シーケンス番号が1234と設定された300byteのデータが送信され、受信側のサービスは正しく受信した。次にデータが送信される時、データに設定されるシーケンス番号は(a)となる。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "1234"
+      },
+      {
+        "key": "B",
+        "text": "1235"
+      },
+      {
+        "key": "C",
+        "text": "1534"
+      },
+      {
+        "key": "D",
+        "text": "1535"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "1534",
+    "translation": "",
+    "explanation": "TCP序号按字节计数，发送了300字节后下一个序号为1234+300=1534。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q007",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 7,
+    "stem": "（原卷第9问）以下の中から、データリンク層の中継装置として最も適当なものを選択せよ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "リピータ"
+      },
+      {
+        "key": "B",
+        "text": "ブリッジ"
+      },
+      {
+        "key": "C",
+        "text": "ルータ"
+      },
+      {
+        "key": "D",
+        "text": "ゲートウェイ"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "ブリッジ",
+    "translation": "",
+    "explanation": "网桥是数据链路层的中继设备；中继器属于物理层，路由器属于网络层，网关工作在更高层。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q008",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 8,
+    "stem": "（原卷第10问）以下の説明文に適した確認応答の送信方式を選択せよ。（1分）受信側のサービスはセグメントを受信しても直ちに確認応答を返さず、逆方向のデータ送信に備えて一定時間待機する。逆方向のデータ送信が発生した際には、確認応答をそのデータ送信に相乗りさせて送信する。",
+    "options": [
+      {
+        "key": "A",
+        "text": "遅延確認応答（遅延ACK）"
+      },
+      {
+        "key": "B",
+        "text": "Nagleアルゴリズム"
+      },
+      {
+        "key": "C",
+        "text": "SACK（Selective ACK）"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "遅延確認応答（遅延ACK）",
+    "translation": "",
+    "explanation": "收到段后等待一段时间、搭载反向数据一起发送确认的是延迟确认；Nagle算法是发送方合并小段的机制，选择确认用于通告非连续收到的段。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q009",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 9,
+    "stem": "（原卷第11问）現在広く使われているIPアドレスのバージョンであるIPv4（IP version 4）では、IPアドレスは何ビットの2進数で表現されるか。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "16ビット"
+      },
+      {
+        "key": "B",
+        "text": "24ビット"
+      },
+      {
+        "key": "C",
+        "text": "32ビット"
+      },
+      {
+        "key": "D",
+        "text": "64ビット"
+      },
+      {
+        "key": "E",
+        "text": "128ビット"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "32ビット",
+    "translation": "",
+    "explanation": "IPv4地址长32比特；128比特是IPv6地址的长度。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q010",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 10,
+    "stem": "（原卷第12问）以下の中から、データリンク層のプロトコルではないものを選択せよ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "HDLC"
+      },
+      {
+        "key": "B",
+        "text": "PPP"
+      },
+      {
+        "key": "C",
+        "text": "IEEE802.3"
+      },
+      {
+        "key": "D",
+        "text": "ICMP"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "ICMP",
+    "translation": "",
+    "explanation": "高级数据链路控制、点对点协议、以太网标准都是数据链路层协议； ICMP是网络层的控制报文协议。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q011",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 11,
+    "stem": "（原卷第13问）以下の説明文に対応するパケット交換の種類を選択せよ。（1分）ルータや交換機と呼ばれる「中継機」を置いて行われ、各交換機は、宛先に応じてパケットをどこに転送すれば良いかを決めるための経路表を維持する。",
+    "options": [
+      {
+        "key": "A",
+        "text": "転送型"
+      },
+      {
+        "key": "B",
+        "text": "放送型"
+      },
+      {
+        "key": "C",
+        "text": "選択型"
+      },
+      {
+        "key": "D",
+        "text": "同時型"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "選択型",
+    "translation": "",
+    "explanation": "各交换机按目的地址查路由表选择转发方向的分组交换方式称为选择型。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q012",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 12,
+    "stem": "（原卷第14问）以下の説明文の空欄(a)に適した語句を選択せよ。DNS（Domain Name System）は、インターネット上の組織や端末に設定されるドメインネームを、ネットワーク層の識別子である(a)に変換するシステムとして提案・構築された。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "MACアドレス"
+      },
+      {
+        "key": "B",
+        "text": "IPアドレス"
+      },
+      {
+        "key": "C",
+        "text": "ポート番号"
+      },
+      {
+        "key": "D",
+        "text": "URL"
+      },
+      {
+        "key": "E",
+        "text": "IPデータグラム"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "IPアドレス",
+    "translation": "",
+    "explanation": "域名系统把域名转换为网络层标识即IP地址；MAC地址是链路层标识，端口号是传输层标识。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q013",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 13,
+    "stem": "（原卷第15问）以下の空欄(a)に適した語句を選択せよ。データリンク層は2つの副層によって構成されており、受信ノードの処理能力を越えない速度で送信するようにデータの流量を調整するフロー制御を行っているのは(a)層である。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "ネットワーク"
+      },
+      {
+        "key": "B",
+        "text": "物理"
+      },
+      {
+        "key": "C",
+        "text": "LLC"
+      },
+      {
+        "key": "D",
+        "text": "MAC"
+      },
+      {
+        "key": "E",
+        "text": "インターネット"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "LLC",
+    "translation": "",
+    "explanation": "数据链路层分为逻辑链路控制（LLC）与介质访问控制（MAC）两个子层，其中负责流量控制的是LLC子层。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q014",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 14,
+    "stem": "（原卷第16问）ユビキタス情報社会をあらわすキーワード「いつでも、どこでも」の説明として最も適切なものを選べ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "あらゆるものが、様々な場所でネットワークにつながる"
+      },
+      {
+        "key": "B",
+        "text": "パソコン・携帯端末同士だけでなく、携帯端末と家電、家電同士などがつながる"
+      },
+      {
+        "key": "C",
+        "text": "子供から高齢者まで幅広い年齢層の利用者が、時間を問わずにネットワークを利用できる"
+      },
+      {
+        "key": "D",
+        "text": "固定されたパソコンでネットワークに接続するだけでなく、携帯端末や乗り物などからもネットワークにつながる"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "あらゆるものが、様々な場所でネットワークにつながる",
+    "translation": "",
+    "explanation": "“随时、随地”指的是万物在各种场所都与网络相连；B项强调设备种类，C项强调用户年龄层，D项只说接入手段多样，都不如A贴切。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q015",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 15,
+    "stem": "（原卷第17问）以下の説明文に対応するプロトコルとして最も適切なものを以下の選択肢から1つ選べ。（1分）コンピュータがネットワークに接続された際に、IPアドレスやデフォルトゲートウェイ、DNSサーバなどの必要な情報を自動的に割り当てるためのプロトコル。",
+    "options": [
+      {
+        "key": "A",
+        "text": "DHCP"
+      },
+      {
+        "key": "B",
+        "text": "RTP"
+      },
+      {
+        "key": "C",
+        "text": "ARP"
+      },
+      {
+        "key": "D",
+        "text": "OSPF"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "DHCP",
+    "translation": "",
+    "explanation": "自动分配IP地址、网关、DNS等信息的是动态主机配置协议（DHCP）；实时传输协议用于多媒体，地址解析协议用于地址解析，开放最短路径优先用于路由。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q016",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 16,
+    "stem": "（原卷第18问）クライアント・サーバシステムの説明として最も適切なものを選べ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "パソコンとワークステーションをネットワークで接続したシステムの構成方式の総称であり、パソコンをクライアント、ワークステーションをサーバと呼ぶ"
+      },
+      {
+        "key": "B",
+        "text": "あるサービスに関わる一連の処理を、サービスを受ける側と、そのサービスを提供する側とに分離したものである"
+      },
+      {
+        "key": "C",
+        "text": "ホストコンピュータの一部の機能と処理対象のデータファイルを端末に分散することによって、負荷の分散を図ることを主目的としたものである"
+      },
+      {
+        "key": "D",
+        "text": "ホストコンピュータの代わりに配した複数のワークステーションと端末を接続し、負荷の水平分散を図ることを主目的としたものである"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "あるサービスに関わる一連の処理を、サービスを受ける側と、そのサービスを提供する側とに分離したものである",
+    "translation": "",
+    "explanation": "客户机/服务器系统的本质是把服务相关的处理分离为请求方与提供方；A项按设备类型划分是误解，C、D两项描述的是主机负载分散方式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q017",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 17,
+    "stem": "（原卷第19问）以下の空欄(a)に適した語句を選択せよ。（1分）DNSに登録できる情報の種類のことをレコードとよび、問い合わせのあったドメイン宛のメールを受け取るメールサーバが登録されているレコードを(a)レコードと呼ぶ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "A"
+      },
+      {
+        "key": "B",
+        "text": "NS"
+      },
+      {
+        "key": "C",
+        "text": "CNAME"
+      },
+      {
+        "key": "D",
+        "text": "MX"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "MX",
+    "translation": "",
+    "explanation": "登记接收某域名邮件的邮件服务器的是MX记录；A记录登记主机地址，NS记录登记域名服务器，CNAME登记别名。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q018",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 18,
+    "stem": "（原卷第20问）以下の空欄(a)に適した語句を選択せよ。インターネットのキラーアプリケーションの1つであるWWWは、(a)の技術者であるティモシー・ジョン・バーナーズ・リーらにより提案・開発された。当初は研究所内の文字の報告書を研究者同士で共有するために構築された。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "DARPA"
+      },
+      {
+        "key": "B",
+        "text": "CERN"
+      },
+      {
+        "key": "C",
+        "text": "ARPAnet"
+      },
+      {
+        "key": "D",
+        "text": "MOSAIC"
+      },
+      {
+        "key": "E",
+        "text": "NSF"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "CERN",
+    "translation": "",
+    "explanation": "伯纳斯-李在欧洲核子研究中心（CERN）提出并开发了万维网，最初用于研究所内共享文本文档。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q019",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 19,
+    "stem": "（原卷第21问）パケット交換方式のネットワークであり、現在利用されている無線LAN制御の原型になっている。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARPAnet"
+      },
+      {
+        "key": "B",
+        "text": "ALOHANET"
+      },
+      {
+        "key": "C",
+        "text": "NSFnet"
+      },
+      {
+        "key": "D",
+        "text": "MILNET"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "ALOHANET",
+    "translation": "",
+    "explanation": "夏威夷大学的ALOHANET采用分组交换的无线争用接入，是当今无线局域网控制方式的原型。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q020",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 20,
+    "stem": "（原卷第22问）以下の説明文の空欄に適した語句を選択せよ。パケットの中で、送信元ホストが受信側ホスト上のサービスやアプリケーションに対して送りたい情報が格納されている部分を(a)と呼ぶ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "ペイロード"
+      },
+      {
+        "key": "B",
+        "text": "ヘッダ"
+      },
+      {
+        "key": "C",
+        "text": "メモリ"
+      },
+      {
+        "key": "D",
+        "text": "アドレス"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ペイロード",
+    "translation": "",
+    "explanation": "分组中实际承载用户数据的部分称为有效载荷；首部存放控制信息，内存与地址不是分组的组成部分。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q021",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 21,
+    "stem": "（原卷第23问）データリンク層の誤り検出法に関して、以下の中から相応しくないものを選択せよ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "CRC"
+      },
+      {
+        "key": "B",
+        "text": "垂直パリティ"
+      },
+      {
+        "key": "C",
+        "text": "HDLC"
+      },
+      {
+        "key": "D",
+        "text": "チェックサム"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "HDLC",
+    "translation": "",
+    "explanation": "循环冗余校验、垂直奇偶校验、校验和都是差错检测方法；高级数据链路控制是数据链路层协议，不是检测方法。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q022",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 22,
+    "stem": "（原卷第24问）以下の説明文に対応するものとして最も適切なものを選べ。（1分）IPネットワーク上で音声通話を実現する技術であり、音声信号をデジタル化し、情報圧縮した音声データを伝送する。",
+    "options": [
+      {
+        "key": "A",
+        "text": "VoIP"
+      },
+      {
+        "key": "B",
+        "text": "H.323"
+      },
+      {
+        "key": "C",
+        "text": "SIP"
+      },
+      {
+        "key": "D",
+        "text": "TCP/IP"
+      },
+      {
+        "key": "E",
+        "text": "5G"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "VoIP",
+    "translation": "",
+    "explanation": "在IP网络上实现语音通话、把语音数字化压缩后传输的技术就是IP语音（VoIP）；H.323与SIP是其中的呼叫控制协议。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q023",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 23,
+    "stem": "（原卷第25问）機器を相互接続するために、インタフェースがどのような構造であるべきかという基本的な枠組みを指定しているOSI参照モデルの階層はいくつあるか。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      },
+      {
+        "key": "E",
+        "text": "8"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "7",
+    "translation": "",
+    "explanation": "开放系统互连参考模型共分七层，从物理层到应用层。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q024",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 24,
+    "stem": "（原卷第26问）以下の説明文の空欄に適した語句を選択せよ。OSI参照モデルにおいて「(a)層」は、中継機器同士の通信に関わる制御を行い、アドレッシングや経路制御を行う。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "物理"
+      },
+      {
+        "key": "B",
+        "text": "データリンク"
+      },
+      {
+        "key": "C",
+        "text": "ネットワーク"
+      },
+      {
+        "key": "D",
+        "text": "トランスポート"
+      },
+      {
+        "key": "E",
+        "text": "応用"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "ネットワーク",
+    "translation": "",
+    "explanation": "负责中继设备间通信控制、编址与路由选择的是网络层（第三层）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q025",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 25,
+    "stem": "（原卷第27问）ネットワーク層のアドレスに対応するデータリンク層のアドレスを取得する実在のプロトコルとして最も適切なものを以下の選択肢から1つ選べ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "ICMP"
+      },
+      {
+        "key": "B",
+        "text": "MACP"
+      },
+      {
+        "key": "C",
+        "text": "DHCP"
+      },
+      {
+        "key": "D",
+        "text": "ARP"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "ARP",
+    "translation": "",
+    "explanation": "由网络层地址求数据链路层地址的协议是地址解析协议（ARP）；MACP并不存在，DHCP用于自动分配地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q026",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 26,
+    "stem": "（原卷第28问）インターネット（Internet）の説明として最も適切なものを選べ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "多数のコンピュータが接続された巨大ネットワーク"
+      },
+      {
+        "key": "B",
+        "text": "TCP/IPを用いて複数のコンピュータを相互接続したネットワーク"
+      },
+      {
+        "key": "C",
+        "text": "複数のコンピュータネットワークを相互接続したネットワークのネットワーク"
+      },
+      {
+        "key": "D",
+        "text": "非常に広範囲のエリアにおよぶ大規模ネットワーク"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "TCP/IPを用いて複数のコンピュータを相互接続したネットワーク",
+    "translation": "",
+    "explanation": "互联网的本质特征是用TCP/IP把多台计算机互连；A、D两项只说规模大，C项是字面拆解，都不如B准确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q027",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 27,
+    "stem": "（原卷第29问）以下の説明文に対応するパケット交換を利用した通信形態を選択せよ。（1分）送信側と受信側でパケットの送受を直接行う通信形態であり、受け取り確認は行われないのでベストエフォート型と呼ばれる。",
+    "options": [
+      {
+        "key": "A",
+        "text": "コネクション方式"
+      },
+      {
+        "key": "B",
+        "text": "コネクションレス方式"
+      },
+      {
+        "key": "C",
+        "text": "コンテンション方式"
+      },
+      {
+        "key": "D",
+        "text": "ポーリング／セレクティング方式"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "コネクションレス方式",
+    "translation": "",
+    "explanation": "不做接收确认、尽力而为的直接收发形态是无连接方式；面向连接方式需要预先建立连接并确认。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q028",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 28,
+    "stem": "（原卷第30问）以下の説明文に対応するネットワークの名称を選択せよ。（1分）1960年代に米国国防総省の高等研究計画局が、米国の研究機関に多額の予算を投じて開発したネットワークであり、パケット交換という手法を利用した最初のネットワーク。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARPANET"
+      },
+      {
+        "key": "B",
+        "text": "MILNET"
+      },
+      {
+        "key": "C",
+        "text": "OSI"
+      },
+      {
+        "key": "D",
+        "text": "DECNET"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ARPANET",
+    "translation": "",
+    "explanation": "美国国防部高级研究计划局在20世纪60年代开发的、首个采用分组交换的网络就是ARPANET。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q029",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 29,
+    "stem": "（原卷第31问）以下の説明文に対応する通信方式を選択せよ。（1分）ノード間を2本の伝送路を用いて接続し、同時に双方向でのデータ伝送を可能とする方式。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ユニキャスト通信"
+      },
+      {
+        "key": "B",
+        "text": "単方向通信"
+      },
+      {
+        "key": "C",
+        "text": "半二重通信"
+      },
+      {
+        "key": "D",
+        "text": "全二重通信"
+      },
+      {
+        "key": "E",
+        "text": "ブロードキャスト通信"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "全二重通信",
+    "translation": "",
+    "explanation": "用两条传输路实现同时双向传输的是全双工通信；半双工一次只能单向传输，单播与广播说的是目的数量。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q030",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 30,
+    "stem": "（原卷第32问）以下の説明文に対応するネットワークトポロジーの種類を選択せよ。（1分）ノードの増減が比較的自由であり、ノードの故障の原因究明と復旧が比較的容易である。複数のノードが、中心となる1台の制御装置を介して接続される形態である。",
+    "options": [
+      {
+        "key": "A",
+        "text": "スター型"
+      },
+      {
+        "key": "B",
+        "text": "メッシュ型"
+      },
+      {
+        "key": "C",
+        "text": "バス型"
+      },
+      {
+        "key": "D",
+        "text": "リング型"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "スター型",
+    "translation": "",
+    "explanation": "多个节点经由中央一台控制装置连接、增减与排障都方便的是星型拓扑。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q031",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 31,
+    "stem": "（原卷第33问）以下の説明文に適した確認応答の送信方式を選択せよ。（1分）送信側サービスの送信バッファ中に確認応答の返送待ちのデータがある場合、送信が要求されたデータをすぐに送信するのではなく、できるだけ大きなセグメントにまとめてから送信する。",
+    "options": [
+      {
+        "key": "A",
+        "text": "遅延確認応答（遅延ACK）"
+      },
+      {
+        "key": "B",
+        "text": "Nagleアルゴリズム"
+      },
+      {
+        "key": "C",
+        "text": "SACK（Selective ACK）"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Nagleアルゴリズム",
+    "translation": "",
+    "explanation": "有未确认数据时不立即发送小段、而是凑成大段再发送的是Nagle算法；延迟确认是接收方的等待搭载机制。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q032",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 32,
+    "stem": "（原卷第34问）以下の説明文に対応するプロトコルを選択せよ。（1分）メールサーバ間でメール情報の送受信に利用される応用層のプロトコル。",
+    "options": [
+      {
+        "key": "A",
+        "text": "POP"
+      },
+      {
+        "key": "B",
+        "text": "HTTP"
+      },
+      {
+        "key": "C",
+        "text": "TCP"
+      },
+      {
+        "key": "D",
+        "text": "IMAP"
+      },
+      {
+        "key": "E",
+        "text": "SMTP"
+      }
+    ],
+    "answerKey": "E",
+    "answerText": "SMTP",
+    "translation": "",
+    "explanation": "邮件服务器之间收发邮件的应用层协议是简单邮件传输协议（SMTP）；邮局协议与网际报文存取协议用于客户端收信。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q033",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 33,
+    "stem": "（原卷第35问）以下の説明文の空欄に適した語句を選択せよ。誤り訂正方式のうち、受信ノードで伝送誤りが検出された場合にはフレームを破棄して、送信ノードへ再送要求を通知する方式を(a)と呼ぶ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "再送訂正"
+      },
+      {
+        "key": "B",
+        "text": "自己訂正"
+      },
+      {
+        "key": "C",
+        "text": "輻輳制御"
+      },
+      {
+        "key": "D",
+        "text": "フロー制御"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "再送訂正",
+    "translation": "",
+    "explanation": "检错后丢弃帧并请求发送方重传的是重传纠错（自动重传请求）；自行纠错不需要重传，拥塞控制与流量控制管的是发送速率。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q034",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 34,
+    "stem": "（原卷第36问）以下の説明文に対応するポート番号の範囲を選択せよ。（1分）ネットワーク全体で広く提供されているサービスのための番号として、システムや特権ユーザのプロセスだけが使用できるように定められたものである。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0〜1023"
+      },
+      {
+        "key": "B",
+        "text": "1024〜49151"
+      },
+      {
+        "key": "C",
+        "text": "49152〜65535"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "0〜1023",
+    "translation": "",
+    "explanation": "供全网通用服务使用、仅限系统与特权进程的是周知端口号0〜1023；1024〜49151是注册端口，49152〜65535是动态端口。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q035",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 35,
+    "stem": "（原卷第37问）以下の選択肢の中で、UDPの特徴として適さない説明文を選択せよ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "転送途中でパケットの喪失や重複が生じうる。パケットが喪失しても、送信側、受信側、いずれにも通知はされない"
+      },
+      {
+        "key": "B",
+        "text": "パケットが受信側に到着する順序は、必ず送信時と同じとなる"
+      },
+      {
+        "key": "C",
+        "text": "送信側と受信側の処理速度の違いにより、受信側で処理が追いつかずバッファが溢れる可能性がある。溢れそうになっても、そのことは送信側には通知されない"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "パケットが受信側に到着する順序は、必ず送信時と同じとなる",
+    "translation": "",
+    "explanation": "UDP不保证到达顺序，B项说法错误；A、C两项（可能丢失重复、可能接收溢出且不通知）都是UDP无确认、无流量控制的真实特征。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q036",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 36,
+    "stem": "（原卷第38问）以下の説明文の空欄(a)に入れる用語として最も適切なものを以下の選択肢から1つ選べ。（1分）パケットを受け取ったルータは、(a)を参照して宛先ホストにより近いルータを選択し、そのルータにパケットを転送する。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARPテーブル"
+      },
+      {
+        "key": "B",
+        "text": "DNS"
+      },
+      {
+        "key": "C",
+        "text": "経路表"
+      },
+      {
+        "key": "D",
+        "text": "メールアドレス"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "経路表",
+    "translation": "",
+    "explanation": "路由器参照路由表选择更靠近目的主机的下一跳；地址解析协议表用于地址映射，域名系统用于域名解析。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q037",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 37,
+    "stem": "（原卷第39问）あるルータに到着したパケットにサイズ1500バイトのIPv4データグラムが含まれていた。ルータがこれを次のルータに中継しようとしたところ、フラグメンテーションが発生した。送出する先のデータリンクのMTU（Maximum Transmission Unit）サイズとして適切なのは以下のいずれか。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "1500バイトより大きい"
+      },
+      {
+        "key": "B",
+        "text": "1500バイト"
+      },
+      {
+        "key": "C",
+        "text": "1500バイトより小さい"
+      },
+      {
+        "key": "D",
+        "text": "何も言えない"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "1500バイトより小さい",
+    "translation": "",
+    "explanation": "只有出接口的最大传输单元小于1500字节时，才需要把1500字节的数据报分片转发。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q038",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 38,
+    "stem": "（原卷第40问）以下の空欄(a)に最も適した語句を選択せよ。インターネット放送やビデオ配信などのように、映像などのデータをクライアントで受け取りながら、蓄積せずに連続的に再生する配信方法を(a)と呼ぶ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "ダウンロード"
+      },
+      {
+        "key": "B",
+        "text": "ストリーミング"
+      },
+      {
+        "key": "C",
+        "text": "マルチキャスト"
+      },
+      {
+        "key": "D",
+        "text": "ブロードキャスト"
+      },
+      {
+        "key": "E",
+        "text": "コンテンツ配信"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "ストリーミング",
+    "translation": "",
+    "explanation": "边接收边连续播放、不先存完再看的是流式传输；下载需要全部接收后再播放，组播与广播说的是发送形态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q039",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 39,
+    "stem": "（原卷第41问）以下の説明文の空欄(a)に適した語句を記述せよ。WWWにより交換される情報を記述するための言語である(a)は、文章や文章の一部に他の文章へのリンクを付加するために用いられる。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "HTTP"
+      },
+      {
+        "key": "B",
+        "text": "Java"
+      },
+      {
+        "key": "C",
+        "text": "HTML"
+      },
+      {
+        "key": "D",
+        "text": "ADSL"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "HTML",
+    "translation": "",
+    "explanation": "用于描述万维网交换信息、给文章添加超链接的语言是超文本标记语言（HTML）；超文本传输协议负责传输，Java是编程语言。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q040",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 40,
+    "stem": "（原卷第42问）DoS攻撃の説明として適切なものを選べ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "他人になりすまして，ネットワーク上のサービスを不正に利用すること"
+      },
+      {
+        "key": "B",
+        "text": "通信経路上で他人のデータを盗み見ること"
+      },
+      {
+        "key": "C",
+        "text": "電子メールやWebリクエストなどを大量に送りつけて，ネットワーク上のサービスを提供不能にすること"
+      },
+      {
+        "key": "D",
+        "text": "文字の組合せを順に試すことによって，パスワードを解読しようとすること"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "電子メールやWebリクエストなどを大量に送りつけて，ネットワーク上のサービスを提供不能にすること",
+    "translation": "",
+    "explanation": "拒绝服务攻击是靠海量请求淹没服务使其瘫痪；A项是假冒，B项是窃听，D项是暴力破解密码。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q041",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 41,
+    "stem": "（原卷第43问）以下の説明文に対応するICMPのメッセージとして最も適切なものを以下の選択肢から1つ選べ。（1分）ネットワーク管理者やユーザがネットワークの状態を知り問題を識別するために用いられる。送信元ホストから宛先ホストに対してメッセージが送信されると、それを受け取った宛先ホストは送信元ホストに向けてメッセージを返信する。",
+    "options": [
+      {
+        "key": "A",
+        "text": "Echo request/reply"
+      },
+      {
+        "key": "B",
+        "text": "Redirect"
+      },
+      {
+        "key": "C",
+        "text": "Destination Unreachable"
+      },
+      {
+        "key": "D",
+        "text": "Time Exceed"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Echo request/reply",
+    "translation": "",
+    "explanation": "ping用的回送请求与应答报文就是发往目的主机再原样返回的报文；重定向用于路由优化，目的不可达与超时用于报错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 41
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q042",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 42,
+    "stem": "（原卷第44问）以下の説明文の空欄(a)に最も適した語句を選択せよ。階層的に表現できるドメインネームの最上位の部分にあたり、例えば「www.ritsumei.ac.jp」の「jp」に対応する部分を(a)と呼ぶ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "DNS"
+      },
+      {
+        "key": "B",
+        "text": "TLD"
+      },
+      {
+        "key": "C",
+        "text": "TTL"
+      },
+      {
+        "key": "D",
+        "text": "TLS"
+      },
+      {
+        "key": "E",
+        "text": "TCP"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "TLD",
+    "translation": "",
+    "explanation": "域名最右端的最上层部分称为顶级域，如jp、com；生存时间、传输层安全、传输控制协议都与域名层级无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 42
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q043",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 43,
+    "stem": "（原卷第45问）フロー制御に関連する以下の説明文の空欄に適した語句を選択せよ。受信側サービスのウィンドウサイズの空きは3000byteであり、送信側サービスが確認応答（ACK）の返送を待っているデータは2000byteである。この時、送信側サービスが一度に送信できるデータは(a)byteである。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "1000"
+      },
+      {
+        "key": "B",
+        "text": "2000"
+      },
+      {
+        "key": "C",
+        "text": "3000"
+      },
+      {
+        "key": "D",
+        "text": "5000"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "1000",
+    "translation": "",
+    "explanation": "窗口空闲3000字节中已有2000字节未被确认，还能发送3000-2000=1000字节。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 43
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q044",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 44,
+    "stem": "（原卷第46问）以下の説明文の空欄に適した語句を選択せよ。転送型のパケット交換のための中継システムにおいて、「ルータ」はOSI参照モデルにおける(a)層の機能を提供する中継器である。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "物理"
+      },
+      {
+        "key": "B",
+        "text": "データリンク"
+      },
+      {
+        "key": "C",
+        "text": "ネットワーク"
+      },
+      {
+        "key": "D",
+        "text": "応用"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "ネットワーク",
+    "translation": "",
+    "explanation": "路由器是提供网络层（第三层）功能的中继器，负责路由选择与转发。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 44
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q045",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 45,
+    "stem": "（原卷第47问）クライアントサーバシステムと比較した時の、ピアツーピアの特徴として最も適切なものはどれか。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "サーバとクライアントの区別がない"
+      },
+      {
+        "key": "B",
+        "text": "システムの耐障害性が低い"
+      },
+      {
+        "key": "C",
+        "text": "ネットワークに一度に接続できる台数に制限がある"
+      },
+      {
+        "key": "D",
+        "text": "構築・運用にかかる費用が高い"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "サーバとクライアントの区別がない",
+    "translation": "",
+    "explanation": "对等网络中各节点既是服务的提供者也是使用者，没有服务器与客户机之分；其容错性更高、扩展与成本反而占优。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 45
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q046",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 46,
+    "stem": "（原卷第48问）以下の説明文に対応するプロトコルを選択せよ。（1分）ユーザの利用しているメールソフトがメールサーバからメールを受信するために利用する応用層のプロトコル。",
+    "options": [
+      {
+        "key": "A",
+        "text": "SMTP"
+      },
+      {
+        "key": "B",
+        "text": "MTA"
+      },
+      {
+        "key": "C",
+        "text": "POP"
+      },
+      {
+        "key": "D",
+        "text": "TCP"
+      },
+      {
+        "key": "E",
+        "text": "RTP"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "POP",
+    "translation": "",
+    "explanation": "邮件客户端从服务器收信的应用层协议是邮局协议（POP）；简单邮件传输协议用于发信与服务器间转发，邮件传输代理是软件角色。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 46
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q047",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 47,
+    "stem": "（原卷第49问）プロトコルの説明として適切なものを選べ。（1分）",
+    "options": [
+      {
+        "key": "A",
+        "text": "PCやプリンタなどの機器をLANへ接続するために使われるケーブルの集線装置"
+      },
+      {
+        "key": "B",
+        "text": "Webブラウザで指定する情報の場所とその取得方法に関する記述"
+      },
+      {
+        "key": "C",
+        "text": "ネットワークを介して通信するために定められた約束事の集合"
+      },
+      {
+        "key": "D",
+        "text": "インターネット通信でコンピュータを識別するために使用される番号"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "ネットワークを介して通信するために定められた約束事の集合",
+    "translation": "",
+    "explanation": "协议是为经由网络通信而约定的规则集合；A项说的是集线器，B项说的是统一资源定位符，D项说的是地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 47
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2023-q048",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2023",
+    "groupTitle": "2023 年期中",
+    "numberInGroup": 48,
+    "stem": "（原卷第50问）以下の説明文に対応するTCPアルゴリズムを選択せよ。（1分）データの送信が成功した場合には一度に送信するセグメントの数を増加させ、送信中にパケットの消失（ロス）が発生した場合には、一度に送信するセグメントの数を1まで減らすことで、以降のパケットの消失を抑制する。",
+    "options": [
+      {
+        "key": "A",
+        "text": "TCP Tahoe"
+      },
+      {
+        "key": "B",
+        "text": "TCP Reno"
+      },
+      {
+        "key": "C",
+        "text": "TCP Vegas"
+      },
+      {
+        "key": "D",
+        "text": "TCP Hybla"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "TCP Tahoe",
+    "translation": "",
+    "explanation": "丢包时把拥塞窗口直接降到1个段、重新慢启动的是Tahoe；Reno在收到三个重复确认时只把窗口减半并进入快速恢复，不会直接降到1。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2023.md",
+      "group": "2023 年期中",
+      "position": 48
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q001",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 1,
+    "stem": "（原卷第(1)问）｢172.215.60.8｣のIPv4アドレスはクラスA〜Eのどのクラスに分類されるか？",
+    "options": [
+      {
+        "key": "A",
+        "text": "クラスA"
+      },
+      {
+        "key": "B",
+        "text": "クラスB"
+      },
+      {
+        "key": "C",
+        "text": "クラスC"
+      },
+      {
+        "key": "D",
+        "text": "クラスD"
+      },
+      {
+        "key": "E",
+        "text": "クラスE"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "クラスB",
+    "translation": "",
+    "explanation": "解析（卷面解法）：172.215.60.8 = 10101100.11010111.00111100.00001000。先頭ビットにより分類する：0xxxはクラスA（ネットワークアドレス長8ビット）、10xxはクラスB（同16ビット）、110xはクラスC（同24ビット）、1110はマルチキャスト専用、1111は予約。先頭が10であるためクラスB。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q002",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 2,
+    "stem": "（原卷第(2)问）｢172.215.60.8｣のIPv4アドレスにサブネットマスクが｢255.255.240.0｣と設定されている。このネットワークのネットワークアドレスは何か？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "172.215.48.0",
+    "translation": "",
+    "explanation": "解析（卷面解法）：255.255.240.0 = 11111111.11111111.11110000.00000000。172.215.60.8とのAND演算により 10101100.11010111.00110000.00000000 = 172.215.48.0。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q003",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 3,
+    "stem": "（原卷第(3)问）(2)の問題のサブネットに接続できるコンピュータの最大数はいくつか？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "4094",
+    "translation": "",
+    "explanation": "解析（卷面解法）：マスク中の1の個数は20個なので/20。/nのサブネットに収容できるアドレス数は $2^{32-n}-2$ 個（ネットワークアドレスとブロードキャストアドレスを除く）。$2^{32-20}-2 = 2^{12}-2 = 4096-2 = 4094$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q004",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 4,
+    "stem": "（原卷第(4)问）H.323 に対応する説明はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "IPプロトコルで音声データを転送する技術であり、音声信号をデジタル化し、情報圧縮処理で情報量を少なくして伝送"
+      },
+      {
+        "key": "B",
+        "text": "新たな人間関係を構築する場を提供する会員制のサービスであり、人と人のつながりを支援する機能（マイページ、足跡など）を持つWebサイトにより提供"
+      },
+      {
+        "key": "C",
+        "text": "従来は手元のコンピュータに導入して利用していたサービス用の部品（ソフトウェア、ハードウェアなどコンピューティング資源）がネットワーク上で提供されており、必要に応じてサービスを組み合わせて迅速にサービスを提供する形態"
+      },
+      {
+        "key": "D",
+        "text": "ITU-Tにより標準化された「呼制御」のためのプロトコルであり、実装が容易ではなく、異なるシステムとの相互運用性が確保されない"
+      },
+      {
+        "key": "E",
+        "text": "IETFにより標準化された「呼制御」のためのプロトコルであり、シンプルな構造を持ち他のプロトコルとの連携も考慮されている"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "ITU-Tにより標準化された「呼制御」のためのプロトコルであり、実装が容易ではなく、異なるシステムとの相互運用性が確保されない",
+    "translation": "",
+    "explanation": "H.323是国际电信联盟远程通信标准组标准化的呼叫控制协议，实现复杂、互操作性差；与之相对，E项描述的是互联网工程任务组标准化的SIP协议。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q005",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 5,
+    "stem": "（原卷第(5)问）SIP に対応する説明はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "IPプロトコルで音声データを転送する技術であり、音声信号をデジタル化し、情報圧縮処理で情報量を少なくして伝送"
+      },
+      {
+        "key": "B",
+        "text": "新たな人間関係を構築する場を提供する会員制のサービスであり、人と人のつながりを支援する機能（マイページ、足跡など）を持つWebサイトにより提供"
+      },
+      {
+        "key": "C",
+        "text": "従来は手元のコンピュータに導入して利用していたサービス用の部品（ソフトウェア、ハードウェアなどコンピューティング資源）がネットワーク上で提供されており、必要に応じてサービスを組み合わせて迅速にサービスを提供する形態"
+      },
+      {
+        "key": "D",
+        "text": "ITU-Tにより標準化された「呼制御」のためのプロトコルであり、実装が容易ではなく、異なるシステムとの相互運用性が確保されない"
+      },
+      {
+        "key": "E",
+        "text": "IETFにより標準化された「呼制御」のためのプロトコルであり、シンプルな構造を持ち他のプロトコルとの連携も考慮されている"
+      }
+    ],
+    "answerKey": "E",
+    "answerText": "IETFにより標準化された「呼制御」のためのプロトコルであり、シンプルな構造を持ち他のプロトコルとの連携も考慮されている",
+    "translation": "",
+    "explanation": "SIP是互联网工程任务组标准化的呼叫控制协议，结构简单、便于与其他协议配合；D项描述的是国际电信联盟远程通信标准组的H.323协议。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q006",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 6,
+    "stem": "（原卷第(6)问）SNS に対応する説明はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "IPプロトコルで音声データを転送する技術であり、音声信号をデジタル化し、情報圧縮処理で情報量を少なくして伝送"
+      },
+      {
+        "key": "B",
+        "text": "新たな人間関係を構築する場を提供する会員制のサービスであり、人と人のつながりを支援する機能（マイページ、足跡など）を持つWebサイトにより提供"
+      },
+      {
+        "key": "C",
+        "text": "従来は手元のコンピュータに導入して利用していたサービス用の部品（ソフトウェア、ハードウェアなどコンピューティング資源）がネットワーク上で提供されており、必要に応じてサービスを組み合わせて迅速にサービスを提供する形態"
+      },
+      {
+        "key": "D",
+        "text": "ITU-Tにより標準化された「呼制御」のためのプロトコルであり、実装が容易ではなく、異なるシステムとの相互運用性が確保されない"
+      },
+      {
+        "key": "E",
+        "text": "IETFにより標準化された「呼制御」のためのプロトコルであり、シンプルな構造を持ち他のプロトコルとの連携も考慮されている"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "新たな人間関係を構築する場を提供する会員制のサービスであり、人と人のつながりを支援する機能（マイページ、足跡など）を持つWebサイトにより提供",
+    "translation": "",
+    "explanation": "社交网络服务是通过个人主页、访客记录等功能帮助人们建立和维持人际关系的会员制服务，对应B项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q007",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 7,
+    "stem": "（原卷第(7)问）VoIP に対応する説明はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "IPプロトコルで音声データを転送する技術であり、音声信号をデジタル化し、情報圧縮処理で情報量を少なくして伝送"
+      },
+      {
+        "key": "B",
+        "text": "新たな人間関係を構築する場を提供する会員制のサービスであり、人と人のつながりを支援する機能（マイページ、足跡など）を持つWebサイトにより提供"
+      },
+      {
+        "key": "C",
+        "text": "従来は手元のコンピュータに導入して利用していたサービス用の部品（ソフトウェア、ハードウェアなどコンピューティング資源）がネットワーク上で提供されており、必要に応じてサービスを組み合わせて迅速にサービスを提供する形態"
+      },
+      {
+        "key": "D",
+        "text": "ITU-Tにより標準化された「呼制御」のためのプロトコルであり、実装が容易ではなく、異なるシステムとの相互運用性が確保されない"
+      },
+      {
+        "key": "E",
+        "text": "IETFにより標準化された「呼制御」のためのプロトコルであり、シンプルな構造を持ち他のプロトコルとの連携も考慮されている"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "IPプロトコルで音声データを転送する技術であり、音声信号をデジタル化し、情報圧縮処理で情報量を少なくして伝送",
+    "translation": "",
+    "explanation": "IP语音技术就是把语音信号数字化并压缩后用IP协议传输的技术，对应A项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q008",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 8,
+    "stem": "（原卷第(8)问）クラウド に対応する説明はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "IPプロトコルで音声データを転送する技術であり、音声信号をデジタル化し、情報圧縮処理で情報量を少なくして伝送"
+      },
+      {
+        "key": "B",
+        "text": "新たな人間関係を構築する場を提供する会員制のサービスであり、人と人のつながりを支援する機能（マイページ、足跡など）を持つWebサイトにより提供"
+      },
+      {
+        "key": "C",
+        "text": "従来は手元のコンピュータに導入して利用していたサービス用の部品（ソフトウェア、ハードウェアなどコンピューティング資源）がネットワーク上で提供されており、必要に応じてサービスを組み合わせて迅速にサービスを提供する形態"
+      },
+      {
+        "key": "D",
+        "text": "ITU-Tにより標準化された「呼制御」のためのプロトコルであり、実装が容易ではなく、異なるシステムとの相互運用性が確保されない"
+      },
+      {
+        "key": "E",
+        "text": "IETFにより標準化された「呼制御」のためのプロトコルであり、シンプルな構造を持ち他のプロトコルとの連携も考慮されている"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "従来は手元のコンピュータに導入して利用していたサービス用の部品（ソフトウェア、ハードウェアなどコンピューティング資源）がネットワーク上で提供されており、必要に応じてサービスを組み合わせて迅速にサービスを提供する形態",
+    "translation": "",
+    "explanation": "云把原来装在本机上的软硬件计算资源放到网络上按需提供、快速组合成服务，对应C项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q009",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 9,
+    "stem": "（原卷第(9)问）OSI参照モデル第7層（L7）の名称はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ネットワーク層"
+      },
+      {
+        "key": "B",
+        "text": "セッション層"
+      },
+      {
+        "key": "C",
+        "text": "応用層"
+      },
+      {
+        "key": "D",
+        "text": "物理層"
+      },
+      {
+        "key": "E",
+        "text": "プレゼンテーション層"
+      },
+      {
+        "key": "F",
+        "text": "トランスポート層"
+      },
+      {
+        "key": "G",
+        "text": "データリンク層"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "応用層",
+    "translation": "",
+    "explanation": "第七层是应用层，向用户提供具体的网络服务。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q010",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 10,
+    "stem": "（原卷第(10)问）OSI参照モデル第6層（L6）の名称はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ネットワーク層"
+      },
+      {
+        "key": "B",
+        "text": "セッション層"
+      },
+      {
+        "key": "C",
+        "text": "応用層"
+      },
+      {
+        "key": "D",
+        "text": "物理層"
+      },
+      {
+        "key": "E",
+        "text": "プレゼンテーション層"
+      },
+      {
+        "key": "F",
+        "text": "トランスポート層"
+      },
+      {
+        "key": "G",
+        "text": "データリンク層"
+      }
+    ],
+    "answerKey": "E",
+    "answerText": "プレゼンテーション層",
+    "translation": "",
+    "explanation": "第六层是表示层，负责数据格式、编码与表现方式的定义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q011",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 11,
+    "stem": "（原卷第(11)问）OSI参照モデル第5層（L5）の名称はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ネットワーク層"
+      },
+      {
+        "key": "B",
+        "text": "セッション層"
+      },
+      {
+        "key": "C",
+        "text": "応用層"
+      },
+      {
+        "key": "D",
+        "text": "物理層"
+      },
+      {
+        "key": "E",
+        "text": "プレゼンテーション層"
+      },
+      {
+        "key": "F",
+        "text": "トランスポート層"
+      },
+      {
+        "key": "G",
+        "text": "データリンク層"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "セッション層",
+    "translation": "",
+    "explanation": "第五层是会话层，负责连接的建立、维持与断开等会话管理。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q012",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 12,
+    "stem": "（原卷第(12)问）OSI参照モデル第4層（L4）の名称はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ネットワーク層"
+      },
+      {
+        "key": "B",
+        "text": "セッション層"
+      },
+      {
+        "key": "C",
+        "text": "応用層"
+      },
+      {
+        "key": "D",
+        "text": "物理層"
+      },
+      {
+        "key": "E",
+        "text": "プレゼンテーション層"
+      },
+      {
+        "key": "F",
+        "text": "トランスポート層"
+      },
+      {
+        "key": "G",
+        "text": "データリンク層"
+      }
+    ],
+    "answerKey": "F",
+    "answerText": "トランスポート層",
+    "translation": "",
+    "explanation": "第四层是传输层，负责端到端的通信控制，代表协议有TCP、UDP。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q013",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 13,
+    "stem": "（原卷第(13)问）OSI参照モデル第3層（L3）の名称はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ネットワーク層"
+      },
+      {
+        "key": "B",
+        "text": "セッション層"
+      },
+      {
+        "key": "C",
+        "text": "応用層"
+      },
+      {
+        "key": "D",
+        "text": "物理層"
+      },
+      {
+        "key": "E",
+        "text": "プレゼンテーション層"
+      },
+      {
+        "key": "F",
+        "text": "トランスポート層"
+      },
+      {
+        "key": "G",
+        "text": "データリンク層"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ネットワーク層",
+    "translation": "",
+    "explanation": "第三层是网络层，负责编址与路由选择，代表协议有IP。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q014",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 14,
+    "stem": "（原卷第(14)问）OSI参照モデル第2層（L2）の名称はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ネットワーク層"
+      },
+      {
+        "key": "B",
+        "text": "セッション層"
+      },
+      {
+        "key": "C",
+        "text": "応用層"
+      },
+      {
+        "key": "D",
+        "text": "物理層"
+      },
+      {
+        "key": "E",
+        "text": "プレゼンテーション層"
+      },
+      {
+        "key": "F",
+        "text": "トランスポート層"
+      },
+      {
+        "key": "G",
+        "text": "データリンク層"
+      }
+    ],
+    "answerKey": "G",
+    "answerText": "データリンク層",
+    "translation": "",
+    "explanation": "第二层是数据链路层，负责成帧、介质访问与差错控制。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q015",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 15,
+    "stem": "（原卷第(15)问）OSI参照モデル第1層（L1）の名称はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ネットワーク層"
+      },
+      {
+        "key": "B",
+        "text": "セッション層"
+      },
+      {
+        "key": "C",
+        "text": "応用層"
+      },
+      {
+        "key": "D",
+        "text": "物理層"
+      },
+      {
+        "key": "E",
+        "text": "プレゼンテーション層"
+      },
+      {
+        "key": "F",
+        "text": "トランスポート層"
+      },
+      {
+        "key": "G",
+        "text": "データリンク層"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "物理層",
+    "translation": "",
+    "explanation": "第一层是物理层，定义电气、机械等物理特性，传输比特流。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q016",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 16,
+    "stem": "（原卷第(16)问）OSI参照モデル第7層（L7）の機能はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ビットデータフレーム構造の定義，誤り訂正制御"
+      },
+      {
+        "key": "B",
+        "text": "電気的・機械的仕様の定義"
+      },
+      {
+        "key": "C",
+        "text": "接続開始・切断などの接続状態の記憶と管理"
+      },
+      {
+        "key": "D",
+        "text": "中継器同士の通信制御，アドレッシングと経路制御"
+      },
+      {
+        "key": "E",
+        "text": "エンド・ツー・エンドの通信制御"
+      },
+      {
+        "key": "F",
+        "text": "ユーザが使用する具体的なサービス"
+      },
+      {
+        "key": "G",
+        "text": "送受信されるデータの格納方法や表現に関わる定義"
+      }
+    ],
+    "answerKey": "F",
+    "answerText": "ユーザが使用する具体的なサービス",
+    "translation": "",
+    "explanation": "应用层直接向用户提供文件传输、电子邮件、万维网等具体服务。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q017",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 17,
+    "stem": "（原卷第(17)问）OSI参照モデル第6層（L6）の機能はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ビットデータフレーム構造の定義，誤り訂正制御"
+      },
+      {
+        "key": "B",
+        "text": "電気的・機械的仕様の定義"
+      },
+      {
+        "key": "C",
+        "text": "接続開始・切断などの接続状態の記憶と管理"
+      },
+      {
+        "key": "D",
+        "text": "中継器同士の通信制御，アドレッシングと経路制御"
+      },
+      {
+        "key": "E",
+        "text": "エンド・ツー・エンドの通信制御"
+      },
+      {
+        "key": "F",
+        "text": "ユーザが使用する具体的なサービス"
+      },
+      {
+        "key": "G",
+        "text": "送受信されるデータの格納方法や表現に関わる定義"
+      }
+    ],
+    "answerKey": "G",
+    "answerText": "送受信されるデータの格納方法や表現に関わる定義",
+    "translation": "",
+    "explanation": "表示层定义收发数据的存储方式与表现形式，如编码、加密与压缩。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q018",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 18,
+    "stem": "（原卷第(18)问）OSI参照モデル第5層（L5）の機能はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ビットデータフレーム構造の定義，誤り訂正制御"
+      },
+      {
+        "key": "B",
+        "text": "電気的・機械的仕様の定義"
+      },
+      {
+        "key": "C",
+        "text": "接続開始・切断などの接続状態の記憶と管理"
+      },
+      {
+        "key": "D",
+        "text": "中継器同士の通信制御，アドレッシングと経路制御"
+      },
+      {
+        "key": "E",
+        "text": "エンド・ツー・エンドの通信制御"
+      },
+      {
+        "key": "F",
+        "text": "ユーザが使用する具体的なサービス"
+      },
+      {
+        "key": "G",
+        "text": "送受信されるデータの格納方法や表現に関わる定義"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "接続開始・切断などの接続状態の記憶と管理",
+    "translation": "",
+    "explanation": "会话层记忆并管理连接的建立与断开等连接状态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q019",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 19,
+    "stem": "（原卷第(19)问）OSI参照モデル第4層（L4）の機能はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ビットデータフレーム構造の定義，誤り訂正制御"
+      },
+      {
+        "key": "B",
+        "text": "電気的・機械的仕様の定義"
+      },
+      {
+        "key": "C",
+        "text": "接続開始・切断などの接続状態の記憶と管理"
+      },
+      {
+        "key": "D",
+        "text": "中継器同士の通信制御，アドレッシングと経路制御"
+      },
+      {
+        "key": "E",
+        "text": "エンド・ツー・エンドの通信制御"
+      },
+      {
+        "key": "F",
+        "text": "ユーザが使用する具体的なサービス"
+      },
+      {
+        "key": "G",
+        "text": "送受信されるデータの格納方法や表現に関わる定義"
+      }
+    ],
+    "answerKey": "E",
+    "answerText": "エンド・ツー・エンドの通信制御",
+    "translation": "",
+    "explanation": "传输层负责端到端的通信控制，如分段、重组、流量控制与差错恢复。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q020",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 20,
+    "stem": "（原卷第(20)问）OSI参照モデル第3層（L3）の機能はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ビットデータフレーム構造の定義，誤り訂正制御"
+      },
+      {
+        "key": "B",
+        "text": "電気的・機械的仕様の定義"
+      },
+      {
+        "key": "C",
+        "text": "接続開始・切断などの接続状態の記憶と管理"
+      },
+      {
+        "key": "D",
+        "text": "中継器同士の通信制御，アドレッシングと経路制御"
+      },
+      {
+        "key": "E",
+        "text": "エンド・ツー・エンドの通信制御"
+      },
+      {
+        "key": "F",
+        "text": "ユーザが使用する具体的なサービス"
+      },
+      {
+        "key": "G",
+        "text": "送受信されるデータの格納方法や表現に関わる定義"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "中継器同士の通信制御，アドレッシングと経路制御",
+    "translation": "",
+    "explanation": "网络层负责中继设备之间的通信控制，以及编址与路由选择。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q021",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 21,
+    "stem": "（原卷第(21)问）OSI参照モデル第2層（L2）の機能はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ビットデータフレーム構造の定義，誤り訂正制御"
+      },
+      {
+        "key": "B",
+        "text": "電気的・機械的仕様の定義"
+      },
+      {
+        "key": "C",
+        "text": "接続開始・切断などの接続状態の記憶と管理"
+      },
+      {
+        "key": "D",
+        "text": "中継器同士の通信制御，アドレッシングと経路制御"
+      },
+      {
+        "key": "E",
+        "text": "エンド・ツー・エンドの通信制御"
+      },
+      {
+        "key": "F",
+        "text": "ユーザが使用する具体的なサービス"
+      },
+      {
+        "key": "G",
+        "text": "送受信されるデータの格納方法や表現に関わる定義"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "ビットデータフレーム構造の定義，誤り訂正制御",
+    "translation": "",
+    "explanation": "数据链路层定义比特数据的帧结构，并进行差错纠正控制。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q022",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 22,
+    "stem": "（原卷第(22)问）OSI参照モデル第1層（L1）の機能はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ビットデータフレーム構造の定義，誤り訂正制御"
+      },
+      {
+        "key": "B",
+        "text": "電気的・機械的仕様の定義"
+      },
+      {
+        "key": "C",
+        "text": "接続開始・切断などの接続状態の記憶と管理"
+      },
+      {
+        "key": "D",
+        "text": "中継器同士の通信制御，アドレッシングと経路制御"
+      },
+      {
+        "key": "E",
+        "text": "エンド・ツー・エンドの通信制御"
+      },
+      {
+        "key": "F",
+        "text": "ユーザが使用する具体的なサービス"
+      },
+      {
+        "key": "G",
+        "text": "送受信されるデータの格納方法や表現に関わる定義"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "電気的・機械的仕様の定義",
+    "translation": "",
+    "explanation": "物理层定义电气与机械方面的规格，负责比特流的实际传输。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q023",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 23,
+    "stem": "（原卷第(23)问）WWW（World Wide Web）は1989年に（ ）で開発されたシステムである。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARP"
+      },
+      {
+        "key": "B",
+        "text": "CERN"
+      },
+      {
+        "key": "C",
+        "text": "FTP"
+      },
+      {
+        "key": "D",
+        "text": "HTML"
+      },
+      {
+        "key": "E",
+        "text": "HTTP"
+      },
+      {
+        "key": "F",
+        "text": "ICMP"
+      },
+      {
+        "key": "G",
+        "text": "IETF"
+      },
+      {
+        "key": "H",
+        "text": "NSF"
+      },
+      {
+        "key": "I",
+        "text": "URL"
+      },
+      {
+        "key": "J",
+        "text": "UML"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "CERN",
+    "translation": "",
+    "explanation": "万维网是1989年由欧洲核子研究中心（CERN）的蒂姆·伯纳斯-李等人开发的系统。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q024",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 24,
+    "stem": "（原卷第(24)问）（ ）は下位層にTCP/IPを用いる応用層のプロトコルであり、WWWサーバとWWWクライアントの間の通信に用いられる。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARP"
+      },
+      {
+        "key": "B",
+        "text": "CERN"
+      },
+      {
+        "key": "C",
+        "text": "FTP"
+      },
+      {
+        "key": "D",
+        "text": "HTML"
+      },
+      {
+        "key": "E",
+        "text": "HTTP"
+      },
+      {
+        "key": "F",
+        "text": "ICMP"
+      },
+      {
+        "key": "G",
+        "text": "IETF"
+      },
+      {
+        "key": "H",
+        "text": "NSF"
+      },
+      {
+        "key": "I",
+        "text": "URL"
+      },
+      {
+        "key": "J",
+        "text": "UML"
+      }
+    ],
+    "answerKey": "E",
+    "answerText": "HTTP",
+    "translation": "",
+    "explanation": "超文本传输协议（HTTP）是下层使用TCP/IP的应用层协议，用于万维网服务器与客户端之间的通信。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q025",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 25,
+    "stem": "（原卷第(25)问）（ ）を用いて転送されるコンテンツを記述する言語を（ ）と呼ぶ。この言語は文章や画像などの要素に対して、同じサーバや違うサーバに保存されている他の要素へのリンク（ハイパーリンク）を付加できる。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARP"
+      },
+      {
+        "key": "B",
+        "text": "CERN"
+      },
+      {
+        "key": "C",
+        "text": "FTP"
+      },
+      {
+        "key": "D",
+        "text": "HTML"
+      },
+      {
+        "key": "E",
+        "text": "HTTP"
+      },
+      {
+        "key": "F",
+        "text": "ICMP"
+      },
+      {
+        "key": "G",
+        "text": "IETF"
+      },
+      {
+        "key": "H",
+        "text": "NSF"
+      },
+      {
+        "key": "I",
+        "text": "URL"
+      },
+      {
+        "key": "J",
+        "text": "UML"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "HTML",
+    "translation": "",
+    "explanation": "超文本标记语言（HTML）用于描述经HTTP传输的内容，可以给文本、图像等元素添加指向本站或其他服务器上其他内容的超链接。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q026",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 26,
+    "stem": "（原卷第(26)问）（ ）を用いて転送されるコンテンツの場所を指定する識別子を（ ）と呼ぶ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARP"
+      },
+      {
+        "key": "B",
+        "text": "CERN"
+      },
+      {
+        "key": "C",
+        "text": "FTP"
+      },
+      {
+        "key": "D",
+        "text": "HTML"
+      },
+      {
+        "key": "E",
+        "text": "HTTP"
+      },
+      {
+        "key": "F",
+        "text": "ICMP"
+      },
+      {
+        "key": "G",
+        "text": "IETF"
+      },
+      {
+        "key": "H",
+        "text": "NSF"
+      },
+      {
+        "key": "I",
+        "text": "URL"
+      },
+      {
+        "key": "J",
+        "text": "UML"
+      }
+    ],
+    "answerKey": "I",
+    "answerText": "URL",
+    "translation": "",
+    "explanation": "统一资源定位符（URL）是指定经HTTP传输的内容所在位置的标识符。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q027",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 27,
+    "stem": "（原卷第(27)问）MACアドレスの説明として適切なものはどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "同じ端末上の通信者（サービス、プログラム）を個別に特定するための番号であり、著名なサービス（WWW、電子メールなど）を識別するための番号は予約されており、その割り当てはIANAにより管理されている"
+      },
+      {
+        "key": "B",
+        "text": "ネットワークに接続している各コンピュータが備えているイーサネットカードなどのハードウェアを識別するための番号であり、多元接続で必要とするアクセス制御に利用される。グローバルアドレスは世界でユニークであり、上位3バイトはハードウェアの製造者を示す識別子である"
+      },
+      {
+        "key": "C",
+        "text": "インターネットやイントラネットに接続されたコンピュータ1台1台に割り振られた番号であり、その割り当て等の管理は各国のNIC（Network Information Center）が担当している"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "ネットワークに接続している各コンピュータが備えているイーサネットカードなどのハードウェアを識別するための番号であり、多元接続で必要とするアクセス制御に利用される。グローバルアドレスは世界でユニークであり、上位3バイトはハードウェアの製造者を示す識別子である",
+    "translation": "",
+    "explanation": "MAC地址用于标识各计算机上以太网卡等硬件，用于多路访问所需的访问控制；全球地址唯一，高3字节是厂商标识。A项描述的是端口号，C项描述的是IP地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q028",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 28,
+    "stem": "（原卷第(28)问）IPアドレス（v4）の説明として適切なものはどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "同じ端末上の通信者（サービス、プログラム）を個別に特定するための番号であり、著名なサービス（WWW、電子メールなど）を識別するための番号は予約されており、その割り当てはIANAにより管理されている"
+      },
+      {
+        "key": "B",
+        "text": "ネットワークに接続している各コンピュータが備えているイーサネットカードなどのハードウェアを識別するための番号であり、多元接続で必要とするアクセス制御に利用される。グローバルアドレスは世界でユニークであり、上位3バイトはハードウェアの製造者を示す識別子である"
+      },
+      {
+        "key": "C",
+        "text": "インターネットやイントラネットに接続されたコンピュータ1台1台に割り振られた番号であり、その割り当て等の管理は各国のNIC（Network Information Center）が担当している"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "インターネットやイントラネットに接続されたコンピュータ1台1台に割り振られた番号であり、その割り当て等の管理は各国のNIC（Network Information Center）が担当している",
+    "translation": "",
+    "explanation": "IPv4地址是分配给互联网或内联网上每一台计算机的编号，分配管理由各国网络信息中心负责。A项描述的是端口号，B项描述的是MAC地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q029",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 29,
+    "stem": "（原卷第(29)问）ポート番号の説明として適切なものはどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "同じ端末上の通信者（サービス、プログラム）を個別に特定するための番号であり、著名なサービス（WWW、電子メールなど）を識別するための番号は予約されており、その割り当てはIANAにより管理されている"
+      },
+      {
+        "key": "B",
+        "text": "ネットワークに接続している各コンピュータが備えているイーサネットカードなどのハードウェアを識別するための番号であり、多元接続で必要とするアクセス制御に利用される。グローバルアドレスは世界でユニークであり、上位3バイトはハードウェアの製造者を示す識別子である"
+      },
+      {
+        "key": "C",
+        "text": "インターネットやイントラネットに接続されたコンピュータ1台1台に割り振られた番号であり、その割り当て等の管理は各国のNIC（Network Information Center）が担当している"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "同じ端末上の通信者（サービス、プログラム）を個別に特定するための番号であり、著名なサービス（WWW、電子メールなど）を識別するための番号は予約されており、その割り当てはIANAにより管理されている",
+    "translation": "",
+    "explanation": "端口号用于区分同一终端上的各个通信者（服务、程序），著名服务的端口号是预留的，由IANA统一管理。B项描述的是MAC地址，C项描述的是IP地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q030",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 30,
+    "stem": "（原卷第(30)问）MACアドレスのビット数として適切なものはどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "16"
+      },
+      {
+        "key": "C",
+        "text": "32"
+      },
+      {
+        "key": "D",
+        "text": "48"
+      },
+      {
+        "key": "E",
+        "text": "64"
+      },
+      {
+        "key": "F",
+        "text": "128"
+      },
+      {
+        "key": "G",
+        "text": "256"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "48",
+    "translation": "",
+    "explanation": "MAC地址长48比特，通常写成6组十六进制数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q031",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 31,
+    "stem": "（原卷第(31)问）IPv4アドレスのビット数として適切なものはどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "16"
+      },
+      {
+        "key": "C",
+        "text": "32"
+      },
+      {
+        "key": "D",
+        "text": "48"
+      },
+      {
+        "key": "E",
+        "text": "64"
+      },
+      {
+        "key": "F",
+        "text": "128"
+      },
+      {
+        "key": "G",
+        "text": "256"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "32",
+    "translation": "",
+    "explanation": "IPv4地址长32比特，通常写成4组点分十进制数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q032",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 32,
+    "stem": "（原卷第(32)问）ポート番号のビット数として適切なものはどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "16"
+      },
+      {
+        "key": "C",
+        "text": "32"
+      },
+      {
+        "key": "D",
+        "text": "48"
+      },
+      {
+        "key": "E",
+        "text": "64"
+      },
+      {
+        "key": "F",
+        "text": "128"
+      },
+      {
+        "key": "G",
+        "text": "256"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "16",
+    "translation": "",
+    "explanation": "端口号长16比特，取值范围是0〜65535。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q033",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 33,
+    "stem": "（原卷第(33)问）［原卷附图：TCP连接建立过程示意图］图中客户端为发起连接而发送的第一个数据包的名称是（ ）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "SYN",
+    "translation": "",
+    "explanation": "三次握手的第一步由通信发起方发送设置了SYN标志位的段，用于请求建立连接。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q034",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 34,
+    "stem": "（原卷第(34)问）［原卷附图：TCP连接建立过程示意图］图中通信发起方最后发送的、用于确认连接的数据包名称是（ ）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "ACK",
+    "translation": "",
+    "explanation": "三次握手的第三步由通信发起方发送设置了ACK标志位的段，确认连接建立；第二步对方回复的是同时设置SYN和ACK的段。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2024-q035",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2024",
+    "groupTitle": "2024 年期中",
+    "numberInGroup": 35,
+    "stem": "（原卷第(35)问）［原卷附图：TCP连接建立过程示意图］这个TCP连接建立过程被称为（ ）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "3ウェイハンドシェイク",
+    "translation": "",
+    "explanation": "TCP用“SYN → SYN+ACK → ACK”共三个数据包完成连接建立，称为三次握手。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2024.md",
+      "group": "2024 年期中",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q001",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 1,
+    "stem": "（原卷第(1)问）IPv4地址“172.215.60.8”属于A类〜E类中的哪一类？",
+    "options": [
+      {
+        "key": "A",
+        "text": "A类"
+      },
+      {
+        "key": "B",
+        "text": "B类"
+      },
+      {
+        "key": "C",
+        "text": "C类"
+      },
+      {
+        "key": "D",
+        "text": "D类"
+      },
+      {
+        "key": "E",
+        "text": "E类"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "B类",
+    "translation": "",
+    "explanation": "解析（卷面解法）：IPv4地址根据首字节（即第一个八位字节）来划分地址类别。A类0.0.0.0〜127.255.255.255（大型网络），B类128.0.0.0〜191.255.255.255（中型网络），C类192.0.0.0〜223.255.255.255（小型网络），D类224.0.0.0〜239.255.255.255（组播），E类240.0.0.0〜255.255.255.255（实验、保留用途）。“172.215.60.8”的首字节是172，在128〜191之间，因此属于B类地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q002",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 2,
+    "stem": "（原卷第(2)问）IPv4地址“172.215.60.8”的子网掩码设定为“/24”。请将该网络的网络地址用点分十进制形式写出。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "172.215.60.0",
+    "translation": "",
+    "explanation": "解析（卷面解法）：子网掩码“/24”意味着前24位是网络部分，即子网掩码为255.255.255.0。将地址与掩码按位求与，主机部分清零，得到网络地址172.215.60.0。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q003",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 3,
+    "stem": "（原卷第(3)问）如果希望(2)中的网络可以连接1000台计算机，则需要将子网掩码“/24”修改为多少以下？请写出该数值的最大值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "/22（掩码长度最大为22）",
+    "translation": "",
+    "explanation": "设主机位为h位，可用主机数为 $2^h-2$（去掉网络地址和广播地址）。$2^9-2=510<1000$，$2^{10}-2=1022\\ge 1000$，故至少需要10位主机位，掩码长度至多为32-10=22，即/22为满足要求的最大值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q004",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 4,
+    "stem": "（原卷第(4)问）H.323 に対応する説明はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一种使用IP协议传输语音数据的技术，将语音信号数字化，并通过信息压缩处理来减少传输的信息量"
+      },
+      {
+        "key": "B",
+        "text": "提供建立新的人际关系的平台，是一种会员制服务，通过拥有“个人主页”、“访问记录”等功能的网站来支持人与人之间的联系"
+      },
+      {
+        "key": "C",
+        "text": "原本在本地计算机上使用的服务组件（如软件、硬件等计算资源）现在通过网络提供，并可按需快速提供服务的一种形式"
+      },
+      {
+        "key": "D",
+        "text": "由ITU-T标准化的用于“呼叫控制”的协议，实施难度较大，且难与不同系统互操作"
+      },
+      {
+        "key": "E",
+        "text": "由IETF标准化的用于“呼叫控制”的协议，结构简单，并考虑与其他协议的协作"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "由ITU-T标准化的用于“呼叫控制”的协议，实施难度较大，且难与不同系统互操作",
+    "translation": "",
+    "explanation": "H.323是国际电信联盟远程通信标准组标准化的呼叫控制协议，实现复杂、互操作性差；E项描述的是互联网工程任务组标准化的SIP协议。（讲解页给出“(4) H.323 — 答案：D”。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q005",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 5,
+    "stem": "（原卷第(5)问）SIP に対応する説明はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一种使用IP协议传输语音数据的技术，将语音信号数字化，并通过信息压缩处理来减少传输的信息量"
+      },
+      {
+        "key": "B",
+        "text": "提供建立新的人际关系的平台，是一种会员制服务，通过拥有“个人主页”、“访问记录”等功能的网站来支持人与人之间的联系"
+      },
+      {
+        "key": "C",
+        "text": "原本在本地计算机上使用的服务组件（如软件、硬件等计算资源）现在通过网络提供，并可按需快速提供服务的一种形式"
+      },
+      {
+        "key": "D",
+        "text": "由ITU-T标准化的用于“呼叫控制”的协议，实施难度较大，且难与不同系统互操作"
+      },
+      {
+        "key": "E",
+        "text": "由IETF标准化的用于“呼叫控制”的协议，结构简单，并考虑与其他协议的协作"
+      }
+    ],
+    "answerKey": "E",
+    "answerText": "由IETF标准化的用于“呼叫控制”的协议，结构简单，并考虑与其他协议的协作",
+    "translation": "",
+    "explanation": "SIP是互联网工程任务组标准化的呼叫控制协议，结构简单、便于与其他协议配合；D项描述的是H.323协议。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q006",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 6,
+    "stem": "（原卷第(6)问）SNS に対応する説明はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一种使用IP协议传输语音数据的技术，将语音信号数字化，并通过信息压缩处理来减少传输的信息量"
+      },
+      {
+        "key": "B",
+        "text": "提供建立新的人际关系的平台，是一种会员制服务，通过拥有“个人主页”、“访问记录”等功能的网站来支持人与人之间的联系"
+      },
+      {
+        "key": "C",
+        "text": "原本在本地计算机上使用的服务组件（如软件、硬件等计算资源）现在通过网络提供，并可按需快速提供服务的一种形式"
+      },
+      {
+        "key": "D",
+        "text": "由ITU-T标准化的用于“呼叫控制”的协议，实施难度较大，且难与不同系统互操作"
+      },
+      {
+        "key": "E",
+        "text": "由IETF标准化的用于“呼叫控制”的协议，结构简单，并考虑与其他协议的协作"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "提供建立新的人际关系的平台，是一种会员制服务，通过拥有“个人主页”、“访问记录”等功能的网站来支持人与人之间的联系",
+    "translation": "",
+    "explanation": "社交网络服务是通过个人主页、访问记录等功能帮助人们建立和维持人际关系的会员制服务，对应B项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q007",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 7,
+    "stem": "（原卷第(7)问）VoIP に対応する説明はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一种使用IP协议传输语音数据的技术，将语音信号数字化，并通过信息压缩处理来减少传输的信息量"
+      },
+      {
+        "key": "B",
+        "text": "提供建立新的人际关系的平台，是一种会员制服务，通过拥有“个人主页”、“访问记录”等功能的网站来支持人与人之间的联系"
+      },
+      {
+        "key": "C",
+        "text": "原本在本地计算机上使用的服务组件（如软件、硬件等计算资源）现在通过网络提供，并可按需快速提供服务的一种形式"
+      },
+      {
+        "key": "D",
+        "text": "由ITU-T标准化的用于“呼叫控制”的协议，实施难度较大，且难与不同系统互操作"
+      },
+      {
+        "key": "E",
+        "text": "由IETF标准化的用于“呼叫控制”的协议，结构简单，并考虑与其他协议的协作"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "一种使用IP协议传输语音数据的技术，将语音信号数字化，并通过信息压缩处理来减少传输的信息量",
+    "translation": "",
+    "explanation": "IP语音技术就是把语音信号数字化并压缩后用IP协议传输的技术，对应A项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q008",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 8,
+    "stem": "（原卷第(8)问）云（クラウド）に対応する説明はどれか。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一种使用IP协议传输语音数据的技术，将语音信号数字化，并通过信息压缩处理来减少传输的信息量"
+      },
+      {
+        "key": "B",
+        "text": "提供建立新的人际关系的平台，是一种会员制服务，通过拥有“个人主页”、“访问记录”等功能的网站来支持人与人之间的联系"
+      },
+      {
+        "key": "C",
+        "text": "原本在本地计算机上使用的服务组件（如软件、硬件等计算资源）现在通过网络提供，并可按需快速提供服务的一种形式"
+      },
+      {
+        "key": "D",
+        "text": "由ITU-T标准化的用于“呼叫控制”的协议，实施难度较大，且难与不同系统互操作"
+      },
+      {
+        "key": "E",
+        "text": "由IETF标准化的用于“呼叫控制”的协议，结构简单，并考虑与其他协议的协作"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "原本在本地计算机上使用的服务组件（如软件、硬件等计算资源）现在通过网络提供，并可按需快速提供服务的一种形式",
+    "translation": "",
+    "explanation": "云把原来装在本机上的软硬件计算资源放到网络上按需提供、快速组合成服务，对应C项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q009",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 9,
+    "stem": "（原卷第(23)问）WWW（World Wide Web）是一个在1989年由（ ）开发的系统。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARP"
+      },
+      {
+        "key": "B",
+        "text": "CERN 欧洲核子研究中心"
+      },
+      {
+        "key": "C",
+        "text": "FTP 文件传输协议"
+      },
+      {
+        "key": "D",
+        "text": "HTML 超文本标记语言"
+      },
+      {
+        "key": "E",
+        "text": "HTTP 超文本传输协议"
+      },
+      {
+        "key": "F",
+        "text": "ICMP 网络层控制协议"
+      },
+      {
+        "key": "G",
+        "text": "IETF 互联网工程任务组"
+      },
+      {
+        "key": "H",
+        "text": "NSF 美国国家科学基金会"
+      },
+      {
+        "key": "I",
+        "text": "URL 统一资源定位符"
+      },
+      {
+        "key": "J",
+        "text": "UML 统一建模语言"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "CERN 欧洲核子研究中心",
+    "translation": "",
+    "explanation": "解析（卷面解法）：WWW是由蒂姆·伯纳斯-李（Tim Berners-Lee）于1989年在CERN（欧洲核子研究中心）开发的，用于共享科研信息。选项B为正确答案。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q010",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 10,
+    "stem": "（原卷第(24)问）（ ）是一种在下层使用TCP/IP的应用层协议，用于WWW服务器与WWW客户端之间的通信。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARP"
+      },
+      {
+        "key": "B",
+        "text": "CERN 欧洲核子研究中心"
+      },
+      {
+        "key": "C",
+        "text": "FTP 文件传输协议"
+      },
+      {
+        "key": "D",
+        "text": "HTML 超文本标记语言"
+      },
+      {
+        "key": "E",
+        "text": "HTTP 超文本传输协议"
+      },
+      {
+        "key": "F",
+        "text": "ICMP 网络层控制协议"
+      },
+      {
+        "key": "G",
+        "text": "IETF 互联网工程任务组"
+      },
+      {
+        "key": "H",
+        "text": "NSF 美国国家科学基金会"
+      },
+      {
+        "key": "I",
+        "text": "URL 统一资源定位符"
+      },
+      {
+        "key": "J",
+        "text": "UML 统一建模语言"
+      }
+    ],
+    "answerKey": "E",
+    "answerText": "HTTP 超文本传输协议",
+    "translation": "",
+    "explanation": "超文本传输协议（HTTP）是下层使用TCP/IP的应用层协议，用于万维网服务器与客户端之间的通信。（讲解页给出“(24) HTTP — 答案：E”。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q011",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 11,
+    "stem": "（原卷第(25)问）使用(24)传输的内容是用一种称为（ ）的语言编写的。该语言可以为文本、图片等元素添加指向同一台或不同服务器上其他内容的超链接。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARP"
+      },
+      {
+        "key": "B",
+        "text": "CERN 欧洲核子研究中心"
+      },
+      {
+        "key": "C",
+        "text": "FTP 文件传输协议"
+      },
+      {
+        "key": "D",
+        "text": "HTML 超文本标记语言"
+      },
+      {
+        "key": "E",
+        "text": "HTTP 超文本传输协议"
+      },
+      {
+        "key": "F",
+        "text": "ICMP 网络层控制协议"
+      },
+      {
+        "key": "G",
+        "text": "IETF 互联网工程任务组"
+      },
+      {
+        "key": "H",
+        "text": "NSF 美国国家科学基金会"
+      },
+      {
+        "key": "I",
+        "text": "URL 统一资源定位符"
+      },
+      {
+        "key": "J",
+        "text": "UML 统一建模语言"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "HTML 超文本标记语言",
+    "translation": "",
+    "explanation": "超文本标记语言（HTML）用于描述经HTTP传输的内容，可以给文本、图像等元素添加指向本站或其他服务器上其他内容的超链接。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q012",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 12,
+    "stem": "（原卷第(26)问）用于指定这些通过(24)传输的内容位置的标识符被称为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARP"
+      },
+      {
+        "key": "B",
+        "text": "CERN 欧洲核子研究中心"
+      },
+      {
+        "key": "C",
+        "text": "FTP 文件传输协议"
+      },
+      {
+        "key": "D",
+        "text": "HTML 超文本标记语言"
+      },
+      {
+        "key": "E",
+        "text": "HTTP 超文本传输协议"
+      },
+      {
+        "key": "F",
+        "text": "ICMP 网络层控制协议"
+      },
+      {
+        "key": "G",
+        "text": "IETF 互联网工程任务组"
+      },
+      {
+        "key": "H",
+        "text": "NSF 美国国家科学基金会"
+      },
+      {
+        "key": "I",
+        "text": "URL 统一资源定位符"
+      },
+      {
+        "key": "J",
+        "text": "UML 统一建模语言"
+      }
+    ],
+    "answerKey": "I",
+    "answerText": "URL 统一资源定位符",
+    "translation": "",
+    "explanation": "统一资源定位符（URL）是指定经HTTP传输的内容所在位置的标识符。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q013",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 13,
+    "stem": "简洁地说明 DNS 服务器的作用。（10分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "①将域名与IP地址进行对应（2分）；②回复客户端发送的与域名对应的IP地址（2分）；③如果DNS服务器自身没有该域名的信息，会向其他DNS服务器进行查询（2分）；④将查询到的答案暂时存储即缓存（2分）。回答更详细可加2分，每个错误扣1分。",
+    "translation": "",
+    "explanation": "DNS服务器的主要功能之一是将人类易于记忆的域名（例如www.example.com）转换为计算机能够识别的IP地址（例如192.0.2.1），这一过程称为域名解析。当客户端（例如浏览器）请求访问某个域名时，DNS服务器会查询其数据库，如果找到对应记录就把IP地址回复给客户端；如果自身没有该域名的信息，就会向其他DNS服务器发起查询，并把查询到的答案缓存起来，以便下次直接回复。（评分标准与加扣分规则转自讲解页。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-ruanguo-midterm-2025-q014",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-midterm-2025",
+    "groupTitle": "2025 年期中讲解",
+    "numberInGroup": 14,
+    "stem": "简洁地说明 TCP 通信中使用的 3 次握手的流程。（8分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "①通信开始的一方发送设置了SYN标志位的段（2分）；②对方发送设置了ACK和SYN标志位的段（2分）；③通信开始的一方发送设置了ACK标志位的段（2分）。回答更详细可加2分，每个错误扣1分。",
+    "translation": "",
+    "explanation": "TCP建立连接需要三次握手：首先由通信发起方发送SYN段请求建立连接；对方收到后回复同时设置SYN和ACK的段，表示同意并同步自己的序号；最后发起方再发送ACK段确认，连接就此建立。之后双方才能开始传输数据。（评分标准与加扣分规则转自讲解页。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "midterm-2025.md",
+      "group": "2025 年期中讲解",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q001",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 1,
+    "stem": "【单选题】以下哪项不属于常见的生成树协议？",
+    "options": [
+      {
+        "key": "A",
+        "text": "STP"
+      },
+      {
+        "key": "B",
+        "text": "RSTP"
+      },
+      {
+        "key": "C",
+        "text": "MSTP"
+      },
+      {
+        "key": "D",
+        "text": "PVST"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "PVST",
+    "translation": "",
+    "explanation": "解析：STP、RSTP、MSTP是常见生成树协议；PVST是Cisco私有的每VLAN生成树，不属于通用常见标准协议。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q002",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 2,
+    "stem": "【单选题】下面关于OSI参考模型的说法正确的是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "网络层的数据称为段（Segment）"
+      },
+      {
+        "key": "B",
+        "text": "物理层的数据单位为比特（Bit）"
+      },
+      {
+        "key": "C",
+        "text": "传输层的数据称为帧（Frame）"
+      },
+      {
+        "key": "D",
+        "text": "数据链路层的数据称为数据包（Packet）"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "物理层的数据单位为比特（Bit）",
+    "translation": "",
+    "explanation": "解析：OSI中物理层传输比特流；传输层常称段，网络层称包/分组，数据链路层称帧。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q003",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 3,
+    "stem": "【单选题】下列关于Easy IP描述不正确的是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "接口与ACL的关联属于Easy IP特性"
+      },
+      {
+        "key": "B",
+        "text": "地址转换过程中直接使用接口IP地址作为转换后的源地址"
+      },
+      {
+        "key": "C",
+        "text": "关联命令可在接口视图下使用 nat outbound acl-number"
+      },
+      {
+        "key": "D",
+        "text": "nat inbound acl-number 可用于Easy IP关联"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "nat inbound acl-number 可用于Easy IP关联",
+    "translation": "",
+    "explanation": "解析：Easy IP常在出接口通过nat outbound与ACL关联，使用出接口IP地址作为转换后的源地址；nat inbound不是Easy IP常用关联命令，因此D项不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q004",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 4,
+    "stem": "【单选题】下面哪个命令不是常用的故障诊断命令？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ping"
+      },
+      {
+        "key": "B",
+        "text": "tracert"
+      },
+      {
+        "key": "C",
+        "text": "telnet"
+      },
+      {
+        "key": "D",
+        "text": "display"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "telnet",
+    "translation": "",
+    "explanation": "解析：ping、tracert和display常用于连通性、路径和设备状态排查；telnet主要用于远程登录/远程管理，不属于典型故障诊断命令。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q005",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 5,
+    "stem": "【单选题】以下不属于交换机规格特性的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "端口数量"
+      },
+      {
+        "key": "B",
+        "text": "可扩展接口模块种类"
+      },
+      {
+        "key": "C",
+        "text": "支持网线类型"
+      },
+      {
+        "key": "D",
+        "text": "价格高低"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "价格高低",
+    "translation": "",
+    "explanation": "解析：端口数量、模块类型、支持介质属于规格参数；价格属于购买因素，不是技术规格特性。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q006",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 6,
+    "stem": "【单选题】ACL可以应用于网络设备指定接口上过滤数据包。ACL不可以用于：",
+    "options": [
+      {
+        "key": "A",
+        "text": "数据转发中，用来提高特定流量的转发速度"
+      },
+      {
+        "key": "B",
+        "text": "QoS中，对数据流量进行分类"
+      },
+      {
+        "key": "C",
+        "text": "NAT中，用来确定哪些数据可以通过NAT访问外部网络"
+      },
+      {
+        "key": "D",
+        "text": "路由策略中，用来匹配需要过滤的路由信息"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "数据转发中，用来提高特定流量的转发速度",
+    "translation": "",
+    "explanation": "解析：ACL用于匹配、过滤、分类流量，不能直接提高转发速度。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q007",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 7,
+    "stem": "【单选题】OSPF协议的协议号是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "88"
+      },
+      {
+        "key": "B",
+        "text": "89"
+      },
+      {
+        "key": "C",
+        "text": "179"
+      },
+      {
+        "key": "D",
+        "text": "520"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "89",
+    "translation": "",
+    "explanation": "解析：OSPF直接封装在IP中，协议号为89。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q008",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 8,
+    "stem": "【单选题】关于IPv6报头长度的描述正确的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "长度可变"
+      },
+      {
+        "key": "B",
+        "text": "长度固定，20字节"
+      },
+      {
+        "key": "C",
+        "text": "长度固定，60字节"
+      },
+      {
+        "key": "D",
+        "text": "长度固定，40字节"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "长度固定，40字节",
+    "translation": "",
+    "explanation": "解析：IPv6基本报头固定40字节；扩展功能通过扩展报头实现。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q009",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 9,
+    "stem": "【判断题】交换机使用端口速率来选择STP根桥。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：STP根桥由Bridge ID决定，Bridge ID由优先级和MAC地址组成，不由端口速率决定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q010",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 10,
+    "stem": "【判断题】在Windows命令行直接执行 ipconfig（不带参数）可以显示网卡适配器的全部信息。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：ipconfig只显示基本IP信息；显示全部详细信息应使用ipconfig /all。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q011",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 11,
+    "stem": "【判断题】可以在路由器的输入和输出两个方向上对IP包进行过滤。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：ACL/包过滤可以应用在接口入方向或出方向。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q012",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 12,
+    "stem": "【判断题】在OSPF协议报文中，LSAck报文的作用是应答LSR报文。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：LSAck用于确认收到的LSA/LSU；LSR是链路状态请求报文，不是LSAck的直接应答对象。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q013",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 13,
+    "stem": "【判断题】二层交换机只能配置MAC地址，不能配置IP地址。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：二层交换机可配置管理IP用于远程管理，但其转发仍主要依据MAC地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q014",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 14,
+    "stem": "【判断题】IPv6使用ARP协议进行地址解析。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：IPv6不使用ARP，而使用NDP（邻居发现协议）完成地址解析等功能。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q015",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 15,
+    "stem": "【判断题】ULA是IPv6私网地址，只能在内网中使用。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：ULA（Unique Local Address，FC00::/7）类似IPv4私有地址，通常用于本地/内部网络，不在公网全局路由。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q016",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 16,
+    "stem": "【判断题】IPv6使用NDP协议进行地址解析。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：NDP通过ICMPv6实现邻居发现、地址解析、路由器发现等功能。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q017",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 17,
+    "stem": "【判断题】RIP使用UDP协议承载，其端口号是520。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：RIPv1/RIPv2使用UDP 520端口；RIPv6使用UDP 521端口。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q018",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 18,
+    "stem": "【单选题】UDP协议和TCP协议头部的共同字段有：",
+    "options": [
+      {
+        "key": "A",
+        "text": "序列号"
+      },
+      {
+        "key": "B",
+        "text": "流量控制"
+      },
+      {
+        "key": "C",
+        "text": "源IP地址"
+      },
+      {
+        "key": "D",
+        "text": "校验和"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "校验和",
+    "translation": "",
+    "explanation": "解析：TCP和UDP首部都包含校验和；源IP地址属于IP首部，不属于TCP/UDP首部。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q019",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 19,
+    "stem": "【单选题】IPv4的TOS字段在IPv6中由哪个字段代替？",
+    "options": [
+      {
+        "key": "A",
+        "text": "标志位（Flags）"
+      },
+      {
+        "key": "B",
+        "text": "流量类型/流量类别（Traffic Class）"
+      },
+      {
+        "key": "C",
+        "text": "流标签（Flow Label）"
+      },
+      {
+        "key": "D",
+        "text": "没有相对应字段"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "流量类型/流量类别（Traffic Class）",
+    "translation": "",
+    "explanation": "解析：IPv6中的Traffic Class字段与IPv4 TOS/DS字段功能相近，用于区分服务/优先级。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q020",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 20,
+    "stem": "【单选题】高级访问控制列表的数字表示范围是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "1000-1999"
+      },
+      {
+        "key": "B",
+        "text": "2000-2999"
+      },
+      {
+        "key": "C",
+        "text": "3000-3999"
+      },
+      {
+        "key": "D",
+        "text": "4000-4069"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "3000-3999",
+    "translation": "",
+    "explanation": "解析：常见华为/H3C体系中基本ACL常用2000-2999，高级ACL常用3000-3999。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q021",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 21,
+    "stem": "【单选题】STP协议中选举根桥时具有最小表示值的网桥作为根桥。下列属于网桥ID组成部分的是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "网桥IP地址"
+      },
+      {
+        "key": "B",
+        "text": "网桥长度"
+      },
+      {
+        "key": "C",
+        "text": "网桥路径开销（Path Cost）"
+      },
+      {
+        "key": "D",
+        "text": "网桥优先级"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "网桥优先级",
+    "translation": "",
+    "explanation": "解析：Bridge ID由网桥优先级和MAC地址组成；路径开销用于端口角色/路径选择，不是Bridge ID组成部分。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q022",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 22,
+    "stem": "【判断题】RIP协议使用水平分割和毒性逆转等机制来避免路由环路。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：水平分割、毒性逆转、触发更新、抑制定时器等都用于缓解距离矢量路由环路问题。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q023",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 23,
+    "stem": "【判断题】三层交换机是直接通过物理接口来实现VLAN间路由的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：三层交换机通常通过VLANIF/SVI三层接口实现VLAN间路由，不是“直接通过物理接口”实现。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q024",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 24,
+    "stem": "【单选题】下列哪个不是OSPF协议报文？",
+    "options": [
+      {
+        "key": "A",
+        "text": "LSA"
+      },
+      {
+        "key": "B",
+        "text": "LSR"
+      },
+      {
+        "key": "C",
+        "text": "LSU"
+      },
+      {
+        "key": "D",
+        "text": "LSAck"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "LSA",
+    "translation": "",
+    "explanation": "解析：OSPF报文类型包括Hello、DD、LSR、LSU、LSAck；LSA是链路状态通告内容，不是报文类型名称。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q025",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 25,
+    "stem": "【单选题】DNS域名服务器能够完成域名到IP地址的解析，能够提供具体域名映射权威信息的服务器是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "本地域名服务器"
+      },
+      {
+        "key": "B",
+        "text": "主域名服务器"
+      },
+      {
+        "key": "C",
+        "text": "根域名服务器"
+      },
+      {
+        "key": "D",
+        "text": "授权域名服务器"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "授权域名服务器",
+    "translation": "",
+    "explanation": "解析：授权域名服务器保存某域名区域的权威记录，能够给出该域名的权威解析结果。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q026",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 26,
+    "stem": "【单选题】在路由器上进行NAT配置，正确的基本步骤是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "定义地址组"
+      },
+      {
+        "key": "B",
+        "text": "添加地址组成员"
+      },
+      {
+        "key": "C",
+        "text": "定义ACL匹配内网地址"
+      },
+      {
+        "key": "D",
+        "text": "在接口使用nat outbound与ACL和地址组关联"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "在接口使用nat outbound与ACL和地址组关联",
+    "translation": "",
+    "explanation": "解析：NAT配置通常先定义地址池/地址组，再用ACL匹配内网源地址，最后在出接口通过nat outbound进行关联并生效。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q027",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 27,
+    "stem": "【单选题】配置OSPF时，如果没有配置全局Router ID，优先选择规则正确的是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "存在配置IP地址的Loopback接口时，选择Loopback接口地址中最大的作为Router ID"
+      },
+      {
+        "key": "B",
+        "text": "存在Loopback接口时选择最小地址"
+      },
+      {
+        "key": "C",
+        "text": "存在物理接口时优先于Loopback选择最大地址"
+      },
+      {
+        "key": "D",
+        "text": "存在物理接口时选择最小地址"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "存在配置IP地址的Loopback接口时，选择Loopback接口地址中最大的作为Router ID",
+    "translation": "",
+    "explanation": "解析：Router ID优先取Loopback接口最大IP；没有Loopback时才取物理接口最大IP。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q028",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 28,
+    "stem": "【单选题】下列哪个不属于交换机的硬件结构？",
+    "options": [
+      {
+        "key": "A",
+        "text": "CPU"
+      },
+      {
+        "key": "B",
+        "text": "内存（RAM）"
+      },
+      {
+        "key": "C",
+        "text": "FLASH"
+      },
+      {
+        "key": "D",
+        "text": "显示器"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "显示器",
+    "translation": "",
+    "explanation": "解析：CPU、RAM、Flash是设备内部硬件组成；显示器不是交换机自身硬件结构。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q029",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 29,
+    "stem": "【单选题】以下哪项不是实现IPv4向IPv6过渡的基本技术？",
+    "options": [
+      {
+        "key": "A",
+        "text": "双栈技术"
+      },
+      {
+        "key": "B",
+        "text": "隧道技术"
+      },
+      {
+        "key": "C",
+        "text": "路由技术"
+      },
+      {
+        "key": "D",
+        "text": "翻译技术"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "路由技术",
+    "translation": "",
+    "explanation": "解析：IPv4/IPv6过渡常见三类为双栈、隧道、翻译；“路由技术”不是专门过渡技术类别。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q030",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 30,
+    "stem": "【单选题】下列哪个是合法的IPv6链路本地地址？",
+    "options": [
+      {
+        "key": "A",
+        "text": "FE80::1"
+      },
+      {
+        "key": "B",
+        "text": "FEC0::2"
+      },
+      {
+        "key": "C",
+        "text": "FF02::A001"
+      },
+      {
+        "key": "D",
+        "text": "FF02::1:FE00:0101:0202"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "FE80::1",
+    "translation": "",
+    "explanation": "解析：IPv6链路本地地址前缀为FE80::/10；FEC0曾为站点本地，FF02为多播。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q031",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 31,
+    "stem": "【单选题】以下哪个是IPv6链路本地地址？",
+    "options": [
+      {
+        "key": "A",
+        "text": "FC00::2E0:FCFF:FEEF:FEC"
+      },
+      {
+        "key": "B",
+        "text": "FE80::2E0:FCFF:FEEF:FEC"
+      },
+      {
+        "key": "C",
+        "text": "2000::2E0:FCFF:FEEF:FEC"
+      },
+      {
+        "key": "D",
+        "text": "FF02::2E0:FCFF:FEEF:FEC"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "FE80::2E0:FCFF:FEEF:FEC",
+    "translation": "",
+    "explanation": "解析：FE80::/10是链路本地地址范围。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q032",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 32,
+    "stem": "【判断题】IPv6里没有广播地址。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：IPv6取消广播，使用多播和任播等方式替代广播场景。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q033",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 33,
+    "stem": "【判断题】traceroute是Windows系统下命令行所使用的命令。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：Windows中常用命令是tracert；Linux/Unix中常用traceroute。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q034",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 34,
+    "stem": "【判断题】生成树协议STP通过配置BPDU计算生成树并传播拓扑改变信息。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：STP通过BPDU交换桥ID、路径开销等信息，完成根桥/端口角色选举并处理拓扑变化。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q035",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 35,
+    "stem": "【单选题】VLAN划分的方法中错误的是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "基于端口划分"
+      },
+      {
+        "key": "B",
+        "text": "基于MAC地址划分"
+      },
+      {
+        "key": "C",
+        "text": "基于端口属性划分"
+      },
+      {
+        "key": "D",
+        "text": "基于协议划分"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "基于端口属性划分",
+    "translation": "",
+    "explanation": "解析：常见VLAN划分方式包括基于端口、MAC地址、协议、子网等；“端口属性划分”不是常见分类。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q036",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 36,
+    "stem": "【单选题】如果在路由器上配置以太口的IP地址，应进入哪个视图？",
+    "options": [
+      {
+        "key": "A",
+        "text": "系统视图"
+      },
+      {
+        "key": "B",
+        "text": "用户视图"
+      },
+      {
+        "key": "C",
+        "text": "路由器以太网接口视图"
+      },
+      {
+        "key": "D",
+        "text": "路由协议视图"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "路由器以太网接口视图",
+    "translation": "",
+    "explanation": "解析：接口IP地址需要在对应的接口视图下配置。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q037",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 37,
+    "stem": "【判断题】RIPv6是针对IPv6的RIP版本。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：RIPv6是RIPng，用于IPv6网络。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q038",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 38,
+    "stem": "【判断题】必须先创建VLAN，才能将交换机接口配置到该VLAN中。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：一般需要先创建VLAN，再把端口加入该VLAN，否则配置可能失败或无效。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q039",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 39,
+    "stem": "【判断题】路由器根据IP报文中的目的IP地址查找路由表，并选择最长掩码匹配项指导报文转发。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：路由转发依据目的IP进行最长前缀匹配。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q040",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 40,
+    "stem": "【判断题】包过滤是由过滤规则决定对IP包丢弃或通过。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：包过滤根据ACL/过滤规则匹配结果决定允许或拒绝。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q041",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 41,
+    "stem": "【单选题】不属于端口类型的选项是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "MDI"
+      },
+      {
+        "key": "B",
+        "text": "MDI-X"
+      },
+      {
+        "key": "C",
+        "text": "MII"
+      },
+      {
+        "key": "D",
+        "text": "PORT"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "PORT",
+    "translation": "",
+    "explanation": "解析：MDI、MDI-X、MII是网络接口/介质接口相关概念；PORT只是“端口”的英文通称，不是具体端口类型。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 41
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q042",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 42,
+    "stem": "【单选题】SSH采用哪种协议和端口传输？",
+    "options": [
+      {
+        "key": "A",
+        "text": "TCP 23"
+      },
+      {
+        "key": "B",
+        "text": "UDP 23"
+      },
+      {
+        "key": "C",
+        "text": "TCP 22"
+      },
+      {
+        "key": "D",
+        "text": "TCP 24"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "TCP 22",
+    "translation": "",
+    "explanation": "解析：SSH默认使用TCP 22；Telnet默认使用TCP 23。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 42
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q043",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 43,
+    "stem": "【单选题】OSPF协议是基于什么算法的？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DVB"
+      },
+      {
+        "key": "B",
+        "text": "SPF"
+      },
+      {
+        "key": "C",
+        "text": "HASH"
+      },
+      {
+        "key": "D",
+        "text": "DES"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "SPF",
+    "translation": "",
+    "explanation": "解析：OSPF是链路状态路由协议，使用SPF（Dijkstra）算法计算最短路径树。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 43
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q044",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 44,
+    "stem": "【单选题】下面关于IPv6单播地址的描述正确的是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "全球单播地址的格式前缀为2000::/3"
+      },
+      {
+        "key": "B",
+        "text": "链路本地地址前缀为FE00::/12"
+      },
+      {
+        "key": "C",
+        "text": "站点本地地址前缀为FE00::/10"
+      },
+      {
+        "key": "D",
+        "text": "一个接口只能拥有唯一全局地址"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "全球单播地址的格式前缀为2000::/3",
+    "translation": "",
+    "explanation": "解析：IPv6全球单播地址常用前缀范围为2000::/3；链路本地是FE80::/10；一个接口可配置多个IPv6地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 44
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q045",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 45,
+    "stem": "【单选题】SIP协议通常使用哪种传输协议承载？",
+    "options": [
+      {
+        "key": "A",
+        "text": "UDP"
+      },
+      {
+        "key": "B",
+        "text": "TCP"
+      },
+      {
+        "key": "C",
+        "text": "IP"
+      },
+      {
+        "key": "D",
+        "text": "以上都不对"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "UDP",
+    "translation": "",
+    "explanation": "解析：SIP常见默认承载是UDP 5060，也可使用TCP/TLS等；若单选基础题通常选UDP。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 45
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q046",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 46,
+    "stem": "【判断题】在生成树协议IEEE 802.1D中，交换机ID最小的交换机会被选为根桥。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：根桥选举比较Bridge ID，数值越小越优先。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 46
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q047",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 47,
+    "stem": "【判断题】traceroute是Linux系统下命令行所使用的命令。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：Linux/Unix常用traceroute；Windows对应命令通常为tracert。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 47
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q048",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 48,
+    "stem": "【判断题】OSPF协议报文中，Hello报文的作用是发现和维护邻居节点。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：Hello报文用于邻居发现、邻接关系维护、DR/BDR选举等。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 48
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q049",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 49,
+    "stem": "【判断题】根据IPv6地址前缀，可将IPv6分为单播地址和多播地址。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：IPv6地址类型通常包括单播、任播、多播；题干少了任播。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 49
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q050",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 50,
+    "stem": "【判断题】IPv6取消了广播地址，使用任播地址替代广播。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：IPv6取消广播，很多广播场景由多播替代；任播用于到达一组节点中“最近”的一个。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 50
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q051",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 51,
+    "stem": "【判断题】命令 port trunk allow-pass vlan all 的作用是允许所有VLAN通过Trunk端口。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：该命令用于在Trunk端口放行所有VLAN。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 51
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q052",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 52,
+    "stem": "【判断题】当路由出现环路时，可能会导致路由器CPU和内存消耗增大。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：路由环路会造成重复转发、报文循环、控制报文增加，从而消耗设备资源。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 52
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q053",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 53,
+    "stem": "【判断题】端口速率配置命令为 [Huawei-GigabitEthernet1/0/1] speed {10 | 100 | 1000 | auto-negotiation}。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：常见命令形式为speed 10/100/1000/auto等，题干中的auto-negotiation写法不属于常见完整命令格式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 53
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q054",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 54,
+    "stem": "【判断题】IP地址172.15.1.68对应的自然分类网段包含的可用主机地址数为65535。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：172.15.1.68是B类地址，自然掩码/16，可用主机数为2^16-2=65534。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 54
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q055",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 55,
+    "stem": "【判断题】在OSPF协议中，一台路由器既可能是骨干路由器，也可能是区域边界路由器。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：连接骨干区域Area 0且同时连接其他区域的路由器就是ABR，也属于骨干路由器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 55
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q056",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 56,
+    "stem": "【判断题】交换机配置后必须执行save并重启设备，任意视图下运行display saved-configuration才会有显示。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：执行save保存后即可查看已保存配置，不一定需要重启设备。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 56
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q057",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 57,
+    "stem": "【判断题】IPv6地址中不能出现两个“::”。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：“::”用于压缩连续0字段，一个IPv6地址中只能出现一次，否则无法确定压缩了多少位。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 57
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q058",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 58,
+    "stem": "【判断题】同一交换机不同VLAN接口的IP地址不能相同。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析：不同三层VLAN接口不能配置完全相同IP，否则会产生地址冲突和路由歧义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 58
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q059",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 59,
+    "stem": "【判断题】RIP协议是一种链路状态路由协议。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "解析：RIP是距离矢量路由协议，不是链路状态协议。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 59
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q060",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 60,
+    "stem": "【单选题】交换机从端口接收到一个数据帧后，根据帧头部中的哪个字段查找MAC地址表进行转发？",
+    "options": [
+      {
+        "key": "A",
+        "text": "目的MAC地址"
+      },
+      {
+        "key": "B",
+        "text": "源MAC地址"
+      },
+      {
+        "key": "C",
+        "text": "目的IP地址"
+      },
+      {
+        "key": "D",
+        "text": "源IP地址"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "目的MAC地址",
+    "translation": "",
+    "explanation": "解析：交换机转发时根据目的MAC查找MAC地址表；源MAC主要用于学习。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 60
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q061",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 61,
+    "stem": "【单选题】IPv6基本报头长度为多少Byte？",
+    "options": [
+      {
+        "key": "A",
+        "text": "40"
+      },
+      {
+        "key": "B",
+        "text": "48"
+      },
+      {
+        "key": "C",
+        "text": "32"
+      },
+      {
+        "key": "D",
+        "text": "64"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "40",
+    "translation": "",
+    "explanation": "解析：IPv6基本报头固定40字节。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 61
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q062",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 62,
+    "stem": "【单选题】一台交换机收到带VLAN标签的数据帧，但MAC地址表中查不到目的MAC地址，则处理行为是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "向所有端口广播"
+      },
+      {
+        "key": "B",
+        "text": "向该VLAN内除接收端口外的所有端口泛洪"
+      },
+      {
+        "key": "C",
+        "text": "向所有Access端口广播"
+      },
+      {
+        "key": "D",
+        "text": "丢弃"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "向该VLAN内除接收端口外的所有端口泛洪",
+    "translation": "",
+    "explanation": "解析：未知单播帧会在所属VLAN内泛洪，不会跨VLAN泛洪。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 62
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q063",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 63,
+    "stem": "【单选题】端口工作模式（双工模式）配置命令是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "[H3C-Ethernet1/0/1] duplex {full | half | auto}"
+      },
+      {
+        "key": "B",
+        "text": "[H3C-Ethernet1/0/1] display {full | half | auto}"
+      },
+      {
+        "key": "C",
+        "text": "[H3C] undo {full | half | auto}"
+      },
+      {
+        "key": "D",
+        "text": "[H3C] duplex {full | half | auto}"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "[H3C-Ethernet1/0/1] duplex {full | half | auto}",
+    "translation": "",
+    "explanation": "解析：双工模式应在接口视图下使用duplex命令配置。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 63
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q064",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 64,
+    "stem": "【单选题】以下关于地址池与ACL的关联描述错误的是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "地址池是MAC地址的集合"
+      },
+      {
+        "key": "B",
+        "text": "内部网络访问外部网络时可根据ACL判断是否允许"
+      },
+      {
+        "key": "C",
+        "text": "根据定义的关联找到对应地址池"
+      },
+      {
+        "key": "D",
+        "text": "把源地址转换成地址池中的某个地址"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "地址池是MAC地址的集合",
+    "translation": "",
+    "explanation": "解析：NAT地址池是公网/转换IP地址的集合，不是MAC地址集合。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 64
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q065",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 65,
+    "stem": "【多选题】下列哪些是OSPF协议报文？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "DD"
+      },
+      {
+        "key": "B",
+        "text": "LSR"
+      },
+      {
+        "key": "C",
+        "text": "LSU"
+      },
+      {
+        "key": "D",
+        "text": "Hello、LSAck"
+      }
+    ],
+    "answerKey": "ABCD",
+    "answerText": "DD、LSR、LSU、Hello、LSAck",
+    "translation": "",
+    "explanation": "解析：OSPF共有Hello、DD、LSR、LSU、LSAck五类报文，本题四个选项所列均为OSPF报文，故全选。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 65
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q066",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 66,
+    "stem": "【单选题】对生成树端口优先级规则中port-priority参数描述不正确的是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "该参数用于标识所设定的port优先级"
+      },
+      {
+        "key": "B",
+        "text": "该参数是连续的"
+      },
+      {
+        "key": "C",
+        "text": "该参数范围为0-240"
+      },
+      {
+        "key": "D",
+        "text": "该参数步长为16"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "该参数是连续的",
+    "translation": "",
+    "explanation": "解析：STP端口优先级范围通常为0-240，步长16，因此不是连续任意取值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 66
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q067",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 67,
+    "stem": "【单选题】某公司网络管理员需要将C类网络211.10.10.0划分为最少8个子网，应采用多少位子网掩码？",
+    "options": [
+      {
+        "key": "A",
+        "text": "28"
+      },
+      {
+        "key": "B",
+        "text": "26"
+      },
+      {
+        "key": "C",
+        "text": "27"
+      },
+      {
+        "key": "D",
+        "text": "29"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "27",
+    "translation": "",
+    "explanation": "解析：C类默认/24，至少8个子网需要借3位，得到/27。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 67
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q068",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 68,
+    "stem": "【单选题】在接口上应用ACL的描述错误的是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "在一个接口的一个方向上可以配置多个ACL"
+      },
+      {
+        "key": "B",
+        "text": "匹配规则从acl-number大的ACL开始"
+      },
+      {
+        "key": "C",
+        "text": "缺省情况下按配置顺序匹配"
+      },
+      {
+        "key": "D",
+        "text": "缺省情况下也可能按“深度优先”顺序匹配"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "在一个接口的一个方向上可以配置多个ACL",
+    "translation": "",
+    "explanation": "解析：一般同一接口同一方向只能应用一个ACL进行包过滤，因此A错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 68
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q069",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 69,
+    "stem": "【单选题】关闭OSPF进程的命令是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "用户视图 undo ospf"
+      },
+      {
+        "key": "B",
+        "text": "系统视图 undo ospf"
+      },
+      {
+        "key": "C",
+        "text": "用户视图 ospf disable"
+      },
+      {
+        "key": "D",
+        "text": "系统视图 ospf disable"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "系统视图 undo ospf",
+    "translation": "",
+    "explanation": "解析：OSPF进程在系统视图下创建/删除，关闭进程通常使用undo ospf。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 69
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q070",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 70,
+    "stem": "【单选题】下列关于IPv6中的RA和RS报文说法正确的是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "RS用于请求地址后缀信息"
+      },
+      {
+        "key": "B",
+        "text": "RS用于回复地址前缀信息"
+      },
+      {
+        "key": "C",
+        "text": "RA用于回复地址前缀信息"
+      },
+      {
+        "key": "D",
+        "text": "RA用于请求地址后缀信息"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "RA用于回复地址前缀信息",
+    "translation": "",
+    "explanation": "解析：RS是Router Solicitation，用于请求路由器通告；RA是Router Advertisement，用于通告前缀、默认网关等信息。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 70
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q071",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 71,
+    "stem": "【单选题】DHCPv6中消息通常采用组播方式发送。当DHCP客户端发送地址请求消息时，源地址为链路本地地址，目的地址为：",
+    "options": [
+      {
+        "key": "A",
+        "text": "FF05::1:3"
+      },
+      {
+        "key": "B",
+        "text": "FF0B::1:3"
+      },
+      {
+        "key": "C",
+        "text": "FF02::1:2"
+      },
+      {
+        "key": "D",
+        "text": "FE80::1:3"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "FF02::1:2",
+    "translation": "",
+    "explanation": "解析：DHCPv6客户端通常向All_DHCP_Relay_Agents_and_Servers组播地址FF02::1:2发送请求。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 71
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-network-ruanguo-shangji-q072",
+    "category": "sophomore-network-ruanguo",
+    "groupId": "sophomore-network-ruanguo-shangji",
+    "groupTitle": "上机题",
+    "numberInGroup": 72,
+    "stem": "【单选题】IPv6报文由什么组成？",
+    "options": [
+      {
+        "key": "A",
+        "text": "由IPv6报头和上层协议数据单元组成"
+      },
+      {
+        "key": "B",
+        "text": "由IPv6报头和扩展报头组成"
+      },
+      {
+        "key": "C",
+        "text": "由IPv6报头组成"
+      },
+      {
+        "key": "D",
+        "text": "由IPv6基本报头、扩展报头和上层协议数据单元组成"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "由IPv6基本报头、扩展报头和上层协议数据单元组成",
+    "translation": "",
+    "explanation": "解析：完整IPv6报文由基本报头、可选扩展报头以及上层协议数据单元组成。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "shangji.md",
+      "group": "上机题",
+      "position": 72
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  }
+]

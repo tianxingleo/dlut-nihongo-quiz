@@ -1,0 +1,25 @@
+{
+  "category": "sophomore-digital",
+  "papers": [
+    "exam-c",
+    "exam-2020",
+    "exam-2021",
+    "exam-2017"
+  ],
+  "questions": 52,
+  "groups": [
+    "C卷期末试题",
+    "2020年期末试题·数字部分",
+    "2021年期末试题·数字部分",
+    "2017年期末回忆版·数字部分"
+  ],
+  "questionTypes": {
+    "single": 7,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 45
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T12:48:20.671Z"
+}

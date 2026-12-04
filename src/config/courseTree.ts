@@ -336,6 +336,223 @@ export const COURSE_TREE: TreeNode[] = [
       },
     ],
   },
+  {
+    type: 'group',
+    key: 'sophomore',
+    label: '大二基础必修',
+    icon: '二',
+    children: [
+      {
+        type: 'group',
+        key: 'sophomore-software',
+        label: '软件核心',
+        children: [
+          {
+            type: 'leaf',
+            key: 'sophomore-os-ruanguo',
+            label: '操作系统（软国）',
+            category: 'sophomore-os-ruanguo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-network-ruanguo',
+            label: '计算机网络（软国）',
+            category: 'sophomore-network-ruanguo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-db-ruanguo',
+            label: '数据库系统（软国）',
+            category: 'sophomore-db-ruanguo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-arch-ruanguo',
+            label: '计算机组成与结构（软国）',
+            category: 'sophomore-arch-ruanguo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-discrete-ruanguo',
+            label: '离散数学（软国）',
+            category: 'sophomore-discrete-ruanguo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-prob-ruanguo',
+            label: '概率与统计（软国）',
+            category: 'sophomore-prob-ruanguo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-numerical-ruanguo',
+            label: '数值分析（软国）',
+            category: 'sophomore-numerical-ruanguo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-se-ruanguo',
+            label: '软件工程（软国）',
+            category: 'sophomore-se-ruanguo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-mathphys-ruanguo',
+            label: '数学物理方法（软国）',
+            category: 'sophomore-mathphys-ruanguo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-ds',
+            label: '数据结构与算法',
+            category: 'sophomore-ds',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-os',
+            label: '操作系统',
+            category: 'sophomore-os',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-network',
+            label: '计算机网络',
+            category: 'sophomore-network',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-db',
+            label: '数据库系统',
+            category: 'sophomore-db',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-arch',
+            label: '计算机组织与结构',
+            category: 'sophomore-arch',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-discrete-2',
+            label: '离散数学2',
+            category: 'sophomore-discrete-2',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-math-cs',
+            label: '计算机数学基础',
+            category: 'sophomore-math-cs',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-prob',
+            label: '概率论与数理统计',
+            category: 'sophomore-prob',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-physics-ruanguo',
+            label: '大学物理（软国）',
+            category: 'sophomore-physics-ruanguo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-java',
+            label: 'Java高级编程与应用',
+            category: 'sophomore-java',
+          },
+        ],
+      },
+      {
+        type: 'group',
+        key: 'sophomore-physics',
+        label: '物理电子',
+        children: [
+          {
+            type: 'leaf',
+            key: 'sophomore-physics-a2',
+            label: '大学物理A2',
+            category: 'sophomore-physics-a2',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-analog',
+            label: '模拟电路',
+            category: 'sophomore-analog',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-digital',
+            label: '数字电路与系统',
+            category: 'sophomore-digital',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-semiconductor',
+            label: '半导体物理',
+            category: 'sophomore-semiconductor',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-solid',
+            label: '固体物理',
+            category: 'sophomore-solid',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-thermo',
+            label: '热力学与统计物理',
+            category: 'sophomore-thermo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-microfab',
+            label: '微电子工艺',
+            category: 'sophomore-microfab',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-ic-env',
+            label: '集成电路工艺与环境',
+            category: 'sophomore-ic-env',
+          },
+        ],
+      },
+      {
+        type: 'group',
+        key: 'sophomore-general',
+        label: '语言思政',
+        children: [
+          {
+            type: 'leaf',
+            key: 'sophomore-japanese-ruanguo',
+            label: '日语（软国）',
+            category: 'sophomore-japanese-ruanguo',
+          },
+          {
+            type: 'leaf',
+            key: 'sophomore-mao',
+            label: '毛泽东思想和中国特色社会主义理论体系概论',
+            category: 'sophomore-mao',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    type: 'group',
+    key: 'junior-major',
+    label: '大三专业课',
+    icon: '三',
+    children: [
+      {
+        type: 'leaf',
+        key: 'ai-basics',
+        label: '人工智能基础',
+        category: 'ai-basics',
+      },
+    ],
+  },
 ]
 
 export function findLeafByKey(key: string): TreeNode | undefined {

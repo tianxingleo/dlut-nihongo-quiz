@@ -1,0 +1,54 @@
+{
+ "course": "计算机数学基础",
+ "key": "sophomore-math-cs",
+ "files": [
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机数学基础/exam_2021_期末/计数期末2021.pdf",
+   "name": "计数期末2021.pdf",
+   "id": "rqhq6ji5vpxz",
+   "size": 2735138,
+   "local": "data\\downloads\\sophomore\\计算机数学基础\\exam_2021_期末\\计数期末2021.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机数学基础/exam_2022_期末/具体数学2022期末真题回忆版 .pDf",
+   "name": "具体数学2022期末真题回忆版 .pDf",
+   "id": "a6k2jeiakfyj",
+   "size": 948241,
+   "local": "data\\downloads\\sophomore\\计算机数学基础\\exam_2022_期末\\具体数学2022期末真题回忆版 .pDf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机数学基础/exam_2022_期末/具体数学2022期末答案.pdf",
+   "name": "具体数学2022期末答案.pdf",
+   "id": "w8vt9hkz68wn",
+   "size": 3915462,
+   "local": "data\\downloads\\sophomore\\计算机数学基础\\exam_2022_期末\\具体数学2022期末答案.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机数学基础/exam_2025_期末/计数25年题（不全）.pdf",
+   "name": "计数25年题（不全）.pdf",
+   "id": "e82tsm3ipfk1",
+   "size": 760297,
+   "local": "data\\downloads\\sophomore\\计算机数学基础\\exam_2025_期末\\计数25年题（不全）.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机数学基础/exam_2026_期末/2026年(2024级)计算机数学基础期末试题(主观题部分).pdf",
+   "name": "2026年(2024级)计算机数学基础期末试题(主观题部分).pdf",
+   "id": "aefsdgf8ufy9",
+   "size": 1069351,
+   "local": "data\\downloads\\sophomore\\计算机数学基础\\exam_2026_期末\\2026年(2024级)计算机数学基础期末试题(主观题部分).pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机数学基础/复习资料 笔记等/作业题汇总.pdf",
+   "name": "作业题汇总.pdf",
+   "id": "dhdscx61phqu",
+   "size": 1379703,
+   "local": "data\\downloads\\sophomore\\计算机数学基础\\复习资料 笔记等\\作业题汇总.pdf",
+   "status": "downloaded"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "sophomore-physics-a2",
+  "papers": [
+    "exam-2023a",
+    "exam-2024b",
+    "final-08-21",
+    "hw-answers",
+    "unit-tests"
+  ],
+  "questions": 523,
+  "groups": [
+    "2023年1月期末A卷",
+    "2024年1月期末B卷（A卷同题合收）",
+    "2008—2021年期末真题合集",
+    "作业25—44参考答案详解",
+    "学习通单元测验五章合集"
+  ],
+  "questionTypes": {
+    "single": 66,
+    "multi": 3,
+    "judgement": 56,
+    "fill": 398
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T17:06:01.639Z"
+}

@@ -1,0 +1,39 @@
+{
+  "category": "sophomore-physics-ruanguo",
+  "papers": [
+    "exam-2023a2",
+    "exam-2024a2",
+    "exam-ise-b",
+    "exam-ise-fragments",
+    "hw-test",
+    "hw-topic-01",
+    "hw-topic-02",
+    "hw-topic-03-1",
+    "hw-topic-03-2",
+    "hw-topic-04",
+    "hw-topic-05-06"
+  ],
+  "questions": 144,
+  "groups": [
+    "2023年1月大学物理A2期末A卷",
+    "2024年1月大学物理A2期末A卷",
+    "学院英文期末B卷（原第12题照片截断未收）",
+    "英文试卷残页（波动光学，原第18、19题照片截断未收）",
+    "随堂测验作业",
+    "Topic 01 作业（物理学导论）",
+    "Topic 02 作业（力学）",
+    "Topic 03 作业·电磁学（一）",
+    "Topic 03 作业·电磁学（二）",
+    "Topic 04 作业（热学）",
+    "Topic 05/06 作业（振动波动与光学）"
+  ],
+  "questionTypes": {
+    "single": 15,
+    "multi": 0,
+    "judgement": 20,
+    "fill": 109
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T10:44:25.903Z"
+}

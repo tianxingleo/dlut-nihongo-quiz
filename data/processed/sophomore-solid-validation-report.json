@@ -1,0 +1,21 @@
+{
+  "category": "sophomore-solid",
+  "papers": [
+    "exam-2025",
+    "midterm-2024"
+  ],
+  "questions": 50,
+  "groups": [
+    "2025年半导体物理期中A卷",
+    "2024年半导体物理期中A卷"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 50
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T11:44:01.487Z"
+}

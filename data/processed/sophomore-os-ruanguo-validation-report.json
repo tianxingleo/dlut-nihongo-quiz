@@ -1,0 +1,27 @@
+{
+  "category": "sophomore-os-ruanguo",
+  "papers": [
+    "exam-2020",
+    "exam-2021",
+    "exam-2023",
+    "exercise-2021",
+    "hw"
+  ],
+  "questions": 292,
+  "groups": [
+    "2020年期末真题C卷",
+    "2021年期末真题B卷",
+    "2023年期末真题A卷",
+    "2021年各章小练习",
+    "课后作业题"
+  ],
+  "questionTypes": {
+    "single": 209,
+    "multi": 1,
+    "judgement": 40,
+    "fill": 42
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T10:08:30.083Z"
+}

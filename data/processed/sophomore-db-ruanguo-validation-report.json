@@ -1,0 +1,21 @@
+{
+  "category": "sophomore-db-ruanguo",
+  "papers": [
+    "exam",
+    "exercise"
+  ],
+  "questions": 50,
+  "groups": [
+    "期末考试真题",
+    "EMP/DEPT上机练习32题"
+  ],
+  "questionTypes": {
+    "single": 9,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 41
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T09:53:14.934Z"
+}

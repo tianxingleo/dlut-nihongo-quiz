@@ -1,0 +1,21 @@
+{
+  "category": "sophomore-ds",
+  "papers": [
+    "exam-2020",
+    "exam-2026"
+  ],
+  "questions": 39,
+  "groups": [
+    "2020年期末试卷A卷",
+    "2026年期末试题（2024级）"
+  ],
+  "questionTypes": {
+    "single": 18,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 21
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T10:30:38.677Z"
+}

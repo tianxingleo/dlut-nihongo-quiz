@@ -1,0 +1,1123 @@
+[
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q001",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 1,
+    "stem": "假设 $x_1=4.8675$，$x_2=4.08675$，$x_3=0.08675$ 是由四舍五入得到的近似数，求下列各近似数的误差限：\n（1）$x_1+x_2+x_3$；（2）$x_1x_2$；（3）$x_1/x_2$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$6\\times 10^{-5}$；（2）$2.28675\\times 10^{-4}$；（3）$1.3692\\times 10^{-5}$。",
+    "translation": "",
+    "explanation": "由四舍五入规则，各近似数的绝对误差限为 $|e(x_1)|\\le \\frac{1}{2}\\times 10^{-4}$，$|e(x_2)|\\le \\frac{1}{2}\\times 10^{-5}$，$|e(x_3)|\\le \\frac{1}{2}\\times 10^{-5}$。\n\n（1）由 $e(x_1+x_2+x_3)=e(x_1)+e(x_2)+e(x_3)$ 得 $|e(x_1+x_2+x_3)|\\le |e(x_1)|+|e(x_2)|+|e(x_3)|\\le \\frac{1}{2}\\times 10^{-4}+\\frac{1}{2}\\times 10^{-5}+\\frac{1}{2}\\times 10^{-5}=6\\times 10^{-5}$。\n\n（2）由 $e(x_1x_2)\\approx x_2e(x_1)+x_1e(x_2)$ 得 $|e(x_1x_2)|\\le x_2|e(x_1)|+x_1|e(x_2)|\\le 4.08675\\times\\frac{1}{2}\\times 10^{-4}+4.8675\\times\\frac{1}{2}\\times 10^{-5}=2.28675\\times 10^{-4}$。\n\n（3）由 $e\\left(\\frac{x_1}{x_2}\\right)\\approx \\frac{1}{x_2}e(x_1)-\\frac{x_1}{x_2^2}e(x_2)$ 得 $\\left|e\\left(\\frac{x_1}{x_2}\\right)\\right|\\le \\frac{1}{x_2}|e(x_1)|+\\frac{x_1}{x_2^2}|e(x_2)|\\le \\frac{1}{4.08675}\\times\\frac{1}{2}\\times 10^{-4}+\\frac{4.8675}{4.08675^2}\\times\\frac{1}{2}\\times 10^{-5}\\le 1.3692\\times 10^{-5}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q002",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 2,
+    "stem": "说明把相对误差的计算公式 $e_r(x^*)=\\frac{e^*}{x}=\\frac{x^*-x}{x}$ 用公式 $\\frac{e^*}{x^*}=\\frac{x^*-x}{x^*}$ 来代替的合理性，并指出这种替代的条件。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两公式之差为相对误差的二阶小量，当 $x^*$ 充分接近 $x$（相对误差很小）时可用 $\\frac{x^*-x}{x^*}$ 代替 $\\frac{x^*-x}{x}$。",
+    "translation": "",
+    "explanation": "设 $x$ 为精确值，$x^*$ 为其近似值，记 $e_r(x)=\\frac{x^*-x}{x}$，$\\bar e_r(x)=\\frac{x^*-x}{x^*}$，$e(x)=x^*-x$。则\n\n$$e_r-\\bar e_r=\\frac{x^*-x}{x}-\\frac{x^*-x}{x^*}=\\left(\\frac{1}{x}-\\frac{1}{x^*}\\right)(x^*-x)=\\frac{(x^*-x)^2}{xx^*}。$$\n\n一方面 $e_r-\\bar e_r=\\left(\\frac{x^*-x}{x^*}\\right)^2\\cdot\\frac{x^*}{x}=\\bar e_r^2\\cdot\\frac{x^*}{x^*-e(x)}=\\bar e_r^2\\cdot\\frac{1}{1-\\frac{e(x)}{x^*}}=\\frac{\\bar e_r^2}{1-\\bar e_r}$；另一方面 $e_r-\\bar e_r=\\left(\\frac{x^*-x}{x}\\right)^2\\cdot\\frac{x}{x^*}=e_r^2\\cdot\\frac{x}{x+e(x)}=e_r^2\\cdot\\frac{1}{1+\\frac{e(x)}{x}}=\\frac{e_r^2}{1+e_r}$。\n\n即 $e_r-\\bar e_r=\\frac{\\bar e_r^2}{1-\\bar e_r}=\\frac{e_r^2}{1+e_r}$。当相对误差很小时，两公式之差是相对误差的二阶小量，可以忽略，因此用分母为近似值 $x^*$ 的公式代替是合理的。替代的条件是 $x^*$ 与精确值 $x$ 充分接近（相对误差远小于 $1$）；此时精确值 $x$ 未知，用已知的近似值 $x^*$ 作分母也更便于计算。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q003",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 3,
+    "stem": "设 $y_0=28$，按递推公式\n$$y_n=y_{n-1}-\\frac{1}{100}\\sqrt{783}，\\quad n=1,2,\\cdots$$\n计算到 $y_{100}$，若取 $\\sqrt{783}\\approx 27.982$（5位有效数字），试问计算到 $y_{100}$ 将有多大误差？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$|e_{100}|\\le \\frac{1}{2}\\times 10^{-3}$。",
+    "translation": "",
+    "explanation": "记精确递推为 $y_n=y_{n-1}-\\frac{1}{100}\\sqrt{783}$（$y_0=28$），实际计算为 $y_n^*=y_{n-1}^*-\\frac{1}{100}\\times 27.982$（$y_0^*=28$）。记 $e_n=y_n-y_n^*$，两式相减得 $e_0=0$，$e_n=e_{n-1}-\\frac{1}{100}\\times(\\sqrt{783}-27.982)$。\n\n递推可得 $e_n=-\\frac{n}{100}(\\sqrt{783}-27.982)$，故 $e_{100}=-(\\sqrt{783}-27.982)$。因为 $27.982$ 是 5 位有效数字的近似值，$|\\sqrt{783}-27.982|\\le \\frac{1}{2}\\times 10^{-3}$，所以 $|e_{100}|\\le \\frac{1}{2}\\times 10^{-3}$，即计算到 $y_{100}$ 的误差不超过 $0.5\\times 10^{-3}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q004",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 4,
+    "stem": "证明对任意初始值 $x_0\\in\\left[\\frac{1}{3},1\\right]$，由不动点迭代 $x_{k+1}=2^{-x_k}$，$k=0,1,2,\\cdots$，产生的序列 $\\{x_k\\}$ 都收敛于方程 $x=2^{-x}$ 在 $\\left[\\frac{1}{3},1\\right]$ 的唯一根 $p$。若要求 $p$ 的近似值的误差不超过 $10^{-4}$（取初始值 $x_0=\\frac{2}{3}$），试估计迭代次数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "迭代收敛；取 $L=0.55015$ 时迭代 12 次可使误差不超过 $10^{-4}$。",
+    "translation": "",
+    "explanation": "对迭代法 $x_{k+1}=\\varphi(x_k)=2^{-x_k}$，有 $\\varphi(x)=2^{-x}$，$\\varphi'(x)=-2^{-x}\\ln 2$。当 $x\\in\\left[\\frac{1}{3},1\\right]$ 时 $|\\varphi'(x)|=|-2^{-x}\\ln 2|\\in[0.34657,0.55015]$，故 $|\\varphi'(x)|\\le 0.87331<1$，取 $L=0.55015$。又 $\\varphi$ 在该区间上连续且 $\\varphi(x)\\in\\left[\\frac{1}{2},2^{-1/3}\\right]\\subset\\left[\\frac{1}{3},1\\right]$，由不动点迭代收敛定理，对任意 $x_0\\in\\left[\\frac{1}{3},1\\right]$，序列 $\\{x_k\\}$ 都收敛于 $x=2^{-x}$ 在该区间内的唯一根 $p$。\n\n取 $x_0=\\frac{2}{3}$，则 $x_1=2^{-x_0}=2^{-\\frac{2}{3}}\\approx 0.62996$。为使 $|x_k-p|\\le\\frac{L^k}{1-L}|x_1-x_0|<10^{-4}$，只需 $k>\\frac{\\lg 10^{-4}-\\lg\\frac{|x_1-x_0|}{1-L}}{\\lg L}\\approx\\frac{-4-\\lg\\left(\\frac{0.66667-0.62996}{1-0.87331}\\right)}{\\lg 0.55015}\\approx 11.22$。取 $k=12$，于是迭代 12 次必可使近似解的误差不超过 $10^{-4}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q005",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 5,
+    "stem": "证明：设 $\\varphi(x)$ 在 $[a,b]$ 上连续可微，且 $0<\\varphi'(x)<1$，$x=\\varphi(x)$ 在 $[a,b]$ 上有根 $x^*$，$x_0\\in[a,b]$，但 $x_0\\ne x^*$，则由\n$$x_{k+1}=\\varphi(x_k)，\\quad k=0,1,2\\cdots$$\n产生的迭代序列 $\\{x_k\\}$ 单调收敛于 $x^*$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "证明如下，序列单调有界故收敛于不动点 $x^*$。",
+    "translation": "",
+    "explanation": "因为 $x=\\varphi(x)$ 在 $[a,b]$ 上有根 $x^*$，故有 $x^*=\\varphi(x^*)$。设 $x^*<x_0\\le b$，则由 $x_1-x^*=\\varphi(x_0)-\\varphi(x^*)=\\varphi'(\\xi_0)(x_0-x^*)$ 及 $0<\\varphi'(x)<1$ 知 $0<x_1-x^*<x_0-x^*$，于是 $x^*<x_1<x_0$。\n\n同理可得 $x^*<x_2<x_1$，$\\cdots$，$x^*<x_{k+1}<x_k$，因而 $\\{x_k\\}_{k=0}^{\\infty}$ 单调下降并以 $x^*$ 为下界，所以 $\\lim_{k\\to\\infty}x_k$ 存在，记为 $\\bar x$。由 $0<\\varphi'(x)<1$ 知方程在 $[a,b]$ 内的根是唯一的，显然有 $\\bar x=x^*$，所以 $\\lim_{k\\to\\infty}x_k=x^*$。当 $x_0<x^*$ 时同理可得单调递增收敛于 $x^*$，故迭代序列单调收敛于 $x^*$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q006",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 6,
+    "stem": "设函数 $f(x)$ 的导数满足 $0<m\\le f'(x)\\le M$，且 $f(x)=0$ 的根存在，$x$ 任意，证明：任取 $\\lambda\\in\\left(0,\\frac{2}{M}\\right)$，迭代格式 $x_{k+1}=x_k-\\lambda f(x_k)$ 对任意初值 $x_0$ 均收敛于 $f(x)=0$ 的根 $x^*$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "证明如下，迭代函数满足压缩条件故全局收敛。",
+    "translation": "",
+    "explanation": "由题意可取定义域为 $\\mathbb{R}$。由于 $f'(x)>0$，$f$ 为单调函数，又 $f(x)=0$ 的根存在，所以方程 $f(x)=0$ 的根 $x^*$ 是唯一的。\n\n由迭代格式 $x_{k+1}=x_k-\\lambda f(x_k)$ 可得迭代函数 $\\varphi(x)=x-\\lambda f(x)$，且 $|\\varphi'(x)|=|1-\\lambda f'(x)|$，$x^*=\\varphi(x^*)$ 为其不动点。又 $0<m\\le f'(x)\\le M$ 及 $0<\\lambda<\\frac{2}{M}$ 得 $0<\\lambda m\\le \\lambda f'(x)\\le \\lambda M<2$，所以有 $-1<1-\\lambda M\\le 1-\\lambda f'(x)\\le 1-\\lambda m<1$，故 $|\\varphi'(x)|\\le L=\\max\\{|1-\\lambda m|,|1-\\lambda M|\\}<1$。此外显然有 $\\forall x\\in\\mathbb{R}\\Rightarrow\\varphi(x)\\in\\mathbb{R}$。由不动点迭代定理知迭代 $x_k=x_{k-1}-\\lambda f(x_{k-1})=\\varphi(x_{k-1})$ 对任意初值 $x_0$ 均收敛于 $f(x)=0$ 的根 $x^*$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q007",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 7,
+    "stem": "当 $N$ 充分大时，怎样求 $\\int_N^{N+1}\\frac{1}{1+x^2}dx$？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "化为 $\\int_N^{N+1}\\frac{1}{1+x^2}dx=\\arctan\\frac{1}{N^2+N+1}$ 再计算，避免两相近数相减。",
+    "translation": "",
+    "explanation": "因为 $\\int_N^{N+1}\\frac{1}{1+x^2}dx=\\arctan(N+1)-\\arctan N$，当 $N$ 充分大时上式为两个相近数相减，会损失有效数字。设 $\\alpha=\\arctan(N+1)$，$\\beta=\\arctan N$，则 $N+1=\\tan\\alpha$，$N=\\tan\\beta$，从而\n\n$$\\tan(\\alpha-\\beta)=\\frac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}=\\frac{(N+1)-N}{1+N(N+1)}=\\frac{1}{N^2+N+1}，$$\n\n因此 $\\int_N^{N+1}\\frac{1}{1+x^2}dx=\\alpha-\\beta=\\arctan\\frac{1}{N^2+N+1}$。右端只需计算一个反正切值，不再出现相近数相减，数值稳定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q008",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 8,
+    "stem": "用简单迭代法求方程 $x^3+2x^2+10x-20=0$ 在 $x=1$ 附近的根，计算结果准确到 4 位有效数字。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$x^*\\approx x_{10}\\approx 1.369$（4 位有效数字）。",
+    "translation": "",
+    "explanation": "令 $f(x)=x^3+2x^2+10x-20$，因为 $f(1)f(2)<0$，在 $x\\in[1,2]$ 时 $f'(x)=3x^2+4x+10>0$，故原方程在 $[1,2]$ 内有唯一的根。将原方程改写为 $x=\\frac{20}{x^2+2x+10}$，得迭代函数 $\\varphi(x)=\\frac{20}{x^2+2x+10}$。\n\n注意到 $\\varphi'(x)=-\\frac{20(2x+2)}{(x^2+2x+10)^2}<0$（$x\\in[1,2]$），故 $\\varphi(x)$ 在 $[1,2]$ 单调下降。由 $\\varphi(1)=\\frac{20}{13}$，$\\varphi(2)=\\frac{10}{9}$，有 $1<\\frac{10}{9}\\le\\varphi(x)\\le\\frac{20}{13}<2$，于是当 $x\\in[1,2]$ 时 $\\varphi(x)\\in[1,2]$。此外 $|\\varphi'(x)|=\\frac{20(2x+2)}{(x^2+2x+10)^2}\\le\\frac{20(2\\times 2+2)}{(1^2+2\\times 1+10)^2}=\\frac{120}{169}=L<1$，故迭代格式 $x_{k+1}=\\frac{20}{x_k^2+2x_k+10}$ 对任取 $x_0\\in[1,2]$ 产生的数列都收敛。\n\n由 $x^*\\in[1,2]$ 知 $x^*=1.a_2a_3\\cdots=0.1a_2a_3\\cdots\\times 10^1$，故 $m-n=-3$，得计算结果准确到 4 位有效数字时应有误差限 $\\varepsilon=0.5\\times 10^{-3}$。取 $x_0=1$ 进行迭代计算，有 $x_1=1.5384615385$，$x_2=1.2950191571$，$\\cdots$，$x_9=1.3690598120$，$x_{10}=1.3686963976$，$|x_{10}-x_9|=0.363414\\times 10^{-3}<0.5\\times 10^{-3}$，所以取 $x^*\\approx x_{10}=1.3686963976\\approx 1.369$。本题准确根为 $1.3688081078214\\cdots$，算出的近似根满足要求。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q009",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 9,
+    "stem": "用一元二次方程求根公式 $x_{1,2}=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$ 在字长为 8 位的计算机上求一元二次方程 $x^2-(10^9+4)x+4\\times 10^9=0$ 的根，将求出的计算解与方程的准确解做对比，对你的计算结果给出解释。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "计算解 $x_1\\approx 1.0000000\\times 10^9$，$x_2\\approx 5.0$；准确解为 $10^9$ 和 $4$；小根严重失真，原因是求小根时两相近大数相减损失了有效数字。",
+    "translation": "",
+    "explanation": "方程的准确解为 $x=\\frac{(10^9+4)\\pm\\sqrt{(10^9+4)^2-16\\times 10^9}}{2}=\\frac{(10^9+4)\\pm(10^9-4)}{2}$，即 $x_1=10^9$，$x_2=4$。\n\n在 8 位字长计算机上：$b=-(10^9+4)$ 舍入为 $-1.0000000\\times 10^9$；$\\Delta=b^2-4ac\\approx 9.9999998\\times 10^{17}$，$\\sqrt{\\Delta}\\approx 9.9999999\\times 10^8$。于是 $x_1=\\frac{-b+\\sqrt{\\Delta}}{2}\\approx 1.0000000\\times 10^9$（准确），而 $x_2=\\frac{-b-\\sqrt{\\Delta}}{2}\\approx\\frac{1.0000000\\times 10^9-9.9999999\\times 10^8}{2}=5.0$（准确值应为 $4$，相对误差达 $25\\%$）。\n\n解释：求小根 $x_2$ 时分子是两个量级为 $10^9$ 的相近数相减，$10^9$ 与 $4$ 的差在 8 位字长下只剩下约 1 位有效数字，造成灾难性相消。改进办法是先算大根 $x_1$，再由根与系数关系 $x_2=\\frac{c}{ax_1}=\\frac{4\\times 10^9}{x_1}\\approx 4.0000000$ 求小根，避免相近数相减。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q010",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 10,
+    "stem": "若 $|ac|\\ll 1$，能否用常用的求根公式 $x_{1,2}=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$ 来求根？若不能，请给出说明及更好的求根公式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不能直接使用，应先计算绝对值较大的根，再用根与系数关系求另一根：若 $b>0$ 则 $x_1=\\frac{-b-\\sqrt{b^2-4ac}}{2a}$，$x_2=\\frac{c}{ax_1}$；若 $b<0$ 则 $x_1=\\frac{-b+\\sqrt{b^2-4ac}}{2a}$，$x_2=\\frac{c}{ax_1}$。",
+    "translation": "",
+    "explanation": "当 $|ac|\\ll 1$（更准确地是 $|4ac|\\ll b^2$）时，$\\sqrt{b^2-4ac}\\approx |b|$。若 $b>0$，则 $-b+\\sqrt{b^2-4ac}$ 是两个绝对值都接近 $|b|$ 的异号数相加，即相近数相减，绝对值小的根会损失大量有效数字；若 $b<0$，则 $-b-\\sqrt{b^2-4ac}$ 有同样问题。因此不能直接对两个根都用常用求根公式。\n\n更好的做法是：先用加法（同号相加无相消）算出绝对值较大的根，再利用 $x_1x_2=c/a$ 求另一根。即 $b>0$ 时 $x_1=\\frac{-b-\\sqrt{b^2-4ac}}{2a}$，$x_2=\\frac{c}{ax_1}$；$b<0$ 时 $x_1=\\frac{-b+\\sqrt{b^2-4ac}}{2a}$，$x_2=\\frac{c}{ax_1}$。这样两个根都避免了相近数相减，保证了数值稳定性。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q011",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 11,
+    "stem": "设 $n$ 次多项式\n$$P_n(x)=a_nx^n+a_{n-1}x^{n-1}+\\cdots+a_1x+a_0$$\n试构造一个计算 $P_n(x)$ 的算法，使其计算量尽可能小。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "秦九韶算法：$P_n(x)=(\\cdots((a_nx+a_{n-1})x+a_{n-2})\\cdots)x+a_0$，只需 $n$ 次乘法和 $n$ 次加法。",
+    "translation": "",
+    "explanation": "将多项式改写成嵌套乘法形式：$P_n(x)=(\\cdots((a_nx+a_{n-1})x+a_{n-2})x+\\cdots+a_1)x+a_0$。计算时令 $b_n=a_n$，$b_k=a_k+x\\cdot b_{k+1}$（$k=n-1,n-2,\\cdots,0$），则 $b_0=P_n(x)$。\n\n该算法（秦九韶算法）只需 $n$ 次乘法和 $n$ 次加法，而直接逐项计算 $a_kx^k$ 再求和需要约 $2n$ 次乘法（即使递推算 $x^k$ 也需 $2n-1$ 次乘法），且嵌套形式减少了中间舍入误差的积累，是计算多项式值的最优算法之一。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q012",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 12,
+    "stem": "怎样用四则运算求 $\\sqrt[n]{A}$？$A$ 为已知数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "用牛顿法解方程 $x^n-A=0$，迭代公式为 $x_{k+1}=\\frac{1}{n}\\left[(n-1)x_k+\\frac{A}{x_k^{n-1}}\\right]$，只含四则运算。",
+    "translation": "",
+    "explanation": "求 $\\sqrt[n]{A}$ 等价于求方程 $f(x)=x^n-A=0$ 的正根。对 $f(x)$ 用牛顿迭代 $x_{k+1}=x_k-\\frac{f(x_k)}{f'(x_k)}=x_k-\\frac{x_k^n-A}{nx_k^{n-1}}=\\frac{1}{n}\\left[(n-1)x_k+\\frac{A}{x_k^{n-1}}\\right]$。\n\n该迭代只用到加、减、乘、除四则运算。取初值 $x_0>0$（如 $x_0=A$ 或 $x_0=1$），当 $x_0$ 充分接近 $\\sqrt[n]{A}$ 时牛顿法平方收敛，迭代至相邻两次之差小于允许误差即得 $\\sqrt[n]{A}$ 的近似值。特别地 $n=2$ 时即为求平方根的经典迭代 $x_{k+1}=\\frac{1}{2}\\left(x_k+\\frac{A}{x_k}\\right)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-1-q013",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-1",
+    "groupTitle": "数值分析作业1",
+    "numberInGroup": 13,
+    "stem": "设 $f(x)=(x^3-a)^2$。\n（1）写出解方程 $f(x)=0$ 的牛顿迭代公式；\n（2）证明迭代格式是收敛的。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$x_{k+1}=x_k-\\frac{x_k^3-a}{6x_k^2}$；（2）在根 $x^*=\\sqrt[3]{a}$ 附近 $|\\varphi'(x^*)|=\\frac{1}{2}<1$，故局部收敛（线性收敛）。",
+    "translation": "",
+    "explanation": "（1）由 $f(x)=(x^3-a)^2$ 得 $f'(x)=6x^2(x^3-a)$。构造牛顿迭代公式：$x_{k+1}=x_k-\\frac{f(x_k)}{f'(x_k)}=x_k-\\frac{x_k^3-a}{6x_k^2}$，$k=0,1,2,\\cdots$。\n\n（2）令 $\\varphi(x)=x-\\frac{x^3-a}{6x^2}$，又可知 $x^*=\\sqrt[3]{a}$ 是 $f(x)=0$ 的根，故必存在 $x^*$ 的某个邻域使 $\\varphi(x)$ 连续可微，且 $\\varphi'(x)=\\frac{5}{6}-\\frac{a}{3x^3}$，于是 $\\varphi'(x^*)=\\frac{1}{2}$，$|\\varphi'(x^*)|=\\frac{1}{2}<1$。根据定理可知存在 $\\delta>0$，只要初值 $x_0$ 满足 $|x_0-x^*|<\\delta$，迭代序列 $\\{x_k\\}$ 就收敛于 $x^*$（局部收敛），得证。又 $\\varphi'(x^*)=\\frac{1}{2}\\ne 0$，是线性收敛（重根情形）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-1.md",
+      "group": "数值分析作业1",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-3-q001",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-3",
+    "groupTitle": "数值分析作业3",
+    "numberInGroup": 1,
+    "stem": "设线性方程组的系数矩阵 $A$ 为\n$$（1）A=\\begin{bmatrix}1&2&-2\\\\1&1&1\\\\2&2&1\\end{bmatrix}\\quad （2）A=\\begin{bmatrix}1&0.5&0.5\\\\0.5&1&0.5\\\\0.5&0.5&1\\end{bmatrix}$$\n求证：对于（1），其雅可比迭代法收敛，但赛德尔迭代法不收敛；对于（2），其雅可比迭代法不收敛，但赛德尔迭代法收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$\\rho(B_J)=0<1$ 收敛，$\\rho(B_S)=2>1$ 发散；（2）$\\rho(B_J)=1$ 发散，$\\rho(B_S)=\\frac{\\sqrt{2}}{4}<1$ 收敛。",
+    "translation": "",
+    "explanation": "（1）$D=I$，$B_J=D^{-1}(L+U)=\\begin{bmatrix}0&-2&2\\\\-1&0&-1\\\\-2&-2&0\\end{bmatrix}$，$|\\lambda I-B_J|=\\lambda^3=0$，故谱半径 $\\rho(B_J)=\\max|\\lambda|=0<1$，雅可比迭代法收敛。而 $B_S=(D-L)^{-1}U$ 的特征值为 $0,2,2$，$\\rho(B_S)=2>1$，赛德尔迭代法发散。\n\n（2）$B_J=D^{-1}(L+U)$ 的特征值为 $0.5,-1,0.5$，$\\rho(B_J)=\\max|\\lambda|=1\\ge 1$，雅可比迭代法发散。$B_S=(D-L)^{-1}U$ 的特征值为 $\\lambda_1=0$，$\\lambda_2=\\frac{1}{16}(5+\\sqrt{7}i)$，$\\lambda_3=\\frac{1}{16}(5-\\sqrt{7}i)$，故 $\\rho(B_S)=\\frac{\\sqrt{2}}{4}<1$，赛德尔迭代法收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-3.md",
+      "group": "数值分析作业3",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-3-q002",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-3",
+    "groupTitle": "数值分析作业3",
+    "numberInGroup": 2,
+    "stem": "已知线性方程组为\n$$\\begin{cases}10x_1+3x_2+x_3=14\\\\2x_1-10x_2+3x_3=-5\\\\x_1+3x_2+10x_3=14\\end{cases}$$\n（1）分别写出雅可比迭代格式和赛德尔迭代格式；\n（2）判别这两种迭代法的收敛性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）见解析中两组迭代格式；（2）两种迭代法都收敛。",
+    "translation": "",
+    "explanation": "（1）雅可比迭代格式为\n\n$$\\begin{cases}x_1^{(k+1)}=\\frac{1}{10}\\left(14-3x_2^{(k)}-x_3^{(k)}\\right)\\\\x_2^{(k+1)}=\\frac{1}{10}\\left(5+2x_1^{(k)}+3x_3^{(k)}\\right)\\\\x_3^{(k+1)}=\\frac{1}{10}\\left(14-x_1^{(k)}-3x_2^{(k)}\\right)\\end{cases}$$\n\n赛德尔迭代格式为\n\n$$\\begin{cases}x_1^{(k+1)}=\\frac{1}{10}\\left(14-3x_2^{(k)}-x_3^{(k)}\\right)\\\\x_2^{(k+1)}=\\frac{1}{10}\\left(5+2x_1^{(k+1)}+3x_3^{(k)}\\right)\\\\x_3^{(k+1)}=\\frac{1}{10}\\left(14-x_1^{(k+1)}-3x_2^{(k+1)}\\right)\\end{cases}$$\n\n（2）系数矩阵 $A=\\begin{bmatrix}10&3&1\\\\2&-10&3\\\\1&3&10\\end{bmatrix}$ 按行严格对角占优，故雅可比迭代法和赛德尔迭代法都收敛。直接验证：$B_J=\\begin{bmatrix}0&-0.3&-0.1\\\\0.2&0&0.3\\\\0.1&0.3&0\\end{bmatrix}$，$\\|B_J\\|_\\infty=0.5<1$，谱半径 $\\rho(B_J)\\approx 0.387<1$；$B_S$ 的特征值约为 $0$，$0.049$，$-0.183$，$\\|B_S\\|_\\infty=0.4<1$，$\\rho(B_S)\\approx 0.183<1$。两种迭代法均收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-3.md",
+      "group": "数值分析作业3",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-3-q003",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-3",
+    "groupTitle": "数值分析作业3",
+    "numberInGroup": 3,
+    "stem": "用高斯消元法解方程组\n$$\\begin{cases}x_1+\\frac{2}{3}x_2+\\frac{1}{3}x_3=2\\\\\\frac{9}{20}x_1+x_2+\\frac{11}{20}x_3=2\\\\\\frac{2}{3}x_1+\\frac{1}{3}x_2+x_3=2\\end{cases}$$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$x_1=1$，$x_2=1$，$x_3=1$。",
+    "translation": "",
+    "explanation": "$a_{11}=1\\ne 0$，直接消元。第一步消去第二、三行的 $x_1$：\n\n$$\\begin{cases}x_1+\\frac{2}{3}x_2+\\frac{1}{3}x_3=2\\\\\\frac{7}{10}x_2+\\frac{2}{5}x_3=\\frac{11}{10}\\\\-\\frac{1}{9}x_2+\\frac{7}{9}x_3=\\frac{2}{3}\\end{cases}$$\n\n第二步消去第三行的 $x_2$，得 $\\frac{53}{63}x_3=\\frac{53}{63}$，故 $x_3=1$。回代得 $x_2=1$，$x_1=1$。即解为 $x_1=1$，$x_2=1$，$x_3=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-3.md",
+      "group": "数值分析作业3",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-3-q004",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-3",
+    "groupTitle": "数值分析作业3",
+    "numberInGroup": 4,
+    "stem": "用列主元消元法和全主元消元法解方程组\n$$\\begin{bmatrix}1&2&3\\\\5&4&10\\\\3&-0.1&1\\end{bmatrix}\\begin{bmatrix}x_1\\\\x_2\\\\x_3\\end{bmatrix}=\\begin{bmatrix}1\\\\0\\\\2\\end{bmatrix}$$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两种方法均得 $x_1=1.2$，$x_2=2$，$x_3=-1.4$。",
+    "translation": "",
+    "explanation": "（1）列主元法：增广矩阵第一列主元为 $5$，交换第一、二行后消元得 $\\begin{bmatrix}5&4&10&|&0\\\\0&1.2&1&|&1\\\\0&-2.5&-5&|&2\\end{bmatrix}$；第二列主元为 $-2.5$，交换第二、三行后消元得 $\\begin{bmatrix}5&4&10&|&0\\\\0&-2.5&-5&|&2\\\\0&0&-1.4&|&1.96\\end{bmatrix}$。回代得 $x_3=-1.4$，$x_2=2$，$x_1=1.2$。\n\n（2）全主元法：首步全矩阵主元为 $10$（第二行第三列），交换变量顺序 $x_3,x_2,x_1$ 并消元；第二步在剩余子矩阵中选主元 $2.5$ 继续消元，最终得同解 $x_1=1.2$，$x_2=2$，$x_3=-1.4$。代入原方程组验证：$1.2+4-4.2=1$，$6+8-14=0$，$3.6-0.2-1.4=2$，正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-3.md",
+      "group": "数值分析作业3",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-3-q005",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-3",
+    "groupTitle": "数值分析作业3",
+    "numberInGroup": 5,
+    "stem": "解方程组 $Ax=b$，其中\n$$A=\\begin{bmatrix}1&a&a\\\\4a&1&0\\\\a&0&1\\end{bmatrix}，\\quad x,b\\in R^3$$\n确定使雅可比迭代法和赛德尔迭代法均收敛的 $a$ 的最大取值范围。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a\\in\\left(-\\frac{\\sqrt{5}}{5},\\frac{\\sqrt{5}}{5}\\right)$。",
+    "translation": "",
+    "explanation": "$D=I$，$L=\\begin{bmatrix}0&0&0\\\\-4a&0&0\\\\-a&0&0\\end{bmatrix}$，$U=\\begin{bmatrix}0&-a&-a\\\\0&0&0\\\\0&0&0\\end{bmatrix}$。雅可比迭代矩阵 $B_J=D^{-1}(L+U)=\\begin{bmatrix}0&-a&-a\\\\-4a&0&0\\\\-a&0&0\\end{bmatrix}$，$|\\lambda I-B_J|=\\lambda(\\lambda^2-5a^2)=0$，特征值 $\\lambda_1=0$，$\\lambda_2=\\sqrt{5}|a|$，$\\lambda_3=-\\sqrt{5}|a|$，谱半径 $\\rho(B_J)=\\sqrt{5}|a|$。\n\n赛德尔迭代矩阵 $B_S=(D-L)^{-1}U=\\begin{bmatrix}1&0&0\\\\-4a&1&0\\\\-a&0&1\\end{bmatrix}\\begin{bmatrix}0&-a&-a\\\\0&0&0\\\\0&0&0\\end{bmatrix}=\\begin{bmatrix}0&-a&-a\\\\0&4a^2&4a^2\\\\0&a^2&a^2\\end{bmatrix}$，特征值 $\\lambda_1=\\lambda_2=0$，$\\lambda_3=5a^2$，谱半径 $\\rho(B_S)=5a^2$。\n\n$B_J$、$B_S$ 都收敛要求 $\\sqrt{5}|a|<1$ 且 $5a^2<1$，即 $|a|<\\frac{\\sqrt{5}}{5}$。故使两种迭代法均收敛的 $a$ 的最大取值范围为 $a\\in\\left(-\\frac{\\sqrt{5}}{5},\\frac{\\sqrt{5}}{5}\\right)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-3.md",
+      "group": "数值分析作业3",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-hw-3-q006",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-hw-3",
+    "groupTitle": "数值分析作业3",
+    "numberInGroup": 6,
+    "stem": "用幂法求矩阵 $A=\\begin{bmatrix}3&2\\\\4&5\\end{bmatrix}$ 的主特征值（按模最大的特征值）及对应的特征向量。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "主特征值 $\\lambda_{\\max}=7$，对应特征向量 $u=\\left(\\frac{1}{2},1\\right)^T$。",
+    "translation": "",
+    "explanation": "取 $V^{(0)}=(1,1)^T=u^{(0)}$，按 $V^{(k)}=Au^{(k-1)}$，$m_k$ 为 $V^{(k)}$ 按模最大分量，$u^{(k)}=V^{(k)}/m_k$ 迭代：$V^{(1)}=(5,9)^T$，$m_1=9$，$u^{(1)}=(5/9,1)^T$；$V^{(2)}=(11/9,65/9)^T$，$m_2=65/9$，$u^{(2)}=(33/65,1)^T$；$V^{(3)}=(229/65,457/65)^T$，$m_3=457/65$，$u^{(3)}=(229/457,1)^T$。\n\n经不断迭代可知 $m_k\\to 7$，$u^{(k)}\\to\\left(\\frac{1}{2},1\\right)^T$。故主特征值 $\\lambda_{\\max}=7$，对应特征向量 $u=\\left(\\frac{1}{2},1\\right)^T$。验证：$A$ 的特征方程 $|\\lambda I-A|=(\\lambda-3)(\\lambda-5)-8=\\lambda^2-8\\lambda+7=0$，特征值 $7$ 和 $1$，$7$ 对应的特征向量满足 $-4x+2y=0$，即 $(1/2,1)^T$ 方向，正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-3.md",
+      "group": "数值分析作业3",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q001",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 1,
+    "stem": "已知 $\\sqrt{3}=1.7320508\\cdots$ 的三个近似值分别为 $x_1=1.73$，$x_2=1.7321$，$x_3=1.7320$，这些近似数各有几位有效数字？",
+    "options": [
+      {
+        "key": "A",
+        "text": "3，5，5"
+      },
+      {
+        "key": "B",
+        "text": "2，5，5"
+      },
+      {
+        "key": "C",
+        "text": "3，5，4"
+      },
+      {
+        "key": "D",
+        "text": "3，4，5"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "3，5，4",
+    "translation": "",
+    "explanation": "$x_1=1.73$：$|1.73-1.7320508\\cdots|=0.00205\\cdots\\le 0.5\\times 10^{-2}$，有 3 位有效数字。$x_2=1.7321$：误差约 $0.0000492\\le 0.5\\times 10^{-4}$，有 5 位有效数字。$x_3=1.7320$：误差约 $0.0000508>0.5\\times 10^{-4}$，只满足 $0.5\\times 10^{-3}$ 量级，有 4 位有效数字。故为 3，5，4，选 C。A、B、D 的位数组合与上述误差估计不符。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q002",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 2,
+    "stem": "用二分法解方程 $2x^3-5x-1=0$，$x\\in[1,3]$ 时，第 3 次二分后根所在的区间是什么？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$[1,2]$"
+      },
+      {
+        "key": "B",
+        "text": "$[1,1.5]$"
+      },
+      {
+        "key": "C",
+        "text": "$[1.5,1.75]$"
+      },
+      {
+        "key": "D",
+        "text": "$[1.75,3]$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$[1.5,1.75]$",
+    "translation": "",
+    "explanation": "记 $f(x)=2x^3-5x-1$。第 1 次：中点 $2$，$f(2)=5>0$，$f(1)=-4<0$，根在 $[1,2]$。第 2 次：中点 $1.5$，$f(1.5)=-1.75<0$，根在 $[1.5,2]$。第 3 次：中点 $1.75$，$f(1.75)=0.96875>0$，根在 $[1.5,1.75]$。故选 C。A 是第 1 次二分后的区间，B、D 与迭代过程不符。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q003",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 3,
+    "stem": "对任给 $x\\in(x_1,x_2,x_3)^T\\in C^3$，试问如下实值函数哪个可以构成向量范数？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$|x_1|+|2x_2+x_3|$"
+      },
+      {
+        "key": "B",
+        "text": "$|x_1|+|2x_2|-5|x_3|$"
+      },
+      {
+        "key": "C",
+        "text": "$|x_1|^4+|x_2|^4+|x_3|^4$"
+      },
+      {
+        "key": "D",
+        "text": "$|x_1|+3|x_2|+2|x_3|$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$|x_1|+3|x_2|+2|x_3|$",
+    "translation": "",
+    "explanation": "A 取 $x=(0,1,-2)^T\\ne 0$ 时函数值为 $0$，不满足正定性。B 取 $x=(0,0,1)^T$ 时函数值为 $-5<0$，连非负性都不满足。C 不满足正齐次性（$f(\\alpha x)=|\\alpha|^4f(x)\\ne|\\alpha|f(x)$）。D 是加权 $1$-范数，满足正定性、正齐次性和三角不等式，构成 $C^3$ 上的向量范数。故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q004",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 4,
+    "stem": "哪种方法不能将矩阵转化为下三角矩阵？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Givens 矩阵旋转法"
+      },
+      {
+        "key": "B",
+        "text": "高斯消元法"
+      },
+      {
+        "key": "C",
+        "text": "HouseHolder 矩阵法"
+      },
+      {
+        "key": "D",
+        "text": "幂法"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "幂法",
+    "translation": "",
+    "explanation": "Givens 旋转法、HouseHolder 矩阵法都是构造正交变换进行矩阵三角化分解（QR 分解）的方法，高斯消元法通过初等变换实现矩阵的三角化分解（LU 分解），三者都属于矩阵三角化手段。而幂法是求矩阵按模最大特征值及其特征向量的迭代法，根本不做矩阵的三角化分解。故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q005",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 5,
+    "stem": "对于 $n+1$ 个插值节点的问题，使用三次样条插值，其未知量的个数为（）个，插值函数（）阶连续可导。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3n,3$"
+      },
+      {
+        "key": "B",
+        "text": "$3n,2$"
+      },
+      {
+        "key": "C",
+        "text": "$4n,3$"
+      },
+      {
+        "key": "D",
+        "text": "$4n,2$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$4n,2$",
+    "translation": "",
+    "explanation": "$n+1$ 个节点分成 $n$ 个子区间，每段上三次多项式有 4 个待定系数，共 $4n$ 个未知量。三次样条插值要求整体函数及其一阶、二阶导数连续，即 2 阶连续可导（3 阶导数在节点处一般间断）。故为 $4n$ 个未知量、2 阶连续可导，选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q006",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 6,
+    "stem": "提高数值积分精度的方法包括（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "固定求积节点，改善系数"
+      },
+      {
+        "key": "B",
+        "text": "插值型求积公式提升求积节点数目的数量级"
+      },
+      {
+        "key": "C",
+        "text": "积分区间分段，分段数值积分"
+      },
+      {
+        "key": "D",
+        "text": "固定求积节点的数目，优化求积节点位置"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "固定求积节点的数目，优化求积节点位置",
+    "translation": "",
+    "explanation": "固定节点数、优化节点位置即高斯型求积的思想：$n$ 个节点的插值型公式代数精度一般只有 $n-1$ 阶，而取为正交多项式零点时可达到最高的 $2n-1$ 阶，是提高精度的根本途径。A 中固定节点改善系数受插值多项式次数限制，精度提升有限；B 单纯增加插值型公式节点数会导致负系数与龙格现象，数值不稳定；C 分段复化是另一类实用手段，但本题考查代数精度阶的提升，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q007",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 7,
+    "stem": "对于 $y=\\frac{1}{1+2x}-\\frac{1-x}{1+x}$，写出当 $x$ 远小于 $1$ 时，适合数值计算 $y$ 值的更精确计算公式________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y=\\frac{2x^2}{(1+2x)(1+x)}$。",
+    "translation": "",
+    "explanation": "当 $x$ 远小于 $1$ 时，原式中 $\\frac{1}{1+2x}$ 与 $\\frac{1-x}{1+x}$ 都接近 $1$，直接相减会损失有效数字。通分化简：$y=\\frac{(1+x)-(1-x)(1+2x)}{(1+2x)(1+x)}=\\frac{(1+x)-(1+x-2x^2)}{(1+2x)(1+x)}=\\frac{2x^2}{(1+2x)(1+x)}$。变形后只含乘除运算，不再出现相近数相减，数值稳定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q008",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 8,
+    "stem": "$(a)x^3+x-2=0$；$(b)x^4-x^2+x-1=0$；$(c)x^2-x-1=0$。初始值 $x_0=0$，以上三个方程用牛顿法迭代两次后解为：________，________，________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac{18}{13}$，$1$，$-\\frac{2}{3}$。",
+    "translation": "",
+    "explanation": "（a）$f=x^3+x-2$，$f'=3x^2+1$。$x_1=0-\\frac{-2}{1}=2$；$x_2=2-\\frac{8+2-2}{12+1}=2-\\frac{8}{13}=\\frac{18}{13}$。\n\n（b）$f=x^4-x^2+x-1$，$f'=4x^3-2x+1$。$x_1=0-\\frac{-1}{1}=1$；$f(1)=0$，故 $x_2=1$（一次迭代即得准确根）。\n\n（c）$f=x^2-x-1$，$f'=2x-1$。$x_1=0-\\frac{-1}{-1}=-1$；$f(-1)=1$，$f'(-1)=-3$，$x_2=-1-\\frac{1}{-3}=-\\frac{2}{3}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q009",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 9,
+    "stem": "使用列主元消元法对系数矩阵 $\\begin{bmatrix}1&2\\\\5&4\\end{bmatrix}$ 处理，完成后第 2 行第 2 列的数值为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac{6}{5}$。",
+    "translation": "",
+    "explanation": "第一列主元为 $5$，交换两行得 $\\begin{bmatrix}5&4\\\\1&2\\end{bmatrix}$。消元：第二行减去第一行的 $\\frac{1}{5}$，第 2 行第 2 列变为 $2-\\frac{1}{5}\\times 4=\\frac{6}{5}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q010",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 10,
+    "stem": "写出数值稳定的能将向量 $(10,0.001,0.001)$ 的第 2，3 分量转化为 0 的 HouseHolder 矩阵：________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$H=I-\\frac{2uu^T}{u^Tu}$，其中 $u=x-\\sigma e_1=(10+\\|x\\|_2,0.001,0.001)^T$，$\\sigma=-\\|x\\|_2\\approx -10.0000001$，即 $H\\approx\\begin{bmatrix}-1&0&0\\\\0&1&0\\\\0&0&1\\end{bmatrix}$（精确到 $10^{-7}$ 量级差一个符号项，满足 $Hx=(\\sigma,0,0)^T$）。",
+    "translation": "",
+    "explanation": "记 $x=(10,0.001,0.001)^T$，$\\|x\\|_2=\\sqrt{100+2\\times 10^{-6}}\\approx 10.0000001$。为数值稳定取 $\\sigma=-\\mathrm{sign}(x_1)\\|x\\|_2=-\\|x\\|_2$（避免 $x_1-\\|x\\|$ 相近数相减），令 $u=x-\\sigma e_1=(10+\\|x\\|_2,0.001,0.001)^T$，则 $H=I-\\frac{2uu^T}{u^Tu}$ 为 HouseHolder 矩阵，且 $Hx=(\\sigma,0,0)^T\\approx(-10.0000001,0,0)^T$，第 2、3 分量化为 0。因为后两分量极小，$H$ 在 $10^{-7}$ 精度下接近 $\\mathrm{diag}(-1,1,1)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q011",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 11,
+    "stem": "求解矩阵特征值的 QR 迭代方法中，$A^{(k)}=Q_kR_k$，那么 $A^{(k+1)}=$________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$A^{(k+1)}=R_kQ_k$。",
+    "translation": "",
+    "explanation": "QR 迭代的基本步骤是：对 $A^{(k)}$ 做 QR 分解 $A^{(k)}=Q_kR_k$（$Q_k$ 正交，$R_k$ 上三角），再逆序相乘得下一次迭代矩阵 $A^{(k+1)}=R_kQ_k$。该变换是正交相似变换，保持特征值不变，在一定条件下 $A^{(k)}$ 收敛于上三角（或分块上三角）形，从而读出特征值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q012",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 12,
+    "stem": "相比 Language 插值，牛顿插值的优点是________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "具有承袭性，增加插值节点时已有计算结果可继续使用，且计算量小、便于递推。",
+    "translation": "",
+    "explanation": "拉格朗日插值的基函数与全部节点有关，增加一个节点后所有基函数都要重新计算。而牛顿插值 $P_n(x)=a_0+a_1(x-x_0)+\\cdots+a_n(x-x_0)\\cdots(x-x_{n-1})$ 增加节点 $x_{n+1}$ 时只需追加一项 $a_{n+1}(x-x_0)\\cdots(x-x_n)$，原有各阶均差保持不变（承袭性），计算量小且便于编写递推程序。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q013",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 13,
+    "stem": "求积公式 $\\int_{-1}^{1}f(x)dx\\approx f\\left(-\\frac{\\sqrt{3}}{3}\\right)+f\\left(\\frac{\\sqrt{3}}{3}\\right)$ 的代数精度为________，是否是高斯求积公式________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "代数精度为 3，是高斯求积公式。",
+    "translation": "",
+    "explanation": "两点公式节点为 $\\pm\\frac{1}{\\sqrt{3}}$、权均为 $1$，正是区间 $[-1,1]$ 上的两点高斯—勒让德公式。验证：对 $1,x,x^2,x^3$ 公式都准确成立（如 $\\int_{-1}^{1}x^2dx=\\frac{2}{3}=\\frac{1}{3}+\\frac{1}{3}$），而对 $x^4$ 有 $\\int_{-1}^{1}x^4dx=\\frac{2}{5}\\ne\\frac{1}{9}+\\frac{1}{9}$，故代数精度为 3，达到两点公式的最高精度 $2n-1=3$，是高斯求积公式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q014",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 14,
+    "stem": "写出 Simpson 求积公式________，其代数精度为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\int_a^bf(x)dx\\approx\\frac{b-a}{6}\\left[f(a)+4f\\left(\\frac{a+b}{2}\\right)+f(b)\\right]$；代数精度为 3。",
+    "translation": "",
+    "explanation": "辛普森公式是以 $a$、$\\frac{a+b}{2}$、$b$ 为节点的三点插值型求积公式，系数依次为 $\\frac{b-a}{6}$、$\\frac{2(b-a)}{3}$、$\\frac{b-a}{6}$。它对不超过 3 次的多项式准确成立（如对 $x^3$ 在对称区间上奇次项积分为零与公式值一致），对 $x^4$ 不准确，故代数精度为 3（比一般的三点插值型公式高一阶）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q015",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 15,
+    "stem": "微分方程离散化方法包括________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "欧拉方法、龙格—库塔方法、线性多步法。",
+    "translation": "",
+    "explanation": "微分方程数值解的离散化方法主要有三类：欧拉方法（含向前欧拉、向后欧拉、梯形与改进欧拉公式）是最基本的单步法；龙格—库塔方法通过在步长内多点预报达到高精度，是最常用的单步法；线性多步法（如亚当斯方法）利用前几步历史信息构造格式，多步法计算量小但需要起步值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q016",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 16,
+    "stem": "设函数 $f(x)$ 的导数满足 $0<2\\le f'(x)\\le 3$，且 $f(x)=0$ 的根存在，$x$ 任意，选取合适的 $\\lambda$ 值，使得迭代格式 $x_{k+1}=x_k-\\lambda f(x_k)$ 对任意初值 $x_0$ 均收敛于 $f(x)=0$ 的根 $x^*$，并对于初值 5，迭代 10 步，给出其先验误差估计值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "取 $0<\\lambda<\\frac{2}{3}$（最优 $\\lambda=\\frac{2}{5}$，$L=\\frac{1}{5}$），先验估计 $|x^*-x_{10}|\\le\\frac{L^{10}}{1-L}|x_1-x_0|=\\frac{L^{10}}{1-L}|\\lambda f(5)|$，最优时 $|x^*-x_{10}|\\le\\frac{1}{4\\cdot 5^9}|x_1-5|\\approx 1.3\\times 10^{-7}|x_1-5|$。",
+    "translation": "",
+    "explanation": "由题意可取定义域为 $\\mathbb{R}$。由迭代公式 $x_{k+1}=x_k-\\lambda f(x_k)$ 可得迭代函数 $\\varphi(x)=x-\\lambda f(x)$，因为 $\\varphi(x^*)=x^*-\\lambda f(x^*)=x^*$，故 $f(x)=0$ 的根 $x^*$ 是迭代函数 $\\varphi(x)$ 的一个不动点。显然迭代函数 $\\varphi(x)$ 的导数存在且为 $\\varphi'(x)=1-\\lambda f'(x)$。\n\n注意到 $0<2\\le f'(x)\\le 3$，有 $2\\lambda\\le\\lambda f'(x)\\le 3\\lambda$，从而 $1-3\\lambda\\le 1-\\lambda f'(x)\\le 1-2\\lambda$。注意到要使 $|1-\\lambda f'(x)|\\le\\max\\{|1-3\\lambda|,|1-2\\lambda|\\}<1$（$x\\in\\mathbb{R}$），得 $|1-3\\lambda|<1$ 且 $|1-2\\lambda|<1$，即 $0<\\lambda<\\frac{2}{3}$。取 $L=\\max\\{|1-2\\lambda|,|1-3\\lambda|\\}$，则有 $|\\varphi'(x)|\\le L<1$（$x\\in\\mathbb{R}$），从而对任意 $x_0$ 均收敛于 $\\varphi(x)$ 的唯一不动点 $x^*$。取最优 $\\lambda=\\frac{2}{2+3}=\\frac{2}{5}$ 时 $L=\\frac{1}{5}$ 最小。\n\n先验误差为 $|x^*-x_k|\\le\\frac{L^k}{1-L}|x_1-x_0|$。取题意 $k=10$，$x_1=x_0-\\lambda f(x_0)$，$x_0=5$，得 $|x^*-x_{10}|=\\frac{L^{10}}{1-L}|\\lambda f(x_0)|$。最优 $\\lambda=\\frac{2}{5}$ 时 $\\frac{L^{10}}{1-L}=\\frac{(1/5)^{10}}{4/5}=\\frac{1}{4\\cdot 5^9}\\approx 1.3\\times 10^{-7}$，即 $|x^*-x_{10}|\\le 1.3\\times 10^{-7}|x_1-5|$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q017",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 17,
+    "stem": "已知线性方程组为\n$$\\begin{cases}10x_1+3x_2+x_3=14\\\\2x_1-10x_2+3x_3=-5\\\\x_1+3x_2+10x_3=14\\end{cases}$$\n（1）写出雅可比迭代格式和赛德尔迭代格式；\n（2）判别这两种迭代法的收敛性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）见解析中两组迭代格式；（2）两种迭代法都收敛。",
+    "translation": "",
+    "explanation": "（1）雅可比迭代格式为\n\n$$\\begin{cases}x_1^{(k+1)}=\\frac{1}{10}\\left(14-3x_2^{(k)}-x_3^{(k)}\\right)\\\\x_2^{(k+1)}=\\frac{1}{10}\\left(5+2x_1^{(k)}+3x_3^{(k)}\\right)\\\\x_3^{(k+1)}=\\frac{1}{10}\\left(14-x_1^{(k)}-3x_2^{(k)}\\right)\\end{cases}$$\n\n赛德尔迭代格式为\n\n$$\\begin{cases}x_1^{(k+1)}=\\frac{1}{10}\\left(14-3x_2^{(k)}-x_3^{(k)}\\right)\\\\x_2^{(k+1)}=\\frac{1}{10}\\left(5+2x_1^{(k+1)}+3x_3^{(k)}\\right)\\\\x_3^{(k+1)}=\\frac{1}{10}\\left(14-x_1^{(k+1)}-3x_2^{(k+1)}\\right)\\end{cases}$$\n\n（2）系数矩阵按行严格对角占优（$10>3+1$，$10>2+3$，$10>1+3$），故雅可比迭代法和赛德尔迭代法都收敛。直接验证：雅可比迭代矩阵 $B_J$ 满足 $\\|B_J\\|_\\infty=0.5<1$，谱半径约 $0.387<1$；赛德尔迭代矩阵 $B_S$ 满足 $\\|B_S\\|_\\infty=0.4<1$，谱半径约 $0.183<1$，两种迭代法均收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q018",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 18,
+    "stem": "证明：若 $A$ 的 $n$ 个特征值为满足 $|\\lambda_1|=|\\lambda_2|>|\\lambda_3|\\ge\\cdots\\ge|\\lambda_n|$ 时，幂法仍成立。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "证明如下，此时迭代向量收敛到前两个特征向量张成的子空间，分量比仍收敛于 $\\lambda_1$。",
+    "translation": "",
+    "explanation": "设 $A$ 有 $n$ 个线性无关的特征向量 $x^{(1)},\\cdots,x^{(n)}$，初向量 $V^{(0)}=\\sum_{i=1}^n a_ix^{(i)}$（$a_1\\ne 0$）。则 $V^{(k)}=A^kV^{(0)}=a_1\\lambda_1^kx^{(1)}+a_2\\lambda_2^kx^{(2)}+\\cdots+a_n\\lambda_n^kx^{(n)}=\\lambda_1^k\\left[a_1x^{(1)}+a_2x^{(2)}+a_3\\left(\\frac{\\lambda_3}{\\lambda_1}\\right)^kx^{(3)}+\\cdots+a_n\\left(\\frac{\\lambda_n}{\\lambda_1}\\right)^kx^{(n)}\\right]$（当 $\\lambda_1=\\lambda_2$ 时；若 $\\lambda_2=-\\lambda_1$ 则第二项差一个 $(-1)^k$ 因子，不影响结论）。\n\n因为 $|\\lambda_1|=|\\lambda_2|>|\\lambda_3|\\ge\\cdots\\ge|\\lambda_n|$，$a_1\\ne 0$，且 $\\left|\\frac{\\lambda_k}{\\lambda_1}\\right|<1$（$k=3,4,\\cdots,n$），有 $V^{(k)}\\to\\lambda_1^k(a_1x^{(1)}+a_2x^{(2)})$（$k\\to\\infty$，在相差 $(-1)^k$ 因子意义下）。\n\n令 $V^{(k)}$ 的第 $i$ 个分量为 $V_i^{(k)}$，考虑分量比，有\n\n$$\\frac{V_i^{(k)}}{V_i^{(k-1)}}=\\lambda_1\\frac{a_1x_i^{(1)}+a_2x_i^{(2)}+a_3\\left(\\frac{\\lambda_3}{\\lambda_1}\\right)^kx_i^{(3)}+\\cdots+a_n\\left(\\frac{\\lambda_n}{\\lambda_1}\\right)^kx_i^{(n)}}{a_1x_i^{(1)}+a_2x_i^{(2)}+a_3\\left(\\frac{\\lambda_3}{\\lambda_1}\\right)^{k-1}x_i^{(3)}+\\cdots+a_n\\left(\\frac{\\lambda_n}{\\lambda_1}\\right)^{k-1}x_i^{(n)}}\\xrightarrow{k\\to\\infty}\\lambda_1。$$\n\n由上式可知，当 $k$ 充分大时，有 $\\frac{V_i^{(k)}}{V_i^{(k-1)}}\\approx\\lambda_1$，$V^{(k)}$ 是 $\\lambda_1$ 对应的一个近似特征向量（落在 $x^{(1)},x^{(2)}$ 张成的二维不变子空间内），即幂法仍成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q019",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 19,
+    "stem": "已知函数 $f(x)$ 的 4 个数值 $f(0)=1$，$f(1)=2$，$f(2)=1$，$f(3)=1$；请写出其 Language 插值多项式 $P(x)$，并写出和证明 $f(x)-P(x)$ 的误差估计式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$P_3(x)=\\frac{1}{2}x^3-\\frac{5}{2}x^2+3x+1$；误差 $R_3(x)=\\frac{f^{(4)}(\\xi)}{4!}x(x-1)(x-2)(x-3)$，$\\xi\\in(0,3)$。",
+    "translation": "",
+    "explanation": "记 $x_0=0,x_1=1,x_2=2,x_3=3$。拉格朗日基函数 $L_{03}=\\frac{(x-x_1)(x-x_2)(x-x_3)}{(x_0-x_1)(x_0-x_2)(x_0-x_3)}$，$L_{13}=\\frac{(x-x_0)(x-x_2)(x-x_3)}{(x_1-x_0)(x_1-x_2)(x_1-x_3)}$，$L_{23}=\\frac{(x-x_0)(x-x_1)(x-x_3)}{(x_2-x_0)(x_2-x_1)(x_2-x_3)}$，$L_{33}=\\frac{(x-x_0)(x-x_1)(x-x_2)}{(x_3-x_0)(x_3-x_1)(x_3-x_2)}$，插值多项式 $P_3(x)=\\sum_{i=0}^{3}y_iL_{i3}(x)$。代入 $y=(1,2,1,1)$ 化简得 $P_3(x)=1+x-x(x-1)+\\frac{1}{2}x(x-1)(x-2)=\\frac{1}{2}x^3-\\frac{5}{2}x^2+3x+1$，经检验 $P_3(0)=1,P_3(1)=2,P_3(2)=1,P_3(3)=1$。\n\n误差估计式为 $R_3(x)=f(x)-P_3(x)=\\frac{f^{(4)}(\\xi)}{(3+1)!}\\omega_4(x)$，$\\xi\\in(0,3)$，其中 $\\omega_4(x)=x(x-1)(x-2)(x-3)$。证明：因为 $P_3(x_k)=f(x_k)$（$k=0,1,2,3$），设 $R_3(x)=K(x)\\omega_4(x)$（要求出 $K(x)$）。设辅助函数 $g(t)=f(t)-P_3(t)-K(x)\\omega_4(t)$，在 $t=x_0,x_1,x_2,x_3,x$ 处 $g(t)=0$。$g(t)$ 在 $[0,3]$ 上有 5 个零点，$g'$ 在 $(0,3)$ 上有 4 个零点，反复运用罗尔定理，$g^{(4)}$ 在 $(0,3)$ 内有一零点 $\\xi$，故 $g^{(4)}(\\xi)=0$。由此解出 $K(x)=\\frac{f^{(4)}(\\xi)}{4!}$，即得误差估计式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q020",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 20,
+    "stem": "给定数表\n| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |\n| $y$ | $0.1$ | $0.1$ | $0.4$ | $0.9$ | $1.6$ |\n使用最小二乘法进行二次曲线拟合，写出关于二次曲线系数的线性方程组。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\begin{bmatrix}5&0&10\\\\0&10&0\\\\10&0&34\\end{bmatrix}\\begin{bmatrix}a\\\\b\\\\c\\end{bmatrix}=\\begin{bmatrix}3.1\\\\3.8\\\\7.8\\end{bmatrix}$，拟合模型为 $p(x)=a+bx+cx^2$。",
+    "translation": "",
+    "explanation": "设拟合函数类型为 $p(x)=a+bx+cx^2$，取 $\\varphi_0(x)=1$，$\\varphi_1(x)=x$，$\\varphi_2(x)=x^2$。有 5 组数据，所以 $m=4$（$n=4$），列出矩阵形式。由法方程组可知，其对应的法方程组为\n\n$$\\begin{bmatrix}n+1&\\sum_{i=0}^{n}x_i&\\sum_{i=0}^{n}x_i^2\\\\\\sum_{i=0}^{n}x_i&\\sum_{i=0}^{n}x_i^2&\\sum_{i=0}^{n}x_i^3\\\\\\sum_{i=0}^{n}x_i^2&\\sum_{i=0}^{n}x_i^3&\\sum_{i=0}^{n}x_i^4\\end{bmatrix}\\begin{bmatrix}a\\\\b\\\\c\\end{bmatrix}=\\begin{bmatrix}\\sum_{i=0}^{n}y_i\\\\\\sum_{i=0}^{n}x_iy_i\\\\\\sum_{i=0}^{n}x_i^2y_i\\end{bmatrix}。$$\n\n代入数据：$\\sum x_i=0$，$\\sum x_i^2=10$，$\\sum x_i^3=0$，$\\sum x_i^4=34$，$\\sum y_i=3.1$，$\\sum x_iy_i=3.8$，$\\sum x_i^2y_i=7.8$，得 $\\begin{bmatrix}5&0&10\\\\0&10&0\\\\10&0&34\\end{bmatrix}\\begin{bmatrix}a\\\\b\\\\c\\end{bmatrix}=\\begin{bmatrix}3.1\\\\3.8\\\\7.8\\end{bmatrix}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q021",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 21,
+    "stem": "确定参数 $x_1,x_2,A_1,A_2$，使求积公式 $\\int_0^1f(x)\\ln\\left(\\frac{1}{x}\\right)dx\\approx A_1f(x_1)+A_2f(x_2)$ 成为高斯求积公式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$x_1=\\frac{15-\\sqrt{106}}{42}\\approx 0.1120$，$x_2=\\frac{15+\\sqrt{106}}{42}\\approx 0.6023$，$A_1=\\frac{1}{2}+\\frac{9\\sqrt{106}}{424}\\approx 0.7185$，$A_2=\\frac{1}{2}-\\frac{9\\sqrt{106}}{424}\\approx 0.2815$。",
+    "translation": "",
+    "explanation": "因为有 2 个节点，$n=2$，要使成为高斯公式，代数精度须达 3。采用通过求二次正交多项式零点的方式获得对应的代数精度为 3 的求积公式。设二次正交多项式的 $\\omega_2(x)$ 与零点为 $x_1,x_2$，令 $\\omega_2(x)=(x-x_1)(x-x_2)=x^2+ax+b$，由 $\\omega_2(x)$ 的正交性得\n\n$$\\begin{cases}\\int_0^1\\ln\\left(\\frac{1}{x}\\right)\\omega_2(x)dx=0\\\\\\int_0^1x\\ln\\left(\\frac{1}{x}\\right)\\omega_2(x)dx=0\\end{cases}\\quad\\text{即}\\quad\\begin{cases}\\int_0^1\\ln\\left(\\frac{1}{x}\\right)(x^2+ax+b)dx=0\\\\\\int_0^1x\\ln\\left(\\frac{1}{x}\\right)(x^2+ax+b)dx=0\\end{cases}$$\n\n权函数 $\\ln(1/x)$ 的矩为 $\\int_0^1x^k\\ln\\frac{1}{x}dx=\\frac{1}{(k+1)^2}$，即 $\\int_0^1\\ln\\frac{1}{x}dx=1$，$\\int_0^1x\\ln\\frac{1}{x}dx=\\frac{1}{4}$，$\\int_0^1x^2\\ln\\frac{1}{x}dx=\\frac{1}{9}$，$\\int_0^1x^3\\ln\\frac{1}{x}dx=\\frac{1}{16}$。代入得 $\\frac{1}{9}+\\frac{a}{4}+b=0$，$\\frac{1}{16}+\\frac{a}{9}+\\frac{b}{4}=0$，解得 $a=-\\frac{5}{7}$，$b=\\frac{17}{252}$。$\\omega_2(x)=x^2-\\frac{5}{7}x+\\frac{17}{252}=0$ 的两根为 $x_{1,2}=\\frac{15\\mp\\sqrt{106}}{42}$，即 $x_1\\approx 0.1120$，$x_2\\approx 0.6023$。\n\n系数由矩方程 $A_1+A_2=1$，$A_1x_1+A_2x_2=\\frac{1}{4}$ 解得 $A_1=\\frac{1}{2}+\\frac{9\\sqrt{106}}{424}\\approx 0.7185$，$A_2=\\frac{1}{2}-\\frac{9\\sqrt{106}}{424}\\approx 0.2815$。此时公式对 $1,x,x^2,x^3$ 准确成立，代数精度为 3，是高斯求积公式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-numerical-ruanguo-mock-q022",
+    "category": "sophomore-numerical-ruanguo",
+    "groupId": "sophomore-numerical-ruanguo-mock",
+    "groupTitle": "数值分析模拟题",
+    "numberInGroup": 22,
+    "stem": "数值求解此问题\n$$\\begin{cases}y'=x^2-2y,0\\le x\\le 0.5\\\\y(0)=1\\end{cases}$$\n写出欧拉方法公式和梯形公式，并构造预测矫正公式，使用预测矫正公式求解，步长为 $0.1$。分析其局部截断误差。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "欧拉公式 $y_{k+1}=y_k+h(x_k^2-2y_k)$；梯形公式 $y_{k+1}=y_k+\\frac{h}{2}[(x_k^2-2y_k)+(x_{k+1}^2-2y_{k+1})]$（隐式）；预测矫正法 $h=0.1$ 得 $y_1=0.8205,y_2=0.67521,y_3=0.5597722,y_4=0.4706132,y_5=0.4048028$；欧拉法局部截断误差 $O(h^2)$，梯形与预测矫正法为 $O(h^3)$。",
+    "translation": "",
+    "explanation": "记 $f(x,y)=x^2-2y$。欧拉方法公式为 $y_{k+1}=y_k+hf(x_k,y_k)=y_k+h(x_k^2-2y_k)$，$y_0=1$。梯形公式为 $y_{k+1}=y_k+\\frac{h}{2}[f(x_k,y_k)+f(x_{k+1},y_{k+1})]$，即 $y_{k+1}=y_k+\\frac{h}{2}[(x_k^2-2y_k)+(x_{k+1}^2-2y_{k+1})]$，$y_0=1$（隐式单步法）。\n\n预测—矫正公式：预测 $\\bar y_{k+1}=y_k+hf(x_k,y_k)$，矫正 $y_{k+1}=y_k+\\frac{h}{2}[f(x_k,y_k)+f(x_{k+1},\\bar y_{k+1})]$。取 $h=0.1$，$y_0=1$：$\\bar y_1=y_0+0.1(x_0^2-2y_0)=1+0.1\\times(-2)=0.8$，$y_1=y_0+\\frac{0.1}{2}[(x_0^2-2y_0)+(x_1^2-2\\bar y_1)]=1+0.05\\times(-2+0.01-1.6)=0.8205$。继续得 $y_2=0.67521$，$y_3=0.5597722$，$y_4=0.4706132$，$y_5=0.4048028$（$x=0.5$ 处）。该问题准确解为 $y(x)=\\frac{3}{4}e^{-2x}+\\frac{x^2}{2}-\\frac{x}{2}+\\frac{1}{4}$，$y(0.5)\\approx 0.4009$，数值解吻合较好。\n\n局部截断误差分析：欧拉方法为 1 阶方法，局部截断误差为 $O(h^2)$；梯形公式为 2 阶方法，局部截断误差为 $O(h^3)$；预测矫正公式（改进欧拉法）同样具有 2 阶精度，局部截断误差为 $O(h^3)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock.md",
+      "group": "数值分析模拟题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

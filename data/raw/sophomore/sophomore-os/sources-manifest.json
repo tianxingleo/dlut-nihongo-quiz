@@ -1,0 +1,734 @@
+{
+ "course": "操作系统",
+ "key": "sophomore-os",
+ "files": [
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/2020年操作系统期末考试参考答案（软件191级队自编）.pdf",
+   "name": "2020年操作系统期末考试参考答案（软件191级队自编）.pdf",
+   "id": "rvhg8ypk6z7q",
+   "size": 273833,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\2020年操作系统期末考试参考答案（软件191级队自编）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/2020期末考试-操作系统试卷(线上)-A - r4.pdf",
+   "name": "2020期末考试-操作系统试卷(线上)-A - r4.pdf",
+   "id": "rzc1qfpk53ma",
+   "size": 543832,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\2020期末考试-操作系统试卷(线上)-A - r4.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/《操作系统复习：面向姜沛峰的作业》.zip",
+   "name": "《操作系统复习：面向姜沛峰的作业》.zip",
+   "id": "q417h9pkc5gk",
+   "size": 9006040,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\《操作系统复习：面向姜沛峰的作业》.zip",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/【挂科学长抄出来的真题】操作系统_2015_软件学院(1).pdf",
+   "name": "【挂科学长抄出来的真题】操作系统_2015_软件学院(1).pdf",
+   "id": "rt811vpk64k1",
+   "size": 99980,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\【挂科学长抄出来的真题】操作系统_2015_软件学院(1).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/操作系统去年学长抄出真题.pdf",
+   "name": "操作系统去年学长抄出真题.pdf",
+   "id": "rr8aezpk17c7",
+   "size": 676640,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\操作系统去年学长抄出真题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/操作系统第1次作业(1).docx",
+   "name": "操作系统第1次作业(1).docx",
+   "id": "q7j8frpk8x35",
+   "size": 16327,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\操作系统第1次作业(1).docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/操作系统第2次作业题目.docx",
+   "name": "操作系统第2次作业题目.docx",
+   "id": "q73e72pk8nu3",
+   "size": 23137,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\操作系统第2次作业题目.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/第6-7章练习题(1).docx",
+   "name": "第6-7章练习题(1).docx",
+   "id": "q3dv1epkahm5",
+   "size": 75667,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\第6-7章练习题(1).docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/第五次作业答案.docx",
+   "name": "第五次作业答案.docx",
+   "id": "q3wmuapkaqvm",
+   "size": 16473,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\第五次作业答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/第四次作业 2.docx",
+   "name": "第四次作业 2.docx",
+   "id": "q2v453pka8dg",
+   "size": 16066,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\第四次作业 2.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/第四次作业答案.docx",
+   "name": "第四次作业答案.docx",
+   "id": "q4d9yypkaz4t",
+   "size": 16903,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\第四次作业答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2015_期末真题/操作系统2015.pdf",
+   "name": "操作系统2015.pdf",
+   "id": "5i3k8qie7uvv",
+   "size": 99980,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2015_期末真题\\操作系统2015.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2015_期末真题/操作系统2015答案.pdf",
+   "name": "操作系统2015答案.pdf",
+   "id": "5it6wtie7fdh",
+   "size": 707970,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2015_期末真题\\操作系统2015答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2016_期末真题/IMG20180411180938.jpg",
+   "name": "IMG20180411180938.jpg",
+   "id": "5ji86nie82ja",
+   "size": 1588986,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2016_期末真题\\IMG20180411180938.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2016_期末真题/IMG20180411180942.jpg",
+   "name": "IMG20180411180942.jpg",
+   "id": "5879n7ie1i2x",
+   "size": 3114226,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2016_期末真题\\IMG20180411180942.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2016_期末真题/IMG20180411180950.jpg",
+   "name": "IMG20180411180950.jpg",
+   "id": "577sfsie11k1",
+   "size": 1930779,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2016_期末真题\\IMG20180411180950.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2016_期末真题/IMG20180411180954.jpg",
+   "name": "IMG20180411180954.jpg",
+   "id": "5czmy6ie2m3r",
+   "size": 3079128,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2016_期末真题\\IMG20180411180954.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2016_期末真题/IMG20180411181001.jpg",
+   "name": "IMG20180411181001.jpg",
+   "id": "56y5afie24pv",
+   "size": 1866369,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2016_期末真题\\IMG20180411181001.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2016_期末真题/IMG20180411181005.jpg",
+   "name": "IMG20180411181005.jpg",
+   "id": "59q1njie3qta",
+   "size": 3175861,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2016_期末真题\\IMG20180411181005.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2016_期末真题/IMG20180411181827.jpg",
+   "name": "IMG20180411181827.jpg",
+   "id": "5dcrz6ie3a9p",
+   "size": 1969183,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2016_期末真题\\IMG20180411181827.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/A卷（有答案）/IMG20180411105951.jpg",
+   "name": "IMG20180411105951.jpg",
+   "id": "5ami7wie45ce",
+   "size": 2335184,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\A卷（有答案）\\IMG20180411105951.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/A卷（有答案）/IMG20180411105959.jpg",
+   "name": "IMG20180411105959.jpg",
+   "id": "2x8ns6ifwi7x",
+   "size": 4335518,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\A卷（有答案）\\IMG20180411105959.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/A卷（有答案）/IMG20180411110008.jpg",
+   "name": "IMG20180411110008.jpg",
+   "id": "2w752tifw1r2",
+   "size": 2267810,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\A卷（有答案）\\IMG20180411110008.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/A卷（有答案）/IMG20180411110011.jpg",
+   "name": "IMG20180411110011.jpg",
+   "id": "11wk19ifxm8q",
+   "size": 2018714,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\A卷（有答案）\\IMG20180411110011.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/A卷（有答案）/IMG20180411110016.jpg",
+   "name": "IMG20180411110016.jpg",
+   "id": "14z6r1ifx4nu",
+   "size": 2056314,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\A卷（有答案）\\IMG20180411110016.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/A卷（有答案）/IMG20180411110020.jpg",
+   "name": "IMG20180411110020.jpg",
+   "id": "17wtqfifyku9",
+   "size": 2294431,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\A卷（有答案）\\IMG20180411110020.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/A卷（有答案）/IMG20180411110024.jpg",
+   "name": "IMG20180411110024.jpg",
+   "id": "12mn6fify6dn",
+   "size": 814646,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\A卷（有答案）\\IMG20180411110024.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/A卷（有答案）/IMG20180411110027.jpg",
+   "name": "IMG20180411110027.jpg",
+   "id": "15n7w2ifzpv1",
+   "size": 2015495,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\A卷（有答案）\\IMG20180411110027.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/B卷/1.jpg",
+   "name": "1.jpg",
+   "id": "2n4mcjifs1ng",
+   "size": 471153,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\B卷\\1.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/B卷/2.jpg",
+   "name": "2.jpg",
+   "id": "2svicniftmui",
+   "size": 313733,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\B卷\\2.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/B卷/3.jpg",
+   "name": "3.jpg",
+   "id": "2sdc11iftvjg",
+   "size": 111775,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\B卷\\3.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/B卷/4.jpg",
+   "name": "4.jpg",
+   "id": "2u77t6ift3a5",
+   "size": 108311,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\B卷\\4.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/B卷/5.jpg",
+   "name": "5.jpg",
+   "id": "2ysk2aifukth",
+   "size": 121210,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\B卷\\5.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2017_期末真题/B卷/6.jpg",
+   "name": "6.jpg",
+   "id": "2y1zvaifuyny",
+   "size": 110168,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2017_期末真题\\B卷\\6.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2018_期末真题/2018操作系统a卷.pdf",
+   "name": "2018操作系统a卷.pdf",
+   "id": "93xqehk9q3fg",
+   "size": 498993,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2018_期末真题\\2018操作系统a卷.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2018_期末真题/IMG20180704135601.jpg",
+   "name": "IMG20180704135601.jpg",
+   "id": "2wjipyifvps8",
+   "size": 2061463,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2018_期末真题\\IMG20180704135601.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2018_期末真题/IMG20180704135608.jpg",
+   "name": "IMG20180704135608.jpg",
+   "id": "2zw8wyifv5fj",
+   "size": 3332992,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2018_期末真题\\IMG20180704135608.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2018_期末真题/IMG20180704135623.jpg",
+   "name": "IMG20180704135623.jpg",
+   "id": "2fgwzuifniys",
+   "size": 2309318,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2018_期末真题\\IMG20180704135623.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2018_期末真题/IMG20180704135628.jpg",
+   "name": "IMG20180704135628.jpg",
+   "id": "2fxd8mifn8d9",
+   "size": 2159147,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2018_期末真题\\IMG20180704135628.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2018_期末真题/IMG20180704135637.jpg",
+   "name": "IMG20180704135637.jpg",
+   "id": "2m8mrhifpmzj",
+   "size": 2433392,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2018_期末真题\\IMG20180704135637.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2018_期末真题/IMG20180704135640.jpg",
+   "name": "IMG20180704135640.jpg",
+   "id": "2k4j98ifp396",
+   "size": 1971531,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2018_期末真题\\IMG20180704135640.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2018_期末真题/IMG20180704135644.jpg",
+   "name": "IMG20180704135644.jpg",
+   "id": "2j5s19ifqkuh",
+   "size": 2333717,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2018_期末真题\\IMG20180704135644.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2020_期末真题/2020年操作系统期末考试参考答案（软件191级队自编）.pdf",
+   "name": "2020年操作系统期末考试参考答案（软件191级队自编）.pdf",
+   "id": "2j9nivifqf4f",
+   "size": 273833,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2020_期末真题\\2020年操作系统期末考试参考答案（软件191级队自编）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2020_期末真题/2020期末考试-操作系统试卷(线上)-A - r4.pdf",
+   "name": "2020期末考试-操作系统试卷(线上)-A - r4.pdf",
+   "id": "2nd9nnifrweu",
+   "size": 543832,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2020_期末真题\\2020期末考试-操作系统试卷(线上)-A - r4.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2024_期末真题/24操作系统（软件）.pdf",
+   "name": "24操作系统（软件）.pdf",
+   "id": "wvvz14ei2f1y",
+   "size": 1459366,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2024_期末真题\\24操作系统（软件）.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/0E150E1E56D8AA7444C8A06FB7F99664.png",
+   "name": "0E150E1E56D8AA7444C8A06FB7F99664.png",
+   "id": "izu3wq11mdhv",
+   "size": 224814,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\0E150E1E56D8AA7444C8A06FB7F99664.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/1F76CB51051F515FC0EA63C34861344C.png",
+   "name": "1F76CB51051F515FC0EA63C34861344C.png",
+   "id": "izkgf411m8dq",
+   "size": 234838,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\1F76CB51051F515FC0EA63C34861344C.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/25操作系统（软件）.pdf",
+   "name": "25操作系统（软件）.pdf",
+   "id": "wsc9mcei2ns2",
+   "size": 2542776,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\25操作系统（软件）.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/2B1481DD02E113763F411DD1DC07BF65.png",
+   "name": "2B1481DD02E113763F411DD1DC07BF65.png",
+   "id": "iydv4i11m48j",
+   "size": 165649,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\2B1481DD02E113763F411DD1DC07BF65.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/50A4DBF3C2196D321BC24BFD48FC9135.png",
+   "name": "50A4DBF3C2196D321BC24BFD48FC9135.png",
+   "id": "iy459111kz4e",
+   "size": 205945,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\50A4DBF3C2196D321BC24BFD48FC9135.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/A7AA59BEC137690B828F10E981AEE60A.png",
+   "name": "A7AA59BEC137690B828F10E981AEE60A.png",
+   "id": "iynmi311kt1r",
+   "size": 181520,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\A7AA59BEC137690B828F10E981AEE60A.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/A910BF7EA72775FC330C8A5B5E41C875.png",
+   "name": "A910BF7EA72775FC330C8A5B5E41C875.png",
+   "id": "ixhhkd11kp5u",
+   "size": 132830,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\A910BF7EA72775FC330C8A5B5E41C875.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/E78403988F0256F19BACA65CF9383DE9.png",
+   "name": "E78403988F0256F19BACA65CF9383DE9.png",
+   "id": "ix8dwe11kj9x",
+   "size": 131624,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\E78403988F0256F19BACA65CF9383DE9.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/F1B053BD04C1C9AFD5762D2226904BAC.png",
+   "name": "F1B053BD04C1C9AFD5762D2226904BAC.png",
+   "id": "ixz85t11kff8",
+   "size": 176104,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\F1B053BD04C1C9AFD5762D2226904BAC.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2026_期末真题/2026年(2024级)操作系统期末试题.pdf",
+   "name": "2026年(2024级)操作系统期末试题.pdf",
+   "id": "ahpy7uf8vjct",
+   "size": 117635,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_2026_期末真题\\2026年(2024级)操作系统期末试题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/2020年操作系统原题参考解答.pdf",
+   "name": "2020年操作系统原题参考解答.pdf",
+   "id": "8n4h8uiesjpy",
+   "size": 102456857,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\2020年操作系统原题参考解答.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/2020期末考试-操作系统试卷(线上)-A - r4.pdf",
+   "name": "2020期末考试-操作系统试卷(线上)-A - r4.pdf",
+   "id": "8uz93viet8fm",
+   "size": 543832,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\2020期末考试-操作系统试卷(线上)-A - r4.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/《操作系统：面向考试资料网的作业》.pdf",
+   "name": "《操作系统：面向考试资料网的作业》.pdf",
+   "id": "8tqfdqieuu1x",
+   "size": 6177383,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\《操作系统：面向考试资料网的作业》.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/【挂科学长抄出来的真题】操作系统_2015_软件学院(1).pdf",
+   "name": "【挂科学长抄出来的真题】操作系统_2015_软件学院(1).pdf",
+   "id": "8zqxajievt6t",
+   "size": 99980,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\【挂科学长抄出来的真题】操作系统_2015_软件学院(1).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/操作系统2017/1.jpg",
+   "name": "1.jpg",
+   "id": "851nq1iein6i",
+   "size": 471153,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\操作系统2017\\1.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/操作系统2017/2.jpg",
+   "name": "2.jpg",
+   "id": "8dim3fiejvfm",
+   "size": 313733,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\操作系统2017\\2.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/操作系统2017/3.jpg",
+   "name": "3.jpg",
+   "id": "897irkiekq28",
+   "size": 111775,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\操作系统2017\\3.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/操作系统2017/4.jpg",
+   "name": "4.jpg",
+   "id": "8d73h6iek7im",
+   "size": 108311,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\操作系统2017\\4.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/操作系统2017/5.jpg",
+   "name": "5.jpg",
+   "id": "8a62s4iem6kg",
+   "size": 121210,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\操作系统2017\\5.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/操作系统2017/6.jpg",
+   "name": "6.jpg",
+   "id": "5w541xieesgp",
+   "size": 110168,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\操作系统2017\\6.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/操作系统2017年期末考试答案.pdf",
+   "name": "操作系统2017年期末考试答案.pdf",
+   "id": "8fss7nienpuj",
+   "size": 56795699,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\操作系统2017年期末考试答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/操作系统去年学长抄出真题.pdf",
+   "name": "操作系统去年学长抄出真题.pdf",
+   "id": "8k8vnxiepnv9",
+   "size": 676640,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\操作系统去年学长抄出真题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/操作系统大合集.pdf",
+   "name": "操作系统大合集.pdf",
+   "id": "8i7tr5ieqmu4",
+   "size": 17080129,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\操作系统大合集.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/操作系统简答题归纳.docx",
+   "name": "操作系统简答题归纳.docx",
+   "id": "8rkvpgiert7y",
+   "size": 23658,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\操作系统简答题归纳.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004(1).jpg",
+   "name": "2022-06-15 134004(1).jpg",
+   "id": "834pxciefr4f",
+   "size": 220426,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004(1).jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004(10).jpg",
+   "name": "2022-06-15 134004(10).jpg",
+   "id": "83jsaviefg73",
+   "size": 132097,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004(10).jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004(11).jpg",
+   "name": "2022-06-15 134004(11).jpg",
+   "id": "844hmcieg7zm",
+   "size": 141848,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004(11).jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004(2).jpg",
+   "name": "2022-06-15 134004(2).jpg",
+   "id": "822dt2ieh6jh",
+   "size": 205820,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004(2).jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004(3).jpg",
+   "name": "2022-06-15 134004(3).jpg",
+   "id": "5nz17yie9i6i",
+   "size": 138807,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004(3).jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004(4).jpg",
+   "name": "2022-06-15 134004(4).jpg",
+   "id": "5r2zsgie99uw",
+   "size": 70842,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004(4).jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004(5).jpg",
+   "name": "2022-06-15 134004(5).jpg",
+   "id": "5vihpyieazpr",
+   "size": 186645,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004(5).jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004(6).jpg",
+   "name": "2022-06-15 134004(6).jpg",
+   "id": "5sp5dkieck2f",
+   "size": 193971,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004(6).jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004(7).jpg",
+   "name": "2022-06-15 134004(7).jpg",
+   "id": "5ypypqiedj59",
+   "size": 172445,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004(7).jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004(8).jpg",
+   "name": "2022-06-15 134004(8).jpg",
+   "id": "5t5y9fiedaqn",
+   "size": 91283,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004(8).jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004(9).jpg",
+   "name": "2022-06-15 134004(9).jpg",
+   "id": "5hxv31ie51z3",
+   "size": 98309,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004(9).jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/软件2022操作系统/2022-06-15 134004.jpg",
+   "name": "2022-06-15 134004.jpg",
+   "id": "5k6ez5ie6vsj",
+   "size": 123920,
+   "local": "data\\downloads\\sophomore\\操作系统\\exam_历年期末合集\\软件2022操作系统\\2022-06-15 134004.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/hw_2021/第1次作业.docx",
+   "name": "第1次作业.docx",
+   "id": "t2pp99i2nhs2",
+   "size": 16327,
+   "local": "data\\downloads\\sophomore\\操作系统\\hw_2021\\第1次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/hw_2021/第2次作业.docx",
+   "name": "第2次作业.docx",
+   "id": "t8wmhii2pmn5",
+   "size": 23137,
+   "local": "data\\downloads\\sophomore\\操作系统\\hw_2021\\第2次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/hw_2021/第3次作业.docx",
+   "name": "第3次作业.docx",
+   "id": "t85jp9i2priz",
+   "size": 75667,
+   "local": "data\\downloads\\sophomore\\操作系统\\hw_2021\\第3次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/hw_2021/第4次作业.docx",
+   "name": "第4次作业.docx",
+   "id": "t8cwpmi2pweu",
+   "size": 16066,
+   "local": "data\\downloads\\sophomore\\操作系统\\hw_2021\\第4次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/hw_2021/第5次作业.docx",
+   "name": "第5次作业.docx",
+   "id": "t7m7rgi2p19k",
+   "size": 19659,
+   "local": "data\\downloads\\sophomore\\操作系统\\hw_2021\\第5次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/hw_2021/第一次作业答案.docx",
+   "name": "第一次作业答案.docx",
+   "id": "t1e93qi2ndwg",
+   "size": 17386,
+   "local": "data\\downloads\\sophomore\\操作系统\\hw_2021\\第一次作业答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/hw_2021/第三次作业答案.docx",
+   "name": "第三次作业答案.docx",
+   "id": "t748qdi2p94n",
+   "size": 948027,
+   "local": "data\\downloads\\sophomore\\操作系统\\hw_2021\\第三次作业答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/hw_2021/第二次作业答案.docx",
+   "name": "第二次作业答案.docx",
+   "id": "t7vv99i2p58h",
+   "size": 133858,
+   "local": "data\\downloads\\sophomore\\操作系统\\hw_2021\\第二次作业答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/hw_2021/第五次作业答案.docx",
+   "name": "第五次作业答案.docx",
+   "id": "t17fzci2n81d",
+   "size": 16473,
+   "local": "data\\downloads\\sophomore\\操作系统\\hw_2021\\第五次作业答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/hw_2021/第四次作业答案.docx",
+   "name": "第四次作业答案.docx",
+   "id": "t7a278i2pezt",
+   "size": 16903,
+   "local": "data\\downloads\\sophomore\\操作系统\\hw_2021\\第四次作业答案.docx",
+   "status": "blocked-skipped"
+  }
+ ]
+}

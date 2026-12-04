@@ -1,0 +1,1396 @@
+[
+  {
+    "id": "sophomore-db-ruanguo-exam-q001",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 1,
+    "stem": "（原卷一、第1题）下列聚集函数中可以不忽略空值的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "COUNT"
+      },
+      {
+        "key": "B",
+        "text": "MAX"
+      },
+      {
+        "key": "C",
+        "text": "SUM"
+      },
+      {
+        "key": "D",
+        "text": "AVG"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "COUNT",
+    "translation": "",
+    "explanation": "MAX、SUM、AVG在计算时都会忽略空值；COUNT(*)统计所有行，不忽略空值（COUNT指定列时才忽略空值），因此只有COUNT可以不忽略空值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q002",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 2,
+    "stem": "（原卷一、第2题）SQL语句中，ROLLBACK语句的作用是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "提交事务"
+      },
+      {
+        "key": "B",
+        "text": "结束程序"
+      },
+      {
+        "key": "C",
+        "text": "存储数据"
+      },
+      {
+        "key": "D",
+        "text": "回滚到事务的初始状态"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "回滚到事务的初始状态",
+    "translation": "",
+    "explanation": "ROLLBACK用于撤销当前事务中已经执行的操作，使数据库回到事务开始之前的状态；提交事务是COMMIT的功能，结束程序与存储数据都不是ROLLBACK的作用。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q003",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 3,
+    "stem": "（原卷一、第3题）下列对于视图更新的说法正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "通过一个表建立的视图不一定可以更新"
+      },
+      {
+        "key": "B",
+        "text": "创建视图的语句中包含group by语句的视图是允许更新的"
+      },
+      {
+        "key": "C",
+        "text": "对视图的更新操作会导致对应基本表中的数据更新"
+      },
+      {
+        "key": "D",
+        "text": "通过两个表建立的视图是允许更新的"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "通过一个表建立的视图不一定可以更新",
+    "translation": "",
+    "explanation": "即使只基于一个表，若视图定义中含有DISTINCT、聚集函数、GROUP BY等，视图仍然不可更新，因此A正确。B错误，含GROUP BY的视图不允许更新。C说法过于绝对，只有满足可更新条件的视图更新才会传播到基本表。D错误，基于两个表的连接视图一般不允许更新。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q004",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 4,
+    "stem": "（原卷一、第4题）SQL语言中，可以用于定义属性上约束条件的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "NOT NULL"
+      },
+      {
+        "key": "B",
+        "text": "HAVING"
+      },
+      {
+        "key": "C",
+        "text": "SELECT"
+      },
+      {
+        "key": "D",
+        "text": "WHERE"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "NOT NULL",
+    "translation": "",
+    "explanation": "NOT NULL用于在定义表结构时约束属性不允许取空值；HAVING用于分组后的过滤，SELECT和WHERE用于查询语句，都不能定义属性上的约束条件。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q005",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 5,
+    "stem": "（原卷一、第6题）设关系R和S的属性个数分别为3和5，那么R和S的笛卡尔积和自然连接结果的属性个数最大为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "15"
+      },
+      {
+        "key": "B",
+        "text": "8"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "max(3, 5)"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "8",
+    "translation": "",
+    "explanation": "R与S的笛卡尔积的属性个数为两关系属性个数之和，即3加5等于8；自然连接会合并公共属性，其属性个数不会超过笛卡尔积，因此两者结果中最大的属性个数为8。15是把属性个数误作元组个数相乘得到的干扰项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q006",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 6,
+    "stem": "（原卷一、第7题）实体联系模型中的约束不包括（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "映射基数约束"
+      },
+      {
+        "key": "B",
+        "text": "主码约束"
+      },
+      {
+        "key": "C",
+        "text": "外码约束"
+      },
+      {
+        "key": "D",
+        "text": "参与约束"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "外码约束",
+    "translation": "",
+    "explanation": "实体联系模型中的约束包括映射基数约束、参与约束和码约束；外码约束是关系模型中的参照完整性约束，不属于实体联系模型的约束。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q007",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 7,
+    "stem": "（原卷一、第8题）下列关于属性的原子性说法正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "在关系模型中属性必须是原子的"
+      },
+      {
+        "key": "B",
+        "text": "如果所有的属性是原子的，则对应的关系模式满足3NF"
+      },
+      {
+        "key": "C",
+        "text": "在实体联系模型中属性必须是原子的"
+      },
+      {
+        "key": "D",
+        "text": "包含（省、市、县、街道、号码）的地址属性是原子的"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "在关系模型中属性必须是原子的",
+    "translation": "",
+    "explanation": "关系模型要求每个属性都是原子的，这正是第一范式的要求，因此A正确。B错误，属性原子只能保证满足第一范式，不能保证满足第三范式。C错误，实体联系模型允许复合属性和多值属性。D错误，包含省、市、县、街道、号码的地址是典型的复合属性，不是原子的。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q008",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 8,
+    "stem": "（原卷一、第9题）从student表中删除一条数据（100，'张三'），正确的SQL语句是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "UPDATE student set（'张三'，100）"
+      },
+      {
+        "key": "B",
+        "text": "DELETE FROM student where stu_name='张三'"
+      },
+      {
+        "key": "C",
+        "text": "DROP student where stu_no=100"
+      },
+      {
+        "key": "D",
+        "text": "DELETE FROM student where stu_no=100"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "DELETE FROM student where stu_no=100",
+    "translation": "",
+    "explanation": "删除行应当使用DELETE语句并按主码精确定位，因此D正确。A的UPDATE语法错误，且更新不是删除。B按姓名删除，若有同名记录会误删多行，不精确。C的DROP用于删除整表，不能带WHERE条件。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q009",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 9,
+    "stem": "（原卷一、第10题）对于下图的ER模型中，菱形对象sec_course，说法正确的是（ ）。[原卷附图：1.png中的ER图]图中左侧为实体集course（属性course_id、title、credits），右侧为实体集section（属性sec_id、semester、year），中间菱形sec_course连接两者。",
+    "options": [
+      {
+        "key": "A",
+        "text": "sec_course代表一个弱实体集"
+      },
+      {
+        "key": "B",
+        "text": "sec_course代表一个联系实例"
+      },
+      {
+        "key": "C",
+        "text": "sec_course代表一个联系集合"
+      },
+      {
+        "key": "D",
+        "text": "以上说法都不对"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "sec_course代表一个联系集合",
+    "translation": "",
+    "explanation": "ER图中菱形表示联系集合，因此C正确。A错误，弱实体集用双线矩形表示，而sec_course是菱形。B错误，菱形表示的是联系的集合，而不是单个联系实例。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q010",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 10,
+    "stem": "以下各题共用产品订单数据库模式，书写查询时使用原有属性名。Goods(g_ID, name, category, listPrice)：产品基本信息，g_ID为产品编号，name为产品名称，category为产品类别，listPrice为产品标示价格，即原价。Order(o_ID, year, month, day, type, c_ID, status)：订单信息，o_ID为订单编号，year、month、day为订单生成的年、月、日，type为订单类型，取值为'online'或'offline'，c_ID为顾客编号，status为订单处理状态，取值为'unpaid'、'paid'、'sent'、'finished'；一个订单可以包含多种商品，一种商品也可以出现在多个订单中。OrDetail(o_ID, o_DetailNum, g_ID, unitPrice, quantity)：订单细节信息，o_ID为订单编号，o_DetailNum为细节项目序号，g_ID为产品编号，unitPrice为成交时的单价，quantity为产品数量；每个订单至少有一个细节项目；同一产品可能出现在同一订单的多个细节项目中。Customer(c_ID, d_id, name, address, creditLimit)：顾客信息，c_ID为顾客编号，d_id为直接经销商编号，即介绍该顾客的经销商，name为顾客名称，address为顾客地址，即收货地址，creditLimit为信用额度，单个订单不能超过该价格限额。DRM(d_ID, d_name, m_id, area)：经销商信息，d_ID为经销商编号，d_name为经销商姓名，m_id为上级经销商编号，area为负责地区，包括开发区、沙河口区、西岗区、中山区。\n\n（原卷二、第1题）查询所有最低级别的经销商即没有下级经销商。在查询结果应列出：经销商姓名和负责地区。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT d_name, area\nFROM DRM\nWHERE d_ID NOT IN (SELECT m_id FROM DRM WHERE m_id IS NOT NULL);\n```\n\nm_id是上级经销商编号，若某经销商的编号从未在m_id列中出现，说明没有任何经销商以其为上级，即没有下级经销商，也就是最低级别。用NOT IN配合子查询找出这类经销商，并投影姓名与负责地区；子查询中排除空值，以免NOT IN因空值比较而失效。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q011",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 11,
+    "stem": "以下各题共用产品订单数据库模式，书写查询时使用原有属性名。Goods(g_ID, name, category, listPrice)：产品基本信息，g_ID为产品编号，name为产品名称，category为产品类别，listPrice为产品标示价格，即原价。Order(o_ID, year, month, day, type, c_ID, status)：订单信息，o_ID为订单编号，year、month、day为订单生成的年、月、日，type为订单类型，取值为'online'或'offline'，c_ID为顾客编号，status为订单处理状态，取值为'unpaid'、'paid'、'sent'、'finished'；一个订单可以包含多种商品，一种商品也可以出现在多个订单中。OrDetail(o_ID, o_DetailNum, g_ID, unitPrice, quantity)：订单细节信息，o_ID为订单编号，o_DetailNum为细节项目序号，g_ID为产品编号，unitPrice为成交时的单价，quantity为产品数量；每个订单至少有一个细节项目；同一产品可能出现在同一订单的多个细节项目中。Customer(c_ID, d_id, name, address, creditLimit)：顾客信息，c_ID为顾客编号，d_id为直接经销商编号，即介绍该顾客的经销商，name为顾客名称，address为顾客地址，即收货地址，creditLimit为信用额度，单个订单不能超过该价格限额。DRM(d_ID, d_name, m_id, area)：经销商信息，d_ID为经销商编号，d_name为经销商姓名，m_id为上级经销商编号，area为负责地区，包括开发区、沙河口区、西岗区、中山区。\n\n（原卷二、第2题）请使用\"IN/NOT IN\"来构造查询语句。查询2020年销售的产品。对于每一类产品，应列出：产品编号和产品名称。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT g_ID, name\nFROM Goods\nWHERE g_ID IN (SELECT D.g_ID\n               FROM OrDetail D JOIN [Order] O ON D.o_ID = O.o_ID\n               WHERE O.year = 2020);\n```\n\n产品是否在2020年销售过，要看它是否出现在2020年订单的订单细节中，因此子查询先把OrDetail与Order连接并限定年份为2020，取出产品编号集合，外层用IN选出Goods中编号落入该集合的产品，并列出编号与名称。Order是保留字，在SQL Server中写作[Order]。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q012",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 12,
+    "stem": "以下各题共用产品订单数据库模式，书写查询时使用原有属性名。Goods(g_ID, name, category, listPrice)：产品基本信息，g_ID为产品编号，name为产品名称，category为产品类别，listPrice为产品标示价格，即原价。Order(o_ID, year, month, day, type, c_ID, status)：订单信息，o_ID为订单编号，year、month、day为订单生成的年、月、日，type为订单类型，取值为'online'或'offline'，c_ID为顾客编号，status为订单处理状态，取值为'unpaid'、'paid'、'sent'、'finished'；一个订单可以包含多种商品，一种商品也可以出现在多个订单中。OrDetail(o_ID, o_DetailNum, g_ID, unitPrice, quantity)：订单细节信息，o_ID为订单编号，o_DetailNum为细节项目序号，g_ID为产品编号，unitPrice为成交时的单价，quantity为产品数量；每个订单至少有一个细节项目；同一产品可能出现在同一订单的多个细节项目中。Customer(c_ID, d_id, name, address, creditLimit)：顾客信息，c_ID为顾客编号，d_id为直接经销商编号，即介绍该顾客的经销商，name为顾客名称，address为顾客地址，即收货地址，creditLimit为信用额度，单个订单不能超过该价格限额。DRM(d_ID, d_name, m_id, area)：经销商信息，d_ID为经销商编号，d_name为经销商姓名，m_id为上级经销商编号，area为负责地区，包括开发区、沙河口区、西岗区、中山区。\n\n（原卷二、第3题）对于问题2，请使用\"EXISTS/NOT EXISTS\"来构造查询语句。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT g_ID, name\nFROM Goods G\nWHERE EXISTS (SELECT *\n              FROM OrDetail D JOIN [Order] O ON D.o_ID = O.o_ID\n              WHERE O.year = 2020 AND D.g_ID = G.g_ID);\n```\n\n本题把第11题的IN改写为EXISTS：对外层每一件产品，用相关子查询检查是否存在一条2020年订单的细节记录与之关联，存在即保留。相关条件是子查询的产品编号等于外层产品的编号，其余连接与年份限定与IN写法一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q013",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 13,
+    "stem": "以下各题共用产品订单数据库模式，书写查询时使用原有属性名。Goods(g_ID, name, category, listPrice)：产品基本信息，g_ID为产品编号，name为产品名称，category为产品类别，listPrice为产品标示价格，即原价。Order(o_ID, year, month, day, type, c_ID, status)：订单信息，o_ID为订单编号，year、month、day为订单生成的年、月、日，type为订单类型，取值为'online'或'offline'，c_ID为顾客编号，status为订单处理状态，取值为'unpaid'、'paid'、'sent'、'finished'；一个订单可以包含多种商品，一种商品也可以出现在多个订单中。OrDetail(o_ID, o_DetailNum, g_ID, unitPrice, quantity)：订单细节信息，o_ID为订单编号，o_DetailNum为细节项目序号，g_ID为产品编号，unitPrice为成交时的单价，quantity为产品数量；每个订单至少有一个细节项目；同一产品可能出现在同一订单的多个细节项目中。Customer(c_ID, d_id, name, address, creditLimit)：顾客信息，c_ID为顾客编号，d_id为直接经销商编号，即介绍该顾客的经销商，name为顾客名称，address为顾客地址，即收货地址，creditLimit为信用额度，单个订单不能超过该价格限额。DRM(d_ID, d_name, m_id, area)：经销商信息，d_ID为经销商编号，d_name为经销商姓名，m_id为上级经销商编号，area为负责地区，包括开发区、沙河口区、西岗区、中山区。\n\n（原卷二、第4题）请使用JOIN ON和标量子查询构造查询语句。查询所有2020年12月总金额大于200元的订单。对于每一个订单列出：订单的客户姓名，订单中产品种类的数量，订单的总金额。例如，如果一个订单有两个产品，这两个产品会体现在订单细节项目中，那么订单的总金额应该是这两个详细项目的总和。注意：同样的产品有可能在一个订单的几个订单详细项目中。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT C.name AS 客户姓名,\n       (SELECT COUNT(DISTINCT D.g_ID)\n        FROM OrDetail D\n        WHERE D.o_ID = O.o_ID) AS 产品种类数,\n       (SELECT SUM(D.quantity * D.unitPrice)\n        FROM OrDetail D\n        WHERE D.o_ID = O.o_ID) AS 总金额\nFROM [Order] O JOIN Customer C ON O.c_ID = C.c_ID\nWHERE O.year = 2020 AND O.month = 12\n  AND (SELECT SUM(D.quantity * D.unitPrice)\n       FROM OrDetail D\n       WHERE D.o_ID = O.o_ID) > 200;\n```\n\n客户姓名通过Order与Customer的JOIN ON得到。三个标量子查询各完成一项任务：用COUNT(DISTINCT g_ID)统计产品种类数，去重是为了处理同一产品出现在多个细节项目的情况；用SUM(数量乘以成交单价)求订单总金额；WHERE中用同样的总金额子查询实现大于200元的过滤，同时限定年份为2020且月份为12。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q014",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 14,
+    "stem": "以下各题共用产品订单数据库模式，书写查询时使用原有属性名。Goods(g_ID, name, category, listPrice)：产品基本信息，g_ID为产品编号，name为产品名称，category为产品类别，listPrice为产品标示价格，即原价。Order(o_ID, year, month, day, type, c_ID, status)：订单信息，o_ID为订单编号，year、month、day为订单生成的年、月、日，type为订单类型，取值为'online'或'offline'，c_ID为顾客编号，status为订单处理状态，取值为'unpaid'、'paid'、'sent'、'finished'；一个订单可以包含多种商品，一种商品也可以出现在多个订单中。OrDetail(o_ID, o_DetailNum, g_ID, unitPrice, quantity)：订单细节信息，o_ID为订单编号，o_DetailNum为细节项目序号，g_ID为产品编号，unitPrice为成交时的单价，quantity为产品数量；每个订单至少有一个细节项目；同一产品可能出现在同一订单的多个细节项目中。Customer(c_ID, d_id, name, address, creditLimit)：顾客信息，c_ID为顾客编号，d_id为直接经销商编号，即介绍该顾客的经销商，name为顾客名称，address为顾客地址，即收货地址，creditLimit为信用额度，单个订单不能超过该价格限额。DRM(d_ID, d_name, m_id, area)：经销商信息，d_ID为经销商编号，d_name为经销商姓名，m_id为上级经销商编号，area为负责地区，包括开发区、沙河口区、西岗区、中山区。\n\n（原卷二、第5题）请使用\"NOT EXISTS...EXCEPT...\"构造查询语句。查询买了店内所有商品的客户。对于每个客户，应列出：客户的姓名，客户的地址。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT C.name, C.address\nFROM Customer C\nWHERE NOT EXISTS ((SELECT G.g_ID FROM Goods G)\n                  EXCEPT\n                  (SELECT D.g_ID\n                   FROM [Order] O JOIN OrDetail D ON O.o_ID = D.o_ID\n                   WHERE O.c_ID = C.c_ID));\n```\n\n这是典型的关系除法：先用EXCEPT求出店内有但该客户从未买过的商品集合，若该集合为空，说明客户买齐了所有商品。内层第二个子查询通过订单与订单细节找出该客户买过的所有产品编号，与外层客户相关；外层用NOT EXISTS要求差集为空，并列出客户姓名与地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q015",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 15,
+    "stem": "以下各题共用产品订单数据库模式，书写查询时使用原有属性名。Goods(g_ID, name, category, listPrice)：产品基本信息，g_ID为产品编号，name为产品名称，category为产品类别，listPrice为产品标示价格，即原价。Order(o_ID, year, month, day, type, c_ID, status)：订单信息，o_ID为订单编号，year、month、day为订单生成的年、月、日，type为订单类型，取值为'online'或'offline'，c_ID为顾客编号，status为订单处理状态，取值为'unpaid'、'paid'、'sent'、'finished'；一个订单可以包含多种商品，一种商品也可以出现在多个订单中。OrDetail(o_ID, o_DetailNum, g_ID, unitPrice, quantity)：订单细节信息，o_ID为订单编号，o_DetailNum为细节项目序号，g_ID为产品编号，unitPrice为成交时的单价，quantity为产品数量；每个订单至少有一个细节项目；同一产品可能出现在同一订单的多个细节项目中。Customer(c_ID, d_id, name, address, creditLimit)：顾客信息，c_ID为顾客编号，d_id为直接经销商编号，即介绍该顾客的经销商，name为顾客名称，address为顾客地址，即收货地址，creditLimit为信用额度，单个订单不能超过该价格限额。DRM(d_ID, d_name, m_id, area)：经销商信息，d_ID为经销商编号，d_name为经销商姓名，m_id为上级经销商编号，area为负责地区，包括开发区、沙河口区、西岗区、中山区。\n\n（原卷二、第6题）使用\"case\"构造语句。更新经销商的区域信息。将\"开发区\"更新为\"普湾新区\"；将其他地区更新为\"大连市区\"。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nUPDATE DRM\nSET area = CASE WHEN area = '开发区' THEN '普湾新区' ELSE '大连市区' END;\n```\n\n用CASE表达式按更新规则映射地区值：原值为开发区的改为普湾新区，其余所有地区一律改为大连市区，一条UPDATE语句完成全表更新。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q016",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 16,
+    "stem": "以下各题共用产品订单数据库模式，请用关系代数作答，书写查询时使用原有属性名。Goods(g_ID, name, category, listPrice)：产品基本信息，g_ID为产品编号，name为产品名称，category为产品类别，listPrice为产品标示价格，即原价。Order(o_ID, year, month, day, type, c_ID, status)：订单信息，o_ID为订单编号，year、month、day为订单生成的年、月、日，type为订单类型，取值为'online'或'offline'，c_ID为顾客编号，status为订单处理状态，取值为'unpaid'、'paid'、'sent'、'finished'；一个订单可以包含多种商品，一种商品也可以出现在多个订单中。OrDetail(o_ID, o_DetailNum, g_ID, unitPrice, quantity)：订单细节信息，o_ID为订单编号，o_DetailNum为细节项目序号，g_ID为产品编号，unitPrice为成交时的单价，quantity为产品数量；每个订单至少有一个细节项目；同一产品可能出现在同一订单的多个细节项目中。Customer(c_ID, d_id, name, address, creditLimit)：顾客信息，c_ID为顾客编号，d_id为直接经销商编号，即介绍该顾客的经销商，name为顾客名称，address为顾客地址，即收货地址，creditLimit为信用额度，单个订单不能超过该价格限额。DRM(d_ID, d_name, m_id, area)：经销商信息，d_ID为经销商编号，d_name为经销商姓名，m_id为上级经销商编号，area为负责地区，包括开发区、沙河口区、西岗区、中山区。\n\n（原卷二、第7题）使用关系代数回答问题。查询经销商小明介绍的所有顾客的信息。查询结果应列出：顾客姓名和收货地址。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\Pi_{name, address}(\\sigma_{d\\_name='小明'}(DRM) \\bowtie_{DRM.d\\_ID=Customer.d\\_id} Customer)$。",
+    "translation": "",
+    "explanation": "Customer的d_id是介绍该顾客的经销商编号。先用选择运算取出姓名为小明的经销商元组，再按经销商编号等于顾客的直接经销商编号与Customer连接，得到小明介绍的所有顾客，最后投影顾客姓名与收货地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q017",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 17,
+    "stem": "以下各题共用产品订单数据库模式，请用关系代数作答，书写查询时使用原有属性名。Goods(g_ID, name, category, listPrice)：产品基本信息，g_ID为产品编号，name为产品名称，category为产品类别，listPrice为产品标示价格，即原价。Order(o_ID, year, month, day, type, c_ID, status)：订单信息，o_ID为订单编号，year、month、day为订单生成的年、月、日，type为订单类型，取值为'online'或'offline'，c_ID为顾客编号，status为订单处理状态，取值为'unpaid'、'paid'、'sent'、'finished'；一个订单可以包含多种商品，一种商品也可以出现在多个订单中。OrDetail(o_ID, o_DetailNum, g_ID, unitPrice, quantity)：订单细节信息，o_ID为订单编号，o_DetailNum为细节项目序号，g_ID为产品编号，unitPrice为成交时的单价，quantity为产品数量；每个订单至少有一个细节项目；同一产品可能出现在同一订单的多个细节项目中。Customer(c_ID, d_id, name, address, creditLimit)：顾客信息，c_ID为顾客编号，d_id为直接经销商编号，即介绍该顾客的经销商，name为顾客名称，address为顾客地址，即收货地址，creditLimit为信用额度，单个订单不能超过该价格限额。DRM(d_ID, d_name, m_id, area)：经销商信息，d_ID为经销商编号，d_name为经销商姓名，m_id为上级经销商编号，area为负责地区，包括开发区、沙河口区、西岗区、中山区。\n\n（原卷二、第8题）使用关系代数回答问题。查询所有按照原价卖出的商品。应列出：商品名，订单号。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\Pi_{name, o\\_ID}(\\sigma_{unitPrice=listPrice}(Goods \\bowtie_{Goods.g\\_ID=OrDetail.g\\_ID} OrDetail))$。",
+    "translation": "",
+    "explanation": "原价即Goods的listPrice，成交价即OrDetail的unitPrice，两者相等表示按原价卖出。先把Goods与OrDetail按产品编号连接，再选择成交单价等于标示价格的元组，最后投影商品名与订单号。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exam-q018",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exam",
+    "groupTitle": "期末考试真题",
+    "numberInGroup": 18,
+    "stem": "以下各题共用产品订单数据库模式，请用关系代数作答，书写查询时使用原有属性名。Goods(g_ID, name, category, listPrice)：产品基本信息，g_ID为产品编号，name为产品名称，category为产品类别，listPrice为产品标示价格，即原价。Order(o_ID, year, month, day, type, c_ID, status)：订单信息，o_ID为订单编号，year、month、day为订单生成的年、月、日，type为订单类型，取值为'online'或'offline'，c_ID为顾客编号，status为订单处理状态，取值为'unpaid'、'paid'、'sent'、'finished'；一个订单可以包含多种商品，一种商品也可以出现在多个订单中。OrDetail(o_ID, o_DetailNum, g_ID, unitPrice, quantity)：订单细节信息，o_ID为订单编号，o_DetailNum为细节项目序号，g_ID为产品编号，unitPrice为成交时的单价，quantity为产品数量；每个订单至少有一个细节项目；同一产品可能出现在同一订单的多个细节项目中。Customer(c_ID, d_id, name, address, creditLimit)：顾客信息，c_ID为顾客编号，d_id为直接经销商编号，即介绍该顾客的经销商，name为顾客名称，address为顾客地址，即收货地址，creditLimit为信用额度，单个订单不能超过该价格限额。DRM(d_ID, d_name, m_id, area)：经销商信息，d_ID为经销商编号，d_name为经销商姓名，m_id为上级经销商编号，area为负责地区，包括开发区、沙河口区、西岗区、中山区。\n\n（原卷二、第9题）使用关系代数回答问题。查询每个地区的经销商数量。应列出：地区和经销商数量。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "${}_{area}\\mathcal{G}_{count(d\\_ID)}(DRM)$，输出地区与经销商数量。",
+    "translation": "",
+    "explanation": "按负责地区area分组，对每组内的经销商编号计数，即得到每个地区的经销商数量，输出列为地区与对应的计数结果。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam.md",
+      "group": "期末考试真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q001",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 1,
+    "stem": "本题组为数据定义（DDL），共用表结构如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n写出上述表的建表语句。此外，在DEPT上创建名为\"PK_DEPT\"的主键约束，在EMP表上创建名为\"PK_EMP\"的主键约束以及指向表DEPT的外键约束\"FK_DEPTNO\"。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下建表语句。",
+    "translation": "",
+    "explanation": "```sql\nCREATE TABLE DEPT (\n    DEPTNO INT,\n    DNAME VARCHAR(14),\n    LOC VARCHAR(13),\n    CONSTRAINT PK_DEPT PRIMARY KEY (DEPTNO)\n);\n\nCREATE TABLE BONUS (\n    ENAME VARCHAR(10),\n    JOB VARCHAR(9),\n    SAL INT,\n    COMM INT\n);\n\nCREATE TABLE SALGRADE (\n    GRADE INT,\n    LOSAL INT,\n    HISAL INT\n);\n\nCREATE TABLE EMP (\n    EMPNO INT,\n    ENAME VARCHAR(10),\n    JOB VARCHAR(9),\n    MGR INT,\n    HIREDATE DATETIME,\n    SAL FLOAT,\n    COMM FLOAT,\n    DEPTNO INT,\n    CONSTRAINT PK_EMP PRIMARY KEY (EMPNO),\n    CONSTRAINT FK_DEPTNO FOREIGN KEY (DEPTNO) REFERENCES DEPT(DEPTNO)\n);\n```\n\n四个表的列定义与题面结构一致，DEPT与EMP分别用命名约束建立主键，EMP用命名外键约束参照DEPT的部门号。建表顺序必须先建DEPT再建EMP，因为外键要求被参照的表事先存在；参加工作时间列按SQL Server方言写成DATETIME。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q002",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 2,
+    "stem": "本题组为数据操作（DML），共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n给出相应的INSERT语句来完成题中给出数据的插入。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下INSERT语句。",
+    "translation": "",
+    "explanation": "```sql\nINSERT INTO DEPT VALUES (10, 'ACCOUNTING', 'NEW YORK');\nINSERT INTO DEPT VALUES (20, 'RESEARCH', 'DALLAS');\nINSERT INTO DEPT VALUES (30, 'SALES', 'CHICAGO');\nINSERT INTO DEPT VALUES (40, 'OPERATIONS', 'BOSTON');\n\nINSERT INTO EMP VALUES (7369, 'SMITH', 'CLERK', 7566, '1980-12-17', 800, NULL, 20);\nINSERT INTO EMP VALUES (7499, 'ALLEN', 'SALESMAN', 7698, '1981-02-20', 1600, 300, 30);\nINSERT INTO EMP VALUES (7521, 'WARD', 'SALESMAN', 7698, '1981-02-22', 1250, 500, 30);\nINSERT INTO EMP VALUES (7566, 'JONES', 'MANAGER', 7839, '1981-04-02', 2975, NULL, 20);\nINSERT INTO EMP VALUES (7654, 'MARTIN', 'SALESMAN', 7698, '1981-09-28', 1250, 1400, 30);\nINSERT INTO EMP VALUES (7698, 'BLAKE', 'MANAGER', 7839, '1981-05-01', 2850, NULL, 30);\nINSERT INTO EMP VALUES (7782, 'CLARK', 'MANAGER', 7839, '1981-06-09', 2450, NULL, 10);\nINSERT INTO EMP VALUES (7788, 'SCOTT', 'ANALYST', 7566, '1987-06-13', 3000, NULL, 20);\nINSERT INTO EMP VALUES (7839, 'KING', 'PRESIDENT', NULL, '1981-11-17', 5000, NULL, 10);\nINSERT INTO EMP VALUES (7844, 'TURNER', 'SALESMAN', 7698, '1981-09-08', 1500, 0, 30);\nINSERT INTO EMP VALUES (7876, 'ADAMS', 'CLERK', 7788, '1987-06-13', 1100, NULL, 20);\nINSERT INTO EMP VALUES (7900, 'JAMES', 'CLERK', 7698, '1981-12-03', 950, NULL, 30);\nINSERT INTO EMP VALUES (7934, 'MILLER', 'CLERK', 7782, '1982-01-23', 1300, NULL, 10);\n\nINSERT INTO SALGRADE VALUES (1, 700, 1200);\nINSERT INTO SALGRADE VALUES (2, 1201, 1400);\nINSERT INTO SALGRADE VALUES (3, 1401, 2000);\nINSERT INTO SALGRADE VALUES (4, 2001, 3000);\nINSERT INTO SALGRADE VALUES (5, 3001, 9999);\n```\n\n各行取值与题面给出的数据一致：DEPT表4个部门，EMP表13名员工，SALGRADE表5个工资级别，BONUS表无数据故无需插入。插入顺序先DEPT后EMP，以满足EMP外键参照DEPT的要求；没有补助的员工补助列取空值，TURNER的补助按题面数据取0。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q003",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 3,
+    "stem": "本题组为数据操作（DML），共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n将所有员工的工资上浮10%.然后查询员工姓名、薪水、补助。（emp.sal为工资，emp.comm为补助）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nUPDATE EMP SET SAL = SAL * 1.1;\n\nSELECT ENAME, SAL, COMM FROM EMP;\n```\n\n先用不带WHERE条件的UPDATE把全体员工的工资乘以1.1，实现上浮10%，再查询员工姓名、薪水与补助三列。练习环境中做完本题应当还原数据，可用除以1.1的UPDATE改回，或重跑建表与插入脚本。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q004",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 4,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n查看EMP表中部门号为10的员工的姓名，职位，参加工作时间，工资。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, JOB, HIREDATE, SAL FROM EMP WHERE DEPTNO = 10;\n```\n\n用WHERE限定部门号等于10，投影员工姓名、职位、参加工作时间与工资四列。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q005",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 5,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n查所有已有的职位，要求去除重复项。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT DISTINCT JOB FROM EMP;\n```\n\n职位列有多名员工相同，用DISTINCT去重后得到全部不重复的职位。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q006",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 6,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n计算每个员工的年薪，并取列名为Salary of Year（emp.sal为员工的月薪），要求输出员工姓名，年薪。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL * 12 AS 'Salary of Year' FROM EMP;\n```\n\n月薪乘以12即年薪；列别名中含有空格，需要加引号，输出员工姓名与年薪两列。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q007",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 7,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n查询每个员工每个月拿到的总金额（emp.sal为工资，emp.comm为补助）。（提示：isnull（ex1,ex2）表示如果ex1为空则返回ex2）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL + ISNULL(COMM, 0) FROM EMP;\n```\n\n每月总金额等于工资加补助；补助为空的员工按题面提示用ISNULL函数把空值当作0处理，再与工资相加。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q008",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 8,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示职位是主管（manager）的员工的姓名，工资。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL FROM EMP WHERE JOB = 'MANAGER';\n```\n\n职位主管在表中存储为大写MANAGER，用等值条件过滤后列出员工姓名与工资。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q009",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 9,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示第3个字符为大写O的所有员工的姓名及工资。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL FROM EMP WHERE ENAME LIKE '__O%';\n```\n\nLIKE模式中两个下划线分别匹配姓名的前两个字符，大写O匹配第3个字符，百分号匹配剩余部分。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q010",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 10,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示职位为销售员（SALESMAN）或主管（MANAGER）的员工的姓名，工资，职位。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL, JOB FROM EMP WHERE JOB = 'SALESMAN' OR JOB = 'MANAGER';\n```\n\n两种职位满足其一即可，用OR连接两个等值条件，列出姓名、工资与职位。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q011",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 11,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示所有没有补助的员工的姓名。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME FROM EMP WHERE COMM IS NULL OR COMM = 0;\n```\n\n没有补助包括补助为空的员工，也包括补助为0的TURNER，因此条件是补助为空或者补助等于0。空值不能用等于号比较，必须用IS NULL判断。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q012",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 12,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示有补助的员工的姓名，工资，补助。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL, COMM FROM EMP WHERE COMM IS NOT NULL AND COMM <> 0;\n```\n\n有补助要求补助列非空且不为0，两个条件用AND连接，列出姓名、工资与补助。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q013",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 13,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n排序显示所有员工的姓名，工资（按工资降序方式）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL FROM EMP ORDER BY SAL DESC;\n```\n\n用ORDER BY对工资降序排列，DESC表示从高到低。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q014",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 14,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示员工的最高工资和最低工资。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT MAX(SAL), MIN(SAL) FROM EMP;\n```\n\n用聚集函数MAX求最高工资，MIN求最低工资，两个函数都会忽略空值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q015",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 15,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示所有员工的平均工资和总计工资。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT AVG(SAL), SUM(SAL) FROM EMP;\n```\n\n用聚集函数AVG求平均工资，SUM求总计工资。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q016",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 16,
+    "stem": "本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示补助在员工中的发放比例、即有多少比例的员工有补助。（此题需注意两个问题：1.select语句中进行除法如何保留小数点后数据。2.count函数如何处理null型数据。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT (COUNT(COMM) + 0.0) / COUNT(*) FROM EMP;\n```\n\nCOUNT(列名)只统计非空行，COUNT(*)统计所有行，两者相除即有补助记录的员工比例。分子加上0.0可把整数除法变为小数除法，从而保留小数点后数据。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q017",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 17,
+    "stem": "本题组为聚合查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示每种职业的平均工资。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT JOB, AVG(SAL) FROM EMP GROUP BY JOB;\n```\n\n按职位分组，对每组求工资平均值，输出职位与对应的平均工资。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q018",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 18,
+    "stem": "本题组为聚合查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示每个部门每种岗位的平均工资和最高工资。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT DEPTNO, JOB, AVG(SAL), MAX(SAL) FROM EMP GROUP BY DEPTNO, JOB;\n```\n\n按部门号与岗位两列组合分组，对每个部门内的每种岗位分别求平均工资与最高工资。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q019",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 19,
+    "stem": "本题组为聚合查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示平均工资低于2500的部门号，平均工资及最高工资。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT DEPTNO, AVG(SAL), MAX(SAL)\nFROM EMP\nGROUP BY DEPTNO\nHAVING AVG(SAL) < 2500;\n```\n\n先按部门分组并计算平均工资与最高工资，再用HAVING保留平均工资低于2500的组，低于是严格小于。验算题面数据：10号部门平均约2916.67，20号部门平均不足2200，30号部门平均约1566.67，40号部门没有员工，因此符合条件的是20号与30号部门。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q020",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 20,
+    "stem": "本题组为聚合查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n上一条语句以平均工资升序排序。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT DEPTNO, AVG(SAL), MAX(SAL)\nFROM EMP\nGROUP BY DEPTNO\nHAVING AVG(SAL) < 2500\nORDER BY AVG(SAL) ASC;\n```\n\n在上一题的基础上增加ORDER BY，对平均工资升序排列，ASC表示从低到高，分组过滤条件保持不变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q021",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 21,
+    "stem": "本题组为多表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示工资高于2500或岗位为MANAGER的所有员工的姓名，工资，职位，和部门号。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL, JOB, DEPTNO\nFROM EMP\nWHERE SAL > 2500 OR JOB = 'MANAGER';\n```\n\n工资高于2500与岗位为MANAGER满足其一即可，两个条件用OR连接，列出姓名、工资、职位与部门号。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q022",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 22,
+    "stem": "本题组为多表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n排序显示所有员工的姓名，部门号，工资（以部门号升序，工资降序，雇用日期升序显示）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, DEPTNO, SAL\nFROM EMP\nORDER BY DEPTNO ASC, SAL DESC, HIREDATE ASC;\n```\n\nORDER BY按题面依次写出三个排序键：部门号升序，部门相同时工资降序，前两者都相同时雇用日期升序。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q023",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 23,
+    "stem": "本题组为多表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n采用自然连接原理显示部门名以及相应的员工姓名。（Sql server不支持NATURAL JOIN语法。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT DEPT.DNAME, EMP.ENAME\nFROM EMP JOIN DEPT ON EMP.DEPTNO = DEPT.DEPTNO;\n```\n\nSQL Server不支持NATURAL JOIN，改用等值连接实现自然连接语义：两表按公共列部门号相等连接，只投影部门名与员工姓名，公共列不重复出现。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q024",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 24,
+    "stem": "本题组为多表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n查询SCOTT的上级领导的姓名。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT B.ENAME\nFROM EMP A JOIN EMP B ON A.MGR = B.EMPNO\nWHERE A.ENAME = 'SCOTT';\n```\n\n员工表的MGR列存放上级领导的员工号，把EMP表自连接一次：A代表SCOTT本人，B代表其上级，连接条件是A的上级号等于B的员工号。SCOTT的上级号为7566，对应JONES。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q025",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 25,
+    "stem": "本题组为多表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示部门的部门名称，员工名即使部门没有员工也显示部门名称。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT DEPT.DNAME, EMP.ENAME\nFROM DEPT LEFT OUTER JOIN EMP ON DEPT.DEPTNO = EMP.DEPTNO;\n```\n\n要求没有员工的部门也要出现，因此以DEPT为左表做左外连接，没有员工的40号部门也会显示部门名，其员工名为空值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q026",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 26,
+    "stem": "本题组为子查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示所有员工的名称、工资以及工资级别。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT EMP.ENAME, EMP.SAL, SALGRADE.GRADE\nFROM EMP JOIN SALGRADE ON EMP.SAL BETWEEN SALGRADE.LOSAL AND SALGRADE.HISAL;\n```\n\n工资级别由工资落入SALGRADE的哪个上下限区间决定，用非等值连接BETWEEN匹配区间，列出员工名称、工资与级别。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q027",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 27,
+    "stem": "本题组为子查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示ACCOUNTING部门所有员工的名称，工资。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT EMP.ENAME, EMP.SAL\nFROM EMP JOIN DEPT ON EMP.DEPTNO = DEPT.DEPTNO AND DEPT.DNAME = 'ACCOUNTING';\n```\n\n员工表与部门表按部门号连接，并限定部门名为ACCOUNTING，即10号部门，列出其中员工的名称与工资。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q028",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 28,
+    "stem": "本题组为子查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示职位属于10号部门所提供职位范围的员工的姓名，职位，工资，部门号。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, JOB, SAL, DEPTNO\nFROM EMP\nWHERE JOB IN (SELECT JOB FROM EMP WHERE DEPTNO = 10);\n```\n\n子查询先取出10号部门提供的职位集合，即MANAGER、PRESIDENT、CLERK，外层用IN选出职位落入该集合的员工。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q029",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 29,
+    "stem": "本题组为子查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示在所有员工中工资高于30号部门中任一个员工工资的员工的姓名，工资和部门号。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL, DEPTNO\nFROM EMP\nWHERE SAL > ALL (SELECT SAL FROM EMP WHERE DEPTNO = 30);\n```\n\n题面\"任一个\"作\"任意一个\"解，即工资高于30号部门每一名员工，也就是大于该部门的最高工资，用大于ALL实现。子查询取出30号部门全体员工的工资，外层保留工资大于其中每一个的员工。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q030",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 30,
+    "stem": "本题组为集合查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示工资高于2500或职位为MANAGER的员工的姓名，工资和职位（采用UNION语法实现）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL, JOB FROM EMP WHERE SAL > 2500\nUNION\nSELECT ENAME, SAL, JOB FROM EMP WHERE JOB = 'MANAGER';\n```\n\n或关系对应集合的并运算：两个子查询分别取出工资高于2500的员工和职位为MANAGER的员工，用UNION合并并自动去重。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q031",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 31,
+    "stem": "本题组为集合查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示工资高于2500且职位为MANAGER的员工的姓名，工资和职位（采用INTERSECT语法实现）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL, JOB FROM EMP WHERE SAL > 2500\nINTERSECT\nSELECT ENAME, SAL, JOB FROM EMP WHERE JOB = 'MANAGER';\n```\n\n且关系对应集合的交运算：用INTERSECT取两个子查询结果的公共部分，即同时满足工资高于2500与职位为MANAGER的员工。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-db-ruanguo-exercise-q032",
+    "category": "sophomore-db-ruanguo",
+    "groupId": "sophomore-db-ruanguo-exercise",
+    "groupTitle": "EMP/DEPT上机练习32题",
+    "numberInGroup": 32,
+    "stem": "本题组为集合查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]\n\n显示工资高于2500但职位不是MANAGER的员工的姓名，工资和职位（采用EXCEPT语法实现）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下SQL语句。",
+    "translation": "",
+    "explanation": "```sql\nSELECT ENAME, SAL, JOB FROM EMP WHERE SAL > 2500\nEXCEPT\nSELECT ENAME, SAL, JOB FROM EMP WHERE JOB = 'MANAGER';\n```\n\n差关系对应集合的差运算：用EXCEPT从工资高于2500的员工中去掉职位为MANAGER的员工，剩下满足\"高于2500但不是MANAGER\"的员工。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercise.md",
+      "group": "EMP/DEPT上机练习32题",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

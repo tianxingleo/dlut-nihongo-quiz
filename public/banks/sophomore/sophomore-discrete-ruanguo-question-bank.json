@@ -1,0 +1,2772 @@
+[
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q001",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 1,
+    "stem": "Which statement is not equal to the expressing $p \\to q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "if p, then q"
+      },
+      {
+        "key": "B",
+        "text": "p only if q"
+      },
+      {
+        "key": "C",
+        "text": "p when q"
+      },
+      {
+        "key": "D",
+        "text": "p implies q"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "p when q",
+    "translation": "",
+    "explanation": "$p \\to q$ 的常见英文说法包括 if p, then q（若 p 则 q）、p only if q（p 仅当 q）、p implies q（p 蕴含 q），三者都等价于 $p \\to q$。而 p when q（当 q 时 p）表示的是 $q \\to p$，与 $p \\to q$ 不等价。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q002",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 2,
+    "stem": "Which logic operators have the highest precedence (优先级)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\land$"
+      },
+      {
+        "key": "B",
+        "text": "$\\lor$"
+      },
+      {
+        "key": "C",
+        "text": "$\\to$"
+      },
+      {
+        "key": "D",
+        "text": "$\\lnot$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\lnot$",
+    "translation": "",
+    "explanation": "命题逻辑联结词的优先级从高到低依次为：否定 $\\lnot$、合取 $\\land$、析取 $\\lor$、条件 $\\to$、双条件 $\\leftrightarrow$。因此优先级最高的是否定联结词 $\\lnot$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q003",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 3,
+    "stem": "The cardinality (基) of $\\{0, \\{0\\}, \\{\\}, \\{\\emptyset\\}, \\{\\{\\}\\}\\}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "5"
+      },
+      {
+        "key": "D",
+        "text": "6"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "4",
+    "translation": "",
+    "explanation": "集合中各元素的化简：$\\{\\} = \\emptyset$，$\\{\\{\\}\\} = \\{\\emptyset\\}$。因此原集合为 $\\{0, \\{0\\}, \\emptyset, \\{\\emptyset\\}, \\{\\emptyset\\}\\}$，其中 $\\{\\emptyset\\}$ 重复出现。互不相同的元素是 $0$、$\\{0\\}$、$\\emptyset$、$\\{\\emptyset\\}$，共 4 个，基数为 4。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q004",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 4,
+    "stem": "Which statement is equal to $\\forall x < 0, x^2 > 0$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\forall x(x < 0 \\land x^2 > 0)$"
+      },
+      {
+        "key": "B",
+        "text": "$\\forall x(x < 0 \\to x^2 > 0)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\forall x(x < 0 \\lor x^2 > 0)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\forall x(x^2 > 0 \\to x < 0)$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\forall x(x < 0 \\to x^2 > 0)$",
+    "translation": "",
+    "explanation": "受限论域的全称量词应改写为条件式：$\\forall x < 0, P(x)$ 等价于 $\\forall x(x < 0 \\to P(x))$，即\"对一切 $x$，若 $x < 0$ 则 $x^2 > 0$\"。选项 A 用合取会断言所有 $x$ 都小于 0，显然错误；选项 C 用析取改变了原意；选项 D 把条件方向写反了。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q005",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 5,
+    "stem": "Which statement is not right?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\forall x(A(x) \\lor B(x)) \\Rightarrow \\forall xA(x) \\lor \\forall xB(x)$"
+      },
+      {
+        "key": "B",
+        "text": "$\\exists x(A(x) \\land B(x)) \\Rightarrow \\exists xA(x) \\land \\exists xB(x)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\forall x(A(x) \\lor B) \\Leftrightarrow \\forall xA(x) \\lor B$"
+      },
+      {
+        "key": "D",
+        "text": "$\\exists x(A(x) \\lor B) \\Leftrightarrow \\exists xA(x) \\lor B$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\forall x(A(x) \\lor B(x)) \\Rightarrow \\forall xA(x) \\lor \\forall xB(x)$",
+    "translation": "",
+    "explanation": "选项 A 不成立。反例：论域为 $\\{1, 2\\}$，$A$ 只在 $1$ 为真，$B$ 只在 $2$ 为真，则每个 $x$ 都满足 $A(x) \\lor B(x)$（前件真），但\"一切 $x$ 满足 $A$\"与\"一切 $x$ 满足 $B$\"皆假（后件假）。选项 B 成立：存在使 $A \\land B$ 同时为真的 $x$，则 $\\exists xA(x)$ 与 $\\exists xB(x)$ 都成立。选项 C、D 成立：$B$ 与 $x$ 无关，量词可以直接分配进去。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q006",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 6,
+    "stem": "Which function is not an injection (单射) from R to R?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f(x): R \\to R$, where $\\forall x, y \\in R(x < y \\to f(x) > f(y))$"
+      },
+      {
+        "key": "B",
+        "text": "$f(x): R \\to R$, where $\\forall x, y \\in R(x < y \\to f(x) < f(y))$"
+      },
+      {
+        "key": "C",
+        "text": "$f \\circ g(x)$, where $f(x) = x^3+1$, $g(x) = x + 5$"
+      },
+      {
+        "key": "D",
+        "text": "$f \\circ g(x)$, where $f(x) = x^2+1$, $g(x) = x + 5$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$f \\circ g(x)$, where $f(x) = x^2+1$, $g(x) = x + 5$",
+    "translation": "",
+    "explanation": "选项 A 是严格递减函数，不同自变量的函数值不同，是单射。选项 B 是严格递增函数，也是单射。选项 C 中 $(f \\circ g)(x) = (x+5)^3 + 1$ 严格递增，是单射。选项 D 中 $(f \\circ g)(x) = (x+5)^2 + 1$，例如 $(f \\circ g)(-4) = (f \\circ g)(-6) = 2$，不同自变量映射到同一值，不是单射。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q007",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 7,
+    "stem": "Which statement of set is not right?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$A = \\emptyset$, $A \\times B = \\emptyset$"
+      },
+      {
+        "key": "B",
+        "text": "$(A \\times B) \\times C = A \\times (B \\times C)$"
+      },
+      {
+        "key": "C",
+        "text": "$A \\subseteq B$ iff $A \\times C \\subseteq B \\times C$, where $C$ is not $\\emptyset$"
+      },
+      {
+        "key": "D",
+        "text": "$A \\times B \\subseteq C \\times D$ iff $A \\subseteq C$ and $B \\subseteq D$, where $A, B, C, D$ are not $\\emptyset$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$(A \\times B) \\times C = A \\times (B \\times C)$",
+    "translation": "",
+    "explanation": "选项 B 错误：$(A \\times B) \\times C$ 的元素形如 $((a, b), c)$，而 $A \\times (B \\times C)$ 的元素形如 $(a, (b, c))$，两者作为集合并不相等（只是存在自然的一一对应）。选项 A 正确：空集与任何集合的笛卡尔积都是空集。选项 C 正确：当 $C$ 非空时，$A \\subseteq B$ 当且仅当 $A \\times C \\subseteq B \\times C$。选项 D 正确：在四个集合都非空时，笛卡尔积的包含关系等价于分量的包含关系同时成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q008",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 8,
+    "stem": "$R = \\{(x, y) \\mid x - y \\text{ divides by } 4\\}$ for all the integer, which is not right for R?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reflexive"
+      },
+      {
+        "key": "B",
+        "text": "Symmetric"
+      },
+      {
+        "key": "C",
+        "text": "Antisymmetric"
+      },
+      {
+        "key": "D",
+        "text": "Transitive"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Antisymmetric",
+    "translation": "",
+    "explanation": "$R$ 表示\"4 整除 $x - y$\"，即模 4 同余关系。它是自反的（$x - x = 0$ 被 4 整除）、对称的（若 $4 \\mid x - y$ 则 $4 \\mid y - x$）、传递的（整除差的和仍被 4 整除），实际是一个等价关系。但它不是反对称的：例如 $(0, 4)$ 与 $(4, 0)$ 都属于 $R$，但 $0 \\ne 4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q009",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 9,
+    "stem": "Which of these is a totally poset (偏序集)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(Z^+, \\text{division})$"
+      },
+      {
+        "key": "B",
+        "text": "$(Z, =)$"
+      },
+      {
+        "key": "C",
+        "text": "$(Z, <)$"
+      },
+      {
+        "key": "D",
+        "text": "$(P(S), \\subseteq)$, $S = \\{a, b, c\\}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$(Z, <)$",
+    "translation": "",
+    "explanation": "全序要求偏序集中任意两个元素都可比。选项 A 中 $2$ 与 $3$ 互不整除，不可比。选项 B 的相等关系下不同整数不可比。选项 D 中 $\\{a\\}$ 与 $\\{b\\}$ 互不包含，不可比。只有选项 C 的整数序中任意两个整数都可比，是全序（严格写法应为 $\\le$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q010",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 10,
+    "stem": "Which statement of tree is not correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A graph is a tree if and only if there is a unique simple path between every pair of vertices."
+      },
+      {
+        "key": "B",
+        "text": "A graph is a tree if and only if it is connected and has n-1 edges."
+      },
+      {
+        "key": "C",
+        "text": "A tree is a simple graph without cycles."
+      },
+      {
+        "key": "D",
+        "text": "Every node has two children in a binary search tree"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Every node has two children in a binary search tree",
+    "translation": "",
+    "explanation": "二叉搜索树中每个结点至多有两个孩子（左孩子与右孩子），完全可以只有零个或一个孩子，因此选项 D 错误。选项 A 与 B 都是树的等价刻画，正确。选项 C 正确：树是连通无圈图，自然是无圈简单图。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q011",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 11,
+    "stem": "\"Some student in our class has taken a course in C++.\" Domain U is all students in school. The predicate expression (谓词表达式) is ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\exists x(S(x) \\land C(x))$，其中 $S(x)$ 表示 $x$ 是我们班的学生，$C(x)$ 表示 $x$ 修过 C++ 课程",
+    "translation": "",
+    "explanation": "\"我们班有学生修过 C++\"即存在一个全校学生，他既在我们班又修过 C++。注意存在量词后接合取：$\\exists x(S(x) \\land C(x))$。若把论域直接取为本班学生，也可简写为 $\\exists x C(x)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q012",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 12,
+    "stem": "R is a relation defined on a set A, $\\forall a, b \\in A((aRb \\land bRa) \\to (a = b))$; R is a/an ___ (property) relation.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "反对称（antisymmetric）关系",
+    "translation": "",
+    "explanation": "若 $aRb$ 与 $bRa$ 同时成立则必有 $a = b$，这正是反对称关系的定义：不同元素之间不能有两个方向的关系同时成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q013",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 13,
+    "stem": "The number of possible reflexive relations on a set with 10 elements is ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2^{90}$",
+    "translation": "",
+    "explanation": "10 元集合上的关系总数为 $2^{10 \\times 10} = 2^{100}$。自反关系要求对角线 10 个位置全为 1，剩下 $100 - 10 = 90$ 个位置可任意取 0 或 1，故有 $2^{90}$ 个。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q014",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 14,
+    "stem": "The number of possible reflexive and symmetric relations on a set with 10 elements is ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2^{45}$",
+    "translation": "",
+    "explanation": "自反要求对角线 10 个位置全为 1；对称要求下三角由上三角唯一确定。因此只有上三角 $\\frac{10 \\times 9}{2} = 45$ 个位置可自由取值，故有 $2^{45}$ 个。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q015",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 15,
+    "stem": "For a set V with 10 elements, the number of possible simple graphs is ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2^{45}$",
+    "translation": "",
+    "explanation": "10 个顶点的简单图由 10 个顶点中任选 2 个顶点的边集决定，可能的边有 $\\binom{10}{2} = 45$ 条，每条边可选可不选，故简单图总数为 $2^{45}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q016",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 16,
+    "stem": "If f and g are surjective, then $f \\circ g$ is ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "满射（surjective）",
+    "translation": "",
+    "explanation": "满射的复合仍是满射。证明：设 $g: A \\to B$，$f: B \\to C$ 满，对任意 $c \\in C$，存在 $b \\in B$ 使 $f(b) = c$，又存在 $a \\in A$ 使 $g(a) = b$，于是 $(f \\circ g)(a) = c$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q017",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 17,
+    "stem": "In Lexicographic Order (字典序), $(a_1, a_2) \\le (b_1, b_2)$ is defined by the cartesian product of two posets $(A_1, \\le_1)$, $(A_2, \\le_2)$, if ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(a_1 <_1 b_1) \\lor [(a_1 = b_1) \\land (a_2 \\le_2 b_2)]$",
+    "translation": "",
+    "explanation": "两个偏序集笛卡尔积上的字典序定义为：$(a_1, a_2) \\le (b_1, b_2)$ 当且仅当第一分量严格小，或者第一分量相等且第二分量满足 $a_2 \\le_2 b_2$。即先比较第一分量，第一分量相同时再比较第二分量。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q018",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 18,
+    "stem": "$A = \\{2, 3, 4, 6, 8, 12\\}$, (A, division) is a poset, the Maximum element and Minimum element of the corresponding Hasse Diagram (哈斯图) are ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "极大元（Maximum）是 8 和 12，极小元（Minimum）是 2 和 3",
+    "translation": "",
+    "explanation": "在整除偏序下，2 与 3 在集合中没有真因子，是极小元；8 的倍数（16 等）与 12 的倍数都不在集合中，是极大元。注意该偏序有两个极大元、两个极小元，因此不存在最大元与最小元。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q019",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 19,
+    "stem": "$S$ and $R$ are two binary relations, $(a, b) \\in S \\circ R \\leftrightarrow$ ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\exists x((a, x) \\in R \\land (x, b) \\in S)$",
+    "translation": "",
+    "explanation": "关系复合的定义：$(a, b)$ 属于 $S \\circ R$ 当且仅当存在中间元 $x$ 使 $(a, x) \\in R$ 且 $(x, b) \\in S$，即先经 $R$ 再经 $S$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q020",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 20,
+    "stem": "$A = \\{1, 2, 3, 4\\}$, $R = \\{(1, 3), (1, 4), (2, 1), (3, 2)\\}$, the reflexive and transitive closure of R is ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\{(1,1),(1,2),(1,3),(1,4),(2,1),(2,2),(2,3),(2,4),(3,1),(3,2),(3,3),(3,4),(4,4)\\}$",
+    "translation": "",
+    "explanation": "先求传递闭包。$R^2 = \\{(1,2),(2,3),(2,4),(3,1)\\}$（如 $1 \\to 3 \\to 2$ 得 $(1,2)$），$R^3 = \\{(1,1),(2,2),(3,3),(3,4)\\}$（如 $3 \\to 2 \\to 1 \\to 4$ 经两步得 $(3,4)$），$R^4$ 无新元素。传递闭包为 $R \\cup R^2 \\cup R^3$，共 12 个序偶。再加上自反所需的 $(4,4)$（$(1,1),(2,2),(3,3)$ 已在其中），即得答案。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q021",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 21,
+    "stem": "Given a graph $G(V, E)$, $V = \\{a, b, c, d, e, f\\}$, each edge has a weight (数值) as follows [原卷附图：22_exam.pdf 第3页]：边及权为 $ab:4$、$bc:3$、$cd:1$、$ed:11$、$fe:8$、$af:5$、$bf:2$、$ac:6$、$ad:10$、$ce:9$、$fd:7$。\n(1) The corresponding Minimum Spanning Tree (5分)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最小生成树的边集为 $\\{cd, bf, bc, ab, fe\\}$，树权为 18",
+    "translation": "",
+    "explanation": "用 Kruskal 算法按权从小到大选边：$cd(1)$、$bf(2)$、$bc(3)$、$ab(4)$ 依次加入且不成圈；$af(5)$、$ac(6)$、$fd(7)$ 会与已选边成圈，舍去；$fe(8)$ 把顶点 $e$ 连入。此时已有 $6 - 1 = 5$ 条边，算法结束。树权为 $1 + 2 + 3 + 4 + 8 = 18$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q022",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 22,
+    "stem": "Given a graph $G(V, E)$, $V = \\{a, b, c, d, e, f\\}$, each edge has a weight (数值) as follows [原卷附图：22_exam.pdf 第3页]：边及权为 $ab:4$、$bc:3$、$cd:1$、$ed:11$、$fe:8$、$af:5$、$bf:2$、$ac:6$、$ad:10$、$ce:9$、$fd:7$。\n(2) The corresponding Adjacency Matrix (邻接矩阵) of the minimum spanning tree (5分)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "按 $a,b,c,d,e,f$ 顺序的邻接矩阵为 $\\begin{pmatrix}0&1&0&0&0&0\\\\1&0&1&0&0&1\\\\0&1&0&1&0&0\\\\0&0&1&0&0&0\\\\0&0&0&0&0&1\\\\0&1&0&0&1&0\\end{pmatrix}$",
+    "translation": "",
+    "explanation": "最小生成树的边集为 $\\{cd, bf, bc, ab, fe\\}$，邻接关系为：$a$ 连 $b$；$b$ 连 $a,c,f$；$c$ 连 $b,d$；$d$ 连 $c$；$e$ 连 $f$；$f$ 连 $b,e$。按 $a,b,c,d,e,f$ 的顺序把相邻位置记 1、其余记 0，即得上述对称的邻接矩阵。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q023",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 23,
+    "stem": "Given edges with weight in $G(V, E)$, $e_1 = \\{a, b\\}$, $e_2 = \\{b, c\\}$, $e_3 = \\{c, d\\}$, $e_4 = \\{b, f\\}$, $e_5 = \\{f, e\\}$, Construct a Binary Search Tree (二元搜索树) for them. (5分)\n各边权取自第3页原图（$e_1:4$、$e_2:3$、$e_3:1$、$e_4:2$、$e_5:8$）[原卷附图：22_exam.pdf 第3页]。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以边权为关键字按 $e_1 \\sim e_5$ 顺序插入，得到的二叉搜索树为：根 $e_1(4)$，左孩子 $e_2(3)$、右孩子 $e_5(8)$；$e_2$ 的左孩子为 $e_3(1)$；$e_3$ 的右孩子为 $e_4(2)$",
+    "translation": "",
+    "explanation": "插入过程：$e_1$ 权 4 作根；$e_2$ 权 $3 < 4$ 进入左子树；$e_3$ 权 $1 < 4$ 且 $< 3$，成为 $e_2$ 的左孩子；$e_4$ 权 $2 < 4$ 且 $< 3$ 但 $> 1$，成为 $e_3$ 的右孩子；$e_5$ 权 $8 > 4$，成为根的右孩子。树形如下：\n\n```\n      e1(4)\n     /     \\\n  e2(3)   e5(8)\n  /\ne3(1)\n  \\\n  e4(2)\n```",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q024",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 24,
+    "stem": "Let p, q and r be propositions. Please provide the PCNF (主合取范式) and PDNF (主析取范式) of $p \\to (r \\land q)$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "主合取范式为 $\\Pi(4,5,6) = (\\lnot p \\lor q \\lor r) \\land (\\lnot p \\lor q \\lor \\lnot r) \\land (\\lnot p \\lor \\lnot q \\lor r)$；主析取范式为 $\\Sigma(0,1,2,3,7) = (\\lnot p \\land \\lnot q \\land \\lnot r) \\lor (\\lnot p \\land \\lnot q \\land r) \\lor (\\lnot p \\land q \\land \\lnot r) \\lor (\\lnot p \\land q \\land r) \\lor (p \\land q \\land r)$",
+    "translation": "",
+    "explanation": "$p \\to (r \\land q) \\Leftrightarrow \\lnot p \\lor (r \\land q)$。该公式为假当且仅当 $p$ 真而 $r \\land q$ 假，即 $(p,q,r)$ 为 $(1,0,0)$、$(1,0,1)$、$(1,1,0)$（第 4、5、6 行），故主合取范式为 $\\Pi(4,5,6)$；为真的行是第 0、1、2、3、7 行，故主析取范式为 $\\Sigma(0,1,2,3,7)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2022-q025",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2022",
+    "groupTitle": "2022 年真题",
+    "numberInGroup": 25,
+    "stem": "Let $R_1$ and $R_2$ be two equivalence relations (等价关系) on set A. Prove that $R_1 = R_2$ if and only if the sets of equivalence class (等价类) defined on A with $R_1$ and $R_2$ are equal. (That is $\\{[a]_{R_1} \\mid a \\in A\\} = \\{[a]_{R_2} \\mid a \\in A\\}$, $[a]_{R_1} = \\{x \\mid x \\in A \\text{ and } xR_1a\\}$, $[a]_{R_2} = \\{x \\mid x \\in A \\text{ and } xR_2a\\}$.)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "双向证明如下",
+    "translation": "",
+    "explanation": "（$\\Rightarrow$）若 $R_1 = R_2$，则对一切 $a \\in A$ 有 $[a]_{R_1} = [a]_{R_2}$，于是两组等价类作为集合族显然相等。\n\n（$\\Leftarrow$）设两组等价类相等。任取 $(x, y) \\in R_1$，则 $y \\in [x]_{R_1}$。由集合族相等，$[x]_{R_1} = [z]_{R_2}$（对某个 $z \\in A$），故 $x, y \\in [z]_{R_2}$，即 $xR_2z$ 且 $yR_2z$。由 $R_2$ 的对称性与传递性得 $xR_2y$，于是 $R_1 \\subseteq R_2$。对称地可得 $R_2 \\subseteq R_1$，故 $R_1 = R_2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年真题",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q001",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 1,
+    "stem": "Which statement is equal to $\\forall x > 2, x^2 > 2$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\exists x(x > 2 \\to x^2 > 2)$"
+      },
+      {
+        "key": "B",
+        "text": "$\\exists x(x > 2 \\land x^2 > 2)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\forall x(x > 2 \\lor x^2 > 2)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\forall x(x > 2 \\to x^2 > 2)$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\forall x(x > 2 \\to x^2 > 2)$",
+    "translation": "",
+    "explanation": "受限论域的全称量词改写为条件式：$\\forall x > 2, P(x)$ 等价于 $\\forall x(x > 2 \\to P(x))$。选项 A、B 把全称改成了存在，选项 C 把条件改成了析取，都改变了原意。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q002",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 2,
+    "stem": "Let $A$ and $B$ be sets, which statement is not right?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$A \\subseteq B \\Leftrightarrow \\forall x(x \\in A \\to x \\in B)$"
+      },
+      {
+        "key": "B",
+        "text": "$A = B \\Leftrightarrow (A \\subseteq B) \\land (B \\subseteq A)$"
+      },
+      {
+        "key": "C",
+        "text": "$(A \\subseteq B) \\land (B \\subseteq C) \\Rightarrow A \\subseteq C$"
+      },
+      {
+        "key": "D",
+        "text": "$A \\times C \\subseteq B \\times C \\Rightarrow A \\subseteq B$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$A \\times C \\subseteq B \\times C \\Rightarrow A \\subseteq B$",
+    "translation": "",
+    "explanation": "选项 D 错误：当 $C = \\emptyset$ 时 $A \\times C = B \\times C = \\emptyset$，前件恒成立而 $A \\subseteq B$ 未必成立（反例：$A = \\{1\\}$，$B = \\emptyset$，$C = \\emptyset$）。选项 A 是子集的定义，选项 B 是集合相等的定义，选项 C 是包含关系的传递性，都正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q003",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 3,
+    "stem": "The cardinality (基) of $\\{0, \\emptyset, \\{\\}, \\{\\emptyset\\}, \\{\\{\\{\\}\\}\\}, \\{0\\} \\times \\{\\}, \\{0\\} \\times \\{0\\}\\}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "5",
+    "translation": "",
+    "explanation": "逐个化简：$\\{\\} = \\emptyset$（与 $\\emptyset$ 重复）；$\\{\\{\\{\\}\\}\\} = \\{\\{\\emptyset\\}\\}$；$\\{0\\} \\times \\{\\} = \\emptyset$（重复）；$\\{0\\} \\times \\{0\\} = \\{(0,0)\\}$。互不相同的元素是 $0$、$\\emptyset$、$\\{\\emptyset\\}$、$\\{\\{\\emptyset\\}\\}$、$\\{(0,0)\\}$，共 5 个。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q004",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 4,
+    "stem": "Let $Q(x, y)$ denote \"$x + y = 0$\", which is statement has a truth value?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\forall x\\forall yQ(x, y)$"
+      },
+      {
+        "key": "B",
+        "text": "$\\exists y\\forall xQ(x, y)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\forall x\\exists yQ(x, y)$"
+      },
+      {
+        "key": "D",
+        "text": "None"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\forall x\\exists yQ(x, y)$",
+    "translation": "",
+    "explanation": "三个量词命题都是封闭命题，都有真值；按出题意图问的是其中为真者。选项 C 表示\"对每个 $x$ 都有 $y$ 使 $x + y = 0$\"（取 $y = -x$ 即可），为真。选项 A 表示任意 $x, y$ 之和都为 0，为假。选项 B 表示存在一个 $y$ 对一切 $x$ 都有 $x + y = 0$，为假。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q005",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 5,
+    "stem": "Which is the correct expression of \"The sum of two positive integers is always positive.\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\forall x\\forall y((x + y > 0) \\to (x > 0) \\land (y > 0))$"
+      },
+      {
+        "key": "B",
+        "text": "$\\forall x\\forall y((x > 0) \\land (y > 0) \\to (x + y > 0))$"
+      },
+      {
+        "key": "C",
+        "text": "$\\exists x\\exists y((x > 0) \\land (y > 0) \\to (x + y > 0))$"
+      },
+      {
+        "key": "D",
+        "text": "$\\exists x\\exists y((x + y > 0) \\to (x > 0) \\land (y > 0))$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\forall x\\forall y((x > 0) \\land (y > 0) \\to (x + y > 0))$",
+    "translation": "",
+    "explanation": "\"两个正整数之和恒为正\"即：对任意整数 $x, y$，若两者都大于 0，则其和大于 0。选项 A 把条件方向写反了；选项 C、D 用存在量词，只断言存在一对数满足条件，不合\"恒为\"之意。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q006",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 6,
+    "stem": "If two graphs are isomorphic (同形的), which statement is not correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "They have the same number of vertices and edges"
+      },
+      {
+        "key": "B",
+        "text": "They have the same degrees at corresponding vertices"
+      },
+      {
+        "key": "C",
+        "text": "They have the same types of possible subgraphs"
+      },
+      {
+        "key": "D",
+        "text": "There is only one bijective between the vertex sets of them"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "There is only one bijective between the vertex sets of them",
+    "translation": "",
+    "explanation": "同构的两个图之间可以有多个双射，例如两个三角形之间有 $3! = 6$ 个同构映射，因此选项 D 错误。选项 A、B、C 都是同构图的不变量：顶点数与边数相同、对应顶点度数相同、可能的子图类型相同。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q007",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 7,
+    "stem": "Function $f: A \\to B$ is strictly increasing, then which statement is correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\forall x, y \\in A(x < y \\to f(x) < f(y))$"
+      },
+      {
+        "key": "B",
+        "text": "$\\forall x, y \\in A(f(x) < f(y) \\to x < y)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\forall x, y \\in A(x < y \\to f(x) > f(y))$"
+      },
+      {
+        "key": "D",
+        "text": "$\\forall x, y \\in A(f(x) < f(y) \\to x > y)$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\forall x, y \\in A(x < y \\to f(x) < f(y))$",
+    "translation": "",
+    "explanation": "选项 A 就是严格递增的定义：自变量小时函数值也小。选项 C 是严格递减的定义，错误。选项 D 与严格递增矛盾，错误。选项 B 在 $f$ 严格递增时作为逻辑命题同样为真（可由 A 经反证推出），但 A 是定义的直接表述，为本题答案。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q008",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 8,
+    "stem": "Let X, Y be relations on $A = \\{1, 2, 3, \\dots\\}$. $X = \\{(a, b) \\mid b = a + 1\\}$, $Y = \\{(a, b) \\mid b = 3a\\}$, $Y \\bullet X =$ ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\{(a, b) \\mid b = 3a + 3\\}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\{(a, b) \\mid b = 3a + 1\\}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\{(a, b) \\mid 3a = b + 1\\}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\{(a, b) \\mid 3b = 3a + 1\\}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\{(a, b) \\mid b = 3a + 3\\}$",
+    "translation": "",
+    "explanation": "$(a, b) \\in Y \\bullet X$ 当且仅当存在 $c$ 使 $(a, c) \\in X$ 且 $(c, b) \\in Y$，即 $c = a + 1$ 且 $b = 3c$，代入得 $b = 3(a + 1) = 3a + 3$。选项 B 是 $X \\bullet Y$ 的结果（先乘 3 再加 1），注意复合顺序不可交换。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q009",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 9,
+    "stem": "Which of the relations defined on $\\{0, 1, 2, 3\\}$ is an equivalence relation (等价关系)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\{(0,0), (0,2), (2,0), (2,2), (3,3)\\}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\{(0,0), (1,1), (1,3), (2,2), (2,3), (3,1), (3,2), (3,3)\\}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\{(0,0), (1,1), (1,2), (2,1), (2,2), (3,3)\\}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\{(0,0), (1,1), (1,2), (1,3), (2,1), (2,2), (3,1), (3,3)\\}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\{(0,0), (1,1), (1,2), (2,1), (2,2), (3,3)\\}$",
+    "translation": "",
+    "explanation": "等价关系须同时自反、对称、传递。选项 A 缺 $(1,1)$，不自反。选项 B 含 $(1,3)$ 与 $(3,2)$ 却不含 $(1,2)$，不传递。选项 D 含 $(2,1)$ 与 $(1,3)$ 却不含 $(2,3)$，不传递。选项 C 自反、对称，且 $(1,2)$ 与 $(2,1)$ 复合只产生已在其中的 $(1,1)$、$(2,2)$，传递成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q010",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 10,
+    "stem": "About Trees, which statement is not correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A tree must be a simple graph"
+      },
+      {
+        "key": "B",
+        "text": "A tree is a graph with no cycles"
+      },
+      {
+        "key": "C",
+        "text": "A tree (n vertices) has n-1 edges"
+      },
+      {
+        "key": "D",
+        "text": "There is a unique simple path between every pair of vertices in a tree"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "A tree is a graph with no cycles",
+    "translation": "",
+    "explanation": "选项 B 把\"无圈\"当作树的完整特征，但无圈图可能是森林：例如两个孤立顶点构成的图无圈，却不连通、不是树。树还必须连通，因此 B 作为对树的刻画不正确。选项 A 正确（无圈蕴含无环无重边）；选项 C 是树的边数定理；选项 D 是树的路刻画。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q011",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 11,
+    "stem": "Let $A$ and $B$ be two sets; if $A \\subset B$, then its predicate expression is ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\forall x(x \\in A \\to x \\in B)$（真子集再加上 $\\exists x(x \\in B \\land x \\notin A)$）",
+    "translation": "",
+    "explanation": "$A \\subset B$ 首先要求 $A$ 的每个元素都在 $B$ 中，即 $\\forall x(x \\in A \\to x \\in B)$；真包含还要求 $B$ 中有不属于 $A$ 的元素。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q012",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 12,
+    "stem": "\"Every student in this class has taken a course in C++.\" Domain U is the student in our school, C(x) is x has taken a course in C++, S(x) is x in this class, the predicate expression (谓词表达式) is ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\forall x(S(x) \\to C(x))$",
+    "translation": "",
+    "explanation": "\"本班每个学生都修过 C++\"即：对全校任意学生 $x$，若 $x$ 在本班，则 $x$ 修过 C++。全称量词后接条件式：$\\forall x(S(x) \\to C(x))$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q013",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 13,
+    "stem": "How many different simple graphs can be defined on a set V with n different points? ___",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2^{n(n-1)/2}$",
+    "translation": "",
+    "explanation": "$n$ 个顶点的简单图由 $\\binom{n}{2} = \\frac{n(n-1)}{2}$ 条可能边中任选一个子集决定，每条边可选可不选，故总数为 $2^{n(n-1)/2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q014",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 14,
+    "stem": "How many different symmetric relations can be defined on a set A containing n elements? ___",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2^{n(n+1)/2}$",
+    "translation": "",
+    "explanation": "对称关系由对角线 $n$ 个位置与上三角 $\\frac{n(n-1)}{2}$ 个位置自由决定，下三角被对称性唯一确定。自由位置共 $n + \\frac{n(n-1)}{2} = \\frac{n(n+1)}{2}$ 个，故有 $2^{n(n+1)/2}$ 个。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q015",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 15,
+    "stem": "How many different possible directed edges can be defined on a set V with n different points? ___",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$n^2$（含自环）",
+    "translation": "",
+    "explanation": "有向边是有序对，起点与终点各有 $n$ 种取法（含 $v \\to v$ 形自环），共 $n^2$ 条可能的有向边。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q016",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 16,
+    "stem": "Given 31 vertices, what is the minimum height (height means maximum level in a tree) of a binary tree? ___",
+    "options": [],
+    "answerKey": "",
+    "answerText": "4",
+    "translation": "",
+    "explanation": "按根在 0 层、高度为最大层数计，高度 $h$ 的满二叉树有 $2^{h+1} - 1$ 个结点。$31 = 2^5 - 1$ 恰为高度 4 的满二叉树结点数，故 31 个顶点的二叉树最小高度为 4。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q017",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 17,
+    "stem": "R is a relation defined on a set A, $\\forall a, b \\in A(aRb \\land bRa \\to a = b)$, R is a/an ___ relation.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "反对称（antisymmetric）关系",
+    "translation": "",
+    "explanation": "若 $aRb$ 与 $bRa$ 同时成立则必有 $a = b$，这正是反对称关系的定义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q018",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 18,
+    "stem": "The number of vertices of odd degree must be ___ in an undirected graph.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "偶数（even）",
+    "translation": "",
+    "explanation": "握手定理：无向图中所有顶点度数之和等于边数的两倍，是偶数。奇数个奇数之和为奇数，因此奇度顶点的个数必为偶数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q019",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 19,
+    "stem": "Given a simple graph (n vertices), if it is connected and has n-1 edges, then we know the graph is a ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "树（tree）",
+    "translation": "",
+    "explanation": "连通且边数为 $n - 1$ 的 $n$ 阶简单图正是树的等价刻画之一：连通保证无孤立部分，$n - 1$ 条边保证无圈。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q020",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 20,
+    "stem": "$A = \\{1, 2, 3, 4\\}$, $R = \\{(2, 1), (2, 3), (3, 1), (3, 4), (4, 1), (4, 3)\\}$, the transitive closure (闭包) of R is ___.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\{(2,1),(2,3),(2,4),(3,1),(3,3),(3,4),(4,1),(4,3),(4,4)\\}$",
+    "translation": "",
+    "explanation": "$R$ 中 $2 \\to 3 \\to 4$ 补出 $(2,4)$，$3 \\to 4 \\to 3$ 补出 $(3,3)$，$4 \\to 3 \\to 4$ 补出 $(4,4)$，即 $R^2$ 新增 $\\{(2,4),(3,3),(4,4)\\}$，$R^3$ 无新元素。传递闭包为 $R \\cup R^2$，共 9 个序偶，可验证已满足传递性。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q021",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 21,
+    "stem": "Let p, q and r be propositions. Please prove that A=B using PDNF (主析取范式). $A = (p \\land q) \\lor (\\lnot p \\land q \\land r)$, $B = (p \\lor (q \\land r)) \\land (q \\lor (\\lnot p \\land r))$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两者主析取范式均为 $\\Sigma(3,6,7) = (\\lnot p \\land q \\land r) \\lor (p \\land q \\land \\lnot r) \\lor (p \\land q \\land r)$，故 $A = B$",
+    "translation": "",
+    "explanation": "先求 $A$ 的主析取范式：$(p \\land q) = (p \\land q \\land r) \\lor (p \\land q \\land \\lnot r) = m_7 \\lor m_6$，$(\\lnot p \\land q \\land r) = m_3$，故 $A = \\Sigma(3,6,7)$。再列真值表求 $B$：$B$ 为真当且仅当 $p \\lor (q \\land r)$ 与 $q \\lor (\\lnot p \\land r)$ 同真，逐行验证得真值行恰为 $(0,1,1)$、$(1,1,0)$、$(1,1,1)$，即 $B = m_3 \\lor m_6 \\lor m_7 = \\Sigma(3,6,7)$。两者主析取范式相同，故 $A = B$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q022",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 22,
+    "stem": "Let f and g are two functions. Prove that f, g bijective $\\Rightarrow$ f∘g bijective.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "分别证明单射性与满射性，证明如下",
+    "translation": "",
+    "explanation": "设 $g: A \\to B$，$f: B \\to C$ 均为双射。单射性：若 $(f \\circ g)(a_1) = (f \\circ g)(a_2)$，即 $f(g(a_1)) = f(g(a_2))$，由 $f$ 单得 $g(a_1) = g(a_2)$，再由 $g$ 单得 $a_1 = a_2$。满射性：任取 $c \\in C$，由 $f$ 满有 $b \\in B$ 使 $f(b) = c$，由 $g$ 满有 $a \\in A$ 使 $g(a) = b$，于是 $(f \\circ g)(a) = c$。故 $f \\circ g$ 是双射。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q023",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 23,
+    "stem": "In a party, every two students shake hands once, there are a total of 190 handshakes, how many students to attend the party?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "20 名学生",
+    "translation": "",
+    "explanation": "设学生数为 $n$，每两人握手一次，总握手次数为 $\\binom{n}{2} = \\frac{n(n-1)}{2} = 190$，即 $n(n-1) = 380 = 20 \\times 19$，解得 $n = 20$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q024",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 24,
+    "stem": "Given a graph $G(V, E)$, $V = \\{a, b, c, d, e, f\\}$, each edge has a weight (数值) as follows [原卷附图：24_exam.pdf 第6页]：边及权为 $ab:36$、$ad:27$、$ac:18$、$dc:54$、$cb:24$、$ce:60$、$be:40$、$bf:60$、$ef:50$。\n(1) The corresponding Adjacency Matrix (邻接矩阵) of the graph G (3分)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "按 $a,b,c,d,e,f$ 顺序的邻接矩阵为 $\\begin{pmatrix}0&1&1&1&0&0\\\\1&0&1&0&1&1\\\\1&1&0&1&1&0\\\\1&0&1&0&0&0\\\\0&1&1&0&0&1\\\\0&1&0&0&1&0\\end{pmatrix}$",
+    "translation": "",
+    "explanation": "邻接关系为：$a$ 连 $b,c,d$；$b$ 连 $a,c,e,f$；$c$ 连 $a,b,d,e$；$d$ 连 $a,c$；$e$ 连 $b,c,f$；$f$ 连 $b,e$。按 $a,b,c,d,e,f$ 顺序把相邻位置记 1、其余记 0，即得上述对称矩阵。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q025",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 25,
+    "stem": "Given a graph $G(V, E)$, $V = \\{a, b, c, d, e, f\\}$, each edge has a weight (数值) as follows [原卷附图：24_exam.pdf 第6页]：边及权为 $ab:36$、$ad:27$、$ac:18$、$dc:54$、$cb:24$、$ce:60$、$be:40$、$bf:60$、$ef:50$。\n(2) The corresponding Minimum Spanning Tree (4分)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最小生成树的边集为 $\\{ac, cb, ad, be, ef\\}$，树权为 159",
+    "translation": "",
+    "explanation": "用 Kruskal 算法按权从小到大选边：$ac(18)$、$cb(24)$、$ad(27)$ 依次加入；$ab(36)$ 会与已选边成圈，舍去；$be(40)$ 把顶点 $e$ 连入；$ef(50)$ 把顶点 $f$ 连入。此时已有 $6 - 1 = 5$ 条边，树权为 $18 + 24 + 27 + 40 + 50 = 159$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-exam-2024-q026",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-exam-2024",
+    "groupTitle": "2024 年真题 B 卷",
+    "numberInGroup": 26,
+    "stem": "Given a graph $G(V, E)$, $V = \\{a, b, c, d, e, f\\}$, each edge has a weight (数值) as follows [原卷附图：24_exam.pdf 第6页]：边及权为 $ab:36$、$ad:27$、$ac:18$、$dc:54$、$cb:24$、$ce:60$、$be:40$、$bf:60$、$ef:50$。\n(3) What is the least cost path from d to f? (3分)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最短路为 $d \\to a \\to b \\to f$，代价为 123",
+    "translation": "",
+    "explanation": "用 Dijkstra 算法从 $d$ 出发：到 $a$ 为 27；到 $c$ 经 $a$ 为 $27 + 18 = 45$（优于直达 54）；到 $b$ 经 $a$ 为 $27 + 36 = 63$；到 $f$ 经 $b$ 为 $63 + 60 = 123$（经 $e$ 则为 $103 + 50 = 153$，更差）。故最短路为 $d \\to a \\to b \\to f$，总代价 $27 + 36 + 60 = 123$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024 年真题 B 卷",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q001",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 1,
+    "stem": "Translate the following sentence into propositional logic: \"You can access the Internet from campus only if you are a computer science major or you are not a freshman.\"",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$p \\to (q \\lor \\lnot r)$，其中 $p$ 表示\"你能在校园网上网\"，$q$ 表示\"你是计算机专业\"，$r$ 表示\"你是新生\"",
+    "translation": "",
+    "explanation": "\"only if\" 连接的是条件 $p \\to q$（$p$ 仅当 $q$）。\"你是计算机专业或你不是新生\"即 $q \\lor \\lnot r$，故整句为 $p \\to (q \\lor \\lnot r)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q002",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 2,
+    "stem": "Use a truth table to verify that $\\lnot p \\lor q$ is logically equivalent to $p \\to q$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两公式在四组赋值下真值完全相同，故等价",
+    "translation": "",
+    "explanation": "| $p$ | $q$ | $\\lnot p$ | $\\lnot p \\lor q$ | $p \\to q$ |\n|---|---|---|---|---|\n| T | T | F | T | T |\n| T | F | F | F | F |\n| F | T | T | T | T |\n| F | F | T | T | T |\n\n$\\lnot p \\lor q$ 与 $p \\to q$ 的真值列逐行一致，因此两复合命题逻辑等价。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q003",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 3,
+    "stem": "Show that $\\lnot(p \\lor (\\lnot p \\land q))$ is logically equivalent to $\\lnot p \\land \\lnot q$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "用等价律逐步化简得 $\\lnot p \\land \\lnot q$，证明如下",
+    "translation": "",
+    "explanation": "$\\lnot(p \\lor (\\lnot p \\land q)) \\Leftrightarrow \\lnot p \\land \\lnot(\\lnot p \\land q)$（第二德摩根律）$\\Leftrightarrow \\lnot p \\land [\\lnot(\\lnot p) \\lor \\lnot q]$（第一德摩根律）$\\Leftrightarrow \\lnot p \\land (p \\lor \\lnot q)$（双重否定律）$\\Leftrightarrow (\\lnot p \\land p) \\lor (\\lnot p \\land \\lnot q)$（第二分配律）$\\Leftrightarrow F \\lor (\\lnot p \\land \\lnot q)$（因 $\\lnot p \\land p \\Leftrightarrow F$）$\\Leftrightarrow (\\lnot p \\land \\lnot q) \\lor F$（析取交换律）$\\Leftrightarrow \\lnot p \\land \\lnot q$（同一律）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q004",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 4,
+    "stem": "Find the principal conjunctive normal form (PCNF) and principal disjunctive normal form (PDNF) of $(p \\to \\lnot q) \\to \\lnot r$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "主合取范式为 $\\Pi(1,3,5)$，主析取范式为 $\\Sigma(0,2,4,6,7)$",
+    "translation": "",
+    "explanation": "先化简：$(p \\to \\lnot q) \\to \\lnot r \\Leftrightarrow \\lnot(\\lnot p \\lor \\lnot q) \\lor \\lnot r \\Leftrightarrow (p \\land q) \\lor \\lnot r \\Leftrightarrow (p \\lor \\lnot r) \\land (q \\lor \\lnot r)$。再补足变元得主合取范式 $(p \\lor q \\lor \\lnot r) \\land (p \\lor \\lnot q \\lor \\lnot r) \\land (\\lnot p \\lor q \\lor \\lnot r) = M_1 \\land M_3 \\land M_5 = \\Pi(1,3,5)$，对应主析取范式为 $\\Sigma(0,2,4,6,7)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q005",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 5,
+    "stem": "Let CNF of $A$ be $(P \\lor Q \\lor \\lnot R) \\land (P \\lor \\lnot Q \\lor \\lnot R)$. Find the DNF (主析取范式) of $A$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\Sigma(0,2,4,5,6,7) = (\\lnot P \\land \\lnot Q \\land \\lnot R) \\lor (\\lnot P \\land Q \\land \\lnot R) \\lor (P \\land \\lnot Q \\land \\lnot R) \\lor (P \\land \\lnot Q \\land R) \\lor (P \\land Q \\land \\lnot R) \\lor (P \\land Q \\land R)$",
+    "translation": "",
+    "explanation": "已知合取范式为 $M_1 \\land M_3$（$P \\lor Q \\lor \\lnot R = M_1$，$P \\lor \\lnot Q \\lor \\lnot R = M_3$）。主合取范式取极大项 $1, 3$，则主析取范式取其余极小项 $0, 2, 4, 5, 6, 7$，展开即得答案。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q006",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 6,
+    "stem": "What do the following statements mean for the domain of real numbers? (1) $\\forall x < 0, x^2 > 0$; (2) $\\forall y \\ne 0, y^3 \\ne 0$; (3) $\\exists z > 0, z^2 = 2$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) $\\forall x(x < 0 \\to x^2 > 0)$；(2) $\\forall y(y \\ne 0 \\to y^3 \\ne 0)$；(3) $\\exists z(z > 0 \\land z^2 = 2)$",
+    "translation": "",
+    "explanation": "受限论域的改写规则：全称量词后接条件（$\\to$），存在量词后接合取（$\\land$）。(1) 表示\"一切负实数的平方都大于 0\"；(2) 表示\"一切非零实数的立方都不为 0\"；(3) 表示\"存在正实数 $z$ 使 $z^2 = 2$\"。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q007",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 7,
+    "stem": "Express \"Every real number has an inverse\" using nested quantifiers, where the domains of $x$ and $y$ are the real numbers.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\forall x\\exists y(x + y = 0)$",
+    "translation": "",
+    "explanation": "\"每个实数都有加法逆元\"即：对一切实数 $x$，存在实数 $y$ 使 $x + y = 0$。该式可看作 $\\forall x Q(x)$，其中 $Q(x)$ 为 $\\exists y P(x, y)$，$P(x, y)$ 为 $x + y = 0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q008",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 8,
+    "stem": "Translate the statement $\\forall x(C(x) \\lor \\exists y(C(y) \\land F(x, y)))$ into English, where $C(x)$ is \"$x$ has a computer\", $F(x, y)$ is \"$x$ and $y$ are friends\", and the domain for both $x$ and $y$ consists of all students in your school.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "你们学校每个学生都有电脑，或者有一个有电脑的朋友",
+    "translation": "",
+    "explanation": "$\\forall x$ 断言对本校每个学生 $x$：$C(x)$（$x$ 有电脑）成立，或者 $\\exists y(C(y) \\land F(x, y))$（存在一个朋友 $y$ 有电脑）成立。合起来即每个学生自己有电脑或有朋友有电脑。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q009",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 9,
+    "stem": "Translate the statement $\\exists x\\forall y\\forall z((F(x, y) \\land F(x, z) \\land (y \\ne z)) \\to \\lnot F(y, z))$ into English, where $F(x, y)$ is \"$x$ and $y$ are friends\" and the domain consists of all students in your school.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "存在一个学生，他的朋友之间互不是朋友",
+    "translation": "",
+    "explanation": "$\\exists x$ 断言存在学生 $x$，使得对任意两个不同的朋友 $y, z$（$F(x,y) \\land F(x,z) \\land y \\ne z$），$y$ 与 $z$ 之间没有朋友关系（$\\lnot F(y, z)$），即 $x$ 的朋友们两两互不为朋友。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q010",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 10,
+    "stem": "Compute the cardinality of each of the following sets: (1) $\\{1, -13, 4, -13, 1\\}$; (2) $\\{3, \\{1,2,3,4\\}, \\emptyset\\}$; (3) $\\{\\}$; (4) $\\{\\{\\}, \\{\\{\\}\\}, \\{\\{\\{\\}\\}\\}\\}$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 3；(2) 3；(3) 0；(4) 3",
+    "translation": "",
+    "explanation": "(1) 去重得 $\\{1, -13, 4\\}$，基数 3。(2) 三个元素 $3$、$\\{1,2,3,4\\}$、$\\emptyset$ 互不相同，基数 3。(3) 空集基数为 0。(4) 三个元素为 $\\emptyset$、$\\{\\emptyset\\}$、$\\{\\{\\emptyset\\}\\}$，互不相同，基数 3。技巧：去重后数顶层逗号数加 1（空集除外）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q011",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 11,
+    "stem": "Let $A = \\{1, 2\\}$, $B = \\{3, 4\\}$, $C = \\{5, 6, 7\\}$. (1) List all elements of $A \\times B \\times C$. (2) What does $\\emptyset \\times S$ equal?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) $\\{(1,3,5),(1,3,6),(1,3,7),(1,4,5),(1,4,6),(1,4,7),(2,3,5),(2,3,6),(2,3,7),(2,4,5),(2,4,6),(2,4,7)\\}$；(2) $\\emptyset \\times S = \\emptyset$",
+    "translation": "",
+    "explanation": "(1) 三元组总数为 $|A| \\cdot |B| \\cdot |C| = 2 \\times 2 \\times 3 = 12$，枚举如答案。(2) 由基数公式 $|\\emptyset \\times S| = |\\emptyset| \\cdot |S| = 0$，故 $\\emptyset \\times S = \\emptyset$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q012",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 12,
+    "stem": "Let $A = \\{a, b\\}$, $B = \\{b, c, d\\}$. Compute (1) $A \\cup B$; (2) $A \\cap B$; (3) $A - B$; (4) $A \\oplus B$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) $\\{a, b, c, d\\}$；(2) $\\{b\\}$；(3) $\\{a\\}$；(4) $\\{a, c, d\\}$",
+    "translation": "",
+    "explanation": "(1) 并集取至少属于一方的元素。(2) 交集取同时属于两方的元素。(3) 差集取属于 $A$ 但不属于 $B$ 的元素，即 $A \\cap B^c$。(4) 对称差取恰属于一方的元素：$(A - B) \\cup (B - A) = (A \\cup B) - (A \\cap B) = \\{a, c, d\\}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q013",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 13,
+    "stem": "Prove that $A \\cup (B \\cap C) = (A \\cup B) \\cap (A \\cup C)$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "用元素法（逻辑等价）证明，过程如下",
+    "translation": "",
+    "explanation": "任取 $x$：$x \\in A \\cup (B \\cap C) \\Leftrightarrow x \\in A \\lor x \\in (B \\cap C) \\Leftrightarrow x \\in A \\lor (x \\in B \\land x \\in C) \\Leftrightarrow (x \\in A \\lor x \\in B) \\land (x \\in A \\lor x \\in C)$（命题逻辑分配律）$\\Leftrightarrow x \\in (A \\cup B) \\land x \\in (A \\cup C) \\Leftrightarrow x \\in (A \\cup B) \\cap (A \\cup C)$。两集合元素完全相同，故相等。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q014",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 14,
+    "stem": "Function $f: R \\to R$, $f(x) = x^2$. Is $f$ one-to-one (injective)? Prove your answer.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不是单射；反例：$f(3) = f(-3) = 9$ 但 $3 \\ne -3$",
+    "translation": "",
+    "explanation": "单射要求 $f(x) = f(y) \\to x = y$。此处 $3 \\ne -3$ 却有 $f(3) = f(-3)$，用反例推翻了单射性。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q015",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 15,
+    "stem": "Let $f(x) = 7x - 4$, $g(x) = 3x$, $f: R \\to R$, $g: R \\to R$. Compute (1) $(f \\circ g)(5)$; (2) $(f \\circ g)(x)$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 101；(2) $21x - 4$",
+    "translation": "",
+    "explanation": "复合 $(f \\circ g)(a) = f(g(a))$ 先作用 $g$ 再作用 $f$。(1) $(f \\circ g)(5) = f(g(5)) = f(15) = 7 \\times 15 - 4 = 101$。(2) $(f \\circ g)(x) = f(3x) = 21x - 4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q016",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 16,
+    "stem": "Prove that if $f \\circ g$ is injective, then $g$ is injective.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "用反证法证明，过程如下",
+    "translation": "",
+    "explanation": "假设 $g$ 不是单射，则存在 $a \\ne b$ 使 $g(a) = g(b)$，于是 $(f \\circ g)(a) = (f \\circ g)(b)$。但 $f \\circ g$ 是单射且 $a \\ne b$，应有 $(f \\circ g)(a) \\ne (f \\circ g)(b)$，矛盾。故 $g$ 必为单射。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q017",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 17,
+    "stem": "If $f \\circ g$ is surjective, is $f$ surjective? Prove your answer.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "是，$f$ 必为满射；证明如下",
+    "translation": "",
+    "explanation": "设 $g: A \\to B$，$f: B \\to C$ 使 $f \\circ g$ 满。任取 $c \\in C$，由 $f \\circ g$ 满知存在 $a \\in A$ 使 $f(g(a)) = c$。令 $b = g(a) \\in B$，则 $f(b) = c$。故 $C$ 中每元都有 $B$ 中原像，$f$ 满。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q018",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 18,
+    "stem": "Compute the following modulus (模运算) values: (1) $13 \\bmod 3$; (2) $234 \\bmod 19$; (3) $2002 \\bmod 111$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 1；(2) 6；(3) 4",
+    "translation": "",
+    "explanation": "$r = x \\bmod y$ 是 $x$ 除以 $y$ 的余数。(1) $13 = 3 \\times 4 + 1$，余 1。(2) $234 = 19 \\times 12 + 6$，余 6。(3) $2002 = 111 \\times 18 + 4$，余 4。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q019",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 19,
+    "stem": "Let $A = \\{1, 2, 3\\}$ and $B = \\{a, b, c\\}$. List all elements of $A \\times B$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\{(1,a),(1,b),(1,c),(2,a),(2,b),(2,c),(3,a),(3,b),(3,c)\\}$",
+    "translation": "",
+    "explanation": "笛卡尔积 $A \\times B$ 是第一分量取自 $A$、第二分量取自 $B$ 的全部有序对，共 $3 \\times 3 = 9$ 个，列表如答案。也可用 3 行 3 列的表格表示。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q020",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 20,
+    "stem": "Let $X = \\{2, 3, 4, 5\\}$ and $R = \\{(x, y) \\mid x + y \\text{ divides by } 3\\}$. Write the relation matrix $M_R$ (rows and columns ordered 2, 3, 4, 5).",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\begin{pmatrix}0&0&1&0\\\\0&1&0&0\\\\1&0&0&1\\\\0&0&1&0\\end{pmatrix}$",
+    "translation": "",
+    "explanation": "$x + y$ 被 3 整除的序偶为 $(2,4)$、$(3,3)$、$(4,2)$、$(4,5)$、$(5,4)$。按 2, 3, 4, 5 的行列顺序把这 5 个位置记 1、其余记 0，即得答案矩阵。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q021",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 21,
+    "stem": "Determine which of the properties reflexive, symmetric, transitive hold for each of the following relations: (1) \"siblinghood\" (兄弟姐妹关系); (2) \"$<$\" on integers; (3) \"$\\le$\" on integers.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 对称、传递，不自反；(2) 反自反、非对称（从而反对称）、传递，不自反、不对称；(3) 自反、反对称、传递，不对称",
+    "translation": "",
+    "explanation": "(1) 兄弟姐妹关系对称（互为手足）、传递（同父母），但自己不是自己的手足，不自反（反自反）。(2) $<$ 恒有 $x \\nless x$（反自反），$x < y$ 则 $y \\nless x$（非对称，从而反对称），且传递。(3) $\\le$ 自反（$x \\le x$）、反对称（互 $\\le$ 则相等）、传递，但 $1 \\le 2$ 而 $2 \\nle 1$，不对称。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q022",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 22,
+    "stem": "Let $A = \\{1, 2, 3, 4\\}$, $R = \\{(1,2), (2,2), (3,4), (4,1)\\}$. Determine whether $R$ is symmetric, asymmetric, antisymmetric, and explain why.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$R$ 是非对称（not symmetric）、非不对称（not asymmetric）、反对称（antisymmetric）的",
+    "translation": "",
+    "explanation": "非对称：$(1,2) \\in R$ 但 $(2,1) \\notin R$。非不对称：$(2,2) \\in R$，即存在 $aRb$ 形如 $bRa$ 同时成立的情形（自环）。反对称：对任意 $a \\ne b$，不存在 $(a,b)$ 与 $(b,a)$ 同时属于 $R$ 的情形，故满足反对称定义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q023",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 23,
+    "stem": "Let $R = \\{(1,1), (1,4), (2,3), (3,1), (3,4)\\}$ and $S = \\{(1,0), (2,0), (3,1), (3,2), (4,1)\\}$. Compute the composite relation $S \\circ R$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$S \\circ R = \\{(1,0), (1,1), (2,1), (2,2), (3,0), (3,1)\\}$",
+    "translation": "",
+    "explanation": "按 $(a,b) \\in S \\circ R \\leftrightarrow \\exists x((a,x) \\in R \\land (x,b) \\in S)$ 计算：$a = 1$ 经 $x = 1$ 得 $(1,0)$、经 $x = 4$ 得 $(1,1)$；$a = 2$ 经 $x = 3$ 得 $(2,1)$、$(2,2)$；$a = 3$ 经 $x = 1$ 得 $(3,0)$、经 $x = 4$ 得 $(3,1)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q024",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 24,
+    "stem": "Let $X$ and $Y$ be relations on $A = \\{1, 2, 3, \\dots\\}$, $X = \\{(a, b) \\mid b = a + 1\\}$, $Y = \\{(a, b) \\mid b = 3a\\}$. Find $X \\bullet Y$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$X \\bullet Y = \\{(a, b) \\mid b = 3a + 1\\}$",
+    "translation": "",
+    "explanation": "$X \\bullet Y$ 先经 $Y$ 再经 $X$：$(a, b) \\in X \\bullet Y$ 当且仅当存在 $c$ 使 $c = 3a$ 且 $b = c + 1$，代入得 $b = 3a + 1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q025",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 25,
+    "stem": "Let $R = \\{(1,1), (2,1), (3,2), (4,3)\\}$. Compute $R^2$, $R^3$ and $R^4$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$R^2 = \\{(1,1),(2,1),(3,1),(4,2)\\}$；$R^3 = \\{(1,1),(2,1),(3,1),(4,1)\\}$；$R^4 = R^3$",
+    "translation": "",
+    "explanation": "$R^2 = R \\circ R$：$3 \\to 2 \\to 1$ 得 $(3,1)$，$4 \\to 3 \\to 2$ 得 $(4,2)$，$(1,1)$、$(2,1)$ 保持。$R^3 = R^2 \\circ R$：$4 \\to 3$ 再经 $R^2$ 中 $(3,1)$ 得 $(4,1)$，其余保持。$R^4 = R^3 \\circ R = R^3$，幂序列从此稳定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q026",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 26,
+    "stem": "Let $X = \\{a, b, c\\}$, $R_1 = \\{(a,b), (a,c), (c,b)\\}$, $R_2 = \\{(a,b), (b,c), (c,a)\\}$, $R_3 = \\{(a,b), (b,c), (c,c)\\}$, $R_4 = \\{(a,b), (b,a), (c,c)\\}$. Show the powers of these relations.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$R_1^2 = \\{(a,b)\\}$，$R_1^3 = R_1^4 = \\cdots = \\emptyset$；$R_2^2 = \\{(a,c),(b,a),(c,b)\\}$，$R_2^3 = R_2^0$，$R_2^4 = R_2$，$R_2^5 = R_2^2$，$R_2^6 = R_2^3, \\cdots$；$R_3^2 = \\{(a,c),(b,c),(c,c)\\} = R_3^3 = R_3^4 = \\cdots$；$R_4^2 = \\{(a,a),(b,b),(c,c)\\} = R_4^0$，$R_4^3 = R_4$，$R_4^5 = R_4^3, \\cdots$",
+    "translation": "",
+    "explanation": "$R_1$：$R_1^2$ 只有 $a \\to c \\to b$ 得 $(a,b)$，$R_1^3 = R_1^2 \\circ R_1 = \\emptyset$（$b$ 无出边），之后恒空。$R_2$ 是三元轮换，$R_2^2$ 前进一步，$R_2^3$ 回到恒等关系，以 3 为周期。$R_3$：$R_3^2 = \\{(a,c),(b,c),(c,c)\\}$，再复合不变，稳定。$R_4$：$a \\leftrightarrow b$ 互逆、$c$ 自环，$R_4^2$ 为恒等关系，奇偶交替。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q027",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 27,
+    "stem": "Find the reflexive closure of relation $R = \\{(1,1), (1,2), (2,1), (3,2)\\}$ on the set $A = \\{1, 2, 3\\}$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\{(1,1), (1,2), (2,1), (2,2), (3,2), (3,3)\\}$",
+    "translation": "",
+    "explanation": "$A$ 上的自反关系必须包含 $(1,1)$、$(2,2)$、$(3,3)$。$R$ 已含 $(1,1)$，补上缺失的 $(2,2)$ 与 $(3,3)$ 即得自反闭包：它自反、包含 $R$，且被任何包含 $R$ 的自反关系包含。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q028",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 28,
+    "stem": "Find the symmetric closure of the relation $R = \\{(a, b) \\mid a > b\\}$ on the set of positive integers.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\{(a, b) \\mid a \\ne b\\}$",
+    "translation": "",
+    "explanation": "对称闭包为 $R \\cup R^{-1} = \\{(a,b) \\mid a > b\\} \\cup \\{(b,a) \\mid a > b\\} = \\{(a,b) \\mid a > b\\} \\cup \\{(a,b) \\mid a < b\\} = \\{(a,b) \\mid a \\ne b\\}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q029",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 29,
+    "stem": "Suppose that $R$ is the relation on the set of strings that consist of English letters such that $aRb$ if and only if $l(a) = l(b)$, where $l(x)$ is the length of the string $x$. Is $R$ an equivalence relation?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "是等价关系；$R$ 自反、对称、传递",
+    "translation": "",
+    "explanation": "自反：$l(a) = l(a)$，故 $aRa$。对称：若 $l(a) = l(b)$ 则 $l(b) = l(a)$，即 $aRb$ 蕴含 $bRa$。传递：$l(a) = l(b)$ 且 $l(b) = l(c)$ 则 $l(a) = l(c)$，即 $aRb$ 与 $bRc$ 蕴含 $aRc$。三条皆满足，故为等价关系。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q030",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 30,
+    "stem": "Consider set $X = \\{1, 2, \\dots, 13\\}$. Define $xRy$ as 5 divides $x - y$ (i.e., $x - y = 5k$ for some int $k$). List the equivalence classes $[1], [2], [3], [4], [5]$.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$[1] = \\{1,6,11\\}$；$[2] = \\{2,7,12\\}$；$[3] = \\{3,8,13\\}$；$[4] = \\{4,9\\}$；$[5] = \\{5,10\\}$",
+    "translation": "",
+    "explanation": "$R$ 是模 5 同余，易验自反、对称、传递。$[1]$ 由满足 $5 \\mid x - 1$ 的 $x$ 组成，即 $\\{1, 6, 11\\}$；同理 $[2] = \\{2,7,12\\}$，$[3] = \\{3,8,13\\}$，$[4] = \\{4,9\\}$，$[5] = \\{5,10\\}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q031",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 31,
+    "stem": "Is $(x, y) \\in R$ in partial order if $x \\ge y$? Explain why.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "是偏序；$\\ge$ 自反、反对称、传递",
+    "translation": "",
+    "explanation": "自反：$(x, x) \\in R$（$x \\ge x$）。反对称：若 $(x, y) \\in R$ 且 $x \\ne y$，则 $(y, x) \\notin R$。传递：若 $(x, y) \\in R$ 且 $(y, z) \\in R$，则 $(x, z) \\in R$。三条皆满足，故 $\\ge$ 是偏序。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q032",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 32,
+    "stem": "Is the inclusion relation $\\subseteq$ a partial ordering on the power set of a set $S$? Explain why.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "是偏序；$(P(S), \\subseteq)$ 是偏序集",
+    "translation": "",
+    "explanation": "自反：每个 $A \\in P(S)$ 都有 $A \\subseteq A$。反对称：若 $A \\ne B$，则 $A \\subseteq B \\land B \\subseteq A$ 为假。传递：$A \\subseteq B$ 且 $B \\subseteq C$ 则 $A \\subseteq C$。故 $\\subseteq$ 是幂集上的偏序。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q033",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 33,
+    "stem": "(1) Is $(Z, \\le)$ a totally ordered poset? (2) Is $(Z^+, \\text{division})$ a totally ordered poset? Explain why.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 是；(2) 不是",
+    "translation": "",
+    "explanation": "(1) 是：任意整数 $a, b$ 都有 $a \\le b$ 或 $b \\le a$，两两可比。(2) 不是：存在不可比元，例如 5 与 7 互不整除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q034",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 34,
+    "stem": "In the poset $(Z \\times Z, \\le)$ with lexicographic order: (1) is $(5,5) < (6,4)$? (2) is $(6,5) < (6,4)$? (3) is $(3,3) < (3,3)$?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) Yes；(2) No；(3) No",
+    "translation": "",
+    "explanation": "字典序先比第一分量。(1) $5 < 6$，成立。(2) 第一分量相等（$6 = 6$），第二分量 $5 \\nless 4$，不成立。(3) 第一分量相等且第二分量 $3 \\nless 3$，不成立（$<$ 是严格的）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q035",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 35,
+    "stem": "With lexicographic order on 5-tuples: (1) is $(1,1,1,2,1) < (1,1,1,1,2)$? (2) is $(1,1,1,1,1) < (1,1,1,1,2)$?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) No；(2) Yes",
+    "translation": "",
+    "explanation": "$n$ 元组字典序找第一个不相等的分量比较。(1) 前三位相同，第四位 $2 \\nless 1$，不成立。(2) 前四位相同，第五位 $1 < 2$，成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q036",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 36,
+    "stem": "Draw the Hasse Diagram of $A = \\{1, 2, 3, 4, 6, 8, 12\\}$ with integral division relation [原卷附图：Review-final.pdf 第90页].",
+    "options": [],
+    "answerKey": "",
+    "answerText": "覆盖关系为 $\\{(1,2),(1,3),(2,4),(2,6),(3,6),(4,8),(4,12),(6,12)\\}$；自底向上四层为 $\\{1\\}$、$\\{2,3\\}$、$\\{4,6\\}$、$\\{8,12\\}$",
+    "translation": "",
+    "explanation": "整除偏序的覆盖对即\"直接整除\"（中间无第三元）：1 被 2、3 直接覆盖；2 被 4、6 直接覆盖；3 被 6 直接覆盖；4 被 8、12 直接覆盖；6 被 12 直接覆盖。去掉自环与传递边、按层排列即得哈斯图。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q037",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 37,
+    "stem": "Draw the Hasse Diagram of $(P(S), \\subseteq)$ with $S = \\{a, b, c\\}$ [原卷附图：Review-final.pdf 第91页].",
+    "options": [],
+    "answerKey": "",
+    "answerText": "底层 $\\{\\emptyset\\}$；第二层 $\\{a\\},\\{b\\},\\{c\\}$；第三层 $\\{a,b\\},\\{a,c\\},\\{b,c\\}$；顶层 $\\{a,b,c\\}$；覆盖关系为相差恰一个元素的集合对，共 12 条边",
+    "translation": "",
+    "explanation": "幂集包含序的覆盖关系是\"添一个元素\"：$\\emptyset$ 被三个单集覆盖；每个单集被含它的两个二元集覆盖；每个二元集被 $\\{a, b, c\\}$ 覆盖。图形为立方体：底层 1 点、逐层 3、3、顶层 1 点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q038",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 38,
+    "stem": "In a poset $S$, an element $z$ is a minimum element if there is no element $b \\in S$ with $b \\le z$ and $b \\ne z$. Give the definition of a maximum element.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$z$ 是极大元，若不存在 $b \\in S$ 使 $z \\le b$ 且 $b \\ne z$，即 $\\lnot\\exists b(b \\in S \\land z \\le b \\land b \\ne z)$",
+    "translation": "",
+    "explanation": "与极小元定义对偶：极小元要求\"下方无更小元\"，极大元要求\"上方无更大元\"。注意极大/极小元可以有多个。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q039",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 39,
+    "stem": "In a poset $S$, an element $z$ is a Least element if $\\forall b \\in S, z \\le b$. Give the definition of a Greatest element.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$z$ 是最大元，若 $\\forall b \\in S, b \\le z$",
+    "translation": "",
+    "explanation": "与最小元定义对偶：最小元小于等于一切元，最大元大于等于一切元。最大元/最小元若存在则唯一，但可以不存在。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q040",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 40,
+    "stem": "Given a directed multigraph with vertices $\\{1, 2, 3\\}$ and edges: two edges $1 \\to 2$, one loop $2 \\to 2$, two edges $2 \\to 3$, two loops $3 \\to 3$ [原卷附图：Review-final.pdf 第102页]. What are in-degrees and out-degrees of all the vertices?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "顶点 1 入度 0、出度 2；顶点 2 入度 3、出度 3；顶点 3 入度 4、出度 2",
+    "translation": "",
+    "explanation": "入度计射入边数，出度计射出边数，自环两边各计 1。顶点 1：无射入，两条射向 2。顶点 2：两条来自 1 加一条自环射入（入度 3），一条自环加两条射向 3（出度 3）。顶点 3：两条来自 2 加两条自环射入（入度 4），两条自环射出（出度 2）。入度之和 $= 7 =$ 出度之和 $=$ 边数，验证无误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q041",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 41,
+    "stem": "In a party of 5 people can each person be friends with exactly three others? Explain why.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不可能",
+    "translation": "",
+    "explanation": "把 5 人看作顶点、朋友关系看作无向边（友谊对称、无自环），每人恰有 3 个朋友即 5 个顶点度数均为 3。由握手定理 $2|E| = $ 度数之和 $= 5 \\times 3 = 15$，15 是奇数，不可能等于 $2|E|$，故不可能。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 41
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q042",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 42,
+    "stem": "Given a directed multigraph with vertices $\\{1, 2, 3, 4\\}$ and edges: three edges $1 \\to 2$, one edge $1 \\to 4$, one loop $2 \\to 2$, two edges $2 \\to 3$, one edge $3 \\to 2$, two loops $3 \\to 3$ [原卷附图：Review-final.pdf 第105页]. Write its adjacency matrix (rows and columns ordered 1, 2, 3, 4).",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\begin{pmatrix}0&3&0&1\\\\0&1&2&0\\\\0&1&2&0\\\\0&0&0&0\\end{pmatrix}$",
+    "translation": "",
+    "explanation": "有向多重图的邻接矩阵第 $i$ 行第 $j$ 列记 $i \\to j$ 的边数：第 1 行 $1 \\to 2$ 有 3 条、$1 \\to 4$ 有 1 条；第 2 行自环 1 条、$2 \\to 3$ 有 2 条；第 3 行 $3 \\to 2$ 有 1 条、自环 2 条；第 4 行全 0。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 42
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q043",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 43,
+    "stem": "Given an undirected pseudograph with vertices $\\{1, 2, 3, 4\\}$ and edges: two edges between 1 and 2, one edge between 1 and 3, one edge between 2 and 3, two loops at 2, one loop at 4 [原卷附图：Review-final.pdf 第106页]. Write its adjacency matrix (rows and columns ordered 1, 2, 3, 4).",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\begin{pmatrix}0&2&1&0\\\\2&2&1&0\\\\1&1&0&0\\\\0&0&0&1\\end{pmatrix}$",
+    "translation": "",
+    "explanation": "无向伪图的邻接矩阵对称为：$1$-$2$ 间 2 条边；$1$-$3$、$2$-$3$ 各 1 条；对角线上顶点 2 的两个自环记 2，顶点 4 的一个自环记 1。答案矩阵对称，符合无向图性质。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 43
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q044",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 44,
+    "stem": "Consider two graphs. Left graph $U$: path $u_1-u_2-u_3-u_4-u_5-u_6$ with pendant $u_7$ at $u_2$ and pendant $u_8$ at $u_5$. Boxed graph $V$: path $v_1-v_2-v_3-v_4-v_5$ with pendant $v_7$ at $v_2$ and pendant $v_8$ at $v_4$ [原卷附图：Review-final.pdf 第110页]. Prove that the boxed graph is not isomorphic to any subgraph of the left graph.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "用度数论证推出矛盾，证明如下",
+    "translation": "",
+    "explanation": "若方框图嵌入左图，3 度顶点须映到 3 度顶点。方框图与左图都对称，可设 $v_2$ 映到 $u_2$；与 $v_2$ 相邻的 1 度顶点须映到 1 度顶点，迫使与 $v_2$ 相邻的 2 度顶点 $v_3$ 映到 $u_3$；进而与 $v_3$ 相邻的另一顶点 $v_4$ 须映到 $u_4$。但 $v_4$ 是 3 度顶点而 $u_4$ 是 2 度顶点，矛盾。故方框图不是左图的子图。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 44
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q045",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 45,
+    "stem": "Given a weighted $3 \\times 3$ grid graph with vertices $v_{ij}$ (row $i$, column $j$). Horizontal edges: $v_{11}$-$v_{12}$: 1, $v_{12}$-$v_{13}$: 5, $v_{21}$-$v_{22}$: 4, $v_{22}$-$v_{23}$: 1, $v_{31}$-$v_{32}$: 3, $v_{32}$-$v_{33}$: 6. Vertical edges: $v_{11}$-$v_{21}$: 3, $v_{21}$-$v_{31}$: 2, $v_{12}$-$v_{22}$: 5, $v_{22}$-$v_{32}$: 5, $v_{13}$-$v_{23}$: 2, $v_{23}$-$v_{33}$: 7 [原卷附图：Review-final.pdf 第115页]. Find the minimum spanning tree.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最小生成树的边集为 $\\{v_{11}v_{12}, v_{22}v_{23}, v_{21}v_{31}, v_{13}v_{23}, v_{11}v_{21}, v_{31}v_{32}, v_{21}v_{22}, v_{32}v_{33}\\}$，树权为 22",
+    "translation": "",
+    "explanation": "用 Kruskal 算法按权从小到大选边：1、1、2、2、3、3、4 对应的七条边依次加入且不成圈；三条权 5 的边都会成圈，舍去；最后加入权 6 的 $v_{32}v_{33}$。共 $9 - 1 = 8$ 条边，树权为 $1 + 1 + 2 + 2 + 3 + 3 + 4 + 6 = 22$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 45
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q046",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 46,
+    "stem": "Given N nodes, what is the minimum depth of a binary tree? What is the maximum depth of a binary tree with N nodes?",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最小深度为 $\\lfloor\\log_2 N\\rfloor$（根在 0 层）；最大深度为 $N - 1$",
+    "translation": "",
+    "explanation": "深度最小的二叉树是完全二叉树：$N$ 个结点、最深层为 $h$ 时 $2^h \\le N \\le 2^{h+1} - 1$，故最小深度 $h = \\lfloor\\log_2 N\\rfloor$（如 31 个结点时为 4）。深度最大的是退化成链的二叉树（每层恰一结点），深度为 $N - 1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 46
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-discrete-ruanguo-review-final-q047",
+    "category": "sophomore-discrete-ruanguo",
+    "groupId": "sophomore-discrete-ruanguo-review-final",
+    "groupTitle": "期末复习题",
+    "numberInGroup": 47,
+    "stem": "Construct a binary search tree for the strings math, computer, power, north, zoo, dentist, book.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "根为 math；左子树根 computer（左孩子 book，右孩子 dentist）；右子树根 power（左孩子 north，右孩子 zoo）",
+    "translation": "",
+    "explanation": "按给定顺序以字典序插入：math 作根；computer $< $ math 进入左子树；power $> $ math 进入右子树；north $> $ math 且 $< $ power，成为 power 的左孩子；zoo $> $ power，成为其右孩子；dentist $< $ math 且 $> $ computer，成为 computer 的右孩子；book $< $ computer，成为其左孩子。树形如下：\n\n```\n        math\n       /    \\\n  computer  power\n   /   \\    /   \\\n book dentist north zoo\n```",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-final.md",
+      "group": "期末复习题",
+      "position": 47
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

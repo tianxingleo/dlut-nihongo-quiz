@@ -1,0 +1,534 @@
+{
+ "course": "操作系统（软国）",
+ "key": "sophomore-os-ruanguo",
+ "files": [
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2020/软国os题.pdf",
+   "name": "软国os题.pdf",
+   "id": "cf8y275c48du",
+   "size": 413155,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2020\\软国os题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2021/1.JPG",
+   "name": "1.JPG",
+   "id": "p46hszrzq332",
+   "size": 49487,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2021\\1.JPG",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2021/2.JPG",
+   "name": "2.JPG",
+   "id": "p3e5v7rzqggw",
+   "size": 51708,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2021\\2.JPG",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2021/2021考试范围.txt",
+   "name": "2021考试范围.txt",
+   "id": "p4n9fgrzqccv",
+   "size": 268,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2021\\2021考试范围.txt",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2021/3.JPG",
+   "name": "3.JPG",
+   "id": "p1ygjwrzrqqq",
+   "size": 49099,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2021\\3.JPG",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2021/4.JPG",
+   "name": "4.JPG",
+   "id": "p18myirzrkkf",
+   "size": 38970,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2021\\4.JPG",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2021/5.JPG",
+   "name": "5.JPG",
+   "id": "p82defrzryzm",
+   "size": 127202,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2021\\5.JPG",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2021/6.JPG",
+   "name": "6.JPG",
+   "id": "p1qwrarzruvn",
+   "size": 137566,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2021\\6.JPG",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2021/7.JPG",
+   "name": "7.JPG",
+   "id": "p23u7erzr28t",
+   "size": 144173,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2021\\7.JPG",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2021/8.JPG",
+   "name": "8.JPG",
+   "id": "p1f682rzrffv",
+   "size": 121434,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2021\\8.JPG",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2021/软国os题.pdf",
+   "name": "软国os题.pdf",
+   "id": "p2kr37rzraa7",
+   "size": 413155,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2021\\软国os题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/0aa6054907865d2b62e044ae7b916ca.jpg",
+   "name": "0aa6054907865d2b62e044ae7b916ca.jpg",
+   "id": "cgqsx15c31gu",
+   "size": 2620916,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\0aa6054907865d2b62e044ae7b916ca.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/228ec215496214f1dd476d48216709c.jpg",
+   "name": "228ec215496214f1dd476d48216709c.jpg",
+   "id": "cegzz45c3w3t",
+   "size": 2141755,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\228ec215496214f1dd476d48216709c.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/2ea4f9e72488ef22aeebc4da5ae7e5c.jpg",
+   "name": "2ea4f9e72488ef22aeebc4da5ae7e5c.jpg",
+   "id": "c2zhjy5c6jy7",
+   "size": 1838165,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\2ea4f9e72488ef22aeebc4da5ae7e5c.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/3486553283655ad55e9b76451a2a58c.jpg",
+   "name": "3486553283655ad55e9b76451a2a58c.jpg",
+   "id": "ce7i235c3s7n",
+   "size": 2515028,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\3486553283655ad55e9b76451a2a58c.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/55cc552889b7c5a7fadbf2badbc5ef6.jpg",
+   "name": "55cc552889b7c5a7fadbf2badbc5ef6.jpg",
+   "id": "chwdyq5c3nwi",
+   "size": 1954025,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\55cc552889b7c5a7fadbf2badbc5ef6.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/64a9343d88ea1c81319b914941b8e2b.jpg",
+   "name": "64a9343d88ea1c81319b914941b8e2b.jpg",
+   "id": "chmhqq5c3fkf",
+   "size": 2171315,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\64a9343d88ea1c81319b914941b8e2b.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/980488ff4dac8237ef6df021d77f434.jpg",
+   "name": "980488ff4dac8237ef6df021d77f434.jpg",
+   "id": "c7jn165c6x4i",
+   "size": 2682599,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\980488ff4dac8237ef6df021d77f434.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/b0a17f3c5a78ae7085597f0e418b40c.jpg",
+   "name": "b0a17f3c5a78ae7085597f0e418b40c.jpg",
+   "id": "cgy6iy5c35c8",
+   "size": 1600000,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\b0a17f3c5a78ae7085597f0e418b40c.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/d58c82abec9c34fe5938f3ed7cb7132.jpg",
+   "name": "d58c82abec9c34fe5938f3ed7cb7132.jpg",
+   "id": "chp3k35c3imf",
+   "size": 2078329,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\d58c82abec9c34fe5938f3ed7cb7132.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/de93c627c89349dc6b7b6162b8e4026.jpg",
+   "name": "de93c627c89349dc6b7b6162b8e4026.jpg",
+   "id": "c79dcr5c6t8x",
+   "size": 3106233,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\de93c627c89349dc6b7b6162b8e4026.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/e7a214c0d3b7a8223ada817a513761a.jpg",
+   "name": "e7a214c0d3b7a8223ada817a513761a.jpg",
+   "id": "chd1sy5c3aq1",
+   "size": 2536267,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\e7a214c0d3b7a8223ada817a513761a.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exam_2023/eaba1ac76e6f0db59b381d25bd25d02.jpg",
+   "name": "eaba1ac76e6f0db59b381d25bd25d02.jpg",
+   "id": "c78h2f5c6pvv",
+   "size": 2034035,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exam_2023\\eaba1ac76e6f0db59b381d25bd25d02.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/0A37210AB2D9CB4935DE2437FE868E46.jpg",
+   "name": "0A37210AB2D9CB4935DE2437FE868E46.jpg",
+   "id": "prvz31rzi9ca",
+   "size": 218438,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\0A37210AB2D9CB4935DE2437FE868E46.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/0F7B8EC89722FDBBA13D8BFB40398F18.jpg",
+   "name": "0F7B8EC89722FDBBA13D8BFB40398F18.jpg",
+   "id": "pn6jhjrzjnq7",
+   "size": 210760,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\0F7B8EC89722FDBBA13D8BFB40398F18.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/2888E26F4B75D6A04A6BF6248A0E7FED.jpg",
+   "name": "2888E26F4B75D6A04A6BF6248A0E7FED.jpg",
+   "id": "pqe6dqrzijje",
+   "size": 1325140,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\2888E26F4B75D6A04A6BF6248A0E7FED.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/35F1A72EA7ABC9A86397C1284191E0FF.jpg",
+   "name": "35F1A72EA7ABC9A86397C1284191E0FF.jpg",
+   "id": "pnf5tyrzjik4",
+   "size": 180293,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\35F1A72EA7ABC9A86397C1284191E0FF.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/3AAC256177920BB3C7D10AB2FFB831BB.jpg",
+   "name": "3AAC256177920BB3C7D10AB2FFB831BB.jpg",
+   "id": "pnntk8rzjwy1",
+   "size": 190442,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\3AAC256177920BB3C7D10AB2FFB831BB.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/4740611E858CC2471B2A60268E057E9A.jpg",
+   "name": "4740611E858CC2471B2A60268E057E9A.jpg",
+   "id": "pnwfwnrzjsu6",
+   "size": 159896,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\4740611E858CC2471B2A60268E057E9A.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/4763AA4DD2E0592E513F6885E08D1478.jpg",
+   "name": "4763AA4DD2E0592E513F6885E08D1478.jpg",
+   "id": "pps8vzrzj87c",
+   "size": 184857,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\4763AA4DD2E0592E513F6885E08D1478.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/5B486CC3C0DEC17F3F2EC7E48B00ED2A.jpg",
+   "name": "5B486CC3C0DEC17F3F2EC7E48B00ED2A.jpg",
+   "id": "pqrs51rzixx8",
+   "size": 1239526,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\5B486CC3C0DEC17F3F2EC7E48B00ED2A.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/630E76C488619790BFC9233C2305E702.jpg",
+   "name": "630E76C488619790BFC9233C2305E702.jpg",
+   "id": "pp1dxsrzj43h",
+   "size": 207643,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\630E76C488619790BFC9233C2305E702.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/687F93E50BF59B212F5B43AB906502C0.jpg",
+   "name": "687F93E50BF59B212F5B43AB906502C0.jpg",
+   "id": "pqz2avrzituu",
+   "size": 1090261,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\687F93E50BF59B212F5B43AB906502C0.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/76C0317F66E9BDD26C1333A6EE47D4AC.jpg",
+   "name": "76C0317F66E9BDD26C1333A6EE47D4AC.jpg",
+   "id": "pr44uyrzi57x",
+   "size": 1225771,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\76C0317F66E9BDD26C1333A6EE47D4AC.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/8CED5C207D00DC6A3520BE2E509998F3.jpg",
+   "name": "8CED5C207D00DC6A3520BE2E509998F3.jpg",
+   "id": "pr9nq3rzi13r",
+   "size": 1205386,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\8CED5C207D00DC6A3520BE2E509998F3.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/913A1C3AAB7AF640D9FE78508F02AD28.jpg",
+   "name": "913A1C3AAB7AF640D9FE78508F02AD28.jpg",
+   "id": "pndeqsrzjhgn",
+   "size": 197283,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\913A1C3AAB7AF640D9FE78508F02AD28.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/987914DA9B6C14E7D8020BE7C4741142.jpg",
+   "name": "987914DA9B6C14E7D8020BE7C4741142.jpg",
+   "id": "ppiitdrzjdcj",
+   "size": 192293,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\987914DA9B6C14E7D8020BE7C4741142.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/CEF700331F9E3ED7FC8DEC33BAB2C63A.jpg",
+   "name": "CEF700331F9E3ED7FC8DEC33BAB2C63A.jpg",
+   "id": "pu3zp6rzkmku",
+   "size": 210505,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\CEF700331F9E3ED7FC8DEC33BAB2C63A.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/D40C771775CDD90FCA9C9952EE274978.jpg",
+   "name": "D40C771775CDD90FCA9C9952EE274978.jpg",
+   "id": "ptf513rzkzta",
+   "size": 221316,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\D40C771775CDD90FCA9C9952EE274978.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/F6717D7EBF1CBC9BEFAF884B8C6AAFB6.jpg",
+   "name": "F6717D7EBF1CBC9BEFAF884B8C6AAFB6.jpg",
+   "id": "puihiprzku8h",
+   "size": 195497,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\F6717D7EBF1CBC9BEFAF884B8C6AAFB6.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/exercise_2021/F85E070F54652A62AA3F378E8EA849E8.jpg",
+   "name": "F85E070F54652A62AA3F378E8EA849E8.jpg",
+   "id": "prk9emrziege",
+   "size": 1395828,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\exercise_2021\\F85E070F54652A62AA3F378E8EA849E8.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/3.1.png",
+   "name": "3.1.png",
+   "id": "pgm8eirzwpq3",
+   "size": 347263,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\3.1.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/3.14.png",
+   "name": "3.14.png",
+   "id": "pgvcyjrzwjkf",
+   "size": 42638,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\3.14.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/3.2.png",
+   "name": "3.2.png",
+   "id": "pf3gaarzwxy9",
+   "size": 261710,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\3.2.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/3.5.png",
+   "name": "3.5.png",
+   "id": "pgq5w1rzws6v",
+   "size": 114805,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\3.5.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/3.6.png",
+   "name": "3.6.png",
+   "id": "phztxwrzw52y",
+   "size": 357668,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\3.6.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/4.15.png",
+   "name": "4.15.png",
+   "id": "peiheprzxnj6",
+   "size": 302266,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\4.15.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/4.17.png",
+   "name": "4.17.png",
+   "id": "pesrr8rzxiz4",
+   "size": 42347,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\4.17.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/4.8.png",
+   "name": "4.8.png",
+   "id": "nm1mjqrzxwuy",
+   "size": 130062,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\4.8.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/6.16.png",
+   "name": "6.16.png",
+   "id": "peggh1rzxdpk",
+   "size": 221900,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\6.16.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/6.17 1.png",
+   "name": "6.17 1.png",
+   "id": "nja6c9rzyrjz",
+   "size": 51508,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\6.17 1.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/6.17 2.png",
+   "name": "6.17 2.png",
+   "id": "nkjj6jrzymxs",
+   "size": 126040,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\6.17 2.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/6.3.png",
+   "name": "6.3.png",
+   "id": "nj5ppzrzyy76",
+   "size": 266045,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\6.3.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/6.5.png",
+   "name": "6.5.png",
+   "id": "nje2mjrzyu3g",
+   "size": 193197,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\6.5.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/an6.16 1.png",
+   "name": "an6.16 1.png",
+   "id": "nmnws6rzy7g4",
+   "size": 147028,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\an6.16 1.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/an6.16 2.png",
+   "name": "an6.16 2.png",
+   "id": "nmwh7erzy3c5",
+   "size": 275011,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\an6.16 2.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/an6.17.png",
+   "name": "an6.17.png",
+   "id": "nk87uprzygqt",
+   "size": 1368844,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\an6.17.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/an6.3.png",
+   "name": "an6.3.png",
+   "id": "nkeiwwrzycku",
+   "size": 286057,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\an6.3.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/an6.5.png",
+   "name": "an6.5.png",
+   "id": "nraa8hrzzqyr",
+   "size": 237605,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\an6.5.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/截屏2019-11-18下午3.26.58.png",
+   "name": "截屏2019-11-18下午3.26.58.png",
+   "id": "ph7g2qrzw1fq",
+   "size": 46894,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\截屏2019-11-18下午3.26.58.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/截屏2019-11-18下午3.27.07.png",
+   "name": "截屏2019-11-18下午3.27.07.png",
+   "id": "pgg3dzrzwead",
+   "size": 92839,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\截屏2019-11-18下午3.27.07.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/截屏2019-11-18下午3.27.17.png",
+   "name": "截屏2019-11-18下午3.27.17.png",
+   "id": "phqjqerzw9p9",
+   "size": 578617,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\截屏2019-11-18下午3.27.17.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/截屏2019-11-26下午6.26.39.png",
+   "name": "截屏2019-11-26下午6.26.39.png",
+   "id": "nmhy5crzxv66",
+   "size": 39360,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\截屏2019-11-26下午6.26.39.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/截屏2019-11-26下午6.32.01.png",
+   "name": "截屏2019-11-26下午6.32.01.png",
+   "id": "pfntuvrzx829",
+   "size": 55408,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\截屏2019-11-26下午6.32.01.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/截屏2019-11-26下午6.34.29.png",
+   "name": "截屏2019-11-26下午6.34.29.png",
+   "id": "pfz7amrzx4fh",
+   "size": 26113,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\截屏2019-11-26下午6.34.29.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统（软国）/hw/截屏2019-11-26下午6.36.52.png",
+   "name": "截屏2019-11-26下午6.36.52.png",
+   "id": "pe83rkrzxhak",
+   "size": 149685,
+   "local": "data\\downloads\\sophomore\\操作系统（软国）\\hw\\截屏2019-11-26下午6.36.52.png",
+   "status": "blocked-skipped"
+  }
+ ]
+}

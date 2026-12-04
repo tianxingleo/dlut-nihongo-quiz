@@ -1,0 +1,25 @@
+{
+  "category": "sophomore-java",
+  "papers": [
+    "exam-2019",
+    "review-doc",
+    "review-pdf",
+    "review-qa"
+  ],
+  "questions": 270,
+  "groups": [
+    "2019年期末真题",
+    "复习题库（文档版）",
+    "复习题库（PDF版）",
+    "问答题解（框架与持久化）"
+  ],
+  "questionTypes": {
+    "single": 157,
+    "multi": 10,
+    "judgement": 6,
+    "fill": 97
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T10:42:28.453Z"
+}

@@ -1,0 +1,3410 @@
+[
+  {
+    "id": "sophomore-math-cs-exam-2021-q001",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 1,
+    "stem": "$(a+b)^8$ 展开式中，$a^4b^4$ 的二项式系数值为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$52$"
+      },
+      {
+        "key": "B",
+        "text": "$56$"
+      },
+      {
+        "key": "C",
+        "text": "$70$"
+      },
+      {
+        "key": "D",
+        "text": "$75$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$70$",
+    "translation": "",
+    "explanation": "$a^4b^4$ 的系数为 $\\binom{8}{4}=\\dfrac{8\\times 7\\times 6\\times 5}{4\\times 3\\times 2\\times 1}=70$，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q002",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 2,
+    "stem": "汉诺塔的递推公式为 $T(n)=2T(n-1)+1$，且 $T(1)=1$，则 $T(6)=$（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$31$"
+      },
+      {
+        "key": "B",
+        "text": "$32$"
+      },
+      {
+        "key": "C",
+        "text": "$63$"
+      },
+      {
+        "key": "D",
+        "text": "$64$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$63$",
+    "translation": "",
+    "explanation": "该递推式的封闭解为 $T(n)=2^n-1$，故 $T(6)=2^6-1=63$，选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q003",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 3,
+    "stem": "对于 $m=2$（隔一人出一人）的约瑟夫环问题，初始人数 $n=65535$，则最终胜利者对应的初始编号为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$32767$"
+      },
+      {
+        "key": "B",
+        "text": "$65533$"
+      },
+      {
+        "key": "C",
+        "text": "$65534$"
+      },
+      {
+        "key": "D",
+        "text": "$65535$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$65535$",
+    "translation": "",
+    "explanation": "$65535=2^{15}+32767$，即 $n=2^m+l$ 中 $l=32767$，故 $J(65535)=2l+1=65535$，选 D。从二进制看，$65535$ 的二进制为 $16$ 个 $1$，左循环移位后不变，结果仍为 $65535$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q004",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 4,
+    "stem": "已知 $f(0)=1$，$nf(n)=(n+1)f(n-1)+6$，求和因子 $s_n$ 应选取（ ）以便于采用求和方式求解。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$n$"
+      },
+      {
+        "key": "C",
+        "text": "$n-1$"
+      },
+      {
+        "key": "D",
+        "text": "$2/(n^2+n)$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$2/(n^2+n)$",
+    "translation": "",
+    "explanation": "递推式形如 $a_nT_n=b_nT_{n-1}+c_n$，其中 $a_n=n$，$b_n=n+1$。求和因子 $s_n=\\dfrac{a_{n-1}\\cdots a_1}{b_n\\cdots b_2}=\\dfrac{(n-1)!}{(n+1)!/2}=\\dfrac{2}{n(n+1)}=\\dfrac{2}{n^2+n}$，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q005",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 5,
+    "stem": "已知 $S_n=\\sum_{0\\le k\\le n}k\\cdot X^k$，当 $X=1$ 时，$S_n=$（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1+n$"
+      },
+      {
+        "key": "B",
+        "text": "$n$"
+      },
+      {
+        "key": "C",
+        "text": "$n-1$"
+      },
+      {
+        "key": "D",
+        "text": "$n(n+1)/2$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$n(n+1)/2$",
+    "translation": "",
+    "explanation": "$X=1$ 时 $S_n=\\sum_{0\\le k\\le n}k=0+1+\\cdots+n=\\dfrac{n(n+1)}{2}$，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q006",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 6,
+    "stem": "对于二重和式，与 $[1\\le j<k\\le n]$ 不等价的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$[1\\le j\\le n][j<k\\le n]$"
+      },
+      {
+        "key": "B",
+        "text": "$[1\\le j<k][1\\le k\\le n]$"
+      },
+      {
+        "key": "C",
+        "text": "$[1\\le k\\le n][1\\le j<k]$"
+      },
+      {
+        "key": "D",
+        "text": "$[1\\le k\\le n][1\\le j\\le n]$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$[1\\le k\\le n][1\\le j\\le n]$",
+    "translation": "",
+    "explanation": "$[1\\le j<k\\le n]$ 表示 $1\\le j$、$j<k$、$k\\le n$ 三个条件同时成立。A、B、C 三项都完整包含了这三个约束（只是书写顺序不同），与原式等价；D 项缺少 $j<k$ 的约束（允许 $j\\ge k$），与原式不等价，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q007",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 7,
+    "stem": "已知 $R_0=\\alpha$，$R_n=R_{n-1}+\\beta+\\gamma n$，设封闭形式解为 $R_n=A(n)\\alpha+B(n)\\beta+C(n)\\gamma$，令 $R_n=n^2$，则 $(\\alpha,\\beta,\\gamma)$ 取值为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(1,1,2)$"
+      },
+      {
+        "key": "B",
+        "text": "$(0,0,1)$"
+      },
+      {
+        "key": "C",
+        "text": "$(0,-1,2)$"
+      },
+      {
+        "key": "D",
+        "text": "$(0,1,-1)$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$(0,-1,2)$",
+    "translation": "",
+    "explanation": "由 $R_0=0^2=\\alpha$ 得 $\\alpha=0$；代入递推式得 $n^2=(n-1)^2+\\beta+\\gamma n$，即 $\\beta+\\gamma n=2n-1$，比较系数得 $\\gamma=2$、$\\beta=-1$，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q008",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 8,
+    "stem": "下列选项错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x^{\\underline{0}}=x^{\\overline{0}}=1$"
+      },
+      {
+        "key": "B",
+        "text": "$x^{\\underline{1}}=x^{\\overline{1}}=x$"
+      },
+      {
+        "key": "C",
+        "text": "$x^{\\underline{-1}}/x^{\\underline{-2}}=(x+1)^{\\underline{-1}}$"
+      },
+      {
+        "key": "D",
+        "text": "$x^{\\overline{2}}/x^{\\underline{2}}=(x+1)^{\\overline{1}}/(x-1)^{\\underline{1}}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$x^{\\underline{-1}}/x^{\\underline{-2}}=(x+1)^{\\underline{-1}}$",
+    "translation": "",
+    "explanation": "A 项是下降幂与上升幂的空积定义，正确；B 项一次幂即本身，正确。C 项左边 $=\\dfrac{1/(x+1)}{1/((x+1)(x+2))}=x+2$，右边 $=1/(x+2)$，两边不相等，故 C 错误。D 项左边 $=\\dfrac{x(x+1)}{x(x-1)}=\\dfrac{x+1}{x-1}=$ 右边，正确。故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q009",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 9,
+    "stem": "给定一个随机变量 $X$，假设其变量值只能取非负整数，则概率生成函数（probability generating function）的定义为 $G_X(z)=\\sum_{k\\ge 0}\\Pr(X=k)z^k$，那么对 $G_X(z)$ 的说法不正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$G_X(z)=E(z^X)$"
+      },
+      {
+        "key": "B",
+        "text": "$G_X(z=1)=1$"
+      },
+      {
+        "key": "C",
+        "text": "$G_X(z=0)=1$"
+      },
+      {
+        "key": "D",
+        "text": "$EX=G_X'(1)$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$G_X(z=0)=1$",
+    "translation": "",
+    "explanation": "由定义 $G_X(z)=\\sum_k\\Pr(X=k)z^k=E(z^X)$，A 正确；$G_X(1)=\\sum_k\\Pr(X=k)=1$，B 正确；$G_X'(1)=\\sum_k k\\Pr(X=k)=EX$，D 正确。$G_X(0)=\\Pr(X=0)$，不一定等于 $1$，故 C 不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q010",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 10,
+    "stem": "下列说法错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "如果 $\\lfloor x\\rfloor=n$，则 $x-1<n\\le x$"
+      },
+      {
+        "key": "B",
+        "text": "如果 $n$ 是整数，则 $\\lfloor nx\\rfloor=n\\lfloor x\\rfloor$"
+      },
+      {
+        "key": "C",
+        "text": "如果 $n$ 是整数，则 $\\lfloor x+n\\rfloor=n+\\lfloor x\\rfloor$"
+      },
+      {
+        "key": "D",
+        "text": "如果 $X$ 不是整数，则 $\\lceil X\\rceil-\\lfloor X\\rfloor=1$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "如果$n$是整数，则$\\lfloor nx\\rfloor=n\\lfloor x\\rfloor$",
+    "translation": "",
+    "explanation": "A 是下取整的定义，正确；C 是下取整的平移性质，正确；D 是非整数上下取整之差，正确。B 不恒成立，反例：$n=2$、$x=1.5$ 时 $\\lfloor 2\\times 1.5\\rfloor=3$，而 $2\\lfloor 1.5\\rfloor=2$，故选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q011",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 11,
+    "stem": "当 $n=2$、$r=1/2$ 时，$\\sum_{k\\le n}\\binom{r+k}{k}$ 的值为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$5/2$"
+      },
+      {
+        "key": "C",
+        "text": "$35/8$"
+      },
+      {
+        "key": "D",
+        "text": "$105/16$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$35/8$",
+    "translation": "",
+    "explanation": "由下求和公式 $\\sum_{k\\le n}\\binom{r+k}{k}=\\binom{r+n+1}{n}$，代入得 $\\binom{7/2}{2}=\\dfrac{(7/2)(5/2)}{2}=\\dfrac{35}{8}$，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q012",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 12,
+    "stem": "下列关于第二类斯特林数的等式中（$n>0$），不正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\left\\{{n\\atop 1}\\right\\}=1$"
+      },
+      {
+        "key": "B",
+        "text": "$\\left\\{{n\\atop n}\\right\\}=1$"
+      },
+      {
+        "key": "C",
+        "text": "$\\left\\{{n\\atop 0}\\right\\}=0$"
+      },
+      {
+        "key": "D",
+        "text": "$\\left\\{{n\\atop n-1}\\right\\}=n$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\left\\{{n\\atop n-1}\\right\\}=n$",
+    "translation": "",
+    "explanation": "$n>0$ 时 $\\left\\{{n\\atop 1}\\right\\}=1$、$\\left\\{{n\\atop n}\\right\\}=1$、$\\left\\{{n\\atop 0}\\right\\}=0$ 都成立；而 $\\left\\{{n\\atop n-1}\\right\\}=\\binom{n}{2}=\\dfrac{n(n-1)}{2}\\ne n$（一般情形），故 D 不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q013",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 13,
+    "stem": "下列关于第一类斯特林数的等式中（$n>1$），不正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\left[{n\\atop n}\\right]=1$"
+      },
+      {
+        "key": "B",
+        "text": "$\\left[{n\\atop 1}\\right]=(n-1)!$"
+      },
+      {
+        "key": "C",
+        "text": "$\\left[{n\\atop n-1}\\right]=n(n-1)/2$"
+      },
+      {
+        "key": "D",
+        "text": "$\\left[{n\\atop k}\\right]=\\left[{n-1\\atop k}\\right]+\\left[{n-1\\atop k-1}\\right]$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\left[{n\\atop k}\\right]=\\left[{n-1\\atop k}\\right]+\\left[{n-1\\atop k-1}\\right]$",
+    "translation": "",
+    "explanation": "A、B、C 都是第一类斯特林数的正确边界值；D 缺少系数，正确的基本递推式是 $\\left[{n\\atop k}\\right]=(n-1)\\left[{n-1\\atop k}\\right]+\\left[{n-1\\atop k-1}\\right]$，故 D 不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q014",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 14,
+    "stem": "$n$ 个不同球，放入 $m$ 个有区别的盒子，不允许盒子为空，共有（ ）种方案。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\left\\{{n\\atop m}\\right\\}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\left\\{{n\\atop m}\\right\\}m!$"
+      },
+      {
+        "key": "C",
+        "text": "$\\binom{n}{m}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\binom{n}{m}m!$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\left\\{{n\\atop m}\\right\\}m!$",
+    "translation": "",
+    "explanation": "不允许有空盒，先把 $n$ 个球分成 $m$ 个非空组，有 $\\left\\{{n\\atop m}\\right\\}$ 种分法；$m$ 个盒子有区别，再把 $m$ 组分配到 $m$ 个盒子，有 $m!$ 种排法，相乘得 $\\left\\{{n\\atop m}\\right\\}m!$，故选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q015",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 15,
+    "stem": "如果随机事件 $X=x$ 与 $Y=y$ 相互独立，且 $\\Pr(X=x)=1/5$，$\\Pr(Y=y)=3/5$，则 $\\Pr(X=x\\ \\text{and}\\ Y=y)$ 为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3/25$"
+      },
+      {
+        "key": "B",
+        "text": "$17/25$"
+      },
+      {
+        "key": "C",
+        "text": "$4/5$"
+      },
+      {
+        "key": "D",
+        "text": "$23/25$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$3/25$",
+    "translation": "",
+    "explanation": "独立事件联合概率等于边缘概率之积：$\\dfrac{1}{5}\\times\\dfrac{3}{5}=\\dfrac{3}{25}$，故选 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q016",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 16,
+    "stem": "对于 $1+\\frac{1}{3}+\\frac{1}{5}+\\cdots+\\frac{1}{2n+1}$，给出基于调和数的化简后表达式（10分）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$H_{2n+1}-\\dfrac{1}{2}H_n$",
+    "translation": "",
+    "explanation": "记调和数 $H_n=1+\\dfrac{1}{2}+\\cdots+\\dfrac{1}{n}$。把 $H_{2n+1}$ 拆成奇数项与偶数项：偶数项之和为 $\\dfrac{1}{2}+\\dfrac{1}{4}+\\cdots+\\dfrac{1}{2n}=\\dfrac{1}{2}H_n$，从 $H_{2n+1}$ 中减去偶数项即得全部奇数项 $1+\\dfrac{1}{3}+\\cdots+\\dfrac{1}{2n+1}=H_{2n+1}-\\dfrac{1}{2}H_n$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q017",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 17,
+    "stem": "利用基于求和因子的方式求解下面递归方程（10分）：$T_0=5$；$2T_n=nT_{n-1}+3\\cdot n!$，$n>0$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$T_n=n!(2^{1-n}+3)$",
+    "translation": "",
+    "explanation": "递推式中 $a_n=2$、$b_n=n$，求和因子 $s_n=\\dfrac{2^{n-1}}{n!}$。两边同乘 $s_n$ 得 $\\dfrac{2^n}{n!}T_n=\\dfrac{2^{n-1}}{(n-1)!}T_{n-1}+3\\cdot 2^{n-1}$。令 $A_n=\\dfrac{2^n}{n!}T_n$，则 $A_n=A_{n-1}+3\\cdot 2^{n-1}$，$A_0=5$，累加得 $A_n=5+3\\sum_{k=1}^{n}2^{k-1}=2+3\\cdot 2^n$，故 $T_n=\\dfrac{n!}{2^n}A_n=n!(2^{1-n}+3)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q018",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 18,
+    "stem": "计算下面求和：$\\sum_{1\\le k\\le n}\\dfrac{(-1)^k k}{4k^2-1}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{1}{4}\\left(\\dfrac{(-1)^n}{2n+1}-1\\right)$",
+    "translation": "",
+    "explanation": "先做部分分式分解：$\\dfrac{k}{4k^2-1}=\\dfrac{1}{4}\\left(\\dfrac{1}{2k-1}+\\dfrac{1}{2k+1}\\right)$，于是原式 $=\\dfrac{1}{4}\\sum_{1\\le k\\le n}\\dfrac{(-1)^k}{2k-1}+\\dfrac{1}{4}\\sum_{1\\le k\\le n}\\dfrac{(-1)^k}{2k+1}$。第二个和式换元（$k\\mapsto k-1$）得 $-\\dfrac{1}{4}\\sum_{2\\le k\\le n+1}\\dfrac{(-1)^k}{2k-1}$，与第一个和式中 $2\\le k\\le n$ 的项逐项相消，只剩 $k=1$ 项 $-1$ 与 $k=n+1$ 项 $-\\dfrac{(-1)^{n+1}}{2n+1}$，即原式 $=\\dfrac{1}{4}\\left(\\dfrac{(-1)^n}{2n+1}-1\\right)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q019",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 19,
+    "stem": "当 $n$ 为固定的非负整数时，计算 $\\sum_{k\\le n}\\binom{n}{k}2^{k-n}$ 的结果（结果表达式中只有 $n$）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2^{-n}3^n$",
+    "translation": "",
+    "explanation": "提取与 $k$ 无关的因子 $2^{-n}$：原式 $=2^{-n}\\sum_{k\\le n}\\binom{n}{k}2^k=2^{-n}(1+2)^n=2^{-n}3^n$，其中用到了二项式定理 $\\sum_k\\binom{n}{k}2^k1^{n-k}=(2+1)^n$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q020",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 20,
+    "stem": "给出 $\\lfloor nx\\rfloor=n\\lfloor x\\rfloor$ 以 $n$ 为正整数的充要条件。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\{x\\}<\\dfrac{1}{n}$（即 $0\\le\\{x\\}<\\dfrac{1}{n}$）",
+    "translation": "",
+    "explanation": "令 $x=\\lfloor x\\rfloor+\\{x\\}$，则 $\\lfloor nx\\rfloor=\\lfloor n\\lfloor x\\rfloor+n\\{x\\}\\rfloor=n\\lfloor x\\rfloor+\\lfloor n\\{x\\}\\rfloor$（$n\\lfloor x\\rfloor$ 为整数可提出）。欲使等式成立当且仅当 $\\lfloor n\\{x\\}\\rfloor=0$，即 $0\\le n\\{x\\}<1$，故充要条件为 $0\\le\\{x\\}<\\dfrac{1}{n}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q021",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 21,
+    "stem": "已知 $n$ 条直线将平面最多划分为 $L_n$ 个不同区域，递推式为 $L_n=L_{n-1}+n$，且 $L_0=1$，那么请问这其中的封闭区域 $R_n$ 有多少个？请写出其递推式并求出 $R_n$ 的解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$R_n=0\\ (n=0,1,2)$，$R_n=\\dfrac{(n-1)(n-2)}{2}\\ (n\\ge 3)$；递推式为 $R_n=R_{n-1}+n-2\\ (n\\ge 3)$",
+    "translation": "",
+    "explanation": "$n\\le 2$ 时没有封闭区域。$n\\ge 3$ 时，每增加第 $n$ 条直线，它被之前的直线截成 $n$ 段，其中两端的射线不产生新封闭区域，中间 $n-2$ 个线段各产生一个新封闭区域，故 $R_n=R_{n-1}+n-2$。展开得 $R_n=R_2+1+2+\\cdots+(n-2)=\\dfrac{(n-1)(n-2)}{2}$（$n\\ge 3$），可用数学归纳法验证：$n=3$ 时 $R_3=1$ 成立；若 $n=k$ 成立，则 $R_{k+1}=\\dfrac{(k-1)(k-2)}{2}+k-1=\\dfrac{k(k-1)}{2}$ 成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2021-q022",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2021",
+    "groupTitle": "2021 年期末试题",
+    "numberInGroup": 22,
+    "stem": "令事件 $A$ 和事件 $B$ 满足 $A\\cup B=\\Omega$，请证明 $\\Pr(\\omega\\in A\\cap B)=\\Pr(\\omega\\in A)\\Pr(\\omega\\in B)-\\Pr(\\omega\\notin A)\\Pr(\\omega\\notin B)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "等式成立，证明要点为引入三部分概率 $a,b,c$ 并利用 $a+b+c=1$ 化简",
+    "translation": "",
+    "explanation": "由 $A\\cup B=\\Omega$，样本空间被分成三块：只在 $A$ 中、同时在 $A\\cap B$ 中、只在 $B$ 中。设 $a=\\Pr(\\omega\\notin B)$（只在 $A$ 中）、$b=\\Pr(\\omega\\in A\\cap B)$、$c=\\Pr(\\omega\\notin A)$（只在 $B$ 中），则 $a+b+c=1$。要证的等式化为 $b=(a+b)(b+c)-ac$，右边展开为 $ab+ac+b^2+bc-ac=b(a+b+c)=b=$ 左边，得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021 年期末试题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q001",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 1,
+    "stem": "研究约瑟夫环问题时，所有人 $1,2,1,2,\\cdots$ 报数，每当有人报 $2$ 此人就出局，最初有编号 $1\\sim 42$ 的 $42$ 个人，最后仅有 $1$ 人时，他的最初编号为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$15$"
+      },
+      {
+        "key": "B",
+        "text": "$17$"
+      },
+      {
+        "key": "C",
+        "text": "$19$"
+      },
+      {
+        "key": "D",
+        "text": "$21$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$21$",
+    "translation": "",
+    "explanation": "$42=32+10$，即 $n=2^m+l$ 中 $l=10$，故胜利者编号 $J(42)=2l+1=21$，选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q002",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 2,
+    "stem": "已知 $f(0)=2$，$nf(n)=(n-1)f(n-1)+2n$，求和因子 $s_n$ 应选取（ ）以便于采用求和方式求解。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$n$"
+      },
+      {
+        "key": "C",
+        "text": "$n-1$"
+      },
+      {
+        "key": "D",
+        "text": "$n/(n-1)$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$1$",
+    "translation": "",
+    "explanation": "递推式形如 $a_nT_n=b_nT_{n-1}+c_n$，其中 $a_n=n$，$b_n=n-1$。求和因子 $s_n=\\dfrac{a_{n-1}\\cdots a_1}{b_n\\cdots b_2}=\\dfrac{(n-1)!}{(n-1)!}=1$，故选 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q003",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 3,
+    "stem": "$k$ 为非负整数，则二项式系数 $\\binom{-1}{k}$ 的值为？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(-1)^k$"
+      },
+      {
+        "key": "B",
+        "text": "$k^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$(-1)^k$"
+      },
+      {
+        "key": "D",
+        "text": "$k^{-1}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$(-1)^k$",
+    "translation": "",
+    "explanation": "由上求反公式 $\\binom{-1}{k}=(-1)^k\\binom{k-(-1)-1}{k}=(-1)^k\\binom{k}{k}=(-1)^k$（$k\\ge 0$）。卷面 C 项文字与 A 项相同，答案按卷面标记记为 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q004",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 4,
+    "stem": "对于整数 $k$，已知 $S_n=\\sum_{0\\le k^2\\le 9}k$，则 $S_n=$？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$6$"
+      },
+      {
+        "key": "B",
+        "text": "$9$"
+      },
+      {
+        "key": "C",
+        "text": "$36$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "$k$ 取遍满足 $0\\le k^2\\le 9$ 的全部整数，即 $k=-3,-2,-1,0,1,2,3$（注意 $k$ 可取负值），求和得 $(-3)+(-2)+(-1)+0+1+2+3=0$，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q005",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 5,
+    "stem": "已知 $\\sum_j\\sum_k[1\\le j\\le k\\le 10]$ 的值是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$10$"
+      },
+      {
+        "key": "B",
+        "text": "$45$"
+      },
+      {
+        "key": "C",
+        "text": "$55$"
+      },
+      {
+        "key": "D",
+        "text": "$100$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$55$",
+    "translation": "",
+    "explanation": "该和式统计满足 $1\\le j\\le k\\le 10$ 的整数对 $(j,k)$ 的个数，即 $\\binom{10+1}{2}=55$，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q006",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 6,
+    "stem": "$n$ 为非负整数，关于以下式子：",
+    "options": [
+      {
+        "key": "I",
+        "text": "$n=\\left\\lceil\\dfrac{n}{2}\\right\\rceil+\\left\\lfloor\\dfrac{n}{2}\\right\\rfloor$"
+      },
+      {
+        "key": "A",
+        "text": "只有 I 成立"
+      },
+      {
+        "key": "B",
+        "text": "只有 I、II 成立"
+      },
+      {
+        "key": "C",
+        "text": "只有 I、II、III 成立"
+      },
+      {
+        "key": "D",
+        "text": "都成立"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "都成立",
+    "translation": "",
+    "explanation": "分 $n=2m$ 与 $n=2m+1$ 验证：I 式为 $\\lceil n/2\\rceil+\\lfloor n/2\\rfloor=n$，恒成立；II 式偶数时 $m+m=n$、奇数时 $(m+1)+m=n$，成立；III 式偶数时 $m+m=n$、奇数时 $m+(m+1)=n$，成立；IV 式偶数时 $m+m=n$、奇数时 $m+(m+1)=n$，成立。四式都成立，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q007",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 7,
+    "stem": "对于整数 $\\alpha<\\beta$，下列不一定成立的（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "区间 $[\\alpha,\\beta]$ 包含整数个数为 $\\beta-\\alpha+1$"
+      },
+      {
+        "key": "B",
+        "text": "区间 $[\\alpha,\\beta)$ 包含整数个数为 $\\beta-\\alpha$"
+      },
+      {
+        "key": "C",
+        "text": "区间 $(\\alpha,\\beta)$ 包含整数个数为 $\\beta-\\alpha$"
+      },
+      {
+        "key": "D",
+        "text": "区间 $(\\alpha,\\beta]$ 包含整数个数为 $\\beta-\\alpha$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "区间$(\\alpha,\\beta)$包含整数个数为$\\beta-\\alpha$",
+    "translation": "",
+    "explanation": "$[\\alpha,\\beta]$ 含 $\\alpha,\\cdots,\\beta$ 共 $\\beta-\\alpha+1$ 个整数，A 恒成立；$[\\alpha,\\beta)$ 与 $(\\alpha,\\beta]$ 各含 $\\beta-\\alpha$ 个整数，B、D 恒成立；开区间 $(\\alpha,\\beta)$ 实际含 $\\beta-\\alpha-1$ 个整数，故 C 不成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q008",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 8,
+    "stem": "下列关于第二类斯特林数与第一类斯特林数关系中不正确的是（$n$ 为正整数）（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\left\\{{n\\atop 0}\\right\\}=\\left[{n\\atop 0}\\right]$"
+      },
+      {
+        "key": "B",
+        "text": "$\\left\\{{n\\atop 1}\\right\\}=\\left[{n\\atop 1}\\right]$"
+      },
+      {
+        "key": "C",
+        "text": "$\\left\\{{n\\atop n-1}\\right\\}=\\left[{n\\atop n-1}\\right]$"
+      },
+      {
+        "key": "D",
+        "text": "$\\left\\{{n\\atop n}\\right\\}=\\left[{n\\atop n}\\right]$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\left\\{{n\\atop 1}\\right\\}=\\left[{n\\atop 1}\\right]$",
+    "translation": "",
+    "explanation": "$n>0$ 时 $\\left\\{{n\\atop 0}\\right\\}=\\left[{n\\atop 0}\\right]=0$，A 正确；$\\left\\{{n\\atop n-1}\\right\\}=\\left[{n\\atop n-1}\\right]=\\binom{n}{2}$，C 正确；$\\left\\{{n\\atop n}\\right\\}=\\left[{n\\atop n}\\right\\}=1$，D 正确。B 中 $\\left\\{{n\\atop 1}\\right\\}=1$ 而 $\\left[{n\\atop 1}\\right]=(n-1)!$，一般情形下不相等，故 B 不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q009",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 9,
+    "stem": "下列关于调和数的式子中正确的是？（$n>1$）",
+    "options": [
+      {
+        "key": "A",
+        "text": "$H_n=\\sum_{k=0}^{n}\\dfrac{1}{k}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\ln n<H_n<\\ln n+1$"
+      },
+      {
+        "key": "C",
+        "text": "$H_n^{(2)}=H_n^2$"
+      },
+      {
+        "key": "D",
+        "text": "$H_n\\cdot H_n=H_{2n}$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\ln n<H_n<\\ln n+1$",
+    "translation": "",
+    "explanation": "A 中 $k=0$ 时 $1/k$ 无意义，错误；C 混淆了二阶调和数 $H_n^{(2)}=\\sum_{k\\le n}1/k^2$ 与平方，错误；D 中 $H_n^2\\ne H_{2n}$，错误。由积分估计 $H_n>\\ln(n+1)>\\ln n$ 且 $H_n<1+\\int_1^n\\frac{dx}{x}=1+\\ln n$，故 B 正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q010",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 10,
+    "stem": "$n$ 个不同的球放入 $m$ 个无区别箱子，允许空箱子存在，方案共有多少种？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\left\\{{n\\atop m}\\right\\}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\left\\{{n\\atop m}\\right\\}/m!$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sum_{k=0}^{m}\\left\\{{n\\atop k}\\right\\}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\binom{n+1}{m}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\sum_{k=0}^{m}\\left\\{{n\\atop k}\\right\\}$",
+    "translation": "",
+    "explanation": "箱子无区别且允许空，即把 $n$ 个球分成至多 $m$ 个非空组：恰分成 $k$ 组有 $\\left\\{{n\\atop k}\\right\\}$ 种，$k$ 从 $0$ 到 $m$ 求和，故选 C。A 是不允许空箱的情形，B、D 不合组合意义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q011",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 11,
+    "stem": "给定一个随机变量 $X$，假设其概率分布为 $\\Pr(X=1)=0.6$，$\\Pr(X=0)=0.4$，则 $X$ 方差 $VX$ 为？（$VX=E((X-EX)^2)$ 或 $E((X^2))-(EX)^2$）",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.2$"
+      },
+      {
+        "key": "B",
+        "text": "$0.5$"
+      },
+      {
+        "key": "C",
+        "text": "$0.3$"
+      },
+      {
+        "key": "D",
+        "text": "$0.24$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$0.24$",
+    "translation": "",
+    "explanation": "$EX=0.6$，$E(X^2)=0.6$，故 $VX=E(X^2)-(EX)^2=0.6-0.36=0.24$，选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q012",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 12,
+    "stem": "随机事件 $X=x$ 和 $Y=y$ 相互独立，且 $\\Pr(X=x)=1/3$，$\\Pr(Y=y)=1/5$，则 $\\Pr(X=x\\ \\text{and}\\ Y=y)=?$",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1/15$"
+      },
+      {
+        "key": "B",
+        "text": "$8/15$"
+      },
+      {
+        "key": "C",
+        "text": "$2/15$"
+      },
+      {
+        "key": "D",
+        "text": "$3/5$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$1/15$",
+    "translation": "",
+    "explanation": "独立事件联合概率等于边缘概率之积：$\\dfrac{1}{3}\\times\\dfrac{1}{5}=\\dfrac{1}{15}$，故选 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q013",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 13,
+    "stem": "已知 $\\binom{n-1}{k-1}=4$，$\\binom{n}{k-1}=5$，$\\binom{n-1}{k}=6$，则 $\\binom{n}{k}=?$",
+    "options": [
+      {
+        "key": "A",
+        "text": "$8$"
+      },
+      {
+        "key": "B",
+        "text": "$9$"
+      },
+      {
+        "key": "C",
+        "text": "$10$"
+      },
+      {
+        "key": "D",
+        "text": "$11$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$10$",
+    "translation": "",
+    "explanation": "由帕斯卡恒等式 $\\binom{n}{k}=\\binom{n-1}{k}+\\binom{n-1}{k-1}=6+4=10$，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q014",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 14,
+    "stem": "设 $x$ 和 $y$ 都是实数且 $y$ 不等于 $0$，$x$ 不被 $y$ 整除，那么下列不成立的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(x\\bmod y)+(-x\\bmod -y)=0$"
+      },
+      {
+        "key": "B",
+        "text": "$(x\\bmod y)-(x\\bmod -y)=y$"
+      },
+      {
+        "key": "C",
+        "text": "$(x\\bmod y)+(-x\\bmod y)=y$"
+      },
+      {
+        "key": "D",
+        "text": "$(x\\bmod y)-(-x\\bmod -y)=0$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$(x\\bmod y)-(-x\\bmod -y)=0$",
+    "translation": "",
+    "explanation": "由 $x\\bmod y=x-y\\lfloor x/y\\rfloor$ 可得 $(-x)\\bmod(-y)=-(x\\bmod y)$，故 A 恒成立，而 D 等价于 $x\\bmod y=0$（即 $x$ 被 $y$ 整除），与题设矛盾，故 D 不成立。B、C 可直接展开验证成立：例如 $x=5$、$y=3$ 时 $x\\bmod y=2$、$x\\bmod -y=-1$、$-x\\bmod y=1$，$2-(-1)=3=y$，$2+1=3=y$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q015",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 15,
+    "stem": "$n$ 个圆最多可将平面划分为多少个区域？给出递推式并用数学归纳法证明。（提示：每增加一个圆，判断新增区域数量与交点数目有关）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$T_n=2+n(n-1)$；递推式为 $T_n=T_{n-1}+2(n-1)$（$T_1=2$）",
+    "translation": "",
+    "explanation": "每增加一个圆，它与之前每个圆至多交于 $2$ 点，新增交点数等于新增区域数，故 $T_n=T_{n-1}+2(n-1)$，$T_1=2$。逐项相减累加：$T_n-T_1=2(1+2+\\cdots+(n-1))$，得 $T_n=2+n(n-1)$。归纳证明：$n=1$ 时 $T_1=2$ 成立；设 $n=k-1$ 时 $T_{k-1}=2+(k-1)(k-2)$ 成立，则 $T_k=T_{k-1}+2(k-1)=2+k(k-1)$ 成立，证毕。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q016",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 16,
+    "stem": "对于整数 $m,n$ 有 $0<m\\le n$，证明 $\\sum_{0\\le k<m}\\left\\lceil\\dfrac{n-k}{m}\\right\\rceil=\\sum_{0\\le k<m}\\left\\lfloor\\dfrac{n+k}{m}\\right\\rfloor$，即 $\\left\\lceil\\dfrac{n}{m}\\right\\rceil+\\left\\lceil\\dfrac{n-1}{m}\\right\\rceil+\\cdots+\\left\\lceil\\dfrac{n-m+1}{m}\\right\\rceil=\\left\\lfloor\\dfrac{n}{m}\\right\\rfloor+\\left\\lfloor\\dfrac{n+1}{m}\\right\\rfloor+\\cdots+\\left\\lfloor\\dfrac{n+m-1}{m}\\right\\rfloor$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "恒等式成立；关键引理为 $\\left\\lceil\\dfrac{t}{m}\\right\\rceil=\\left\\lfloor\\dfrac{t+m-1}{m}\\right\\rfloor$，两边项倒序一一对应相等",
+    "translation": "",
+    "explanation": "先证引理：令 $n=qm+r$（$r=n\\bmod m$，$0\\le r<m$），则 $\\left\\lceil\\dfrac{n}{m}\\right\\rceil=q+\\left\\lceil\\dfrac{r}{m}\\right\\rceil$，$\\left\\lfloor\\dfrac{n+m-1}{m}\\right\\rfloor=q+1+\\left\\lfloor\\dfrac{r-1}{m}\\right\\rfloor$，而 $\\left\\lceil\\dfrac{r}{m}\\right\\rceil=1+\\left\\lfloor\\dfrac{r-1}{m}\\right\\rfloor$，故引理成立。于是左边第 $k$ 项 $\\left\\lceil\\dfrac{n-k}{m}\\right\\rceil=\\left\\lfloor\\dfrac{n-k+m-1}{m}\\right\\rfloor=\\left\\lfloor\\dfrac{n+(m-1-k)}{m}\\right\\rfloor$ 恰为右边倒序的项，两边逐项对应相等，和相等，得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q017",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 17,
+    "stem": "用扰动法求 $S_n=\\sum_{0\\le k\\le n}(-2)^{n-k}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$S_n=\\dfrac{1-(-2)^{n+1}}{3}$",
+    "translation": "",
+    "explanation": "写出 $S_{n+1}=\\sum_{0\\le k\\le n+1}(-2)^{n+1-k}$。掐首项（$k=n+1$ 的项为 $1$）得 $S_{n+1}=1+\\sum_{0\\le k\\le n}(-2)^{n+1-k}=1+(-2)S_n=1-2S_n$；掐尾项（$k=0$ 的项为 $(-2)^{n+1}$）得 $S_{n+1}=(-2)^{n+1}+S_n$。两式联立 $1-2S_n=(-2)^{n+1}+S_n$，解得 $S_n=\\dfrac{1-(-2)^{n+1}}{3}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2022-q018",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2022",
+    "groupTitle": "2022 年期末试题（回忆版）",
+    "numberInGroup": 18,
+    "stem": "设待排序的 $n$ 项记录的初始次序是随机排列的，则快速排序所需的平均比较次数 $C_n$ 满足递归式 $C_0=0$，$C_n=n+1+\\dfrac{2}{n}\\sum_{k=0}^{n-1}C_k$。求 $C_n$ 的基于调和数 $H_n$ 封闭解（就是说最终结果可以包含常数、$n$ 和 $H_n$）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$C_n=2(n+1)H_n-2n$",
+    "translation": "",
+    "explanation": "两边乘 $n$ 得 $nC_n=n^2+n+2\\sum_{k=0}^{n-1}C_k$，错位相减得 $nC_n=(n+1)C_{n-1}+2n$。取求和因子 $\\dfrac{2}{n(n+1)}$，化简得 $\\dfrac{1}{n+1}C_n=\\dfrac{1}{n}C_{n-1}+\\dfrac{2}{n+1}$。令 $S_n=\\dfrac{1}{n+1}C_n$，则 $S_n=S_{n-1}+\\dfrac{2}{n+1}$，累加得 $S_n=2\\sum_{k=1}^{n}\\dfrac{1}{k+1}=2H_n-2+\\dfrac{2}{n+1}$，故 $C_n=(n+1)S_n=2(n+1)H_n-2n$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末试题（回忆版）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q001",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 1,
+    "stem": "下列关于第二类斯特林数的等式中（$n>0$），不正确的（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\left\\{{n\\atop 1}\\right\\}=1$"
+      },
+      {
+        "key": "B",
+        "text": "$\\left\\{{n\\atop n}\\right\\}=1$"
+      },
+      {
+        "key": "C",
+        "text": "$\\left\\{{n\\atop 0}\\right\\}=0$"
+      },
+      {
+        "key": "D",
+        "text": "$\\left\\{{n\\atop n-1}\\right\\}=n$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\left\\{{n\\atop n-1}\\right\\}=n$",
+    "translation": "",
+    "explanation": "$n>0$ 时 $\\left\\{{n\\atop 1}\\right\\}=1$、$\\left\\{{n\\atop n}\\right\\}=1$、$\\left\\{{n\\atop 0}\\right\\}=0$ 都成立；而 $\\left\\{{n\\atop n-1}\\right\\}=\\binom{n}{2}=\\dfrac{n(n-1)}{2}$，一般情形下不等于 $n$，故 D 不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q002",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 2,
+    "stem": "对于 $m=2$（每隔一人出一人）的约瑟夫环问题，初始人数 $n=2025$，则最终胜利者对应的初始编号为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1001$"
+      },
+      {
+        "key": "B",
+        "text": "$2003$"
+      },
+      {
+        "key": "C",
+        "text": "$2025$"
+      },
+      {
+        "key": "D",
+        "text": "$1025$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$2003$",
+    "translation": "",
+    "explanation": "$2025=1024+1001$，即 $n=2^m+l$ 中 $l=1001$，故胜利者编号 $J(2025)=2l+1=2003$，选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q003",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 3,
+    "stem": "已知 $f(0)=1$，$f(n)=nf(n-1)+4(n+1)!$，求和因子 $s_n$ 应选取（ ）以便于采用求和方式求解。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(n+1)!$"
+      },
+      {
+        "key": "B",
+        "text": "$1/(n+1)!$"
+      },
+      {
+        "key": "C",
+        "text": "$1/n!$"
+      },
+      {
+        "key": "D",
+        "text": "$(n-1)!$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$1/n!$",
+    "translation": "",
+    "explanation": "递推式形如 $a_nT_n=b_nT_{n-1}+c_n$，其中 $a_n=1$，$b_n=n$。求和因子 $s_n=\\dfrac{a_{n-1}\\cdots a_1}{b_n\\cdots b_2}=\\dfrac{1}{n!/1}=\\dfrac{1}{n!}$，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q004",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 4,
+    "stem": "二项式系数 $\\binom{-2}{3}$ 的值为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-1$"
+      },
+      {
+        "key": "B",
+        "text": "$-2$"
+      },
+      {
+        "key": "C",
+        "text": "$-3$"
+      },
+      {
+        "key": "D",
+        "text": "$-4$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$-4$",
+    "translation": "",
+    "explanation": "由上求反公式 $\\binom{-2}{3}=(-1)^3\\binom{3-(-2)-1}{3}=-\\binom{4}{3}=-4$，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q005",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 5,
+    "stem": "对于 $x$，求 $x([x>2025]+[x<2025])$ 化简后的结果是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x[x=2025]$"
+      },
+      {
+        "key": "B",
+        "text": "$-x$"
+      },
+      {
+        "key": "C",
+        "text": "$|x|$"
+      },
+      {
+        "key": "D",
+        "text": "$x[x\\ne 2025]$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$x[x\\ne 2025]$",
+    "translation": "",
+    "explanation": "$[x>2025]+[x<2025]=[x\\ne 2025]$（$x$ 等于 $2025$ 时两项皆 $0$，否则恰一项为 $1$），故原式 $=x[x\\ne 2025]$，选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q006",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 6,
+    "stem": "已知 $k>0$，则 $k^{\\underline{3}}/k^{\\underline{2}}$ 化简后的结果是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$k$"
+      },
+      {
+        "key": "B",
+        "text": "$k-1$"
+      },
+      {
+        "key": "C",
+        "text": "$k-2$"
+      },
+      {
+        "key": "D",
+        "text": "$k-3$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$k-2$",
+    "translation": "",
+    "explanation": "$k^{\\underline{3}}=k(k-1)(k-2)$，$k^{\\underline{2}}=k(k-1)$，相除得 $k-2$，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q007",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 7,
+    "stem": "已知 $R_0=\\alpha$，$R_n=R_{n-1}+\\beta+\\gamma n$，设封闭形式解为 $R_n=A(n)\\alpha+B(n)\\beta+C(n)\\gamma$，令 $R_n=n$，则 $(\\alpha,\\beta,\\gamma)$ 取值为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(1,1,2)$"
+      },
+      {
+        "key": "B",
+        "text": "$(0,1,0)$"
+      },
+      {
+        "key": "C",
+        "text": "$(0,-1,2)$"
+      },
+      {
+        "key": "D",
+        "text": "$(0,1,-1)$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$(0,1,0)$",
+    "translation": "",
+    "explanation": "由 $R_0=0=\\alpha$ 得 $\\alpha=0$；代入递推式得 $n=(n-1)+\\beta+\\gamma n$，即 $\\beta+\\gamma n=1$ 对一切 $n$ 成立，故 $\\gamma=0$、$\\beta=1$，选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q008",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 8,
+    "stem": "设 $n$ 为非负整数，下列说法正确的是（ ）。\n（1）$\\binom{n}{k}=\\dfrac{n^{\\underline{k}}}{k!}$　（2）$\\binom{n}{k}=\\binom{n}{n-k}$　（3）$\\binom{n}{k}=\\binom{n-1}{k}+\\binom{n-1}{k-1}$",
+    "options": [
+      {
+        "key": "A",
+        "text": "只有（1）成立"
+      },
+      {
+        "key": "B",
+        "text": "只有（1）、（2）成立"
+      },
+      {
+        "key": "C",
+        "text": "（1）、（2）、（3）都成立"
+      },
+      {
+        "key": "D",
+        "text": "3个都不成立"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "（1）、（2）、（3）都成立",
+    "translation": "",
+    "explanation": "（1）是二项式系数的下降幂定义，对整数 $k$ 恒成立；$n$ 为非负整数时对称恒等式（2）对一切整数 $k$ 成立（越界时两边同为 $0$）；帕斯卡恒等式（3）恒成立。故三式都成立，选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q009",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 9,
+    "stem": "对于 $1/3+1/6+1/9+\\cdots+1/(3n-3)+1/3n$，基于调和数的化简后的表达式正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$H_n/3$"
+      },
+      {
+        "key": "B",
+        "text": "$3H_n$"
+      },
+      {
+        "key": "C",
+        "text": "$H_n^{(3)}$"
+      },
+      {
+        "key": "D",
+        "text": "$H_{2n}-H_n/3$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$H_n/3$",
+    "translation": "",
+    "explanation": "提取公因子 $\\dfrac{1}{3}$：原式 $=\\dfrac{1}{3}\\left(1+\\dfrac{1}{2}+\\cdots+\\dfrac{1}{n}\\right)=\\dfrac{1}{3}H_n$，故选 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q010",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 10,
+    "stem": "$n$ 个不同的球，放入 $m$ 个有区别的盒子，允许盒子为空，可能的方案共有（ ）种。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\left\\{{n\\atop m}\\right\\}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\left\\{{n\\atop m}\\right\\}m!$"
+      },
+      {
+        "key": "C",
+        "text": "$\\left\\{{n\\atop m}\\right\\}m$"
+      },
+      {
+        "key": "D",
+        "text": "$m^n$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$m^n$",
+    "translation": "",
+    "explanation": "盒子有区别且允许空，每个球独立地有 $m$ 种放法，共 $m^n$ 种，选 D。A、B 分别对应无区别/有区别盒子且不允许空的情形。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q011",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 11,
+    "stem": "给定随机变量 $X$ 和 $Y$，$X$ 和 $Y$ 期望分别为 $E(X)=2024$ 以及 $E(Y)=2025$，则 $-X+Y$ 的期望值、即 $E(Y-X)$ 是多少（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$-1$"
+      },
+      {
+        "key": "D",
+        "text": "$4049$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$1$",
+    "translation": "",
+    "explanation": "由期望的线性性 $E(Y-X)=E(Y)-E(X)=2025-2024=1$，故选 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q012",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 12,
+    "stem": "如果随机事件 $X=x$ 与 $Y=y$ 相互独立，且 $\\Pr(X=x)=1/3$，$\\Pr(Y=y)=1/2$，则 $\\Pr(X=x\\ \\text{and}\\ Y=y)$ 等于（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1/5$"
+      },
+      {
+        "key": "B",
+        "text": "$1/6$"
+      },
+      {
+        "key": "C",
+        "text": "$2/3$"
+      },
+      {
+        "key": "D",
+        "text": "$3/5$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$1/6$",
+    "translation": "",
+    "explanation": "独立事件联合概率等于边缘概率之积：$\\dfrac{1}{3}\\times\\dfrac{1}{2}=\\dfrac{1}{6}$，故选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q013",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 13,
+    "stem": "对于二重和式，与 $[1\\le j<k\\le n]$ 不等价的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$[1\\le j\\le n][j<k\\le n]$"
+      },
+      {
+        "key": "B",
+        "text": "$[1\\le j<k][1\\le k\\le n]$"
+      },
+      {
+        "key": "C",
+        "text": "$[1\\le k\\le n][1\\le j<k]$"
+      },
+      {
+        "key": "D",
+        "text": "$[1\\le k\\le n][1\\le j\\le n]$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$[1\\le k\\le n][1\\le j\\le n]$",
+    "translation": "",
+    "explanation": "$[1\\le j<k\\le n]$ 表示 $1\\le j$、$j<k$、$k\\le n$ 三个条件同时成立。A、B、C 三项都完整包含了这三个约束，与原式等价；D 项缺少 $j<k$ 的约束，与原式不等价，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q014",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 14,
+    "stem": "对于正整数 $\\alpha<\\beta$，区间 $[\\alpha+1,\\beta+1]$ 包含的整数个数比区间 $[\\alpha,\\beta]$ 包含的整数个数多几个（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$2$"
+      },
+      {
+        "key": "C",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "text": "$-1$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "两个闭区间都恰含 $\\beta-\\alpha+1$ 个整数（区间整体平移不改变所含整数个数），相差 $0$ 个，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q015",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 15,
+    "stem": "对于第一类斯特林数 $\\left[{n\\atop k}\\right]$，当 $k=1$ 时，$\\left[{n\\atop 1}\\right]$ 的值是多少（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$(n-1)!$"
+      },
+      {
+        "key": "C",
+        "text": "$2^n$"
+      },
+      {
+        "key": "D",
+        "text": "$\\binom{n}{2}$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$(n-1)!$",
+    "translation": "",
+    "explanation": "第一类斯特林数 $\\left[{n\\atop 1}\\right]=(n-1)!$（$n$ 元轮换数为 $(n-1)!$），故选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q016",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 16,
+    "stem": "证明下列等式成立（10分）：$(x+y)^n=\\sum_{0\\le k\\le n}\\binom{n}{k}x^ky^{n-k}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "二项式定理成立；用对 $n$ 的数学归纳法并借助帕斯卡恒等式证明",
+    "translation": "",
+    "explanation": "对 $n$ 作归纳。$n=0$ 时两边均为 $1$。假设 $n$ 时成立，则 $(x+y)^{n+1}=(x+y)\\sum_{k}\\binom{n}{k}x^ky^{n-k}=\\sum_k\\binom{n}{k}x^{k+1}y^{n-k}+\\sum_k\\binom{n}{k}x^ky^{n+1-k}$。第一个和式换元 $j=k+1$，合并 $x^jy^{n+1-j}$ 的系数得 $\\binom{n}{j-1}+\\binom{n}{j}=\\binom{n+1}{j}$（帕斯卡恒等式），即 $(x+y)^{n+1}=\\sum_j\\binom{n+1}{j}x^jy^{n+1-j}$，归纳成立，证毕。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2025-q017",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2025",
+    "groupTitle": "2025 年期末 B 卷（不全）",
+    "numberInGroup": 17,
+    "stem": "利用基于求和因子的方式求解下面的递归方程（10分）：$T_0=5$；$2T_n=nT_{n-1}+3\\cdot n!$，for $n>0$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$T_n=n!(2^{1-n}+3)$",
+    "translation": "",
+    "explanation": "递推式中 $a_n=2$、$b_n=n$，求和因子 $s_n=\\dfrac{2^{n-1}}{n!}$。两边同乘 $s_n$ 得 $\\dfrac{2^n}{n!}T_n=\\dfrac{2^{n-1}}{(n-1)!}T_{n-1}+3\\cdot 2^{n-1}$。令 $A_n=\\dfrac{2^n}{n!}T_n$，则 $A_n=A_{n-1}+3\\cdot 2^{n-1}$，$A_0=5$，累加得 $A_n=5+3\\sum_{k=1}^{n}2^{k-1}=2+3\\cdot 2^n$，故 $T_n=\\dfrac{n!}{2^n}A_n=n!(2^{1-n}+3)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025 年期末 B 卷（不全）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2026-subjective-q001",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2026-subjective",
+    "groupTitle": "2026 年期末主观题",
+    "numberInGroup": 1,
+    "stem": "求和：$\\sum_{0\\le k\\le n}\\dfrac{(-1)^k k}{4k^2-1}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{1}{4}\\left(\\dfrac{(-1)^n}{2n+1}-1\\right)$",
+    "translation": "",
+    "explanation": "$k=0$ 的项为 $0$，故只需对 $1\\le k\\le n$ 求和。部分分式分解 $\\dfrac{k}{4k^2-1}=\\dfrac{1}{4}\\left(\\dfrac{1}{2k-1}+\\dfrac{1}{2k+1}\\right)$，于是原式 $=\\dfrac{1}{4}\\sum_{1\\le k\\le n}\\dfrac{(-1)^k}{2k-1}+\\dfrac{1}{4}\\sum_{1\\le k\\le n}\\dfrac{(-1)^k}{2k+1}$。第二个和式换元（$k\\mapsto k-1$）化为 $-\\dfrac{1}{4}\\sum_{2\\le k\\le n+1}\\dfrac{(-1)^k}{2k-1}$，与第一个和式中 $2\\le k\\le n$ 的项逐项相消，只剩 $k=1$ 项 $-1$ 与 $k=n+1$ 项 $-\\dfrac{(-1)^{n+1}}{2n+1}$，即原式 $=\\dfrac{1}{4}\\left(\\dfrac{(-1)^n}{2n+1}-1\\right)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-subjective.md",
+      "group": "2026 年期末主观题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2026-subjective-q002",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2026-subjective",
+    "groupTitle": "2026 年期末主观题",
+    "numberInGroup": 2,
+    "stem": "抛硬币，正反各有 $1/2$ 概率，一共抛 $n$ 次。设正面朝上的次数为 $X$，使用切比雪夫不等式来证明：$P(X\\ge\\dfrac{3}{4}n)\\le\\dfrac{4}{n}$。（切比雪夫不等式：$P(|X-\\mu|\\ge\\epsilon)\\le\\dfrac{\\sigma^2}{\\epsilon^2}$）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不等式成立；要点为 $X\\sim B(n,1/2)$，$\\mu=n/2$，$\\sigma^2=n/4$，把单侧事件放缩为双侧偏差后套用切比雪夫不等式",
+    "translation": "",
+    "explanation": "$X$ 服从二项分布 $B(n,1/2)$，均值 $\\mu=n/2$，方差 $\\sigma^2=n/4$。事件 $\\{X\\ge 3n/4\\}$ 蕴含 $\\{|X-\\mu|\\ge n/4\\}$，故 $P(X\\ge \\frac{3}{4}n)\\le P(|X-\\mu|\\ge n/4)\\le\\dfrac{n/4}{(n/4)^2}=\\dfrac{4}{n}$，得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-subjective.md",
+      "group": "2026 年期末主观题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2026-subjective-q003",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2026-subjective",
+    "groupTitle": "2026 年期末主观题",
+    "numberInGroup": 3,
+    "stem": "计算：$\\sum_{0\\le k\\le n}\\left\\lceil\\dfrac{k}{3}\\right\\rceil x^k$（$0<x<1$）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "记 $m=\\left\\lceil\\dfrac{n}{3}\\right\\rceil$，则原式 $=(1+x+x^2)\\cdot\\dfrac{x-mx^{3m-2}+(m-1)x^{3m+1}}{(1-x^3)^2}+m\\,x^{3m-2}\\cdot\\dfrac{1-x^{\\,n-3m+3}}{1-x}$",
+    "translation": "",
+    "explanation": "$\\left\\lceil\\dfrac{k}{3}\\right\\rceil$ 取值 $j\\ge 1$ 当且仅当 $k\\in\\{3j-2,3j-1,3j\\}$（$k=0$ 时值为 $0$）。记 $m=\\lceil n/3\\rceil$，则 $j=1,\\cdots,m-1$ 为完整组，每组贡献 $j(x^{3j-2}+x^{3j-1}+x^{3j})$，最后一组贡献 $m\\sum_{k=3m-2}^{n}x^k$。完整组部分 $=(1+x+x^2)\\sum_{j=1}^{m-1}jx^{3j-2}$，利用 $\\sum_{j=1}^{t}jz^j=\\dfrac{z-(t+1)z^{t+1}+tz^{t+2}}{(1-z)^2}$（$z=x^3$）得 $(1+x+x^2)\\cdot\\dfrac{x-mx^{3m-2}+(m-1)x^{3m+1}}{(1-x^3)^2}$；尾组为等比数列求和 $m\\,x^{3m-2}\\cdot\\dfrac{1-x^{n-3m+3}}{1-x}$。两部分相加即得封闭解（$m\\le 1$ 时第一部分自动为 $0$，公式对一切 $n\\ge 0$ 成立）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-subjective.md",
+      "group": "2026 年期末主观题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2026-subjective-q004",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2026-subjective",
+    "groupTitle": "2026 年期末主观题",
+    "numberInGroup": 4,
+    "stem": "通过使用扰动法对 $\\sum_{0\\le k\\le n}kH_k$ 求和，来求 $\\sum_{0\\le k\\le n}H_k$ 的封闭解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sum_{0\\le k\\le n}H_k=(n+1)H_n-n$",
+    "translation": "",
+    "explanation": "记 $T_n=\\sum_{0\\le k\\le n}kH_k$，考虑 $T_{n+1}$ 的两种写法。掐尾项得 $T_{n+1}=(n+1)H_{n+1}+T_n$；掐首项（$k=0$ 的项为 $0$）并移项得 $T_{n+1}=\\sum_{0\\le k\\le n}(k+1)H_{k+1}=\\sum_{0\\le k\\le n}kH_{k+1}+\\sum_{0\\le k\\le n}H_{k+1}$。由 $H_{k+1}=H_k+\\dfrac{1}{k+1}$，上式 $=T_n+\\sum_{0\\le k\\le n}\\dfrac{k}{k+1}+S_{n+1}$，其中 $S_{n+1}=\\sum_{0\\le k\\le n+1}H_k$（因 $H_0=0$），而 $\\sum_{0\\le k\\le n}\\dfrac{k}{k+1}=(n+1)-H_{n+1}$。联立得 $(n+1)H_{n+1}=(n+1)-H_{n+1}+S_{n+1}$，即 $S_{n+1}=(n+2)H_{n+1}-(n+1)$，亦即 $\\sum_{0\\le k\\le n}H_k=(n+1)H_n-n$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-subjective.md",
+      "group": "2026 年期末主观题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2026-subjective-q005",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2026-subjective",
+    "groupTitle": "2026 年期末主观题",
+    "numberInGroup": 5,
+    "stem": "使用数学归纳法证明：$x^{\\overline{n}}=\\sum_{k=0}^{n}\\left[{n\\atop k}\\right]x^k$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "恒等式成立；对 $n$ 归纳，利用 $x^{\\overline{n+1}}=x^{\\overline{n}}(x+n)$ 与第一类斯特林数递推式",
+    "translation": "",
+    "explanation": "$n=0$ 时两边均为 $1$。假设 $n$ 时成立，则 $x^{\\overline{n+1}}=x^{\\overline{n}}(x+n)=\\sum_k\\left[{n\\atop k}\\right]x^{k+1}+n\\sum_k\\left[{n\\atop k}\\right]x^k=\\sum_k\\left[{n\\atop k-1}\\right]x^k+\\sum_k n\\left[{n\\atop k}\\right]x^k=\\sum_k\\left(\\left[{n\\atop k-1}\\right]+n\\left[{n\\atop k}\\right]\\right)x^k$。由第一类斯特林数基本递推式 $\\left[{n+1\\atop k}\\right]=n\\left[{n\\atop k}\\right]+\\left[{n\\atop k-1}\\right]$，即得 $x^{\\overline{n+1}}=\\sum_k\\left[{n+1\\atop k}\\right]x^k$，归纳成立，证毕。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-subjective.md",
+      "group": "2026 年期末主观题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-exam-2026-subjective-q006",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-exam-2026-subjective",
+    "groupTitle": "2026 年期末主观题",
+    "numberInGroup": 6,
+    "stem": "根据如下两已知式：① $\\binom{r}{k}=(-1)^k\\binom{k-r-1}{k}$　② $\\sum_{k\\le n}\\binom{r+k}{k}=\\binom{r+n+1}{n}$，证明：$\\sum_{k\\le n}(-1)^k\\binom{r}{k}=(-1)^n\\binom{r-1}{n}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "恒等式成立；两边用上求反公式化为同一上求和",
+    "translation": "",
+    "explanation": "对左边每项用已知式①：$(-1)^k\\binom{r}{k}=(-1)^k(-1)^k\\binom{k-r-1}{k}=\\binom{k+(-r-1)}{k}$，再用已知式②（取 $r'=-r-1$）得左边 $=\\binom{-r-1+n+1}{n}=\\binom{n-r}{n}$。对右边用①：$(-1)^n\\binom{r-1}{n}=(-1)^n(-1)^n\\binom{n-r}{n}=\\binom{n-r}{n}$。两边相等，得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-subjective.md",
+      "group": "2026 年期末主观题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q001",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 1,
+    "stem": "每次跳一级或两级台阶，求跳到第 $n$ 级台阶的跳法数 $F(n)$ 的递推式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$F(n)=1\\ (n=0,1)$；$F(n)=F(n-1)+F(n-2)\\ (n\\ge 2)$",
+    "translation": "",
+    "explanation": "跳到第 $n$ 级只有两种情况：从第 $n-1$ 级跳一步，或从第 $n-2$ 级跳两步，故跳法数等于两者之和，即 $F(n)=F(n-1)+F(n-2)$（$n\\ge 2$），初值 $F(0)=F(1)=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q002",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 2,
+    "stem": "$n$ 个圆最多可将平面划分成多少个区域？给出递推式并求解证明。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$T_n=2+n(n-1)$（$n\\ge 1$）；递推式为 $T_n=T_{n-1}+2(n-1)$（$T_1=2$）",
+    "translation": "",
+    "explanation": "每增加一个圆，它与每个已存在的圆都相交，最多与每个圆有 $2$ 个交点，而所增加的区域正好与增加的交点数目相同，故 $T_n=T_{n-1}+2(n-1)$，$T_1=2$。展开得 $T_n=T_1+2(1+\\cdots+(n-1))=2+n(n-1)$。归纳证明：$n=1,2,3$ 时 $T_1=2$、$T_2=4$、$T_3=8$ 均满足；设 $n=k-1$ 时 $T_{k-1}=2+(k-2)(k-1)$ 成立，则 $T_k=T_{k-1}+2(k-1)=2+(k-1)k$ 成立，证毕。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q003",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 3,
+    "stem": "设 $n$ 个人的下标为 $0\\sim(n-1)$，从 $0$ 开始报数，报到 $(m-1)$ 的退出，剩下的人继续从 $0$ 开始报数。设 $f(n,m)$ 表示 $n$ 个人报数最终胜利者的下标，求 $f(n,m)$ 的递推公式并说明推导过程。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$f(n,m)=0\\ (n=1)$；$f(n,m)=(f(n-1,m)+m)\\bmod n\\ (n\\ge 2)$",
+    "translation": "",
+    "explanation": "第一轮中 $n$ 个人下标为 $0,1,\\cdots,n-1$，去掉第一个出局者后，下一个人作为第二轮的开始；把第二轮每个人的下标向前移动 $m$ 位：上一轮下标 $x$ 与本轮 $n-1$ 个人下标 $g(x)$ 的映射关系为 $g(x)=(x-m)\\bmod n$。已知 $n-1$ 个人的胜利者下标 $x$ 后逆推，$n$ 个人的胜利者下标为 $(x+m)\\bmod n$，即 $f(n,m)=(f(n-1,m)+m)\\bmod n$，$f(1,m)=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q004",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 4,
+    "stem": "将和式 $\\sum_{0\\le k\\le 5}a_k$ 与 $\\sum_{0\\le k^2\\le 5}a_{k^2}$ 完全写开以证实你对记号 $\\sum$ 的理解（注意，第二个和式有一点棘手）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sum_{0\\le k\\le 5}a_k=a_0+a_1+a_2+a_3+a_4+a_5$；$\\sum_{0\\le k^2\\le 5}a_{k^2}=a_4+a_1+a_0+a_1+a_4$",
+    "translation": "",
+    "explanation": "第一个和式 $k$ 取 $0,1,\\cdots,5$，展开为 $a_0+a_1+a_2+a_3+a_4+a_5$。第二个和式中 $k$ 取遍满足 $0\\le k^2\\le 5$ 的全部整数，即 $k=-2,-1,0,1,2$（注意 $k$ 可取负值），对应项为 $a_4+a_1+a_0+a_1+a_4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q005",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 5,
+    "stem": "将三重和式 $\\sum_{1\\le i<j<k\\le 4}a_{ijk}$ 表示成三个重叠的和式（用三个 $\\sum$）：先对 $k$，再对 $j$，再对 $i$ 求和。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sum_{i=1}^{2}\\sum_{j=i+1}^{3}\\sum_{k=j+1}^{4}a_{ijk}=((a_{123}+a_{124})+a_{134})+a_{234}$",
+    "translation": "",
+    "explanation": "由 $1\\le i<j<k\\le 4$，$i$ 至多取到 $2$，$j$ 取 $i+1$ 到 $3$，$k$ 取 $j+1$ 到 $4$，故三重和为 $\\sum_{i=1}^{2}\\sum_{j=i+1}^{3}\\sum_{k=j+1}^{4}a_{ijk}$，完全展开得 $((a_{123}+a_{124})+a_{134})+a_{234}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q006",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 6,
+    "stem": "将三重和式 $\\sum_{1\\le i<j<k\\le 4}a_{ijk}$ 表示成三个重叠的和式（用三个 $\\sum$）：先对 $i$，再对 $j$，再对 $k$ 求和。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sum_{k=3}^{4}\\sum_{j=2}^{k-1}\\sum_{i=1}^{j-1}a_{ijk}=a_{123}+(a_{124}+(a_{134}+a_{234}))$",
+    "translation": "",
+    "explanation": "由 $1\\le i<j<k\\le 4$，$k$ 至少取 $3$，$j$ 取 $2$ 到 $k-1$，$i$ 取 $1$ 到 $j-1$，故三重和为 $\\sum_{k=3}^{4}\\sum_{j=2}^{k-1}\\sum_{i=1}^{j-1}a_{ijk}$，完全展开得 $a_{123}+(a_{124}+(a_{134}+a_{234}))$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q007",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 7,
+    "stem": "作为 $j$ 和 $n$ 的函数，$\\sum_k[1\\le j\\le k\\le n]$ 的值是什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$[1\\le j\\le n](n-j+1)$",
+    "translation": "",
+    "explanation": "该和式统计满足 $1\\le j\\le k\\le n$ 的 $k$ 的个数：$k$ 取 $j,j+1,\\cdots,n$，共 $n-j+1$ 个。因子 $[1\\le j\\le n]$ 是必需的，因为当 $j<1$ 或 $j>n$ 时值取 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q008",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 8,
+    "stem": "分部求和的一般法则等价于 $\\sum_{0\\le k<n}(a_{k+1}-a_k)b_k=a_nb_n-a_0b_0-\\sum_{0\\le k<n}a_{k+1}(b_{k+1}-b_k)$（$n\\ge 0$）。利用分配律、结合律和交换律直接证明这个公式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "公式成立；把左边拆成两项，对第二项换元并补出边界项 $a_nb_n-a_0b_0$",
+    "translation": "",
+    "explanation": "左边 $=\\sum_{0\\le k<n}a_{k+1}b_k-\\sum_{0\\le k<n}a_kb_k$。第二项换元（下标加 $1$）化为 $\\sum_{0\\le k+1<n}a_{k+1}b_{k+1}$，再改写求和范围为 $-1\\le k<n-1$，补出 $k=-1$ 与 $k=n$ 的边界项得 $\\sum_{0\\le k<n}a_{k+1}b_{k+1}-a_nb_n+a_0b_0$。代回即得左边 $=a_nb_n-a_0b_0-\\sum_{0\\le k<n}a_{k+1}(b_{k+1}-b_k)$，得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q009",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 9,
+    "stem": "将 $\\sum_{k=1}^{n}k2^k$ 重新改写成多重和式 $\\sum_{1\\le j\\le k\\le n}2^k$ 的形式来对它进行计算。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$n2^{n+1}-(2^{n+1}-2)$",
+    "translation": "",
+    "explanation": "$1\\le k\\le n$ 可以改写为 $k=\\sum_{1\\le j\\le k}1$，于是 $\\sum_{k=1}^{n}k2^k=\\sum_{1\\le j\\le k\\le n}2^k=\\sum_{1\\le j\\le n}\\sum_{j\\le k\\le n}2^k=\\sum_{1\\le j\\le n}(2^{n+1}-2^j)=n2^{n+1}-(2^{n+1}-2)$（用到等比数列求和公式）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q010",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 10,
+    "stem": "利用求和因子来求解递归式：$T_0=5$；$2T_n=nT_{n-1}+3\\times n!$，$n>0$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$T_n=n!(2^{1-n}+3)$",
+    "translation": "",
+    "explanation": "由公式 $s_n=\\dfrac{a_{n-1}a_{n-2}\\cdots a_1}{b_nb_{n-1}\\cdots b_2}$，令 $s_n=\\dfrac{2^{n-1}}{n!}$，乘在等式两侧得 $\\dfrac{2^nT_n}{n!}=\\dfrac{2^{n-1}T_{n-1}}{(n-1)!}+3\\cdot 2^{n-1}$。设 $S_n=\\dfrac{2^nT_n}{n!}$，则 $S_0=5$，$S_n=S_{n-1}+3\\cdot 2^{n-1}$，故 $S_n=S_0+\\sum_{1\\le k\\le n}3\\cdot 2^{k-1}$，代入展开得 $T_n=n!(2^{1-n}+3)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q011",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 11,
+    "stem": "记号 $\\prod_{k\\in K}a_k$ 表示对所有 $k\\in K$ 取 $a_k$ 的乘积。为简单起见，假设仅对有限多个 $k$ 有 $a_k\\ne 1$，因此不必定义无穷乘积。记号 $\\prod$ 满足的法则中，有哪些与对 $\\sum$ 成立的分配律、结合律以及交换律相类似？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\prod_{k\\in K}a_k^c=(\\prod_{k\\in K}a_k)^c$；$\\prod_{k\\in K}a_kb_k=\\prod_{k\\in K}a_k\\prod_{k\\in K}b_k$；$\\prod_{k\\in K}a_k=\\prod_{p(k)\\in K}a_{p(k)}$；$\\prod_{k\\in K,j\\in J}a_{j,k}=\\prod_{k\\in K}\\prod_{j\\in J}a_{j,k}$；$\\prod_{k\\in K}a_k=\\prod_k a_k^{[k\\in K]}$；$\\prod_{k\\in K}c=c^{\\#K}$（$\\#K$ 表示集合 $K$ 中元素的个数）",
+    "translation": "",
+    "explanation": "乘积记号满足与求和记号平行的六条法则：幂的分配（对应常数因子提出）、乘积拆分（对应分配律）、重标号（对应变量替换）、多重乘积交换次序（对应交换律）、艾弗森括号嵌入指标集、常数连乘为幂（指数为指标集基数）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q012",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 12,
+    "stem": "计算和式 $\\sum_{k=1}^{n}(-1)^k k/(4k^2-1)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{1}{4}\\left(\\dfrac{(-1)^n}{2n+1}-1\\right)$",
+    "translation": "",
+    "explanation": "部分分式分解 $\\dfrac{k}{4k^2-1}=\\dfrac{1}{4}\\left(\\dfrac{1}{2k-1}+\\dfrac{1}{2k+1}\\right)$，原式 $=\\dfrac{1}{4}\\sum_{1\\le k\\le n}\\dfrac{(-1)^k}{2k-1}+\\dfrac{1}{4}\\sum_{1\\le k\\le n}\\dfrac{(-1)^k}{2k+1}$。第二个和式换元化为 $-\\dfrac{1}{4}\\sum_{2\\le k\\le n+1}\\dfrac{(-1)^k}{2k-1}$，与第一个和式中 $2\\le k\\le n$ 的项逐项相消，只剩 $k=1$ 项与 $k=n+1$ 项，得 $\\dfrac{1}{4}\\left(\\dfrac{(-1)^n}{2n+1}-1\\right)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q013",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 13,
+    "stem": "玩 Cribbage 纸牌游戏的人早就知道 $15=7+8=4+5+6=1+2+3+4+5$。求出将 $1050$ 表示成连贯的正整数之和的方法数（将它自身的表示“$1050$”算作是一种方法，于是，将 $15$ 表示成相连的正整数之和就有四种而不是三种方法。附带指出，了解 Cribbage 纸牌游戏的规则对这个问题没有帮助。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$12$ 种",
+    "translation": "",
+    "explanation": "观察能分成 $n$ 个连续数相加的数的特点：最小的是 $1+2+\\cdots+n=\\sum_{1\\le c\\le n}c$，而 $\\min+n$ 可分成 $2+3+\\cdots+(n+1)$，故一般形式为 $\\min+kn$（$k=0,1,\\cdots$）。于是方法数 $=\\sum_{n\\ge 1}\\sum_{k\\ge 0}\\left[1050=\\dfrac{(1+n)n}{2}+nk\\right]=\\sum_{n\\ge 1}\\sum_{k\\ge 0}[2100=(n+2k+1)n]$。可见当 $2100$ 被一个奇数和一个偶数相乘时断言成立；若 $a=\\prod_{p\\in P}p^{n_p}$（$P$ 为互不相同的质数集），则 $a$ 有 $\\prod_{p>2}(n_p+1)$ 种连续整数相加的形式。因为 $1050=3^1\\cdot 5^2\\cdot 7^1\\cdot 2$，所以有 $(1+1)(2+1)(1+1)=12$ 种写法。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q014",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 14,
+    "stem": "我们在第 1 章分析约瑟夫问题时，将任意一个正整数 $n$ 表示成了 $n=2^m+l$ 的形式，其中 $0\\le l<2^m$。请利用底括号或者顶括号，给出 $m$ 和 $l$ 表示成为 $n$ 的函数的显式公式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$m=\\lfloor\\log_2 n\\rfloor$；$l=n-2^m=n-2^{\\lfloor\\log_2 n\\rfloor}$",
+    "translation": "",
+    "explanation": "由 $2^m\\le n<2^{m+1}$ 取对数得 $m=\\lfloor\\log_2 n\\rfloor$，进而 $l=n-2^m=n-2^{\\lfloor\\log_2 n\\rfloor}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q015",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 15,
+    "stem": "与一个给定实数 $x$ 距离最近的整数的公式是什么？在对等的情形下，$x$ 恰好在两个整数的中间位置，请给出一个表达式，它（a）往上舍入成整数，即舍成 $\\lceil x\\rceil$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\lfloor x+0.5\\rfloor$",
+    "translation": "",
+    "explanation": "假设 $x$ 位于 $n$ 和 $n+1$ 之间。当 $x=n+0.5$ 时离 $x$ 最近的整数为 $n+1$；当 $x\\in[n,n+0.5)$ 时为 $n$；当 $x\\in[n+0.5,n+1]$ 时为 $n+1$。因此将 $x$ 加上 $0.5$ 再向下取整，即 $\\lfloor x+0.5\\rfloor$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q016",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 16,
+    "stem": "与一个给定实数 $x$ 距离最近的整数的公式是什么？在对等的情形下，$x$ 恰好在两个整数的中间位置，请给出一个表达式，它（b）向下舍入成整数，即舍成 $\\lfloor x\\rfloor$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\lceil x-0.5\\rceil$",
+    "translation": "",
+    "explanation": "假设 $x$ 位于 $n$ 和 $n+1$ 之间。当 $x=n+0.5$ 时离 $x$ 最近的整数为 $n$；当 $x\\in[n,n+0.5]$ 时为 $n$；当 $x\\in(n+0.5,n+1]$ 时为 $n+1$。因此将 $x$ 减去 $0.5$ 再向上取整，即 $\\lceil x-0.5\\rceil$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q017",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 17,
+    "stem": "当 $m$ 和 $n$ 是正整数，且 $\\alpha$ 是大于 $n$ 的无理数时，计算 $\\left\\lfloor\\dfrac{\\lfloor m\\alpha\\rfloor n}{\\alpha}\\right\\rfloor$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$mn-1$",
+    "translation": "",
+    "explanation": "$\\lfloor m\\alpha\\rfloor=m\\alpha-\\{m\\alpha\\}$，其中 $\\{m\\alpha\\}$ 为小数部分，故原式 $=\\left\\lfloor\\dfrac{(m\\alpha-\\{m\\alpha\\})n}{\\alpha}\\right\\rfloor=\\left\\lfloor mn-\\dfrac{\\{m\\alpha\\}n}{\\alpha}\\right\\rfloor$。$mn$ 为整数可提出：原式 $=mn+\\left\\lfloor-\\dfrac{\\{m\\alpha\\}n}{\\alpha}\\right\\rfloor$。因为 $0<\\{m\\alpha\\}<1$、$0<n/\\alpha<1$，故 $0<\\dfrac{\\{m\\alpha\\}n}{\\alpha}<1$，由上下取整的反射性质与下取整定义得原式 $=mn-\\left\\lfloor\\dfrac{\\{m\\alpha\\}n}{\\alpha}\\right\\rfloor=mn-1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q018",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 18,
+    "stem": "当 $n$ 是正整数时，求使得 $\\lfloor nx\\rfloor=n\\lfloor x\\rfloor$ 成立的必要充分条件（你的条件应该包含 $\\{x\\}$）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\{x\\}<1/n$",
+    "translation": "",
+    "explanation": "令 $x=\\lfloor x\\rfloor+\\{x\\}$，则 $\\lfloor nx\\rfloor=\\lfloor n\\lfloor x\\rfloor+n\\{x\\}\\rfloor=n\\lfloor x\\rfloor+\\lfloor n\\{x\\}\\rfloor$（$n\\lfloor x\\rfloor$ 为整数）。欲使等式成立则 $\\lfloor n\\{x\\}\\rfloor=0$，即 $0\\le n\\{x\\}<1$，故 $\\{x\\}<1/n$ 为充要条件。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q019",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 19,
+    "stem": "解递归式：$X_n=n$（$0\\le n<m$）；$X_n=X_{n-m}+1$（$n\\ge m$）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$X_n=n\\bmod m+\\lfloor n/m\\rfloor$",
+    "translation": "",
+    "explanation": "列出部分 $X_n$ 的值：$n=0,1,\\cdots,m-1$ 时 $X_n=0,1,\\cdots,m-1$；$n=m,m+1,\\cdots,2m-1$ 时 $X_n=1,2,\\cdots,m$；$n=2m,2m+1,\\cdots,3m-1$ 时 $X_n=2,3,\\cdots,m+1$。由此发现规律并写出表达式 $X_n=n\\bmod m+\\lfloor n/m\\rfloor$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q020",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 20,
+    "stem": "证明，表达式 $\\left\\lceil\\dfrac{2x+1}{2}\\right\\rceil-\\left\\lceil\\dfrac{2x+1}{4}\\right\\rceil+\\left\\lfloor\\dfrac{2x+1}{4}\\right\\rfloor$ 总是等于 $\\lfloor x\\rfloor$ 或者 $\\lceil x\\rceil$。每一种情形在何时会出现？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\{x\\}<0.5$、或（$\\lfloor x\\rfloor$ 为偶数且 $\\{x\\}=0.5$）时等于 $\\lfloor x\\rfloor$；$\\{x\\}>0.5$、或（$\\lceil x\\rceil$ 为偶数且 $\\{x\\}=0.5$）时等于 $\\lceil x\\rceil$",
+    "translation": "",
+    "explanation": "原式 $=\\left\\lceil x+\\dfrac{1}{2}\\right\\rceil-\\left(\\left\\lceil\\dfrac{2x+1}{4}\\right\\rceil-\\left\\lfloor\\dfrac{2x+1}{4}\\right\\rfloor\\right)$。当 $\\dfrac{2x+1}{4}$ 为整数（即 $\\lfloor x\\rfloor$ 为奇数且 $\\{x\\}=0.5$）时，后一项为 $0$，原式 $=\\left\\lceil x+\\dfrac{1}{2}\\right\\rceil=\\lceil x\\rceil$；当它不是整数时，后一项为 $1$，原式 $=\\left\\lceil x+\\dfrac{1}{2}\\right\\rceil-1$，$\\{x\\}\\le 0.5$ 时为 $\\lfloor x\\rfloor$，$\\{x\\}>0.5$ 时为 $\\lceil x\\rceil$。综合得：$\\{x\\}<0.5$ 或（$\\lfloor x\\rfloor$ 为偶数且 $\\{x\\}=0.5$）时等于 $\\lfloor x\\rfloor$；$\\{x\\}>0.5$ 或（$\\lceil x\\rceil$ 为偶数且 $\\{x\\}=0.5$）时等于 $\\lceil x\\rceil$（$\\lfloor x\\rfloor$ 为偶数也可写成 $\\lceil x\\rceil$ 为奇数）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q021",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 21,
+    "stem": "给出正文中提及的证明细节：当 $\\alpha<\\beta$ 时，开区间 $(\\alpha,\\beta)$ 恰好包含 $\\lceil\\beta\\rceil-\\lfloor\\alpha\\rfloor-1$ 个整数。为使证明正确，为什么 $\\alpha=\\beta$ 的情形必须排除在外？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\alpha$ 和 $\\beta$ 是任意实数且 $\\alpha<\\beta$ 时整数 $n$ 的个数为 $\\lceil\\beta\\rceil-\\lfloor\\alpha\\rfloor-1$；$\\alpha=\\beta$ 时公式给出 $-1$ 而实际为 $0$ 个，故须排除",
+    "translation": "",
+    "explanation": "$\\alpha$ 和 $\\beta$ 是任意实数且 $\\alpha<\\beta$，当 $n$ 是整数时，有 $\\alpha<n<\\beta\\iff\\lfloor\\alpha\\rfloor<n<\\lceil\\beta\\rceil$，因此 $n$ 的个数为 $\\lceil\\beta\\rceil-\\lfloor\\alpha\\rfloor-1$。若 $\\alpha=\\beta$，则 $\\lceil\\beta\\rceil-\\lfloor\\alpha\\rfloor-1=-1$，而事实上此时的开区间内没有整数，因此将 $\\alpha=\\beta$ 排除在外。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q022",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 22,
+    "stem": "证明，对所有整数 $n$ 和所有正整数 $m$ 有 $\\left\\lceil\\dfrac{n}{m}\\right\\rceil=\\left\\lfloor\\dfrac{n+m-1}{m}\\right\\rfloor$。（这个恒等式给出了另一种将顶与底相互转化的方法，它用不到反射律（3.4）。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "恒等式成立；设 $n=qm+r$ 分别展开两边即得",
+    "translation": "",
+    "explanation": "设 $n=qm+r$，$r=n\\bmod m$，则 $\\left\\lceil\\dfrac{n}{m}\\right\\rceil=q+\\left\\lceil\\dfrac{r}{m}\\right\\rceil$，$\\left\\lfloor\\dfrac{n+m-1}{m}\\right\\rfloor=q+1+\\left\\lfloor\\dfrac{r-1}{m}\\right\\rfloor$。因为 $r$ 是整数并且 $0\\le r<m$，所以 $\\left\\lceil\\dfrac{r}{m}\\right\\rceil=1+\\left\\lfloor\\dfrac{r-1}{m}\\right\\rfloor$，故 $\\left\\lceil\\dfrac{n}{m}\\right\\rceil=\\left\\lfloor\\dfrac{n+m-1}{m}\\right\\rfloor$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q023",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 23,
+    "stem": "当 $x>0$ 时，求闭区间 $[\\alpha..\\beta]$ 中 $x$ 的所有倍数之和。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{x}{2}\\left(\\left(\\left\\lfloor\\dfrac{\\beta}{x}\\right\\rfloor\\right)^2-\\left(\\left\\lceil\\dfrac{\\alpha}{x}\\right\\rceil\\right)^2+\\left\\lfloor\\dfrac{\\beta}{x}\\right\\rfloor+\\left\\lceil\\dfrac{\\alpha}{x}\\right\\rceil\\right)$",
+    "translation": "",
+    "explanation": "$\\sum_k kx[\\alpha\\le kx\\le\\beta]=x\\sum_k k[\\alpha/x\\le k\\le\\beta/x]$。根据不等式法则，$\\alpha/x\\le k\\iff\\lceil\\alpha/x\\rceil\\le k$，$k\\le\\beta/x\\iff k\\le\\lfloor\\beta/x\\rfloor$，问题转换为整数 $k$ 的计数求和：原式 $=x\\sum_k k[\\lceil\\alpha/x\\rceil\\le k\\le\\lfloor\\beta/x\\rfloor]=\\dfrac{x}{2}\\left(\\left(\\left\\lfloor\\dfrac{\\beta}{x}\\right\\rfloor\\right)^2-\\left(\\left\\lceil\\dfrac{\\alpha}{x}\\right\\rceil\\right)^2+\\left\\lfloor\\dfrac{\\beta}{x}\\right\\rfloor+\\left\\lceil\\dfrac{\\alpha}{x}\\right\\rceil\\right)$。其中 $x\\left\\lceil\\dfrac{\\alpha}{x}\\right\\rceil$ 代表闭区间中首个 $x$ 的倍数，$x\\left\\lfloor\\dfrac{\\beta}{x}\\right\\rfloor$ 代表最后一个 $x$ 的倍数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q024",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 24,
+    "stem": "计算和式 $S_n=\\sum_{k\\ge 1}\\left\\lfloor n/2^k+\\dfrac{1}{2}\\right\\rfloor$ 以及 $T_n=\\sum_{k\\ge 1}2^k\\left\\lfloor n/2^k+\\dfrac{1}{2}\\right\\rfloor^2$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$S_n=n$；$T_n=n(n+1)$",
+    "translation": "",
+    "explanation": "考察差分。$S_n-S_{n-1}=\\sum_{k\\ge 1}\\left(\\left\\lfloor n/2^k+1/2\\right\\rfloor-\\left\\lfloor(n-1)/2^k+1/2\\right\\rfloor\\right)$，其中第 $k$ 项为 $1$ 当且仅当 $n\\equiv 2^{k-1}\\pmod{2^k}$，即 $n$ 的 $2$ 进赋值恰为 $k-1$；每个 $n\\ge 1$ 恰有一个这样的 $k$，故 $S_n-S_{n-1}=1$，由 $S_0=0$ 得 $S_n=n$。同理 $T_n-T_{n-1}$ 中仅 $k=v_2(n)+1$ 的项非零：设 $n=2^rs$（$s$ 为奇数），该项从 $\\left\\lfloor(s+1)/2\\right\\rfloor-1$ 跳到 $\\left\\lfloor(s+1)/2\\right\\rfloor$，平方差为 $s$，乘以 $2^{r+1}$ 得 $2^{r+1}s=2n$，故 $T_n-T_{n-1}=2n$，由 $T_0=0$ 得 $T_n=n(n+1)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q025",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 25,
+    "stem": "证明序列 $1,2,2,3,3,3,4,4,4,4,5,5,5,5,5,\\cdots$ 的第 $n$ 个元素是 $\\left\\lfloor\\sqrt{2n}+\\dfrac{1}{2}\\right\\rfloor$。（这个序列恰好包含 $m$ 个 $m$。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "恒等式成立；值为 $k$ 的子序列下标 $n$ 满足 $\\dfrac{1}{2}k(k-1)<n\\le\\dfrac{1}{2}k(k-1)+k$，等价变形即得 $k=\\left\\lfloor\\sqrt{2n}+\\dfrac{1}{2}\\right\\rfloor$",
+    "translation": "",
+    "explanation": "值为 $k$ 的子序列下标 $n$ 应满足 $\\dfrac{1}{2}k(k-1)<n\\le\\dfrac{1}{2}k(k-1)+k$，即 $k(k-1)<2n\\le k(k+1)$，即 $\\left(k-\\dfrac{1}{2}\\right)^2<2n\\le\\left(k+\\dfrac{1}{2}\\right)^2$，即 $k<\\sqrt{2n}+\\dfrac{1}{2}\\le k+1$，因此 $k=\\left\\lfloor\\sqrt{2n}+\\dfrac{1}{2}\\right\\rfloor$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q026",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 26,
+    "stem": "当 $n$ 是给定正整数时，$k$ 的哪一个值使得 $\\binom{n}{k}$ 最大？并证明你的结论。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "当 $k=\\lfloor n/2\\rfloor$ 和 $k=\\lceil n/2\\rceil$ 时 $\\binom{n}{k}$ 取得最大值",
+    "translation": "",
+    "explanation": "当 $k\\le\\lfloor n/2\\rfloor$ 时，$\\binom{n}{k+1}/\\binom{n}{k}=(n-k)/(k+1)\\ge 1$；当 $k\\ge\\lceil n/2\\rceil$ 时，比值 $\\le 1$。因此 $\\binom{n}{k}$ 先递增后递减，在 $k=\\lfloor n/2\\rfloor$ 和 $k=\\lceil n/2\\rceil$ 时取得最大值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q027",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 27,
+    "stem": "证明 $\\binom{n-1}{k-1}\\binom{n}{k+1}\\binom{n+1}{k}=\\binom{n-1}{k}\\binom{n}{k-1}\\binom{n+1}{k+1}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "等式成立；两边分子相同、分母相同",
+    "translation": "",
+    "explanation": "（1）等式两边分子相同，为 $(n-1)!n!(n+1)!$；（2）等式左边分母为 $(k-1)!(n-k)!(k+1)!(n-k-1)!k!(n+1-k)!$；（3）等式右边分母为 $k!(n-1-k)!(k-1)!(n-k+1)!(k+1)!(n-k)!$，与左边逐项对应相等（$n-k-1=n-1-k$，$n+1-k=n-k+1$）。因此等式成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q028",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 28,
+    "stem": "通过上求反公式计算 $\\binom{-1}{k}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(-1)^k[k\\ge 0]$",
+    "translation": "",
+    "explanation": "由上求反公式 $\\binom{-1}{k}=(-1)^k\\binom{k-(-1)-1}{k}=(-1)^k\\binom{k}{k}=(-1)^k[k\\ge 0]$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q029",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 29,
+    "stem": "计算 $\\sum_{k\\le n}\\binom{n}{k}2^{k-n}$ 的结果（1）固定 $n$，对 $k$ 求和。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2^{-n}3^n[n\\ge 0]$",
+    "translation": "",
+    "explanation": "$\\sum_{k\\le n}\\binom{n}{k}2^{k-n}=2^{-n}\\sum_{k\\le n}\\binom{n}{k}2^k=2^{-n}(1+2)^n[n\\ge 0]=2^{-n}3^n[n\\ge 0]$（二项式定理）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q030",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 30,
+    "stem": "计算 $\\sum_{k\\le n}\\binom{n}{k}2^{k-n}$ 的结果（2）固定 $k$，对 $n$ 求和。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2^{k+1}[k\\ge 0]$",
+    "translation": "",
+    "explanation": "$\\sum_{k\\le n}\\binom{n}{k}2^{k-n}=[k\\ge 0]\\sum_{k\\le n}\\binom{n}{n-k}\\left(\\dfrac{1}{2}\\right)^{n-k}=[k\\ge 0]\\sum_{0\\le n}\\binom{n+k}{n}\\left(\\dfrac{1}{2}\\right)^n=[k\\ge 0]\\sum_{0\\le n}\\binom{-k-1}{n}\\left(-\\dfrac{1}{2}\\right)^n=(1-1/2)^{-k-1}[k\\ge 0]=2^{k+1}[k\\ge 0]$。或者由母函数公式 $\\dfrac{z^n}{(1-z)^{n+1}}=\\sum_{k\\ge 0}\\binom{k}{n}z^k$，得 $[k\\ge 0]\\sum_{0\\le n}\\binom{n}{k}\\left(\\dfrac{1}{2}\\right)^n=\\dfrac{(1/2)^k}{(1-1/2)^{k+1}}=2$，故原式 $=2^{k+1}[k\\ge 0]$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q031",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 31,
+    "stem": "应用 Vandermonde 公式 $\\sum_k\\binom{r}{m+k}\\binom{s}{n-k}=\\binom{r+s}{m+n}$（整数 $m,n$）和上求反公式来证明（1）$\\sum_{k\\le l}\\binom{l-k}{m}\\binom{s}{k-n}(-1)^k=(-1)^{l+m}\\binom{s-m-1}{l-m-n}$，实数 $s$，整数 $m,n,l\\ge 0$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "恒等式成立；对第一项用对称性与上求反，再用 Vandermonde 公式合并",
+    "translation": "",
+    "explanation": "$\\sum_{k\\le l}\\binom{l-k}{m}\\binom{s}{k-n}(-1)^k=\\sum_{k\\le l}\\binom{l-k}{l-k-m}\\binom{s}{k-n}(-1)^k=\\sum_{k\\le l}\\binom{-m-1}{l-k-m}\\binom{s}{k-n}(-1)^{l-k-m}(-1)^k=(-1)^{l-m}\\sum_{k\\le l}\\binom{-m-1}{l-k-m}\\binom{s}{k-n}=(-1)^{l+m}\\sum_{k\\le l}\\binom{-m-1}{(l-m)-k}\\binom{s}{-n+k}=(-1)^{l+m}\\binom{s-m-1}{l-m-n}$，最后一步即 Vandermonde 公式，得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q032",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 32,
+    "stem": "应用 Vandermonde 公式 $\\sum_k\\binom{r}{m+k}\\binom{s}{n-k}=\\binom{r+s}{m+n}$（整数 $m,n$）和上求反公式来证明（2）$\\sum_{0\\le k\\le l}\\binom{l-k}{m}\\binom{k+q}{n}=\\binom{l+q+1}{m+n+1}$，整数 $l,m\\ge 0$，整数 $n\\ge q\\ge 0$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "恒等式成立；在（1）中令 $s=-q-n-1$，注意 $k<0$ 的项为 $0$ 可先把求和限于 $k\\ge 0$",
+    "translation": "",
+    "explanation": "在（1）中令 $s=-q-n-1$，则 $\\binom{s}{k-n}=\\binom{-q-n-1}{k-n}$。$k<0$ 时下指标 $k-n<0$ 使该项为 $0$，故可把求和限于 $0\\le k\\le l$；此时 $k+q\\ge 0$，上求反与对称性给出 $\\binom{-q-n-1}{k-n}(-1)^k=\\binom{k+q}{k-n}(-1)^n=\\binom{k+q}{q+n}(-1)^n$，于是（1）左边 $=(-1)^n\\sum_{0\\le k\\le l}\\binom{l-k}{m}\\binom{k+q}{q+n}$。同时（1）右边 $=(-1)^{l+m}\\binom{-q-n-m-2}{l-m-n}=(-1)^{l+m}(-1)^{l-m-n}\\binom{l+q+1}{l-m-n}=(-1)^n\\binom{l+q+1}{m+n+q+1}$。约去 $(-1)^n$ 并记 $n'=q+n$，即得 $\\sum_{0\\le k\\le l}\\binom{l-k}{m}\\binom{k+q}{n'}=\\binom{l+q+1}{m+n'+1}$，得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q033",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 33,
+    "stem": "证明阶乘幂也有类似的二项式定理，即（1）$(x+y)^{\\underline{n}}=\\sum_k\\binom{n}{k}x^{\\underline{k}}y^{\\underline{n-k}}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "恒等式成立；把下降幂写成阶梯乘积后对二项式系数用 Vandermonde 卷积",
+    "translation": "",
+    "explanation": "$(x+y)^{\\underline{n}}=(x+y)(x+y-1)\\cdots(x+y-n+1)=n!\\binom{x+y}{n}=n!\\sum_k\\binom{x}{k}\\binom{y}{n-k}=\\sum_k\\dfrac{n!}{k!(n-k)!}x^{\\underline{k}}y^{\\underline{n-k}}=\\sum_k\\binom{n}{k}x^{\\underline{k}}y^{\\underline{n-k}}$，得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q034",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 34,
+    "stem": "证明阶乘幂也有类似的二项式定理，即（2）$(x+y)^{\\overline{n}}=\\sum_k\\binom{n}{k}x^{\\overline{k}}y^{\\overline{n-k}}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "恒等式成立；利用 $x^{\\overline{k}}=(-1)^k(-x)^{\\underline{k}}$ 化为下降幂情形",
+    "translation": "",
+    "explanation": "因为 $x^{\\overline{k}}=(-1)^k(-x)^{\\underline{k}}$，所以 $(x+y)^{\\overline{n}}=(-1)^n(-x-y)^{\\underline{n}}=(-1)^n\\sum_k\\binom{n}{k}(-x)^{\\underline{k}}(-y)^{\\underline{n-k}}=\\sum_k\\binom{n}{k}(-1)^k(-x)^{\\underline{k}}(-1)^{n-k}(-y)^{\\underline{n-k}}=\\sum_k\\binom{n}{k}x^{\\overline{k}}y^{\\overline{n-k}}$，得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q035",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 35,
+    "stem": "给定整数 $n\\ge 0$，计算 $\\sum_{k=0}^{n}\\binom{n}{k}/\\left\\lceil\\dfrac{k+1}{2}\\right\\rceil$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{2^{n+2}-2}{n+2}$",
+    "translation": "",
+    "explanation": "按 $k$ 的奇偶拆分：原式 $=\\sum_{k\\ge 0}\\binom{n}{2k}/(k+1)+\\sum_{k\\ge 0}\\binom{n}{2k+1}/(k+1)=\\sum_{k\\ge 0}\\left[\\binom{n}{2k}+\\binom{n}{2k+1}\\right]/(k+1)=\\sum_{k\\ge 0}\\binom{n+1}{2k+1}/(k+1)$。由吸收恒等式 $\\binom{n+1}{2k+1}=\\binom{n+2}{2k+2}\\dfrac{2k+2}{n+2}$，原式 $=\\dfrac{2}{n+2}\\sum_{k\\ge 0}\\binom{n+2}{2k+2}=\\dfrac{2}{n+2}\\left(\\sum_{k\\ge 0}\\binom{n+2}{2k}-1\\right)=\\dfrac{2}{n+2}(2^{n+1}-1)=\\dfrac{2^{n+2}-2}{n+2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q036",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 36,
+    "stem": "作为 $m$ 的函数，计算 $\\sum_{0\\le j\\le k}\\binom{-1}{j-\\lfloor\\sqrt{k-j}\\rfloor}\\binom{j}{m}\\dfrac{1}{2^j}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$4(m+1)$",
+    "translation": "",
+    "explanation": "令 $t=\\lfloor\\sqrt{k-j}\\rfloor$，则当 $j$ 固定时，具有相同 $t$ 值的 $k$ 有 $(t+1)^2-t^2=2t+1$ 个；$t>j$ 的项因下指标为负而为 $0$，因此原式 $=\\sum_{0\\le t\\le j}\\binom{-1}{j-t}\\binom{j}{m}\\dfrac{2t+1}{2^j}=\\sum_{0\\le t\\le j}(-1)^{j-t}\\binom{j}{m}\\dfrac{2t+1}{2^j}$。因为 $\\sum_{0\\le t\\le j}(-1)^{j-t}(2t+1)=j+1$，所以原式 $=\\sum_{0\\le j}\\binom{j}{m}\\dfrac{j+1}{2^j}=(m+1)\\sum_{0\\le j}\\binom{j+1}{m+1}\\dfrac{1}{2^j}=2(m+1)\\sum_{0\\le j}\\binom{j+1}{m+1}\\dfrac{1}{2^{j+1}}=2(m+1)\\sum_{0\\le j}\\binom{j}{m+1}\\dfrac{1}{2^j}$。根据母函数公式 $\\dfrac{z^n}{(1-z)^{n+1}}=\\sum_{k\\ge 0}\\binom{k}{n}z^k$，内层和 $=\\dfrac{(1/2)^{m+1}}{(1-1/2)^{m+2}}=2$，因此原式 $=4(m+1)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q037",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 37,
+    "stem": "$\\{1,2,3,4\\}$ 恰好有两个轮换的 $\\left[{4\\atop 2}\\right]=11$ 个排列是什么？（轮换的形式出现在（6.4）中，而我们所需要的是 $2314$ 这样的非轮换形式。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2314$，$2431$，$3241$，$1342$，$3124$，$4132$，$4213$，$1423$，$2143$，$3412$，$4321$",
+    "translation": "",
+    "explanation": "把轮换形式转为非轮换形式：如 $[1,2,3],[4]$ 中 $1$ 后面是 $2$、$2$ 后面是 $3$、$3$ 后面是 $1$、$4$ 后面是 $4$，所以转为 $2314$。$4$ 元置换中恰有两个轮换的 $11$ 个（$8$ 个 $3+1$ 型、$3$ 个 $2+2$ 型）按此规则依次为 $2314$，$2431$，$3241$，$1342$，$3124$，$4132$，$4213$，$1423$，$2143$，$3412$，$4321$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q038",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 38,
+    "stem": "从一个有 $n$ 个元素的集合到一个有 $m$ 个元素的集合有 $m^n$ 个函数，其中有多少个恰好取 $k$ 个不同的函数值？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\left\\{{n\\atop k}\\right\\}m^{\\underline{k}}$",
+    "translation": "",
+    "explanation": "题目中刚好覆盖 $k$ 个不同的函数值意思是 $n$ 个自变量对应刚好 $k$ 个不同函数值，也就是有 $m-k$ 个元素没有对应的自变量。函数允许多对一、不许一对多：先把 $n$ 个元素分成 $k$ 组，然后每一组对应 $m$ 中的一个元素。将 $n$ 个元素的集合分成 $k$ 个非空子集的方法数为 $\\left\\{{n\\atop k}\\right\\}$；从 $m$ 个元素的集合中选出 $k$ 个并排列的方法数为 $\\binom{m}{k}\\cdot k!=m^{\\underline{k}}$。因此共有 $\\left\\{{n\\atop k}\\right\\}m^{\\underline{k}}$ 个。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q039",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 39,
+    "stem": "将 $1+\\dfrac{1}{3}+\\dfrac{1}{5}+\\cdots+\\dfrac{1}{2n+1}$ 化为调和数的表达式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$H_{2n+1}-\\dfrac{1}{2}H_n$",
+    "translation": "",
+    "explanation": "$H_n=\\dfrac{1}{1}+\\dfrac{1}{2}+\\cdots+\\dfrac{1}{n}=\\sum_{k=1}^{n}\\dfrac{1}{k}$，故 $\\dfrac{1}{2}H_n=\\dfrac{1}{2}+\\dfrac{1}{4}+\\cdots+\\dfrac{1}{2n}=\\sum_{k=1}^{n}\\dfrac{1}{2k}$。从 $H_{2n+1}$ 中减去全部偶数项即得全部奇数项，原式 $=H_{2n+1}-\\dfrac{1}{2}H_n$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q040",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 40,
+    "stem": "求出 $\\sum_{k=1}^{n}H_k^{(2)}$ 的封闭形式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(n+1)H_n^{(2)}-H_n$",
+    "translation": "",
+    "explanation": "$H_n^{(2)}=\\dfrac{1}{1^2}+\\dfrac{1}{2^2}+\\cdots+\\dfrac{1}{n^2}=\\sum_{k=1}^{n}\\dfrac{1}{k^2}$，故 $\\sum_{k=1}^{n}H_k^{(2)}=\\sum_{k=1}^{n}\\sum_{j=1}^{k}\\dfrac{1}{j^2}=\\sum_{j=1}^{n}\\sum_{k=j}^{n}\\dfrac{1}{j^2}=\\sum_{j=1}^{n}\\dfrac{n-j+1}{j^2}=(n+1)H_n^{(2)}-H_n$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q041",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 41,
+    "stem": "用 $n$ 和 $H_n$ 来表示 $\\sum_{k=1}^{n}H_k^2$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(n+1)H_n^2-(2n+1)H_n+2n$",
+    "translation": "",
+    "explanation": "$\\sum_{k=1}^{n}H_k^2=\\sum_{k=1}^{n}\\sum_{j=1}^{k}\\dfrac{1}{j}H_k=\\sum_{j=1}^{n}\\sum_{k=j}^{n}\\dfrac{1}{j}H_k$。由公式 $\\sum_{0\\le k\\le n}H_k=nH_n-n$（注意 $H_0=0$，以及 $0\\le k\\le n$ 与 $1\\le j\\le n$ 的区别），内层和 $\\sum_{k=j}^{n}H_k=(n+1)H_{n+1}-jH_j-n-1+j$，于是原式 $=\\sum_{j=1}^{n}\\dfrac{1}{j}((n+1)H_{n+1}-jH_j-n-1+j)=(n+1)H_{n+1}H_n-(n+1)H_{n+1}+(n+1)-(n+1)H_n+n=(n+1)H_n^2-(2n+1)H_n+2n$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 41
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q042",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 42,
+    "stem": "证明：如果两枚灌铅的骰子具有同样的概率分布，那么出现对子的概率总是至少等于 $\\dfrac{1}{6}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "对子概率 $\\sum_{i=1}^{6}p_i^2\\ge\\dfrac{1}{6}$；由切比雪夫和不等式即得",
+    "translation": "",
+    "explanation": "假设两个筛子抛出点数的概率（他俩概率相同）从小到大排序都为 $p_1,p_2,p_3,p_4,p_5,p_6$，两个筛子抛出相同点数的概率为 $p_1^2+p_2^2+p_3^2+p_4^2+p_5^2+p_6^2$。根据第二章公式（书第 $38$ 页）$\\left(\\sum_{k=1}^{n}a_k\\right)\\left(\\sum_{k=1}^{n}b_k\\right)\\le n\\sum_{k=1}^{n}a_kb_k$（$a_1\\le\\cdots\\le a_n$ 且 $b_1\\le\\cdots\\le b_n$），得 $6(p_1^2+\\cdots+p_6^2)\\ge(p_1+\\cdots+p_6)^2$，故 $p_1^2+\\cdots+p_6^2\\ge(p_1+\\cdots+p_6)^2/6=1/6$，得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 42
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q043",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 43,
+    "stem": "设 $A$ 和 $B$ 是满足 $A\\cup B=\\Omega$ 的事件，证明 $\\Pr(\\omega\\in A\\cap B)=\\Pr(\\omega\\in A)\\Pr(\\omega\\in B)-\\Pr(\\omega\\notin A)\\Pr(\\omega\\notin B)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "等式成立；令 $p,q,r$ 为三部分概率并利用 $p+q+r=1$ 化简",
+    "translation": "",
+    "explanation": "令 $p$ 表示事件 $A$ 和事件 $B$ 同时发生的概率，$q$ 表示不出现事件 $A$ 的概率，$r$ 表示不出现事件 $B$ 的概率：$p=\\Pr(\\omega\\in A\\cap B)$，$q=\\Pr(\\omega\\notin A)$，$r=\\Pr(\\omega\\notin B)$，并且 $p+q+r=1$。原式转换为证明 $p=(p+r)(p+q)-qr$，右边 $=(p+r)(p+q)-qr=p^2+rp+pq+rq-qr=p(p+q+r)=p=$ 左边，原式得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 43
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q044",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 44,
+    "stem": "如果对所有 $k\\ge 0$ 有 $\\Pr(X=k)=e^{-\\mu}\\mu^k/k!$，就说随机变量 $X$ 服从均值为 $\\mu$ 的泊松分布。（a）这样一个随机变量的概率生成函数是什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$G_X(z)=e^{\\mu(z-1)}$",
+    "translation": "",
+    "explanation": "泊松分布的概率函数为 $P(X=k)=\\dfrac{e^{-\\mu}}{k!}\\mu^k$，故 $G_X(z)=\\sum_{k=0}^{\\infty}P(X=k)\\cdot z^k=e^{-\\mu}\\sum_{k=0}^{\\infty}\\dfrac{\\mu^k\\cdot z^k}{k!}=e^{-\\mu}\\sum_{k=0}^{\\infty}\\dfrac{(\\mu z)^k}{k!}=e^{-\\mu}\\cdot e^{\\mu z}=e^{\\mu(z-1)}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 44
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-math-cs-homework-q045",
+    "category": "sophomore-math-cs",
+    "groupId": "sophomore-math-cs-homework",
+    "groupTitle": "作业题汇总",
+    "numberInGroup": 45,
+    "stem": "如果对所有 $k\\ge 0$ 有 $\\Pr(X=k)=e^{-\\mu}\\mu^k/k!$，就说随机变量 $X$ 服从均值为 $\\mu$ 的泊松分布。（b）它的均值、方差以及其他累积量等于什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "均值为 $\\mu$，方差为 $\\mu$，各阶累积量均为 $\\mu$",
+    "translation": "",
+    "explanation": "由（a）概率生成函数 $G_X(z)=e^{\\mu(z-1)}$，均值 $EX=G_X'(1)=\\mu e^{\\mu(z-1)}|_{z=1}=\\mu$；$G_X''(1)=\\mu^2$，方差 $VX=G_X''(1)+G_X'(1)-(G_X'(1))^2=\\mu^2+\\mu-\\mu^2=\\mu$。累积量母函数为 $\\ln G_X(e^t)=\\mu(e^t-1)=\\mu\\sum_{k\\ge 1}t^k/k!$，故各阶累积量均为 $\\mu$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "homework.md",
+      "group": "作业题汇总",
+      "position": 45
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

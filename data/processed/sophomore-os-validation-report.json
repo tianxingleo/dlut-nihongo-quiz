@@ -1,0 +1,25 @@
+{
+  "category": "sophomore-os",
+  "papers": [
+    "exam-2018",
+    "exam-2024",
+    "exam-2025",
+    "exam-2026"
+  ],
+  "questions": 78,
+  "groups": [
+    "2018年期末A卷",
+    "2024年期末B卷（软件）",
+    "2025年期末B卷（软件）",
+    "2026年期末试题（2024级）"
+  ],
+  "questionTypes": {
+    "single": 43,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 35
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-04T10:42:09.033Z"
+}
