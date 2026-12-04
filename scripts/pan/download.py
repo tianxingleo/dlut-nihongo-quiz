@@ -1,0 +1,190 @@
+"""按精选规则下载题目原文件（不含课件/教材/视频/代码）。
+
+用法：
+  python -I scripts/pan/download.py --dry-run                    # 全课程试算（不下载）
+  python -I scripts/pan/download.py --course 数据结构 --dry-run  # 单课试算
+  python -I scripts/pan/download.py --course 数据结构与算法（软国）
+  python -I scripts/pan/download.py --all                        # 全量下载（约 2GB，按课断点续传）
+
+产物：
+  data/downloads/sophomore/<网盘课程名>/...   # 原文件（不入库，已忽略）
+  data/raw/sophomore/<课程键>/sources-manifest.json  # 清单（入库）
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from client import REPO_ROOT, ROOT_ID, download_file, load_token
+
+TREE_JSON = REPO_ROOT / "data" / "raw" / "pan" / "file-tree.json"
+MAPPING_JSON = REPO_ROOT / "data" / "raw" / "pan" / "course-mapping.json"
+STATUS_JSON = REPO_ROOT / "data" / "raw" / "pan" / "download-status.json"
+OVERRIDES_JSON = REPO_ROOT / "data" / "raw" / "pan" / "download-overrides.json"
+DOWNLOAD_ROOT = REPO_ROOT / "data" / "downloads" / "sophomore"
+
+# 路径命中任一即视为题目（目录名或文件名）
+INCLUDE_RE = re.compile(
+    r"exam|真题|试卷|学习通|test_|测试|exercise|练习|习题|作业|hw|上机|模拟|期中|期末"
+    r"|往年|自测|mock|quiz|试题|演習|期中期末题|期末突击|作业及答案|习题集|课后"
+    r"|答案补全|单词测试答案|学习通答案|answer_2018|anser_2018|回忆版|答案详解",
+    re.IGNORECASE,
+)
+# 路径命中任一即排除（优先级高于纳入；答案类文件除外，见下方）
+EXCLUDE_RE = re.compile(
+    r"ppt|ebook|教材|讲义|lecture|slide|video_|课件|课程心得|发表要求"
+    r"|工艺实践|实验报告|课程文件|复习笔记|公式总结|题库说明",
+    re.IGNORECASE,
+)
+# 文件名命中任一即排除
+EXCLUDE_FILE_RE = re.compile(r"^Thumbs\.db$|^\.~?\$|^\.DS_Store$", re.IGNORECASE)
+# 允许下载的后缀（zip 下载后需手工解包复查）
+ALLOWED_EXTS = {".pdf", ".doc", ".docx", ".md", ".txt", ".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tiff", ".tif", ".zip"}
+# 答案类文件即使在排除目录里也保留（如模电 ebook 下的习题解答）
+ANSWER_FILE_RE = re.compile(r"习题解答|习题答案|课后习题答案|作业.*答案|答案.*详解", re.IGNORECASE)
+
+
+def load_overrides() -> dict:
+    if OVERRIDES_JSON.exists():
+        return json.loads(OVERRIDES_JSON.read_text(encoding="utf-8"))
+    return {"include": {}, "exclude": {}}
+
+
+def wanted(course: str, path: str, name: str, overrides: dict) -> tuple[bool, str]:
+    for pat in overrides.get("exclude", {}).get(course, []):
+        if pat in path:
+            return False, f"单课排除:{pat}"
+    for pat in overrides.get("include", {}).get(course, []):
+        if pat in path:
+            return True, f"单课纳入:{pat}"
+    if EXCLUDE_FILE_RE.search(name):
+        return False, "临时/系统文件"
+    ext = Path(name).suffix.lower()
+    if ext not in ALLOWED_EXTS:
+        return False, f"后缀{ext or '无'}不在题目格式内"
+    if ANSWER_FILE_RE.search(name):
+        return True, "答案类文件保留"
+    if EXCLUDE_RE.search(path):
+        return False, "课件/教材/视频目录"
+    if INCLUDE_RE.search(path):
+        return True, "命中题目关键词"
+    return False, "未命中题目关键词"
+
+
+def course_key_of(name: str, mapping: dict) -> str | None:
+    for course in mapping.get("courses", []):
+        if course["name"] == name:
+            return course["category"]
+    return None
+
+
+def collect(course_node: dict, overrides: dict) -> tuple[list, list]:
+    name = course_node["name"]
+    picked, skipped = [], []
+    stack = [course_node]
+    while stack:
+        node = stack.pop()
+        for child in node.get("children", []):
+            if child.get("is_dir"):
+                stack.append(child)
+            else:
+                ok, reason = wanted(name, child["path"], child["name"], overrides)
+                (picked if ok else skipped).append({**child, "reason": reason})
+    return picked, skipped
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--course", default="", help="只处理网盘名包含该关键字的课程")
+    ap.add_argument("--all", action="store_true", help="全量下载（默认只试算）")
+    ap.add_argument("--dry-run", action="store_true", help="只列清单不下载")
+    args = ap.parse_args()
+
+    tree = json.loads(TREE_JSON.read_text(encoding="utf-8"))
+    mapping = json.loads(MAPPING_JSON.read_text(encoding="utf-8"))
+    overrides = load_overrides()
+    blocked_ids: set[str] = set()
+    if STATUS_JSON.exists():
+        try:
+            status = json.loads(STATUS_JSON.read_text(encoding="utf-8"))
+            blocked_ids = {f["id"] for f in status.get("blocked", [])}
+            print(f"已载入探测结论：{len(blocked_ids)} 个被拦文件将跳过", flush=True)
+        except (json.JSONDecodeError, KeyError):
+            pass
+
+    courses = tree["courses"]
+    if args.course:
+        courses = [c for c in courses if args.course in c["name"]]
+        if not courses:
+            raise SystemExit(f"没有匹配 --course={args.course} 的课程")
+    print(f"待处理 {len(courses)} 门课程", flush=True)
+
+    total_files = total_bytes = 0
+    for course in sorted(courses, key=lambda c: c["name"]):
+        name = course["name"]
+        key = course_key_of(name, mapping)
+        picked, skipped = collect(course, overrides)
+        size = sum(f["size"] for f in picked)
+        total_files += len(picked)
+        total_bytes += size
+        print(f"\n【{name}】→ {key or '（暂缓课，无课程键）'}", flush=True)
+        print(f"  纳入 {len(picked)} 个（{size / 1024 / 1024:.1f}MB），跳过 {len(skipped)} 个", flush=True)
+        for f in sorted(picked, key=lambda x: x["path"])[:40]:
+            rel = f["path"].split(f"/{name}/", 1)[1] if f"/{name}/" in f["path"] else f["path"]
+            print(f"    + {rel} ({f['size'] / 1024:.0f}KB) [{f['reason']}]", flush=True)
+        if len(picked) > 40:
+            print(f"    …还有 {len(picked) - 40} 个", flush=True)
+        if args.dry_run or not args.all and not args.course:
+            continue
+        if not key:
+            print("  暂缓课，跳过下载", flush=True)
+            continue
+        token = load_token()
+        dest_root = DOWNLOAD_ROOT / name
+        ok_count = fail_count = skip_count = blocked_count = 0
+        manifest = []
+        for f in sorted(picked, key=lambda x: x["path"]):
+            rel = f["path"].split(f"/{name}/", 1)[1] if f"/{name}/" in f["path"] else Path(f["path"]).name
+            dest = dest_root / rel
+            entry = {"path": f["path"], "name": f["name"], "id": f["id"], "size": f["size"], "local": str(dest.relative_to(REPO_ROOT))}
+            if f["id"] in blocked_ids:
+                entry["status"] = "blocked-skipped"
+                blocked_count += 1
+                manifest.append(entry)
+                continue
+            if dest.exists() and dest.stat().st_size == f["size"]:
+                skip_count += 1
+                entry["status"] = "exists"
+                manifest.append(entry)
+                continue
+            try:
+                download_file(ROOT_ID, f["id"], token, dest)
+                ok_count += 1
+                entry["status"] = "downloaded"
+            except Exception as exc:  # noqa: BLE001 - 单文件失败记账后继续
+                fail_count += 1
+                entry["status"] = f"failed: {exc}"[:200]
+                print(f"    ! 下载失败 {rel}：{exc}", flush=True)
+            manifest.append(entry)
+            time.sleep(0.1)
+        out_dir = REPO_ROOT / "data" / "raw" / "sophomore" / key
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "sources-manifest.json").write_text(
+            json.dumps({"course": name, "key": key, "files": manifest}, ensure_ascii=False, indent=1),
+            encoding="utf-8",
+        )
+        print(f"  下载完成：新增 {ok_count}，已存在 {skip_count}，被拦跳过 {blocked_count}，失败 {fail_count}", flush=True)
+
+    print(f"\n合计纳入 {total_files} 个文件，{total_bytes / 1024 / 1024 / 1024:.2f}GB", flush=True)
+    if args.dry_run or not (args.all or args.course):
+        print("试算模式，未下载。加 --course <课名> 下载单课，或 --all 全量下载。", flush=True)
+
+
+if __name__ == "__main__":
+    main()

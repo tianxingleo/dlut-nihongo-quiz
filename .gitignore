@@ -170,3 +170,6 @@ scripts/debug/_*.txt
 
 /test-results/
 /playwright-report/
+
+# 网盘原文件落盘（只留清单入库，原文件不入库）
+/data/downloads/

@@ -1,0 +1,754 @@
+{
+ "courses": [
+  {
+   "bank": "public/banks/sophomore/sophomore-ds-ruanguo-question-bank.json",
+   "category": "sophomore-ds-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-ds-ruanguo",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "数",
+   "name": "数据结构与算法（软国）",
+   "note": "试点：3 份真题 PDF + 22 张真题照片 + 6 份上机作业",
+   "priority": "P0",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 31,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-os-ruanguo-question-bank.json",
+   "category": "sophomore-os-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-os-ruanguo",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "操",
+   "name": "操作系统（软国）",
+   "note": "exam_2020/2021/2023 + exercise_2021 + hw",
+   "priority": "P1",
+   "sync": {
+    "downloaded": 13,
+    "blocked": 53,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-network-ruanguo-question-bank.json",
+   "category": "sophomore-network-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-network-ruanguo",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "网",
+   "name": "计算机网络（软国）",
+   "note": "exam_期中 + 直属真题 PDF + 上机题",
+   "priority": "P1",
+   "sync": {
+    "downloaded": 5,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-db-ruanguo-question-bank.json",
+   "category": "sophomore-db-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-db-ruanguo",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "库",
+   "name": "数据库系统（软国）",
+   "note": "exam + exercise + hw",
+   "priority": "P1",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 6,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-arch-ruanguo-question-bank.json",
+   "bankTitle": "历年真题与习题集",
+   "category": "sophomore-arch-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-arch-ruanguo",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "entry": "computer-organization",
+   "icon": "组",
+   "local": true,
+   "name": "计算机组成与结构（软国）",
+   "note": "试题 + 演習 + 复习讲义；与现有计算机组成题库注意去重",
+   "priority": "P1",
+   "sync": {
+    "downloaded": 5,
+    "blocked": 1,
+    "failed": 0
+   },
+   "treeGroup": "computer-organization"
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-discrete-ruanguo-question-bank.json",
+   "category": "sophomore-discrete-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-discrete-ruanguo",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "离",
+   "name": "离散数学（软国）",
+   "note": "真题目录 + 2024 真题 PDF",
+   "priority": "P1",
+   "sync": {
+    "downloaded": 2,
+    "blocked": 0,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-prob-ruanguo-question-bank.json",
+   "category": "sophomore-prob-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-prob-ruanguo",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "概",
+   "name": "概率与统计（软国）",
+   "note": "exam + hw",
+   "priority": "P1",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 16,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-numerical-ruanguo-question-bank.json",
+   "category": "sophomore-numerical-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-numerical-ruanguo",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "值",
+   "name": "数值分析（软国）",
+   "note": "模拟题 & ans + hw",
+   "priority": "P1",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 23,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-se-ruanguo-question-bank.json",
+   "category": "sophomore-se-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-se-ruanguo",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "软",
+   "name": "软件工程（软国）",
+   "note": "exam + 考试复习笔记",
+   "priority": "P1",
+   "sync": {
+    "downloaded": 4,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-mathphys-ruanguo-question-bank.json",
+   "category": "sophomore-mathphys-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-mathphys-ruanguo",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "数",
+   "name": "数学物理方法（软国）",
+   "note": "exam + hw_2025",
+   "priority": "P1",
+   "sync": {
+    "downloaded": 9,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-ds-question-bank.json",
+   "category": "sophomore-ds",
+   "data_dir": "data/raw/sophomore/sophomore-ds",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "数",
+   "name": "数据结构与算法",
+   "note": "直属 2014/2018/2019/2020/2022 试卷 + 参考答案 + exam 各年",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 8,
+    "blocked": 11,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-os-question-bank.json",
+   "category": "sophomore-os",
+   "data_dir": "data/raw/sophomore/sophomore-os",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "操",
+   "name": "操作系统",
+   "note": "2015-2026 期末真题系列 + 历年合集 + hw",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 12,
+    "blocked": 79,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-network-question-bank.json",
+   "category": "sophomore-network",
+   "data_dir": "data/raw/sophomore/sophomore-network",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "网",
+   "name": "计算机网络",
+   "note": "2018-2026 真题系列 + 名词解释",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 19,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-db-question-bank.json",
+   "category": "sophomore-db",
+   "data_dir": "data/raw/sophomore/sophomore-db",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "库",
+   "name": "数据库系统",
+   "note": "2018-2026 真题 + 上机 + 学习通测试/作业；SQL 平台与上机目录需复查",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 14,
+    "blocked": 49,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-arch-question-bank.json",
+   "category": "sophomore-arch",
+   "data_dir": "data/raw/sophomore/sophomore-arch",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "组",
+   "name": "计算机组织与结构",
+   "note": "2007-2026 中/双语真题 + 课本习题答案；与现有计组题库去重",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 4,
+    "blocked": 11,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-arch-lab-question-bank.json",
+   "category": "sophomore-arch-lab",
+   "data_dir": "data/raw/sophomore/sophomore-arch-lab",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "验",
+   "name": "计算机组成原理实验",
+   "note": "2017 实验报告 + 2018 拍照/文档答案；实验类，需筛选可出题部分",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 17,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-discrete-2-question-bank.json",
+   "category": "sophomore-discrete-2",
+   "data_dir": "data/raw/sophomore/sophomore-discrete-2",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "离",
+   "name": "离散数学2",
+   "note": "习题集 15 套 + 答案 + 2026 回忆版；测试目录需复查",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 2,
+    "blocked": 36,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-math-cs-question-bank.json",
+   "category": "sophomore-math-cs",
+   "data_dir": "data/raw/sophomore/sophomore-math-cs",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "基",
+   "name": "计算机数学基础",
+   "note": "2021/2022/2025/2026 期末；视频讲解跳过",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 4,
+    "blocked": 2,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-prob-question-bank.json",
+   "category": "sophomore-prob",
+   "data_dir": "data/raw/sophomore/sophomore-prob",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "概",
+   "name": "概率论与数理统计",
+   "note": "2012-2024 合集 + 各年真题 + 作业及答案；体量大，分批做",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 7,
+    "blocked": 84,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-security-question-bank.json",
+   "category": "sophomore-security",
+   "data_dir": "data/raw/sophomore/sophomore-security",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "安",
+   "name": "网络信息安全",
+   "note": "2017-2022 真题 + 辅导材料",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 14,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-physics-ruanguo-question-bank.json",
+   "category": "sophomore-physics-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-physics-ruanguo",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "物",
+   "name": "大学物理（软国）",
+   "note": "exam + hw",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 2,
+    "blocked": 27,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-physics-ruan-question-bank.json",
+   "category": "sophomore-physics-ruan",
+   "data_dir": "data/raw/sophomore/sophomore-physics-ruan",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "icon": "物",
+   "name": "大学物理（软）",
+   "note": "期中期末题 + 作业及答案详解 + 公式总结",
+   "priority": "P2",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 17,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-physics-a2-question-bank.json",
+   "category": "sophomore-physics-a2",
+   "data_dir": "data/raw/sophomore/sophomore-physics-a2",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "物",
+   "name": "大学物理A2",
+   "note": "exam + 学习通题库/单元检测 + 期末突击",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 18,
+    "blocked": 9,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-analog-question-bank.json",
+   "category": "sophomore-analog",
+   "data_dir": "data/raw/sophomore/sophomore-analog",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "模",
+   "name": "模拟电路",
+   "note": "题量小，先看目录再定",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 3,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-digital-question-bank.json",
+   "category": "sophomore-digital",
+   "data_dir": "data/raw/sophomore/sophomore-digital",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "数",
+   "name": "数字电路与系统",
+   "note": "exam + hw_2018",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 15,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-mcu-question-bank.json",
+   "category": "sophomore-mcu",
+   "data_dir": "data/raw/sophomore/sophomore-mcu",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "片",
+   "name": "单片机原理与应用",
+   "note": "exam_2022 + test_2024；lab 类跳过",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 13,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-fpga-question-bank.json",
+   "category": "sophomore-fpga",
+   "data_dir": "data/raw/sophomore/sophomore-fpga",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "芯",
+   "name": "FPGA理论实验课",
+   "note": "exam_2020；lab 类跳过",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 3,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-semiconductor-question-bank.json",
+   "category": "sophomore-semiconductor",
+   "data_dir": "data/raw/sophomore/sophomore-semiconductor",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "半",
+   "name": "半导体物理",
+   "note": "2020-2025 exam + hw 系列",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 10,
+    "blocked": 33,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-solid-question-bank.json",
+   "category": "sophomore-solid",
+   "data_dir": "data/raw/sophomore/sophomore-solid",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "固",
+   "name": "固体物理",
+   "note": "2019-2025 exam + hw 系列",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 2,
+    "blocked": 27,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-quantum-question-bank.json",
+   "category": "sophomore-quantum",
+   "data_dir": "data/raw/sophomore/sophomore-quantum",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "量",
+   "name": "量子力学",
+   "note": "exam；题量小",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 3,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-thermo-question-bank.json",
+   "category": "sophomore-thermo",
+   "data_dir": "data/raw/sophomore/sophomore-thermo",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "热",
+   "name": "热力学与统计物理",
+   "note": "exam + hw",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 13,
+    "blocked": 8,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-mathphys-eq-question-bank.json",
+   "category": "sophomore-mathphys-eq",
+   "data_dir": "data/raw/sophomore/sophomore-mathphys-eq",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "方",
+   "name": "数学物理方程",
+   "note": "exam_2020/2023 + hw_2020",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 6,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-microfab-question-bank.json",
+   "category": "sophomore-microfab",
+   "data_dir": "data/raw/sophomore/sophomore-microfab",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "工",
+   "name": "微电子工艺",
+   "note": "2025A 卷 + 回忆版 + 作业；直属文件",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 2,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-ic-env-question-bank.json",
+   "category": "sophomore-ic-env",
+   "data_dir": "data/raw/sophomore/sophomore-ic-env",
+   "direction": "physics",
+   "direction_name": "物理电子",
+   "icon": "集",
+   "name": "集成电路工艺与环境",
+   "note": "exam 下混入 900+ 课件截图，需手工精选真题与实验报告，暂缓批量",
+   "priority": "P4",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-english-3-question-bank.json",
+   "category": "sophomore-english-3",
+   "data_dir": "data/raw/sophomore/sophomore-english-3",
+   "direction": "general",
+   "direction_name": "语言思政",
+   "icon": "英",
+   "name": "大学英语3",
+   "note": "核查完毕：5 个源均为无题干答案代码与脚本，无可收录题目，本轮不建库",
+   "priority": "P3",
+   "sync": {
+    "downloaded": 5,
+    "blocked": 31,
+    "failed": 0
+   },
+   "empty": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-english-4-question-bank.json",
+   "category": "sophomore-english-4",
+   "data_dir": "data/raw/sophomore/sophomore-english-4",
+   "direction": "general",
+   "direction_name": "语言思政",
+   "icon": "英",
+   "name": "大学英语4（学术英语）",
+   "note": "核查完毕：2 个源均为无题干答案代码与考点词汇，无可收录题目，本轮不建库",
+   "priority": "P3",
+   "sync": {
+    "downloaded": 2,
+    "blocked": 0,
+    "failed": 0
+   },
+   "empty": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-english-ruanguo-question-bank.json",
+   "category": "sophomore-english-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-english-ruanguo",
+   "direction": "general",
+   "direction_name": "语言思政",
+   "icon": "英",
+   "name": "大学英语（软国）",
+   "note": "核查完毕：9 个源全是范文模板、无题干答案与听力依赖材料，无可收录题目，本轮不建库",
+   "priority": "P3",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 8,
+    "failed": 0
+   },
+   "local": true,
+   "empty": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-japanese-ruanguo-question-bank.json",
+   "category": "sophomore-japanese-ruanguo",
+   "data_dir": "data/raw/sophomore/sophomore-japanese-ruanguo",
+   "direction": "general",
+   "direction_name": "语言思政",
+   "icon": "日",
+   "name": "日语（软国）",
+   "note": "单词 + 听解解答；与现有日语题库去重，听力类看格式再定",
+   "priority": "P3",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 0,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-marx-question-bank.json",
+   "category": "sophomore-marx",
+   "data_dir": "data/raw/sophomore/sophomore-marx",
+   "direction": "general",
+   "direction_name": "语言思政",
+   "icon": "马",
+   "name": "马克思基本原理",
+   "note": "exam + 测试；与现有马原题库去重/合并",
+   "priority": "P3",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 25,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/sophomore/sophomore-mao-question-bank.json",
+   "category": "sophomore-mao",
+   "data_dir": "data/raw/sophomore/sophomore-mao",
+   "direction": "general",
+   "direction_name": "语言思政",
+   "icon": "毛",
+   "name": "毛泽东思想和中国特色社会主义理论体系概论",
+   "note": "2025 真题 + 历年真题资料；zip 需解包",
+   "priority": "P3",
+   "sync": {
+    "downloaded": 10,
+    "blocked": 24,
+    "failed": 0
+   }
+  },
+  {
+   "name": "Java高级编程与应用",
+   "category": "sophomore-java",
+   "direction": "software",
+   "direction_name": "软件核心",
+   "priority": "P2",
+   "icon": "J",
+   "bank": "public/banks/sophomore/sophomore-java-question-bank.json",
+   "data_dir": "data/raw/sophomore/sophomore-java",
+   "note": "网盘为空；本地 J2EE 合集：19 手拍真题 + 21 复习题",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 0,
+    "failed": 0
+   },
+   "local": true
+  },
+  {
+   "name": "人工智能基础",
+   "category": "ai-basics",
+   "direction": "junior",
+   "direction_name": "大三专业课",
+   "priority": "P5",
+   "icon": "智",
+   "bank": "public/ai-basics-question-bank.json",
+   "data_dir": "data/raw/sophomore/ai-basics",
+   "note": "非大二课；本地合集：2022 真题 + 慕课测试答案；首页单独成卡",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 0,
+    "failed": 0
+   },
+   "local": true
+  }
+ ],
+ "deferred": [
+  {
+   "name": "大数据导论",
+   "reason": "仅 1 份课程心得，无题目"
+  },
+  {
+   "name": "微电子工艺实践",
+   "reason": "仅教材 PDF，无题目"
+  },
+  {
+   "name": "数电实验",
+   "reason": "纯实验目录，无试卷/习题"
+  },
+  {
+   "name": "电路实验",
+   "reason": "纯实验目录，无试卷/习题"
+  },
+  {
+   "name": "大学物理实验",
+   "reason": "纯实验目录，无试卷/习题"
+  },
+  {
+   "name": "离散数学2026",
+   "reason": "仅课件与 5 篇笔记 md，无试卷；适合做笔记页，暂不做题库"
+  },
+  {
+   "name": "科技日语（软国）",
+   "reason": "仅课件与发表要求，无题目"
+  },
+  {
+   "name": "跨文化交流",
+   "reason": "仅课件，2018测试目录需复查"
+  }
+ ],
+ "entry": {
+  "groups": [
+   {
+    "key": "software",
+    "name": "软件核心"
+   },
+   {
+    "key": "physics",
+    "name": "物理电子"
+   },
+   {
+    "key": "general",
+    "name": "语言思政"
+   }
+  ],
+  "icon": "二",
+  "key": "sophomore",
+  "name": "大二基础必修"
+ },
+ "generated_at": "2026-12-04",
+ "source": "大工云盘 NAOSI 群组 /00课程资料/02大二基础必修课程（49 门，40 门有题目，9 门暂缓）"
+}

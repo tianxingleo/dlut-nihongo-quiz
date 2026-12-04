@@ -1,0 +1,236 @@
+{
+ "ai-basics": {
+  "files": [
+   "高级人工智能合集/人工智能基础/exam_2022_真题/人工智能期末2022.12.pdf",
+   "高级人工智能合集/人工智能基础/人工智能基础（徐秀娟 2022 年秋）慕课章节测试答案.pdf"
+  ],
+  "name": "人工智能基础",
+  "note": "非大二课，单独成卡；Notes与总复习为讲义，只做真题与慕课测试答案",
+  "ref_only": [
+   "高级人工智能合集/人工智能基础/Notes.pdf",
+   "高级人工智能合集/人工智能基础/ppt_2022_徐秀娟/人工智能基础-总复习.pdf"
+  ]
+ },
+ "sophomore-analog": {
+  "files": [
+   "数模电合集/2015模电期中.pdf",
+   "数模电合集/2016模电期末.pdf",
+   "数模电合集/2020模电期末.pdf",
+   "数模电合集/2021模电期末.pdf",
+   "数模电合集/2022模电期末.pdf",
+   "数模电合集/重点.pdf"
+  ],
+  "name": "模拟电路",
+  "note": "重点.pdf 先看内容再定收录"
+ },
+ "sophomore-arch-ruanguo": {
+  "files": [
+   "软国 大二课合集/ISE/计算机组成与结构/演習"
+  ],
+  "name": "计算机组成与结构（软国）",
+  "note": "目录，内有演习题"
+ },
+ "sophomore-db": {
+  "files": [],
+  "name": "数据库系统",
+  "note": "暂无本地补充"
+ },
+ "sophomore-db-ruanguo": {
+  "files": [
+   "软国 大二课合集/ISE/数据库系统/exam",
+   "软国 大二课合集/ISE/数据库系统/exercise",
+   "软国 大二课合集/ISE/数据库系统/hw"
+  ],
+  "name": "数据库系统（软国）",
+  "note": "网盘全被拦，本地为唯一来源"
+ },
+ "sophomore-digital": {
+  "files": [
+   "数模电合集/2017数模电期末.jpg",
+   "数模电合集/2020数模电期末参考答案.pdf",
+   "数模电合集/2021数模电参考答案.pdf"
+  ],
+  "name": "数字电路与系统",
+  "note": "答案与试卷配对收录"
+ },
+ "sophomore-discrete-2": {
+  "files": [
+   "离散数学1期末合集/2023-2024参考答案.pdf",
+   "离散数学1期末合集/离散 16？.pdf",
+   "离散数学1期末合集/离散 18.pdf",
+   "离散数学1期末合集/离散数学2025_11（24级期末）.pdf",
+   "离散数学1期末合集/离散数学期末2020_2023_2024.pdf",
+   "离散数学1期末合集/离散期末 15 16 20.pdf"
+  ],
+  "name": "离散数学2",
+  "note": "合集名为离散1，以卷面实际内容为准转写"
+ },
+ "sophomore-discrete-ruanguo": {
+  "files": [
+   "软国 大二课合集/ISE/离散数学/Review-final.pdf"
+  ],
+  "name": "离散数学（软国）",
+  "note": "其余 15 个为讲义，转写时核对，讲义不收"
+ },
+ "sophomore-ds": {
+  "files": [],
+  "name": "数据结构与算法",
+  "note": "暂无本地补充"
+ },
+ "sophomore-ds-ruanguo": {
+  "files": [],
+  "name": "数据结构与算法（软国）",
+  "note": "网盘全被拦且无本地补充，本轮跳过"
+ },
+ "sophomore-english-3": {
+  "files": [],
+  "name": "大学英语3",
+  "note": "暂无本地补充"
+ },
+ "sophomore-english-4": {
+  "files": [],
+  "name": "大学英语4（学术英语）",
+  "note": "暂无本地补充"
+ },
+ "sophomore-english-ruanguo": {
+  "files": [
+   "软国 大二课合集/ISE/英语/Exercise"
+  ],
+  "name": "大学英语（软国）",
+  "note": "网盘全被拦，本地为唯一来源；Presentation 与口语稿不收"
+ },
+ "sophomore-japanese-ruanguo": {
+  "files": [
+   "软国 大二课合集/ISE/日语/中级日语听解教程",
+   "软国 大二课合集/ISE/日语/大家的日语中级1单词.pdf",
+   "软国 大二课合集/ISE/日语/毎日聞き取り　解答.pdf"
+  ],
+  "name": "日语（软国）",
+  "note": "听解教程含音频只转文字部分，音频跳过"
+ },
+ "sophomore-math-cs": {
+  "files": [
+   "具体数学合集/2026年(2024级)计算机数学基础期末试题(主观题部分)(1).pdf",
+   "具体数学合集/具体数学2022期末真题回忆版 .pDf",
+   "具体数学合集/计数期末2021.pdf"
+  ],
+  "name": "计算机数学基础",
+  "note": "2026 主观题可能与网盘同名文件重复，转写时比对去重"
+ },
+ "sophomore-mathphys-ruanguo": {
+  "files": [],
+  "name": "数学物理方法（软国）",
+  "note": "网盘已全下载，无需本地补充"
+ },
+ "sophomore-microfab": {
+  "files": [],
+  "name": "微电子工艺",
+  "note": "暂无本地补充"
+ },
+ "sophomore-network": {
+  "files": [],
+  "name": "计算机网络",
+  "note": "暂无本地补充"
+ },
+ "sophomore-network-ruanguo": {
+  "files": [],
+  "name": "计算机网络（软国）",
+  "note": "网盘已全下载，无需本地补充"
+ },
+ "sophomore-numerical-ruanguo": {
+  "files": [
+   "软国 大二课合集/ISE/数值分析/hw",
+   "软国 大二课合集/ISE/数值分析/模拟题 & ans"
+  ],
+  "name": "数值分析（软国）",
+  "note": "网盘全被拦，本地为唯一来源"
+ },
+ "sophomore-os": {
+  "files": [],
+  "name": "操作系统",
+  "note": "暂无本地补充"
+ },
+ "sophomore-os-ruanguo": {
+  "files": [
+   "软国 大二课合集/ISE/操作系统/exam_2021",
+   "软国 大二课合集/ISE/操作系统/exercise_2021",
+   "软国 大二课合集/ISE/操作系统/hw"
+  ],
+  "name": "操作系统（软国）",
+  "note": "与网盘已下载部分比对去重"
+ },
+ "sophomore-physics-a2": {
+  "files": [
+   "大物A2合集/大物A2 23 24.pdf",
+   "大物A2合集/大物A2 平时作业答案.pdf",
+   "大物A2合集/大物A2期末 08-21.pdf"
+  ],
+  "name": "大学物理A2",
+  "note": "与网盘已下载部分比对去重"
+ },
+ "sophomore-physics-ruanguo": {
+  "files": [
+   "软国 大二课合集/ISE/大学物理/exam",
+   "软国 大二课合集/ISE/大学物理/hw"
+  ],
+  "name": "大学物理（软国）",
+  "note": "与网盘已下载部分比对去重"
+ },
+ "sophomore-prob": {
+  "files": [
+   "概统期末合集/2013-概率论与数理统计答案.pdf",
+   "概统期末合集/2014-概率论与数理统计答案.pdf",
+   "概统期末合集/2015-概率论与数理统计答案.pdf",
+   "概统期末合集/2016-概率论与数理统计答案.pdf",
+   "概统期末合集/2025年(2024级)概率论与数理统计期末试题回忆版 (1).pdf",
+   "概统期末合集/2026年(2025级)概率论与数理统计期末试题.pdf",
+   "概统期末合集/概率与统计A2012-2024考试题.pdf",
+   "概统期末合集/概统期末答案 19202223.docx"
+  ],
+  "name": "概率论与数理统计",
+  "note": "答案与试题配对收录"
+ },
+ "sophomore-prob-ruanguo": {
+  "files": [
+   "软国 大二课合集/ISE/概率与统计/exam",
+   "软国 大二课合集/ISE/概率与统计/hw"
+  ],
+  "name": "概率与统计（软国）",
+  "note": "网盘全被拦，本地为唯一来源；概统合集的A卷如属软国也一并看"
+ },
+ "sophomore-se-ruanguo": {
+  "files": [],
+  "name": "软件工程（软国）",
+  "note": "网盘已全下载，无需本地补充"
+ },
+ "sophomore-security": {
+  "files": [],
+  "name": "网络信息安全",
+  "note": "网盘全被拦且无本地补充，本轮跳过"
+ },
+ "sophomore-semiconductor": {
+  "files": [],
+  "name": "半导体物理",
+  "note": "暂无本地补充"
+ },
+ "sophomore-solid": {
+  "files": [],
+  "name": "固体物理",
+  "note": "暂无本地补充"
+ },
+ "sophomore-thermo": {
+  "files": [],
+  "name": "热力学与统计物理",
+  "note": "暂无本地补充"
+ },
+ "sophomore-java": {
+  "name": "Java高级编程与应用",
+  "files": [
+   "J2EE合集/exam_19_手拍真题",
+   "J2EE合集/exam_21_复习/复习题",
+   "J2EE合集/exam_21_复习/复习笔记/J2EE 期末复习参考（1-20题）.pdf",
+   "J2EE合集/exam_21_复习/考试大纲.txt"
+  ],
+  "note": "网盘为空，本地为唯一来源；源代码与笔记类不收"
+ }
+}
