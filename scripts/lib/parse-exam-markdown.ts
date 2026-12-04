@@ -37,15 +37,17 @@ export interface ParseOptions {
 }
 
 /**
- * 选项/答案允许的字母。**到 E 为止**：多选题实测有 5 个选项（ABCDE）。
+ * 选项/答案允许的字母。**到 J 为止**（10 个选项；大二真题实测有 7 选项的选择题）。
  *
  * 以前这里是写死的 `[A-D]`，两个后果（用户 2026-09-22 报的"多选题题型不对 / 答案不显示"）：
  *   1. 第 5 个选项（E）被当成题干正文吞掉；
  *   2. 答案正则只捕获**一个**字母 —— `**正确答案：AC 甲、丙**` 解析成 `answerKey='A'`，
  *      `answerText='C 甲、丙'`；于是 `answerKey.length > 1` 永远不成立，
  *      **多选题在站上永远是单选**，正确答案也少了后半个。
+ *
+ * 不要再往 Z 扩：英文题干里以 `X. ` 开头的行会被误吞成选项，J 已覆盖真实试卷。
  */
-const LETTERS = 'A-E'
+const LETTERS = 'A-J'
 const OPTION_TEST = new RegExp(`^[${LETTERS}][\\.\\s、]`)
 const OPTION_CAPTURE = new RegExp(`^([${LETTERS}])[\\.\\s、]+(.+)`)
 /**
@@ -55,8 +57,8 @@ const OPTION_CAPTURE = new RegExp(`^([${LETTERS}])[\\.\\s、]+(.+)`)
  * `**正确答案：对 2分 劳动是创造价值的唯一源泉…**`。省略时 answerKey 为空、
  * 答案进 answerText（站上的填空题就是拿它比对/展示的）。
  */
-const ANSWER_BOLD = new RegExp(`\\*\\*正确答案[：:]\\s*([${LETTERS}]{1,5})?\\s*(.+?)\\*\\*`)
-const ANSWER_PLAIN = new RegExp(`正确答案[：:]\\s*([${LETTERS}]{1,5})\\s*(\\S+)`)
+const ANSWER_BOLD = new RegExp(`\\*\\*正确答案[：:]\\s*([${LETTERS}]{1,10})?\\s*(.+?)\\*\\*`)
+const ANSWER_PLAIN = new RegExp(`正确答案[：:]\\s*([${LETTERS}]{1,10})\\s*(\\S+)`)
 /** S4 找不到答案时写的占位，不是答案 */
 const PENDING_ANSWER = /^[（(]?\s*待补\s*[）)]?$/
 

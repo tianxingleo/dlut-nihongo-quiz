@@ -36,13 +36,13 @@ GROUP_HDR = re.compile(r"^## 题组([一二三四五六七八九十])[：:]")
 # 块内查找版：**不能带 `^`**！解析端用的是 `block.matchAll(/## 题组…/g)`（:225/:365），
 # 一个题块里除了自己的内容还夹着"下一题的题组标题"，带锚点就会一个都找不到。
 GROUP_IN_BLOCK = re.compile(r"## 题组([一二三四五六七八九十])[：:]")
-# 选项/答案允许的字母：**到 E 为止**（多选题实测有 5 个选项），且答案可以是多个字母
-# （`**正确答案：AC 甲、丙**`）；字母部分**可省略** —— 主观题/填空题的答案是一段文本
-# （`**正确答案：对 2分 …**`）。与 `scripts/lib/parse-exam-markdown.ts` 一字对齐。
-OPTION_LINE = re.compile(r"^([A-E])[\.\s、]+(.+)")
-OPTION_TEST = re.compile(r"^[A-E][\.\s、]")
-ANSWER_BOLD = re.compile(r"\*\*正确答案[：:]\s*([A-E]{1,5})?\s*(.+?)\*\*")
-ANSWER_PLAIN = re.compile(r"正确答案[：:]\s*([A-E]{1,5})\s*(\S+)")
+# 选项/答案允许的字母：**到 J 为止**（10 个选项；大二真题实测有 7 选项的选择题），
+# 答案可以是多个字母（`**正确答案：AC 甲、丙**`）；字母部分**可省略** —— 主观题/填空题
+# 的答案是一段文本（`**正确答案：对 2分 …**`）。与 `scripts/lib/parse-exam-markdown.ts` 一字对齐。
+OPTION_LINE = re.compile(r"^([A-J])[\.\s、]+(.+)")
+OPTION_TEST = re.compile(r"^[A-J][\.\s、]")
+ANSWER_BOLD = re.compile(r"\*\*正确答案[：:]\s*([A-J]{1,10})?\s*(.+?)\*\*")
+ANSWER_PLAIN = re.compile(r"正确答案[：:]\s*([A-J]{1,10})\s*(\S+)")
 PENDING_ANSWER = re.compile(r"^[（(]?\s*待补\s*[）)]?$")
 
 
@@ -194,13 +194,13 @@ def parse_like_parser(content: str) -> tuple[list[dict], list[dict]]:
 
         options: list[dict] = []
         for line in option_lines:
-            match = OPTION_LINE.match(re.sub(r"^([A-E])[\.\s、]+", r"\1 ", line))
+            match = OPTION_LINE.match(re.sub(r"^([A-J])[\.\s、]+", r"\1 ", line))
             if match:
                 options.append({"key": match.group(1), "text": match.group(2).strip()})
 
         if not options and exp_section:
             for line in exp_section.split("\n"):
-                match = OPTION_LINE.match(re.sub(r"^([A-E])[\.\s、]+", r"\1 ", line.strip()))
+                match = OPTION_LINE.match(re.sub(r"^([A-J])[\.\s、]+", r"\1 ", line.strip()))
                 if match:
                     options.append({"key": match.group(1), "text": match.group(2).strip()})
 
