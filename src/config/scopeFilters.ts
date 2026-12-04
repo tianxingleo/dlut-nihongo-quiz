@@ -1,5 +1,5 @@
 /**
- * 往年卷的**范围筛选**配置。
+ * 题库的**范围筛选**配置。
  *
  * 有些试卷横跨多个学期（比如综合日语3的期末卷里混着期中范围的题），
  * 这里给它们各划一个「期末范围」子集，收录规则：
@@ -118,9 +118,93 @@ const JP_3_2024_FINAL: ScopeFilter = {
   ],
 }
 
+const numbers = (count: number) => Array.from({ length: count }, (_, i) => i + 1)
+const section = (prefix: string, count: number) => numbers(count).map((i) => `${prefix}-${i}`)
+
+const workbookLessonIds = [
+  ...section('lesson-44-1', 9),
+  ...section('lesson-44-3', 8),
+  ...['a', 'b', 'c', 'd', 'e', 'g'].map((letter) => `lesson-44-5-${letter}`),
+  ...section('lesson-45-1', 8),
+  ...section('lesson-45-4', 5),
+  ...[4, 6, 7, 8, 6].flatMap((count, i) => section(`lesson-46-${i + 1}`, count)),
+  'lesson-47-1-1',
+  'lesson-47-1-2',
+  ...[8, 4, 7, 3, 5].flatMap((count, i) => section(`lesson-47-${i + 2}`, count)),
+  ...section('lesson-48-1', 11),
+  ...section('lesson-48-2', 7),
+  ...section('lesson-48-4', 3),
+  ...section('lesson-48-5', 5),
+  'lesson-48-6-1',
+  'lesson-48-6-2',
+  'lesson-48-6-4',
+  ...[6, 9, 7].flatMap((count, i) => section(`lesson-49-${i + 1}`, count)),
+  ...[1, 5, 6].map((i) => `lesson-50-1-${i}`),
+  ...[8, 6, 6, 7].flatMap((count, i) => section(`lesson-50-${i + 2}`, count)),
+  ...Array.from('abcdef', (letter) => `lesson-50-6-${letter}`),
+]
+
+const workbookReviewIds = [
+  // 43～50：样态「そう」归第43课。排除单独考它的题，以及与第46课考点分空作答的题。
+  ...[1, 2, 3, 5, 6, 8, 9, 11, 12, 14].map((i) => `review-43-1-${i}`),
+  ...[1, 2, 3, 5, 6, 8, 9, 10, 11, 12, 13, 14].map((i) => `review-43-3-${i}`),
+  ...section('review-43-4', 8),
+  ...section('review-43-5', 7),
+  ...[1, 3, 4, 5, 7, 8, 9, 10].map((i) => `review-43-6-${i}`),
+  // 26～50：按空格和选项判断，排除仅考授受、被动、条件等旧课内容的题。
+  ...[
+    '1-1',
+    '1-2',
+    '1-8',
+    '1-9',
+    '1-14',
+    '3-3',
+    '3-5',
+    '3-10',
+    '3-11',
+    '3-13',
+    '3-14',
+    '3-15',
+    '4-14',
+    '4-18',
+    '4-19',
+    '6-6',
+    '6-10',
+    '7-5',
+    '7-8',
+  ].map((id) => `review-26-${id}`),
+]
+
+const homeworkIds = [
+  ...['44-3', '44-4', '44-5', '45-3', '46-1', '46-3'].map((id) => `lesson-${id}`),
+  ...[8, 9, 14, 19, 20, 21, 22, 23, 25, 26, 27, 46].map((i) => `review-k-${i}`),
+  ...['47-1', '48-1', '48-2', '48-3', '49-1', '49-4', '49-6', '50-2', '50-6', '50-7'].map(
+    (id) => `lesson-${id}`,
+  ),
+  ...[
+    1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 25, 26, 27, 28, 29, 30, 31,
+    32,
+  ].map((i) => `review-l-${i}`),
+  // 総復習的综合选词题混有独立的旧课空位，留在原作业组练习。
+  ...[2, 7, 8, 9, 10, 14, 39, 43, 44, 45, 46, 48, 50, 55, 56].map((i) => `final-review-${i}`),
+]
+
+function grammarScope(category: Category, ids: string[]): ScopeFilter {
+  return {
+    key: 'grammar-44-50',
+    label: '第44–50课语法专项',
+    desc: '按实际考点筛选分课题与复习题',
+    questionIds: ids.map((id) => `${category}-${id}`),
+  }
+}
+
 export const SCOPE_FILTERS: Partial<Record<Category, ScopeFilter[]>> = {
   'jp-3-2022': [JP_3_2022_FINAL],
   'jp-3-2024': [JP_3_2024_FINAL],
+  'japanese3-workbook': [
+    grammarScope('japanese3-workbook', [...workbookLessonIds, ...workbookReviewIds]),
+  ],
+  'japanese3-homework': [grammarScope('japanese3-homework', homeworkIds)],
 }
 
 /** 取某个分类下配置的所有范围（没有就返回空数组） */

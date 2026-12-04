@@ -374,6 +374,16 @@ export const CATEGORIES: CategoryMeta[] = [
     groupViewHint: '全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。',
   },
   {
+    key: 'japanese3-final-grammar',
+    short: '第44–50课语法专项（自编）',
+    long: '综合日语3 · 第44–50课语法专项（自编）',
+    desc: '35道单选题 · 按课练习句型、活用和敬语',
+    icon: '文',
+    bankFile: 'japanese3-final-grammar-question-bank.json',
+    groupOrder: Array.from({ length: 7 }, (_, i) => `lesson-${i + 44}`),
+    groupViewTitle: '按课练习',
+  },
+  {
     key: 'japanese3-final-vocabulary',
     short: '期末单词（第44–50课，自编）',
     long: '综合日语3 · 期末单词（第44–50课，自编）',
@@ -412,7 +422,7 @@ export const CATEGORIES: CategoryMeta[] = [
     ],
     groupViewTitle: '按作业练习',
     groupViewHint:
-      '保留学习通原题号。第44–46课和復習K的答案已对照学习通核对，其余采用整理版参考答案。',
+      '保留学习通原题号。復習L和総復習的填空题已改成单选，多空题选择一组答案。第44–46课和復習K的答案已对照学习通核对，其余采用整理版参考答案。',
   },
   {
     key: 'japanese3-workbook',

@@ -350,7 +350,7 @@ function startGroupQuiz(
   router.push({ path: '/quiz', query: params })
 }
 
-/** 按范围练习（往年卷的期末范围子集）：错题/未做取全科统计与范围的交集 */
+/** 按范围练习：错题/未做取全科统计与范围的交集 */
 function startScopeQuiz(
   scopeKey: string,
   mode: 'sequential' | 'random' | 'wrong' | 'untouched',

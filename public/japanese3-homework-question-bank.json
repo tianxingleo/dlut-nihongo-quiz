@@ -2782,23 +2782,28 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 1,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "例：火事(の)場合は、すぐ 119番に 連絡して ください。  \n（１）変な におい①しますね。ごみ②燃えて いるようです。",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "が"
-        ]
+        "key": "A",
+        "text": "① を ／ ② が"
       },
       {
-        "answers": [
-          "が"
-        ]
+        "key": "B",
+        "text": "① が ／ ② が"
+      },
+      {
+        "key": "C",
+        "text": "① が ／ ② を"
+      },
+      {
+        "key": "D",
+        "text": "① を ／ ② を"
       }
     ],
-    "answerKey": "が／が",
-    "answerText": "が／が",
+    "answerKey": "B",
+    "answerText": "① が ／ ② が",
     "translation": "",
     "explanation": "「においがする」表示闻到某种气味；「ごみが燃えている」中的「が」标记燃烧的主体。闻到气味后用「ようです」推测垃圾正在燃烧。",
     "grammarPoints": [],
@@ -2823,23 +2828,28 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 2,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（２）息子は ことし 高校①卒業して、富士大学②入学しました。",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "を"
-        ]
+        "key": "A",
+        "text": "① に ／ ② に"
       },
       {
-        "answers": [
-          "に"
-        ]
+        "key": "B",
+        "text": "① を ／ ② を"
+      },
+      {
+        "key": "C",
+        "text": "① を ／ ② に"
+      },
+      {
+        "key": "D",
+        "text": "① に ／ ② を"
       }
     ],
-    "answerKey": "を／に",
-    "answerText": "を／に",
+    "answerKey": "C",
+    "answerText": "① を ／ ② に",
     "translation": "",
     "explanation": "「学校を卒業する」用「を」标记毕业离开的学校；「大学に入学する」用「に」标记进入的学校。",
     "grammarPoints": [],
@@ -2864,23 +2874,28 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 3,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（３）母は 妹①塾②通わせて います。",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "を"
-        ]
+        "key": "A",
+        "text": "① が ／ ② に"
       },
       {
-        "answers": [
-          "に"
-        ]
+        "key": "B",
+        "text": "① を ／ ② を"
+      },
+      {
+        "key": "C",
+        "text": "① が ／ ② を"
+      },
+      {
+        "key": "D",
+        "text": "① を ／ ② に"
       }
     ],
-    "answerKey": "を／に",
-    "answerText": "を／に",
+    "answerKey": "D",
+    "answerText": "① を ／ ② に",
     "translation": "",
     "explanation": "「妹を塾に通わせる」表示让妹妹去补习班。「通う」为不及物动词，常用「人を場所に通わせる」表示让某人长期前往某地。",
     "grammarPoints": [],
@@ -2905,23 +2920,28 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 4,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（４）わたしは 息子①犬の 世話②させました。",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "に"
-        ]
+        "key": "A",
+        "text": "① に ／ ② を"
       },
       {
-        "answers": [
-          "を"
-        ]
+        "key": "B",
+        "text": "① を ／ ② を"
+      },
+      {
+        "key": "C",
+        "text": "① に ／ ② に"
+      },
+      {
+        "key": "D",
+        "text": "① を ／ ② に"
       }
     ],
-    "answerKey": "に／を",
-    "answerText": "に／を",
+    "answerKey": "A",
+    "answerText": "① に ／ ② を",
     "translation": "",
     "explanation": "原句是「息子が犬の世話をする」；变成使役后，被使役者用「に」，原有宾语仍用「を」，即让儿子照顾狗。",
     "grammarPoints": [],
@@ -2946,17 +2966,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 5,
-    "questionType": "fill",
-    "stem": "（５）どうぞ この いす①お掛け ください。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（５）どうぞ この いす（　）お掛け ください。",
+    "options": [
       {
-        "answers": [
-          "に"
-        ]
+        "key": "A",
+        "text": "を"
+      },
+      {
+        "key": "B",
+        "text": "に"
+      },
+      {
+        "key": "C",
+        "text": "の"
+      },
+      {
+        "key": "D",
+        "text": "と"
       }
     ],
-    "answerKey": "に",
+    "answerKey": "B",
     "answerText": "に",
     "translation": "",
     "explanation": "「いすに掛ける」表示坐在椅子上，用「に」标记落座的位置。「お掛けください」表示请坐。",
@@ -2982,17 +3012,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 6,
-    "questionType": "fill",
-    "stem": "（６）IMC①勤めて おります。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（６）IMC（　）勤めて おります。",
+    "options": [
       {
-        "answers": [
-          "に"
-        ]
+        "key": "A",
+        "text": "を"
+      },
+      {
+        "key": "B",
+        "text": "が"
+      },
+      {
+        "key": "C",
+        "text": "に"
+      },
+      {
+        "key": "D",
+        "text": "と"
       }
     ],
-    "answerKey": "に",
+    "answerKey": "C",
     "answerText": "に",
     "translation": "",
     "explanation": "「会社に勤める」表示在某公司任职，任职单位用「に」。「勤めております」是「勤めています」的郑重、自谦表达。",
@@ -3018,17 +3058,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 7,
-    "questionType": "fill",
-    "stem": "例：会社に「遅れます →（遅れる）」場合は、連絡して ください。  \n（１）小川さんの お母さんは ことし「80歳です →①」はずです。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "例：会社に「遅れます →（遅れる）」場合は、連絡して ください。  \n（１）小川さんの お母さんは ことし「80歳です →（　）」はずです。",
+    "options": [
       {
-        "answers": [
-          "80歳の"
-        ]
+        "key": "A",
+        "text": "80歳だ"
+      },
+      {
+        "key": "B",
+        "text": "80歳な"
+      },
+      {
+        "key": "C",
+        "text": "80歳で"
+      },
+      {
+        "key": "D",
+        "text": "80歳の"
       }
     ],
-    "answerKey": "80歳の",
+    "answerKey": "D",
     "answerText": "80歳の",
     "translation": "",
     "explanation": "「はず」是名词性质的形式名词，前接名词时用「名词＋の＋はず」。因此「80歳です」变为「80歳のはずです」，意为按理今年应当80岁。",
@@ -3054,17 +3104,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 8,
-    "questionType": "fill",
-    "stem": "（２）彼は あした「暇です →①」はずです。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（２）彼は あした「暇です →（　）」はずです。",
+    "options": [
       {
-        "answers": [
-          "暇な"
-        ]
+        "key": "A",
+        "text": "暇な"
+      },
+      {
+        "key": "B",
+        "text": "暇の"
+      },
+      {
+        "key": "C",
+        "text": "暇に"
+      },
+      {
+        "key": "D",
+        "text": "暇だ"
       }
     ],
-    "answerKey": "暇な",
+    "answerKey": "A",
     "answerText": "暇な",
     "translation": "",
     "explanation": "形容动词修饰「はず」时用「な」，因此是「暇なはずです」，表示按理明天应该有空。",
@@ -3090,17 +3150,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 9,
-    "questionType": "fill",
-    "stem": "（３）部長の 奥さんは「ダンスの先生です →①」そうです。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（３）部長の 奥さんは「ダンスの先生です →（　）」そうです。",
+    "options": [
       {
-        "answers": [
-          "ダンスの先生だ"
-        ]
+        "key": "A",
+        "text": "ダンスの先生な"
+      },
+      {
+        "key": "B",
+        "text": "ダンスの先生だ"
+      },
+      {
+        "key": "C",
+        "text": "ダンスの先生の"
+      },
+      {
+        "key": "D",
+        "text": "ダンスの先生に"
       }
     ],
-    "answerKey": "ダンスの先生だ",
+    "answerKey": "B",
     "answerText": "ダンスの先生だ",
     "translation": "",
     "explanation": "传闻「そうです」接普通形。名词谓语的肯定普通形保留「だ」，故为「ダンスの先生だそうです」，即听说是舞蹈老师。",
@@ -3126,17 +3196,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 10,
-    "questionType": "fill",
-    "stem": "（４）電気が 消えて いますね。林さんは「留守です →①」ようです。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（４）電気が 消えて いますね。林さんは「留守です →（　）」ようです。",
+    "options": [
       {
-        "answers": [
-          "留守の"
-        ]
+        "key": "A",
+        "text": "留守だ"
+      },
+      {
+        "key": "B",
+        "text": "留守な"
+      },
+      {
+        "key": "C",
+        "text": "留守の"
+      },
+      {
+        "key": "D",
+        "text": "留守に"
       }
     ],
-    "answerKey": "留守の",
+    "answerKey": "C",
     "answerText": "留守の",
     "translation": "",
     "explanation": "推测「ようです」前，名词要用「名词＋の」。因此为「留守のようです」，表示根据灯没亮推测林先生不在家。",
@@ -3162,17 +3242,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 11,
-    "questionType": "fill",
-    "stem": "（５）どうも コピー機の 調子が「悪いです →①」ようです。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（５）どうも コピー機の 調子が「悪いです →（　）」ようです。",
+    "options": [
       {
-        "answers": [
-          "悪い"
-        ]
+        "key": "A",
+        "text": "悪いな"
+      },
+      {
+        "key": "B",
+        "text": "悪く"
+      },
+      {
+        "key": "C",
+        "text": "悪いの"
+      },
+      {
+        "key": "D",
+        "text": "悪い"
       }
     ],
-    "answerKey": "悪い",
+    "answerKey": "D",
     "answerText": "悪い",
     "translation": "",
     "explanation": "形容词直接以普通形连接「ようです」，不加「だ／の」。故为「調子が悪いようです」，表示机器似乎状态不佳。",
@@ -3198,17 +3288,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 12,
-    "questionType": "fill",
-    "stem": "（６）この 洗濯機は 古すぎて、修理するのは「無理です →①」ようです。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（６）この 洗濯機は 古すぎて、修理するのは「無理です →（　）」ようです。",
+    "options": [
       {
-        "answers": [
-          "無理な"
-        ]
+        "key": "A",
+        "text": "無理な"
+      },
+      {
+        "key": "B",
+        "text": "無理だ"
+      },
+      {
+        "key": "C",
+        "text": "無理に"
+      },
+      {
+        "key": "D",
+        "text": "無理で"
       }
     ],
-    "answerKey": "無理な",
+    "answerKey": "A",
     "answerText": "無理な",
     "translation": "",
     "explanation": "形容动词接「ようです」时用「な」，故为「無理なようです」，意思是这台洗衣机太旧，似乎无法修理。",
@@ -3234,23 +3334,28 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 13,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（７）お名前を お「呼びます →①」しますので、しばらく あちらで お「待ちます →②」ください。",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "呼び"
-        ]
+        "key": "A",
+        "text": "① 呼んで ／ ② 待ち"
       },
       {
-        "answers": [
-          "待ち"
-        ]
+        "key": "B",
+        "text": "① 呼び ／ ② 待ち"
+      },
+      {
+        "key": "C",
+        "text": "① 呼び ／ ② 待って"
+      },
+      {
+        "key": "D",
+        "text": "① 呼んで ／ ② 待って"
       }
     ],
-    "answerKey": "呼び／待ち",
-    "answerText": "呼び／待ち",
+    "answerKey": "B",
+    "answerText": "① 呼び ／ ② 待ち",
     "translation": "",
     "explanation": "「お＋动词ます形词干＋します」用于自谦自己的动作；「お＋词干＋ください」用于礼貌请求对方。分别是「お呼びします」「お待ちください」。",
     "grammarPoints": [],
@@ -3275,17 +3380,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 14,
-    "questionType": "fill",
-    "stem": "（８）ご主人は 何時ごろ お「戻ります →①」に なりますか。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（８）ご主人は 何時ごろ お「戻ります →（　）」に なりますか。",
+    "options": [
       {
-        "answers": [
-          "戻り"
-        ]
+        "key": "A",
+        "text": "戻って"
+      },
+      {
+        "key": "B",
+        "text": "戻る"
+      },
+      {
+        "key": "C",
+        "text": "戻り"
+      },
+      {
+        "key": "D",
+        "text": "戻られ"
       }
     ],
-    "answerKey": "戻り",
+    "answerKey": "C",
     "answerText": "戻り",
     "translation": "",
     "explanation": "尊敬句型为「お＋动词ます形词干＋になります」。去掉「戻ります」的「ます」，得到「お戻りになります」。",
@@ -3311,17 +3426,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 15,
-    "questionType": "fill",
-    "stem": "（９）雑誌で 読んだんですが、1958年に インスタントラーメンが「発明します →①」そうですね。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（９）雑誌で 読んだんですが、1958年に インスタントラーメンが「発明します →（　）」そうですね。",
+    "options": [
       {
-        "answers": [
-          "発明された"
-        ]
+        "key": "A",
+        "text": "発明した"
+      },
+      {
+        "key": "B",
+        "text": "発明させた"
+      },
+      {
+        "key": "C",
+        "text": "発明されて"
+      },
+      {
+        "key": "D",
+        "text": "発明された"
       }
     ],
-    "answerKey": "発明された",
+    "answerKey": "D",
     "answerText": "発明された",
     "translation": "",
     "explanation": "方便面是被发明的事物，因此把「発明する」改为被动「発明される」；1958年是过去，变成「発明された」，再接传闻「そうです」。",
@@ -3347,17 +3472,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 16,
-    "questionType": "fill",
-    "stem": "（１０）頭が 痛いので、「帰ります →①」て いただけませんか。  \n……いいですよ。お大事に。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（１０）頭が 痛いので、「帰ります →（　）」て いただけませんか。  \n……いいですよ。お大事に。",
+    "options": [
       {
-        "answers": [
-          "帰らせ"
-        ]
+        "key": "A",
+        "text": "帰らせ"
+      },
+      {
+        "key": "B",
+        "text": "帰り"
+      },
+      {
+        "key": "C",
+        "text": "帰れて"
+      },
+      {
+        "key": "D",
+        "text": "帰させ"
       }
     ],
-    "answerKey": "帰らせ",
+    "answerKey": "A",
     "answerText": "帰らせ",
     "translation": "",
     "explanation": "请求允许自己做某事用「使役て形＋いただけませんか」。完整表达是「帰らせていただけませんか」。题干已有「て」，空内只填「帰らせ」。",
@@ -3383,17 +3518,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 17,
-    "questionType": "fill",
-    "stem": "例１：故障の 原因は わかりましたか。  \n……いいえ。今「調べます →（調べているところ）」です。  \n例２：日本の 生活に もう 慣れましたか。  \n……いいえ。先月「来ます →（来たばかり）」ですから。  \n（１）いい アパートが 見つかりましたか。  \n……いいえ。今「探します →①」です。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "例１：故障の 原因は わかりましたか。  \n……いいえ。今「調べます →（調べているところ）」です。  \n例２：日本の 生活に もう 慣れましたか。  \n……いいえ。先月「来ます →（来たばかり）」ですから。  \n（１）いい アパートが 見つかりましたか。  \n……いいえ。今「探します →（　）」です。",
+    "options": [
       {
-        "answers": [
-          "探しているところ"
-        ]
+        "key": "A",
+        "text": "探したところ"
+      },
+      {
+        "key": "B",
+        "text": "探しているところ"
+      },
+      {
+        "key": "C",
+        "text": "探すところ"
+      },
+      {
+        "key": "D",
+        "text": "探していたばかり"
       }
     ],
-    "answerKey": "探しているところ",
+    "answerKey": "B",
     "answerText": "探しているところ",
     "translation": "",
     "explanation": "「动词ている＋ところです」表示正在进行。题干有「今」，并说尚未找到公寓，故为正在寻找。",
@@ -3419,17 +3564,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 18,
-    "questionType": "fill",
-    "stem": "（２）ちょっと お茶でも 飲みませんか。  \n……いいですね。たった今 仕事が「終わります →①」です。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（２）ちょっと お茶でも 飲みませんか。  \n……いいですね。たった今 仕事が「終わります →（　）」です。",
+    "options": [
       {
-        "answers": [
-          "終わったところ"
-        ]
+        "key": "A",
+        "text": "終わるところ"
+      },
+      {
+        "key": "B",
+        "text": "終わっているばかり"
+      },
+      {
+        "key": "C",
+        "text": "終わったところ"
+      },
+      {
+        "key": "D",
+        "text": "終わるばかり"
       }
     ],
-    "answerKey": "終わったところ",
+    "answerKey": "C",
     "answerText": "終わったところ",
     "translation": "",
     "explanation": "「动词た形＋ところです」表示刚刚完成；「たった今」强调就在刚才，故为「仕事が終わったところです」。",
@@ -3455,17 +3610,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 19,
-    "questionType": "fill",
-    "stem": "（３）大学は どうですか。  \n……「入学します →①」なので、まだ よく わかりません。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（３）大学は どうですか。  \n……「入学します →（　）」なので、まだ よく わかりません。",
+    "options": [
       {
-        "answers": [
-          "入学したばかり"
-        ]
+        "key": "A",
+        "text": "入学するところ"
+      },
+      {
+        "key": "B",
+        "text": "入学するばかり"
+      },
+      {
+        "key": "C",
+        "text": "入学しているばかり"
+      },
+      {
+        "key": "D",
+        "text": "入学したばかり"
       }
     ],
-    "answerKey": "入学したばかり",
+    "answerKey": "D",
     "answerText": "入学したばかり",
     "translation": "",
     "explanation": "「动词た形＋ばかり」表示说话人主观上认为刚发生不久。刚入学、还不了解学校情况，因此用「入学したばかり」。",
@@ -3491,17 +3656,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 20,
-    "questionType": "fill",
-    "stem": "（４）試合は もう 始まりましたか。  \n……いいえ。ちょうど 今から「始まります →①」です。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（４）試合は もう 始まりましたか。  \n……いいえ。ちょうど 今から「始まります →（　）」です。",
+    "options": [
       {
-        "answers": [
-          "始まるところ"
-        ]
+        "key": "A",
+        "text": "始まるところ"
+      },
+      {
+        "key": "B",
+        "text": "始まったところ"
+      },
+      {
+        "key": "C",
+        "text": "始まったばかり"
+      },
+      {
+        "key": "D",
+        "text": "始まっているところ"
       }
     ],
-    "answerKey": "始まるところ",
+    "answerKey": "A",
     "answerText": "始まるところ",
     "translation": "",
     "explanation": "「动词辞书形＋ところです」表示即将开始；「今から」表明比赛尚未开始、马上就要开始。",
@@ -3527,17 +3702,27 @@
     "groupId": "review-l",
     "groupTitle": "復習L",
     "numberInGroup": 21,
-    "questionType": "fill",
-    "stem": "（５）あの 方は どなたですか。  \n……すみません。さっき 名前を「聞きます →①」なのに、もう 忘れて しまいました。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（５）あの 方は どなたですか。  \n……すみません。さっき 名前を「聞きます →（　）」なのに、もう 忘れて しまいました。",
+    "options": [
       {
-        "answers": [
-          "聞いたばかり"
-        ]
+        "key": "A",
+        "text": "聞くところ"
+      },
+      {
+        "key": "B",
+        "text": "聞いたばかり"
+      },
+      {
+        "key": "C",
+        "text": "聞いているところ"
+      },
+      {
+        "key": "D",
+        "text": "聞くばかり"
       }
     ],
-    "answerKey": "聞いたばかり",
+    "answerKey": "B",
     "answerText": "聞いたばかり",
     "translation": "",
     "explanation": "「聞いたばかりなのに」表示明明刚听说却已经忘记，突出时间短与结果之间的反差。题干已有「なのに」，空内不再加「な」。",
@@ -4611,28 +4796,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 27,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（１）日本語を（例：勉強する）ために、日本へ 来ました。  \n「みんなの 学校」で 勉強して います。先生は①のが 上手で、説明は とても②やすいです。「会話」は 本を③ないで 言えるように、何回も 練習します。  \n选词：勉強します（例句已使用）／見ます／わかります／教えます",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "教える"
-        ]
+        "key": "A",
+        "text": "① 教えます ／ ② わかり ／ ③ 見"
       },
       {
-        "answers": [
-          "わかり"
-        ]
+        "key": "B",
+        "text": "① 教える ／ ② わかる ／ ③ 見"
       },
       {
-        "answers": [
-          "見"
-        ]
+        "key": "C",
+        "text": "① 教える ／ ② わかり ／ ③ 見て"
+      },
+      {
+        "key": "D",
+        "text": "① 教える ／ ② わかり ／ ③ 見"
       }
     ],
-    "answerKey": "教える／わかり／見",
-    "answerText": "教える／わかり／見",
+    "answerKey": "D",
+    "answerText": "① 教える ／ ② わかり ／ ③ 見",
     "translation": "",
     "explanation": "第一空用「教えるのが上手」把教书这件事名词化；第二空「ます形词干＋やすい」为「わかりやすい」，表示容易理解；第三空题干已有「ないで」，「見ないで」表示不看书，所以只填「見」。",
     "grammarPoints": [],
@@ -4657,44 +4842,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 28,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（２）小川さんに「ミラーさん、会話の 先生に①いただけませんか。」と②。6月に 日本語の 試験に③ので、教えて④と 思って います。お茶を⑤ながら、いろいろ⑥つもりです。  \n选词：あげます／合格します／頼みます／なります／飲みます／話します",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "なって"
-        ]
+        "key": "A",
+        "text": "① なって ／ ② 頼まれました ／ ③ 合格したい ／ ④ あげよう ／ ⑤ 飲み ／ ⑥ 話す"
       },
       {
-        "answers": [
-          "頼まれました"
-        ]
+        "key": "B",
+        "text": "① なる ／ ② 頼まれました ／ ③ 合格したい ／ ④ あげます ／ ⑤ 飲み ／ ⑥ 話す"
       },
       {
-        "answers": [
-          "合格したい"
-        ]
+        "key": "C",
+        "text": "① なって ／ ② 頼ませました ／ ③ 合格したい ／ ④ あげよう ／ ⑤ 飲んで ／ ⑥ 話す"
       },
       {
-        "answers": [
-          "あげよう",
-          "あげたい"
-        ]
-      },
-      {
-        "answers": [
-          "飲み"
-        ]
-      },
-      {
-        "answers": [
-          "話す"
-        ]
+        "key": "D",
+        "text": "① なって ／ ② 頼まれました ／ ③ 合格したいです ／ ④ あげよう ／ ⑤ 飲み ／ ⑥ 話して"
       }
     ],
-    "answerKey": "なって／頼まれました／合格したい／あげよう／飲み／話す",
-    "answerText": "なって／頼まれました／合格したい／あげよう／飲み／話す",
+    "answerKey": "A",
+    "answerText": "① なって ／ ② 頼まれました ／ ③ 合格したい ／ ④ あげよう ／ ⑤ 飲み ／ ⑥ 話す",
     "translation": "",
     "explanation": "小川请米勒当会话老师，米勒转述为「小川さんに～と頼まれました」，故第二空用被动。第一空「なっていただけませんか」是请对方担任老师。第三空「合格したいので」说明小川想通过考试；第四空「教えてあげようと思っています」表示米勒打算教小川；第五空接「ながら」取词干「飲み」；第六空「つもり」前接辞书形「話す」。依上下文也可有「教えてあげたいと思っています」等表达；这里给出最符合意向句型练习的参考组合。",
     "grammarPoints": [],
@@ -4719,30 +4888,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 29,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（３）小川さんは 来月 大阪の 本社に①そうです。  \nご家族は 東京に②ようです。小川さんは 料理を③と 言って いました。  \n选词：転勤します／習います／残ります",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "転勤する"
-        ]
+        "key": "A",
+        "text": "① 転勤します ／ ② 残る ／ ③ 習う"
       },
       {
-        "answers": [
-          "残る"
-        ]
+        "key": "B",
+        "text": "① 転勤する ／ ② 残る ／ ③ 習う"
       },
       {
-        "answers": [
-          "習う",
-          "習いたい",
-          "習うつもりだ"
-        ]
+        "key": "C",
+        "text": "① 転勤する ／ ② 残り ／ ③ 習う"
+      },
+      {
+        "key": "D",
+        "text": "① 転勤する ／ ② 残る ／ ③ 習います"
       }
     ],
-    "answerKey": "転勤する／残る／習う",
-    "answerText": "転勤する／残る／習う",
+    "answerKey": "B",
+    "answerText": "① 転勤する ／ ② 残る ／ ③ 習う",
     "translation": "",
     "explanation": "「転勤するそうです」用普通形接传闻，表示听说将调到大阪；「残るようです」表示家人似乎留在东京；「習うと言っていました」用普通形转述将学习做饭。末空也可依想表达的意思写「習いたい」「習うつもりだ」，但会加入原题未明示的愿望或打算，因此主答案选最直接的「習う」。",
     "grammarPoints": [],
@@ -4767,29 +4934,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 30,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（４）日本料理が①ように なりたいです。それで、1週間に 2回 料理教室に②のに、なかなか 上手に なりません。どう③、上手に なりますか。  \n选词：通います／します／作ります",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "作れる"
-        ]
+        "key": "A",
+        "text": "① 作れて ／ ② 通っている ／ ③ すれば"
       },
       {
-        "answers": [
-          "通っている",
-          "通う"
-        ]
+        "key": "B",
+        "text": "① 作れる ／ ② 通います ／ ③ すれば"
       },
       {
-        "answers": [
-          "すれば"
-        ]
+        "key": "C",
+        "text": "① 作れる ／ ② 通っている ／ ③ すれば"
+      },
+      {
+        "key": "D",
+        "text": "① 作れる ／ ② 通っている ／ ③ したらば"
       }
     ],
-    "answerKey": "作れる／通っている／すれば",
-    "answerText": "作れる／通っている／すれば",
+    "answerKey": "C",
+    "answerText": "① 作れる ／ ② 通っている ／ ③ すれば",
     "translation": "",
     "explanation": "「作れるようになりたい」表示希望变得能够做日本菜，第一空用可能形。一直每周两次上课却不见进步，用「通っているのに」突出持续情况与结果的反差；「どうすれば」表示怎样做才会变好。第二空「通っている」是推荐答案；「通う」在表示习惯时也可成立。",
     "grammarPoints": [],
@@ -4814,33 +4980,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 31,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（５）あしたは シュミットさんの 送別会です。きょうは シュミットさんに あげる プレゼントを①来ました。会場には「シュミットさん、ありがとう。お元気で。」と②紙が③あります。シュミットさんが 好きな ビールを たくさん④おきましょう。  \n选词：買います／書きます／はります／冷やします",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "買って"
-        ]
+        "key": "A",
+        "text": "① 買い ／ ② 書いた ／ ③ はって ／ ④ 冷やした"
       },
       {
-        "answers": [
-          "書いた"
-        ]
+        "key": "B",
+        "text": "① 買って ／ ② 書いて ／ ③ はって ／ ④ 冷やして"
       },
       {
-        "answers": [
-          "はって"
-        ]
+        "key": "C",
+        "text": "① 買って ／ ② 書いた ／ ③ はる ／ ④ 冷やして"
       },
       {
-        "answers": [
-          "冷やして"
-        ]
+        "key": "D",
+        "text": "① 買って ／ ② 書いた ／ ③ はって ／ ④ 冷やして"
       }
     ],
-    "answerKey": "買って／書いた／はって／冷やして",
-    "answerText": "買って／書いた／はって／冷やして",
+    "answerKey": "D",
+    "answerText": "① 買って ／ ② 書いた ／ ③ はって ／ ④ 冷やして",
     "translation": "",
     "explanation": "「買って来ました」表示买了再带来；「～と書いた紙」是写着告别语的纸，「書いた」修饰「紙」；「紙がはってあります」表示纸已被贴好；「冷やしておきましょう」表示提前把啤酒冰好。第四空之后已有「おきましょう」，只填到「て」。",
     "grammarPoints": [],
@@ -4865,38 +5026,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 32,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（６）今 空港に①ところです。松本部長は 課長を 駅まで 迎えに②と おっしゃいました。ですから、課長が 迎えに③くださって いる はずです。初めて IMCの 課長に お④します。上手に あいさつが⑤か どうか 心配です。  \n选词：行きます／来ます／着きます／できます／会います",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "着いた"
-        ]
+        "key": "A",
+        "text": "① 着いた ／ ② 行かせる ／ ③ 来て ／ ④ 会い ／ ⑤ できる"
       },
       {
-        "answers": [
-          "行かせる"
-        ]
+        "key": "B",
+        "text": "① 着いて ／ ② 行かせる ／ ③ 来て ／ ④ 会って ／ ⑤ できる"
       },
       {
-        "answers": [
-          "来て"
-        ]
+        "key": "C",
+        "text": "① 着いた ／ ② 行かせて ／ ③ 来て ／ ④ 会い ／ ⑤ できます"
       },
       {
-        "answers": [
-          "会い"
-        ]
-      },
-      {
-        "answers": [
-          "できる"
-        ]
+        "key": "D",
+        "text": "① 着いた ／ ② 行かせる ／ ③ 来る ／ ④ 会い ／ ⑤ できる"
       }
     ],
-    "answerKey": "着いた／行かせる／来て／会い／できる",
-    "answerText": "着いた／行かせる／来て／会い／できる",
+    "answerKey": "A",
+    "answerText": "① 着いた ／ ② 行かせる ／ ③ 来て ／ ④ 会い ／ ⑤ できる",
     "translation": "",
     "explanation": "「着いたところ」表示刚到；部长说要安排课长去接人，用「課長を迎えに行かせる」，所以第二空是使役形。以被接者为视点，课长“来接我”用「来てくださっている」；「お会いします」是自谦的见面表达；「できるかどうか」表示能否顺利问候。题干先写空港、后写駅，地点不一致，疑为原题笔误，不影响这些变形。",
     "grammarPoints": [],
@@ -4921,17 +5072,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 33,
-    "questionType": "fill",
-    "stem": "例：「暗いです → 暗く」なりましたから、電気を つけて ください。  \n（１）どうして パーティーに 行かないんですか。  \n……気分が「悪いです →①」んです。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "例：「暗いです → 暗く」なりましたから、電気を つけて ください。  \n（１）どうして パーティーに 行かないんですか。  \n……気分が「悪いです →（　）」んです。",
+    "options": [
       {
-        "answers": [
-          "悪い"
-        ]
+        "key": "A",
+        "text": "悪いな"
+      },
+      {
+        "key": "B",
+        "text": "悪い"
+      },
+      {
+        "key": "C",
+        "text": "悪いだ"
+      },
+      {
+        "key": "D",
+        "text": "悪く"
       }
     ],
-    "answerKey": "悪い",
+    "answerKey": "B",
     "answerText": "悪い",
     "translation": "",
     "explanation": "解释原因的「んです」前接普通形，形容词「悪い」保持原形。完整句是「気分が悪いんです」，即因为身体不舒服。",
@@ -4957,23 +5118,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 34,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（２）給料も「高いです →①」し、仕事も「楽です →②」し、ずっと この 会社で 働く つもりです。",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "高い"
-        ]
+        "key": "A",
+        "text": "① 高く ／ ② 楽だ"
       },
       {
-        "answers": [
-          "楽だ"
-        ]
+        "key": "B",
+        "text": "① 高い ／ ② 楽な"
+      },
+      {
+        "key": "C",
+        "text": "① 高い ／ ② 楽だ"
+      },
+      {
+        "key": "D",
+        "text": "① 高く ／ ② 楽な"
       }
     ],
-    "answerKey": "高い／楽だ",
-    "answerText": "高い／楽だ",
+    "answerKey": "C",
+    "answerText": "① 高い ／ ② 楽だ",
     "translation": "",
     "explanation": "列举理由的「し」接普通形；形容词用「高いし」，形容动词用「楽だし」。意思是工资高、工作又轻松，所以打算一直在这家公司工作。",
     "grammarPoints": [],
@@ -4998,17 +5164,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 35,
-    "questionType": "fill",
-    "stem": "（３）国際会議は 5月の「初めごろです →①」予定です。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（３）国際会議は 5月の「初めごろです →（　）」予定です。",
+    "options": [
       {
-        "answers": [
-          "初めごろの"
-        ]
+        "key": "A",
+        "text": "初めごろな"
+      },
+      {
+        "key": "B",
+        "text": "初めごろで"
+      },
+      {
+        "key": "C",
+        "text": "初めごろだ"
+      },
+      {
+        "key": "D",
+        "text": "初めごろの"
       }
     ],
-    "answerKey": "初めごろの",
+    "answerKey": "D",
     "answerText": "初めごろの",
     "translation": "",
     "explanation": "「予定」前的名词用「の」修饰，因此「初めごろです」改为「初めごろの予定です」。本句表示国际会议预计在5月初左右举行。",
@@ -5034,17 +5210,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 36,
-    "questionType": "fill",
-    "stem": "（４）イーさんは 新年会が「楽しみです →①」と 言って いました。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（４）イーさんは 新年会が「楽しみです →（　）」と 言って いました。",
+    "options": [
       {
-        "answers": [
-          "楽しみだ"
-        ]
+        "key": "A",
+        "text": "楽しみだ"
+      },
+      {
+        "key": "B",
+        "text": "楽しみな"
+      },
+      {
+        "key": "C",
+        "text": "楽しみの"
+      },
+      {
+        "key": "D",
+        "text": "楽しみであるだ"
       }
     ],
-    "answerKey": "楽しみだ",
+    "answerKey": "A",
     "answerText": "楽しみだ",
     "translation": "",
     "explanation": "「と言っていました」前引用普通形。形容动词或名词性质的「楽しみです」在肯定普通形中用「楽しみだ」。",
@@ -5070,17 +5256,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 37,
-    "questionType": "fill",
-    "stem": "（５）空が 暗いですから、午後は「雨です →①」かも しれません。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（５）空が 暗いですから、午後は「雨です →（　）」かも しれません。",
+    "options": [
       {
-        "answers": [
-          "雨"
-        ]
+        "key": "A",
+        "text": "雨だ"
+      },
+      {
+        "key": "B",
+        "text": "雨"
+      },
+      {
+        "key": "C",
+        "text": "雨の"
+      },
+      {
+        "key": "D",
+        "text": "雨な"
       }
     ],
-    "answerKey": "雨",
+    "answerKey": "B",
     "answerText": "雨",
     "translation": "",
     "explanation": "「かもしれません」前的名词不保留肯定判断的「だ」。因此是「雨かもしれません」，不是「雨だかもしれません」。",
@@ -5106,17 +5302,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 38,
-    "questionType": "fill",
-    "stem": "（６）いちばん「大切です →①」のは きれいな 水と 空気です。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（６）いちばん「大切です →（　）」のは きれいな 水と 空気です。",
+    "options": [
       {
-        "answers": [
-          "大切な"
-        ]
+        "key": "A",
+        "text": "大切だ"
+      },
+      {
+        "key": "B",
+        "text": "大切に"
+      },
+      {
+        "key": "C",
+        "text": "大切な"
+      },
+      {
+        "key": "D",
+        "text": "大切で"
       }
     ],
-    "answerKey": "大切な",
+    "answerKey": "C",
     "answerText": "大切な",
     "translation": "",
     "explanation": "「の」将前面的描述名词化；形容动词连接这个「の」时用「な」，所以「大切なの」表示重要的东西或事情。",
@@ -5142,18 +5348,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 39,
-    "questionType": "fill",
-    "stem": "（７）この 説明書は「複雑です →①」、よく わかりません。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（７）この 説明書は「複雑です →（　）」、よく わかりません。",
+    "options": [
       {
-        "answers": [
-          "複雑すぎて",
-          "複雑で"
-        ]
+        "key": "A",
+        "text": "複雑なすぎて"
+      },
+      {
+        "key": "B",
+        "text": "複雑くすぎて"
+      },
+      {
+        "key": "C",
+        "text": "複雑にすぎて"
+      },
+      {
+        "key": "D",
+        "text": "複雑すぎて"
       }
     ],
-    "answerKey": "複雑すぎて",
+    "answerKey": "D",
     "answerText": "複雑すぎて",
     "translation": "",
     "explanation": "「形容动词词干＋すぎる」表示过于……；再用「て」连接结果，形成「複雑すぎて、よくわかりません」，即说明书太复杂，所以看不懂。「複雑で」也能造出通顺句，但主答案按过度程度的练习意图处理。",
@@ -5179,17 +5394,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 40,
-    "questionType": "fill",
-    "stem": "（８）「おいしいです →①」か どうか、食べて みます。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（８）「おいしいです →（　）」か どうか、食べて みます。",
+    "options": [
       {
-        "answers": [
-          "おいしい"
-        ]
+        "key": "A",
+        "text": "おいしい"
+      },
+      {
+        "key": "B",
+        "text": "おいしいな"
+      },
+      {
+        "key": "C",
+        "text": "おいしいの"
+      },
+      {
+        "key": "D",
+        "text": "おいしく"
       }
     ],
-    "answerKey": "おいしい",
+    "answerKey": "A",
     "answerText": "おいしい",
     "translation": "",
     "explanation": "「かどうか」表示是否，形容词直接用普通形「おいしい」连接；「食べてみます」表示吃一下试试，看看是否好吃。",
@@ -5215,17 +5440,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 41,
-    "questionType": "fill",
-    "stem": "（９）こちらの かばんは いかがですか。  \n……これは 書類を 入れるのに「いいです →①」そうですね。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（９）こちらの かばんは いかがですか。  \n……これは 書類を 入れるのに「いいです →（　）」そうですね。",
+    "options": [
       {
-        "answers": [
-          "よさ"
-        ]
+        "key": "A",
+        "text": "いい"
+      },
+      {
+        "key": "B",
+        "text": "よさ"
+      },
+      {
+        "key": "C",
+        "text": "よいの"
+      },
+      {
+        "key": "D",
+        "text": "いいな"
       }
     ],
-    "answerKey": "よさ",
+    "answerKey": "B",
     "answerText": "よさ",
     "translation": "",
     "explanation": "题干已经给出「そうですね」，空内只填「よさ」。「いい」连接样态「そうだ」时有特殊变化：いい→よさそうだ。不能再填「よさそう」，否则会重复「そう」。",
@@ -5251,18 +5486,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 42,
-    "questionType": "fill",
-    "stem": "（１０）この 薬は「苦いです →①」、飲めません。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（１０）この 薬は「苦いです →（　）」、飲めません。",
+    "options": [
       {
-        "answers": [
-          "苦くて",
-          "苦すぎて"
-        ]
+        "key": "A",
+        "text": "苦いて"
+      },
+      {
+        "key": "B",
+        "text": "苦くで"
+      },
+      {
+        "key": "C",
+        "text": "苦くて"
+      },
+      {
+        "key": "D",
+        "text": "苦いで"
       }
     ],
-    "answerKey": "苦くて",
+    "answerKey": "C",
     "answerText": "苦くて",
     "translation": "",
     "explanation": "形容词用「い→くて」连接原因与结果：「苦くて、飲めません」即太苦，喝不下。若强调“过于苦”，「苦すぎて」也可成立；此处选常规原因连接形式。",
@@ -5288,17 +5532,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 43,
-    "questionType": "fill",
-    "stem": "（１１）山田さんは 中国に 住んで いましたから、中国語が「上手です →①」はずです。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（１１）山田さんは 中国に 住んで いましたから、中国語が「上手です →（　）」はずです。",
+    "options": [
       {
-        "answers": [
-          "上手な"
-        ]
+        "key": "A",
+        "text": "上手だ"
+      },
+      {
+        "key": "B",
+        "text": "上手に"
+      },
+      {
+        "key": "C",
+        "text": "上手で"
+      },
+      {
+        "key": "D",
+        "text": "上手な"
       }
     ],
-    "answerKey": "上手な",
+    "answerKey": "D",
     "answerText": "上手な",
     "translation": "",
     "explanation": "形容动词连接「はず」时用「な」：「上手なはずです」表示有在中国生活过的依据，按理中文应该很好。",
@@ -5324,17 +5578,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 44,
-    "questionType": "fill",
-    "stem": "（１２）運動会は「中止です →①」ようです。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（１２）運動会は「中止です →（　）」ようです。",
+    "options": [
       {
-        "answers": [
-          "中止の"
-        ]
+        "key": "A",
+        "text": "中止の"
+      },
+      {
+        "key": "B",
+        "text": "中止だ"
+      },
+      {
+        "key": "C",
+        "text": "中止な"
+      },
+      {
+        "key": "D",
+        "text": "中止に"
       }
     ],
-    "answerKey": "中止の",
+    "answerKey": "A",
     "answerText": "中止の",
     "translation": "",
     "explanation": "名词接推测「ようです」时用「の」，因此为「中止のようです」，表示运动会似乎取消了。不要与传闻「中止だそうです」混淆。",
@@ -5360,17 +5624,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 45,
-    "questionType": "fill",
-    "stem": "（１３）テレビの 音を「小さい →①」して ください。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（１３）テレビの 音を「小さい →（　）」して ください。",
+    "options": [
       {
-        "answers": [
-          "小さく"
-        ]
+        "key": "A",
+        "text": "小さい"
+      },
+      {
+        "key": "B",
+        "text": "小さく"
+      },
+      {
+        "key": "C",
+        "text": "小さに"
+      },
+      {
+        "key": "D",
+        "text": "小さな"
       }
     ],
-    "answerKey": "小さく",
+    "answerKey": "B",
     "answerText": "小さく",
     "translation": "",
     "explanation": "「形容词く形＋する」表示人为使某状态改变。「音を小さくする」即把声音调小。",
@@ -5396,17 +5670,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 46,
-    "questionType": "fill",
-    "stem": "（１４）結婚したら、必ず 彼女を「幸せ →①」します。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（１４）結婚したら、必ず 彼女を「幸せ →（　）」します。",
+    "options": [
       {
-        "answers": [
-          "幸せに"
-        ]
+        "key": "A",
+        "text": "幸せな"
+      },
+      {
+        "key": "B",
+        "text": "幸せく"
+      },
+      {
+        "key": "C",
+        "text": "幸せに"
+      },
+      {
+        "key": "D",
+        "text": "幸せだ"
       }
     ],
-    "answerKey": "幸せに",
+    "answerKey": "C",
     "answerText": "幸せに",
     "translation": "",
     "explanation": "「形容动词词干＋に＋する」表示使某人或某物变成某状态。「彼女を幸せにします」即让她幸福。",
@@ -5432,17 +5716,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 47,
-    "questionType": "fill",
-    "stem": "例：林さんは 一人で 着物を 着る ことが できますか。  \n……いいえ、できません。  \n→ 林さんは 一人で 着物が（着られません）。  \n（１）きのう お借リした 本、ありがとう ございました。  \n……えっ、もう 全部 読んだんですか。  \n→ きのう 借リた 本を もう 読んで①。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "例：林さんは 一人で 着物を 着る ことが できますか。  \n……いいえ、できません。  \n→ 林さんは 一人で 着物が（着られません）。  \n（１）きのう お借リした 本、ありがとう ございました。  \n……えっ、もう 全部 読んだんですか。  \n→ きのう 借リた 本を もう 読んで（　）。",
+    "options": [
       {
-        "answers": [
-          "しまったんですか"
-        ]
+        "key": "A",
+        "text": "しまうんでしたか"
+      },
+      {
+        "key": "B",
+        "text": "しまってしまうでしたか"
+      },
+      {
+        "key": "C",
+        "text": "しまいましたんですか"
+      },
+      {
+        "key": "D",
+        "text": "しまったんですか"
       }
     ],
-    "answerKey": "しまったんですか",
+    "answerKey": "D",
     "answerText": "しまったんですか",
     "translation": "",
     "explanation": "原句表示惊讶地询问是否已全部读完，用「読んでしまったんですか」。题干已有「読んで」，只填后半部分；「てしまう」突出全部完成。",
@@ -5468,17 +5762,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 48,
-    "questionType": "fill",
-    "stem": "（２）テレビの ニュースで 雪で 新幹線が 止まったと 言って いましたね。  \n……ええ、すごい 雪だそうですね。  \n→ ニュースに よると 雪で 新幹線が①。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（２）テレビの ニュースで 雪で 新幹線が 止まったと 言って いましたね。  \n……ええ、すごい 雪だそうですね。  \n→ ニュースに よると 雪で 新幹線が（　）。",
+    "options": [
       {
-        "answers": [
-          "止まったそうです"
-        ]
+        "key": "A",
+        "text": "止まったそうです"
+      },
+      {
+        "key": "B",
+        "text": "止まりそうです"
+      },
+      {
+        "key": "C",
+        "text": "止まっただそうです"
+      },
+      {
+        "key": "D",
+        "text": "止まりましたそうです"
       }
     ],
-    "answerKey": "止まったそうです",
+    "answerKey": "A",
     "answerText": "止まったそうです",
     "translation": "",
     "explanation": "「ニュースによると」提示消息来源，后接传闻「普通形＋そうです」。过去停运用「止まった」，整句意为据新闻说新干线因雪停运了。",
@@ -5504,18 +5808,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 49,
-    "questionType": "fill",
-    "stem": "（３）どう したんですか。服が 汚れて いますよ。  \n……子どもが わたしの 服を 汚して しまったんです。  \n→ わたしは 子どもに①。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（３）どう したんですか。服が 汚れて いますよ。  \n……子どもが わたしの 服を 汚して しまったんです。  \n→ わたしは 子どもに（　）。",
+    "options": [
       {
-        "answers": [
-          "服を汚されてしまったんです",
-          "服を汚されてしまいました"
-        ]
+        "key": "A",
+        "text": "服を汚してしまったんです"
+      },
+      {
+        "key": "B",
+        "text": "服を汚されてしまったんです"
+      },
+      {
+        "key": "C",
+        "text": "服が汚してしまったんです"
+      },
+      {
+        "key": "D",
+        "text": "服を汚させてしまったんです"
       }
     ],
-    "answerKey": "服を汚されてしまったんです",
+    "answerKey": "B",
     "answerText": "服を汚されてしまったんです",
     "translation": "",
     "explanation": "把「子どもがわたしの服を汚す」改为以受影响者「わたし」为主语的受害被动：「わたしは子どもに服を汚される」。用「てしまったんです」保留遗憾与解释语气。礼貌叙述也可写「服を汚されてしまいました」。",
@@ -5541,17 +5854,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 50,
-    "questionType": "fill",
-    "stem": "（４）日本へ 来た ばかりの とき、大変だったでしよう。  \n……ええ。でも、皆さんに 親切に して いただきました。  \n→ 皆さんが①。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（４）日本へ 来た ばかりの とき、大変だったでしよう。  \n……ええ。でも、皆さんに 親切に して いただきました。  \n→ 皆さんが（　）。",
+    "options": [
       {
-        "answers": [
-          "親切にしてくださいました"
-        ]
+        "key": "A",
+        "text": "親切にしていただきました"
+      },
+      {
+        "key": "B",
+        "text": "親切にしてもらいました"
+      },
+      {
+        "key": "C",
+        "text": "親切にしてくださいました"
+      },
+      {
+        "key": "D",
+        "text": "親切にさせていただきました"
       }
     ],
-    "answerKey": "親切にしてくださいました",
+    "answerKey": "C",
     "answerText": "親切にしてくださいました",
     "translation": "",
     "explanation": "「皆さんに～していただく」从受益者视点自谦地说承蒙帮助；改成以「皆さんが」为主语，就用「～してくださる」。过去形式为「親切にしてくださいました」。",
@@ -5577,17 +5900,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 51,
-    "questionType": "fill",
-    "stem": "（５）いつも この 店で 食べて いるんですか。  \n……ええ、味が いいんです。それに 値段も 安いんですよ。  \n→①し、いつも この 店で 食べて います。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（５）いつも この 店で 食べて いるんですか。  \n……ええ、味が いいんです。それに 値段も 安いんですよ。  \n→（　）し、いつも この 店で 食べて います。",
+    "options": [
       {
-        "answers": [
-          "味がいいし、値段も安い"
-        ]
+        "key": "A",
+        "text": "味がいいだし、値段も安い"
+      },
+      {
+        "key": "B",
+        "text": "味がよく、値段も安く"
+      },
+      {
+        "key": "C",
+        "text": "味がよかったし、値段も安くて"
+      },
+      {
+        "key": "D",
+        "text": "味がいいし、値段も安い"
       }
     ],
-    "answerKey": "味がいいし、値段も安い",
+    "answerKey": "D",
     "answerText": "味がいいし、値段も安い",
     "translation": "",
     "explanation": "用「し」并列两个常去这家店的理由。题干在空后已有「し」，因此第二个理由填到「安い」即可，完整为「味がいいし、値段も安いし」。",
@@ -5613,18 +5946,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 52,
-    "questionType": "fill",
-    "stem": "（６）いつも マンガを かいて いますね。  \n……ええ、好きなんです。子どもの ときから いつも かいて いました。  \n→ わたしは①が 好きです。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（６）いつも マンガを かいて いますね。  \n……ええ、好きなんです。子どもの ときから いつも かいて いました。  \n→ わたしは（　）が 好きです。",
+    "options": [
       {
-        "answers": [
-          "マンガをかくこと",
-          "マンガをかくの"
-        ]
+        "key": "A",
+        "text": "マンガをかくこと"
+      },
+      {
+        "key": "B",
+        "text": "マンガをかきますこと"
+      },
+      {
+        "key": "C",
+        "text": "マンガをかくために"
+      },
+      {
+        "key": "D",
+        "text": "マンガをかくように"
       }
     ],
-    "answerKey": "マンガをかくこと",
+    "answerKey": "A",
     "answerText": "マンガをかくこと",
     "translation": "",
     "explanation": "「辞书形＋こと」将画漫画这一动作名词化，再用「～が好きです」表示喜欢做这件事。「マンガをかくの」也可作同义表达；本题推荐「こと」。",
@@ -5650,17 +5992,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 53,
-    "questionType": "fill",
-    "stem": "（７）毎日 遅くまで 練習して いるんですね。  \n……ええ、優勝できるように、みんなで 頑張って いるんです。  \n→①ために、みんなで 毎日 練習して います。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（７）毎日 遅くまで 練習して いるんですね。  \n……ええ、優勝できるように、みんなで 頑張って いるんです。  \n→（　）ために、みんなで 毎日 練習して います。",
+    "options": [
       {
-        "answers": [
-          "優勝する"
-        ]
+        "key": "A",
+        "text": "優勝して"
+      },
+      {
+        "key": "B",
+        "text": "優勝する"
+      },
+      {
+        "key": "C",
+        "text": "優勝するの"
+      },
+      {
+        "key": "D",
+        "text": "優勝すれば"
       }
     ],
-    "answerKey": "優勝する",
+    "answerKey": "B",
     "answerText": "優勝する",
     "translation": "",
     "explanation": "「ために」表示有意志的目的，前接辞书形。「優勝するために」表示为了夺冠；「優勝できるように」则侧重为了达到能够夺冠的状态。",
@@ -5686,17 +6038,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 54,
-    "questionType": "fill",
-    "stem": "（８）鈴木さん、結婚なさるそうですね。いつですか。  \n……来年の 4月です。  \n→ 鈴木さんが①は 来年の 4月です。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（８）鈴木さん、結婚なさるそうですね。いつですか。  \n……来年の 4月です。  \n→ 鈴木さんが（　）は 来年の 4月です。",
+    "options": [
       {
-        "answers": [
-          "結婚なさるの"
-        ]
+        "key": "A",
+        "text": "結婚なさりますの"
+      },
+      {
+        "key": "B",
+        "text": "結婚なさることを"
+      },
+      {
+        "key": "C",
+        "text": "結婚なさるの"
+      },
+      {
+        "key": "D",
+        "text": "結婚なさりの"
       }
     ],
-    "answerKey": "結婚なさるの",
+    "answerKey": "C",
     "answerText": "結婚なさるの",
     "translation": "",
     "explanation": "用「の」把“铃木结婚”名词化，构成「鈴木さんが結婚なさるのは来年の4月です」，即铃木结婚是在明年4月。保留「なさる」的尊敬语气。",
@@ -5722,17 +6084,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 55,
-    "questionType": "fill",
-    "stem": "（９）大郎、ちょっと 買い物に 行って 来て。  \n……はい、行って きます。  \n→ わたしは 太郎を 買い物に①。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（９）大郎、ちょっと 買い物に 行って 来て。  \n……はい、行って きます。  \n→ わたしは 太郎を 買い物に（　）。",
+    "options": [
       {
-        "answers": [
-          "行かせます"
-        ]
+        "key": "A",
+        "text": "行かされます"
+      },
+      {
+        "key": "B",
+        "text": "行かせられます"
+      },
+      {
+        "key": "C",
+        "text": "行かせします"
+      },
+      {
+        "key": "D",
+        "text": "行かせます"
       }
     ],
-    "answerKey": "行かせます",
+    "answerKey": "D",
     "answerText": "行かせます",
     "translation": "",
     "explanation": "母亲让太郎出去买东西，把「太郎が買い物に行く」改为使役句「わたしは太郎を買い物に行かせます」。「行く」的使役形是「行かせる」。",
@@ -5758,17 +6130,27 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 56,
-    "questionType": "fill",
-    "stem": "（１０）火事が 起きたら、エレベーターは 使わないで ください。  \n……はい、わかりました。  \n→①場合は、エレベーターを 使っては いけません。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（１０）火事が 起きたら、エレベーターは 使わないで ください。  \n……はい、わかりました。  \n→（　）場合は、エレベーターを 使っては いけません。",
+    "options": [
       {
-        "answers": [
-          "火事が起きた"
-        ]
+        "key": "A",
+        "text": "火事が起きた"
+      },
+      {
+        "key": "B",
+        "text": "火事が起きて"
+      },
+      {
+        "key": "C",
+        "text": "火事が起きたの"
+      },
+      {
+        "key": "D",
+        "text": "火事が起きれば"
       }
     ],
-    "answerKey": "火事が起きた",
+    "answerKey": "A",
     "answerText": "火事が起きた",
     "translation": "",
     "explanation": "「場合」前用普通形；「火事が起きた場合は」表示一旦发生火灾的情况。这里的「た」可表示条件成立，不一定指已经发生的过去事件。",
@@ -5794,27 +6176,19 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 58,
-    "questionType": "fill",
-    "stem": "例：電気が（ⓐ消えて　ｂ．消して）いますから、留守のようです。  \n（１）子どもが 部屋の 壁を①ので、掃除させました。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "例：電気が（ⓐ消えて　ｂ．消して）いますから、留守のようです。  \n（１）子どもが 部屋の 壁を（　）ので、掃除させました。",
+    "options": [
       {
-        "answers": [
-          "汚した"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "汚れた"
-          },
-          {
-            "key": "B",
-            "text": "汚した"
-          }
-        ]
+        "key": "A",
+        "text": "汚した"
+      },
+      {
+        "key": "B",
+        "text": "汚れた"
       }
     ],
-    "answerKey": "汚した",
+    "answerKey": "A",
     "answerText": "汚した",
     "translation": "",
     "explanation": "「壁を汚す」是把墙弄脏，宾语「壁を」要求及物动词「汚す」。「汚れる」是不及物动词，用于「壁が汚れる」。",
@@ -5840,43 +6214,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 59,
-    "questionType": "fill",
-    "stem": "（２）子どもが①ように、ドアに かぎを②おきます。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（２）子どもが①ように、ドアに かぎを②おきます。\n\n第①空请用可能形的否定，表示孩子无法进入。",
+    "options": [
       {
-        "answers": [
-          "入れない"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "入らない"
-          },
-          {
-            "key": "B",
-            "text": "入れない"
-          }
-        ]
+        "key": "A",
+        "text": "① 入らない ／ ② 掛けて"
       },
       {
-        "answers": [
-          "掛けて"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "掛かって"
-          },
-          {
-            "key": "B",
-            "text": "掛けて"
-          }
-        ]
+        "key": "B",
+        "text": "① 入れない ／ ② 掛かって"
+      },
+      {
+        "key": "C",
+        "text": "① 入らない ／ ② 掛かって"
+      },
+      {
+        "key": "D",
+        "text": "① 入れない ／ ② 掛けて"
       }
     ],
-    "answerKey": "入れない／掛けて",
-    "answerText": "入れない／掛けて",
+    "answerKey": "D",
+    "answerText": "① 入れない ／ ② 掛けて",
     "translation": "",
     "explanation": "为了让孩子无法进入，用可能否定「入れないように」；「ドアにかぎを掛けておく」表示提前锁好门。「かぎを」要求及物动词「掛ける」，所以不是「掛かって」。",
     "grammarPoints": [],
@@ -5901,43 +6260,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 60,
-    "questionType": "fill",
-    "stem": "（３）かぎを①しまったので、捜しましたが、②。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（３）かぎを①しまったので、捜しましたが、②。\n\n第②空请用自动词，表示钥匙没有找到。",
+    "options": [
       {
-        "answers": [
-          "なくして"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "なくなって"
-          },
-          {
-            "key": "B",
-            "text": "なくして"
-          }
-        ]
+        "key": "A",
+        "text": "① なくして ／ ② 見つかりませんでした"
       },
       {
-        "answers": [
-          "見つかりませんでした"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "見つかりませんでした"
-          },
-          {
-            "key": "B",
-            "text": "見つけませんでした"
-          }
-        ]
+        "key": "B",
+        "text": "① なくなって ／ ② 見つかりませんでした"
+      },
+      {
+        "key": "C",
+        "text": "① なくして ／ ② 見つけませんでした"
+      },
+      {
+        "key": "D",
+        "text": "① なくなって ／ ② 見つけませんでした"
       }
     ],
-    "answerKey": "なくして／見つかりませんでした",
-    "answerText": "なくして／見つかりませんでした",
+    "answerKey": "A",
+    "answerText": "① なくして ／ ② 見つかりませんでした",
     "translation": "",
     "explanation": "「かぎをなくす」表示把钥匙弄丢，用及物动词；找了却没找到，自然说「見つかりませんでした」。此处第二项说明搜索没有结果，不是主动选择不找。",
     "grammarPoints": [],
@@ -5962,43 +6306,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 61,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（４）人が 大勢①いますね。  \n……ええ。今から お祭りが②ところです。",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "集まって"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "集まって"
-          },
-          {
-            "key": "B",
-            "text": "集めて"
-          }
-        ]
+        "key": "A",
+        "text": "① 集めて ／ ② 始まる"
       },
       {
-        "answers": [
-          "始まる"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "始まる"
-          },
-          {
-            "key": "B",
-            "text": "始める"
-          }
-        ]
+        "key": "B",
+        "text": "① 集まって ／ ② 始まる"
+      },
+      {
+        "key": "C",
+        "text": "① 集まって ／ ② 始める"
+      },
+      {
+        "key": "D",
+        "text": "① 集めて ／ ② 始める"
       }
     ],
-    "answerKey": "集まって／始まる",
-    "answerText": "集まって／始まる",
+    "answerKey": "B",
+    "answerText": "① 集まって ／ ② 始まる",
     "translation": "",
     "explanation": "「人が集まる」是人聚集，主语为人；「お祭りが始まる」是活动开始，主语为活动，二者都用不及物动词。「今から始まるところ」表示马上开始。",
     "grammarPoints": [],
@@ -6023,27 +6352,19 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 62,
-    "questionType": "fill",
-    "stem": "（５）この バスは 新宿へ 行きますか。  \n……いいえ、あそこに①いる バスですよ。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（５）この バスは 新宿へ 行きますか。  \n……いいえ、あそこに（　）いる バスですよ。",
+    "options": [
       {
-        "answers": [
-          "止まって"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "止まって"
-          },
-          {
-            "key": "B",
-            "text": "止めて"
-          }
-        ]
+        "key": "A",
+        "text": "止まって"
+      },
+      {
+        "key": "B",
+        "text": "止めて"
       }
     ],
-    "answerKey": "止まって",
+    "answerKey": "A",
     "answerText": "止まって",
     "translation": "",
     "explanation": "「バスが止まっている」表示公交车停着的状态。「止める」是把某物停下的及物动词，不能直接用于这里描述公交车自身的状态。",
@@ -6069,27 +6390,19 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 63,
-    "questionType": "fill",
-    "stem": "（６）危ないですから、バスの 窓から 顔や 手を①ように して ください。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（６）危ないですから、バスの 窓から 顔や 手を（　）ように して ください。",
+    "options": [
       {
-        "answers": [
-          "出さない"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "出ない"
-          },
-          {
-            "key": "B",
-            "text": "出さない"
-          }
-        ]
+        "key": "A",
+        "text": "出ない"
+      },
+      {
+        "key": "B",
+        "text": "出さない"
       }
     ],
-    "answerKey": "出さない",
+    "answerKey": "B",
     "answerText": "出さない",
     "translation": "",
     "explanation": "「顔や手を出す」表示把脸或手伸出去，「を」标记宾语，需要及物动词。「出さないようにしてください」即请注意不要伸出去。",
@@ -6115,43 +6428,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 64,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（７）きのう 引っ越しの 荷物が①ばかりなので、荷物を②のに 時間が かかりそうです。",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "届いた"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "届いた"
-          },
-          {
-            "key": "B",
-            "text": "届けた"
-          }
-        ]
+        "key": "A",
+        "text": "① 届いた ／ ② 片づける"
       },
       {
-        "answers": [
-          "片づける"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "片づく"
-          },
-          {
-            "key": "B",
-            "text": "片づける"
-          }
-        ]
+        "key": "B",
+        "text": "① 届けた ／ ② 片づける"
+      },
+      {
+        "key": "C",
+        "text": "① 届いた ／ ② 片づく"
+      },
+      {
+        "key": "D",
+        "text": "① 届けた ／ ② 片づく"
       }
     ],
-    "answerKey": "届いた／片づける",
-    "answerText": "届いた／片づける",
+    "answerKey": "A",
+    "answerText": "① 届いた ／ ② 片づける",
     "translation": "",
     "explanation": "「荷物が届く」表示行李送到，故第一空用不及物动词的过去形；「荷物を片づける」表示整理行李，第二空有宾语「を」，用及物动词。「～のに時間がかかる」表示做某事需要时间。",
     "grammarPoints": [],
@@ -6176,43 +6474,28 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 65,
-    "questionType": "fill",
+    "questionType": "single",
     "stem": "（８）ミラーさんは 何時ごろ①か。  \n……さあ、わかりません。会議が まだ②いますから。",
-    "options": [],
-    "fillSlots": [
+    "options": [
       {
-        "answers": [
-          "戻ります"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "戻ります"
-          },
-          {
-            "key": "B",
-            "text": "戻します"
-          }
-        ]
+        "key": "A",
+        "text": "① 戻します ／ ② 続いて"
       },
       {
-        "answers": [
-          "続いて"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "続いて"
-          },
-          {
-            "key": "B",
-            "text": "続けて"
-          }
-        ]
+        "key": "B",
+        "text": "① 戻ります ／ ② 続いて"
+      },
+      {
+        "key": "C",
+        "text": "① 戻ります ／ ② 続けて"
+      },
+      {
+        "key": "D",
+        "text": "① 戻します ／ ② 続けて"
       }
     ],
-    "answerKey": "戻ります／続いて",
-    "answerText": "戻ります／続いて",
+    "answerKey": "B",
+    "answerText": "① 戻ります ／ ② 続いて",
     "translation": "",
     "explanation": "米勒自己回来，用「戻る」；会议还在继续，用「会議が続いている」。「戻す」「続ける」均需要施事者对其他对象实施动作，不符合本题主语。",
     "grammarPoints": [],
@@ -6237,27 +6520,19 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 66,
-    "questionType": "fill",
-    "stem": "（９）庭の 木が①いますね。  \n……ええ。きのうの 台風は すごかったですね。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（９）庭の 木が（　）いますね。  \n……ええ。きのうの 台風は すごかったですね。",
+    "options": [
       {
-        "answers": [
-          "折れて"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "折れて"
-          },
-          {
-            "key": "B",
-            "text": "折って"
-          }
-        ]
+        "key": "A",
+        "text": "折れて"
+      },
+      {
+        "key": "B",
+        "text": "折って"
       }
     ],
-    "answerKey": "折れて",
+    "answerKey": "A",
     "answerText": "折れて",
     "translation": "",
     "explanation": "「木が折れている」表示树折断后留下的状态，用不及物动词「折れる」；「木を折る」才表示人为把树折断。",
@@ -6283,27 +6558,19 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 67,
-    "questionType": "fill",
-    "stem": "（１０）掃除機が①しまったので、新しいのを 買わなければ なりません。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（１０）掃除機が（　）しまったので、新しいのを 買わなければ なりません。",
+    "options": [
       {
-        "answers": [
-          "壊れて"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "壊れて"
-          },
-          {
-            "key": "B",
-            "text": "壊して"
-          }
-        ]
+        "key": "A",
+        "text": "壊して"
+      },
+      {
+        "key": "B",
+        "text": "壊れて"
       }
     ],
-    "answerKey": "壊れて",
+    "answerKey": "B",
     "answerText": "壊れて",
     "translation": "",
     "explanation": "「掃除機が壊れる」表示吸尘器坏了，用不及物动词；「壊して」表示有人把它弄坏，通常应说「掃除機を壊す」。",
@@ -6329,27 +6596,19 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 68,
-    "questionType": "fill",
-    "stem": "（１１）掃除機を 探して いるんですが、どれが いいですか。  \n……こちらは 使いやすくて、今 いちばん①います。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（１１）掃除機を 探して いるんですが、どれが いいですか。  \n……こちらは 使いやすくて、今 いちばん（　）います。\n\n请用自动词，表示这款吸尘器最畅销。",
+    "options": [
       {
-        "answers": [
-          "売れて"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "売れて"
-          },
-          {
-            "key": "B",
-            "text": "売って"
-          }
-        ]
+        "key": "A",
+        "text": "売れて"
+      },
+      {
+        "key": "B",
+        "text": "売って"
       }
     ],
-    "answerKey": "売れて",
+    "answerKey": "A",
     "answerText": "売れて",
     "translation": "",
     "explanation": "「売れている」表示商品畅销，焦点是商品的销售情况；「売っている」表示某人在卖，通常需要以卖家为主语，并把商品作为宾语。",
@@ -6375,27 +6634,19 @@
     "groupId": "final-review",
     "groupTitle": "総復習",
     "numberInGroup": 69,
-    "questionType": "fill",
-    "stem": "（１２）いい においが しますね。  \n……今 パンを①いるんです。",
-    "options": [],
-    "fillSlots": [
+    "questionType": "single",
+    "stem": "（１２）いい においが しますね。  \n……今 パンを（　）いるんです。",
+    "options": [
       {
-        "answers": [
-          "焼いて"
-        ],
-        "options": [
-          {
-            "key": "A",
-            "text": "焼けて"
-          },
-          {
-            "key": "B",
-            "text": "焼いて"
-          }
-        ]
+        "key": "A",
+        "text": "焼けて"
+      },
+      {
+        "key": "B",
+        "text": "焼いて"
       }
     ],
-    "answerKey": "焼いて",
+    "answerKey": "B",
     "answerText": "焼いて",
     "translation": "",
     "explanation": "完整句是「今パンを焼いているんです」，表示正在烤面包。「パンを」是宾语，要求及物动词「焼く」；「パンが焼ける」才表示面包烤好。",

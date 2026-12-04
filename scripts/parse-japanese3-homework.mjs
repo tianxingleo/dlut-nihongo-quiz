@@ -46,6 +46,73 @@ const alternatives = {
 const slotMarkers = '①②③④⑤⑥'
 const optionPattern = /^[A-Z]\. /u
 const joinLines = (lines) => lines.join('  \n')
+const reviewChoices = JSON.parse(
+  readFileSync(
+    new URL('../data/raw/japanese3/homework-review-choices.json', import.meta.url),
+    'utf8',
+  ),
+)
+const usedReviewChoices = new Set()
+const reviewChoiceHints = {
+  'final-review-59': '第①空请用可能形的否定，表示孩子无法进入。',
+  'final-review-60': '第②空请用自动词，表示钥匙没有找到。',
+  'final-review-68': '请用自动词，表示这款吸尘器最畅销。',
+}
+
+function adaptReviewFill(id, stem, fillSlots) {
+  const correct = fillSlots.map((slot) => slot.answers[0])
+  const edited = reviewChoices[id]
+  if (edited) usedReviewChoices.add(id)
+  const distractors =
+    edited ??
+    fillSlots.map((slot) =>
+      slot.options?.filter(({ text }) => !slot.answers.includes(text)).map(({ text }) => text),
+    )
+  assert.equal(distractors.length, correct.length, id)
+  distractors.forEach((values, index) => {
+    assert.ok(values?.length, `${id} 缺少第 ${index + 1} 空的干扰项`)
+    assert.ok(
+      values.every((text) => !fillSlots[index].answers.includes(text)),
+      id,
+    )
+  })
+
+  // 一个选项对应原题的全部空位。保留题号，便于对照作业和继续使用错题记录。
+  let wrong
+  if (correct.length === 1) {
+    wrong = distractors[0].map((text) => [text])
+  } else if (correct.length === 2) {
+    const [[first], [second]] = distractors
+    wrong = [
+      [first, correct[1]],
+      [correct[0], second],
+      [first, second],
+    ]
+  } else {
+    wrong = [0, 1, 2].map((offset) =>
+      correct.map((text, index) => (index % 3 === offset ? distractors[index][0] : text)),
+    )
+  }
+  const answerPosition = Number(id.split('-').at(-1)) % (wrong.length + 1)
+  const optionText = (values) =>
+    values.length === 1
+      ? values[0]
+      : values.map((text, index) => `${slotMarkers[index]} ${text}`).join(' ／ ')
+  const texts = wrong.map(optionText)
+  const answerText = optionText(correct)
+  texts.splice(answerPosition, 0, answerText)
+  assert.equal(new Set(texts).size, texts.length, id)
+
+  const prompt = correct.length === 1 ? stem.replace('①', '（　）') : stem
+  const hint = reviewChoiceHints[id]
+  return {
+    questionType: 'single',
+    stem: hint ? `${prompt}\n\n${hint}` : prompt,
+    options: texts.map((text, index) => ({ key: 'ABCD'[index], text })),
+    answerKey: 'ABCD'[answerPosition],
+    answerText,
+  }
+}
 
 function parseOptions(lines, id) {
   assert.ok(lines.length >= 2 && lines.every((line) => optionPattern.test(line)), id)
@@ -106,6 +173,9 @@ function parseQuestion(group, number, body, answer) {
       return { answers: [primary, ...variants] }
     })
   }
+  if (group.id === 'review-l' || group.id === 'final-review') {
+    return adaptReviewFill(id, stem, fillSlots)
+  }
   const answerText = fillSlots.map((slot) => slot.answers[0]).join('／')
   return { questionType: 'fill', stem, options: [], fillSlots, answerKey: answerText, answerText }
 }
@@ -155,6 +225,7 @@ const questions = sources.flatMap(({ file, groups, answerProvenance }) => {
   })
 })
 
+assert.deepEqual([...usedReviewChoices].sort(), Object.keys(reviewChoices).sort())
 const output = new URL(`../public/${category}-question-bank.json`, import.meta.url)
 writeFileSync(output, JSON.stringify(questions, null, 2) + '\n')
 console.log(`[${category}] 已生成 ${questions.length} 题`)

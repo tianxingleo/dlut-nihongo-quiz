@@ -21,6 +21,29 @@ async function controlled(page: Page) {
     .toBe(true)
 }
 
+test('综合日语3可一键练习自编语法，并在学习通作业使用专项与改编单选', async ({ page }) => {
+  await page.goto('#/jp-3')
+  await page.getByRole('link', { name: '开始第44–50课语法专项' }).click()
+  await expect(page).toHaveURL(/category=japanese3-final-grammar/)
+  await expect(page.getByRole('radio')).toHaveCount(4)
+
+  await page.goto('#/home?category=japanese3-homework')
+  await page.getByRole('button', { name: '确认离开' }).click()
+  const scope = page.locator('.full-set-bar').filter({ hasText: '第44–50课语法专项' })
+  await expect(scope).toContainText('70 题')
+  await scope.getByRole('button', { name: '顺序', exact: true }).click()
+  await expect(page).toHaveURL(/scope=grammar-44-50/)
+  await expect(page.locator('.q-stem')).toContainText('カレーライス')
+
+  await page.goto('#/quiz?category=japanese3-homework&group=review-l')
+  await page.getByRole('button', { name: '确认离开' }).click()
+  await expect(page.locator('.q-stem')).toContainText('変な におい')
+  await page.getByRole('radio', { name: /① が.*② が/ }).click()
+  await page.getByRole('button', { name: '提交答案' }).click()
+  await expect(page.locator('.result-badge')).toHaveText('正确')
+  await expect(page.getByRole('button', { name: '下一题', exact: true })).toBeVisible()
+})
+
 test('全库搜索按需加载索引和题库，首页与仪表盘统计一致', async ({ page }) => {
   const requests: string[] = []
   page.on('request', (request) => requests.push(new URL(request.url()).pathname))

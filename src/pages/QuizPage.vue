@@ -271,7 +271,7 @@ function resolveMode(all: Question[]): {
   const modeParam = route.query.mode as string | undefined
   const shuffle = route.query.shuffle === '1'
   const questionTypeFilter = route.query.questionType as string | undefined
-  // 范围筛选（往年卷的期末范围子集）：非法的 key 直接忽略，保证旧链接不挂
+  // 范围筛选：非法的 key 直接忽略，保证旧链接不挂
   const scopeFilter = findScopeFilter(activeCategory.value, route.query.scope as string | undefined)
   const scopePrefix = scopeFilter ? `${scopeFilter.label} · ` : ''
 
