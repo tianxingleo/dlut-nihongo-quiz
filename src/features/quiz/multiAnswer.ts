@@ -1,4 +1,4 @@
-import type { Question } from '../types/question'
+import type { Question } from '../../types/question'
 
 export const FILL_SLOT_SEPARATOR = '／'
 

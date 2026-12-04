@@ -2,7 +2,7 @@
 import { ref, computed, nextTick, onUnmounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useHiddenSite } from '../composables/useHiddenSite'
-import { setActiveCategory, setActiveSubBankKey } from '../services/categoryStore'
+import { setActiveCategory, setActiveSubBankKey } from '../stores/categoryStore'
 import GrammarToc from '../components/notes/GrammarToc.vue'
 import { markdownRenderer, sanitizeHtml } from '../utils/renderMarkdown'
 import rawNotes from '../content/grammar-notes.md?raw'

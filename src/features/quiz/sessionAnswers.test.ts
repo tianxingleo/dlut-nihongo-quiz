@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { mapAnswer, optionSignature } from './sessionAnswers'
-import type { Question } from '../types/question'
+import type { Question } from '../../types/question'
 
 describe('session answer mapping', () => {
   it('maps multiple original keys to current labels in both directions', () => {

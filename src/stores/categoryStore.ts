@@ -1,7 +1,7 @@
 import { ref } from 'vue'
 import type { Ref } from 'vue'
 import { getSetting, setSetting } from '../db/database'
-import { STORAGE_KEYS } from '../constants'
+import { STORAGE_KEYS } from '../constants/index'
 import type { Category } from '../types/question'
 
 const activeCategory: Ref<Category> = ref<Category>('japanese2')

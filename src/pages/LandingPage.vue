@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { ref, onMounted, computed, watch } from 'vue'
 import { useRoute } from 'vue-router'
-import { pruneInactiveSessions, sessionActivityMs } from '../services/sessionResume'
-import { loadCatalog, summarizeProgress } from '../services/questionCatalog'
+import { pruneInactiveSessions, sessionActivityMs } from '../features/quiz/sessionResume'
+import { loadCatalog, summarizeProgress } from '../features/question-bank/questionCatalog'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { CATEGORIES } from '../config/categories'
 import { findScopeFilter } from '../config/scopeFilters'

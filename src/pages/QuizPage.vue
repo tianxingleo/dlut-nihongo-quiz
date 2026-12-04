@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { SELF_CORRECT, isSelfAssessmentVerdict } from '../utils/selfAssessment'
+import { SELF_CORRECT, isSelfAssessmentVerdict } from '../features/quiz/selfAssessment'
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
 import {
   useRoute,
@@ -11,11 +11,8 @@ import {
 import {
   loadQuestionBank,
   shuffleArray,
-  generateSessionId,
-  isMultiAnswerCorrect,
-  isFillAnswerCorrect,
   filterVisibleQuestions,
-} from '../services/quizEngine'
+} from '../features/question-bank/questionRepository'
 import {
   recordAttempt,
   updateTagStats,
@@ -24,14 +21,15 @@ import {
   createSession,
 } from '../db/database'
 import {
+  generateSessionId,
   saveActiveSession,
   loadActiveSession,
   clearActiveSession,
   isSessionInProgress,
   paperKeyFromEntryKey,
   type ActiveSession,
-} from '../services/sessionResume'
-import { loadActiveCategory, setActiveCategory } from '../services/categoryStore'
+} from '../features/quiz/sessionResume'
+import { loadActiveCategory, setActiveCategory } from '../stores/categoryStore'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import QuestionCard from '../components/quiz/QuestionCard.vue'
 import QuestionNavigator from '../components/quiz/QuestionNavigator.vue'
@@ -39,10 +37,14 @@ import ProgressBar from '../components/ui/ProgressBar.vue'
 import PageSkeleton from '../components/ui/PageSkeleton.vue'
 import { stripMarkdown } from '../utils/renderMarkdown'
 import { routeEntryKey } from '../utils/routeEntry'
-import { optionSignature, mapAnswer } from '../services/sessionAnswers'
+import { optionSignature, mapAnswer } from '../features/quiz/sessionAnswers'
 import { truncate } from '../utils/text'
 import { useAI } from '../composables/useAI'
-import { hasCompleteFillAnswer } from '../utils/multiAnswer'
+import {
+  hasCompleteFillAnswer,
+  isMultiAnswerCorrect,
+  isFillAnswerCorrect,
+} from '../features/quiz/multiAnswer'
 import { CATEGORIES } from '../config/categories'
 import { findScopeFilter } from '../config/scopeFilters'
 import type { Question, QuizMode, Category } from '../types/question'

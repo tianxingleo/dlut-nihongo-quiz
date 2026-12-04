@@ -7,7 +7,7 @@ import {
   setActiveCategory,
   setActiveSubBankKey,
   useActiveSubBankKey,
-} from './services/categoryStore'
+} from './stores/categoryStore'
 import { COURSE_TREE } from './config/courseTree'
 import { useHiddenSite } from './composables/useHiddenSite'
 import { useAI } from './composables/useAI'

@@ -1,7 +1,8 @@
-import type { Category, QuestionStats } from '../types/question'
-import { db } from '../db/database'
-import { INTERVAL_DAYS, SCORING, UI } from '../constants'
-import { loadQuestionBank, getRelevantData, filterVisibleQuestions } from './quizEngine'
+import type { Category, QuestionStats } from '../../types/question'
+import { db } from '../../db/database'
+import { INTERVAL_DAYS, SCORING, UI } from '../../constants/index'
+import { loadQuestionBank, filterVisibleQuestions } from '../question-bank/questionRepository'
+import { getRelevantData } from '../question-bank/questionAggregate'
 
 export interface Recommendation {
   tag: string

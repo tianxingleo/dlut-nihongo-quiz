@@ -1,36 +1,5 @@
-/**
- * 题目查询层 — 按标签/分组/关键词检索题目
- *
- * 纯读取操作，依赖 questionRepository 的缓存。
- */
-import type { Question, Category } from '../types/question'
-import { CATEGORIES } from '../config/categories'
-import { UI } from '../constants'
-import { getQuestions } from './questionRepository'
-
-/** 按标签或语法点筛选题目 */
-export function getQuestionsByTag(tag: string, category: Category = 'japanese2'): Question[] {
-  const list = getQuestions(category)
-  return list.filter((q) => q.tags.includes(tag) || q.grammarPoints.includes(tag))
-}
-
-/** 按分组 ID 筛选题目 */
-export function getQuestionsByGroup(groupId: string, category: Category = 'japanese2'): Question[] {
-  const list = getQuestions(category)
-  return list.filter((q) => q.groupId === groupId)
-}
-
-/**
- * 关键词搜索题目（多字段匹配，支持多关键词）。
- * 搜索范围：题干、词条、标签、语法点、解析、翻译。
- * 支持空格分隔的多关键词（AND 语义）。
- * 结果按相关度排序：题干匹配 > 标签匹配 > 解析匹配。
- * 默认只搜当前 category（~3000 题），传 undefined 搜全库（~12000 题）。
- */
-export function searchQuestions(keyword: string, category?: Category): Question[] {
-  const lists = category ? [getQuestions(category)] : CATEGORIES.map((c) => getQuestions(c.key))
-  return rankQuestions(lists.flat(), keyword, (q) => q.explanation)
-}
+import type { Question } from '../../types/question'
+import { UI } from '../../constants/index'
 
 type SearchFields = Pick<Question, 'stem' | 'headword' | 'tags' | 'grammarPoints' | 'translation'>
 

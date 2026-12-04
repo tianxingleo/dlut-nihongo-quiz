@@ -1,28 +1,27 @@
 <script setup lang="ts">
-import { summarizeProgress } from '../services/questionCatalog'
+import { summarizeProgress } from '../features/question-bank/questionCatalog'
 import { ref, shallowRef, computed, onMounted, onBeforeUnmount, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import {
   loadQuestionBank,
-  getAllGroups,
-  getCategoryMeta,
   filterVisibleQuestions,
-} from '../services/quizEngine'
+} from '../features/question-bank/questionRepository'
+import { getAllGroups } from '../features/question-bank/questionAggregate'
 import {
   getWeakTags,
   getMasterySummary,
   getWrongQuestionIds,
   getUntouchedQuestionIds,
   getReviewQueue,
-} from '../services/reviewScheduler'
+} from '../features/review/reviewScheduler'
 import { db } from '../db/database'
 import {
   clearActiveSession,
   pickSessionForScope,
   pruneInactiveSessions,
   type ActiveSessionMap,
-} from '../services/sessionResume'
+} from '../features/quiz/sessionResume'
 import { getDailyAttemptCount, getSetting, resetQuestionStats } from '../db/database'
 import {
   useActiveCategory,
@@ -30,8 +29,8 @@ import {
   setActiveCategory,
   setActiveSubBankKey,
   useActiveSubBankKey,
-} from '../services/categoryStore'
-import { CATEGORIES, GROUPED_CATEGORIES } from '../config/categories'
+} from '../stores/categoryStore'
+import { CATEGORIES, GROUPED_CATEGORIES, getCategoryMeta } from '../config/categories'
 import { getScopeFilters } from '../config/scopeFilters'
 import { STORAGE_KEYS } from '../constants'
 import { computeStreak } from '../utils/streak'
@@ -39,7 +38,7 @@ import StatCard from '../components/ui/StatCard.vue'
 import TagBadge from '../components/ui/TagBadge.vue'
 import PageSkeleton from '../components/ui/PageSkeleton.vue'
 import ActionMenuButton from '../components/ui/ActionMenuButton.vue'
-import type { Recommendation } from '../services/reviewScheduler'
+import type { Recommendation } from '../features/review/reviewScheduler'
 import type { Question, QuestionStats, QuizMode } from '../types/question'
 
 // 「未做」「错题」按钮共用：点击后弹出顺序/随机选项
@@ -525,8 +524,7 @@ const subtitleText = computed(() => {
   return `${n} 题`
 })
 const tagSectionTitle = computed(() => (isWordSubBank.value ? '按课/标签复习' : '按语法标签复习'))
-// 标签云直接基于已过滤的 questions.value 计算，避开 getAllTags 的全量缓存，
-// 保证表站看不到「2021真题」「阅读理解」等里站专属 tag。
+// 从可见题目汇总标签，避免显示里站专属内容。
 const visibleTags = computed(() => {
   const map = new Map<string, number>()
   for (const q of questions.value) {
@@ -580,41 +578,21 @@ function startSubBankFull(
 
 const groupViewList = computed(() => {
   const cat = activeCategory.value
-  // Sub-bank mode: show groups from the selected sub-bank
-  if (hasSubBanks.value && currentSubBank.value) {
-    const subOrder = currentSubBank.value.groupOrder
-    const titles: Record<string, string> = {}
-    for (const q of questions.value) titles[q.groupId] = q.groupTitle
-    const groups = getAllGroups(cat).filter((g) => subOrder.includes(g.groupId))
-    return subOrder
-      .map((id) => {
-        const g = groups.find((x) => x.groupId === id)
-        if (!g) return null
-        return { groupId: id, groupTitle: titles[id] || g.groupTitle, count: g.count }
-      })
-      .filter(Boolean) as { groupId: string; groupTitle: string; count: number }[]
-  }
-  // Normal grouped categories (history/party/military)
-  if (!GROUPED_CATEGORIES.has(cat)) return []
-  const order = meta.value.groupOrder || []
-  const titles: Record<string, string> = {}
-  for (const q of questions.value) titles[q.groupId] = q.groupTitle
+  const subBank = hasSubBanks.value ? currentSubBank.value : null
+  if (!subBank && !GROUPED_CATEGORIES.has(cat)) return []
+
+  const order = subBank?.groupOrder ?? meta.value.groupOrder ?? []
   const groups = getAllGroups(cat)
-  const seen = new Set<string>()
-  const ordered = order
-    .map((id) => {
-      const g = groups.find((x) => x.groupId === id)
-      if (!g) return null
-      seen.add(id)
-      return { groupId: id, groupTitle: titles[id] || g.groupTitle, count: g.count }
-    })
-    .filter(Boolean) as { groupId: string; groupTitle: string; count: number }[]
-  for (const g of groups) {
-    if (!seen.has(g.groupId)) {
-      ordered.push({ groupId: g.groupId, groupTitle: g.groupTitle, count: g.count })
-    }
-  }
-  return ordered
+  const groupsById = new Map(groups.map((group) => [group.groupId, group]))
+  const visibleTitles = new Map(questions.value.map((q) => [q.groupId, q.groupTitle]))
+  const ordered = order.flatMap((id) => {
+    const group = groupsById.get(id)
+    return group ? [{ ...group, groupTitle: visibleTitles.get(id) || group.groupTitle }] : []
+  })
+
+  if (subBank) return ordered
+  const configuredIds = new Set(order)
+  return ordered.concat(groups.filter((group) => !configuredIds.has(group.groupId)))
 })
 
 const groupViewSectionTitle = computed(() => {

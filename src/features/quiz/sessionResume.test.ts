@@ -1,5 +1,5 @@
 import 'fake-indexeddb/auto'
-import { db, importData } from '../db/database'
+import { db, importData } from '../../db/database'
 import { describe, it, expect } from 'vitest'
 import {
   isSessionInProgress,

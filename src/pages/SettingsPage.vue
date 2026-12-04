@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { exportData, importData, clearAllData } from '../db/database'
-import { getCategoryCounts } from '../services/quizEngine'
+import { getCategoryCounts } from '../features/question-bank/questionAggregate'
 import { CATEGORIES } from '../config/categories'
 import { UI } from '../constants'
 import { useToast } from '../composables/useToast'

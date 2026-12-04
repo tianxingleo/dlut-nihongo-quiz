@@ -1,7 +1,7 @@
-import type { Category, Question, QuestionStats } from '../types/question'
-import { CATEGORIES } from '../config/categories'
+import type { Category, Question, QuestionStats } from '../../types/question'
+import { CATEGORIES } from '../../config/categories'
 import { filterVisibleQuestions, getQuestions } from './questionRepository'
-import { rankQuestions } from './questionQuery'
+import { rankQuestions } from './questionSearch'
 
 type Entry = Pick<Question, 'id' | 'groupId' | 'groupTitle'> & { hidden: boolean }
 type Bank = { category: Category; bankFile: string; count: number; questions: Entry[] }

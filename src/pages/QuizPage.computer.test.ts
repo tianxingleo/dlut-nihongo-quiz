@@ -2,7 +2,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { createApp, nextTick, type App } from 'vue'
 import { createMemoryHistory, createRouter } from 'vue-router'
-import { optionSignature } from '../services/sessionAnswers'
+import { optionSignature } from '../features/quiz/sessionAnswers'
 import type { ActiveSession, Question } from '../types/question'
 
 const mocks = vi.hoisted(() => ({
@@ -14,14 +14,10 @@ const mocks = vi.hoisted(() => ({
   putSession: vi.fn(async () => 1),
   saveSession: vi.fn(async (_session: ActiveSession) => {}),
 }))
-vi.mock('../services/quizEngine', () => ({
+vi.mock('../features/question-bank/questionRepository', () => ({
   loadQuestionBank: async () => mocks.questions,
-  getQuestionsByTag: () => mocks.questions,
   shuffleArray: <T>(items: T[]) => [...items],
-  generateSessionId: () => 'session-computer',
   filterVisibleQuestions: <T>(items: T[]) => items,
-  isMultiAnswerCorrect: (actual: string, expected: string) => actual === expected,
-  isFillAnswerCorrect: (actual: string, expected: string) => actual === expected,
 }))
 vi.mock('../db/database', () => ({
   recordAttempt: mocks.recordAttempt,
@@ -35,8 +31,9 @@ vi.mock('../db/database', () => ({
     sessions: { put: mocks.putSession },
   },
 }))
-vi.mock(import('../services/sessionResume'), async (importOriginal) => ({
+vi.mock(import('../features/quiz/sessionResume'), async (importOriginal) => ({
   ...(await importOriginal()),
+  generateSessionId: () => 'session-computer',
   saveActiveSession: mocks.saveSession,
   loadActiveSession: async () => mocks.savedSession,
   clearActiveSession: async () => {},

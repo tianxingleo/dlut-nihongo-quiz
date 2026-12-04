@@ -7,9 +7,9 @@
  *
  * 所有 API 调用在本地进行，不经过任何中间服务器
  */
-import { getSetting } from '../db/database'
-import { AI_DEFAULTS, AI_SYSTEM_PROMPTS } from '../types/ai'
-import type { AIConfig, AIMessage, AIExplanationRequest, AIStreamCallbacks } from '../types/ai'
+import { getSetting } from '../../db/database'
+import { AI_DEFAULTS, AI_SYSTEM_PROMPTS } from '../../types/ai'
+import type { AIConfig, AIMessage, AIExplanationRequest, AIStreamCallbacks } from '../../types/ai'
 
 /** AI 服务错误类型 */
 export class AIServiceError extends Error {

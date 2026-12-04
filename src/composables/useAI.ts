@@ -9,7 +9,7 @@ import {
   generateExplanation,
   sendChatMessage,
   testConnection as testAIConnection,
-} from '../services/aiService'
+} from '../features/ai/aiService'
 import type { AIConfig, AIMessage, AIExplanationRequest, AIStreamCallbacks } from '../types/ai'
 
 /** 全局 AI 状态 */

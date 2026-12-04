@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { ref, watch, nextTick, onUnmounted } from 'vue'
-import { searchCatalog } from '../../services/questionCatalog'
+import { searchCatalog } from '../../features/question-bank/questionCatalog'
 import { useHiddenSite } from '../../composables/useHiddenSite'
-import { useActiveCategory } from '../../services/categoryStore'
+import { useActiveCategory } from '../../stores/categoryStore'
 import { getCategoryMeta } from '../../config/categories'
 import { UI } from '../../constants'
 import { escapeHtml } from '../../utils/html'

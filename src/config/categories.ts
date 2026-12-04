@@ -511,6 +511,17 @@ export function getCategoryMeta(cat: Category): CategoryMeta {
   return CATEGORY_MAP[cat]
 }
 
+const hiddenGroupsByCategory = new Map(
+  CATEGORIES.map(({ key, subBanks }) => [
+    key,
+    new Set(subBanks?.filter((bank) => bank.requireUnlock).flatMap((bank) => bank.groupOrder)),
+  ]),
+)
+
+export function isHiddenQuestionGroup(category: Category, groupId: string): boolean {
+  return hiddenGroupsByCategory.get(category)?.has(groupId) ?? false
+}
+
 export const NO_SHUFFLE_CATEGORIES: ReadonlySet<Category> = new Set([
   // Printed-paper explanations refer to the original option letters.
   'japanese3-n3',

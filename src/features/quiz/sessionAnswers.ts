@@ -1,4 +1,4 @@
-import type { Question } from '../types/question'
+import type { Question } from '../../types/question'
 
 export function optionSignature(q: Question): string {
   if (q.selfAssessment || q.questionType === 'fill' || !q.options.length) return ''

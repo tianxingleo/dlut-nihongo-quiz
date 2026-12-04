@@ -8,7 +8,7 @@ import {
   isFillAnswerCorrect,
   hasCompleteFillAnswer,
   FILL_SLOT_SEPARATOR,
-} from '../../utils/multiAnswer'
+} from '../../features/quiz/multiAnswer'
 import { renderExplanation } from '../../utils/renderExplanation'
 import { renderMarkdown } from '../../utils/renderMarkdown'
 import { highlightUnderlines } from '../../utils/highlightUnderlines'
@@ -21,7 +21,7 @@ import { useAI } from '../../composables/useAI'
 import TagBadge from '../ui/TagBadge.vue'
 import AIExplanation from '../ai/AIExplanation.vue'
 import AIChat from '../ai/AIChat.vue'
-import { SELF_CORRECT, SELF_WRONG } from '../../utils/selfAssessment'
+import { SELF_CORRECT, SELF_WRONG } from '../../features/quiz/selfAssessment'
 import type { AIExplanationRequest } from '../../types/ai'
 
 const props = defineProps<{

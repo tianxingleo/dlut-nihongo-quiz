@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import { isWrong, deriveReviewDueAt, isReviewDue } from './reviewScheduler'
-import type { QuestionStats } from '../types/question'
+import type { QuestionStats } from '../../types/question'
 
 const makeStat = (overrides: Partial<QuestionStats> = {}): QuestionStats => ({
   questionId: 'q1',

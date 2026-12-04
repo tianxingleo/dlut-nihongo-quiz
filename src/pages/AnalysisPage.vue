@@ -1,12 +1,9 @@
 <script setup lang="ts">
 import { ref, onMounted, computed, watch } from 'vue'
 import { useRouter } from 'vue-router'
-import { getRelevantData, getQuestionById } from '../services/quizEngine'
-import {
-  useActiveCategory,
-  loadActiveCategory,
-  useActiveSubBankKey,
-} from '../services/categoryStore'
+import { getRelevantData } from '../features/question-bank/questionAggregate'
+import { getQuestionById } from '../features/question-bank/questionRepository'
+import { useActiveCategory, loadActiveCategory, useActiveSubBankKey } from '../stores/categoryStore'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { db } from '../db/database'
 import { truncate } from '../utils/text'
@@ -97,8 +94,7 @@ const groupAnalysis = computed(() => {
 })
 
 const tagAnalysis = computed(() => {
-  // 候选列表基于已过滤的 questions.value，避开 getAllGrammarPoints 的全量缓存——
-  // 否则表站会看到「被动形」「授受动词」等只在 requireUnlock subBank 出现的语法点。
+  // 从可见题目汇总语法点，避免显示里站专属内容。
   const tagSource = isWordSubBank.value
     ? questions.value
         .flatMap((q) => q.tags)

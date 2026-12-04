@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, watch } from 'vue'
 import { useRouter } from 'vue-router'
-import { getRelevantData, getQuestionById } from '../services/quizEngine'
+import { getRelevantData } from '../features/question-bank/questionAggregate'
+import { getQuestionById } from '../features/question-bank/questionRepository'
 import { db } from '../db/database'
-import { useActiveCategory, loadActiveCategory } from '../services/categoryStore'
+import { useActiveCategory, loadActiveCategory } from '../stores/categoryStore'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { truncate } from '../utils/text'
 import { stripMarkdown } from '../utils/renderMarkdown'

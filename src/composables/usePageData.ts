@@ -11,7 +11,7 @@
  */
 import { ref, onMounted, watch } from 'vue'
 import type { Ref } from 'vue'
-import { useActiveCategory, loadActiveCategory } from '../services/categoryStore'
+import { useActiveCategory, loadActiveCategory } from '../stores/categoryStore'
 import { useHiddenSite } from './useHiddenSite'
 
 interface UsePageDataOptions {

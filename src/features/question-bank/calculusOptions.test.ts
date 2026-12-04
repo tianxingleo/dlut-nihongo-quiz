@@ -1,7 +1,7 @@
 import { afterEach, expect, it, vi } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { loadQuestionBank } from './questionRepository'
-import { CATEGORIES } from '../config/categories'
+import { CATEGORIES } from '../../config/categories'
 
 afterEach(() => vi.unstubAllGlobals())
 

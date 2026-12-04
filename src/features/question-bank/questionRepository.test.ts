@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
-import { shuffleArray, shuffleQuestionOptions } from './quizEngine'
-import type { Question } from '../types/question'
+import { filterVisibleQuestions, shuffleArray, shuffleQuestionOptions } from './questionRepository'
+import type { Question } from '../../types/question'
 
 const baseQuestion = (overrides: Partial<Question> = {}): Question => ({
   id: 'q1',
@@ -24,6 +24,17 @@ const baseQuestion = (overrides: Partial<Question> = {}): Question => ({
   source: { file: '', group: '', position: 0 },
   status: 'ready',
   ...overrides,
+})
+
+describe('filterVisibleQuestions', () => {
+  it('按学科过滤同名题组，解锁后显示全部题目', () => {
+    const hidden = baseQuestion({ groupId: 'g11' })
+    const visible = baseQuestion({ category: 'history', groupId: 'g11' })
+    const questions = [hidden, visible]
+
+    expect(filterVisibleQuestions(questions, false)).toEqual([visible])
+    expect(filterVisibleQuestions(questions, true)).toEqual(questions)
+  })
 })
 
 describe('shuffleArray', () => {

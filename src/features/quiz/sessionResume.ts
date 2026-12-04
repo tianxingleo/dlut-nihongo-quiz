@@ -1,8 +1,12 @@
-import { db, getSetting, setSetting } from '../db/database'
-import { STORAGE_KEYS, SESSION } from '../constants'
-import type { ActiveSession } from '../types/question'
+import { db, getSetting, setSetting } from '../../db/database'
+import { STORAGE_KEYS, SESSION } from '../../constants/index'
+import type { ActiveSession } from '../../types/question'
 
 export type { ActiveSession }
+
+export function generateSessionId(): string {
+  return `sess-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`
+}
 
 /** paperKey → 未完成的会话记录 */
 export type ActiveSessionMap = Record<string, ActiveSession>
