@@ -39,7 +39,7 @@
 
 马克思主义原理共 510 题（机考真题 345 题 + 6 份试卷），来源是 PDF 试卷扫描件：
 由 [`pdf-ocr/`](pdf-ocr/README.md) 工具做「双路 OCR → 比对提取 → 答案贴回 → 契约校验」后上站，
-用法见 [PDF 试卷导入工具](docs/pdf-ocr-import-guide.md)。答案与解析为 OCR + AI 校对产物，**非官方答案**，
+这批已有试卷的处理方式见 [旧版 PDF 导入工具](docs/pdf-ocr-import-guide.md)。答案与解析为 OCR + AI 校对产物，**非官方答案**，
 带 `⚠ 待核对` 的题在站上仍会显示（并标出来源）。
 
 ## 在线使用
@@ -93,13 +93,13 @@ npm run dev          # http://localhost:5173/
 
 ## 深入文档
 
-| 文档                                             | 内容                                                       |
-| ------------------------------------------------ | ---------------------------------------------------------- |
-| [项目结构](docs/project-structure.md)            | 完整目录树、数据流、各模块职责                             |
-| [题库维护](docs/question-bank.md)                | 加题改题流程、Markdown 格式、多选/判断题写法、新增学科步骤 |
-| [PDF 试卷导入工具](docs/pdf-ocr-import-guide.md) | 把 PDF 试卷批量变成题库卡：用法、参数、退出码、门禁、下架  |
-| [部署](docs/deployment.md)                       | GitHub Pages + Actions、自定义域名、本地预览生产构建       |
-| [贡献指南](CONTRIBUTING.md)                      | Fork/PR 流程、代码风格、Commit 规范                        |
+| 文档                                                     | 内容                                                       |
+| -------------------------------------------------------- | ---------------------------------------------------------- |
+| [项目结构](docs/project-structure.md)                    | 完整目录树、数据流、各模块职责                             |
+| [题库维护](docs/question-bank.md)                        | 加题改题流程、Markdown 格式、多选/判断题写法、新增学科步骤 |
+| [题库入库规范](docs/question-bank-ingestion-standard.md) | PDF、照片和 Word 的选型、转写、课程注册与上线验收          |
+| [部署](docs/deployment.md)                               | GitHub Pages + Actions、自定义域名、本地预览生产构建       |
+| [贡献指南](CONTRIBUTING.md)                              | Fork/PR 流程、代码风格、Commit 规范                        |
 
 ## 贡献
 

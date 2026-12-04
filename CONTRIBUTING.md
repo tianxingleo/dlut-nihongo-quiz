@@ -14,27 +14,17 @@
 
 ## 📝 添加 / 修改题目
 
-题库的 single source of truth 是 `data/raw/` 下的 Markdown 文件。**永远不要直接编辑 `public/*.json`** —— 它们是 parser 生成的。
+从 PDF、照片或 Word 新增试卷时，按 [题库入库规范](docs/question-bank-ingestion-standard.md) 逐卷读取、校对并按课程入库。
 
-本项目支持 4 个学科，每个学科有自己的源目录和 parser：
+修改已有题库时，先在 [题库维护流程](docs/question-bank.md) 确认题库的编辑入口。自动生成的题库应修改 `data/raw/` 内的 Markdown 或结构化源，再运行对应的解析命令。综合日语 3 的单词题库直接维护运行时 JSON。
 
-| 学科         | 源 md                                                                                                           | Parser 命令               |
-| ------------ | --------------------------------------------------------------------------------------------------------------- | ------------------------- |
-| 综合日语2    | 单词：`data/raw/日语汉字单词选择题-第XX-YY课.md`<br>语法：`data/raw/日语期末复习题目答案解析_题目选项在上版.md` | `npm run parse:japanese2` |
-| 中国近现代史 | `data/raw/history/*.md`                                                                                         | `npm run parse:history`   |
-| 党史         | `data/raw/party/*.md`                                                                                           | `npm run parse:party`     |
-| 军事理论     | `data/raw/military/*.md`                                                                                        | `npm run parse:military`  |
+1. 编辑题源，运行对应的 `npm run parse:*` 命令。
+2. 核对脚本生成的题库和校验报告。
+3. 运行 `npm run generate:meta` 更新题目计数。
+4. 运行 `npm run audit:banks` 检查题库结构、题目 ID 和重复题。
+5. 将对应题源、题库产物和校验报告一同提交，使用 `content:` 前缀。
 
-完整流程（单选 / 多选 / 判断三种题型的 Markdown 格式、验证报告、新增学科的步骤、跨文件去重说明）在 **[docs/question-bank.md](docs/question-bank.md)**。
-
-加题的快速 checklist：
-
-1. 编辑对应 md 文件
-2. 跑 `npm run parse:<category>`（或一次跑全部：`npm run parse:all`）
-3. 检查 `data/processed/validation-report.json` 有没有报错
-4. 跑 `npm run audit:banks` 确认 schema + 内部去重 OK
-5. `git add data/raw public/ data/processed/`
-6. commit 用 `content:` 前缀（见下方 Commit 规范）
+修改应用代码时，可以从 [项目结构](docs/project-structure.md) 找到对应功能目录。
 
 ## 💻 开发流程
 

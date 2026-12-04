@@ -1,19 +1,21 @@
 # 题库维护流程
 
+新增 PDF、照片或 Word 试卷见 [题库入库规范](question-bank-ingestion-standard.md)。本页记录现有题库的源文件、解析入口和维护约定。
+
 综合日语2的2024年期中A卷使用结构化源 `data/raw/jp1-mid24/reviewed-questions.json`，运行 `npm run parse:japanese2-midterm` 生成网页数据和Markdown存档，再运行 `npm run generate:meta`。原卷95题，当前收录91题，4题待复核；详见 [逐题校对记录](japanese2-2024-midterm-review.md)。该结构化源是此卷的唯一可编辑源，不要直接编辑生成的Markdown或public JSON。
 
 本文档讲怎么加题、改题、加新学科。脚本生成的题库以 `data/raw/` 中的源文件为准，不要直接修改其 `public/*.json`，下次运行 parser 会覆盖。综合日语3单词题库直接维护 `public/japanese3-question-bank.json`。
 
 ## 学科分类
 
-| 分类                 | Category key | 源 md                                                                                                           | JSON 输出                              | Parser 命令                | 题数（约） |
-|----------------------|--------------|-----------------------------------------------------------------------------------------------------------------|----------------------------------------|----------------------------|------------|
-| 综合日语2            | `japanese2`  | 单词：`data/raw/日语汉字单词选择题-第26-36课.md`<br>语法：`data/raw/日语期末复习题目答案解析_题目选项在上版.md` | `public/japanese2-question-bank.json`  | `npm run parse:japanese2`  | 963        |
-| 综合日语3            | `japanese3`  | `data/raw/japanese3/vocabulary-37-43.md`（来源存档）                                                            | `public/japanese3-question-bank.json`  | 直接维护 JSON              | 738        |
-| 中国近现代史         | `history`    | `data/raw/history/*.md`                                                                                         | `public/history-question-bank.json`    | `npm run parse:history`    | 2,872      |
-| 党史                 | `party`      | `data/raw/party/*.md`                                                                                           | `public/party-question-bank.json`      | `npm run parse:party`      | 1,615      |
-| 创造性思维与创新方法 | `creativity` | `data/raw/creativity/*.md`                                                                                      | `public/creativity-question-bank.json` | `npm run parse:creativity` | 128        |
-| 军事理论             | `military`   | `data/raw/military/*.md`                                                                                        | `public/military-question-bank.json`   | `npm run parse:military`   | 407        |
+| 分类                 | Category key | 源 md                                                                                                           | JSON 输出                              | Parser 命令                                                               | 题数（约） |
+| -------------------- | ------------ | --------------------------------------------------------------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------- | ---------- |
+| 综合日语2            | `japanese2`  | 单词：`data/raw/日语汉字单词选择题-第26-36课.md`<br>语法：`data/raw/日语期末复习题目答案解析_题目选项在上版.md` | `public/japanese2-question-bank.json`  | `npm run parse:words`、`npm run parse:grammar`、`npm run merge:japanese2` | 963        |
+| 综合日语3            | `japanese3`  | `data/raw/japanese3/vocabulary-37-43.md`（来源存档）                                                            | `public/japanese3-question-bank.json`  | 直接维护 JSON                                                             | 738        |
+| 中国近现代史         | `history`    | `data/raw/history/*.md`                                                                                         | `public/history-question-bank.json`    | `npm run parse:history`                                                   | 2,872      |
+| 党史                 | `party`      | `data/raw/party/*.md`                                                                                           | `public/party-question-bank.json`      | `npm run parse:party`                                                     | 1,615      |
+| 创造性思维与创新方法 | `creativity` | `data/raw/creativity/*.md`                                                                                      | `public/creativity-question-bank.json` | `npm run parse:creativity`                                                | 128        |
+| 军事理论             | `military`   | `data/raw/military/*.md`                                                                                        | `public/military-question-bank.json`   | `npm run parse:military`                                                  | 407        |
 
 上表旧分类的近似题数仅供参考；实际题数见 `public/_meta.json`（也包含计算机组成各题库）。
 
@@ -124,8 +126,10 @@ $EDITOR data/raw/history/刷题单1-核心必刷（T0）.md
 # 2. 跑 parser 重新生成 JSON
 npm run parse:history
 
-# 3. 检查验证报告（任意 parser 错误都会在这里反映）
-cat data/processed/validation-report.json
+# 3. 检查验证报告（报告文件名由各题库脚本决定）
+cat data/processed/history-validation-report.json
+npm run generate:meta
+npm run audit:banks
 
 # 4. 提交
 git add data/raw public/ data/processed/
@@ -134,7 +138,7 @@ git commit -m "content: add 3 history questions to T0 list"
 
 ### 验证报告
 
-`data/processed/validation-report.json` 里包含：
+各题库的验证报告通常包含：
 
 - 总题数
 - 检测到的格式异常（孤立选项、缺失答案、重复题干等）
@@ -150,7 +154,7 @@ git commit -m "content: add 3 history questions to T0 list"
 2. **写 parser**：复制 `scripts/parse-history-markdown.ts` 改名 `parse-english-markdown.ts`，调整正则和分类常量
 3. **注册脚本**：在 `package.json` 的 `scripts` 里加 `"parse:english": "tsx scripts/parse-english-markdown.ts"`
 4. **扩展类型**：在 [`src/types/question.ts`](../src/types/question.ts) 的 `Category` 联合类型里加 `'english'`
-5. **接前端**：在 `src/services/categoryStore.ts`、首页学科卡片、`QuestionCard.vue` 的判断里加新分支
+5. **接前端**：在 `src/config/categories.ts` 注册题库，在 `entries.ts` 和 `courseTree.ts` 配置课程入口，并确认计数及审计脚本已纳入该题库
 6. **跑 parser、提交**：`npm run parse:english && git add ...`
 
 > 如果新分类只有单选题、没有判断/多选，可以直接复用 `parse-markdown.ts` 的逻辑，但**不要共用 JSON 输出**——每个分类一个独立文件，避免分类切换时全量重载。
