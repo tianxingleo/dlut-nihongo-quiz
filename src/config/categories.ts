@@ -791,7 +791,7 @@ export const CATEGORIES: CategoryMeta[] = [
     key: 'sophomore-physics-a2',
     short: '大学物理A2',
     long: '大二 · 大学物理A2',
-    desc: '5 套题 · 523 题 · 按卷选题单',
+    desc: '8 套题 · 699 题 · 按卷选题单',
     icon: '物',
     bankFile: 'banks/sophomore/sophomore-physics-a2-question-bank.json',
     groupViewTitle: '选择题单',

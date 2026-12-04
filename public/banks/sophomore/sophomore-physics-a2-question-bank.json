@@ -14612,5 +14612,6078 @@
     "status": "ready",
     "explanationSource": "printed",
     "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q001",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 1,
+    "stem": "（一、单选题 1）扫描隧道显微镜的原理主要是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "量子隧道效应"
+      },
+      {
+        "key": "B",
+        "text": "光电效应"
+      },
+      {
+        "key": "C",
+        "text": "康普顿效应"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "量子隧道效应",
+    "translation": "",
+    "explanation": "扫描隧道显微镜利用电子穿透针尖与样品间势垒的隧道电流成像，电流对针尖—样品间距极其敏感。光电效应是光照射金属打出电子的现象，康普顿效应是光子与电子碰撞后波长变长的现象，都与隧道显微镜无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q002",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 2,
+    "stem": "（一、单选题 2）若自由空间中的电子 $x$ 方向的位置不确定量为 $\\Delta x_1$，动量的不确定量为 $\\Delta p_1$，宽为 $a$ 的一维无限深方阱中电子的位置不确定量为 $\\Delta x_2$，动量的不确定量为 $\\Delta p_2$，则（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta x_1 = \\infty$，$\\Delta x_2 = a$"
+      },
+      {
+        "key": "B",
+        "text": "$\\Delta x_1 = 0$，$\\Delta x_2 = a$"
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta p_1 \\ne 0$，$\\Delta p_2 = 0$"
+      },
+      {
+        "key": "D",
+        "text": "$\\Delta p_1 \\ne 0$，$\\Delta p_2 \\ne 0$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\Delta x_1 = \\infty$，$\\Delta x_2 = a$",
+    "translation": "",
+    "explanation": "自由空间中的电子位置完全不确定，$\\Delta x_1 \\to \\infty$；阱中电子被束缚在宽度 $a$ 的范围内，位置不确定量约为阱宽 $a$。B 把自由电子的位置不确定量写成 0，错误。阱中定态是正反两方向行波叠加成的驻波，动量并不确定，故 $\\Delta p_2 \\ne 0$，C 错误。自由电子可以取动量完全确定的平面波（$\\Delta p_1 = 0$），不能断言 $\\Delta p_1 \\ne 0$，D 错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q003",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 3,
+    "stem": "（一、单选题 3）波函数 $|\\psi(\\vec r,t)|^2$ 的物理意义可以表述为（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\psi(\\vec r,t)$ 无直接意义，$|\\psi(\\vec r,t)|^2$ 为 $t$ 时刻粒子出现在 $\\vec r$ 处的概率；"
+      },
+      {
+        "key": "B",
+        "text": "$\\psi(\\vec r,t)$ 为 $t$ 时刻粒子出现在 $\\vec r$ 处的概率密度；"
+      },
+      {
+        "key": "C",
+        "text": "$\\psi(\\vec r,t)$ 为 $t$ 时刻粒子出现在 $\\vec r$ 处的概率；"
+      },
+      {
+        "key": "D",
+        "text": "$|\\psi(\\vec r,t)|^2$ 为 $t$ 时刻粒子出现在 $\\vec r$ 处的概率密度"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$|\\psi(\\vec r,t)|^2$ 为 $t$ 时刻粒子出现在 $\\vec r$ 处的概率密度。",
+    "translation": "",
+    "explanation": "按波函数的统计解释，波函数本身没有直接物理意义，其模平方是粒子在空间各点出现的概率密度。A 的前半句正确但后半句把概率密度说成概率，错误；B、C 把概率密度或概率归于波函数本身，错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q004",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 4,
+    "stem": "（一、单选题 5）在康普顿散射实验中，入射光的波长为 $\\lambda_0$，欲使电子获得最大反冲动能，则散射光的波长为______（已知康普顿波长为 $\\lambda_c$）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lambda_0 + \\lambda_c$"
+      },
+      {
+        "key": "B",
+        "text": "$\\lambda_0 - \\lambda_c$"
+      },
+      {
+        "key": "C",
+        "text": "$\\lambda_0 - 2\\lambda_c$"
+      },
+      {
+        "key": "D",
+        "text": "$\\lambda_0 + 2\\lambda_c$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\lambda_0 + 2\\lambda_c$",
+    "translation": "",
+    "explanation": "康普顿位移 $\\Delta\\lambda = \\lambda_c(1 - \\cos\\theta)$，散射角 $\\theta = \\pi$（光子正碰反弹）时位移最大，为 $2\\lambda_c$，此时光子损失能量最多，电子反冲动能最大，散射光波长为 $\\lambda_0 + 2\\lambda_c$。散射光波长只会变长，故 B、C 错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q005",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 5,
+    "stem": "（一、单选题 7）描述氢原子量子化的四个量子数中，由实验得出的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "能量量子数"
+      },
+      {
+        "key": "B",
+        "text": "角量子数"
+      },
+      {
+        "key": "C",
+        "text": "磁量子数"
+      },
+      {
+        "key": "D",
+        "text": "自旋磁量子数"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "自旋磁量子数",
+    "translation": "",
+    "explanation": "主量子数 $n$、角量子数 $l$、磁量子数 $m_l$ 都可以从薛定谔方程的求解中自然得到，只有电子自旋是为解释斯特恩—盖拉赫实验等实验现象而引入的假设，相应的自旋磁量子数 $m_s$ 由实验得出。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q006",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 6,
+    "stem": "（一、单选题 9）有两个同样的物体，一个是黑色，一个是白色，且温度相同。如果把它们放在低温环境中，哪一个物体温度降的快？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "黑色"
+      },
+      {
+        "key": "B",
+        "text": "白色"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "黑色",
+    "translation": "",
+    "explanation": "黑色物体表面发射率（吸收比）大，辐射散热功率大，在同样的低温环境中降温更快。白色物体反射本领强、发射本领弱，降温较慢。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q007",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 7,
+    "stem": "（一、单选题 10）以实线表示确定频率的单色光照射某金属，产生光电效应的伏安曲线，虚线表示采用频率更高的单色光，但是保持光强不变进行光电效应实验的伏安曲线。问：下图中哪个正确？（ ）[原卷附图：单选第 10 题选项 $i$-$U$ 曲线图，横轴为电压 $U$，纵轴为光电流 $i$，红色实线为原频率曲线，蓝色点虚线为更高频率曲线]",
+    "options": [
+      {
+        "key": "A",
+        "text": "虚线的起始点（遏止电压）在实线左侧，虚线的饱和电流小于实线"
+      },
+      {
+        "key": "B",
+        "text": "虚线与实线起始于同一电压，虚线上升较缓慢，虚线的饱和电流小于实线"
+      },
+      {
+        "key": "C",
+        "text": "虚线的起始点在实线右侧，虚线的饱和电流大于实线"
+      },
+      {
+        "key": "D",
+        "text": "虚线的起始点略在实线左侧，两线在负电压区相交，虚线的饱和电流大于实线"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "虚线的起始点（遏止电压）在实线左侧，虚线的饱和电流小于实线。",
+    "translation": "",
+    "explanation": "频率更高，光电子最大初动能更大，遏止电压绝对值更大，虚线起始点应在实线左侧；光强不变时频率升高意味着光子数减少，饱和电流减小，虚线饱和值应低于实线。只有 A 同时满足这两点。B 起始点未左移，C 起始点右移且饱和值反增，D 饱和值反增，都错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q008",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 8,
+    "stem": "（一、单选题 11）氢原子中处于 $3d$ 量子态的电子，描述其量子态的几个量子数 $(n,l,m_l,m_s)$ 的可能取值为（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(3,0,1,-1/2)$"
+      },
+      {
+        "key": "B",
+        "text": "$(3,1,1,-1/2)$"
+      },
+      {
+        "key": "C",
+        "text": "$(3,2,1,1/2)$"
+      },
+      {
+        "key": "D",
+        "text": "$(3,2,3,1/2)$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$(3,2,1,1/2)$",
+    "translation": "",
+    "explanation": "$3d$ 态对应 $n = 3$、$l = 2$，且 $|m_l| \\le l$。A 中 $l = 0$ 却是 $m_l = 1$，超出允许范围；B 是 $3p$ 态；D 中 $m_l = 3$ 超出 $l = 2$ 的允许范围；只有 C 满足全部取值规则。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q009",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 9,
+    "stem": "（一、单选题 14）在氢原子光谱帕邢系中，最长波长的谱线是从主量子数为______的初态能级向主量子数为______的末态能级跃迁得到。",
+    "options": [
+      {
+        "key": "A",
+        "text": "3；4"
+      },
+      {
+        "key": "B",
+        "text": "4；3"
+      },
+      {
+        "key": "C",
+        "text": "3；2"
+      },
+      {
+        "key": "D",
+        "text": "2；3"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "4；3",
+    "translation": "",
+    "explanation": "帕邢系的末态为 $n = 3$。波长最长对应光子能量最小、能级差最小，故初态取紧邻 $n = 3$ 的 $n = 4$ 能级，即 $4 \\to 3$ 跃迁。A 初末态颠倒，C、D 的末态不是帕邢系的 $n = 3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q010",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 10,
+    "stem": "（一、单选题 17）与绝缘体比较，半导体能带结构的特点是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "满带与导带重合"
+      },
+      {
+        "key": "B",
+        "text": "导带也是空带"
+      },
+      {
+        "key": "C",
+        "text": "禁带宽度较窄"
+      },
+      {
+        "key": "D",
+        "text": "满带中总有空穴，导带中总有电子"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "禁带宽度较窄。",
+    "translation": "",
+    "explanation": "半导体与绝缘体的能带结构都要画满带、禁带、导带，主要区别就是半导体禁带宽度较窄（约 $1\\ \\mathrm{eV}$ 量级），绝缘体禁带很宽。A 描述的是导体的情形；B 对绝缘体同样成立，不是半导体的特点；D 只在有热激发或掺杂时才成立，不是能带结构本身的特点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q011",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 11,
+    "stem": "（一、单选题 18）普朗克量子假设是为解释",
+    "options": [
+      {
+        "key": "A",
+        "text": "光电效应实验规律而提出来的"
+      },
+      {
+        "key": "B",
+        "text": "X 射线散射的实验规律而提出来的"
+      },
+      {
+        "key": "C",
+        "text": "黑体辐射的实验规律而提出来的"
+      },
+      {
+        "key": "D",
+        "text": "原子光谱的规律性而提出来的"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "黑体辐射的实验规律而提出来的",
+    "translation": "",
+    "explanation": "普朗克为解释黑体辐射能量分布规律、解决经典理论的紫外灾难而提出能量子假设。光电效应规律由爱因斯坦光子假设解释，X 射线散射（康普顿效应）证实了光子的粒子性，原子光谱规律性由玻尔氢原子理论解释。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q012",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 12,
+    "stem": "（一、单选题 20）用强度为 $I$、波长为 $\\lambda$ 的 X 射线分别照射 Li（$Z=3$）和 Fe（$Z=26$），若在同一散射角下测得康普顿散射光的波长分别为 $\\lambda_{\\mathrm{Li}}$ 和 $\\lambda_{\\mathrm{Fe}}$，则（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lambda_{\\mathrm{Li}} > \\lambda_{\\mathrm{Fe}}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\lambda_{\\mathrm{Li}} < \\lambda_{\\mathrm{Fe}}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\lambda_{\\mathrm{Li}} = \\lambda_{\\mathrm{Fe}}$"
+      },
+      {
+        "key": "D",
+        "text": "无法比较"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\lambda_{\\mathrm{Li}} = \\lambda_{\\mathrm{Fe}}$",
+    "translation": "",
+    "explanation": "康普顿位移 $\\Delta\\lambda = \\lambda_c(1-\\cos\\theta)$ 只与散射角有关，与散射物质种类无关。入射波长相同、散射角相同，两种材料的散射光波长相等。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q013",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 13,
+    "stem": "（一、单选题 23）按照原子的量子理论，原子可以通过自发辐射和受激辐射的方式发光，它们所产生的光的特点是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "两个原子自发辐射的同频率的光是相干的，原子受激辐射的光与入射光是不相干的"
+      },
+      {
+        "key": "B",
+        "text": "两个原子自发辐射的同频率的光是不相干的，原子受激辐射的光与入射光是相干的"
+      },
+      {
+        "key": "C",
+        "text": "两个原子自发辐射的同频率的光是不相干的，原子受激辐射的光与入射光是不相干的"
+      },
+      {
+        "key": "D",
+        "text": "两个原子自发辐射的同频率的光是相干的，原子受激辐射的光与入射光是相干的"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "两个原子自发辐射的同频率的光是不相干的，原子受激辐射的光与入射光是相干的。",
+    "translation": "",
+    "explanation": "自发辐射是各原子独立随机发光，相位、偏振、传播方向都无固定关系，不相干；受激辐射发出的光子与入射光子频率、相位、偏振、传播方向完全相同，相干，这正是激光相干性好的原因。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q014",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 14,
+    "stem": "（一、单选题 24）频率为 $\\nu$ 的单色光入射某介质，若介质分子的固有频率为 $\\nu_0$，则相应拉曼散射光中紫伴线的频率为______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\nu + \\nu_0$"
+      },
+      {
+        "key": "B",
+        "text": "$\\nu - \\nu_0$"
+      },
+      {
+        "key": "C",
+        "text": "$\\nu + 2\\nu_0$"
+      },
+      {
+        "key": "D",
+        "text": "$\\nu - 2\\nu_0$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\nu + \\nu_0$",
+    "translation": "",
+    "explanation": "拉曼散射中频率高于入射光的谱线称为紫伴线（反斯托克斯线），其频率为入射光频率与分子固有频率之和 $\\nu + \\nu_0$（分子把振动能量交给光子）。B 是红伴线（斯托克斯线）的频率。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q015",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 15,
+    "stem": "（二、多选题 1）薛定谔方程式关于（ ）的波动方程。（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "物质波"
+      },
+      {
+        "key": "B",
+        "text": "经典波"
+      },
+      {
+        "key": "C",
+        "text": "微观粒子"
+      },
+      {
+        "key": "D",
+        "text": "经典粒子"
+      }
+    ],
+    "answerKey": "AC",
+    "answerText": "物质波、微观粒子",
+    "translation": "",
+    "explanation": "薛定谔方程是描述微观粒子物质波的波动方程，支配微观粒子的运动状态。它既不是经典波动方程，描述对象也不是经典粒子，故 B、D 错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q016",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 16,
+    "stem": "（二、多选题 2）下列说法正确的是（ ）。（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "本征半导体的载流子是电子与空穴；"
+      },
+      {
+        "key": "B",
+        "text": "P 型半导体的载流子有电子与空穴；"
+      },
+      {
+        "key": "C",
+        "text": "N 型半导体的载流子以电子为主；"
+      },
+      {
+        "key": "D",
+        "text": "本征半导体的载流子以空穴为主"
+      }
+    ],
+    "answerKey": "ABC",
+    "answerText": "本征半导体的载流子是电子与空穴；P 型半导体的载流子有电子与空穴；N 型半导体的载流子以电子为主。",
+    "translation": "",
+    "explanation": "本征半导体中电子与空穴成对产生，两种载流子都有且数量相等，A 正确、D 错误。P 型半导体空穴多、电子少，但电子作为少数载流子仍然存在，B 正确。N 型半导体以电子导电为主，C 正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q017",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 17,
+    "stem": "（三、填空题 1）粒子 $a$、$b$ 的波函数分别如图所示，若用位置和动量描述它们的运动状态，则粒子______的动量不确定量较大（$a/b$）。[原卷附图：填空第 1 题波函数分布图，粒子 $a$ 的波包在 $x$ 方向延展较宽，粒子 $b$ 的波包较窄]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$b$。",
+    "translation": "",
+    "explanation": "图中粒子 $b$ 的波包在空间的延展范围小，位置不确定量 $\\Delta x$ 小，由不确定关系 $\\Delta x \\Delta p \\ge \\hbar/2$ 可知其动量不确定量较大。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q018",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 18,
+    "stem": "（三、填空题 2）原子中的电子处于 $3p$ 态，则其角动量的大小为 $L=$______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sqrt{2}\\hbar$。",
+    "translation": "",
+    "explanation": "$3p$ 态角量子数 $l = 1$，轨道角动量大小 $L = \\sqrt{l(l+1)}\\hbar = \\sqrt{2}\\hbar$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q019",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 19,
+    "stem": "（三、填空题 3）若一个电子与一个质子的动量大小相同，则电子的德布罗意波长______质子的德布罗意波长（大于/等于/小于）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "等于。",
+    "translation": "",
+    "explanation": "德布罗意波长 $\\lambda = h/p$ 只由动量决定，与粒子种类无关。两者动量大小相同，波长相等。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q020",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 20,
+    "stem": "（三、填空题 4）质量为 $m$ 的粒子被束缚在宽为 $L$ 的一维无限深势阱中，在阱内其处于主量子数为 $n$ 的激发态上（$n>1$），则波函数有（ ）个波节。（不考虑势阱边缘）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$n-1$。",
+    "translation": "",
+    "explanation": "一维无限深势阱第 $n$ 个定态的波函数为半波长的 $n/2$ 倍形式，在阱内有 $n-1$ 个节点（不计两端阱壁处的零点）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q021",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 21,
+    "stem": "（三、填空题 5）一维无限深势阱中的物质波会以______（驻波/行波）的形式存在。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "驻波。",
+    "translation": "",
+    "explanation": "势阱两壁要求波函数为零，阱内定态波函数是正反两方向行波叠加形成的正弦驻波。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q022",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 22,
+    "stem": "（三、填空题 6）按照玻尔的原子理论，当原子从高能量（$E_2$）的定态跃迁到低能量（$E_1$）的定态，会发射光子，光子的频率为__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(E_2-E_1)/h$（即 $E_2/h-E_1/h$）。",
+    "translation": "",
+    "explanation": "按玻尔频率条件 $h\\nu = E_2 - E_1$，得光子频率 $\\nu = (E_2-E_1)/h$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q023",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 23,
+    "stem": "（三、填空题 7）实验室测得一粒子的总能量是 $5m_0c^2$（$m_0$ 为其静止质量，$c$ 为真空中的光速），则实验室测得该粒子的动能为______；实验室测得该粒子的质量为______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$4m_0c^2$；$5m_0$。",
+    "translation": "",
+    "explanation": "相对论动能 $E_k = E - m_0c^2 = 5m_0c^2 - m_0c^2 = 4m_0c^2$；由质能关系 $E = mc^2$ 得运动质量 $m = E/c^2 = 5m_0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q024",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 24,
+    "stem": "（三、填空题 8）光电效应实验中，已知照射光的频率大于红限频率，若保持照射光的强度不变而增大其频率，则饱和光电流将______（增大/不变/减小）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "减小。",
+    "translation": "",
+    "explanation": "光强 $I = Nh\\nu$（$N$ 为单位时间光子数）不变时，频率 $\\nu$ 增大则光子数 $N$ 减少，单位时间逸出的光电子数减少，饱和光电流减小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q025",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 25,
+    "stem": "（三、填空题 9）一原子中电子的状态可用 $(n,l,m_l,m_s)$ 描述，已知 $n=3$，$m_l=-2$，$m_s=1/2$，则 $l=$______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2$。",
+    "translation": "",
+    "explanation": "量子数满足 $|m_l| \\le l \\le n-1$。$|m_l| = 2$ 且 $l \\le 2$，故只能 $l = 2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q026",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 26,
+    "stem": "（三、填空题 11）激光工作物质的原子能级如图所示，$N_i$ 表示相应 $E_i$ 能级的粒子数，已知 $N_1>N_2>N_4>N_3>N_5$，可能产生的激光的频率为______。[原卷附图：填空第 11 题五能级示意图，能级自上而下为 $E_5$、$E_4$、$E_3$、$E_2$、$E_1$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(E_4-E_3)/h$。",
+    "translation": "",
+    "explanation": "产生激光需要两能级间实现粒子数反转。已知 $N_4 > N_3$，而其余各高能级粒子数都不大于其下方能级，只有 $E_4 \\to E_3$ 跃迁满足反转条件，对应激光频率 $\\nu = (E_4-E_3)/h$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q027",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 27,
+    "stem": "（三、填空题 15）光与原子体系相互作用时，总之同时存在自发辐射、受激吸收和受激辐射三种过程，其中产生激光的过程是（ ）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "受激辐射。",
+    "translation": "",
+    "explanation": "激光是受激辐射光放大，产生激光的工作过程就是受激辐射。自发辐射产生的是普通荧光，受激吸收则是消耗光子的反过程。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q028",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 28,
+    "stem": "（四、判断题 1）黑体一定是黑色的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "黑体指能完全吸收一切入射辐射的理想物体，“黑”指吸收本领，与颜色无关。高温黑体可以发出强光，例如炼钢炉膛看起来是白炽的。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q029",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 29,
+    "stem": "（四、判断题 2）只要有光照射到金属表面上，就会有电子从表面逸出。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "光电效应存在红限频率，只有入射光频率高于红限频率时电子才能逸出。再强的低频光照射也不会打出电子。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q030",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 30,
+    "stem": "（四、判断题 3）由于仪器测量的误差存在，所以微观粒子的位置坐标和动量才存在不确定关系。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "不确定关系源于微观粒子的波粒二象性，是微观世界的本质规律，不是仪器测量误差造成的。即使仪器精度无限提高，不确定关系仍然成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q031",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 31,
+    "stem": "（四、判断题 4）光电效应实验中，用频率一定的单色光照射某金属，则饱和光电流与照射光强成正比。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "频率一定时，光强越大则单位时间入射光子数越多，逸出的光电子数越多，饱和光电流越大，两者成正比。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q032",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 32,
+    "stem": "（四、判断题 5）黑体辐射中，光谱辐射出射度最大的光的频率 $\\nu_m$ 与光谱辐射出射度最大的光的波长 $\\lambda_m$ 关系满足 $\\nu_m\\lambda_m=c$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "按频率分布的辐射峰 $\\nu_m$ 与按波长分布的辐射峰 $\\lambda_m$ 不是同一峰位，两者由不同的极值条件决定，乘积不等于光速 $c$。维恩位移定律 $\\lambda_m T = b$ 只针对波长分布的峰值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q033",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 33,
+    "stem": "（五、简答题 1）（10 分）试用海森堡不确定关系说明在原子中电子轨道的概念是没有意义的（原子尺度 $10^{-10}\\ \\mathrm{m}$，价电子的动能为 $10\\ \\mathrm{eV}$ 量级）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "速度不确定量 $\\Delta v \\ge h/(m\\Delta x) \\approx 7.28\\times10^5\\ \\mathrm{m/s}$，与电子速度本身 $v \\approx 1.8\\times10^6\\ \\mathrm{m/s}$ 同量级，故轨道概念没有意义。",
+    "translation": "",
+    "explanation": "原子中电子的位置不确定量约为原子尺度 $\\Delta x = 10^{-10}\\ \\mathrm{m}$，由不确定关系 $\\Delta x \\Delta p_x \\ge h$ 得电子速度的不确定量为\n\n$$\\Delta v \\ge \\frac{h}{m\\Delta x} = 7.28\\times10^5\\ \\mathrm{m/s}$$\n\n由价电子动能 $10\\ \\mathrm{eV}$ 量级可得电子速度 $v \\approx 1.8\\times10^6\\ \\mathrm{m/s}$。电子速度的不确定度与电子的速度本身同量级，电子的位置和速度无法同时确定，故在原子中电子轨道的概念没有意义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q034",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 34,
+    "stem": "（五、简答题 2）大量氢原子从第四激发态向下跃迁，最多可以发射几个线系的谱线？共有几条谱线？请在原子能级图中表示出来。[原卷附图：简答第 2 题氢原子能级跃迁示意图，自上而下为 $n_5$ 至 $n_1$ 五条能级，跃迁箭头共 10 条]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "第四激发态 $n=5$ 向下跃迁时可以发射四个线系，共 10 条谱线。",
+    "translation": "",
+    "explanation": "第四激发态即 $n = 5$ 能级。向下跃迁的全部可能为：$5\\to4$、$5\\to3$、$5\\to2$、$5\\to1$，$4\\to3$、$4\\to2$、$4\\to1$，$3\\to2$、$3\\to1$，$2\\to1$，共 $4+3+2+1 = 10$ 条谱线。按末态 $n = 1,2,3,4$ 分属赖曼系、巴耳末系、帕邢系、布拉开系四个线系。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q035",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 35,
+    "stem": "（五、简答题 3）（20 分）若考虑相对论效应，试求实物粒子德布罗意波长 $\\lambda$ 的表达式。设 $E_k$ 为粒子的动能，$m_0$ 为粒子的静止质量。若 $E_k\\ll m_0c^2$，结果如何？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\lambda = hc/\\sqrt{E_k^2+2E_km_0c^2}$；$E_k\\ll m_0c^2$ 时 $\\lambda \\approx h/\\sqrt{2m_0E_k}$。",
+    "translation": "",
+    "explanation": "利用德布罗意波长公式以及相对论关系：总能量 $E = E_k + E_0$，相对论能量动量关系 $E^2 - E_0^2 = p^2c^2$，德布罗意关系 $p = h/\\lambda$，可得\n\n$$E^2 - E_0^2 = \\frac{h^2c^2}{\\lambda^2}$$\n\n则有\n\n$$\\lambda = \\frac{hc}{\\sqrt{(E-E_0)(E+E_0)}} = \\frac{hc}{\\sqrt{E_k^2+2E_km_0c^2}}$$\n\n（卷面另给两种推导得到相同表达式，从略。）若 $E_k\\ll m_0c^2$，则\n\n$$\\lambda = \\frac{h}{p} \\approx \\frac{hc}{\\sqrt{2E_km_0c^2}} = \\frac{h}{\\sqrt{2m_0E_k}}$$\n\n其中 $\\sqrt{2m_0E_k} = p = m_0v$ 为经典物理中动能和动量的关系，回到非相对论结果。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q036",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 36,
+    "stem": "（五、简答题 4）纯净半导体与绝缘体的能带结构主要区别是什么？请在附图中定性画出 N 型半导体的杂质能级的位置，并标明是施主能级或是受主能级。[原卷附图：简答第 4 题能带结构图，能量 $E$ 向上，自上而下为导带（空带）、禁带、满带]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "绝缘体的禁带比较宽，而半导体的禁带较窄；N 型半导体的杂质能级是施主能级，位于禁带中紧贴导带下方。",
+    "translation": "",
+    "explanation": "纯净半导体与绝缘体的能带结构主要区别是禁带宽度不同：绝缘体的禁带比较宽，电子很难被激发到导带；半导体的禁带较窄，满带电子较易跃迁导电。N 型半导体掺入五价施主杂质，其杂质能级为施主能级，在禁带中紧贴导带底下方，施主上的电子极易跃入导带成为导电电子。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q037",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 37,
+    "stem": "（五、简答题 5）（10 分）在描述原子内电子状态的量子数 $n$，$l$，$m_l$ 中：（1）当 $n=5$ 时，$l$ 的可能取值是多少？（2）当 $l=5$ 时，$m_l$ 的可能取值是多少？（3）当 $l=4$ 时，$n$ 的最小可能取值是多少？（4）当 $n=3$ 时，电子的可能状态数是多少？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$l$ 的可能取值是 5 个，它们是 $l=0,1,2,3,4$；（2）$m_l$ 的可能取值是 11 个，它们是 $m_l=0,\\pm1,\\pm2,\\pm3,\\pm4,\\pm5$；（3）$n$ 的最小可能取值是 5；（4）电子的可能状态数是 $2n^2=18$。",
+    "translation": "",
+    "explanation": "（1）$l$ 取 $0$ 到 $n-1$ 的整数，$n = 5$ 时 $l = 0,1,2,3,4$，共 5 个。（2）$m_l$ 取 $0,\\pm1,\\cdots,\\pm l$，$l = 5$ 时共 $2\\times5+1 = 11$ 个。（3）$l$ 的最大可能值是 $n-1$，$l = 4$ 要求 $n \\ge 5$，故 $n$ 的最小可能取值是 5。（4）主量子数为 $n$ 的壳层共有 $2n^2$ 个状态，$n = 3$ 时为 18 个。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q038",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 38,
+    "stem": "（五、简答题 6）波函数 1 为 $\\varphi(x)$，波函数 2 为 $\\varphi(x)e^{-i\\theta}$，两波函数是否表示同一个态？如果 $\\theta=\\theta(x)$ 呢？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\theta$ 为常数时两波函数表示同一个态；$\\theta=\\theta(x)$ 时表示不同的态。",
+    "translation": "",
+    "explanation": "波函数 2 与波函数 1 相差因子 $e^{-i\\theta}$。当 $\\theta$ 为常数时，该因子是模为 1 的常数，两波函数的概率密度 $|\\psi|^2$ 完全相同，一切力学量的平均值也相同，按量子力学基本假设它们描写同一个状态，常数相位因子没有物理效应。当 $\\theta=\\theta(x)$ 是坐标的函数时，两者不再只相差一个常数因子，例如动量概率分布不同（相位梯度贡献额外的动量），它们描写的是不同的状态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-quantum-q039",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-quantum",
+    "groupTitle": "学习通量子力学",
+    "numberInGroup": 39,
+    "stem": "（六、计算题 1）（本题 5 分）设一粒子处于基态时的波函数为 $\\psi_0=\\sqrt[4]{\\alpha^2/\\pi}e^{-\\alpha^2x^2/2}$，$\\alpha$ 为已知常数，求：(1)该粒子处于基态时的概率密度；(2)该粒子处于基态时在 $x\\sim x+dx$ 区间出现的概率。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) $|\\psi_0|^2=\\sqrt{\\alpha^2/\\pi}e^{-\\alpha^2x^2}$；(2) $w=\\sqrt{\\alpha^2/\\pi}e^{-\\alpha^2x^2}dx$。",
+    "translation": "",
+    "explanation": "(1) 概率密度为波函数模平方：\n\n$$|\\psi_0|^2 = \\left(\\sqrt[4]{\\alpha^2/\\pi}e^{-\\alpha^2x^2/2}\\right)^2 = \\sqrt{\\frac{\\alpha^2}{\\pi}}e^{-\\alpha^2x^2}$$\n\n(2) 在 $x\\sim x+dx$ 区间出现的概率为概率密度乘以区间宽度：\n\n$$w = |\\psi_0|^2dx = \\sqrt{\\frac{\\alpha^2}{\\pi}}e^{-\\alpha^2x^2}dx$$",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-quantum.md",
+      "group": "学习通量子力学",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q001",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 1,
+    "stem": "如图，检测滚珠直径的干涉装置：两块平玻璃板之间放三个滚珠A、B、C。在钠黄光的垂直照射下，形成如图所示的干涉条纹。若轻轻下压上面的玻璃板，发现条纹向滚珠C的方向移动，请判断三个滚珠直径d的相对大小。[原卷附图：光学.pdf第1页滚珠干涉装置俯视图与侧视图；俯视图为圆形视场内的斜直干涉条纹，A、B两处位于同一条干涉条纹上；侧视图从左到右依次为滚珠B、A、C]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$d_A < d_B = d_C$"
+      },
+      {
+        "key": "B",
+        "text": "$d_A = d_B < d_C$"
+      },
+      {
+        "key": "C",
+        "text": "$d_A = d_B = d_C$"
+      },
+      {
+        "key": "D",
+        "text": "$d_A < d_B < d_C$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$d_A = d_B < d_C$",
+    "translation": "",
+    "explanation": "俯视图中A、B两处位于同一条等厚干涉条纹上，对应空气膜厚度相同，故$d_A=d_B$；轻轻下压上面玻璃板使膜厚整体减小，各级条纹向膜厚增大的方向移动，条纹移向C说明C处膜厚最大，故$d_C$最大。A项$d_B=d_C$与条纹图不符；C项三者相等与条纹移动现象矛盾；D项$d_A<d_B$与A、B同处一条纹矛盾。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q002",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 2,
+    "stem": "两个直径有微小差别的平行滚柱之间的距离为L，夹在两块平面玻璃中间，用单色光照射，产生等厚干涉条纹。如果两滚柱之间的距离变大，则在L范围内干涉条纹，（　　）[原卷附图：光学.pdf第1页两滚柱劈尖装置图；左侧滚柱直径小、右侧滚柱直径大，两滚柱间距为L]",
+    "options": [
+      {
+        "key": "A",
+        "text": "数目增加，间距不变"
+      },
+      {
+        "key": "B",
+        "text": "数目减少，间距不变"
+      },
+      {
+        "key": "C",
+        "text": "数目增加，间距变小"
+      },
+      {
+        "key": "D",
+        "text": "数目不变，间距变大"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "数目不变，间距变大",
+    "translation": "",
+    "explanation": "两滚柱直径差记为$\\Delta d$，劈尖夹角$\\theta\\approx\\Delta d/L$，条纹间距$l=\\lambda/(2\\theta)$。L变大则$\\theta$变小，故间距$l$变大；在L范围内的条纹数$N=L/l=2\\theta L/\\lambda=2\\Delta d/\\lambda$，只与直径差有关，故数目不变。A、B两项间距不变错误；C项数目增加、间距变小均与上述关系相反。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q003",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 3,
+    "stem": "在双缝干涉实验中，用薄玻璃膜遮住双缝中的一个缝，若光在玻璃膜中的光程比在相同厚度的空气中的光程大$5\\lambda/2$，则屏上原来的明纹处（　　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "仍为明条纹"
+      },
+      {
+        "key": "B",
+        "text": "变为暗条纹"
+      },
+      {
+        "key": "C",
+        "text": "既非明纹也非暗纹"
+      },
+      {
+        "key": "D",
+        "text": "无法确定是明纹还是暗纹"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "变为暗条纹",
+    "translation": "",
+    "explanation": "遮膜后该路光程增加$5\\lambda/2$，两光束光程差在原明纹处由$k\\lambda$变为$k\\lambda+5\\lambda/2=(2k+5)\\lambda/2$，即半波长的奇数倍，满足暗纹条件，故原明纹处变为暗纹。A项忽略了附加光程差；C项错误，因为$(2k+5)\\lambda/2$恰为暗纹条件；D项错误，条件充分，可以确定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q004",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 4,
+    "stem": "两块平玻璃构成空气劈尖，左边为棱边，用单色平行光垂直入射，若上面的平玻璃慢慢地向上平移，则干涉条纹（　　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "向棱边方向平移，条纹间隔变小"
+      },
+      {
+        "key": "B",
+        "text": "向棱边方向平移，条纹间隔变大"
+      },
+      {
+        "key": "C",
+        "text": "向棱边方向平移，条纹间隔不变"
+      },
+      {
+        "key": "D",
+        "text": "向远离棱边方向平移，条纹间隔不变"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "向棱边方向平移，条纹间隔不变",
+    "translation": "",
+    "explanation": "上板平移不改变劈尖夹角$\\theta$，条纹间距$l=\\lambda/(2\\theta)$不变；膜厚整体增大，各级条纹向膜厚减小的方向（即棱边方向）平移。A、B两项条纹间隔变化错误；D项移动方向错误，膜厚增大时条纹向棱边移动而非远离棱边。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q005",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 5,
+    "stem": "若将杨氏双缝实验装置由空气移入水中，屏幕上的干涉图案有何变化（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "无变化；"
+      },
+      {
+        "key": "B",
+        "text": "条纹间距变大，且远离0点；"
+      },
+      {
+        "key": "C",
+        "text": "条纹间距变小，且向0点密集；"
+      },
+      {
+        "key": "D",
+        "text": "无法确定"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "条纹间距变小，且向0点密集；",
+    "translation": "",
+    "explanation": "水中波长$\\lambda'=\\lambda/n$变小，杨氏双缝条纹间距$\\Delta x=D\\lambda/d$成正比变小，各级条纹位置$x_k=kD\\lambda/d$均向中央0点靠拢。A项忽略了波长变化；B项变化方向完全相反；D项错误，条件充分，可以确定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q006",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 6,
+    "stem": "一油滴在水面扩展开，从干涉图样看来，边缘最薄处是暗的，你能从中判断出油和水的折射率的相对大小吗？",
+    "options": [
+      {
+        "key": "A",
+        "text": "能，油比水的折射率大"
+      },
+      {
+        "key": "B",
+        "text": "能，油比水的折射率小"
+      },
+      {
+        "key": "C",
+        "text": "能，油和水的折射率相同"
+      },
+      {
+        "key": "D",
+        "text": "不能"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "能，油比水的折射率大。",
+    "translation": "",
+    "explanation": "油膜边缘厚度$e\\to 0$。上表面（空气→油）反射有半波损失；若$n_{油}>n_{水}$，下表面（油→水）反射无半波损失，净一次跃变使边缘光程差为$\\lambda/2$，呈暗纹，与观察一致。B项若$n_{油}<n_{水}$则上下表面各一次跃变相互抵消，边缘应为明纹；C项折射率相同则无薄膜干涉；D项错误，边缘明暗足以判定相对大小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q007",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 7,
+    "stem": "用波长为$\\lambda$的单色光垂直照射牛顿环装置，若使透镜慢慢上移到距原接触点间距为$d$处，观察视场中某固定点，可看到移过多少根条纹？[原卷附图：光学.pdf第3页牛顿环装置图；平凸透镜位于平板玻璃上方，透镜最低点与玻璃间距为$d$]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$d/\\lambda$"
+      },
+      {
+        "key": "B",
+        "text": "$d/2\\lambda$"
+      },
+      {
+        "key": "C",
+        "text": "$4d/\\lambda$"
+      },
+      {
+        "key": "D",
+        "text": "$2d/\\lambda$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$2d/\\lambda$",
+    "translation": "",
+    "explanation": "透镜上移$d$使固定观察点处空气膜厚度增加$d$，反射光光程差增加$2d$，条纹移动数$N=2d/\\lambda$。A项漏掉了往返两倍关系；B项把关系倒置；C项多算了一倍。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q008",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 8,
+    "stem": "用单色光垂直照射牛顿环装置，设其平凸透镜可以在垂直的方向上移动，在透镜离开平玻璃的过程中，可以观察到这些环状干涉条纹（　　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "没有变化"
+      },
+      {
+        "key": "B",
+        "text": "间距变大"
+      },
+      {
+        "key": "C",
+        "text": "向中心收缩"
+      },
+      {
+        "key": "D",
+        "text": "从中心向外扩展"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "向中心收缩",
+    "translation": "",
+    "explanation": "透镜上移使各处空气膜增厚，同一级条纹向膜厚较小处（中心）移动，宏观上环纹向中心收缩并在中心消失。A项错误，膜厚变化必引起条纹移动；B项间距主要由透镜曲率决定，不会笼统变大；D项方向错误，膜增厚时条纹内缩而非外扩。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q009",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 9,
+    "stem": "在照相机镜头的玻璃片上均匀镀有一层折射率$n$小于玻璃的介质薄膜，以增强某一波长$\\lambda$的透射光能量。假设光线垂直入射，则介质膜的最小厚度应为",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lambda/n$"
+      },
+      {
+        "key": "B",
+        "text": "$\\lambda/(2n)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\lambda/(3n)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\lambda/(4n)$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\lambda/(4n)$",
+    "translation": "",
+    "explanation": "增透膜利用反射光相消：$n_{空气}<n_{膜}<n_{玻璃}$，上下表面各一次半波损失相互抵消，反射相消条件为$2ne=(k+1/2)\\lambda$，最小厚度取$k=0$，得$e=\\lambda/(4n)$。A、B两项对应反射相长（增反）；C项$\\lambda/(3n)$不满足相消条件。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q010",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 10,
+    "stem": "空中某波长的光照射双缝干涉实验装置，其中一路光束的光程为$r_2$，若将一厚度为$t$、折射率为$n$的透明薄膜垂直光线放入该光路中，则与放入薄膜前相比，该路光程改变了",
+    "options": [
+      {
+        "key": "A",
+        "text": "$nt$"
+      },
+      {
+        "key": "B",
+        "text": "$nt-t$"
+      },
+      {
+        "key": "C",
+        "text": "$r_2-nt$"
+      },
+      {
+        "key": "D",
+        "text": "$r_2-t$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$nt-t$",
+    "translation": "",
+    "explanation": "放入薄膜后，该路几何路程中厚度$t$的一段由空气变为介质，光程由$r_2$变为$r_2-t+nt$，改变量为$(n-1)t=nt-t$。A项是薄膜本身的光程而非改变量；C、D两项把剩余光程与改变量混淆。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q011",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 11,
+    "stem": "双缝干涉实验中，用单色自然光照射，在屏上形成干涉条纹，若在两缝后放一个偏振片，则",
+    "options": [
+      {
+        "key": "A",
+        "text": "干涉条纹间距不变，但明纹的亮度加强"
+      },
+      {
+        "key": "B",
+        "text": "干涉条纹间距不变，但明纹的亮度减弱"
+      },
+      {
+        "key": "C",
+        "text": "干涉条纹间距变窄，且明纹的亮度减弱"
+      },
+      {
+        "key": "D",
+        "text": "无干涉条纹"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "干涉条纹间距不变，但明纹的亮度减弱。",
+    "translation": "",
+    "explanation": "偏振片只滤掉部分光强，不改变波长和装置几何尺寸，条纹间距$\\Delta x=D\\lambda/d$不变；透过光强减小，明纹亮度减弱。A项亮度加强错误；C项间距变窄错误；D项错误，两缝出射光仍满足相干条件，干涉条纹依然存在。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q012",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 12,
+    "stem": "有两个几何形状完全相同的劈尖：一个由空气中的玻璃形成，一个由玻璃中的空气形成。当用相同的单色光分别垂直照射它们时，从入射光方向观察到干涉条纹间距",
+    "options": [
+      {
+        "key": "A",
+        "text": "空气劈尖干涉条纹间距较大"
+      },
+      {
+        "key": "B",
+        "text": "玻璃劈尖干涉条纹间距较大"
+      },
+      {
+        "key": "C",
+        "text": "两劈尖干涉条纹间距相同"
+      },
+      {
+        "key": "D",
+        "text": "已知条件不够，难以判断"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "空气劈尖干涉条纹间距较大。",
+    "translation": "",
+    "explanation": "等厚条纹间距$l=\\lambda'/(2\\theta)$，其中$\\lambda'$为劈尖介质中的波长。玻璃中波长$\\lambda/n$小于空气中波长$\\lambda$，故含玻璃的劈尖条纹间距小，空气劈尖间距较大。B项关系颠倒；C项忽略了介质折射率对波长的影响；D项错误，条件充分。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q013",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 13,
+    "stem": "如果用入射角为$i$的平行光进行等倾干涉实验，条纹将会怎样？",
+    "options": [
+      {
+        "key": "A",
+        "text": "产生与平行光对应的平行直条纹；"
+      },
+      {
+        "key": "B",
+        "text": "产生残缺的等倾干涉圆环；"
+      },
+      {
+        "key": "C",
+        "text": "在观察屏上收缩为一点，不会出现干涉图样；"
+      },
+      {
+        "key": "D",
+        "text": "无变化"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "在观察屏上收缩为一点，不会出现干涉图样；",
+    "translation": "",
+    "explanation": "等倾圆环是扩展光源上不同入射角的光经透镜会聚在不同半径处形成的；单一入射角$i$的平行光只对应一个倾角，经透镜后会聚为屏上一点，没有圆环分布。A项平行直条纹是等厚干涉的特征；B项残缺圆环仍需一定的入射角范围；D项错误，条纹形状发生了根本变化。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q014",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 14,
+    "stem": "一平板玻璃（折射率1.5），板上有一油滴（折射率1.35）展开中央稍厚（1微米厚）的球冠状薄膜。用波长600纳米的单色光从空中垂直照射时，则反射方向看到的干涉条纹将是[原卷附图：光学.pdf第8页油滴球冠薄膜反射示意图；玻璃板上覆盖中央厚、边缘薄的油滴，光线垂直向下照射]",
+    "options": [
+      {
+        "key": "A",
+        "text": "边缘为明纹，中央为暗纹；"
+      },
+      {
+        "key": "B",
+        "text": "边缘为明纹，中央为明纹；"
+      },
+      {
+        "key": "C",
+        "text": "边缘为暗纹，中央为暗纹；"
+      },
+      {
+        "key": "D",
+        "text": "边缘为暗纹，中央为明纹；"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "边缘为明纹，中央为暗纹；",
+    "translation": "",
+    "explanation": "$n_{空气}<n_{油}<n_{玻璃}$，上下表面反射各有一次半波损失，相互抵消，光程差$\\delta=2ne$。边缘$e\\to 0$，$\\delta\\to 0$为明纹；中央$e=1\\mu\\mathrm{m}$，$\\delta=2\\times1.35\\times1=2.7\\mu\\mathrm{m}=4.5\\lambda$（$\\lambda=600\\mathrm{nm}$），为半波长奇数倍，呈暗纹。B、C、D三项对边缘或中央的明暗判断至少其一错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q015",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 15,
+    "stem": "用可调谐激光器照射一对靠的很近的狭缝上，屏上显示如图的干涉图样。如调节激光波长，激光输出由红到蓝，明条纹间距会怎样改变？[原卷附图：光学.pdf第9页双缝干涉条纹照片；屏上为明暗相间的横直条纹]",
+    "options": [
+      {
+        "key": "A",
+        "text": "间距增大"
+      },
+      {
+        "key": "B",
+        "text": "间距减小"
+      },
+      {
+        "key": "C",
+        "text": "间距不变"
+      },
+      {
+        "key": "D",
+        "text": "信息不足，不能判断"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "间距减小。",
+    "translation": "",
+    "explanation": "双缝条纹间距$\\Delta x=D\\lambda/d$与波长成正比；激光由红变蓝即波长变小，间距随之减小。A项变化方向相反；C项忽略了波长对间距的影响；D项错误，波长单调变化足以确定间距变化趋势。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q016",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 16,
+    "stem": "在劈尖薄膜的等厚干涉中，如果用一小片黑纸遮去薄膜表面某一部分，这将给条纹带来什么影响？",
+    "options": [
+      {
+        "key": "A",
+        "text": "条纹不变化；"
+      },
+      {
+        "key": "B",
+        "text": "仍然保持完整的干涉条纹，但是条纹变暗；"
+      },
+      {
+        "key": "C",
+        "text": "与黑纸对应的部分条纹消失，其余地方条纹不变；"
+      },
+      {
+        "key": "D",
+        "text": "条纹收缩为一点，不再产生等厚干涉条纹"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "与黑纸对应的部分条纹消失，其余地方条纹不变；",
+    "translation": "",
+    "explanation": "等厚干涉是定域在膜面附近的，屏上每一点的条纹只由薄膜上对应点的反射光形成，遮挡某部分表面则该处条纹消失，其余部分不受影响。A项错误，被遮处无反射光则无条纹；B项是等倾干涉被部分遮挡的特征；D项收缩为一点不符合等厚干涉的定域性质。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q017",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 17,
+    "stem": "根据惠更斯—菲涅耳原理，若已知光在某时刻的波阵面为$S$，则$S$的前方某点$P$的光强决定于波阵面上所有次级光源发出的子波各自传到$P$点的（　　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "振动振幅之和"
+      },
+      {
+        "key": "B",
+        "text": "光强之和"
+      },
+      {
+        "key": "C",
+        "text": "振动振幅之和的平方"
+      },
+      {
+        "key": "D",
+        "text": "振动的相干叠加"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "振动的相干叠加",
+    "translation": "",
+    "explanation": "惠更斯—菲涅耳原理指出，波阵面上各面元发出的子波在$P$点相干叠加，$P$点振动是各子波振动的矢量和，光强由合振动决定。A、C两项把矢量叠加误作标量相加；B项光强直接相加只适用于非相干情形。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q018",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 18,
+    "stem": "测量单色光的波长时，下列方法中哪一种最为准确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "双缝干涉"
+      },
+      {
+        "key": "B",
+        "text": "牛顿环"
+      },
+      {
+        "key": "C",
+        "text": "单缝衍射"
+      },
+      {
+        "key": "D",
+        "text": "光栅衍射"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "光栅衍射。",
+    "translation": "",
+    "explanation": "光栅有大量刻痕，多光束干涉使谱线细锐明亮，角色散和色分辨本领远高于双缝、牛顿环和单缝，测波长最准确。A项双缝条纹较粗；B项牛顿环适于测曲率半径和微小长度；C项单缝衍射条纹又宽又暗，精度最低。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q019",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 19,
+    "stem": "一束单色光垂直入射在光栅上，衍射光谱中共出现5条明纹。若已知此光栅缝宽度与不透明部分宽度相等，那么在中央明纹一侧的两条明纹分别是第（　　）级和第（　　）级谱线。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1和3"
+      },
+      {
+        "key": "B",
+        "text": "3和1"
+      },
+      {
+        "key": "C",
+        "text": "2和4"
+      },
+      {
+        "key": "D",
+        "text": "4和2"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "1和3",
+    "translation": "",
+    "explanation": "缝宽$a$等于不透明部分宽度时光栅常数$d=2a$，缺级条件$k=(d/a)k'=2k'$，即$\\pm2$、$\\pm4$等偶数级缺失。共5条明纹只能是$0$、$\\pm1$、$\\pm3$级，一侧为第1级和第3级。B项次序颠倒；C、D两项所列偶数级恰是缺级，不会出现。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q020",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 20,
+    "stem": "某元素的特征光谱中，含有波长分别为450nm和750nm的光谱线，在光栅光谱中，这两种波长的谱线有重叠现象，重叠处长波长谱线的级次将是",
+    "options": [
+      {
+        "key": "A",
+        "text": "1,3,5,7..."
+      },
+      {
+        "key": "B",
+        "text": "5,10,15,20..."
+      },
+      {
+        "key": "C",
+        "text": "2,4,5,8..."
+      },
+      {
+        "key": "D",
+        "text": "3,6,9,12..."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "3,6,9,12...",
+    "translation": "",
+    "explanation": "重叠要求$k_1\\cdot450=k_2\\cdot750$，即$3k_1=5k_2$，长波（750nm）级次$k_2$须为3的倍数：3,6,9,12,…。A项奇数序列不满足该比例；B项是短波级次的序列；C项无规律且不满足$3k_1=5k_2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q021",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 21,
+    "stem": "一束白光垂直照射在一个衍射光栅上，在形成的同一级光栅光谱中，偏离中央明纹最远的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "紫光"
+      },
+      {
+        "key": "B",
+        "text": "绿光"
+      },
+      {
+        "key": "C",
+        "text": "黄光"
+      },
+      {
+        "key": "D",
+        "text": "红光"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "红光",
+    "translation": "",
+    "explanation": "光栅方程$d\\sin\\theta=k\\lambda$，同一级$k$下衍射角随波长增大而增大；红光波长最长，偏离中央明纹最远。A项紫光波长最短，偏离最近；B、C两项居中。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q022",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 22,
+    "stem": "夫琅禾费单缝衍射实验中，狭缝处波面对应观察屏上第3级暗条纹可划分为__个半波带。",
+    "options": [
+      {
+        "key": "A",
+        "text": "3/2"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "2/3"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "6",
+    "translation": "",
+    "explanation": "单缝暗纹条件$a\\sin\\theta=\\pm k\\lambda$，半波带数为$2k$；第3级暗纹对应$2\\times3=6$个半波带。A项$3/2$是第1级明纹的半波带数附近值；B项漏乘2；D项无意义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q023",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 23,
+    "stem": "用包含波长$\\lambda_1$和$\\lambda_2$的复色光做光栅衍射实验，对应A,B两块光栅常数相同的光栅，得到两组光谱图，若两组光谱曲线的同一级谱线如图，则（　　）[原卷附图：光学.pdf第13页A、B两光栅同一级谱线轮廓图；横轴为衍射角$\\theta$，A图中$\\lambda_1$、$\\lambda_2$两峰分离，B图中两峰交叠]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lambda_1<\\lambda_2$，$N_A<N_B$"
+      },
+      {
+        "key": "B",
+        "text": "$\\lambda_1>\\lambda_2$，$N_A<N_B$"
+      },
+      {
+        "key": "C",
+        "text": "$\\lambda_1>\\lambda_2$，$N_A>N_B$"
+      },
+      {
+        "key": "D",
+        "text": "$\\lambda_1<\\lambda_2$，$N_A>N_B$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\lambda_1<\\lambda_2$，$N_A>N_B$",
+    "translation": "",
+    "explanation": "同一级谱线衍射角小者波长小，图中$\\lambda_1$峰在$\\theta$较小处，故$\\lambda_1<\\lambda_2$；A图两峰分离而B图交叠，说明A光栅分辨率$R=kN$更高，故$N_A>N_B$。A、B两项总缝数关系错误；C项波长关系错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q024",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 24,
+    "stem": "波长分别为420nm和630nm的光波同时垂直入射到某光栅上，在光栅光谱中，谱线有重叠现象。重叠处短波长的谱线级次是",
+    "options": [
+      {
+        "key": "A",
+        "text": "2,4,6..."
+      },
+      {
+        "key": "B",
+        "text": "4,8,12..."
+      },
+      {
+        "key": "C",
+        "text": "3,6,9..."
+      },
+      {
+        "key": "D",
+        "text": "1,3,5..."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "3,6,9...",
+    "translation": "",
+    "explanation": "重叠要求$k_1\\cdot420=k_2\\cdot630$，即$2k_1=3k_2$，短波（420nm）级次$k_1$须为3的倍数：3,6,9,…。A项偶数序列不满足该比例；B项是长波级次的序列；D项奇数序列不满足$2k_1=3k_2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q025",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 25,
+    "stem": "自然光从空气入射到某介质表面上，当折射角为30度时，反射光是线偏振光，则此介质的折射率为多少？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\sqrt{2}}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\sqrt{3}}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{3}$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\sqrt{3}$",
+    "translation": "",
+    "explanation": "反射光为线偏振光说明入射角为布儒斯特角$i_0$，此时$i_0+\\gamma=90°$，折射角$\\gamma=30°$得$i_0=60°$，折射率$n=\\tan i_0=\\tan60°=\\sqrt{3}$。A、B、C三项均小于1，不可能是空气到介质的相对折射率。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q026",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 26,
+    "stem": "若要用偏振片使线偏振光的光振动方向旋转90度，最少需要几块偏振片？",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "2",
+    "translation": "",
+    "explanation": "一块偏振片若与入射线偏振光振动方向垂直则无光透过；用两块偏振片，中间插入一块透光方向取中间角度（如45°）的偏振片，既有光透过又可使振动方向转过90°，故最少2块。A项一块无法实现有光透过的90°旋转；C、D两项不是最少数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q027",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 27,
+    "stem": "一束光强为$I$的自然光依次通过夹角为60度的两个偏振片，透射光强为",
+    "options": [
+      {
+        "key": "A",
+        "text": "$I/2$"
+      },
+      {
+        "key": "B",
+        "text": "$I/4$"
+      },
+      {
+        "key": "C",
+        "text": "$I/8$"
+      },
+      {
+        "key": "D",
+        "text": "$I/16$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$I/8$",
+    "translation": "",
+    "explanation": "自然光通过第一块偏振片光强减半为$I/2$；再经马吕斯定律，通过第二块后为$(I/2)\\cos^260°=(I/2)\\times(1/4)=I/8$。A项漏算第二块偏振片；B项相当于夹角45°的结果；D项相当于再通过一块60°偏振片的结果。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q028",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 28,
+    "stem": "如图所示的杨氏双缝干涉装置，其中$S$为单色自然光源，$S_1$和$S_2$为双缝。如果在$S$缝后放置一个偏振片$P$，并且在$S_1$和$S_2$之前各放一个偏振片$P_1$和$P_2$，它们的透光方向垂直，并都与$P$的透光方向成$45°$角，则屏幕上的干涉条纹如何变化（　　）[原卷附图：光学.pdf第15-16页杨氏双缝偏振片装置图；光源$S$后依次为偏振片$P$、双缝$S_1$（前置$P_1$）、$S_2$（前置$P_2$）及观察屏]",
+    "options": [
+      {
+        "key": "A",
+        "text": "干涉条纹消失；"
+      },
+      {
+        "key": "B",
+        "text": "干涉条纹毫无变化；"
+      },
+      {
+        "key": "C",
+        "text": "产生模糊的干涉条纹；"
+      },
+      {
+        "key": "D",
+        "text": "有清晰的干涉条纹，但是光强减半"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "干涉条纹消失；",
+    "translation": "",
+    "explanation": "经$P_1$、$P_2$后两束光振动方向互相垂直，不满足相干条件的振动方向要求，两束光不相干，干涉条纹消失。B项忽略了偏振片对振动方向的改变；C项模糊条纹对应相干度下降而非振动正交；D项错在振动正交时条纹不是减弱而是完全消失。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q029",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 29,
+    "stem": "光强为$I_0$的自然光垂直射向一偏振片，透射光强为多少？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$I_0$"
+      },
+      {
+        "key": "B",
+        "text": "$I_0/2$"
+      },
+      {
+        "key": "C",
+        "text": "$I_0/4$"
+      },
+      {
+        "key": "D",
+        "text": "0"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$I_0/2$",
+    "translation": "",
+    "explanation": "自然光可看作两个等幅、振动互相垂直的非相干线偏振光的叠加，偏振片只让其中一个方向的分量通过，故透射光强为入射光强的一半$I_0/2$。A项相当于偏振片不起作用；C项相当于通过两块正交偏振片中的计算错误；D项错在自然光总有一半分量可以通过。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q030",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 30,
+    "stem": "在双折射晶体中，e光的波阵面是____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "球面"
+      },
+      {
+        "key": "B",
+        "text": "柱面"
+      },
+      {
+        "key": "C",
+        "text": "旋转椭球面"
+      },
+      {
+        "key": "D",
+        "text": "平面"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "旋转椭球面",
+    "translation": "",
+    "explanation": "e光沿不同方向传播速度不同，其波阵面是以光轴为对称轴的旋转椭球面；o光波阵面才是球面。A项是o光的波阵面；B、D两项不符合单轴晶体中子波面的形状。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q031",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 31,
+    "stem": "在如图所示的干涉装置中，若要产生干涉，下列说法正确的是（　　）[原卷附图：光学.pdf第18页偏振光干涉装置图；单色光$\\lambda$依次经过偏振片$P_1$、晶体$C$（厚度$d$）、偏振片$P_2$]",
+    "options": [
+      {
+        "key": "A",
+        "text": "波长为$\\lambda$的自然光入射，$P_1$可以去掉；"
+      },
+      {
+        "key": "B",
+        "text": "波长为$\\lambda$的自然光入射，可去掉$P_2$；"
+      },
+      {
+        "key": "C",
+        "text": "波长为$\\lambda$的线偏振光入射，可去掉$P_2$；"
+      },
+      {
+        "key": "D",
+        "text": "波长为$\\lambda$的线偏振光入射，可去掉$P_1$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "波长为$\\lambda$的线偏振光入射，可去掉$P_1$。",
+    "translation": "",
+    "explanation": "偏振光干涉要求入射到晶体的光是线偏振光（以便分解为o、e光），且出射后需经检偏器$P_2$把o、e振动投影到同一方向。入射光已是线偏振光时起偏器$P_1$可省去，但$P_2$必不可少。A项自然光入射时去掉$P_1$则晶体获得的不是相干线偏振光；B、C两项去掉$P_2$则o、e光振动互相垂直，屏上无干涉。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q032",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 32,
+    "stem": "如图所示杨氏双缝干涉装置，$S$为单色自然光源，下列说法正确的是（　　）[原卷附图：光学.pdf第19页杨氏双缝干涉装置图；光源$S$经单缝$P$照亮双缝$S_1$、$S_2$，右侧为$x$方向观察屏]",
+    "options": [
+      {
+        "key": "A",
+        "text": "屏幕上会出现清晰的干涉条纹；"
+      },
+      {
+        "key": "B",
+        "text": "屏幕上会出现模糊的干涉条纹；"
+      },
+      {
+        "key": "C",
+        "text": "屏幕上有可能会出现干涉条纹；"
+      },
+      {
+        "key": "D",
+        "text": "屏幕上不会出现干涉条纹；"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "屏幕上会出现清晰的干涉条纹；",
+    "translation": "",
+    "explanation": "双缝是从同一个波阵面上分出的子光源，满足相干条件；光源虽是自然光，但单色且分波阵面干涉与偏振态无关，屏上出现清晰条纹。B项模糊条纹对应扩展光源或非单色情形；C项说法含糊，条件完备时必定出现；D项错误，分波阵面双缝必产生干涉。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q033",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 33,
+    "stem": "600nm光波的四分之一波片，对300nm的光波而言属于哪种波片？（假设晶体主折射率$n_o$、$n_e$与波长无关）",
+    "options": [
+      {
+        "key": "A",
+        "text": "八分之一波片"
+      },
+      {
+        "key": "B",
+        "text": "四分之一波片"
+      },
+      {
+        "key": "C",
+        "text": "二分之一波片"
+      },
+      {
+        "key": "D",
+        "text": "全波片"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "二分之一波片。",
+    "translation": "",
+    "explanation": "波片厚度$d$满足$d|n_o-n_e|=600/4=150\\mathrm{nm}$；对300nm的光，该厚度对应的位相延迟为$150/300=1/2$个波长，即二分之一波片。A项八分之一对应75nm延迟；B项只对600nm成立；D项全波片要求延迟为整波长。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q034",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 34,
+    "stem": "下列器件中能够利用双折射获得线偏振光的是[ ]。",
+    "options": [
+      {
+        "key": "A",
+        "text": "有机玻璃三棱镜"
+      },
+      {
+        "key": "B",
+        "text": "格兰-汤姆孙棱镜"
+      },
+      {
+        "key": "C",
+        "text": "石英玻璃砖"
+      },
+      {
+        "key": "D",
+        "text": "玻璃片堆"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "格兰-汤姆孙棱镜",
+    "translation": "",
+    "explanation": "格兰-汤姆孙棱镜由双折射晶体（如方解石）制成，利用o光全反射、e光透过的原理获得线偏振光。A、C两项的玻璃各向同性，无双折射；D项玻璃片堆利用布儒斯特角反射起偏，而非双折射。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q035",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 35,
+    "stem": "频率为$\\nu$的单色光入射某介质，若介质分子的固有频率为$\\nu_0$，则相应拉曼散射光中紫伴线的频率为____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\nu+\\nu_0$"
+      },
+      {
+        "key": "B",
+        "text": "$\\nu-\\nu_0$"
+      },
+      {
+        "key": "C",
+        "text": "$\\nu+2\\nu_0$"
+      },
+      {
+        "key": "D",
+        "text": "$\\nu-2\\nu_0$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\nu+\\nu_0$",
+    "translation": "",
+    "explanation": "拉曼散射中频率升高的一侧为紫伴线（反斯托克斯线），频率为入射频率与分子固有频率之和$\\nu+\\nu_0$。B项是红伴线（斯托克斯线）；C、D两项二倍频移不存在于一级拉曼散射。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q036",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 36,
+    "stem": "用波长为$\\lambda$的单色平行光垂直照射如图装置，观察通过空气薄膜的透射光的干涉情况，下列说法正确的是（）（多选）[原卷附图：光学.pdf第24页平玻璃与柱面平凹透镜空气膜装置图；平玻璃在上、柱面平凹透镜在下，中央接触，边缘空气膜厚度为$7\\lambda/4$]",
+    "options": [
+      {
+        "key": "A",
+        "text": "干涉条纹是明暗相间的直条纹；"
+      },
+      {
+        "key": "B",
+        "text": "干涉条纹是明暗相间的同心圆环；"
+      },
+      {
+        "key": "C",
+        "text": "中央处为暗纹；"
+      },
+      {
+        "key": "D",
+        "text": "边缘处为暗纹；"
+      },
+      {
+        "key": "E",
+        "text": "可观察到8条暗纹；"
+      },
+      {
+        "key": "F",
+        "text": "可观察到8条明纹；"
+      },
+      {
+        "key": "G",
+        "text": "可观察到4条暗纹；"
+      }
+    ],
+    "answerKey": "ACF",
+    "answerText": "干涉条纹是明暗相间的直条纹；中央处为暗纹；可观察到8条明纹；",
+    "translation": "",
+    "explanation": "柱面透镜的等厚线是直线，故条纹为直条纹（A对、B错）。取光程差$\\delta=2e+\\lambda/2$：中央$e=0$，$\\delta=\\lambda/2$为暗纹（C对）；边缘$e=7\\lambda/4$，$\\delta=4\\lambda$为明纹（D错）。明纹满足$2e+\\lambda/2=k\\lambda$，即$e=\\lambda/4,3\\lambda/4,5\\lambda/4,7\\lambda/4$，每级左右各一条共8条（F对）；暗纹满足$2e=m\\lambda$（$m=0,1,2,3$），中央1条加两侧6条共7条，故E、G均错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q037",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 37,
+    "stem": "如果用一小片黑纸遮去薄膜表面一部分，等倾干涉条纹会有什么变化？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "条纹不变化；"
+      },
+      {
+        "key": "B",
+        "text": "与黑纸对应部分的条纹消失；"
+      },
+      {
+        "key": "C",
+        "text": "仍然保持完整的干涉条纹；"
+      },
+      {
+        "key": "D",
+        "text": "干涉条纹整体变暗"
+      }
+    ],
+    "answerKey": "CD",
+    "answerText": "仍然保持完整的干涉条纹；干涉条纹整体变暗。",
+    "translation": "",
+    "explanation": "等倾干涉条纹定域在无穷远，每一级条纹由薄膜各处以同一倾角出射的光共同形成，遮去部分表面不影响条纹形状，只减少参与相干的光强，故条纹完整但整体变暗。A项忽略了光强变化；B项是等厚干涉被遮挡的特征，不适用于等倾干涉。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q038",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 38,
+    "stem": "用波长为$\\lambda$的单色光进行杨氏双缝实验，在一光路中插入玻璃片（折射率为$n$，厚度为$e$）后0点变为第4级明纹中心。则插入玻璃片之后，发生干涉的两光束光程差改变了（）（多选）[原卷附图：光学.pdf第26页双缝插玻璃片光路图；$S_1$发出的一路光穿过厚度为$e$、折射率为$n$的玻璃片后与$S_2$的光在屏上0点相交]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4\\lambda$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\lambda$"
+      },
+      {
+        "key": "C",
+        "text": "$(n-1)e$"
+      },
+      {
+        "key": "D",
+        "text": "$(n+1)e$"
+      }
+    ],
+    "answerKey": "AC",
+    "answerText": "$4\\lambda$；$(n-1)e$",
+    "translation": "",
+    "explanation": "0点原光程差为零，插入玻璃片后0点为第4级明纹，说明该点两光束光程差变为$4\\lambda$（A对）；插入玻璃片引入的附加光程差为$ne-e=(n-1)e$（C对），且$(n-1)e=4\\lambda$。B项$2\\lambda$对应第2级明纹；D项$(n+1)e$不符合光程差定义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q039",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 39,
+    "stem": "在杨氏双缝实验中，如有一条狭缝稍稍加宽一些，屏幕上的干涉条纹有什么变化（）（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "无变化；"
+      },
+      {
+        "key": "B",
+        "text": "明纹的光强变小；"
+      },
+      {
+        "key": "C",
+        "text": "暗纹的光强变大；"
+      },
+      {
+        "key": "D",
+        "text": "条纹对比度下降"
+      }
+    ],
+    "answerKey": "CD",
+    "answerText": "暗纹的光强变大；条纹对比度下降。",
+    "translation": "",
+    "explanation": "一条缝加宽使两束光振幅不等，暗纹处不能完全相消，光强变大（C对）；明暗反差减小，对比度$V=2\\sqrt{I_1I_2}/(I_1+I_2)$下降（D对）。A项错误，两束光振幅不等必影响条纹；B项错误，加宽狭缝使总光通量增大，明纹光强不会变小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q040",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 40,
+    "stem": "氟石（1.434）表面有一薄层的苯（$n=1.501$），从上面照射的光在苯中的波长为400nm，若反射的光最亮，苯层的厚度可能是（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "100nm"
+      },
+      {
+        "key": "B",
+        "text": "200nm"
+      },
+      {
+        "key": "C",
+        "text": "300nm"
+      },
+      {
+        "key": "D",
+        "text": "400nm"
+      }
+    ],
+    "answerKey": "AC",
+    "answerText": "100nm；300nm",
+    "translation": "",
+    "explanation": "$n_{空气}<n_{苯}$且$n_{苯}>n_{氟石}$，上表面反射有半波损失、下表面无，净一次跃变，反射加强条件为$2ne+\\lambda'/2=k\\lambda'$（$\\lambda'=400\\mathrm{nm}$为苯中波长），得$e=(2k-1)\\times100\\mathrm{nm}$，即100nm、300nm、…。B、D两项对应反射相消的厚度。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q041",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 41,
+    "stem": "下列说法正确的是（）（多选）[原卷附图：光学.pdf第28页四种光栅衍射光强分布图；横轴为$\\sin\\theta$、纵轴为$I/I_0$：图（A）单缝包络中等宽度，包络内谱线间距较大；图（B）各谱线细锐，间距中等；图（C）单缝包络中央最窄，谱线稀疏；图（D）谱线密集，间距最小]",
+    "options": [
+      {
+        "key": "A",
+        "text": "（D）的总刻痕数最大；"
+      },
+      {
+        "key": "B",
+        "text": "（B）的总刻痕数最大；"
+      },
+      {
+        "key": "C",
+        "text": "（C）的$a$最大；"
+      },
+      {
+        "key": "D",
+        "text": "（B）的$a$最大；"
+      },
+      {
+        "key": "E",
+        "text": "（D）的$d$最大；"
+      },
+      {
+        "key": "F",
+        "text": "（A）的$d$最大"
+      }
+    ],
+    "answerKey": "BCE",
+    "answerText": "（B）的总刻痕数最大；（C）的$a$最大；（D）的$d$最大；",
+    "translation": "",
+    "explanation": "谱线越细锐则总刻痕数$N$越大，图（B）谱线最细锐（B对、A错）；单缝包络中央越窄则缝宽$a$越大，图（C）包络最窄（C对、D错）；谱线间距越小则光栅常数$d$越大，图（D）间距最小（E对、F错，图（A）间距最大故$d$最小）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 41
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q042",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 42,
+    "stem": "下列说法正确的是（）（多选）[原卷附图：光学.pdf第29页四种光栅衍射光强分布图；与第41题同一组图（A）（B）（C）（D），横轴为$\\sin\\theta$、纵轴为$I/I_0$]",
+    "options": [
+      {
+        "key": "A",
+        "text": "（D）的总刻痕数最大；"
+      },
+      {
+        "key": "B",
+        "text": "（B）的总刻痕数最大；"
+      },
+      {
+        "key": "C",
+        "text": "（C）的$a$最大；"
+      },
+      {
+        "key": "D",
+        "text": "（B）的$a$最大；"
+      },
+      {
+        "key": "E",
+        "text": "（D）的$d$最小；"
+      },
+      {
+        "key": "F",
+        "text": "（A）的$d$最小"
+      }
+    ],
+    "answerKey": "BCF",
+    "answerText": "（B）的总刻痕数最大；（C）的$a$最大；（A）的$d$最小。",
+    "translation": "",
+    "explanation": "图（B）谱线最细锐，总刻痕数$N$最大（B对、A错）；图（C）单缝包络中央最窄，缝宽$a$最大（C对、D错）；谱线间距越大则光栅常数$d$越小，图（A）间距最大故$d$最小（F对）；图（D）间距最小故$d$最大，E项说法相反，为错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 42
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q043",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 43,
+    "stem": "在夫琅禾费单缝衍射实验中，试用半波带法分析，增大衍射角时明纹的光强变化？（）（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "衍射角越大，分得的半波带越少；"
+      },
+      {
+        "key": "B",
+        "text": "衍射角越大，分得的半波带越多；"
+      },
+      {
+        "key": "C",
+        "text": "半波带越多，每个半波带的能量越大；"
+      },
+      {
+        "key": "D",
+        "text": "半波带越多，每个半波带的能量越小；"
+      },
+      {
+        "key": "E",
+        "text": "半波带越多，明纹光强越小；"
+      },
+      {
+        "key": "F",
+        "text": "半波带越多，明纹光强越大"
+      }
+    ],
+    "answerKey": "BDE",
+    "answerText": "衍射角越大，分得的半波带越多；半波带越多，每个半波带的能量越小；半波带越多，明纹光强越小；",
+    "translation": "",
+    "explanation": "衍射角增大则缝两边缘最大光程差增大，可分的半波带数增多（B对、A错）；半波带增多则每个半波带面积减小，加之倾斜因子影响，每个半波带能量减小（D对、C错）；明纹光强取决于未被抵消的半波带作用，级次越高剩余作用越小（E对、F错）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 43
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q044",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 44,
+    "stem": "在单缝夫琅禾费衍射实验中，若增大缝宽，其他条件不变，则中央明纹（）（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "宽度变小；"
+      },
+      {
+        "key": "B",
+        "text": "宽度变大；"
+      },
+      {
+        "key": "C",
+        "text": "中心强度不变；"
+      },
+      {
+        "key": "D",
+        "text": "中心强度变大"
+      }
+    ],
+    "answerKey": "AD",
+    "answerText": "宽度变小；中心强度变大。",
+    "translation": "",
+    "explanation": "中央明纹角宽度$2\\lambda/a$与缝宽$a$成反比，$a$增大则宽度变小（A对、B错）；中心强度与缝宽平方$a^2$成正比，$a$增大则中心强度变大（D对、C错）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 44
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q045",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 45,
+    "stem": "如图，一束自然光入射到方解石晶体上，经折射后透射出晶体。下列说法正确的是（）（多选）[原卷附图：光学.pdf第31页方解石双折射光路图；自然光斜入射到晶体表面，晶体内折射光分为$a$、$b$两束，光轴方向垂直于入射面]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$a$光束为o光"
+      },
+      {
+        "key": "B",
+        "text": "$a$光的偏振状态为点（振动方向垂直于纸面）"
+      },
+      {
+        "key": "C",
+        "text": "$a$光的偏振状态为短线（振动方向平行于纸面）"
+      },
+      {
+        "key": "D",
+        "text": "$b$光束为e光"
+      },
+      {
+        "key": "E",
+        "text": "$b$光的偏振状态为点（振动方向垂直于纸面）"
+      },
+      {
+        "key": "F",
+        "text": "$b$光的偏振状态为短线（振动方向平行于纸面）"
+      }
+    ],
+    "answerKey": "ACDE",
+    "answerText": "$a$光束为o光；$a$光的偏振状态为短线；$b$光束为e光；$b$光的偏振状态为点。",
+    "translation": "",
+    "explanation": "光轴垂直于入射面时，o光振动垂直于其主平面，即在纸面内（A、C对，B错）；e光振动在其主平面内，主平面垂直于纸面，故e光振动垂直于纸面（D、E对，F错）。图中偏折较小、符合折射定律的$a$光为o光，另一束$b$光为e光。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 45
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q046",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 46,
+    "stem": "$P_1$、$P_2$是两个平行放置的偏振片，其透光方向的夹角为$30°$，$C$是相对于入射光的四分之一波片，其光轴与$P_1$的透光方向的夹角为$90°$，波片不吸收光的能量。光强为$2I_0$的自然光从$P_1$入射，则下列说法正确的是（）。（多选）[原卷附图：光学.pdf第32页偏振片与波片装置图；$2I_0$自然光依次经过$P_1$（透光方向竖直）、四分之一波片$C$、$P_2$（透光方向与竖直成$30°$），各段依次为①、②、③区]",
+    "options": [
+      {
+        "key": "A",
+        "text": "①区的光强为$I_0$；"
+      },
+      {
+        "key": "B",
+        "text": "②区为线偏振光；"
+      },
+      {
+        "key": "C",
+        "text": "②区为圆偏振光；"
+      },
+      {
+        "key": "D",
+        "text": "②区为椭圆偏振光；"
+      },
+      {
+        "key": "E",
+        "text": "②区的光强为$I_0$；"
+      },
+      {
+        "key": "F",
+        "text": "③区的光强无法确定"
+      }
+    ],
+    "answerKey": "ABE",
+    "answerText": "①区的光强为$I_0$；②区为线偏振光；②区的光强为$I_0$。",
+    "translation": "",
+    "explanation": "自然光经$P_1$后成为光强$I_0$的线偏振光（A对）；该线偏振光沿波片主轴方向入射（与光轴夹角90°即平行于另一主轴），不分解为o、e光，通过波片后仍为线偏振光（B对，C、D错）；波片不吸收能量，②区光强仍为$I_0$（E对）；③区光强可由马吕斯定律确定为$I_0\\cos^230°$，F项错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 46
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q047",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 47,
+    "stem": "若一双缝装置的两个缝分别被折射率为$n_1$和$n_2$（$n_1>n_2$）的两块厚度均为$e$的透明介质薄片所遮盖，此时由双缝射到屏上原中央极大处的两束光的光程差$L_1-L_2$为____。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(n_1-n_2)e$",
+    "translation": "",
+    "explanation": "原中央极大处两束光几何路程相等，设为$r$。遮盖后两路光程分别为$L_1=r-e+n_1e$、$L_2=r-e+n_2e$，相减得$L_1-L_2=(n_1-n_2)e$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 47
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q048",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 48,
+    "stem": "杨氏双缝干涉实验中，已知屏幕上的$P$处为第三级明条纹，如图所示。若将整个装置浸入某种透明液体中，$P$处为第四级明条纹，则此液体的折射率为__。（四舍五入，小数点后保留两位数）[原卷附图：光学.pdf第34页杨氏双缝$P$点光路图；$S_1$、$S_2$到屏上$P$点的光程分别为$r_1$、$r_2$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "1.33",
+    "translation": "",
+    "explanation": "空气中$P$处光程差$\\delta=r_2-r_1=3\\lambda$；浸入折射率为$n$的液体后波长变为$\\lambda/n$，$P$处为第4级明纹，$n\\delta=4\\lambda$，解得$n=4/3\\approx1.33$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 48
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q049",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 49,
+    "stem": "一束白光垂直照射厚度为400nm的玻璃膜，玻璃膜的折射率为1.50，在反射光中看见最强的光的波长是__nm。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "480",
+    "translation": "",
+    "explanation": "$n_{空气}<n_{膜}$，上表面反射有半波损失（玻璃膜另一侧为空气，下表面无跃变），反射加强条件为$2ne+\\lambda/2=k\\lambda$，即$\\lambda=2ne/(k-1/2)=1200/(k-1/2)\\mathrm{nm}$。取$k=3$得$\\lambda=480\\mathrm{nm}$（可见光）；$k=2$得800nm、$k=4$得343nm，均不在可见光范围。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 49
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q050",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 50,
+    "stem": "在一次迈克尔孙干涉仪实验中，当推进可动反射镜时，观察到干涉条纹在视场中移动。当可动反射镜被推进0.187mm时，在视场中某定点共通过了590条暗纹。则所用入射光的波长为____nm。（取整数）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "633或634",
+    "translation": "",
+    "explanation": "反射镜推进$\\Delta d$使光程差改变$2\\Delta d$，通过的条纹数$N=2\\Delta d/\\lambda$，故$\\lambda=2\\times0.187\\times10^6/590\\approx633.9\\mathrm{nm}$，取整数为633或634。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 50
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q051",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 51,
+    "stem": "由于光源面积较大引起双缝干涉条纹对比度下降的情况，称为光的____相干性。（空间/时间）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "空间",
+    "translation": "",
+    "explanation": "光源面积较大时，光源上不同点发出的光在屏上形成错开的条纹组，叠加后对比度下降，这是光源空间扩展性破坏相干的结果，称为空间相干性问题；时间相干性对应的是光源单色性（谱线宽度）的影响。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 51
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q052",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 52,
+    "stem": "杨氏双缝干涉实验是利用____方法获得了相干光。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "分波阵面",
+    "translation": "",
+    "explanation": "杨氏双缝从同一波阵面上分出两个子光源$S_1$、$S_2$，它们频率相同、振动方向相同、相位差恒定，满足相干条件，这种获得相干光的方法称为分波阵面法（区别于薄膜干涉的分振幅法）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 52
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q053",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 53,
+    "stem": "对于圆孔夫琅禾费衍射，如果我们缩小圆孔半径，其爱里斑角半径将会____。（填变大，变小或不变）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "变大",
+    "translation": "",
+    "explanation": "爱里斑角半径$\\theta_0=1.22\\lambda/D$与圆孔直径$D$成反比，缩小圆孔半径则$D$减小，角半径变大，衍射效应更显著。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 53
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q054",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 54,
+    "stem": "一束平行单色光垂直入射在一光栅上，若光栅的透明缝宽度$a$与不透明部分宽度$b$相等，则观察到的比较亮的衍射光谱线有__条。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "3",
+    "translation": "",
+    "explanation": "$a=b$时光栅常数$d=2a$，偶数级$k=\\pm2,\\pm4,\\dots$缺级；$\\pm3$级落在单缝衍射次级大附近、强度很弱，比较亮的只有$0$、$\\pm1$三条谱线。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 54
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q055",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 55,
+    "stem": "在某光栅的夫琅禾费衍射实验中，波长为420nm单色光的第3级主极大与另一单色光的第2级主极大恰好重合，则另一单色光的波长为__nm。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "630",
+    "translation": "",
+    "explanation": "两谱线重合即衍射角相同，由光栅方程$3\\times420=2\\lambda$，解得$\\lambda=630\\mathrm{nm}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 55
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q056",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 56,
+    "stem": "波长为$\\lambda$的单色光垂直入射到单缝上，若第二级暗纹对应的衍射角为$30°$，则缝宽$a$为__$\\lambda$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "4",
+    "translation": "",
+    "explanation": "单缝暗纹条件$a\\sin\\theta=k\\lambda$，第二级$k=2$，$\\theta=30°$，得$a=2\\lambda/\\sin30°=4\\lambda$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 56
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q057",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 57,
+    "stem": "波长600nm的单色光垂直入射在一光栅上，第2级、第3级光谱线分别出现在衍射角$\\varphi_2$和$\\varphi_3$满足$\\sin\\varphi_2=0.2$和$\\sin\\varphi_3=0.3$的方向上，第4级缺级。光栅常数等于__微米、最小狭缝宽度__微米（小数点后保留一位数字）、观察屏上可能出现的谱线数目__条。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）6；（2）1.5；（3）15",
+    "translation": "",
+    "explanation": "由光栅方程$d=2\\lambda/\\sin\\varphi_2=2\\times0.6/0.2=6\\mu\\mathrm{m}$（用第3级验算$3\\times0.6/0.3=6\\mu\\mathrm{m}$一致）。第4级缺级要求$d/a=4$，故最小缝宽$a=1.5\\mu\\mathrm{m}$。最高级次$k<d/\\lambda=10$，即$k\\le9$，扣除缺级$\\pm4$、$\\pm8$，谱线为$0,\\pm1,\\pm2,\\pm3,\\pm5,\\pm6,\\pm7,\\pm9$共15条。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 57
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q058",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 58,
+    "stem": "波长范围400nm~760nm的白光垂直照射光栅，其衍射光谱中第2级与第3级发生重叠，求第2级光谱中被重叠的波长范围为__nm~760nm。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "600",
+    "translation": "",
+    "explanation": "第2级波长$\\lambda$与第3级短波端400nm重合时$2\\lambda=3\\times400$，得$\\lambda=600\\mathrm{nm}$；第2级中600nm~760nm部分与第3级光谱重叠。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 58
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q059",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 59,
+    "stem": "单缝夫琅禾费衍射中，某波长的单色光垂直入射到衍射屏上。则对应二级明纹该狭缝分为__个半波带、若观察屏上中央明纹的角宽度为0.05rad，则狭缝宽度是波长的__倍。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）5；（2）40",
+    "translation": "",
+    "explanation": "二级明纹满足$a\\sin\\theta=5\\lambda/2$，对应5个半波带。中央明纹角宽度$2\\lambda/a=0.05$，得$a/\\lambda=40$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 59
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q060",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 60,
+    "stem": "方解石晶片表面与光轴平行，位于两个正交的偏振片之间，已知第一个偏振片的偏振化方向与晶片的光轴成$45°$角。若单色自然光垂直第一个偏振片入射，则观测到的透射光干涉，与晶片厚度____（有关/无关/不一定）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "有关",
+    "translation": "",
+    "explanation": "这是典型的偏振光干涉装置：o、e光经晶片后位相差$\\Delta\\varphi=2\\pi d|n_o-n_e|/\\lambda$与晶片厚度$d$成正比，透射光强$I\\propto\\sin^2(\\Delta\\varphi/2)$随厚度变化，故干涉情况与晶片厚度有关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 60
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q061",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 61,
+    "stem": "自然光以布儒斯特角由空气入射到一玻璃表面上，反射光是__，透射光是__。（自然光/部分偏振光/线偏振光/圆偏振光）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）线偏振光；（2）部分偏振光",
+    "translation": "",
+    "explanation": "以布儒斯特角入射时，反射光中平行于入射面的振动完全消失，成为振动垂直于入射面的线偏振光；透射光中垂直分量相对减弱，成为部分偏振光。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 61
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q062",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 62,
+    "stem": "自然光以布儒斯特角由空气入射到一玻璃表面上，反射光是____。（自然光/部分偏振光/线偏振光/圆偏振光）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "线偏振光",
+    "translation": "",
+    "explanation": "布儒斯特角入射时反射光中平行于入射面的振动分量为零，只剩下垂直于入射面的振动，故反射光是线偏振光。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 62
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q063",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 63,
+    "stem": "____可以等效为两个振幅相等、振动方向互相垂直、互不相干的两个线偏振光的叠加。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "自然光",
+    "translation": "",
+    "explanation": "自然光的振动在垂直于传播方向的平面内均匀分布、无固定相位关系，可分解为任意两个互相垂直方向上等幅、非相干的线偏振光的叠加，这是处理自然光通过偏振片问题的基础。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 63
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q064",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 64,
+    "stem": "光在双折射晶体中传播时，O光的振动面__O光的主平面（平行于/垂直于）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "垂直于",
+    "translation": "",
+    "explanation": "O光的振动方向垂直于其主平面（光线与光轴决定的平面），这是寻常光的基本偏振特性；e光的振动则在其主平面内。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 64
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q065",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 65,
+    "stem": "一束自然光从空气射向一平玻璃表面，若反射光为线偏振光，则进入玻璃的折射光的偏振态一般为____。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "部分偏振光",
+    "translation": "",
+    "explanation": "反射光为线偏振光说明入射角为布儒斯特角，此时反射带走了较多的垂直分量，折射光中平行分量相对占优，成为部分偏振光。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 65
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q066",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 66,
+    "stem": "强度相同、波长分别为$\\lambda_1$、$\\lambda_2$的两束自然光，沿同一方向入射到同一介质中，则这两束光对应的瑞利散射光光强之比为$I_1/I_2=$____。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(\\lambda_2/\\lambda_1)^4$",
+    "translation": "",
+    "explanation": "瑞利散射光强与波长的四次方成反比，即$I\\propto1/\\lambda^4$，故$I_1/I_2=(\\lambda_2/\\lambda_1)^4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 66
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q067",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 67,
+    "stem": "光波的相干叠加服从波的叠加原理，非相干叠加不服从波的叠加原理。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "波的叠加原理对一切波动都成立，非相干叠加同样服从，只是各波相位无恒定关系，平均后干涉项为零，表现为光强直接相加。题干后半句错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 67
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q068",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 68,
+    "stem": "两个一模一样的钠光灯发出相同频率的光，两束光照射在同一区域内，能观测到干涉条纹。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "两盏独立光灯是两个独立光源，发光的初相位彼此无关且随机变化，不满足相干条件（相位差恒定），照射同一区域只能看到均匀照明，看不到干涉条纹。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 68
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q069",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 69,
+    "stem": "光源的单色性越好，其波列越长，时间相干性越好。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "单色性好即谱线宽度$\\Delta\\lambda$小，相干长度$L=\\lambda^2/\\Delta\\lambda$大，波列长，相干时间$\\tau=L/c$长，时间相干性好，三者是一致的。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 69
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q070",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 70,
+    "stem": "白光照射到肥皂泡上，肥皂泡上有彩色条纹，随着肥皂泡被吹大，在即将破裂时则会呈现黑色。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "肥皂膜是空气中的薄膜：上表面（空气→膜）反射有半波损失，下表面（膜→空气）无跃变。膜吹薄至$e\\to 0$时光程差趋于$\\lambda/2$，各波长反射光均相消，呈现黑色。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 70
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q071",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 71,
+    "stem": "利用惠更斯—菲涅耳原理只能求解菲涅耳衍射，不能求解夫琅禾费衍射。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "惠更斯—菲涅耳原理是处理衍射问题的普遍原理，夫琅禾费衍射只是它在远场（平行光近似）条件下的特例，同样可用该原理求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 71
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q072",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 72,
+    "stem": "根据惠更斯—菲涅耳原理，衍射现象在本质上也是一种干涉现象。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "按惠更斯—菲涅耳原理，衍射图样是波阵面上无数子波在观察点的相干叠加结果，从本质上看就是干涉，只是参与相干的是连续分布的无穷多子波。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 72
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q073",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 73,
+    "stem": "自然光是复色光。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "自然光描述的是偏振态（振动无优势方向），复色光描述的是频率成分，两者是不同维度的概念；单色自然光（如钠黄光）存在，自然光不一定是复色光。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 73
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q074",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 74,
+    "stem": "自然光一定是复色光。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "偏振态与单色性相互独立：自然光只表示振动方向随机、各方向等概率，完全可以是单色的（如滤光后的钠光仍是自然光），“一定”二字错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 74
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q075",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 75,
+    "stem": "现有一台光栅光谱仪备有同样大小的三块光栅：1200条/mm，1600条/mm，90条/mm。试问：（1）当光谱范围在可见光部分，应选用哪块光栅？为什么？（2）当光谱范围在红外3微米~10微米波段，应选用哪块光栅？为什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）选用1600条/mm的光栅；（2）选用90条/mm的光栅。",
+    "translation": "",
+    "explanation": "（1）可见光波段（约0.4~0.76$\\mu\\mathrm{m}$）三块光栅的光栅常数都大于波长，均可产生衍射。光栅角色散$D=k/(d\\cos\\theta)$与光栅常数$d$成反比、分辨率$R=kN$与总缝数$N$成正比；同样大小的光栅中1600条/mm的光栅常数最小、总缝数最多，色散和分辨率最高，故选用1600条/mm的光栅。（2）红外3~10$\\mu\\mathrm{m}$波段要求光栅常数大于波长才能产生$k\\ge1$级衍射：1200条/mm（$d=0.83\\mu\\mathrm{m}$）和1600条/mm（$d=0.625\\mu\\mathrm{m}$）的光栅常数远小于红外波长，$d\\sin\\theta=k\\lambda$无解；只有90条/mm的光栅（$d\\approx11.1\\mu\\mathrm{m}$）满足$d>\\lambda$，故选用90条/mm的光栅。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 75
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q076",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 76,
+    "stem": "柱面平凹透镜和平玻璃板间构成空气薄膜。用波长为$\\lambda$的单色光垂直向下照射，观察反射光的干涉条纹，若空气膜的最大厚度$d=2\\lambda$。讨论（1）分析条纹的形状；（2）分析中心及边缘的明暗状况，共看到多少明条纹？（3）将玻璃板向上平移，条纹如何移动？[原卷附图：光学.pdf第44页柱面平凹透镜空气膜装置图；平玻璃在上、柱面平凹透镜在下，中央接触，边缘空气膜厚度为$2\\lambda$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）等厚条纹是与柱面凹透镜轴线平行的直条纹，与轴线呈对称分布；（2）边缘与中心均为暗纹，共看到8条明纹；（3）玻璃板上移，空气膜增厚，干涉条纹由中心向两侧移动。",
+    "translation": "",
+    "explanation": "（1）柱面平凹透镜的等厚线是与柱面轴线平行的直线，故为与轴线平行的直条纹，且关于轴线对称。（2）反射光光程差$\\delta=2h+\\lambda/2$（空气膜上表面一次半波损失），暗纹条件$\\delta=(2k+1)\\lambda/2$。边缘$h=0$，$\\delta=\\lambda/2$为暗纹；中心$h=2\\lambda$，$\\delta=(4+1)\\lambda/2$为$k=4$的暗纹。明纹满足$2h+\\lambda/2=k\\lambda$，即$h=\\lambda/4,3\\lambda/4,5\\lambda/4,7\\lambda/4$，每级左右各一条，共8条明纹。（3）玻璃板上移使空气膜增厚，同一级条纹向膜厚较小处移动，宏观上条纹由中心向两侧移动。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 76
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q077",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 77,
+    "stem": "用波长为589nm的单色光垂直照射一衍射光栅上，其第二十级主极大的衍射角为15度10分，求该光栅1cm内的缝数是多少？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "光栅常数$d=4.5\\times10^{-3}\\mathrm{cm}$，1cm内的缝数$N_0\\approx225\\mathrm{cm}^{-1}$。",
+    "translation": "",
+    "explanation": "（1）光栅方程：$d\\sin\\theta=k\\lambda$。（2）光栅常数：$d=k\\lambda/\\sin\\theta=20\\times589\\times10^{-9}/\\sin15°10'=4.5\\times10^{-3}\\mathrm{cm}$。（3）光栅1cm内的缝数：$N_0=1/d=1/(4.45\\times10^{-3})\\approx225(\\mathrm{cm}^{-1})$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 77
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q078",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 78,
+    "stem": "一光栅每毫米有250条刻痕，透光部分的宽度为$2\\times10^{-6}\\mathrm{m}$，设$\\lambda=632.8\\mathrm{nm}$的单色光垂直光栅面入射，求：（1）光栅常数；（2）对应单缝衍射中央明纹包络区范围内主极大（明条纹）的数目。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）光栅常数$d=4\\times10^{-6}\\mathrm{m}$；（2）中央包络范围内可观察到三条明纹。",
+    "translation": "",
+    "explanation": "（1）$d=1/250\\mathrm{mm}=4\\times10^{-6}\\mathrm{m}$。（2）单缝中央明纹包络边界满足$a\\sin\\theta_1=\\lambda$，即$\\sin\\theta_1=\\lambda/a$；设$\\theta_1$处对应第$K$级主极大，则$d\\sin\\theta_1=k\\lambda$，得$k=d/a=2$，即第二级缺级，故中央包络范围内只有$0$、$\\pm1$三条明纹。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 78
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q079",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 79,
+    "stem": "$P_1$、$P_2$是两平行放置的正交偏振片，$C$是相对入射光的二分之一波片，其光轴与$P_1$的透光方向间的夹角为$30°$，光强为$I_0$的单色线偏振光垂直入射到$P_1$上，且其振动方向与$P_1$的透光轴方向成$30°$。计算图中①、②、③各区域的光强。（不考虑各种吸收）[原卷附图：光学.pdf第46页偏振片与二分之一波片装置图；$I_0$线偏振光依次经过$P_1$、二分之一波片$C$、$P_2$，各段依次为①、②、③区]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_1=3I_0/4$，$I_2=3I_0/4$，$I_3=9I_0/16$。",
+    "translation": "",
+    "explanation": "①区：由马吕斯定律$I_1=I_0\\cos^230°=3I_0/4$。②区：二分之一波片不吸收能量，$I_2=3I_0/4$；经波片后振动方向转过$2\\alpha$角，出射振动方向与$P_2$透光方向成$30°$角。③区：$I_3=(3I_0/4)\\cos^230°=9I_0/16$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 79
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q080",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 80,
+    "stem": "画出下列三种情况的夫琅禾费衍射强度曲线，并比较它们的特点：（1）宽度为$a$的单缝；（2）宽度为$2a$的单缝；（3）宽度为$a$、间距$d=2a$的双缝。（建议编程绘制，必要时可自己设定合适的参数$a$和波长）[原卷附图：光学.pdf第46-47页三幅衍射强度分布示意图（卷面答案附图）；（1）（2）为单缝衍射强度曲线，（3）为双缝干涉受单缝包络调制的强度曲线]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）（2）缝宽增加一倍，中央明纹宽度减半，振幅增加一倍，中心强度是原来的四倍；（3）双缝与同缝宽单缝相比，中央包络区宽度一样，主极大强度是单缝衍射相应位置强度的四倍。",
+    "translation": "",
+    "explanation": "单缝衍射强度分布$I=I_0(\\sin\\beta/\\beta)^2$：缝宽由$a$增至$2a$，中央明纹宽度（$\\propto\\lambda/a$）减半，振幅加倍，中心强度增为四倍。双缝（缝宽$a$、间距$d=2a$）强度为单缝包络与双缝干涉因子的乘积：中央包络区宽度与缝宽$a$的单缝相同；双缝振幅相干叠加使主极大强度为单缝相应位置强度的四倍，且$d/a=2$导致$\\pm2,\\pm4,\\dots$偶数级缺级。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 80
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-optics-q081",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-optics",
+    "groupTitle": "学习通光学",
+    "numberInGroup": 81,
+    "stem": "$N$条有效刻痕的光栅（若光束全部覆盖）与同样缝宽的单缝衍射比，入射光的能流增大$N$倍，但各级主极大却是同样衍射方向单缝衍射光强的$N$的平方倍。这违反能量守恒定律吗？（从单缝、光栅衍射光强分布，能流密度、光强与能流关系等方面进行分析。）[原卷附图：光学.pdf第48页单缝衍射、多缝干涉、光栅衍射光强示意图（卷面答案附图）]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不违反能量守恒定律；主极大虽为单缝光强的$N^2$倍，但谱线极窄、各级之间光强几乎为零，总能流仍等于入射到$N$个狭缝的能流。",
+    "translation": "",
+    "explanation": "（1）光栅衍射光强分布：$I=I_0(\\sin\\beta/\\beta)^2(\\sin N\\alpha/\\sin\\alpha)^2$，其中$\\beta=\\pi a\\sin\\theta/\\lambda$，$\\alpha=\\pi d\\sin\\theta/\\lambda$。（2）主极大处$(\\sin N\\alpha/\\sin\\alpha)^2=N^2$，光强为$I=I_0(\\sin\\beta/\\beta)^2N^2$。（3）光能流密度$s=\\epsilon uE^2$，光强（平均能流密度）$I=\\epsilon u\\overline{E^2}=\\epsilon uE_0^2/2$，能流密度与光强成正比；能流大小等于光强对分布截面的积分。（4）光栅衍射光强示意图如原卷附图。（5）能流大小等于光强对分布截面的积分：虽然各级主极大是单缝衍射光强的$N$的平方倍，但是主极大谱线覆盖的区域很窄，在各级主极大谱线之间广阔的区域内光强几乎为零，衍射光的总能流仍然等于入射到$N$个狭缝的能流，所以不违背能量守恒定律。实际上，随着光栅有效刻痕数的增加，各级衍射主极大的谱线越细又亮，说明入射光所携带的连续分布的光强经衍射过程转化为离散的各级主极大谱线的光强分布。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-optics.md",
+      "group": "学习通光学",
+      "position": 81
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q001",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 1,
+    "stem": "（单选题 1）能否利用磁场来分离具有相同初速度的质子和电子、质子和 $\\alpha$ 粒子、氘核和 $\\alpha$ 粒子？",
+    "options": [
+      {
+        "key": "A",
+        "text": "可以分离质子和电子、质子和$\\alpha$粒子，不能分离氘核和$\\alpha$粒子"
+      },
+      {
+        "key": "B",
+        "text": "可以分离质子和$\\alpha$粒子、氘核和$\\alpha$粒子，不能分离质子和电子"
+      },
+      {
+        "key": "C",
+        "text": "都不能用磁场分离"
+      },
+      {
+        "key": "D",
+        "text": "都能用磁场分离"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "可以分离质子和电子、质子和$\\alpha$粒子，不能分离氘核和$\\alpha$粒子",
+    "translation": "",
+    "explanation": "带电粒子垂直进入均匀磁场后作圆周运动，轨道半径 $r=mv/(qB)$。初速度 $v$ 和磁场 $B$ 相同时，轨迹只由荷质比 $q/m$ 决定：质子（$e/m_p$）、电子（$e/m_e$）、$\\alpha$ 粒子（$2e/4m_p=e/2m_p$）三者荷质比互不相同，轨道半径不同，可以分开；氘核（$e/2m_p$）与 $\\alpha$ 粒子荷质比相同，轨迹重合，不能分离。故A对；B把能分与不能分的两组说反；C、D过于绝对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q002",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 2,
+    "stem": "（单选题 2）图中电场 $\\vec{E}$、磁场 $\\vec{B}$ 和带电粒子的速度彼此正交。粒子带电量 $q$、质量为 $m$。离开发射源的粒子必须具有多大的速率才能无偏转地通过长度为 $L$ 的狭长场区？[原卷附图：电磁学.pdf 单选题第2题图（原卷图片缺失，不影响求解）]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$B/E$"
+      },
+      {
+        "key": "B",
+        "text": "$E/B$"
+      },
+      {
+        "key": "C",
+        "text": "$Eq/(Bm)$"
+      },
+      {
+        "key": "D",
+        "text": "$Bq/(Em)$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$E/B$",
+    "translation": "",
+    "explanation": "这是速度选择器原理：无偏转要求电场力与磁场力平衡，$qE=qvB$，得 $v=E/B$，与 $q$、$m$、$L$ 均无关。故B对；A把分子分母颠倒；C、D多出 $q/m$ 因子，量纲检验即错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q003",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 3,
+    "stem": "（单选题 3）电流分布如图所示，电流 $I$ 自 $a$ 经 $b$ 沿圆弧流至 $c$ 后沿 $cd$ 流出，$bO=cO=R$，$\\angle bOc=120^{\\circ}$，圆弧以 $O$ 为圆心。请写出 $bc$ 段电流在 $O$ 处激发的磁感应强度的大小。[原卷附图：电磁学.pdf 单选题第3题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\mu_0 I/R$"
+      },
+      {
+        "key": "B",
+        "text": "$\\mu_0 I/(3R)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\mu_0 I/(6R)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\mu_0 I/(4R)$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\mu_0 I/(6R)$",
+    "translation": "",
+    "explanation": "圆弧电流在圆心处的磁感应强度大小为 $B=\\mu_0 I\\theta/(4\\pi R)$，$\\theta$ 为圆弧对应的圆心角（弧度）。此处 $\\theta=120^{\\circ}=2\\pi/3$，故 $B=\\mu_0 I(2\\pi/3)/(4\\pi R)=\\mu_0 I/(6R)$，C对。B对应 $\\theta=4\\pi/3$（把优弧当成所求）；D对应 $\\theta=\\pi$（半圆）；A比整圆电流的 $\\mu_0 I/(2R)$ 还大，均错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q004",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 4,
+    "stem": "（单选题 4）通常变压器和电机中的铁芯、电磁铁的铁芯的矫顽力均很小，是哪种磁材料？",
+    "options": [
+      {
+        "key": "A",
+        "text": "硬磁材料"
+      },
+      {
+        "key": "B",
+        "text": "软磁材料"
+      },
+      {
+        "key": "C",
+        "text": "矩磁材料"
+      },
+      {
+        "key": "D",
+        "text": "顺磁材料"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "软磁材料",
+    "translation": "",
+    "explanation": "矫顽力小、磁滞回线窄、反复磁化能量损耗小的是软磁材料，适合做变压器、电机、电磁铁的铁芯，故B对。A硬磁材料矫顽力大，用于制作永久磁铁；C矩磁材料具有矩形磁滞回线，用于磁存储；D顺磁材料是弱磁性非铁磁材料。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q005",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 5,
+    "stem": "（单选题 5）一电子垂直射向一载流直导线，则该电子在磁场的作用下将做如下哪个运动？",
+    "options": [
+      {
+        "key": "A",
+        "text": "沿电流方向偏转"
+      },
+      {
+        "key": "B",
+        "text": "沿电流反方向偏转"
+      },
+      {
+        "key": "C",
+        "text": "不偏转"
+      },
+      {
+        "key": "D",
+        "text": "垂直于电流方向偏转"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "沿电流方向偏转。",
+    "translation": "",
+    "explanation": "设导线电流沿 $+z$ 方向，电子沿径向射向导线。导线磁场 $\\vec{B}$ 为环绕导线的同心圆（$\\hat{\\varphi}$ 方向）。电子受洛伦兹力 $\\vec{F}=-e\\vec{v}\\times\\vec{B}$：$(-\\hat{r})\\times\\hat{\\varphi}=-\\hat{z}$，再添电子电荷的负号，得 $\\vec{F}$ 沿 $+z$，即沿电流方向偏转，故A对，B符号弄反；电子速度始终与磁场垂直，必受磁场力，C错；偏转发生在径向–轴向平面内沿轴向，D错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q006",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 6,
+    "stem": "（单选题 6）运动电荷垂直进入均匀磁场后，下列各量中不守恒的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "动量"
+      },
+      {
+        "key": "B",
+        "text": "关于圆心的角动量"
+      },
+      {
+        "key": "C",
+        "text": "动能"
+      },
+      {
+        "key": "D",
+        "text": "电荷与质量的比值"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "动量",
+    "translation": "",
+    "explanation": "电荷作匀速圆周运动：速度大小不变但方向不断改变，动量 $\\vec{p}=m\\vec{v}$ 方向改变，不守恒，故A为所求。洛伦兹力不做功，动能守恒（C）；洛伦兹力指向圆心，对圆心力矩为零，角动量守恒（B）；$q/m$ 是粒子固有属性（D）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q007",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 7,
+    "stem": "（单选题 8）请确定 $\\vec{c}$ 的方向。$\\vec{a}\\times\\vec{b}=\\vec{c}$。图中矢量 $\\vec{a}$ 竖直向下，$\\vec{b}$ 垂直纸面向里（⊗）。[原卷附图：电磁学.pdf 单选题第8题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "向上"
+      },
+      {
+        "key": "B",
+        "text": "向下"
+      },
+      {
+        "key": "C",
+        "text": "向左"
+      },
+      {
+        "key": "D",
+        "text": "向右"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "向右",
+    "translation": "",
+    "explanation": "取 $x$ 向右、$y$ 向上、$z$ 向外：$\\vec{a}=-\\hat{y}$，$\\vec{b}=-\\hat{z}$，$\\vec{c}=(-\\hat{y})\\times(-\\hat{z})=\\hat{y}\\times\\hat{z}=\\hat{x}$，即向右，故D对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q008",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 8,
+    "stem": "（单选题 9）用细导线均匀密绕成长L为、半径为a（L>>a）、总匝数为N的螺线管，管内充满相对磁导率为ur的均匀磁介质。若线圈中载有稳恒电流I，则管中任意一点的（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "磁感应强度大小为$NI$"
+      },
+      {
+        "key": "B",
+        "text": "磁感应强度大小为$\\mu_r NI/L$"
+      },
+      {
+        "key": "C",
+        "text": "磁场强度大小为$NI$"
+      },
+      {
+        "key": "D",
+        "text": "磁场强度大小为$NI/L$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "磁场强度大小为$NI/L$。",
+    "translation": "",
+    "explanation": "长直螺线管内磁场强度 $H=nI=NI/L$（与有无磁介质无关），故D对；C漏除 $L$，量纲也不对。磁感应强度 $B=\\mu H=\\mu_0\\mu_r NI/L$，A缺 $\\mu_0\\mu_r/L$，B缺 $\\mu_0$，都错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q009",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 9,
+    "stem": "（单选题 10）某电流元是圆电流线圈自身的一部分，则下列哪个是正确的？",
+    "options": [
+      {
+        "key": "A",
+        "text": "电流元受磁力为0"
+      },
+      {
+        "key": "B",
+        "text": "电流元受磁力不为0，方向沿半径向外"
+      },
+      {
+        "key": "C",
+        "text": "电流元受磁力不为0，方向指向圆心"
+      },
+      {
+        "key": "D",
+        "text": "电流元受磁力不为0，方向垂直圆电流平面"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "电流元受磁力不为0，方向沿半径向外。",
+    "translation": "",
+    "explanation": "圆电流其余部分在线圈导线处激发的磁场沿线圈轴向。电流元 $I\\,d\\vec{l}$ 沿切向，所受磁力 $d\\vec{F}=I\\,d\\vec{l}\\times\\vec{B}$ 沿径向向外（线圈有扩张趋势），故B对，A、C错。$d\\vec{l}\\times\\vec{B}$ 落在线圈平面内（径向），不可能垂直于圆电流平面，D错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q010",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 10,
+    "stem": "（单选题 11）氢原子可看做是一个电子绕核高速旋转的体系，它的电子可看做是在半径为 $R$ 的轨道上作匀速圆周运动，速率为 $v$，已经电子的电量为 $e$。则电子运动的等效电流强度是（），其在轨道中心处磁感应强度的大小是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "$I=\\dfrac{ev}{2\\pi^2 R}$，$B=\\dfrac{\\mu_0 ev}{4\\pi^2 R^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$I=\\dfrac{ev}{2\\pi R}$，$B=\\dfrac{\\mu_0 ev}{4\\pi R^2}$"
+      },
+      {
+        "key": "C",
+        "text": "$I=\\dfrac{ev}{2\\pi R}$，$B=\\dfrac{\\mu_0 ev}{4\\pi R}$"
+      },
+      {
+        "key": "D",
+        "text": "$I=\\dfrac{ev}{2\\pi R^2}$，$B=\\dfrac{\\mu_0 ev}{4\\pi^2 R^2}$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$I=\\dfrac{ev}{2\\pi R}$，$B=\\dfrac{\\mu_0 ev}{4\\pi R^2}$",
+    "translation": "",
+    "explanation": "电子绕行周期 $T=2\\pi R/v$，等效电流 $I=e/T=ev/(2\\pi R)$；圆电流在中心处 $B=\\mu_0 I/(2R)=\\mu_0 ev/(4\\pi R^2)$，故B对。A多除了一个 $\\pi$；C的 $B$ 缺 $1/R$ 量纲错误；D的 $I$ 量纲错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q011",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 11,
+    "stem": "（单选题 12）两平行长直载流导线，通电电流方向相反，电流强度不同。则彼此作用在导线上的力",
+    "options": [
+      {
+        "key": "A",
+        "text": "为吸引力，大小不等"
+      },
+      {
+        "key": "B",
+        "text": "为排斥力，大小不等"
+      },
+      {
+        "key": "C",
+        "text": "为吸引力，大小相等"
+      },
+      {
+        "key": "D",
+        "text": "为排斥力，大小相等"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "为排斥力，大小相等。",
+    "translation": "",
+    "explanation": "两平行导线电流同向相吸、反向相斥，此处电流反向，故为排斥力；两导线受力是作用力与反作用力，大小恒相等（$F=\\mu_0 I_1 I_2 l/(2\\pi d)$ 对两者相同），与电流是否相等无关。故D对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q012",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 12,
+    "stem": "（单选题 13）细长密绕真实螺线管，通有电流 $I$，对套在螺线管轴线外的环路做积分，$\\oint_L \\vec{B}\\cdot d\\vec{l}=($ $)$。图中环路 $L$ 环绕螺线管管体。[原卷附图：电磁学.pdf 单选题第13题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$\\mu_0 I$"
+      },
+      {
+        "key": "C",
+        "text": "$-\\mu_0 I$"
+      },
+      {
+        "key": "D",
+        "text": "无法确定"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\mu_0 I$",
+    "translation": "",
+    "explanation": "由安培环路定理，积分等于 $\\mu_0$ 乘以环路所包围的传导电流代数和。环路 $L$ 只与螺线管绕组的一匝导线相链一次（按图中绕行方向取正），包围电流为 $I$，故积分 $=\\mu_0 I$，B对。A误认为管外场为零则积分必零（环路定理看包围电流，不看场是否为零）；C符号弄反；D错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q013",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 13,
+    "stem": "（单选题 14）如图所示，载流线圈在均匀磁场中所受的磁力矩方向是。图中三角形线圈 $PQR$：$PQ$ 边竖直（长 $0.600\\text{m}$）、$PR$ 边水平（长 $0.800\\text{m}$），电流 $I$ 沿 $P\\to Q\\to R\\to P$ 方向，均匀磁场 $\\vec{B}$ 方向竖直向上。[原卷附图：电磁学.pdf 单选题第14题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "向上"
+      },
+      {
+        "key": "B",
+        "text": "向下"
+      },
+      {
+        "key": "C",
+        "text": "向左"
+      },
+      {
+        "key": "D",
+        "text": "向右"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "向右。",
+    "translation": "",
+    "explanation": "电流沿 $P\\to Q\\to R\\to P$ 为顺时针绕行（从纸面外看），磁矩 $\\vec{m}$ 垂直纸面向里。磁力矩 $\\vec{M}=\\vec{m}\\times\\vec{B}$：向里叉向上，即 $(-\\hat{z})\\times\\hat{y}=\\hat{x}$，方向向右，故D对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q014",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 14,
+    "stem": "（单选题 15）设均匀磁场沿 $y$ 轴正方向，下面四个图中哪一个图中的载流线圈处于稳定平衡态。（a）线圈平面为 $xy$ 面（$y$ 轴向上，$x$ 轴向右），电流在图中沿顺时针方向；（b）线圈平面为 $zx$ 面（$z$ 轴向上，$x$ 轴向右），电流在图中沿顺时针方向；（c）线圈平面为 $xy$ 面，电流在图中沿逆时针方向；（d）线圈平面为 $zx$ 面，电流在图中沿逆时针方向。[原卷附图：电磁学.pdf 单选题第15题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "(a)"
+      },
+      {
+        "key": "B",
+        "text": "(b)"
+      },
+      {
+        "key": "C",
+        "text": "(c)"
+      },
+      {
+        "key": "D",
+        "text": "(d)"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "(b)",
+    "translation": "",
+    "explanation": "稳定平衡要求磁矩与外磁场同向（$\\vec{m}\\parallel\\vec{B}$，磁势能 $W_m=-\\vec{m}\\cdot\\vec{B}$ 取极小）。（a）中观察者在 $+z$ 侧，电流顺时针，$\\vec{m}$ 沿 $-z$，与 $\\vec{B}$（$+y$）垂直，受最大力矩，不是平衡；（c）$\\vec{m}$ 沿 $+z$，同样垂直于 $\\vec{B}$，不是平衡。（b）（d）线圈法向沿 $y$ 轴（观察者在 $-y$ 侧）：（b）电流在图中顺时针，右手定则磁矩背向观察者即沿 $+y$，与 $\\vec{B}$ 同向，为稳定平衡；（d）电流逆时针，$\\vec{m}$ 沿 $-y$，与 $\\vec{B}$ 反向，为不稳平衡。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q015",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 15,
+    "stem": "（单选题 17）宽度为 $a$ 的无限长金属平板，均匀通有电流 $I$，求：图中 $P$ 点的磁感应强度。图中平板竖直放置（电流 $I$ 向上），$P$ 点在平板左侧，距平板左边缘距离为 $d$。[原卷附图：电磁学.pdf 单选题第17题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{\\mu_0 I}{2\\pi a}\\ln\\dfrac{a+d}{d}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\dfrac{\\mu_0 I}{2\\pi d}\\ln\\dfrac{a+d}{d}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{\\mu_0 I}{2\\pi(a+d)}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\dfrac{\\mu_0 I}{2\\pi(a/2+d)}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\dfrac{\\mu_0 I}{2\\pi a}\\ln\\dfrac{a+d}{d}$",
+    "translation": "",
+    "explanation": "把平板切成无数无限长窄条：宽 $dx$ 的窄条电流 $dI=(I/a)dx$，在相距 $r$ 处 $dB=\\mu_0\\,dI/(2\\pi r)$，各窄条在 $P$ 点的场方向相同（均垂直纸面向外），可直接标量积分。窄条坐标 $x\\in[0,a]$（从左边缘算起）距 $P$ 为 $d+x$，故 $B=\\int_0^a \\mu_0 I\\,dx/[2\\pi a(d+x)]=\\mu_0 I\\ln[(a+d)/d]/(2\\pi a)$，A对。B错把分母的 $a$ 写成 $d$；C、D是把平板电流集中为一根长直导线的错误做法（分别集中于右边缘与中线），漏了对数积分。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q016",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 16,
+    "stem": "（单选题 18）均匀磁场被限制在半径为 $R$ 的圆柱形空间 $dB/dt>0$，其中M、N两点用直导线 $a$ 及圆弧导线 $b$ 相连。比较 $a$、$b$ 两端的电势差（）图中磁场垂直纸面向里（×），$N$ 在圆右端（$ON=R$），$M$ 在圆左下方，$a$ 为弦 $MN$（蓝色），$b$ 为圆弧 $MN$（红色）。[原卷附图：电磁学.pdf 单选题第18题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "a两端较大"
+      },
+      {
+        "key": "B",
+        "text": "b两端较大"
+      },
+      {
+        "key": "C",
+        "text": "一样大"
+      },
+      {
+        "key": "D",
+        "text": "无法确定"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "b两端较大",
+    "translation": "",
+    "explanation": "向里的磁场增强，感生电场呈逆时针环绕。把弦 $a$ 与两段半径 $OM$、$ON$ 组成闭合回路：感生电场与径向垂直，半径段积分为零，故弦 $a$ 的电动势等于该回路电动势，即三角形 $OMN$ 面积乘 $dB/dt$；同理弧 $b$ 的电动势等于扇形 $OMN$ 面积乘 $dB/dt$。扇形面积大于三角形面积，故 $b$ 两端电势差较大，选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q017",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 17,
+    "stem": "（单选题 19）无限长载流直导线通有电流 $I$，导线框 $abcd$ 和直导线位于同一平面内。导线框 $abcd$ 以速度 $v$ 向右匀速运动时，以下结论哪个正确（）图中矩形框 $a$ 左上、$b$ 左下、$c$ 右下、$d$ 右上，磁场垂直纸面向里（×），$A$ 为上边中点、$B$ 为下边中点，框以速度 $v$ 向右运动。[原卷附图：电磁学.pdf 单选题第19题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$abcd$四条边都不产生动生电动势，所以线框内感应电流为0"
+      },
+      {
+        "key": "B",
+        "text": "$ab$与$cd$两条边内产生相等的动生电动势，而使$U_A=U_B$，所以线框内感应电流为0"
+      },
+      {
+        "key": "C",
+        "text": "$ab$与$cd$两条边内产生相等的动生电动势，而使$U_A>U_B$，但框内感应电流为0"
+      },
+      {
+        "key": "D",
+        "text": "$ab$与$cd$两条边内产生相等的动生电动势，而使$U_A<U_B$，但框内感应电流为0"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$ab$与$cd$两条边内产生相等的动生电动势，而使$U_A>U_B$，但框内感应电流为0",
+    "translation": "",
+    "explanation": "$ab$、$cd$ 两竖直边切割磁感线：$\\varepsilon=Blv$，洛伦兹力使正电荷向上聚集（$\\vec{v}\\times\\vec{B}$：向右叉向里 $=$ 向上），$a$、$d$ 端电势高于 $b$、$c$ 端，故上边中点 $U_A>U_B$（下边中点）。$ab$ 与 $cd$ 电动势大小相等、方向相同（都上正下负），在回路中互相抵消；$ad$、$bc$ 边运动方向与边平行，不切割，故框内感应电流为0。A错在\"都不产生\"；B错在 $U_A=U_B$；D电势高低反了。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q018",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 18,
+    "stem": "（单选题 20）在圆柱形空间区域内有一磁感应强度为 $B$ 的均匀磁场，其大小以速率 $dB/dt$ 变化，有一长度为 $L$ 的金属棒先后放在磁场的两个不同位置 $ab$ 和 $a'b'$，则金属棒在这两个位置的感应电动势的大小关系为（）图中磁场垂直纸面向里，$ab$ 与 $a'b'$ 为两条平行弦，$ab$ 距圆心较远（在下方），$a'b'$ 距圆心较近。[原卷附图：电磁学.pdf 单选题第20题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\varepsilon_{ab}=\\varepsilon_{a'b'}\\ne0$"
+      },
+      {
+        "key": "B",
+        "text": "$\\varepsilon_{ab}<\\varepsilon_{a'b'}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\varepsilon_{ab}>\\varepsilon_{a'b'}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\varepsilon_{ab}=\\varepsilon_{a'b'}=0$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\varepsilon_{ab}>\\varepsilon_{a'b'}$",
+    "translation": "",
+    "explanation": "把金属棒与圆心连线组成回路：感生电场与径向垂直，半径段无贡献，故棒的感应电动势大小 $|\\varepsilon|=(dB/dt)\\times$（棒与圆心连线所围三角形面积）$=(1/2)Lh\\cdot dB/dt$，其中 $h$ 为圆心到棒的垂直距离。同棒长 $L$，$ab$ 离圆心更远（$h$ 更大），感应电动势更大，故C对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q019",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 19,
+    "stem": "（单选题 21）一长直导线垂直穿过一铜环的中心，如果导线中的电流随时间线性增加，如下说明哪个是正确的？",
+    "options": [
+      {
+        "key": "A",
+        "text": "铜环中感应电流增加"
+      },
+      {
+        "key": "B",
+        "text": "铜环中感应电流减小"
+      },
+      {
+        "key": "C",
+        "text": "铜环中感应电流恒定"
+      },
+      {
+        "key": "D",
+        "text": "铜环中没有感应电流"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "铜环中没有感应电流。",
+    "translation": "",
+    "explanation": "长直电流的磁感应线是以导线为轴的同心圆，处处与铜环平面平行（相切），穿过铜环的磁通量恒为零，$\\varepsilon=-d\\Phi/dt=0$，故无感应电流，D对。A、B、C都以\"有感应电流\"为前提，均错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q020",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 20,
+    "stem": "（单选题 22）如图，一直导体棒 $MN$ 在均匀磁场中以速度 $v$ 向右移动。则图中磁场垂直纸面向外（点），棒 $MN$ 倾斜放置（$M$ 在左下方，$N$ 在上方，棒与水平方向夹角 $45^{\\circ}$），以速度 $v$ 向右运动。[原卷附图：电磁学.pdf 单选题第22题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "棒的M端电势高"
+      },
+      {
+        "key": "B",
+        "text": "棒的N端电势高"
+      },
+      {
+        "key": "C",
+        "text": "M、N等电势"
+      },
+      {
+        "key": "D",
+        "text": "无法确定M、N间电势差"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "棒的M端电势高。",
+    "translation": "",
+    "explanation": "动生电动势的非静电力为 $\\vec{v}\\times\\vec{B}$：向右叉向外，即 $\\hat{x}\\times\\hat{z}=-\\hat{y}$，竖直向下。棒内正电荷受向下力，$M$ 端（下方）聚集正电荷，电势高，故A对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q021",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 21,
+    "stem": "（单选题 24）一无限长载流直导线，通有电流 $I$，一半径为 $R$ 的半圆形导线与其共面，且直径与导线垂直。已知导线到 $A$ 点的距离为 $R$，则当半圆形导线以速度 $v$ 沿平行于长直导线方向匀速向下运动时，半圆形导线中产生的感应电动势的大小是多少？（）图中长直导线竖直（电流 $I$ 向上），半圆形导线的直径 $AB$ 水平（$A$ 距导线 $R$），圆弧在直径上方，整体以速度 $v$ 向下运动。[原卷附图：电磁学.pdf 单选题第24题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{\\mu_0 Iv}{2\\pi}\\ln3$"
+      },
+      {
+        "key": "B",
+        "text": "$\\dfrac{\\mu_0 Iv}{2\\pi}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{\\mu_0 Iv}{2\\pi R}\\ln3$"
+      },
+      {
+        "key": "D",
+        "text": "$\\dfrac{\\mu_0 Iv}{\\pi}R$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\dfrac{\\mu_0 Iv}{2\\pi}\\ln3$",
+    "translation": "",
+    "explanation": "动生电动势只与端点间\"有效切割\"有关：半圆形导线等效于其直径 $AB$（$A$ 距导线 $R$，$B$ 距导线 $3R$）。$B(r)=\\mu_0 I/(2\\pi r)$（垂直纸面向里），$\\vec{v}$ 向下，非静电场 $\\vec{v}\\times\\vec{B}$ 水平向右（$(-\\hat{y})\\times(-\\hat{z})=\\hat{x}$）。$\\varepsilon=\\int_A^B vB\\,dr=\\int_R^{3R}v\\mu_0 I\\,dr/(2\\pi r)=\\mu_0 Iv\\ln3/(2\\pi)$，故A对。B漏了对数（误当匀强场）；C、D量纲错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q022",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 22,
+    "stem": "（单选题 25）面积为 $S$ 和 $2S$ 的两个线圈1、2，通有相同的电流 $I$。线圈1的电流产生的通过线圈2的磁通用 $\\Psi_{21}$ 表示，线圈2的电流所产生的通过线圈1的磁通用 $\\Psi_{12}$ 表示，则他们的大小关系为（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Psi_{12}=\\Psi_{21}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\Psi_{21}>\\Psi_{12}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\Psi_{21}=\\dfrac{1}{2}\\Psi_{12}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\Psi_{21}=2\\Psi_{12}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\Psi_{12}=\\Psi_{21}$",
+    "translation": "",
+    "explanation": "互感定理 $M_{12}=M_{21}$。$\\Psi_{21}=M_{21}I_1$，$\\Psi_{12}=M_{12}I_2$，两线圈电流相同（$I_1=I_2=I$），故 $\\Psi_{21}=\\Psi_{12}$，与线圈面积无关（面积差异已包含在相等的互感系数之中），故A对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q023",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 23,
+    "stem": "（单选题 26）如图，一磁棒正在向一静止的导体圆环靠近。图中条形磁铁 $S$ 极在上、$N$ 极在下，以速度 $v$ 向下朝圆环运动。[原卷附图：电磁学.pdf 单选题第26题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "从上往下看，导体环中的感应电流一定是顺时针方向"
+      },
+      {
+        "key": "B",
+        "text": "磁棒运动过程中，作用在导体环上的总磁力是向上的"
+      },
+      {
+        "key": "C",
+        "text": "运动的磁棒周围存在有感应电场"
+      },
+      {
+        "key": "D",
+        "text": "感应电场是保守场"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "运动的磁棒周围存在有感应电场。",
+    "translation": "",
+    "explanation": "$N$ 极向下靠近，穿过圆环向下的磁通增大，感应电流的磁场应向上阻碍，从上往下看为逆时针，A错。楞次定律\"来拒去留\"：圆环受排斥力向下（远离磁铁），B错（向上反了）。变化的磁场激发感应电场（涡旋电场），C对。感应电场环量不为零，是非保守场（有旋场），D错。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q024",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 24,
+    "stem": "（多选题 1）（多选）如图，若纸面内导体回路中存在顺时针方向的感应电流，则关于穿过回路的磁场的方向和变化情况，下面哪些项是正确的？图中圆形回路中电流 $i$ 沿顺时针方向，磁场 $\\vec{B}$ 的方向与变化未知。[原卷附图：电磁学.pdf 多选题第1题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "磁场穿入纸面且随时间增大"
+      },
+      {
+        "key": "B",
+        "text": "磁场穿入纸面且随时间减小"
+      },
+      {
+        "key": "C",
+        "text": "磁场穿入纸面且不随时间变化"
+      },
+      {
+        "key": "D",
+        "text": "磁场穿出纸面且随时间增大"
+      },
+      {
+        "key": "E",
+        "text": "磁场穿出纸面且随时间减小"
+      },
+      {
+        "key": "F",
+        "text": "磁场穿出纸面且不随时间变化"
+      }
+    ],
+    "answerKey": "BD",
+    "answerText": "磁场穿入纸面且随时间减小；磁场穿出纸面且随时间增大",
+    "translation": "",
+    "explanation": "顺时针电流激发的磁场穿入纸面。由楞次定律，感应磁场阻碍原磁通变化：若原磁场穿入且减小（B），感应磁场须穿入以补偿，电流顺时针，B对；若原磁场穿出且增大（D），感应磁场须穿入以抵消，电流顺时针，D对。A（穿入增大）与E（穿出减小）对应逆时针电流；C、F磁场不变则无感应电流。故选BD。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q025",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 25,
+    "stem": "（多选题 2）（多选）下图中的电流和磁场均不随时间变化，能产生感应电动势的有。各选项均为示意图：A. 长直导线电流 $I$ 向右，下方矩形线框以速度 $v$ 向右平移；B. 同A，但线框以速度 $v$ 向下（远离导线）运动；C. 同A，但线框绕穿过自身的水平虚线轴以角速度 $\\omega$ 转动；D. 均匀磁场垂直纸面向里（×），竖直金属棒以速度 $v$ 向右运动；E. 均匀磁场垂直纸面向里，竖直金属棒绕顶端在纸面内以角速度 $\\omega$ 转动；F. 均匀磁场垂直纸面向里，竖直金属棒绕中点在纸面内以角速度 $\\omega$ 转动。[原卷附图：电磁学.pdf 多选题第2题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "长直电流 $I$ 向右，下方线框以速度 $v$ 向右平移"
+      },
+      {
+        "key": "B",
+        "text": "长直电流 $I$ 向右，下方线框以速度 $v$ 向下（远离导线）运动"
+      },
+      {
+        "key": "C",
+        "text": "长直电流 $I$ 向右，下方线框绕水平轴以角速度 $\\omega$ 转动"
+      },
+      {
+        "key": "D",
+        "text": "均匀磁场垂直纸面向里，竖直金属棒以速度 $v$ 向右运动"
+      },
+      {
+        "key": "E",
+        "text": "均匀磁场垂直纸面向里，竖直金属棒绕顶端在纸面内以角速度 $\\omega$ 转动"
+      },
+      {
+        "key": "F",
+        "text": "均匀磁场垂直纸面向里，竖直金属棒绕中点在纸面内以角速度 $\\omega$ 转动"
+      }
+    ],
+    "answerKey": "BCDE",
+    "answerText": "B、C、D、E四种情形能产生感应电动势",
+    "translation": "",
+    "explanation": "A：线框沿平行于导线方向平移，各边处磁场不变，穿过线框的磁通不变，无感应电动势。B：线框远离导线，磁通减小，有感应电动势。C：线框转动，磁通变化，有感应电动势。D：棒切割磁感线，$\\varepsilon=Blv$，有。E：棒绕端点转动，各段都切割，$|\\varepsilon|=\\frac{1}{2}B\\omega L^2$，有。F：棒绕中点在面内转动，两半段电动势大小相等、方向相反（均指向或均背离中点），两端总电动势为零，无。故选BCDE。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q026",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 26,
+    "stem": "（多选题 4）下图回路中能产生感应电动势的有（多选）。各选项均为示意图，图中电流和磁场均不随时间变化：A. 长直导线电流 $I$ 向右，下方矩形线框以速度 $v$ 向右平移；B. 同A，但线框以速度 $v$ 向下（远离导线）运动；C. 同A，但线框绕穿过自身的水平虚线轴以角速度 $\\omega$ 转动；D. 均匀磁场垂直纸面向里（×），竖直金属棒以速度 $v$ 向右运动；E. 均匀磁场垂直纸面向里，竖直金属棒绕顶端在纸面内以角速度 $\\omega$ 转动；F. 均匀磁场垂直纸面向里，竖直金属棒绕通过中点的水平轴以角速度 $\\omega$ 转动。[原卷附图：电磁学.pdf 多选题第4题图]",
+    "options": [
+      {
+        "key": "A",
+        "text": "长直电流 $I$ 向右，下方线框以速度 $v$ 向右平移"
+      },
+      {
+        "key": "B",
+        "text": "长直电流 $I$ 向右，下方线框以速度 $v$ 向下（远离导线）运动"
+      },
+      {
+        "key": "C",
+        "text": "长直电流 $I$ 向右，下方线框绕水平轴以角速度 $\\omega$ 转动"
+      },
+      {
+        "key": "D",
+        "text": "均匀磁场垂直纸面向里，竖直金属棒以速度 $v$ 向右运动"
+      },
+      {
+        "key": "E",
+        "text": "均匀磁场垂直纸面向里，竖直金属棒绕顶端在纸面内以角速度 $\\omega$ 转动"
+      },
+      {
+        "key": "F",
+        "text": "均匀磁场垂直纸面向里，竖直金属棒绕通过中点的水平轴以角速度 $\\omega$ 转动"
+      }
+    ],
+    "answerKey": "BCDE",
+    "answerText": "B、C、D、E四种情形能产生感应电动势",
+    "translation": "",
+    "explanation": "A：线框沿平行于导线方向平移，各边处磁场不变，穿过线框的磁通不变，无感应电动势。B：线框远离导线，处处磁场减弱，磁通减小，有感应电动势。C：线框绕水平轴翻转，穿过线框的磁通变化，有感应电动势。D：棒切割磁感线，$|\\varepsilon|=Blv$，有。E：棒绕端点在面内转动，各段都切割磁感线，$|\\varepsilon|=\\frac{1}{2}B\\omega L^2$，有。F：棒绕纸面内水平轴翻转，棒上各点速度沿垂直纸面方向，与 $\\vec{B}$ 平行，$(\\vec{v}\\times\\vec{B})=0$，无动生电动势。故选BCDE。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q027",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 27,
+    "stem": "（多选题 5）下列说法正确是（ ）（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "位移电流是由变化的电场产生的"
+      },
+      {
+        "key": "B",
+        "text": "变化着的电场所产生的磁场一定随时间变化"
+      },
+      {
+        "key": "C",
+        "text": "位移电流不会产生焦耳热"
+      },
+      {
+        "key": "D",
+        "text": "麦克斯韦电磁场理论指出，不仅电荷能激发电场，变化的磁场也能激发电场"
+      }
+    ],
+    "answerKey": "CD",
+    "answerText": "位移电流不会产生焦耳热；变化的磁场也能激发电场",
+    "translation": "",
+    "explanation": "A错：位移电流密度 $\\vec{j}_d=\\partial\\vec{D}/\\partial t$，位移电流是变化电场按电流单位的量度，说成由变化电场“产生”出的另一种电流，表述不严谨。B错：变化电场激发的磁场不一定随时间变化，例如电场随时间线性变化时位移电流恒定，激发的磁场恒定。C对：位移电流没有电荷定向移动，不产生焦耳热。D对：这是麦克斯韦电磁场理论的基本观点之一，变化的磁场激发涡旋电场。故选CD。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q028",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 28,
+    "stem": "（填空题 2）一立方体处在一载流线圈旁，通过立方体六个面的总的磁通量等于__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "0",
+    "translation": "",
+    "explanation": "磁场高斯定理 $\\oint_S\\vec{B}\\cdot d\\vec{S}=0$：磁感线是闭合曲线，自然界不存在磁单极子，穿过任何闭合曲面的磁通量都为零。立方体六个面构成闭合曲面，总磁通量为零，与旁边载流线圈的位置、电流大小无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q029",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 29,
+    "stem": "（填空题 3）磁介质被磁化后，通常在介质内部和表面会出现__。（传导电流/磁化电流/位移电流）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "磁化电流",
+    "translation": "",
+    "explanation": "磁介质被磁化后，分子磁矩规则排列，相邻分子电流在介质内部相互抵消，而在介质表面（非均匀磁化时还在内部）出现宏观上可观测的束缚电流，即磁化电流。它不是自由电荷的定向移动（传导电流），也不是变化电场（位移电流）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q030",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 30,
+    "stem": "（填空题 4）在一均匀磁场中，有两个面积相等，通有相同电流的线圈，一个是三角形，一个是圆形。答案请选择“是/否/不一定”填写。1、这两个线圈所受的磁力矩是否相等？（ ）2、所受的最大磁力矩是否相等？（ ）3、所受磁力的合力是否相等？（ ）4、两线圈的磁矩是否相等？（ ）5、当两个线圈在磁场中处于稳定平衡状态时，由线圈中电流在其所围平面区域上各点激发的磁场的方向与外磁场的方向是否相同？（ ）[原卷附图：电磁学.pdf 填空题第4题图，三角形线圈与圆形线圈示意图，箭头示电流绕向]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)不一定 (2)是 (3)是 (4)不一定 (5)是",
+    "translation": "",
+    "explanation": "(1)磁力矩 $\\vec{M}=\\vec{m}\\times\\vec{B}$，磁矩 $\\vec{m}=IS\\vec{n}$。两线圈面积 $S$ 和电流 $I$ 相同，磁矩大小相等，但磁矩方向取决于电流绕向与线圈法向取向，题中未给定，故磁力矩（矢量）是否相等不一定。(2)最大磁力矩 $M_{\\max}=mB=ISB$ 只与大小有关，两线圈相等，是。(3)均匀磁场中任何闭合载流线圈所受磁力合力恒为零，两线圈都是零，相等，是。(4)磁矩是矢量，大小相等但方向不一定相同，不一定。(5)稳定平衡要求磁矩与外磁场同向，此时线圈电流在其内部激发的磁场沿磁矩方向，与外磁场同向，是。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q031",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 31,
+    "stem": "（填空题 5）电子轨道磁矩的方向与电子轨道角动量的方向总是__（相同/相反/相互垂直）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "相反",
+    "translation": "",
+    "explanation": "电子带负电，轨道电流方向与电子运动速度方向相反。轨道磁矩 $\\vec{m}=IS\\vec{n}$ 按电流右手定则确定，而轨道角动量 $\\vec{L}=\\vec{r}\\times m\\vec{v}$ 按电子运动方向确定，二者恒反向，即 $\\vec{m}=-(e/2m_e)\\vec{L}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q032",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 32,
+    "stem": "（填空题 7）当温度升高到某一温度时，铁磁质的铁磁性就完全消失了，铁磁质退化成顺磁质，这是因为剧烈的分子热运动瓦解了铁磁质内的__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "磁畴",
+    "translation": "",
+    "explanation": "铁磁质内存在自发磁化的小区域即磁畴。温度升高到居里温度时，剧烈分子热运动瓦解磁畴结构，自发磁化消失，铁磁质退化为顺磁质。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q033",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 33,
+    "stem": "（填空题 8）通常制作永久磁铁的材料对其磁化状态的保持能力较强，其矫顽力较__（大/小），属于__（硬/软/矩/顺/抗）磁材料。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "大、硬",
+    "translation": "",
+    "explanation": "永久磁铁要求去掉外场后剩磁大、磁化状态不易退去，即磁滞回线宽、矫顽力大，属于硬磁材料。软磁材料矫顽力小，适用于变压器铁芯等交变磁化场合。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q034",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 34,
+    "stem": "（填空题 10）如图所示，四条平行长直导线，均通有 $I_0=2\\text{A}$ 的电流，分别垂直通过边长为 $L$ 的正方形顶点。$L_1$ 是正方形平面内的一个圆，一条导线通过圆心；$L_2$ 是一矩形。磁感应强度沿图中回路 $L_1$ 和 $L_2$ 的线积分分别等于__ $\\mu_0$、__ $\\mu_0$（SI）。图中正方形左上顶点电流穿入纸面（⊗）、右上顶点电流穿出纸面（⊙，标 $I_0$）、左下顶点电流穿出纸面（⊙）、右下顶点（$P$ 点）电流穿入纸面（⊗），虚线为正方形对角线交于中心 $O$；$L_1$ 是圆心在右上顶点导线处、顺时针绕向的圆，只包围圆心处一根导线；$L_2$ 是包围左下、右下两根导线的矩形。[原卷附图：电磁学.pdf 填空题第10题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "-2、0",
+    "translation": "",
+    "explanation": "由安培环路定理 $\\oint_L\\vec{B}\\cdot d\\vec{l}=\\mu_0\\sum I$，电流正负由右手定则相对回路绕向确定。$L_1$ 为顺时针绕向，法向穿入纸面，圆内只有圆心处穿出纸面的电流 $I_0$，它与法向反向，$\\sum I=-I_0=-2\\text{A}$，故线积分为 $-2\\mu_0$。$L_2$ 包围穿出（$+2\\text{A}$）与穿入（$-2\\text{A}$）各一根导线，$\\sum I=0$，线积分为 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q035",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 35,
+    "stem": "（填空题 12）面积一定的载流平面线圈在均匀磁场中所受的力矩大小与线圈的形状__、与线圈相对于磁场的方向__（有关或无关）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "无关、有关",
+    "translation": "",
+    "explanation": "载流线圈磁矩大小 $m=IS$，面积 $S$ 一定时 $m$ 与形状无关。力矩大小 $M=mB\\sin\\theta$（$\\theta$ 为磁矩与磁场夹角），与线圈形状无关，但与线圈相对于磁场的取向 $\\theta$ 有关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q036",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 36,
+    "stem": "（填空题 13）如图，当直导线中的电流随时间增加时，圆环中的互感电动势的方向是__。（顺时针/逆时针）图中直导线水平放置，电流 $I$ 向左，圆环位于直导线下方。[原卷附图：电磁学.pdf 填空题第13题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "顺时针",
+    "translation": "",
+    "explanation": "直导线电流向左，由右手定则，导线下方磁场穿出纸面。电流增大时，穿过圆环的穿出磁通增大，由楞次定律，感应电流的磁场应穿入纸面以阻碍原磁通增加，故圆环中感应电流（互感电动势方向）为顺时针。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q037",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 37,
+    "stem": "（填空题 16）将一磁铁插入一个有导线组成的闭合电路线圈中，一次迅速插入，另一次缓慢插入。问：(1)两次插入时在线圈中的感应电动势是否相同（ ）？(2)感生电量是否相同？（ ）(3)两次手推磁铁的力所做的功是否相同？（ ）（答案可填是/否/不一定）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)否 (2)是 (3)否",
+    "translation": "",
+    "explanation": "(1)感应电动势 $\\varepsilon=-d\\Phi/dt$ 取决于磁通变化率，迅速插入变化率大、电动势大，两次不同，否。(2)感生电量 $q=\\int Idt=\\Delta\\Phi/R$ 只与磁通总改变量和回路电阻有关，两次插入起止位置相同则 $\\Delta\\Phi$ 相同，电量相同，是。(3)手推磁铁的功转化为回路焦耳热，迅速插入电流大、发热多，两次功不同，否。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q038",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 38,
+    "stem": "（填空题 18）真空中传播的平面电磁波的电场强度波的表达式为 $E=E_0\\cos\\omega(t+y/c)$，某时刻电场强度方向沿 $x$ 轴正向，则该时刻磁场强度方向沿__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "z轴正向",
+    "translation": "",
+    "explanation": "相位 $(t+y/c)$ 表明电磁波沿 $y$ 轴负向传播，能流密度 $\\vec{S}=\\vec{E}\\times\\vec{H}$ 指向 $-y$。$\\vec{E}$ 沿 $+x$，由 $\\hat{x}\\times\\hat{z}=-\\hat{y}$ 可知 $\\vec{H}$ 沿 $+z$，即z轴正向。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q039",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 39,
+    "stem": "（判断题 1）无外磁场时，构成抗磁介质的分子，其分子磁矩等于零。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确。",
+    "translation": "",
+    "explanation": "抗磁质分子中电子的轨道磁矩与自旋磁矩相互抵消，分子固有磁矩为零，只在外磁场作用下感生出与外场反向的附加磁矩。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q040",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 40,
+    "stem": "（判断题 2）由介质中的环路定理可知，磁场强度H仅与传导电流有关。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误。",
+    "translation": "",
+    "explanation": "介质中安培环路定理 $\\oint_L\\vec{H}\\cdot d\\vec{l}=\\sum I_{\\text{传导}}$ 只说明 $\\vec{H}$ 的环流由传导电流决定，$\\vec{H}$ 本身（$\\vec{H}=\\vec{B}/\\mu_0-\\vec{M}$）还与磁化电流和磁介质分布有关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q041",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 41,
+    "stem": "（判断题 4）若闭合曲线上各点磁场强度H均为零，则该曲线所包围的传导电流代数和为零。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确。",
+    "translation": "",
+    "explanation": "曲线上各点 $\\vec{H}=0$，则环流 $\\oint_L\\vec{H}\\cdot d\\vec{l}=0$，由环路定理等于其包围的传导电流代数和，故代数和为零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 41
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q042",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 42,
+    "stem": "（判断题 5）若没有传导电流穿过闭合曲线，则曲线上各点的磁场强度必为零。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误。",
+    "translation": "",
+    "explanation": "环流为零不等于场强为零：曲线外电流同样在曲线上激发磁场。例如包围零电流但处于载流直导线旁的闭合曲线，其上各点 $\\vec{H}$ 一般不为零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 42
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q043",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 43,
+    "stem": "（判断题 8）电容器两极板间充满电介质。给电容器充电过程中，介质中的传导电流总是等于介质中的位移电流。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误。",
+    "translation": "",
+    "explanation": "理想电介质中传导电流为零，而充电过程极板间电场变化，位移电流不为零，二者并不相等。全电流连续是电路意义上的，与介质内部两种电流是否相等无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 43
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q044",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 44,
+    "stem": "（判断题 9）位移电流和传导电流一样会产生焦耳热。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误。",
+    "translation": "",
+    "explanation": "位移电流是变化电场的等效表述，没有电荷定向移动，不产生焦耳热，这是它与传导电流的本质区别之一。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 44
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q045",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 45,
+    "stem": "（判断题 10）位移电流和传导电流一样会产生磁场。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确。",
+    "translation": "",
+    "explanation": "这是麦克斯韦位移电流假设的核心：位移电流与其激发磁场的关系和传导电流相同，二者共同构成全电流，满足全电流安培环路定理。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 45
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q046",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 46,
+    "stem": "（判断题 11）一个N匝的线圈，当其中电流增加一倍时，其自感系数增加一倍。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误。",
+    "translation": "",
+    "explanation": "自感系数 $L=N\\Phi/I$ 只与线圈几何形状、匝数和周围磁介质有关（磁通 $\\Phi$ 与电流 $I$ 成正比，比值恒定），与电流大小无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 46
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q047",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 47,
+    "stem": "（简答题 1）（10分）能否利用磁场来分离具有相同初速度的质子和电子、质子和 $\\alpha$ 粒子、氘核和 $\\alpha$ 粒子？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "利用 $r=mv/(qB)$，$v$、$B$ 确定时粒子轨道半径由荷质比决定；质子和电子、质子和 $\\alpha$ 粒子荷质比不同，能分离开；氘核和 $\\alpha$ 粒子荷质比相同，不能分离开",
+    "translation": "",
+    "explanation": "带电粒子垂直进入均匀磁场后作圆周运动，轨道半径 $r=mv/(qB)$。初速度 $v$ 和磁场 $B$ 相同时，轨迹只由荷质比 $q/m$ 决定：质子（$e/m_p$）、电子（$e/m_e$）、$\\alpha$ 粒子（$2e/4m_p=e/2m_p$）三者荷质比互不相同，轨道半径不同，可以分开；氘核（$e/2m_p$）与 $\\alpha$ 粒子荷质比相同，轨迹重合，不能分离。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 47
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q048",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 48,
+    "stem": "（简答题 2）（15分）空间一有界的均匀磁场中，有一矩形块状金属平板，分析哪些情况下金属平板中会产生涡流？并分析产生的涡流是由动生电动势还是感生电动势激发？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "一、磁场变化且磁场方向不与平板面平行，有涡流，由感生电动势激发；二、磁场恒定时旋转平板且平板法向与磁场夹角随时间变化，有涡流，由动生电动势激发；三、磁场恒定时平板移动且未完全进入或未完全离开磁场，有涡流，由动生电动势激发",
+    "translation": "",
+    "explanation": "涡流是穿过金属块的磁通变化时在其内部激发的感应电流，分三种情形：一、磁场随时间变化（且有垂直于平板面的分量，即磁场方向不与平板面平行），穿过平板的磁通变化，由感生电动势激发涡流。二、磁场恒定但旋转平板，且平板法向与磁场夹角随时间变化，穿过平板的磁通变化，导体在恒定磁场中运动切割磁感线，由动生电动势激发涡流。三、磁场恒定时平板平移进出磁场，在未完全进入或未完全离开阶段，处于磁场中的平板部分切割磁感线、磁通变化，由动生电动势激发涡流；完全进入后整体平移磁通不变则无涡流。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 48
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q049",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 49,
+    "stem": "（简答题 3）两个相距不太远的平面线圈，如何放置可以使其互感最大？如何放置可以使其互感最小？为什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两线圈共轴、平面相互平行且靠近放置时互感最大；两线圈平面相互垂直时互感最小（为零）。因为互感与两者的相对位置有关，相互穿过对方的磁通量越大互感越大",
+    "translation": "",
+    "explanation": "互感 $M=\\Phi_{21}/I_1=\\Phi_{12}/I_2$，取决于一线圈电流的磁场穿过另一线圈的磁通量，与两线圈相对位置有关，相互穿过对方的磁通量越大互感越大。两平面线圈共轴、平面平行且靠近时，一线圈的磁感线最多地穿过另一线圈，互感最大。两线圈平面相互垂直时，一线圈的磁感线平行于另一线圈平面，穿过对方的磁通量为零，互感最小（为零）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 49
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q050",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 50,
+    "stem": "（简答题 4）用银行卡在收银台支付时，需要将卡片在读卡机上“刷”一下，卡片背面磁条中编码的信息被传递至所持卡片的银行。为什么必须要“刷”卡而不能将卡片静止放置在读卡机卡槽内完成支付？[原卷附图：电磁学.pdf 简答题第4题图，手持银行卡在读卡机上刷过的照片]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "读卡机磁头内有线圈，磁条划过时线圈中磁通变化产生感应电动势从而读出编码信息；卡片静止时磁通不变、无感应信号，无法读出信息",
+    "translation": "",
+    "explanation": "读卡机磁头内有检测线圈，银行卡磁条上按编码排列着方向不同的磁化单元。“刷”卡时磁条以一定速度划过磁头，穿过线圈的磁通随时间变化，由电磁感应定律在线圈中产生感应电动势（感应电流），其变化波形即编码信息。若将卡片静止放在卡槽内，穿过线圈的磁通恒定不变，$d\\Phi/dt=0$，不产生感应信号，读卡机无法获取磁条信息，故必须“刷”卡。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 50
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q051",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 51,
+    "stem": "（简答题 5）是否可以在导体内存有传导电流又有位移电流？如何做到？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "可以。当导体内存在随时间变化的电场时，自由电荷定向移动形成传导电流，同时变化的电场产生位移电流，二者并存",
+    "translation": "",
+    "explanation": "可以。例如在高频交变电场作用下的导体（或有漏电的电介质）中，交变电场一方面驱动自由电荷定向移动形成传导电流，另一方面电场本身随时间变化产生位移电流 $\\vec{j}_d=\\partial\\vec{D}/\\partial t$，两种电流同时存在，共同激发磁场。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 51
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q052",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 52,
+    "stem": "（计算题 1）（15分）一半径 $R=0.1\\text{m}$ 的半圆形闭合线圈，载有电流 $I=10\\text{A}$，放在均匀外磁场 $B$ 中，磁场方向与线圈平面平行，如图所示，已知 $B=0.5\\text{T}$，求：(1)线圈的磁矩 $\\vec{m}$；(2)线圈所受力矩的大小和方向。图中半圆形线圈直径边竖直在左（电流 $I$ 向下）、圆弧在右，磁场 $\\vec{B}$ 水平向右。[原卷附图：电磁学.pdf 计算题第1题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$|\\vec{m}|=\\frac{1}{2}\\pi R^2I=0.157\\text{A}\\cdot\\text{m}^2$，方向垂直纸面向内；(2)$|\\vec{M}|=|\\vec{m}\\times\\vec{B}|=mB=7.85\\times10^{-2}\\text{N}\\cdot\\text{m}$，方向竖直向下",
+    "translation": "",
+    "explanation": "(1)半圆形面积 $S=\\pi R^2/2$，磁矩大小 $m=IS=\\frac{1}{2}\\pi R^2I=\\frac{1}{2}\\times3.14\\times0.1^2\\times10=0.157\\text{A}\\cdot\\text{m}^2$。电流沿直径向下、沿圆弧向上回流，绕向为顺时针，由右手定则磁矩方向垂直纸面向内。(2)力矩 $\\vec{M}=\\vec{m}\\times\\vec{B}$，$\\vec{m}$ 垂直纸面向内（$-\\hat{z}$）、$\\vec{B}$ 水平向右（$+\\hat{x}$），$(-\\hat{z})\\times(+\\hat{x})=-\\hat{y}$，方向竖直向下；大小 $M=mB=0.157\\times0.5=7.85\\times10^{-2}\\text{N}\\cdot\\text{m}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 52
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q053",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 53,
+    "stem": "（计算题 2）（本题10分）载流为 $I$ 的无限长空心导体柱，内外半径分别为 $R_1$ 和 $R_2$（$R_1<R_2$），导体的横截面上电流均匀分布，设导体柱处于磁导率为 $\\mu$ 的无限大均匀磁介质中。求空间各处磁感应强度的分布（设导体及空腔区域的磁导率均为 $\\mu_0$）。[原卷附图：电磁学.pdf 计算题第2题图，无限长空心导体柱横截面与纵剖面示意图，导体柱置于磁介质中]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$r<R_1$ 时 $B=0$；$R_1<r<R_2$ 时 $B=\\mu_0I(r^2-R_1^2)/[2\\pi r(R_2^2-R_1^2)]$；$r>R_2$ 时 $H=I/(2\\pi r)$，$B=\\mu I/(2\\pi r)$",
+    "translation": "",
+    "explanation": "电流分布具有轴对称性，取与导体柱共轴、半径 $r$ 的圆形环路用安培环路定理。$r<R_1$（空腔）：环路包围电流为零，$B=0$。$R_1<r<R_2$（导体区，磁导率 $\\mu_0$）：包围电流为总电流的截面积比例，$\\oint\\vec{B}\\cdot d\\vec{l}=B\\cdot2\\pi r=\\mu_0I\\pi(r^2-R_1^2)/[\\pi(R_2^2-R_1^2)]$，得 $B=\\mu_0I(r^2-R_1^2)/[2\\pi r(R_2^2-R_1^2)]$。$r>R_2$（磁介质区）：包围全部传导电流 $I$，$\\oint\\vec{H}\\cdot d\\vec{l}=H\\cdot2\\pi r=I$，$H=I/(2\\pi r)$，$B=\\mu H=\\mu I/(2\\pi r)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 53
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q054",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 54,
+    "stem": "（计算题 3）（本题10分）一宽为 $a$ 的无限长薄金属板，均匀通有电流 $I_1$，旁边有一长为 $l$、宽为 $c$ 的矩形线圈，通有电流 $I_2$，线圈与金属板共面，且AB与CD边平行于金属板（如图所示）。求：(1)由无限长薄金属板在P点处产生的磁感应强度（P点处坐标为 $L$）；(2)电流 $I_1$ 的磁场对线圈的作用力；(3)电流 $I_1$ 的磁场对线圈的力矩。图中金属板占 $x=0$ 到 $x=a$、电流 $I_1$ 向上，$P$ 点在 $x=L$ 处；矩形线圈ABCD中A左下、B左上、C右上、D右下，AB边距板右缘距离 $b$、线圈宽 $c$、长 $l$，电流 $I_2$ 沿 $A\\to B\\to C\\to D\\to A$（AB边向上）。[原卷附图：电磁学.pdf 计算题第3题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$B=\\mu_0I_1/(2\\pi a)\\ln[L/(L-a)]$，方向垂直纸面向内；(2)线圈受合力 $F=F_{AB}-F_{CD}=\\mu_0I_1I_2l/(2\\pi a)\\ln[(a+b)(b+c)/(b(a+b+c))]$，方向向左；(3)线圈受力矩为零",
+    "translation": "",
+    "explanation": "(1)将金属板沿宽度分成许多无限长直电流微元，$dx$ 宽电流 $I_1dx/a$ 在 $P$ 点处 $dB=\\mu_0I_1dx/[2\\pi a(L-x)]$，积分得 $B=\\int_0^a\\mu_0I_1dx/[2\\pi a(L-x)]=\\mu_0I_1/(2\\pi a)\\ln[L/(L-a)]$，由右手定则方向垂直纸面向内。(2)AB边处 $x=a+b$，$B_{AB}=\\mu_0I_1/(2\\pi a)\\ln[(a+b)/b]$，$F_{AB}=I_2lB_{AB}$ 方向向左；CD边处 $x=a+b+c$，$B_{CD}=\\mu_0I_1/(2\\pi a)\\ln[(a+b+c)/(b+c)]$，$F_{CD}=I_2lB_{CD}$ 方向向右；AD、BC两边受力大小相等方向相反相消。合力 $F=F_{AB}-F_{CD}=\\mu_0I_1I_2l/(2\\pi a)\\ln[(a+b)(b+c)/(b(a+b+c))]$，因 $(a+b)(b+c)>b(a+b+c)$ 故 $F_{AB}>F_{CD}$，合力向左。(3)线圈电流逆时针，磁矩垂直纸面向外，与磁场（向内）反平行，$\\vec{M}=\\vec{m}\\times\\vec{B}=0$；直接计算AD、BC边受力对中心的力矩也相互抵消，线圈受力矩为零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 54
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q055",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 55,
+    "stem": "（计算题 4）（10分）在长 $60\\text{cm}$、直径 $5.0\\text{cm}$ 的空心纸筒上均匀绕多少匝导线，才能得到自感为 $6.0\\text{mH}$ 的线圈？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "利用长直螺线管自感公式 $L=\\mu_0N^2S/l$，$N=\\sqrt{Ll/(\\mu_0S)}=1208$ 匝",
+    "translation": "",
+    "explanation": "长直螺线管自感系数 $L=\\mu_0N^2S/l$，其中 $l=0.6\\text{m}$ 为管长，$S=\\pi d^2/4=\\pi\\times0.025^2=1.96\\times10^{-3}\\text{m}^2$ 为截面积。$N=\\sqrt{Ll/(\\mu_0S)}=\\sqrt{6.0\\times10^{-3}\\times0.6/(4\\pi\\times10^{-7}\\times1.96\\times10^{-3})}=1208$，即需均匀绕1208匝。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 55
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-physics-a2-xuexitong-electromag-q056",
+    "category": "sophomore-physics-a2",
+    "groupId": "sophomore-physics-a2-xuexitong-electromag",
+    "groupTitle": "学习通电磁学",
+    "numberInGroup": 56,
+    "stem": "（计算题 5）（本题5分）如图所示，在与均匀磁场垂直的平面内有一固定的折成 $\\alpha$ 角的V型导轨，导线MN可以在该导轨上自由无摩擦地滑动，并保持与其两边接触，且MN⊥ON。当 $t=0$ 时MN由O点出发，以匀速度 $v$ 向右滑动，已知磁场大小随时间的变化规律为 $B(t)=t^2/2$，求任一瞬时由导轨及导线构成的导线框OMN中的感应电动势。图中V型导轨顶点O在左、ON边水平，MN竖直以速度 $v$ 向右滑动，磁场垂直纸面向里（⊗）。[原卷附图：电磁学.pdf 计算题第5题图]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "任意时刻 $|\\Phi|=|xlB/2|$，$x=vt$，$l=x\\tan\\alpha$，$B=t^2/2$，$|\\varepsilon|=|d\\Phi/dt|=v^2t^3\\tan\\alpha$，方向沿逆时针",
+    "translation": "",
+    "explanation": "设 $t$ 时刻MN距O为 $x=vt$，MN长度 $l=x\\tan\\alpha$，线框面积 $xl/2$，磁通量 $|\\Phi|=xlB/2$。代入 $B=t^2/2$ 得 $|\\Phi|=v^2t^4\\tan\\alpha/4$，感应电动势 $|\\varepsilon|=|d\\Phi/dt|=v^2t^3\\tan\\alpha$。磁场穿入纸面且随时间增大，由楞次定律感应电流的磁场应穿出纸面，故感应电动势方向沿逆时针。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xuexitong-electromag.md",
+      "group": "学习通电磁学",
+      "position": 56
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
   }
 ]
