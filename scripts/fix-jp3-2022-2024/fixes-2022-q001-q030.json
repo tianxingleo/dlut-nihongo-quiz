@@ -1,0 +1,976 @@
+{
+ "sections": [
+  {
+   "start": 1,
+   "end": 30,
+   "title": "一、______の言葉の読み方として最もよいものを、A・B・C・D から一つ選びなさい。",
+   "score": "0.5×30=15"
+  }
+ ],
+ "fixes": {
+  "jp-3-2022-q001": {
+   "stem": "私の趣味は花を<u>育てる</u>ことです。",
+   "translation": "我的爱好是养花。",
+   "options": [
+    {
+     "key": "A",
+     "text": "いくてる"
+    },
+    {
+     "key": "B",
+     "text": "そだてる"
+    },
+    {
+     "key": "C",
+     "text": "あわてる"
+    },
+    {
+     "key": "D",
+     "text": "たてる"
+    }
+   ],
+   "answerKey": "B",
+   "answerText": "そだてる",
+   "answerProvenance": "printed",
+   "explanation": "「育てる」读作「そだてる」。A「いくてる」、C「あわてる（慌てる）」、D「たてる（立てる）」读音与原词不符。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "去大题说明行，补划线育てる；解析去标记；加标签。"
+  },
+  "jp-3-2022-q002": {
+   "stem": "<u>不思議</u>な事件が起きました。",
+   "translation": "发生了不可思议的事件。",
+   "options": [
+    {
+     "key": "A",
+     "text": "ふしぎ"
+    },
+    {
+     "key": "B",
+     "text": "ぶしき"
+    },
+    {
+     "key": "C",
+     "text": "ふじぎ"
+    },
+    {
+     "key": "D",
+     "text": "ぶじぎ"
+    }
+   ],
+   "answerKey": "A",
+   "answerText": "ふしぎ",
+   "answerProvenance": "printed",
+   "explanation": "「不思議」读作「ふしぎ」。B、D将「ふ」浊化为「ぶ」，C将「し」浊化为「じ」，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "解析去标记；加标签。"
+  },
+  "jp-3-2022-q003": {
+   "stem": "古い建物が<u>倒れた</u>。",
+   "translation": "古老的建筑物倒塌了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "おそれた"
+    },
+    {
+     "key": "B",
+     "text": "たおれた"
+    },
+    {
+     "key": "C",
+     "text": "こわれた"
+    },
+    {
+     "key": "D",
+     "text": "やぶれた"
+    }
+   ],
+   "answerKey": "B",
+   "answerText": "たおれた",
+   "answerProvenance": "printed",
+   "explanation": "「倒れた」读作「たおれた」。A「おそれた（恐れた）」、C「こわれた（壊れた）」、D「やぶれた（破れた）」都是别的词。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "解析去标记；加标签。"
+  },
+  "jp-3-2022-q004": {
+   "stem": "事故の原因が<u>複雑</u>です。",
+   "translation": "事故的原因很复杂。",
+   "options": [
+    {
+     "key": "A",
+     "text": "ふうさつ"
+    },
+    {
+     "key": "B",
+     "text": "ふうざつ"
+    },
+    {
+     "key": "C",
+     "text": "ふくさつ"
+    },
+    {
+     "key": "D",
+     "text": "ふくざつ"
+    }
+   ],
+   "answerKey": "D",
+   "answerText": "ふくざつ",
+   "answerProvenance": "printed",
+   "explanation": "「複雑」读作「ふくざつ」，注意「ふく」不是长音「ふう」，且「ざ」要浊化。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "解析去标记；加标签。"
+  },
+  "jp-3-2022-q005": {
+   "stem": "学校へ行く<u>途中</u>、かわいい猫を見ました。",
+   "translation": "去学校的途中，看到了一只可爱的猫。",
+   "options": [
+    {
+     "key": "A",
+     "text": "とうちゅう"
+    },
+    {
+     "key": "B",
+     "text": "とちゅう"
+    },
+    {
+     "key": "C",
+     "text": "とうじゅう"
+    },
+    {
+     "key": "D",
+     "text": "とじゅう"
+    }
+   ],
+   "answerKey": "B",
+   "answerText": "とちゅう",
+   "answerProvenance": "printed",
+   "explanation": "「途中」读作「とちゅう」，「と」不读长音，「ち」不浊化。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "解析去标记；加标签。"
+  },
+  "jp-3-2022-q006": {
+   "stem": "中村さんの<u>到着する</u>時間が分かりますか。",
+   "translation": "你知道中村先生到达的时间吗？",
+   "options": [
+    {
+     "key": "A",
+     "text": "とうつく"
+    },
+    {
+     "key": "B",
+     "text": "つく"
+    },
+    {
+     "key": "C",
+     "text": "とうちゃく"
+    },
+    {
+     "key": "D",
+     "text": "ちゃく"
+    }
+   ],
+   "answerKey": "C",
+   "answerText": "とうちゃく",
+   "answerProvenance": "printed",
+   "explanation": "「到着」读作「とうちゃく」，是「到（とう）」加「着（ちゃく）」的音读组合。A「とうつく」误用「着」的训读「つ」，B「つく」和D「ちゃく」都只读了一个字，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "划线含する、选项略去する，属原卷体例予以保留；解析重写补全A项辨析；加标签。"
+  },
+  "jp-3-2022-q007": {
+   "stem": "ボランティアが<u>お年寄り</u>の面倒を見ている。",
+   "translation": "志愿者在照顾老人。",
+   "options": [
+    {
+     "key": "A",
+     "text": "ねんより"
+    },
+    {
+     "key": "B",
+     "text": "としより"
+    },
+    {
+     "key": "C",
+     "text": "ねんとり"
+    },
+    {
+     "key": "D",
+     "text": "としとり"
+    }
+   ],
+   "answerKey": "B",
+   "answerText": "としより",
+   "answerProvenance": "printed",
+   "explanation": "「お年寄り」读作「おとしより」，其中「年寄り」训读为「としより」。A「ねんより」和C「ねんとり」误用「年」的音读「ねん」，C「ねんとり」和D「としとり」又把「より」误作「とり」，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "划线含お、选项略去お，属原卷体例予以保留；解析重写补全干扰项辨析；加标签。"
+  },
+  "jp-3-2022-q008": {
+   "stem": "空港は市内からずいぶん<u>離れた</u>所にある。",
+   "translation": "机场位于离市区相当远的地方。",
+   "options": [
+    {
+     "key": "A",
+     "text": "おそれた"
+    },
+    {
+     "key": "B",
+     "text": "わかれた"
+    },
+    {
+     "key": "C",
+     "text": "おくれた"
+    },
+    {
+     "key": "D",
+     "text": "はなれた"
+    }
+   ],
+   "answerKey": "D",
+   "answerText": "はなれた",
+   "answerProvenance": "printed",
+   "explanation": "「離れた」读作「はなれた」。A「恐れた」、B「別れた」、C「遅れた」读音与词义均不同。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "解析去标记；加标签。"
+  },
+  "jp-3-2022-q009": {
+   "stem": "英語は<u>一言も</u>話せない。",
+   "translation": "英语一句话也说不了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "ひとこと"
+    },
+    {
+     "key": "B",
+     "text": "ひとごと"
+    },
+    {
+     "key": "C",
+     "text": "いちごと"
+    },
+    {
+     "key": "D",
+     "text": "ひとげん"
+    }
+   ],
+   "answerKey": "A",
+   "answerText": "ひとこと",
+   "answerProvenance": "printed",
+   "explanation": "「一言」读作「ひとこと」，意为一句话。B「ひとごと」是「他人事（别人的事）」，C「いちごと」误用「一」的音读「いち」且浊化，D「ひとげん」误用「言」的音读「げん」，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "划线含も予以保留；解析重写补全C/D辨析；加标签。"
+  },
+  "jp-3-2022-q010": {
+   "stem": "箱の<u>中身</u>は何か、分かりません。",
+   "translation": "不知道箱子里装的是什么。",
+   "options": [
+    {
+     "key": "A",
+     "text": "ちゅうみ"
+    },
+    {
+     "key": "B",
+     "text": "ちゅうしん"
+    },
+    {
+     "key": "C",
+     "text": "なかしん"
+    },
+    {
+     "key": "D",
+     "text": "なかみ"
+    }
+   ],
+   "answerKey": "D",
+   "answerText": "なかみ",
+   "answerProvenance": "printed",
+   "explanation": "「中身」读作「なかみ」，是训读复合词，意为内容物。A「ちゅうみ」和C「なかしん」是音训混读，B「ちゅうしん」是「中心」，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "解析重写补全A/C辨析；加标签。"
+  },
+  "jp-3-2022-q011": {
+   "stem": "あの店の前にたくさんの人が<u>並んで</u>います。",
+   "translation": "那家店前排着很多人。",
+   "options": [
+    {
+     "key": "A",
+     "text": "およんで"
+    },
+    {
+     "key": "B",
+     "text": "たのんで"
+    },
+    {
+     "key": "C",
+     "text": "さけんで"
+    },
+    {
+     "key": "D",
+     "text": "ならんで"
+    }
+   ],
+   "answerKey": "D",
+   "answerText": "ならんで",
+   "answerProvenance": "printed",
+   "explanation": "「並んで」读作「ならんで」。A「泳いで」、B「頼んで」、C「叫んで」均非原词。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "解析去标记；加标签。"
+  },
+  "jp-3-2022-q012": {
+   "stem": "レモンジュースに蜂蜜を少し<u>混ぜる</u>とおいしくなる。",
+   "translation": "在柠檬汁里加一点蜂蜜会更好喝。",
+   "options": [
+    {
+     "key": "A",
+     "text": "わざる"
+    },
+    {
+     "key": "B",
+     "text": "まぜる"
+    },
+    {
+     "key": "C",
+     "text": "ばせる"
+    },
+    {
+     "key": "D",
+     "text": "こんぜる"
+    }
+   ],
+   "answerKey": "B",
+   "answerText": "まぜる",
+   "answerProvenance": "printed",
+   "explanation": "「混ぜる」读作「まぜる」，意为混合、掺和。A「わざる」、C「ばせる」、D「こんぜる」均为误读，其中D误用「混」的音读「こん」，均与原词无关。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "解析重写补全A/C辨析；加标签。"
+  },
+  "jp-3-2022-q013": {
+   "stem": "あの国は石油を<u>輸出</u>している。",
+   "translation": "那个国家出口石油。",
+   "options": [
+    {
+     "key": "A",
+     "text": "ゆうにゅう"
+    },
+    {
+     "key": "B",
+     "text": "ゆにゅう"
+    },
+    {
+     "key": "C",
+     "text": "ゆうしゅつ"
+    },
+    {
+     "key": "D",
+     "text": "ゆしゅつ"
+    }
+   ],
+   "answerKey": "D",
+   "answerText": "ゆしゅつ",
+   "answerProvenance": "printed",
+   "explanation": "「輸出」读作「ゆしゅつ」，与「輸入（ゆにゅう）」相对；A、B是「輸入」的读法，C多加长音。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "确认A项ゆうにゅう正确，ゆうにゆう系にゅ拆分误识；清reviewNotes；解析去标记；加标签。"
+  },
+  "jp-3-2022-q014": {
+   "stem": "頭を下げて<u>謝る</u>。",
+   "translation": "低下头道歉。",
+   "options": [
+    {
+     "key": "A",
+     "text": "たのまる"
+    },
+    {
+     "key": "B",
+     "text": "かんしゃる"
+    },
+    {
+     "key": "C",
+     "text": "あやまる"
+    },
+    {
+     "key": "D",
+     "text": "しゃする"
+    }
+   ],
+   "answerKey": "C",
+   "answerText": "あやまる",
+   "answerProvenance": "printed",
+   "explanation": "「謝る」读作「あやまる」，意为道歉。A「たのまる」与「頼む（たのむ）」混淆，B「かんしゃる」与「感謝（かんしゃ）」混淆，D「しゃする」误用「謝」的音读「しゃ」，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "解析重写补全A/D辨析；加标签。"
+  },
+  "jp-3-2022-q015": {
+   "stem": "汗をかいたので、のどが<u>渇いた</u>。",
+   "translation": "因为出汗了，所以口渴。",
+   "options": [
+    {
+     "key": "A",
+     "text": "かわいた"
+    },
+    {
+     "key": "B",
+     "text": "あるいた"
+    },
+    {
+     "key": "C",
+     "text": "いそいた"
+    },
+    {
+     "key": "D",
+     "text": "うごいた"
+    }
+   ],
+   "answerKey": "A",
+   "answerText": "かわいた",
+   "answerProvenance": "printed",
+   "explanation": "「渇いた」读作「かわいた」，是「渇く（口渴）」的过去式。B「あるいた」是「歩いた（行走）」，C「いそいた」是「急いた（匆忙）」，D「うごいた」是「動いた（动）」，均为形近干扰项。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "题干去重复前半；解析重写去过程描述；清reviewNotes；加标签。"
+  },
+  "jp-3-2022-q016": {
+   "stem": "小林さんは薬を飲むのを<u>嫌がる</u>。",
+   "translation": "小林不愿吃药。",
+   "options": [
+    {
+     "key": "A",
+     "text": "きらがる"
+    },
+    {
+     "key": "B",
+     "text": "ほしがる"
+    },
+    {
+     "key": "C",
+     "text": "けんがる"
+    },
+    {
+     "key": "D",
+     "text": "いやがる"
+    }
+   ],
+   "answerKey": "D",
+   "answerText": "いやがる",
+   "answerProvenance": "printed",
+   "explanation": "「嫌がる」读作「いやがる」，表示嫌弃、不愿意。A「きらがる」与「嫌う（きらう）」混淆，B「ほしがる」是「欲しがる（想要）」，C「けんがる」是误读，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "补翻译；解析重写补全C项辨析；加标签。"
+  },
+  "jp-3-2022-q017": {
+   "stem": "子どもの顔は涙で<u>濡れて</u>いた。",
+   "translation": "孩子的脸被泪水打湿了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "うれて"
+    },
+    {
+     "key": "B",
+     "text": "おれて"
+    },
+    {
+     "key": "C",
+     "text": "ぬれて"
+    },
+    {
+     "key": "D",
+     "text": "それて"
+    }
+   ],
+   "answerKey": "C",
+   "answerText": "ぬれて",
+   "answerProvenance": "printed",
+   "explanation": "「濡れて」读作「ぬれて」。A「売れて」、B「折れて」、D「逸れて」为形近干扰项。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "补翻译；解析去标记；加标签。"
+  },
+  "jp-3-2022-q018": {
+   "stem": "<u>悩み</u>を解決する方法はない。",
+   "translation": "没有解决烦恼的方法。",
+   "options": [
+    {
+     "key": "A",
+     "text": "あやみ"
+    },
+    {
+     "key": "B",
+     "text": "たのみ"
+    },
+    {
+     "key": "C",
+     "text": "なやみ"
+    },
+    {
+     "key": "D",
+     "text": "たのしみ"
+    }
+   ],
+   "answerKey": "C",
+   "answerText": "なやみ",
+   "answerProvenance": "printed",
+   "explanation": "「悩み」读作「なやみ」，意为烦恼。A「あやみ」是误读，B「たのみ」是「頼み（请求）」，D「たのしみ」是「楽しみ（乐趣、期待）」，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "题干补划线悩み；补翻译；解析重写补全A项；加标签。"
+  },
+  "jp-3-2022-q019": {
+   "stem": "今日の宿題は新しい単語を<u>覚える</u>ことだ。",
+   "translation": "今天的作业是记住新单词。",
+   "options": [
+    {
+     "key": "A",
+     "text": "おそえる"
+    },
+    {
+     "key": "B",
+     "text": "おぼえる"
+    },
+    {
+     "key": "C",
+     "text": "おくえる"
+    },
+    {
+     "key": "D",
+     "text": "ほそえる"
+    }
+   ],
+   "answerKey": "B",
+   "answerText": "おぼえる",
+   "answerProvenance": "printed",
+   "explanation": "「覚える」读作「おぼえる」，意为记住。A「おそえる」、C「おくえる」、D「ほそえる」均为误读，其中A易与「教える（おしえる）」混淆，D与「細（ほそ）」混淆，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "补翻译；解析重写，原A项说明含混且缺C项；加标签。"
+  },
+  "jp-3-2022-q020": {
+   "stem": "子どもが滑って<u>転んだ</u>。",
+   "translation": "孩子滑倒摔了一跤。",
+   "options": [
+    {
+     "key": "A",
+     "text": "およんだ"
+    },
+    {
+     "key": "B",
+     "text": "はこんだ"
+    },
+    {
+     "key": "C",
+     "text": "てんだ"
+    },
+    {
+     "key": "D",
+     "text": "ころんだ"
+    }
+   ],
+   "answerKey": "D",
+   "answerText": "ころんだ",
+   "answerProvenance": "printed",
+   "explanation": "「転んだ」读作「ころんだ」，是「転ぶ（摔倒）」的过去式。A「およんだ」与「泳ぐ（およぐ）」混淆，B「はこんだ」是「運んだ（搬运）」，C「てんだ」误用「転」的音读「てん」，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "补翻译；解析重写，原A项读音不准且缺C项；加标签。"
+  },
+  "jp-3-2022-q021": {
+   "stem": "この書類を彼に<u>渡して</u>ください。",
+   "translation": "请把这份文件交给他。",
+   "options": [
+    {
+     "key": "A",
+     "text": "わたして"
+    },
+    {
+     "key": "B",
+     "text": "かえして"
+    },
+    {
+     "key": "C",
+     "text": "なおして"
+    },
+    {
+     "key": "D",
+     "text": "こわして"
+    }
+   ],
+   "answerKey": "A",
+   "answerText": "わたして",
+   "answerProvenance": "printed",
+   "explanation": "「渡して」读作「わたして」。B「返して」、C「直して」、D「壊して」都是形近干扰项。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "题干去嵌套只留内层渡して；补翻译；解析去标记；加标签。"
+  },
+  "jp-3-2022-q022": {
+   "stem": "ワット先生はとても<u>厳しい</u>です。",
+   "translation": "瓦特老师非常严格。",
+   "options": [
+    {
+     "key": "A",
+     "text": "さびしい"
+    },
+    {
+     "key": "B",
+     "text": "たのしい"
+    },
+    {
+     "key": "C",
+     "text": "うれしい"
+    },
+    {
+     "key": "D",
+     "text": "きびしい"
+    }
+   ],
+   "answerKey": "D",
+   "answerText": "きびしい",
+   "answerProvenance": "printed",
+   "explanation": "「厳しい」读作「きびしい」。A「寂しい」、B「楽しい」、C「嬉しい」为同结尾形容词干扰项。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "题干去嵌套只留内层厳しい；补翻译；解析去标记；加标签。"
+  },
+  "jp-3-2022-q023": {
+   "stem": "うまくいくかどうか、<u>実験</u>してみます。",
+   "translation": "做个实验试试，看能不能成功。",
+   "options": [
+    {
+     "key": "A",
+     "text": "しけん"
+    },
+    {
+     "key": "B",
+     "text": "じっけん"
+    },
+    {
+     "key": "C",
+     "text": "じつけん"
+    },
+    {
+     "key": "D",
+     "text": "じつげん"
+    }
+   ],
+   "answerKey": "B",
+   "answerText": "じっけん",
+   "answerProvenance": "printed",
+   "explanation": "「実験」读作「じっけん」，含促音，意为实验。A「しけん」是「試験（考试）」，C「じつけん」误把促音读作「つ」，D「じつげん」是「実現（实现）」，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "补翻译；解析重写补全C项；加标签。"
+  },
+  "jp-3-2022-q024": {
+   "stem": "彼女は<u>化粧</u>がうまい。",
+   "translation": "她很擅长化妆。",
+   "options": [
+    {
+     "key": "A",
+     "text": "かしょう"
+    },
+    {
+     "key": "B",
+     "text": "かしゅう"
+    },
+    {
+     "key": "C",
+     "text": "けしょう"
+    },
+    {
+     "key": "D",
+     "text": "けしゅう"
+    }
+   ],
+   "answerKey": "C",
+   "answerText": "けしょう",
+   "answerProvenance": "printed",
+   "explanation": "「化粧」读作「けしょう」，「化」在此读「け」。其余为拗音/长音干扰项。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "补翻译；解析去标记；加标签。"
+  },
+  "jp-3-2022-q025": {
+   "stem": "<u>目上</u>の人に対して、敬語を使います。",
+   "translation": "对长辈使用敬语。",
+   "options": [
+    {
+     "key": "A",
+     "text": "もくじょう"
+    },
+    {
+     "key": "B",
+     "text": "めじょう"
+    },
+    {
+     "key": "C",
+     "text": "もくうえ"
+    },
+    {
+     "key": "D",
+     "text": "めうえ"
+    }
+   ],
+   "answerKey": "D",
+   "answerText": "めうえ",
+   "answerProvenance": "printed",
+   "explanation": "「目上」读作「めうえ」，是训读组合，意为尊长。A「もくじょう」全用音读，B「めじょう」误把「上」浊化，C「もくうえ」误用「目」的音读「もく」，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "题干去嵌套只留内层目上；补翻译；解析重写补全B项；加标签。"
+  },
+  "jp-3-2022-q026": {
+   "stem": "<u>湿気</u>が多くて気持ちが悪い。",
+   "translation": "湿气太重，让人很难受。",
+   "options": [
+    {
+     "key": "A",
+     "text": "しき"
+    },
+    {
+     "key": "B",
+     "text": "しつき"
+    },
+    {
+     "key": "C",
+     "text": "しっけ"
+    },
+    {
+     "key": "D",
+     "text": "しつけ"
+    }
+   ],
+   "answerKey": "C",
+   "answerText": "しっけ",
+   "answerProvenance": "printed",
+   "explanation": "「湿気」读作「しっけ」（也读「しっき」），含促音，意为湿气。A「しき」和B「しつき」缺促音或误读，D「しつけ」是「躾（教养）」，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "补翻译；解析重写补全A/B项；加标签。"
+  },
+  "jp-3-2022-q027": {
+   "stem": "テストが終わって、今は<u>結果</u>発表を待っている。",
+   "translation": "考试已经结束，现在正在等待公布结果。",
+   "options": [
+    {
+     "key": "A",
+     "text": "けっか"
+    },
+    {
+     "key": "B",
+     "text": "けいか"
+    },
+    {
+     "key": "C",
+     "text": "けっか"
+    },
+    {
+     "key": "D",
+     "text": "げつか"
+    }
+   ],
+   "answerKey": "A",
+   "answerText": "けっか",
+   "answerProvenance": "printed",
+   "explanation": "「結果」读作「けっか」，「結果発表」读作「けっかはっぴょう」。B「けいか」是「経過（经过）」，D「げつか」是误读。注：原卷C项与A项同为「けっか」，疑为印刷重复，两项读音相同，答案按卷面取A。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": [
+    "C项与A项同为けっか，疑为原卷印刷重复，无法确定C项原貌，暂保持原样；A/C读音相同，答案A有效"
+   ],
+   "note": "裁决：划线应为結果（発表非考查对象，选项均为二字读音）；A/C重复系原卷印刷问题，不编造保持原样，答案A有效；补翻译；解析重写。"
+  },
+  "jp-3-2022-q028": {
+   "stem": "サングラスをかけて、目を<u>守る</u>。",
+   "translation": "戴上墨镜，保护眼睛。",
+   "options": [
+    {
+     "key": "A",
+     "text": "しゅうる"
+    },
+    {
+     "key": "B",
+     "text": "まもる"
+    },
+    {
+     "key": "C",
+     "text": "たもる"
+    },
+    {
+     "key": "D",
+     "text": "さわる"
+    }
+   ],
+   "answerKey": "B",
+   "answerText": "まもる",
+   "answerProvenance": "printed",
+   "explanation": "「守る」读作「まもる」，意为保护。A「しゅうる」误用「守」的音读「しゅ」，C「たもる」是「保る（保持）」，D「さわる」是「触る（触碰）」，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "题干补划线守る；补翻译；解析重写补全A项；加标签。"
+  },
+  "jp-3-2022-q029": {
+   "stem": "最近は<u>景気</u>がよくなった。",
+   "translation": "最近经济形势好转了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "けいしき"
+    },
+    {
+     "key": "B",
+     "text": "けしき"
+    },
+    {
+     "key": "C",
+     "text": "けいき"
+    },
+    {
+     "key": "D",
+     "text": "けいけ"
+    }
+   ],
+   "answerKey": "C",
+   "answerText": "けいき",
+   "answerProvenance": "printed",
+   "explanation": "「景気」读作「けいき」，意为经济景气。A「けいしき」是「形式」，B「けしき」是「景色」，D「けいけ」是误读，均误。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "补翻译；解析重写补全D项；加标签。"
+  },
+  "jp-3-2022-q030": {
+   "stem": "ラッシュアワーを<u>避けて</u>早めに出勤する。",
+   "translation": "避开高峰时段，提前去上班。",
+   "options": [
+    {
+     "key": "A",
+     "text": "うけて"
+    },
+    {
+     "key": "B",
+     "text": "さけて"
+    },
+    {
+     "key": "C",
+     "text": "とけて"
+    },
+    {
+     "key": "D",
+     "text": "やけて"
+    }
+   ],
+   "answerKey": "B",
+   "answerText": "さけて",
+   "answerProvenance": "printed",
+   "explanation": "「避けて」读作「さけて」。A「受けて」、C「溶けて」、D「焼けて」为形近干扰项。",
+   "tags": [
+    "期末2022",
+    "读音"
+   ],
+   "reviewNotes": null,
+   "note": "题干去掉ラッシュアワー误划线只留避けて；补翻译；解析去标记；加标签。"
+  }
+ },
+ "ok": [],
+ "unfixable": []
+}

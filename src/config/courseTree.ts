@@ -230,12 +230,6 @@ export const COURSE_TREE: TreeNode[] = [
     children: [
       {
         type: 'leaf',
-        key: 'japanese3-final-grammar',
-        label: '第44–50课语法专项（自编）',
-        category: 'japanese3-final-grammar',
-      },
-      {
-        type: 'leaf',
         key: 'jp3-word',
         label: '单词（第37–43课）',
         category: 'japanese3',

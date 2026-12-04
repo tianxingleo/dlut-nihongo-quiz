@@ -120,7 +120,9 @@ async function refresh() {
               : (scopeLabel ?? '整科练习')
             : scope === 'review' || groups.size > 1
               ? session.mode
-              : title || session.mode
+              : title
+                ? [title, scopeLabel].filter(Boolean).join(' · ')
+                : session.mode
         recent.value = {
           key,
           category: course.key,
@@ -171,13 +173,6 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
           showingFolders ? '选择分类后查看试卷。' : '选择试卷后进入题单。'
         }}
       </p>
-      <RouterLink
-        v-if="currentEntry.key === 'jp-3'"
-        class="btn btn-accent"
-        :to="{ path: '/quiz', query: { category: 'japanese3-final-grammar', mode: 'random' } }"
-      >
-        开始第44–50课语法专项
-      </RouterLink>
     </header>
     <section v-else class="hero">
       <h1 class="hero-title">期末复习题库</h1>

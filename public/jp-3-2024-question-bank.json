@@ -3,9 +3,9 @@
     "id": "jp-3-2024-q001",
     "category": "jp-3-2024",
     "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
+    "groupTitle": "阅读·赏花",
     "numberInGroup": 1,
-    "stem": "日本に来て初めての春、おもしろかったのは花見という習慣です。もちろん私の国でも、花を見て、みんなで楽しみますが、日本のように桜という特別な花のための特別な習慣はありません。\nでも、一番驚いたのは特別な習慣があることではなく、三月の終わりごろから、四月初めまで、天気予報やニュースでも花見について「東京では30日ごろ咲き始めます」、「今日、桜が咲きました」、「次の土曜日が花見にいいですよ」などと教えてくれることです。\n私も友達と一緒に花見をしました。学校の近くの公園に行ったのですが、日本の花見で花を見るより、みんなで食べたり飲んだりして、賑やかにさわぐほうが大事なようです。ごっことないつでもできるのに、どうしてほかの花のときはさわがないのでしょうか。ちょっとおかしいと思いました。\nこの人はどうして花見が面白かったと思うのですか。",
+    "stem": "日本に来て初めての春、おもしろかったのは花見という習慣です。もちろん私の国でも、花を見て、みんなで楽しみますが、日本のように桜という特別な花のための特別な習慣はありません。\nでも、一番驚いたのは特別な習慣があることではなく、三月の終わりごろから、四月初めまで、天気予報やニュースでも花見について「東京では30日ごろ咲き始めます」、「今日、桜が咲きました」、「次の土曜日が花見にいいですよ」などと教えてくれることです。\n私も友達と一緒に花見をしました。学校の近くの公園に行ったのですが、日本の花見で花を見るより、みんなで食べたり飲んだりして、賑やかにさわぐほうが大事なようです。こんなことはいつでもできるのに、どうしてほかの花のときはさわがないのでしょうか。ちょっとおかしいと思いました。\nこの人はどうして花見が面白かったと思うのですか。",
     "options": [
       {
         "key": "A",
@@ -26,23 +26,20 @@
     ],
     "answerKey": "D",
     "answerText": "特別な花のための習慣だから",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\n花見が桜という特別な花のための特別な習慣だから。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "这个人为什么觉得赏花很有意思？",
+    "explanation": "考点：首段细节理解。第一段末句点题：在作者的国家也看花同乐，但没有“像日本这样专为樱花这种特别的花而设的特别习惯”，而作者“觉得有趣的正是赏花这个习惯”，故有趣之处在于它是专为特别的花而设的习惯，选D。排除：A“第一次看见樱花”文中未提；B“日本春天的习惯”过于笼统，未点出“特别的花”这一关键；C“看花同乐”在作者本国也有（“もちろん…みんなで楽しみますが”），不构成有趣的理由。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "阅读"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "阅读·赏花",
       "position": 1
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：number（A 路「1」/ B 路「」）",
-      "OCR 冲突：stem（A 路「もちろん私の国でも、花を見て、みんなで楽しみますが、」/ B 路「もちろん私の国でも、花を見て、みんなで食べたり飲みたりが、」）",
-      "OCR 冲突：stem（A 路「ごっことないつでもできるのに」/ B 路「ってことないってもできるのに」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
@@ -50,9 +47,9 @@
     "id": "jp-3-2024-q002",
     "category": "jp-3-2024",
     "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
+    "groupTitle": "阅读·赏花",
     "numberInGroup": 2,
-    "stem": "日本に来て初めての春、おもしろかったのは花見という習慣です。もちろん私の国でも、花を見て、みんなで楽しみますが、日本のように桜という特別な花のための特別な習慣はありません。\nでも、一番驚いたのは特別な習慣があることではなく、三月の終わりごろから、四月初めまで、天気予報やニュースでも花見について「東京では30日ごろ咲き始めます」、「今日、桜が咲きました」、「次の土曜日が花見にいいですよ」などと教えてくれることです。\n私も友達と一緒に花見をしました。学校の近くの公園に行ったのですが、日本の花見で花を見るより、みんなで食べたり飲んだりして、賑やかにさわぐほうが大事なようです。ごっことないつでもできるのに、どうしてほかの花のときはさわがないのでしょうか。ちょっとおかしいと思いました。\n一番驚いたことはなんですか。",
+    "stem": "日本に来て初めての春、おもしろかったのは花見という習慣です。もちろん私の国でも、花を見て、みんなで楽しみますが、日本のように桜という特別な花のための特別な習慣はありません。\nでも、一番驚いたのは特別な習慣があることではなく、三月の終わりごろから、四月初めまで、天気予報やニュースでも花見について「東京では30日ごろ咲き始めます」、「今日、桜が咲きました」、「次の土曜日が花見にいいですよ」などと教えてくれることです。\n私も友達と一緒に花見をしました。学校の近くの公園に行ったのですが、日本の花見で花を見るより、みんなで食べたり飲んだりして、賑やかにさわぐほうが大事なようです。こんなことはいつでもできるのに、どうしてほかの花のときはさわがないのでしょうか。ちょっとおかしいと思いました。\n一番驚いたことはなんですか。",
     "options": [
       {
         "key": "A",
@@ -73,20 +70,20 @@
     ],
     "answerKey": "C",
     "answerText": "天気予報やニュースで花見について知らせること",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\n一番驚いたのは天気予報やニュースが花見について知らせることだから。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "最让他吃惊的是什么事？",
+    "explanation": "考点：第二段细节理解。第二段开门见山：“最让我吃惊的不是有特别的习惯，而是……天气预报和新闻也会告知赏花信息”，后文列举“东京30日左右开花”等播报为例，故选C。排除：A正是作者否定的项（“ではなく”）；B“3月底到4月初开花”只是播报涉及的时间背景，不是吃惊的对象；D“大家说什么”范围过大，文中的告知主体是天气预报和新闻。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "阅读"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "阅读·赏花",
       "position": 2
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
@@ -94,9 +91,9 @@
     "id": "jp-3-2024-q003",
     "category": "jp-3-2024",
     "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
+    "groupTitle": "阅读·赏花",
     "numberInGroup": 3,
-    "stem": "日本に来て初めての春、おもしろかったのは花見という習慣です。もちろん私の国でも、花を見て、みんなで楽しみますが、日本のように桜という特別な花のための特別な習慣はありません。\nでも、一番驚いたのは特別な習慣があることではなく、三月の終わりごろから、四月初めまで、天気予報やニュースでも花見について「東京では30日ごろ咲き始めます」、「今日、桜が咲きました」、「次の土曜日が花見にいいですよ」などと教えてくれることです。\n私も友達と一緒に花見をしました。学校の近くの公園に行ったのですが、日本の花見で花を見るより、みんなで食べたり飲んだりして、賑やかにさわぐほうが大事なようです。ごっことないつでもできるのに、どうしてほかの花のときはさわがないのでしょうか。ちょっとおかしいと思いました。\n「ちょっとおかしいと思いました」のはなぜですか。",
+    "stem": "日本に来て初めての春、おもしろかったのは花見という習慣です。もちろん私の国でも、花を見て、みんなで楽しみますが、日本のように桜という特別な花のための特別な習慣はありません。\nでも、一番驚いたのは特別な習慣があることではなく、三月の終わりごろから、四月初めまで、天気予報やニュースでも花見について「東京では30日ごろ咲き始めます」、「今日、桜が咲きました」、「次の土曜日が花見にいいですよ」などと教えてくれることです。\n私も友達と一緒に花見をしました。学校の近くの公園に行ったのですが、日本の花見で花を見るより、みんなで食べたり飲んだりして、賑やかにさわぐほうが大事なようです。こんなことはいつでもできるのに、どうしてほかの花のときはさわがないのでしょうか。ちょっとおかしいと思いました。\n「ちょっとおかしいと思いました」のはなぜですか。",
     "options": [
       {
         "key": "A",
@@ -117,20 +114,20 @@
     ],
     "answerKey": "C",
     "answerText": "桜の花見の時だけ賑やかにさわぐから",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\n桜の花見の時だけ賑やかにさわぐのが不思議だから。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "他说“觉得有点奇怪”，这是为什么？",
+    "explanation": "考点：第三段因果理解。第三段说日本赏花时“比起看花，大家一起吃喝喧闹好像更重要”，接着质疑“这种事随时都能做，为什么只有赏（樱）花时才喧闹呢”，“有点奇怪”指的就是唯独樱花季才喧闹，选C。排除：A“和朋友热闹赏花”是事实陈述，非奇怪的理由；B“本国没有看花习惯”与第一段矛盾（本国也看花同乐）；D“花还没开就喧闹”文中未提。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "阅读"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "阅读·赏花",
       "position": 3
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
@@ -138,9 +135,9 @@
     "id": "jp-3-2024-q004",
     "category": "jp-3-2024",
     "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
+    "groupTitle": "阅读·赏花",
     "numberInGroup": 4,
-    "stem": "日本に来て初めての春、おもしろかったのは花見という習慣です。もちろん私の国でも、花を見て、みんなで楽しみますが、日本のように桜という特別な花のための特別な習慣はありません。\nでも、一番驚いたのは特別な習慣があることではなく、三月の終わりごろから、四月初めまで、天気予報やニュースでも花見について「東京では30日ごろ咲き始めます」、「今日、桜が咲きました」、「次の土曜日が花見にいいですよ」などと教えてくれることです。\n私も友達と一緒に花見をしました。学校の近くの公園に行ったのですが、日本の花見で花を見るより、みんなで食べたり飲んだりして、賑やかにさわぐほうが大事なようです。ごっことないつでもできるのに、どうしてほかの花のときはさわがないのでしょうか。ちょっとおかしいと思いました。\n正しいのは、どれですか。",
+    "stem": "日本に来て初めての春、おもしろかったのは花見という習慣です。もちろん私の国でも、花を見て、みんなで楽しみますが、日本のように桜という特別な花のための特別な習慣はありません。\nでも、一番驚いたのは特別な習慣があることではなく、三月の終わりごろから、四月初めまで、天気予報やニュースでも花見について「東京では30日ごろ咲き始めます」、「今日、桜が咲きました」、「次の土曜日が花見にいいですよ」などと教えてくれることです。\n私も友達と一緒に花見をしました。学校の近くの公園に行ったのですが、日本の花見で花を見るより、みんなで食べたり飲んだりして、賑やかにさわぐほうが大事なようです。こんなことはいつでもできるのに、どうしてほかの花のときはさわがないのでしょうか。ちょっとおかしいと思いました。\n正しいのは、どれですか。",
     "options": [
       {
         "key": "A",
@@ -160,32 +157,31 @@
       }
     ],
     "answerKey": "A",
-    "answerText": "花見をすると、日本人はさわぎます。",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\n本文说日本花见时大家吃喝喧闹比看花更重要。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "answerText": "花見をすると、日本人はさわぎます",
+    "translation": "正确的是哪一项？",
+    "explanation": "考点：全文主旨判断。第三段明确说赏花时吃喝喧闹“比看花更重要”，A“赏花时日本人会喧闹”符合文意，为四个选项中唯一正确项。排除：B与原文相反（看花不如吃喝喧闹重要）；C“只讲樱花”过于绝对，原文只说也会播报赏花信息；D“赏花是看花的习惯”与第三段主旨矛盾。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "阅读"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "阅读·赏花",
       "position": 4
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：options.A（A 路「花見をするとき、日本人はさわぎます。」/ B 路「花見をすると、日本人はさわぎます。」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q005",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 5,
-    "stem": "読解・空欄補充\n実家がパン屋だったので、私は休みの日も親に店の掃除などを（　）ことが多く、友達とほとんど遊べなかった。",
+    "groupId": "jp-3-2024-g02",
+    "groupTitle": "语法选择",
+    "numberInGroup": 1,
+    "stem": "実家がパン屋だったので、私は休みの日も親に店の掃除などを（　）ことが多く、友達とほとんど遊べなかった。",
     "options": [
       {
         "key": "A",
@@ -206,13 +202,17 @@
     ],
     "answerKey": "D",
     "answerText": "手伝わされる",
-    "translation": "",
-    "explanation": "「親に…手伝わされる」为使役被动，表示“被迫帮父母打扫店铺”，与后句“几乎没法和朋友玩”呼应，故选D。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "老家是面包店，所以休息日我也经常被父母叫去帮忙打扫店铺等，几乎没法和朋友玩。",
+    "explanation": "「親に…手伝わされる」为使役被动，表示“被迫帮父母打扫店铺”，与后句“几乎没法和朋友玩”呼应，故选D。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "使役被动"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "语法选择",
       "position": 5
     },
     "answerProvenance": "printed",
@@ -223,10 +223,10 @@
   {
     "id": "jp-3-2024-q006",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 6,
-    "stem": "読解・空欄補充\n家族に（　），寂しいです。",
+    "groupId": "jp-3-2024-g02",
+    "groupTitle": "语法选择",
+    "numberInGroup": 2,
+    "stem": "家族に（　）、寂しいです。",
     "options": [
       {
         "key": "A",
@@ -247,13 +247,17 @@
     ],
     "answerKey": "B",
     "answerText": "会えなくて",
-    "translation": "",
-    "explanation": "「会えなくて」的「なくて」表原因，意为“见不到家人，很寂寞”；「ないで」表状态或并列，不表原因。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "见不到家人，很寂寞。",
+    "explanation": "「会えなくて」的「なくて」表原因，意为“见不到家人，很寂寞”；「ないで」表状态或并列，不表原因。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "なくて原因"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "语法选择",
       "position": 6
     },
     "answerProvenance": "printed",
@@ -264,10 +268,10 @@
   {
     "id": "jp-3-2024-q007",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 7,
-    "stem": "読解・空欄補充\n桂里奈さんの誕生日はいつですか。\n…4月8日だ（　）ですよ。",
+    "groupId": "jp-3-2024-g02",
+    "groupTitle": "语法选择",
+    "numberInGroup": 3,
+    "stem": "桂里奈さんの誕生日はいつですか。\n…4月8日だ（　）ですよ。",
     "options": [
       {
         "key": "A",
@@ -288,13 +292,17 @@
     ],
     "answerKey": "B",
     "answerText": "そう",
-    "translation": "",
-    "explanation": "「だそうです」表传闻，“听说是4月8日”；「はず」表推断、「よう」表推测，均不合传闻语境。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "桂里奈的生日是什么时候？……听说是4月8日。",
+    "explanation": "「だそうです」表传闻，“听说是4月8日”；「はず」表推断、「よう」表推测，均不合传闻语境。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "传闻そうだ"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "语法选择",
       "position": 7
     },
     "answerProvenance": "printed",
@@ -305,10 +313,10 @@
   {
     "id": "jp-3-2024-q008",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 8,
-    "stem": "読解・空欄補充\n子供が気持ち（　）寝ています。",
+    "groupId": "jp-3-2024-g02",
+    "groupTitle": "语法选择",
+    "numberInGroup": 4,
+    "stem": "子供が気持ち（　）寝ています。",
     "options": [
       {
         "key": "A",
@@ -329,27 +337,34 @@
     ],
     "answerKey": "C",
     "answerText": "よさそうに",
-    "translation": "",
-    "explanation": "「気持ちよさそうに」＝形容词「よい」的词干「よさ」＋そうに，表“看上去很舒服地”。两路均读作「よかったち」的选项B疑为卷面印刷/识别异常，正解仍为C。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "孩子看上去睡得很香。",
+    "explanation": "考点：“いい”的样态助动词接续：いい→よさそうに。“子供が気持ちよさそうに寝ています”意为“孩子看上去睡得很舒服”，选C。排除：A“いそうに”词干错误（いい不接いそう）；D“いい”是形容词原形，不能直接修饰动词寝ています；B“よかったち”接续不成立（该项疑为卷面印刷或识别异常，见复核备注）。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "样态そうだ"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "语法选择",
       "position": 8
     },
     "answerProvenance": "printed",
     "status": "ready",
     "explanationSource": "generated",
-    "questionType": "single"
+    "questionType": "single",
+    "reviewNotes": [
+      "选项B“よかったち”两路识别一致但日语无此词，疑卷面印刷异常；正解C明确，不影响作答，建议对照原卷复核B项原文"
+    ]
   },
   {
     "id": "jp-3-2024-q009",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 9,
-    "stem": "読解・空欄補充\n最近景気がよくないので、失業者が多くですね。\n…そうですよね。早く景気がよく（　）ですね。",
+    "groupId": "jp-3-2024-g02",
+    "groupTitle": "语法选择",
+    "numberInGroup": 5,
+    "stem": "最近景気がよくないので、失業者が多いですね。\n…そうですよね。早く景気がよく（　）ですね。",
     "options": [
       {
         "key": "A",
@@ -370,13 +385,17 @@
     ],
     "answerKey": "A",
     "answerText": "なってほしい",
-    "translation": "",
-    "explanation": "「よくなってほしい」表示希望景气变好，与「早く」呼应；「よくする」是他动词，主语不符。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "最近景气不好，失业者很多啊。……是啊，真希望景气早点好起来。",
+    "explanation": "「よくなってほしい」表示希望景气变好，与「早く」呼应；「よくする」是他动词，主语不符。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "てほしい"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "语法选择",
       "position": 9
     },
     "answerProvenance": "printed",
@@ -387,10 +406,10 @@
   {
     "id": "jp-3-2024-q010",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 10,
-    "stem": "読解・空欄補充\n今週末は家族で日帰りで温泉に行って来る（　）。",
+    "groupId": "jp-3-2024-g02",
+    "groupTitle": "语法选择",
+    "numberInGroup": 6,
+    "stem": "今週末は家族で日帰りで温泉に行って来る（　）。",
     "options": [
       {
         "key": "A",
@@ -411,13 +430,17 @@
     ],
     "answerKey": "A",
     "answerText": "ことにしました",
-    "translation": "",
-    "explanation": "「～ことにしました」表示自己做出的决定，“决定周末全家去泡温泉”。「ことがある」表经验，不合。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "这个周末决定和家人当天往返去泡温泉。",
+    "explanation": "「～ことにしました」表示自己做出的决定，“决定周末全家去泡温泉”。「ことがある」表经验，不合。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "决定表达"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "语法选择",
       "position": 10
     },
     "answerProvenance": "printed",
@@ -428,10 +451,10 @@
   {
     "id": "jp-3-2024-q011",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 11,
-    "stem": "読解・空欄補充\n課長、今回の企画をぜひ私に（　）ください。自信があります。",
+    "groupId": "jp-3-2024-g02",
+    "groupTitle": "语法选择",
+    "numberInGroup": 7,
+    "stem": "課長、今回の企画をぜひ私に（　）ください。自信があります。",
     "options": [
       {
         "key": "A",
@@ -452,13 +475,17 @@
     ],
     "answerKey": "A",
     "answerText": "やらせて",
-    "translation": "",
-    "explanation": "「私にやらせてください」是使役て形＋ください，请求“请让我来做”；「やられて」为被动、「やらされて」为使役被动，均不合请求语气。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "课长，这次的策划请务必让我来做，我有信心。",
+    "explanation": "「私にやらせてください」是使役て形＋ください，请求“请让我来做”；「やられて」为被动、「やらされて」为使役被动，均不合请求语气。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "使役"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "语法选择",
       "position": 11
     },
     "answerProvenance": "printed",
@@ -469,58 +496,55 @@
   {
     "id": "jp-3-2024-q012",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 12,
-    "stem": "読解・空欄補充\nお電話（　）、お待たせして、すみません。",
+    "groupId": "jp-3-2024-g02",
+    "groupTitle": "语法选择",
+    "numberInGroup": 8,
+    "stem": "お電話（　）、お待たせして、すみません。",
     "options": [
       {
         "key": "A",
-        "text": "がきた"
+        "text": "をかけた"
       },
       {
         "key": "B",
-        "text": "がきただ"
+        "text": "をかけました"
       },
       {
         "key": "C",
-        "text": "やすから"
+        "text": "をかけよう"
       },
       {
         "key": "D",
-        "text": "ので"
+        "text": "の"
       }
     ],
     "answerKey": "B",
     "answerText": "をかけました",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\n应相当于お電話をかけましたが、お待たせして…，B最合适，但题干似有残缺。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "电话打了，让您久等了，真不好意思。",
+    "explanation": "考点：电话致歉场景的礼貌体。完整句为“お電話をかけました、お待たせして、すみません”（电话打了，让您久等了，真不好意思），对他人说话的致歉场景须用礼貌体，选B。排除：A“をかけた”为简体，不合礼貌语境；C“をかけよう”是意志形，表示“想要打电话”，与后句“让您久等”矛盾；D“の”无法独立成句。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "礼貌体"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "语法选择",
       "position": 12
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：options.A（A 路「がきた」/ B 路「をかけた」）",
-      "OCR 冲突：options.B（A 路「がきただ」/ B 路「をかけました」）",
-      "OCR 冲突：options.C（A 路「やすから」/ B 路「をかけよう」）",
-      "OCR 冲突：options.D（A 路「ので」/ B 路「の」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q013",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 13,
-    "stem": "読解・空欄補充\n係の人：お客様、申し訳ありませんが、こちらは撮影できない（　）おりますので…。\n客：あ、すみません。",
+    "groupId": "jp-3-2024-g02",
+    "groupTitle": "语法选择",
+    "numberInGroup": 9,
+    "stem": "係の人：お客様、申し訳ありませんが、こちらは撮影できない（　）おりますので…。\n客：あ、すみません。",
     "options": [
       {
         "key": "A",
@@ -541,13 +565,17 @@
     ],
     "answerKey": "C",
     "answerText": "ことになって",
-    "translation": "",
-    "explanation": "「～ことになっております」表示按规定、惯例如此，是告知规则时的固定说法，故选C。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "工作人员：客人，不好意思，这里按规定不能拍照……客人：啊，对不起。",
+    "explanation": "「～ことになっております」表示按规定、惯例如此，是告知规则时的固定说法，故选C。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "ことになる"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "语法选择",
       "position": 13
     },
     "answerProvenance": "printed",
@@ -558,10 +586,10 @@
   {
     "id": "jp-3-2024-q014",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 14,
-    "stem": "読解・空欄補充\n京都は初めてなので、わたしは課長に京都（　）案内して（　）。",
+    "groupId": "jp-3-2024-g02",
+    "groupTitle": "语法选择",
+    "numberInGroup": 10,
+    "stem": "京都は初めてなので、わたしは課長に京都（　）案内して（　）。",
     "options": [
       {
         "key": "A",
@@ -582,13 +610,17 @@
     ],
     "answerKey": "D",
     "answerText": "を/いただきました",
-    "translation": "",
-    "explanation": "「京都を案内していただきました」：案内的对象用「を」；施恩者为上司课长，用「～ていただく」更郑重，故选D。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "我是第一次来京都，所以请课长带我游览了京都。",
+    "explanation": "「京都を案内していただきました」：案内的对象用「を」；施恩者为上司课长，用「～ていただく」更郑重，故选D。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "授受动词"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "语法选择",
       "position": 14
     },
     "answerProvenance": "printed",
@@ -599,10 +631,10 @@
   {
     "id": "jp-3-2024-q015",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 15,
-    "stem": "読解・空欄補充\n論文を書く（　）資料を集めています。",
+    "groupId": "jp-3-2024-g02",
+    "groupTitle": "语法选择",
+    "numberInGroup": 11,
+    "stem": "論文を書く（　）資料を集めています。",
     "options": [
       {
         "key": "A",
@@ -623,13 +655,17 @@
     ],
     "answerKey": "B",
     "answerText": "ために",
-    "translation": "",
-    "explanation": "「論文を書くために」表目的，“为了写论文而收集资料”；「ように」接可能形或非意志动词，此处不合。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "为了写论文，正在收集资料。",
+    "explanation": "「論文を書くために」表目的，“为了写论文而收集资料”；「ように」接可能形或非意志动词，此处不合。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "目的表达"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "语法选择",
       "position": 15
     },
     "answerProvenance": "printed",
@@ -640,10 +676,10 @@
   {
     "id": "jp-3-2024-q016",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 16,
-    "stem": "山田先生\nお借りしていた先生のご本のことで、先生からお手紙をいただいてはじめて（一之·後·才…）お返ししていないことに気づきました。本当に申し訳ありませんでした。\n先生のご本は、汚さないように本棚に置いていたのですが、見つかりませんでした。調べた結果、お借りした本は絶版ではないことが分かりましたので、必ず同じものを送らせていただきます。勝手（任性、专断）なお願いで誠に恐縮ですが（非常不好意思）、今しばらくお待ちください。本当に申し訳ありませんでした。\n田中太郎\nこの手紙では、先生に対して、特に何を謝っているのですか。",
+    "groupId": "jp-3-2024-g03",
+    "groupTitle": "阅读·借书致歉信",
+    "numberInGroup": 1,
+    "stem": "山田先生\nお借りしていた先生のご本のことで、先生からお手紙をいただいてはじめて、お返ししていないことに気づきました。本当に申し訳ありませんでした。\n先生のご本は、汚さないように本棚に置いていたのですが、見つかりませんでした。調べた結果、お借りした本は絶版ではないことが分かりましたので、必ず同じものを送らせていただきます。勝手（任性、专断）なお願いで誠に恐縮ですが（非常不好意思）、今しばらくお待ちください。本当に申し訳ありませんでした。\n田中太郎\nこの手紙では、先生に対して、特に何を謝っているのですか。",
     "options": [
       {
         "key": "A",
@@ -664,35 +700,31 @@
     ],
     "answerKey": "A",
     "answerText": "先生から借りた本をなくしてしまったこと",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\n借りた本が見つからず同じ物を送ると述べているため、本をなくしたことへの謝罪が中心です。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "在这封信中，写信人特别在为什么事向老师道歉？",
+    "explanation": "考点：书信主旨。信的核心内容是：借来的书放在书架上却找不到了（見つかりませんでした），查到该书尚未绝版，因此请求允许另买同本书寄上、请老师稍等。全文分量最重的致歉对象是“把借来的书弄丢了”，选A。排除：B“忘记归还”只是经老师来信提醒才发现的契机，不是信的重点；C“归还迟了”信中并未强调迟还；D“买同本书寄去”是补救办法，而非致歉对象。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "阅读",
+      "书信"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "阅读·借书致歉信",
       "position": 16
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「この手紙では、先生に対して、特に何を謝っているのですか。」/ B 路「この手紙では、先生に対して、何に何を謝っているのですか。」）",
-      "OCR 冲突：stem（A 路「お借りしていた先生のご本のことで」/ B 路「お借りしていた先生のご本のことて」）",
-      "OCR 冲突：stem（A 路「はじめて（一之·後·才…）お返ししていないことに気づきました」/ B 路「はじめまして。その後、オ…お返ししていないことに気づきました」）",
-      "OCR 冲突：stem（A 路「勝手（任性、専断）」/ B 路「勝手（任性、专断）」）",
-      "OCR 冲突：stem（A 路「（非常不舒意思）」/ B 路「（非常不好意思）」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q017",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 17,
-    "stem": "読解・空欄補充\n七、次の文の★に入れる最もよいものを、A・B・C・Dから一つ選びなさい。（2×5=10）\nわざわざ資料を★申し訳ございません。",
+    "groupId": "jp-3-2024-g04",
+    "groupTitle": "七、语序重排",
+    "numberInGroup": 1,
+    "stem": "わざわざ資料を＿＿ ＿＿ ★ ＿＿申し訳ございません。",
     "options": [
       {
         "key": "A",
@@ -711,34 +743,33 @@
         "text": "休んでしまって"
       }
     ],
-    "answerKey": "B",
-    "answerText": "送っていただいた",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\nAI 两路解题结果不一致（A=B / B=A），暂采用 A，请人工确认。『送っていただいたのに、病気で休んでしまって申し訳ございません』の語順から★は『送っていただいた』です。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "answerKey": "A",
+    "answerText": "病気で",
+    "translation": "特意承蒙您寄来资料，我却因病缺勤，非常抱歉。",
+    "explanation": "考点：语序重排（★为四个空栏中的第3个，同系列题库“＿＿ ＿＿ ★ ＿＿”格式可证）。正确排序：B→C→A→D，完整句“わざわざ資料を送っていただいたのに、病気で休んでしまって申し訳ございません”（特意承蒙您寄来资料，我却因病缺勤，非常抱歉）。★位置（第3空）为“病気で”，选A。句法：“を送っていただいた”承前（资料只能“被寄来”），“のに”接续表转折，“病気で”表原因接“休んでしまって申し訳ございません”，语序唯一。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "语序重排"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "七、语序重排",
       "position": 17
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「七、次の文の★に入れる最もよいものを、A・B・C・Dから一つ選びなさい。（2×5=10）」/ B 路「七、次の文の　★　に入れる最もよいものを、A・B・C・Dから一つ選びなさい。（2×5＝10）」）",
-      "OCR 冲突：stem（A 路「わざわざ資料を______申し訳ございません。」/ B 路「わざわざ資料を★申し訳ございません。」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q018",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 18,
-    "stem": "読解・空欄補充\nカタカナは★簡単ではない。",
+    "groupId": "jp-3-2024-g04",
+    "groupTitle": "七、语序重排",
+    "numberInGroup": 2,
+    "stem": "カタカナは＿＿ ＿＿ ★ ＿＿簡単ではない。",
     "options": [
       {
         "key": "A",
@@ -757,33 +788,33 @@
         "text": "ぼく"
       }
     ],
-    "answerKey": "D",
-    "answerText": "ぼく",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\nAI 两路解题结果不一致（A=D / B=A），暂采用 A，请人工确认。『ぼくみたいな外国人には簡単ではない』の語順から★は『ぼく』です。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "answerKey": "A",
+    "answerText": "外国人",
+    "translation": "片假名对像我这样的外国人来说并不简单。",
+    "explanation": "考点：语序重排（★为第3空）。正确排序：D→B→A→C，完整句“カタカナはぼくみたいな外国人には簡単ではない”（片假名对像我这样的外国人来说并不简单）。★位置为“外国人”，选A。句法：“ぼくみたいな”修饰“外国人”，“外国人には”与句末“簡単ではない”呼应（“对……来说不简单”），语序唯一。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "语序重排"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "七、语序重排",
       "position": 18
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「カタカナは______簡単ではない。」/ B 路「カタカナは★簡単ではない。」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q019",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 19,
-    "stem": "読解・空欄補充\nごみは★注意されました。",
+    "groupId": "jp-3-2024-g04",
+    "groupTitle": "七、语序重排",
+    "numberInGroup": 3,
+    "stem": "ごみは＿＿ ＿＿ ★ ＿＿注意されました。",
     "options": [
       {
         "key": "A",
@@ -802,33 +833,33 @@
         "text": "以外には"
       }
     ],
-    "answerKey": "C",
-    "answerText": "日曜日",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\nAI 两路解题结果不一致（A=C / B=B），暂采用 A，请人工确认。『日曜日以外には出さないように注意されました』の語順から★は『日曜日』です。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "answerKey": "B",
+    "answerText": "出さない",
+    "translation": "被提醒说，垃圾在周日以外不要扔出来。",
+    "explanation": "考点：语序重排（★为第3空）。正确排序：C→D→B→A，完整句“ごみは日曜日以外には出さないように注意されました”（被提醒说垃圾在周日以外不要扔出来）。★位置为“出さない”，选B。句法：“日曜日以外には”（除了周日）＋“出さないように”（不要扔）＋“注意されました”（被提醒），固定搭配，语序唯一。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "语序重排"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "七、语序重排",
       "position": 19
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「ごみは______注意されました。」/ B 路「ごみは★注意されました。」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q020",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 20,
-    "stem": "読解・空欄補充\n★はあります。",
+    "groupId": "jp-3-2024-g04",
+    "groupTitle": "七、语序重排",
+    "numberInGroup": 4,
+    "stem": "＿＿ ＿＿ ★ ＿＿はあります。",
     "options": [
       {
         "key": "A",
@@ -847,33 +878,33 @@
         "text": "どんなに"
       }
     ],
-    "answerKey": "B",
-    "answerText": "欠点",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\nAI 两路解题结果不一致（A=B / B=C），暂采用 A，请人工确认。『どんなに立派な人でも欠点はあります』の語順から★は『欠点』です。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "answerKey": "C",
+    "answerText": "でも",
+    "translation": "无论多么优秀的人都有缺点。",
+    "explanation": "考点：语序重排（★为第3空）。正确排序：D→A→C→B，完整句“どんなに立派な人でも欠点はあります”（无论多么优秀的人都有缺点）。★位置为“でも”，选C。句法：“どんなに～ても”（无论多么……都）为固定句型，中间嵌入“立派な人”，句末“欠点はあります”收束，语序唯一。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "语序重排"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "七、语序重排",
       "position": 20
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「______はあります。」/ B 路「★はあります。」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q021",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 21,
-    "stem": "読解・空欄補充\n祖母には★です。",
+    "groupId": "jp-3-2024-g04",
+    "groupTitle": "七、语序重排",
+    "numberInGroup": 5,
+    "stem": "祖母には＿＿ ＿＿ ★ ＿＿です。",
     "options": [
       {
         "key": "A",
@@ -892,33 +923,33 @@
         "text": "長生きして"
       }
     ],
-    "answerKey": "B",
-    "answerText": "いつでも",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\nAI 两路解题结果不一致（A=B / B=D），暂采用 A，请人工确认。『いつでも元気で長生きしてほしいです』の語順から★は『いつでも』です。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "answerKey": "D",
+    "answerText": "長生きして",
+    "translation": "希望奶奶永远健康长寿。",
+    "explanation": "考点：语序重排（★为第3空）。正确排序：B→C→D→A，完整句“祖母にはいつでも元気で長生きしてほしいです”（希望奶奶永远健康长寿）。★位置为“長生きして”，选D。句法：句末“～てほしいです”表希望，前接“長生きして”；“元気で”以て形并列接续；“いつでも”为时间副词置于句首，语序唯一。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "语序重排"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "七、语序重排",
       "position": 21
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「祖母には______です。」/ B 路「祖母には★です。」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q022",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 22,
-    "stem": "読解・空欄補充\n一、____の言葉を漢字で書く時、最もよいものを、A・B・C・Dから一つ選びなさい。(0.5×10=5)\n○ ピアノコンクールで一等賞をじゅしょうした。",
+    "groupId": "jp-3-2024-g05",
+    "groupTitle": "一、汉字书写",
+    "numberInGroup": 1,
+    "stem": "○ ピアノコンクールで一等賞をじゅしょうした。",
     "options": [
       {
         "key": "A",
@@ -939,30 +970,30 @@
     ],
     "answerKey": "A",
     "answerText": "受賞",
-    "translation": "",
-    "explanation": "じゅしょう＝受賞。一等賞を受ける意。「受状」「獲得」「獲賞」は「受賞」の表記ではない。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "在钢琴比赛中获得了一等奖。",
+    "explanation": "じゅしょう＝受賞。一等賞を受ける意。「受状」「獲得」「獲賞」は「受賞」の表記ではない。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "汉字书写"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "一、汉字书写",
       "position": 22
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：options.D（A 路「獲賞」/ B 路「頒賞」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q023",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 23,
-    "stem": "読解・空欄補充\n○ 今日までおうえんしてくださった皆さん、本当に感謝します。",
+    "groupId": "jp-3-2024-g05",
+    "groupTitle": "一、汉字书写",
+    "numberInGroup": 2,
+    "stem": "○ 今日までおうえんしてくださった皆さん、本当に感謝します。",
     "options": [
       {
         "key": "A",
@@ -983,31 +1014,30 @@
     ],
     "answerKey": "C",
     "answerText": "応援",
-    "translation": "",
-    "explanation": "おうえん＝応援。「後援」は後ろ盾、「支援」は支えること、「融援」は誤表記。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "感谢一直以来支持我的各位。",
+    "explanation": "おうえん＝応援。「後援」は後ろ盾、「支援」は支えること、「融援」は誤表記。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "汉字书写"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "一、汉字书写",
       "position": 23
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 今日までおうえんしてくださった皆さん、本当に感謝します。」/ B 路「○ 今日までおうえんしてくださいました。本当に感謝しています。」）",
-      "OCR 冲突：options.D（A 路「融援」/ B 路「触援」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q024",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 24,
-    "stem": "読解・空欄補充\n○ AIで室内の温度を自動的に（　）することができる。",
+    "groupId": "jp-3-2024-g05",
+    "groupTitle": "一、汉字书写",
+    "numberInGroup": 3,
+    "stem": "○ AIで室内の温度を自動的に（　）することができる。",
     "options": [
       {
         "key": "A",
@@ -1028,13 +1058,16 @@
     ],
     "answerKey": "D",
     "answerText": "調整",
-    "translation": "",
-    "explanation": "温度は「調整」する。「調査」「整理」「調理」はいずれも温度には合わない。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "可以用人工智能自动调节室内温度。",
+    "explanation": "温度は「調整」する。「調査」「整理」「調理」はいずれも温度には合わない。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "汉字书写"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "一、汉字书写",
       "position": 24
     },
     "answerProvenance": "printed",
@@ -1045,10 +1078,10 @@
   {
     "id": "jp-3-2024-q025",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 25,
-    "stem": "読解・空欄補充\n○ 怪しいしょうしょうをなくさないように気をつけてください。",
+    "groupId": "jp-3-2024-g05",
+    "groupTitle": "一、汉字书写",
+    "numberInGroup": 4,
+    "stem": "○ 怪しいほしょうしょをなくさないように気をつけてください。",
     "options": [
       {
         "key": "A",
@@ -1069,20 +1102,22 @@
     ],
     "answerKey": "B",
     "answerText": "保証書",
-    "translation": "",
-    "explanation": "ほしょうしょ＝保証書。商品の保証を記した書類。「保険書」「領収書」「保養書」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "请小心不要把可疑的保证书弄丢了。",
+    "explanation": "ほしょうしょ＝保証書。商品の保証を記した書類。「保険書」「領収書」「保養書」は誤り。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "汉字书写"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "一、汉字书写",
       "position": 25
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 怪しいしょうしょうをなくさないように気をつけてください。」/ B 路「○ ほしつしょしなくてさないように気をつけてください。」）",
-      "OCR 冲突：options.D（A 路「保養書」/ B 路「修復書」）"
+      "题干首词“怪しい”与保证书搭配欠通顺，疑为识别错误，但目标词读音明确（ほしょうしょ→B保証書），正解不受影响；建议对照原卷复核首词"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -1090,10 +1125,10 @@
   {
     "id": "jp-3-2024-q026",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 26,
-    "stem": "読解・空欄補充\n○ ごう望ほうがあればお聞きします。",
+    "groupId": "jp-3-2024-g05",
+    "groupTitle": "一、汉字书写",
+    "numberInGroup": 5,
+    "stem": "○ ごきぼうがあればお聞きします。",
     "options": [
       {
         "key": "A",
@@ -1114,32 +1149,30 @@
     ],
     "answerKey": "D",
     "answerText": "希望",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\n固定表达「ご希望があればお聞きします」。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "如有任何希望，请告诉我。",
+    "explanation": "考点：きぼう＝希望。“ごきぼうがあればお聞きします”（如有任何希望请告诉我）是服务场景固定表达，目标词只能是D希望。排除：A欲望读よくぼう、B志望读しぼう、C願望读がんぼう，读音皆与きぼう不合。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "汉字书写"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "一、汉字书写",
       "position": 26
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ ごう望ほうがあればお聞きします。」/ B 路「○ こうほうがあればお聞きします。」）",
-      "OCR 冲突：options.A（A 路「欲望」/ B 路「要望」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q027",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 27,
-    "stem": "読解・空欄補充\n○ 梅雨になると、洗濯物がかわかなくて困ります。",
+    "groupId": "jp-3-2024-g05",
+    "groupTitle": "一、汉字书写",
+    "numberInGroup": 6,
+    "stem": "○ 梅雨になると、洗濯物がかわかなくて困ります。",
     "options": [
       {
         "key": "A",
@@ -1160,30 +1193,30 @@
     ],
     "answerKey": "C",
     "answerText": "乾か",
-    "translation": "",
-    "explanation": "かわく＝乾く。洗濯物が乾かない。「咲か」「干か」「渇か」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "一到梅雨季，衣服晒不干，真让人发愁。",
+    "explanation": "かわく＝乾く。洗濯物が乾かない。「咲か」「干か」「渇か」は誤り。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "汉字书写"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "一、汉字书写",
       "position": 27
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：options.A（A 路「咲か」/ B 路「暖か」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q028",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 28,
-    "stem": "読解・空欄補充\n○ 犬は仲間といしきがとても強い動物です。",
+    "groupId": "jp-3-2024-g05",
+    "groupTitle": "一、汉字书写",
+    "numberInGroup": 7,
+    "stem": "○ 犬は仲間といしきがとても強い動物です。",
     "options": [
       {
         "key": "A",
@@ -1204,31 +1237,30 @@
     ],
     "answerKey": "D",
     "answerText": "意識",
-    "translation": "",
-    "explanation": "いしき＝意識。犬は仲間意識が強い。「認識」「認知」「知識」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "狗是同伴意识很强的动物。",
+    "explanation": "いしき＝意識。犬は仲間意識が強い。「認識」「認知」「知識」は誤り。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "汉字书写"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "一、汉字书写",
       "position": 28
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 犬は仲間といしきがとても強い動物です。」/ B 路「○ 犬は仲間いしさがとても強い動物です。」）",
-      "OCR 冲突：options.D（A 路「意識」/ B 路「認識」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q029",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 29,
-    "stem": "読解・空欄補充\n○ 冷蔵庫は常にせいけつにしておきましょう。",
+    "groupId": "jp-3-2024-g05",
+    "groupTitle": "一、汉字书写",
+    "numberInGroup": 8,
+    "stem": "○ 冷蔵庫は常にせいけつにしておきましょう。",
     "options": [
       {
         "key": "A",
@@ -1249,32 +1281,30 @@
     ],
     "answerKey": "B",
     "answerText": "清潔",
-    "translation": "",
-    "explanation": "せいけつ＝清潔。冷蔵庫は常に清潔に。「清節」「整然」「簡潔」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "冰箱要经常保持清洁。",
+    "explanation": "せいけつ＝清潔。冷蔵庫は常に清潔に。「清節」「整然」「簡潔」は誤り。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "汉字书写"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "一、汉字书写",
       "position": 29
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 冷蔵庫は常にせいけつにしておきましょう。」/ B 路「○ 冷蔵庫は常にせいりつこにしておきましょう。」）",
-      "OCR 冲突：options.A（A 路「清節」/ B 路「清掃」）",
-      "OCR 冲突：options.D（A 路「簡潔」/ B 路「整潔」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q030",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 30,
-    "stem": "読解・空欄補充\n○ この二つの商品は名前が類似してまぎらわしいです。",
+    "groupId": "jp-3-2024-g05",
+    "groupTitle": "一、汉字书写",
+    "numberInGroup": 9,
+    "stem": "○ この二つの商品は名前が類似してまぎらわしいです。",
     "options": [
       {
         "key": "A",
@@ -1295,30 +1325,30 @@
     ],
     "answerKey": "A",
     "answerText": "紛らわしい",
-    "translation": "",
-    "explanation": "まぎらわしい＝紛らわしい。「乱らわしい」「混らわしい」「雑らわしい」は誤表記。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "这两个商品名字相似，容易混淆。",
+    "explanation": "まぎらわしい＝紛らわしい。「乱らわしい」「混らわしい」「雑らわしい」は誤表記。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "汉字书写"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "一、汉字书写",
       "position": 30
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：options.D（A 路「雑らわしい」/ B 路「帳らわしい」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q031",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 31,
-    "stem": "読解・空欄補充\n○ 面接のけっかは1週間以内にメールでお知らせいたします。",
+    "groupId": "jp-3-2024-g05",
+    "groupTitle": "一、汉字书写",
+    "numberInGroup": 10,
+    "stem": "○ 面接のけっかは1週間以内にメールでお知らせいたします。",
     "options": [
       {
         "key": "A",
@@ -1339,13 +1369,16 @@
     ],
     "answerKey": "C",
     "answerText": "結果",
-    "translation": "",
-    "explanation": "けっか＝結果。面接の結果を知らせる。「結局」「通知」「伝達」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "面试结果将在一周内通过邮件通知。",
+    "explanation": "けっか＝結果。面接の結果を知らせる。「結局」「通知」「伝達」は誤り。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "汉字书写"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "一、汉字书写",
       "position": 31
     },
     "answerProvenance": "printed",
@@ -1356,10 +1389,10 @@
   {
     "id": "jp-3-2024-q033",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 33,
-    "stem": "読解・空欄補充\n○ 彼氏は置いてで家を出たので、つかった（一小留神）携帯を忘れてしまった。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 1,
+    "stem": "彼氏は<u>慌てて</u>家を出たので、うっかり（一不留神）携帯を忘れてしまった。",
     "options": [
       {
         "key": "A",
@@ -1380,22 +1413,22 @@
     ],
     "answerKey": "C",
     "answerText": "あわてて",
-    "translation": "",
-    "explanation": "あわてて＝慌てて。家を出る際に慌てて携帯を忘れた。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "男朋友慌慌张张地出了家门，一不留神把手机落下了。",
+    "explanation": "划线词「慌てて」读作「あわてて」，表示慌忙。句意：男朋友慌慌张张地出了家门，一不留神把手机落下了。其他选项均为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 32
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 彼氏は置いてで家を出たので、つかった（一小留神）携帯を忘れてしまった。」/ B 路「」）",
-      "OCR 冲突：options.A（A 路「すって」/ B 路「すわてて」）",
-      "OCR 冲突：options.B（A 路「いそって」/ B 路「いそてて」）",
-      "OCR 冲突：options.D（A 路「あせて」/ B 路「あせてて」）"
+      "题干据答案与选项还原（「置いてで」→「慌てて」、「つかった」→「うっかり」等），建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -1403,10 +1436,10 @@
   {
     "id": "jp-3-2024-q034",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 34,
-    "stem": "読解・空欄補充\n○ 気象庁から注意をうながす、警報を発表しました。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 2,
+    "stem": "気象庁から<u>津波</u>警報を発表しました。",
     "options": [
       {
         "key": "A",
@@ -1427,20 +1460,22 @@
     ],
     "answerKey": "C",
     "answerText": "つなみ",
-    "translation": "",
-    "explanation": "つなみ＝津波。気象庁が津波警報を発表する。「しんぽ」「しんみ」「さなみ」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "气象厅发布了海啸警报。",
+    "explanation": "划线词「津波」读作「つなみ」，指海啸。句意：气象厅发布了海啸警报。其他选项均为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 33
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 気象庁から注意をうながす、警報を発表しました。」/ B 路「」）",
-      "OCR 冲突：options.A（A 路「しんぽ」/ B 路「しんば」）"
+      "题干缺划线词，据答案补为「津波」，原「注意をうながす」疑为识别串入，建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -1448,10 +1483,10 @@
   {
     "id": "jp-3-2024-q036",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 36,
-    "stem": "読解・空欄補充\n○ 仕事に全力を注ぐもの、健康な体が必要です。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 3,
+    "stem": "仕事に全力を<u>注ぐ</u>には、健康な体が必要です。",
     "options": [
       {
         "key": "A",
@@ -1472,22 +1507,23 @@
     ],
     "answerKey": "A",
     "answerText": "そそぐ",
-    "translation": "",
-    "explanation": "そそぐ＝注ぐ。仕事に全力を注ぐ。「すぐ」「さそぐ」「そぐ」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "想要全身心投入工作，需要健康的体魄。",
+    "explanation": "「注ぐ」读作「そそぐ」，「全力を注ぐ」表示全身心投入。句意：想要全身心投入工作，需要健康的体魄。「すぐ」「さそぐ」为干扰读音。注意：选项A与D文字相同（卷面正解为A）。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 34
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 仕事に全力を注ぐもの、健康な体が必要です。」/ B 路「」）",
-      "OCR 冲突：options.A（A 路「そそぐ」/ B 路「そく」）",
-      "OCR 冲突：options.C（A 路「さそぐ」/ B 路「きそぐ」）",
-      "OCR 冲突：options.D（A 路「そそぐ」/ B 路「そぐ」）"
+      "选项A与D同为「そそぐ」，疑似重复（另一路识别将D作「そぐ」），卷面答案为A，正解不受影响，建议与卷图核对。",
+      "题干「注ぐもの」据文意改为「注ぐには」，建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -1495,10 +1531,10 @@
   {
     "id": "jp-3-2024-q037",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 37,
-    "stem": "読解・空欄補充\n○ このお寺は火事で二度も焼けた。ことがあるそうです。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 4,
+    "stem": "このお寺は火事で二度も<u>焼けた</u>ことがあるそうです。",
     "options": [
       {
         "key": "A",
@@ -1519,32 +1555,30 @@
     ],
     "answerKey": "B",
     "answerText": "やけた",
-    "translation": "",
-    "explanation": "やけた＝焼けた。お寺が火事で焼けた。「裂けた」「たけた」「溶けた」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "听说这座寺庙曾两次遭遇火灾被烧。",
+    "explanation": "「焼けた」读作「やけた」。句意：听说这座寺庙曾两次遭遇火灾被烧。「さけた（裂けた）」「とけた（溶けた）」等为干扰项。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 35
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ このお寺は火事で二度も焼けた。ことがあるそうです。」/ B 路「」）",
-      "OCR 冲突：options.A（A 路「さけた」/ B 路「おきた」）",
-      "OCR 冲突：options.C（A 路「たけた」/ B 路「たいた」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q038",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 38,
-    "stem": "読解・空欄補充\n○ 最近は吸収するので湿度が、取れると言われています。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 5,
+    "stem": "最近は<u>呼吸</u>するので湿気が取れると言われています。",
     "options": [
       {
         "key": "A",
@@ -1565,20 +1599,22 @@
     ],
     "answerKey": "D",
     "answerText": "こきゅう",
-    "translation": "",
-    "explanation": "こきゅう＝呼吸。「こうきょう」「こきょう」「こいきゅう」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "据说最近呼吸顺畅，湿气也消了。",
+    "explanation": "本句与第39题为同一设问句。「呼吸」读作「こきゅう」。句意：据说最近呼吸顺畅，湿气也消了。其他选项均为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 36
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 最近は吸収するので湿度が、取れると言われています。」/ B 路「」）",
-      "OCR 冲突：options.B（A 路「きょう」/ B 路「こきょう」）"
+      "本句与第39题共用同一设问句（据配对答案还原），「吸収」→「呼吸」、「湿度」→「湿気」据读音答案修正，建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -1586,10 +1622,10 @@
   {
     "id": "jp-3-2024-q039",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 39,
-    "stem": "読解・空欄補充",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 6,
+    "stem": "最近は呼吸するので<u>湿気</u>が取れると言われています。",
     "options": [
       {
         "key": "A",
@@ -1610,19 +1646,22 @@
     ],
     "answerKey": "C",
     "answerText": "しっけ",
-    "translation": "",
-    "explanation": "しっけ＝湿気。「四季（しき）」「締め切り（しめき）」「躾（しつけ）」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "据说最近呼吸顺畅，湿气也消了。",
+    "explanation": "本句与第38题为同一设问句。「湿気」读作「しっけ」。「しき（四季）」「しつけ（躾）」等为干扰项。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 37
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：options（A 路「（A路判読不能，无选项）」/ B 路「A しき　B しめき　C しっけ　D しつけ」）"
+      "题干缺失，与第38题共用同一设问句（据配对答案还原），建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -1630,10 +1669,10 @@
   {
     "id": "jp-3-2024-q040",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 40,
-    "stem": "読解・空欄補充\n○ 会費はあとでに参りますので、<u>ご到着</u>の時間をお知らせください。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 7,
+    "stem": "会議にはあとで参りますので、<u>ご到着</u>の時間をお知らせください。",
     "options": [
       {
         "key": "A",
@@ -1654,19 +1693,22 @@
     ],
     "answerKey": "C",
     "answerText": "とうちゃく",
-    "translation": "",
-    "explanation": "とうちゃく＝到着。ご到着の時間を知らせる。「とうつく」「どうきる」「どうきく」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "我之后再去参加会议，请告诉我您的到达时间。",
+    "explanation": "「到着」读作「とうちゃく」，「ご到着」为尊敬语说法。句意：我之后再去参加会议，请告诉我您的到达时间。其他选项均为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 38
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 会費はあとでに参りますので、ご到着の時間をお知らせください。」/ B 路「」）"
+      "题干首句「会費はあとでに」不通，据文意改为「会議にはあとで」，建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -1674,10 +1716,10 @@
   {
     "id": "jp-3-2024-q041",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 41,
-    "stem": "読解・空欄補充\n○ 3年前にこの都会を離れた。小さな村に引っ越してきた。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 8,
+    "stem": "3年前にこの都会を<u>離れた</u>。小さな村に引っ越してきた。",
     "options": [
       {
         "key": "A",
@@ -1698,32 +1740,30 @@
     ],
     "answerKey": "D",
     "answerText": "はなれた",
-    "translation": "",
-    "explanation": "はなれた＝離れた。都会を離れて村へ引っ越した。「倒れた」「汚れた」「恐れた」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "三年前离开了这座大城市，搬到了一个小村庄。",
+    "explanation": "「離れた」读作「はなれた」。句意：三年前离开了这座大城市，搬到了一个小村庄。「たおれた（倒れた）」「よごれた（汚れた）」「おそれた（恐れた）」均为干扰项。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 39
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 3年前にこの都会を離れた。小さな村に引っ越してきた。」/ B 路「」）",
-      "OCR 冲突：options.B（A 路「よごれた」/ B 路「よこれた」）",
-      "OCR 冲突：options.C（A 路「おそれた」/ B 路「おちれた」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q042",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 42,
-    "stem": "読解・空欄補充\n○ 友達の誘いを断って、夜遅くまで塾に通った。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 9,
+    "stem": "友達の誘いを<u>断って</u>、夜遅くまで塾に通った。",
     "options": [
       {
         "key": "A",
@@ -1744,32 +1784,30 @@
     ],
     "answerKey": "B",
     "answerText": "ことわって",
-    "translation": "",
-    "explanation": "ことわって＝断って。友達の誘いを断る。「集まって」「彷徨って」「整って」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "推掉了朋友的邀请，在补习班学习到深夜。",
+    "explanation": "「断って」读作「ことわって」，表示谢绝。句意：推掉了朋友的邀请，在补习班学习到深夜。「あつまって（集まって）」等为干扰项。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 40
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 友達の誘いを断って、夜遅くまで塾に通った。」/ B 路「」）",
-      "OCR 冲突：options.B（A 路「ことわって」/ B 路「こわって」）",
-      "OCR 冲突：options.C（A 路「さまよって」/ B 路「きまとつて」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q044",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 44,
-    "stem": "読解・空欄補充\n○ やっと実現に成功して長年の夢が叶えました。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 10,
+    "stem": "やっと<u>実現</u>に成功して長年の夢を叶えました。",
     "options": [
       {
         "key": "A",
@@ -1790,32 +1828,30 @@
     ],
     "answerKey": "D",
     "answerText": "じつげん",
-    "translation": "",
-    "explanation": "じつげん＝実現。長年の夢が実現する。「しけん」「じっけん」「じけん」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "终于成功实现，多年的梦想得以实现。",
+    "explanation": "「実現」读作「じつげん」。句意：终于成功实现，多年的梦想得以实现。「しけん（試験）」「じっけん（実験）」「じけん（事件）」均为干扰项。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 41
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ やっと実現に成功して長年の夢が叶えました。」/ B 路「」）",
-      "OCR 冲突：options.B（A 路「じっけん」/ B 路「じつけん」）",
-      "OCR 冲突：options.D（A 路「じつげん」/ B 路「じつけん」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q046",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 46,
-    "stem": "読解・空欄補充\n○ <u>会社の忘年会</u>はが来月の始めになりますが、残念ながら、<u>都合</u>で出られません。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 11,
+    "stem": "会社の<u>忘年会</u>は来月の始めになりますが、残念ながら、具合が悪くて出られません。",
     "options": [
       {
         "key": "A",
@@ -1836,20 +1872,22 @@
     ],
     "answerKey": "B",
     "answerText": "ぼうねんかい",
-    "translation": "",
-    "explanation": "ぼうねんかい＝忘年会。会社の忘年会。「しんねんかい」「ろうねんかい」「ようねんかい」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "公司的忘年会定在下月初举行，遗憾的是我身体不适，无法参加。",
+    "explanation": "本句与第47题为同一设问句。「忘年会」读作「ぼうねんかい」，指年终聚餐。句意：公司的忘年会定在下月初举行，遗憾的是我身体不适，无法参加。其他选项均为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 42
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 会社の忘年会はが来月の始めになりますが、残念ながら、都合で出られません。」/ B 路「」）",
-      "OCR 冲突：options.B（A 路「ほうねんかい」/ B 路「ぼうねんかい」）"
+      "本句与第47题共用同一设问句；后半「都合で」据第47题答案读音（ぐあい）改为「具合が悪くて」，建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -1857,10 +1895,10 @@
   {
     "id": "jp-3-2024-q047",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 47,
-    "stem": "読解・空欄補充",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 12,
+    "stem": "会社の忘年会は来月の始めになりますが、残念ながら、<u>具合</u>が悪くて出られません。",
     "options": [
       {
         "key": "A",
@@ -1881,19 +1919,22 @@
     ],
     "answerKey": "C",
     "answerText": "ぐあい",
-    "translation": "",
-    "explanation": "ぐあい＝具合。「どあい」「ところ」「ごう」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "公司的忘年会定在下月初举行，遗憾的是我身体不适，无法参加。",
+    "explanation": "本句与第46题为同一设问句。「具合」读作「ぐあい」，「具合が悪い」指身体不适。其他选项均为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 43
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：options（A 路「（A路判読不能，无选项）」/ B 路「A どあい　B ところ　C ぐあい　D ごう」）"
+      "题干缺失，与第46题共用同一设问句（据配对答案还原），建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -1901,10 +1942,10 @@
   {
     "id": "jp-3-2024-q048",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 48,
-    "stem": "読解・空欄補充\n○ 国際市場へ進むために、<u>新し</u>い商品を開発しています。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 13,
+    "stem": "国際<u>市場</u>へ進むために、新しい商品を開発しています。",
     "options": [
       {
         "key": "A",
@@ -1925,32 +1966,30 @@
     ],
     "answerKey": "A",
     "answerText": "しじょう",
-    "translation": "",
-    "explanation": "しじょう＝市場。国際市場へ進出する。「いちば」「かいじょう」「じじょう」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "为了打入国际市场，正在开发新商品。",
+    "explanation": "本句与第49题为同一设问句。「市場」在此读作「しじょう」（国际市场）。注意「市場」也可读作「いちば」（集市），但用于「国際市場」时只能读「しじょう」，故B为干扰项。句意：为了打入国际市场，正在开发新商品。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 44
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 国際市場へ進むために、新しい商品を開発しています。」/ B 路「」）",
-      "OCR 冲突：options.A（A 路「しじょう」/ B 路「いいば」）",
-      "OCR 冲突：options.D（A 路「じじょう」/ B 路「しじょう」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q049",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 49,
-    "stem": "読解・空欄補充",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 14,
+    "stem": "国際市場へ進むために、新しい商品を<u>開発</u>しています。",
     "options": [
       {
         "key": "A",
@@ -1971,19 +2010,22 @@
     ],
     "answerKey": "A",
     "answerText": "かいはつ",
-    "translation": "",
-    "explanation": "かいはつ＝開発。新しい商品を開発する。「かいしゅつ」「けいはつ」「けいしゅつ」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "为了打入国际市场，正在开发新商品。",
+    "explanation": "本句与第48题为同一设问句。「開発」读作「かいはつ」。其他选项均为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 45
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：options.A（A 路「かいけつ」/ B 路「かいはつ」）"
+      "题干缺失，与第48题共用同一设问句，划线词为「開発」，建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -1991,10 +2033,10 @@
   {
     "id": "jp-3-2024-q050",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 50,
-    "stem": "読解・空欄補充\n○ <u>化粧品の営業</u>の会議に出て大変勉強になりました。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 15,
+    "stem": "<u>化粧</u>品の営業の会議に出て大変勉強になりました。",
     "options": [
       {
         "key": "A",
@@ -2015,31 +2057,30 @@
     ],
     "answerKey": "C",
     "answerText": "けしょう",
-    "translation": "",
-    "explanation": "けしょう＝化粧（品）。化粧品の営業の会議。「かしょう」「かしゅ」「かいしゅう」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "参加了化妆品销售方面的会议，学到了很多。",
+    "explanation": "本句与第51题为同一设问句。「化粧」读作「けしょう」。句意：参加了化妆品销售方面的会议，学到了很多。其他选项均为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 46
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「○ 化粧品の営業の会議に出て大変勉強になりました。」/ B 路「」）",
-      "OCR 冲突：options.B（A 路「かしゅ」/ B 路「かしゅう」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q051",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 51,
-    "stem": "読解・空欄補充",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 16,
+    "stem": "化粧品の<u>営業</u>の会議に出て大変勉強になりました。",
     "options": [
       {
         "key": "A",
@@ -2060,19 +2101,23 @@
     ],
     "answerKey": "B",
     "answerText": "えいぎょう",
-    "translation": "",
-    "explanation": "えいぎょう＝営業。「きゅうぎょう」「こうぎょう」は誤り。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "参加了化妆品销售方面的会议，学到了很多。",
+    "explanation": "本句与第50题为同一设问句。「営業」读作「えいぎょう」。注意：选项B与D文字相同（卷面答案为B）。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 47
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：options.B（A 路「えいぎょう」/ B 路「えいぎゅう」）"
+      "题干缺失，与第50题共用同一设问句，划线词为「営業」。",
+      "选项B与D同为「えいぎょう」，疑似重复（另一路识别将B作「えいぎゅう」，若属实则正解应为D），卷面答案为B，暂予保留，建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -2080,10 +2125,10 @@
   {
     "id": "jp-3-2024-q053",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 53,
-    "stem": "読解・空欄補充\n．<u>読んで、□</u>の中に入れる最もよいものを、 A・B・C・Dから一つ選びなさい。(2×5=10分) ある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時 代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留 学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の 話です。 アメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る <u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でし た。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。 飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を 出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われまし た。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を 越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也 就是説）、一日<u>98</u>のです。 ところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ 旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさ んの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。 これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シック ラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を 祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験で きない船の旅となりました。 私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で 忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。\n読解・空欄補充\n欠点のない人はいないだろう。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 17,
+    "stem": "<u>欠点</u>のない人はいないだろう。",
     "options": [
       {
         "key": "A",
@@ -2104,30 +2149,30 @@
     ],
     "answerKey": "D",
     "answerText": "けってん",
-    "translation": "",
-    "explanation": "「欠点」读作「けってん」，句意为“没有缺点的人是不存在的”。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "不存在没有缺点的人。",
+    "explanation": "「欠点」读作「けってん」。句意：不存在没有缺点的人。「けんてい」「かんてん」「かいてん」均为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 48
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「灰点のない人はいないだろう。」/ B 路「灰皿のない人はいないだろう。」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q054",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 54,
-    "stem": "読解・空欄補充\n．<u>読んで、□</u>の中に入れる最もよいものを、 A・B・C・Dから一つ選びなさい。(2×5=10分) ある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時 代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留 学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の 話です。 アメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る <u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でし た。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。 飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を 出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われまし た。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を 越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也 就是説）、一日<u>98</u>のです。 ところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ 旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさ んの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。 これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シック ラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を 祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験で きない船の旅となりました。 私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で 忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。\n読解・空欄補充\nお茶会に出る時、外国人にとって一番らいのは正座でしょう。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 18,
+    "stem": "お茶会に出る時、外国人にとって一番つらいのは<u>正座</u>でしょう。",
     "options": [
       {
         "key": "A",
@@ -2148,19 +2193,22 @@
     ],
     "answerKey": "C",
     "answerText": "せいざ",
-    "translation": "",
-    "explanation": "划线词「正座」读作「せいざ」，指跪坐。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "出席茶会时，对外国人而言最难熬的恐怕就是跪坐了。",
+    "explanation": "「正座」读作「せいざ」，指日式跪坐。句意：出席茶会时，对外国人而言最难熬的恐怕就是跪坐了。「たださ」「しょうさ」「そうざ」均为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 49
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "模型标记待复核（置信度 medium）"
+      "题干「一番らいのは」据文意补为「一番つらいのは」，建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -2168,10 +2216,10 @@
   {
     "id": "jp-3-2024-q055",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 55,
-    "stem": "読解・空欄補充\n．<u>読んで、□</u>の中に入れる最もよいものを、 A・B・C・Dから一つ選びなさい。(2×5=10分) ある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時 代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留 学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の 話です。 アメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る <u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でし た。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。 飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を 出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われまし た。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を 越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也 就是説）、一日<u>98</u>のです。 ところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ 旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさ んの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。 これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シック ラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を 祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験で きない船の旅となりました。 私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で 忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。\n読解・空欄補充\n比べてみればわたしは後輩の提案に賛成したいのです。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 19,
+    "stem": "<u>比べて</u>みればわたしは後輩の提案に賛成したいのです。",
     "options": [
       {
         "key": "A",
@@ -2192,13 +2240,16 @@
     ],
     "answerKey": "B",
     "answerText": "くらべて",
-    "translation": "",
-    "explanation": "「比べて」读作「くらべて」；「調べて」才读しらべて。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "比较之后，我还是想支持后辈的提议。",
+    "explanation": "「比べて」读作「くらべて」。句意：比较之后，我还是想支持后辈的提议。「調べて」才读作「しらべて」，其余为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 50
     },
     "answerProvenance": "printed",
@@ -2209,10 +2260,10 @@
   {
     "id": "jp-3-2024-q058",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 58,
-    "stem": "読解・空欄補充\n．<u>読んで、□</u>の中に入れる最もよいものを、 A・B・C・Dから一つ選びなさい。(2×5=10分) ある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時 代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留 学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の 話です。 アメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る <u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でし た。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。 飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を 出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われまし た。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を 越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也 就是説）、一日<u>98</u>のです。 ところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ 旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさ んの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。 これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シック ラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を 祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験で きない船の旅となりました。 私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で 忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。\n読解・空欄補充\n相手に割るとき、お辞儀を忘れないでください。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 20,
+    "stem": "<u>相手</u>に会うとき、お辞儀を忘れないでください。",
     "options": [
       {
         "key": "A",
@@ -2233,19 +2284,22 @@
     ],
     "answerKey": "B",
     "answerText": "あいて",
-    "translation": "",
-    "explanation": "划线词「相手」读作「あいて」。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "与对方见面时，请不要忘记鞠躬行礼。",
+    "explanation": "「相手」读作「あいて」，指对方。句意：与对方见面时，请不要忘记鞠躬行礼。「あつて」「そうしゅ」「あいしゅ」均为干扰读音。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 51
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "模型标记待复核（置信度 medium）"
+      "题干「相手に割るとき」据文意改为「相手に会うとき」，建议与卷图核对。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -2253,10 +2307,10 @@
   {
     "id": "jp-3-2024-q060",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 60,
-    "stem": "読解・空欄補充\n．<u>読んで、□</u>の中に入れる最もよいものを、 A・B・C・Dから一つ選びなさい。(2×5=10分) ある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時 代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留 学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の 話です。 アメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る <u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でし た。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。 飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を 出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われまし た。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を 越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也 就是説）、一日<u>98</u>のです。 ところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ 旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさ んの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。 これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シック ラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を 祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験で きない船の旅となりました。 私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で 忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。\n読解・空欄補充\n全国大会で優勝することを目指して練習を重ねています。",
+    "groupId": "jp-3-2024-g06",
+    "groupTitle": "二、汉字读音",
+    "numberInGroup": 21,
+    "stem": "全国大会で<u>優勝</u>することを目指して練習を重ねています。",
     "options": [
       {
         "key": "A",
@@ -2277,31 +2331,30 @@
     ],
     "answerKey": "B",
     "answerText": "ゆうしょう",
-    "translation": "",
-    "explanation": "「優勝」读作「ゆうしょう」；優秀ゆうしゅう、優勢ゆうせい、優先ゆうせん均为干扰项。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "以在全国大赛上夺冠为目标，不断练习。",
+    "explanation": "「優勝」读作「ゆうしょう」。句意：以在全国大赛上夺冠为目标，不断练习。「ゆうしゅう（優秀）」「ゆうせい（優勢）」「ゆうせん（優先）」均为干扰项。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "读音"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "二、汉字读音",
       "position": 52
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：options.A（A 路「ゆうしゅう」/ B 路「ゆうしょう」）",
-      "OCR 冲突：options.B（A 路「ゆうしょう」/ B 路「ゆうぜい」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q062",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 62,
-    "stem": "読解・空欄補充\n三、次の文の（　）に入れるのに最もよいものを、A・B・C・Dから一つ選びなさい。（1×30=30）\n毎日遅くまで頑張っていますね。\n…ええ。試合に（　）、練習しています。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 1,
+    "stem": "毎日遅くまで頑張っていますね。\n…ええ。試合に（　）、練習しています。",
     "options": [
       {
         "key": "A",
@@ -2322,13 +2375,18 @@
     ],
     "answerKey": "D",
     "answerText": "出られるように",
-    "translation": "",
-    "explanation": "表目的用「～ように」；“能参加比赛”是能力，须用可能形「出られるように」。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——每天都坚持到很晚啊。\n——嗯，为了能参加比赛，我在练习。",
+    "explanation": "考点：「ように」表目的，前须接非意志性表达（可能形、否定形等）。选D：“能参加比赛”是能力目标，用可能形「出られるように」。排他：A「出る」是意志动词，表目的该用「ために」；B「出す」是他动词（拿出、派出），主语不符且同为意志动词；C「出ない」语义相反（为不参加而练习，不合逻辑）。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "可能形",
+      "ように"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 53
     },
     "answerProvenance": "printed",
@@ -2339,10 +2397,10 @@
   {
     "id": "jp-3-2024-q063",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 63,
-    "stem": "読解・空欄補充\nあの方、気分が（　）、帰ってもいいですか。\n…いいですよ。お大事に。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 2,
+    "stem": "あのう、気分が（　）、帰ってもいいですか。\n…いいですよ。お大事に。",
     "options": [
       {
         "key": "A",
@@ -2363,13 +2421,17 @@
     ],
     "answerKey": "B",
     "answerText": "悪いので",
-    "translation": "",
-    "explanation": "请假理由用「ので」最自然；「悪くて」偏状态陈述，「悪いですか」与句末请求重复。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——那个，我身体不舒服，可以先回去吗？\n——可以，多保重。",
+    "explanation": "考点：请假理由「ので」+请求许可。选B：「気分が悪いので」正式地说明理由，最适合向老师请假。排他：A「悪くて」偏口语罗列状态，不如ので郑重得体；C「悪いで」接续错误（形容词不能直接加で）；D「悪いですか」疑问语气，与后句请求重复累赘。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "ので"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 54
     },
     "answerProvenance": "printed",
@@ -2380,10 +2442,10 @@
   {
     "id": "jp-3-2024-q064",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 64,
-    "stem": "読解・空欄補充\nこの靴は山を歩く（　）いいです。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 3,
+    "stem": "この靴は山を歩く（　）いいです。",
     "options": [
       {
         "key": "A",
@@ -2404,13 +2466,17 @@
     ],
     "answerKey": "A",
     "answerText": "のに",
-    "translation": "",
-    "explanation": "「～のにいい」表示“适合做某事”，此处指适合在山里走路。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "这双鞋适合走山路。",
+    "explanation": "考点：「～のにいい」表示用途（适合做……）。选A：「山を歩くのにいい」即适合走山路。排他：B「に」不能直接接动词原形表用途；C「のは」会变成“走山路这件事很好”（评价），不合句意；D「ので」表原因，“因为走山路所以鞋好”，逻辑不通。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "のに"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 55
     },
     "answerProvenance": "printed",
@@ -2421,10 +2487,10 @@
   {
     "id": "jp-3-2024-q065",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 65,
-    "stem": "読解・空欄補充\nあ、危ない。棚から荷物が（　）。\n…ほんとうだ。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 4,
+    "stem": "あ、危ない。棚から荷物が（　）。\n…ほんとうだ。",
     "options": [
       {
         "key": "A",
@@ -2445,13 +2511,18 @@
     ],
     "answerKey": "C",
     "answerText": "落ちそうだ",
-    "translation": "",
-    "explanation": "「落ちそうだ」表样态，意为眼看就要掉下来，与「危ない」呼应。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——啊，危险！架子上的行李要掉下来了。\n——真的啊。",
+    "explanation": "考点：样态「～そうだ」（眼看要……）vs传闻「～そうだ」（听说）。选C：动词ます形去ます+「そうだ」，表示眼看要掉，与“危ない”呼应。排他：A「落ちるそうだ」是辞书形+そうだ，表听说传闻，非眼前所见；B「落とそうだ」形式错误且落とす是他动词（东西自己掉须用自动词落ちる）；D「落ちたそうだ」是“听说掉下来了”（已发生），与语境矛盾。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "そうだ",
+      "样态"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 56
     },
     "answerProvenance": "printed",
@@ -2462,10 +2533,10 @@
   {
     "id": "jp-3-2024-q066",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 66,
-    "stem": "読解・空欄補充\nごはんの量はどうですか。\n…多すぎますから、半分（　）ください。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 5,
+    "stem": "ごはんの量はどうですか。\n…多すぎますから、半分（　）ください。",
     "options": [
       {
         "key": "A",
@@ -2486,13 +2557,17 @@
     ],
     "answerKey": "D",
     "answerText": "にして",
-    "translation": "",
-    "explanation": "「～にする」表示改变状态，「半分にしてください」＝请减到一半。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——饭量怎么样？\n——太多了，请给我减到一半。",
+    "explanation": "考点：「～にする」表示人为改变状态。选D：「半分にしてください」即请（把饭量）减到一半。排他：A「になって」是自动词なる，“请变成一半”主语混乱；B「でして」接续错误；C「をして」：を不能这样接する表变化。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "にする"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 57
     },
     "answerProvenance": "printed",
@@ -2503,10 +2578,10 @@
   {
     "id": "jp-3-2024-q067",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 67,
-    "stem": "読解・空欄補充\n首検選くまで勉強しているんですね。\n…はい、医者に（　）、頑張っています。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 6,
+    "stem": "首検選くまで勉強しているんですね。\n…はい、医者に（　）、頑張っています。",
     "options": [
       {
         "key": "A",
@@ -2527,19 +2602,23 @@
     ],
     "answerKey": "B",
     "answerText": "なるために",
-    "translation": "",
-    "explanation": "「医者になるために頑張る」用「ために」表目的，与意志动词「頑張る」搭配。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——（上句原文不清）……一直在学习呢。\n——是的，为了成为医生，我正在努力。",
+    "explanation": "考点：「ために」表目的（前接意志动词或名词）。选B：「医者になるために頑張る」，为成为医生而努力，“頑張る”是意志动词故用ために。排他：A「するために」前无可搭配的动词原形（医者に+する不成立）；C「なるように」：“なる”是变化动词，用ように时须换可能形（なれるように）或否定形；D「なれるために」：潜在动词非意志，不能接ために。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "ために"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 58
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：stem（A 路「首検選くまで勉強しているんですね。」/ B 路「首検選できて勉強しているんですね。」）"
+      "首句'首検選くまで'为OCR乱码（A/B两路均无法辨认，疑为'遅くまで'类时间状语），须对照原卷修复；不影响本题作答（答案由第二句'医者になるために'决定）。"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -2547,10 +2626,10 @@
   {
     "id": "jp-3-2024-q068",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 68,
-    "stem": "読解・空欄補充\n（授業中）学生：先生、頭が痛いので、早めに（　）いただけませんか。\n先生：いいですよ。お大事に。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 7,
+    "stem": "（授業中）学生：先生、頭が痛いので、早めに（　）いただけませんか。\n先生：いいですよ。お大事に。",
     "options": [
       {
         "key": "A",
@@ -2571,13 +2650,18 @@
     ],
     "answerKey": "C",
     "answerText": "帰らせて",
-    "translation": "",
-    "explanation": "请求对方允许自己做某事，用使役形「帰らせて」＋「いただけませんか」。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "（上课时）学生：老师，我头痛，能让我早点回去吗？\n老师：可以，多保重。",
+    "explanation": "考点：使役形+授受「～させていただく」（请求对方允许自己做某事）。选C：头痛想早退须经老师允许，“让我回去”用使役「帰らせていただけませんか」。排他：A「帰って」少了许可含义（帰っていただけませんか会变成“请您回去”，主语颠倒）；B「来て」方向相反；D「休んで」：“请您休息”主语错误（应是自己早退）。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "使役",
+      "授受"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 59
     },
     "answerProvenance": "printed",
@@ -2588,10 +2672,10 @@
   {
     "id": "jp-3-2024-q069",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 69,
-    "stem": "読解・空欄補充\nちょっとお茶でも飲みませんか。\n…いいですね。たった今仕事が（　）です。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 8,
+    "stem": "ちょっとお茶でも飲みませんか。\n…いいですね。たった今仕事が（　）です。",
     "options": [
       {
         "key": "A",
@@ -2612,13 +2696,18 @@
     ],
     "answerKey": "A",
     "answerText": "終わったところ",
-    "translation": "",
-    "explanation": "「たった今～たところです」表示动作刚刚结束；「たばかり」与「たった今」语义重复。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——要不要喝杯茶什么的？\n——好啊，我的工作刚刚做完。",
+    "explanation": "考点：「たところだ」（刚刚……）vs「たばかりだ」。选A：「たった今～たところです」是“刚刚做完”的固定搭配。排他：B「終わるところ」表示正要结束，与“たった今”矛盾；C「終わったばかり」本身也有“刚做完”之意，但「たった今+ばかり」语义重复，规范搭配用ところ；D「終わるばかり」接续错误（表刚发生时ばかり须接た形）。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "ところだ",
+      "ばかり"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 60
     },
     "answerProvenance": "printed",
@@ -2629,10 +2718,10 @@
   {
     "id": "jp-3-2024-q070",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 70,
-    "stem": "読解・空欄補充\n会議はもう始まりましたか。\n…いいえ。ちょうど今から（　）です。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 9,
+    "stem": "会議はもう始まりましたか。\n…いいえ。ちょうど今から（　）です。",
     "options": [
       {
         "key": "A",
@@ -2653,30 +2742,31 @@
     ],
     "answerKey": "A",
     "answerText": "始まるところ",
-    "translation": "",
-    "explanation": "「ちょうど今から～ところです」用动词辞书形，表示马上就要开始。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——会议已经开始了吗？\n——还没有，正要开始。",
+    "explanation": "考点：「～ところだ」表“正要……”（动词辞书形+ところ）。选A：「今から始まるところです」表示会议马上开始。排他：B「始まったところ」表示“刚刚开始”，与“今から”矛盾；C「始まるばかり」：ばかり无“正要”用法；D「始まったばかり」表示刚开始不久，不合“今から”。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "ところだ"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 61
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「会議はもう始まりましたか。」/ B 路「会議にもう始まりましたか。」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q071",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 71,
-    "stem": "読解・空欄補充\n荷物はいつ届きますか。\n…宅配便で送りましたから、あさって（　）。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 10,
+    "stem": "荷物はいつ届きますか。\n…宅配便で送りましたから、あさって（　）。",
     "options": [
       {
         "key": "A",
@@ -2697,13 +2787,18 @@
     ],
     "answerKey": "B",
     "answerText": "届くはずです",
-    "translation": "",
-    "explanation": "根据已寄出的事实作有把握的推测，用「～はずだ」；「届ける」是他动词，主语不符。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——行李什么时候能到？\n——已经用快递寄出，后天应该能到。",
+    "explanation": "考点：「はずだ」表有把握的推测；自他动词。选B：已寄出→“后天应该能到”，用有把握的はずだ；“行李到”主语是行李，用自动词届く。排他：A「届くようです」：ようだ是委婉推测，已有寄出事实时用はず更自然肯定；C/D「届ける」是他动词（寄送），主语应是人，与“行李”主语不符。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "はずだ",
+      "自他动词"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 62
     },
     "answerProvenance": "printed",
@@ -2714,10 +2809,10 @@
   {
     "id": "jp-3-2024-q072",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 72,
-    "stem": "読解・空欄補充\nパトカーが止まっていますね。\n…（　）ね。ちょっと見てきます。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 11,
+    "stem": "パトカーが止まっていますね。\n…（　）ね。ちょっと見てきます。",
     "options": [
       {
         "key": "A",
@@ -2738,30 +2833,33 @@
     ],
     "answerKey": "B",
     "answerText": "事故のはずです",
-    "translation": "",
-    "explanation": "「事故のはずです」表示据巡逻车停着推测“应该是事故”；A、C、D接续均不合语法。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——有辆警车停在那儿呢。\n——应该是出事故了吧，我去看一下。",
+    "explanation": "考点：推测表达的接续（名词+のようだ/みたいだ/はずだ）。四个选项中只有B接续正确：「事故のはずです」（应该是事故），表示据警车作出的判断。排他：A缺の（应为事故のようです）；C「ようにです」形式错误；D多了な（应为事故みたいです）。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "はずだ",
+      "ようだ",
+      "みたいだ"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 63
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：options.D（A 路「事故なみたいです」/ B 路「事故なみたいですね」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q073",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 73,
-    "stem": "読解・空欄補充\n前の妻はどうなさいますか。\n…この写真（　）してください。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 12,
+    "stem": "前髪はどうなさいますか。\n…この写真（　）してください。",
     "options": [
       {
         "key": "A",
@@ -2782,13 +2880,18 @@
     ],
     "answerKey": "D",
     "answerText": "ように",
-    "translation": "",
-    "explanation": "「この写真のようにしてください」＝请照这张照片这样做；修饰「する」要用「ように」。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——刘海想剪成什么样？\n——请照这张照片的样子剪。",
+    "explanation": "考点：方式「ように」修饰动词；文体。选D：「この写真のようにしてください」请照照片的样子做。排他：A「みたいな」/B「のような」后须接名词，句中无名词可接；C「みたいに」口语中也可修饰动词，但本句店员使用尊敬语，属正式服务场景，书面郑重文体以「ように」为卷面正解。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "ように",
+      "みたい"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 64
     },
     "answerProvenance": "printed",
@@ -2799,10 +2902,10 @@
   {
     "id": "jp-3-2024-q074",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 74,
-    "stem": "読解・空欄補充\n雨ですね。息子に駅まで車で（　）ので、少々お待ちください。\n…ありがとうございます。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 13,
+    "stem": "雨ですね。息子に駅まで車で（　）ので、少々お待ちください。\n…ありがとうございます。",
     "options": [
       {
         "key": "A",
@@ -2823,13 +2926,17 @@
     ],
     "answerKey": "B",
     "answerText": "送らせます",
-    "translation": "",
-    "explanation": "「息子に～させる」表让儿子做某事，此处即“让儿子开车送”，用使役形「送らせます」。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——下雨了呢。我让儿子开车送您到车站，请稍等一下。\n——谢谢。",
+    "explanation": "考点：使役形（让……做）。选B：「息子に～送らせます」让儿子开车送（客人）到车站。排他：A「送られます」是被动，“被儿子送”主语混乱且不如使役自然；C「送られた」是过去式，与“请稍等”（事未发生）矛盾；D「送る」辞书形，主语会变成“我亲自送”，与“息子に”冲突。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "使役"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 65
     },
     "answerProvenance": "printed",
@@ -2840,10 +2947,10 @@
   {
     "id": "jp-3-2024-q075",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 75,
-    "stem": "読解・空欄補充\n部長は小川さんをご存じですか。\n…はい、よく（　）。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 14,
+    "stem": "部長は小川さんをご存じですか。\n…はい、よく（　）。",
     "options": [
       {
         "key": "A",
@@ -2864,13 +2971,18 @@
     ],
     "answerKey": "D",
     "answerText": "存じております",
-    "translation": "",
-    "explanation": "回答上司的提问、叙述自己知道，要用自谦语「存じております」。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "——部长，您认识小川吗？\n——是的，很熟。",
+    "explanation": "考点：敬语（自谦语）。回答部长提问、说自己认识小川，须用自谦语。选D：「存じております」。排他：A「ご存じです」是尊敬语，只能用于他人；B「ご存じよ」同样是尊敬且终助词よ语气不当；C「存じていない」是否定（不知道），与“はい”矛盾。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "敬语",
+      "自谦语"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 66
     },
     "answerProvenance": "printed",
@@ -2881,10 +2993,10 @@
   {
     "id": "jp-3-2024-q076",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 76,
-    "stem": "読解・空欄補充\n部下：荷物、重そうですよね。わたしが（　）。\n課長：ありがとう。",
+    "groupId": "jp-3-2024-g07",
+    "groupTitle": "三、语法选择",
+    "numberInGroup": 15,
+    "stem": "部下：荷物、重そうですよね。わたしが（　）。\n課長：ありがとう。",
     "options": [
       {
         "key": "A",
@@ -2900,35 +3012,37 @@
       },
       {
         "key": "D",
-        "text": "持ってやりります"
+        "text": "持ってやります"
       }
     ],
     "answerKey": "C",
     "answerText": "お持ちします",
-    "translation": "",
-    "explanation": "主动为上司拿行李，用自谦语「お持ちします」；A、B是尊敬语，D「持ってやります」语气粗鲁。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "部下：行李好像很重，我来拿吧。\n科长：谢谢。",
+    "explanation": "考点：敬语（自谦语「お～します」）。部下主动为课长拿行李，说自己的动作用自谦。选C：「お持ちします」。排他：A「お持ちください」是命令对方拿；B「お持ちになります」是尊敬语（说上级），主语是我故不可；D「持ってやります」：やる用于平辈或晚辈，对上级失礼。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "语法",
+      "敬语",
+      "自谦语"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "三、语法选择",
       "position": 67
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "模型标记待复核（置信度 medium）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q077",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 77,
-    "stem": "読解・空欄補充\n四、（　）に入れるのに最もよいものを、A・B・C・D から一つ選なさい。（1×5=5）\nスピーチ大会の後、記者からの（　）を受けた。",
+    "groupId": "jp-3-2024-g08",
+    "groupTitle": "四、词汇选择",
+    "numberInGroup": 1,
+    "stem": "スピーチ大会の後、記者からの（　）を受けた。",
     "options": [
       {
         "key": "A",
@@ -2949,30 +3063,31 @@
     ],
     "answerKey": "B",
     "answerText": "インタビュー",
-    "translation": "",
-    "explanation": "「記者からのインタビューを受けた」＝接受了记者的采访，符合句意；其余为“互联网、安装、速食的”，均不通。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "演讲比赛结束后，接受了记者的采访。",
+    "explanation": "考点：外来语词汇辨析。选B：「インタビュー」（采访）：接受记者采访。排他：A互联网、C安装（软件）、D速食的，均不能与“記者からの～を受けた”搭配。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "词汇",
+      "外来语"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "四、词汇选择",
       "position": 68
     },
     "answerProvenance": "printed",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「四、（　）に入れるのに最もよいものを、A・B・C・D から一つ選なさい。（1×5=5）」/ B 路「四、（　）に入れるのに最もよいものを、A・B・C・D から一つ選んでください。（1×5=5）」）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q078",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 78,
-    "stem": "読解・空欄補充\n（　）を貯めると商品券や宝くじなどの品物に交換してくれます。",
+    "groupId": "jp-3-2024-g08",
+    "groupTitle": "四、词汇选择",
+    "numberInGroup": 2,
+    "stem": "（　）を貯めると商品券や宝くじなどの品物に交換してくれます。",
     "options": [
       {
         "key": "A",
@@ -2993,27 +3108,34 @@
     ],
     "answerKey": "A",
     "answerText": "ポイント",
-    "translation": "",
-    "explanation": "「ポイントを貯める」＝积攒积分，可兑换商品券等；「ポリシー（方针）」「アポイント（预约）」不能“积攒”。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "积攒积分可以兑换商品券、彩票等物品。",
+    "explanation": "考点：外来语+搭配「ポイントを貯める」。选A：积攒积分兑换礼品。排他：Bポリシー（方针）、Cアポイント（预约）不能“积攒”；D原卷疑缺字（见备注），不影响A为正解。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "词汇",
+      "外来语"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "四、词汇选择",
       "position": 69
     },
     "answerProvenance": "printed",
     "status": "ready",
     "explanationSource": "generated",
-    "questionType": "single"
+    "questionType": "single",
+    "reviewNotes": [
+      "选项D'プレ'疑似OCR截断（原词不全），须对照原卷补全；不影响正解A。"
+    ]
   },
   {
     "id": "jp-3-2024-q079",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 79,
-    "stem": "読解・空欄補充\nご（　）をお掛けしまして大変申し訳ございませんでした。",
+    "groupId": "jp-3-2024-g08",
+    "groupTitle": "四、词汇选择",
+    "numberInGroup": 3,
+    "stem": "ご（　）をお掛けしまして大変申し訳ございませんでした。",
     "options": [
       {
         "key": "A",
@@ -3034,13 +3156,17 @@
     ],
     "answerKey": "A",
     "answerText": "迷惑",
-    "translation": "",
-    "explanation": "「ご迷惑をお掛けする」是道歉的固定搭配，“给您添麻烦了”；「お世話をかける」不成立。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "给您添了麻烦，非常抱歉。",
+    "explanation": "考点：惯用搭配「ご迷惑をお掛けする」。选A：给您添麻烦了，是道歉固定表达。排他：B世話（应说お世話になる）、C遠慮（应说ご遠慮ください）、D配慮（应说ご配慮ありがとうございます），均不能与お掛けする搭配。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "词汇",
+      "惯用搭配"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "四、词汇选择",
       "position": 70
     },
     "answerProvenance": "printed",
@@ -3051,10 +3177,10 @@
   {
     "id": "jp-3-2024-q080",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 80,
-    "stem": "読解・空欄補充\nこの問題については来週もう一度（　）ことにしましょう。",
+    "groupId": "jp-3-2024-g08",
+    "groupTitle": "四、词汇选择",
+    "numberInGroup": 4,
+    "stem": "この問題については来週もう一度（　）ことにしましょう。",
     "options": [
       {
         "key": "A",
@@ -3075,27 +3201,33 @@
     ],
     "answerKey": "B",
     "answerText": "話し合う",
-    "translation": "",
-    "explanation": "「話し合う」＝互相商量，“下周再讨论一次”；「話しかける」是搭话、「話し込む」是谈得入迷，均不合。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "关于这个问题，下周再商量一次吧。",
+    "explanation": "考点：动词辨析「話し合う」（商量）。选B：这个问题下周再商量一次。排他：A「話しかけ」是ます形，「～ことにしましょう」要求动词辞书形，接续错误；C「話し込む」指谈得入迷、深谈，不能带“について”作商议解；D原卷疑缺字（见备注）。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "词汇"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "四、词汇选择",
       "position": 71
     },
     "answerProvenance": "printed",
     "status": "ready",
     "explanationSource": "generated",
-    "questionType": "single"
+    "questionType": "single",
+    "reviewNotes": [
+      "选项D'評'仅剩一字，疑似OCR截断，须对照原卷补全；正解B（printed）维持。"
+    ]
   },
   {
     "id": "jp-3-2024-q081",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 81,
-    "stem": "読解・空欄補充\n小野さんは昨日遅刻したことをまだ（　）います。",
+    "groupId": "jp-3-2024-g08",
+    "groupTitle": "四、词汇选择",
+    "numberInGroup": 5,
+    "stem": "小野さんは昨日遅刻したことをまだ（　）います。",
     "options": [
       {
         "key": "A",
@@ -3116,27 +3248,34 @@
     ],
     "answerKey": "B",
     "answerText": "気にして",
-    "translation": "",
-    "explanation": "「気にしている」＝在意、耿耿于怀，与“还在为昨天迟到的事介意”相符；「気に入る」是喜欢、「気をつける」是注意。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "小野到现在还在为昨天迟到的事耿耿于怀。",
+    "explanation": "考点：惯用搭配「気にする」（在意）。选B：「気にしている」还在为迟到的事耿耿于怀。排他：A「気に入る」是喜欢；C「気をつける」是当心、注意；均不合“迟到”语境；D原卷疑缺字（见备注）。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "词汇",
+      "惯用搭配"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "四、词汇选择",
       "position": 72
     },
     "answerProvenance": "printed",
     "status": "ready",
     "explanationSource": "generated",
-    "questionType": "single"
+    "questionType": "single",
+    "reviewNotes": [
+      "选项D'気'仅剩一字，疑似OCR截断（或为'気になって'等），须对照原卷补全；正解B（printed）维持。"
+    ]
   },
   {
     "id": "jp-3-2024-q082",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 82,
-    "stem": "読解・空欄補充\n五、（　）に入れるのに最もよいものを、A・B・C・D から選なさい。（1×5=6）\n変なにおい（　）しますね。ごみ（　）燃えているよう",
+    "groupId": "jp-3-2024-g09",
+    "groupTitle": "五、助词填空",
+    "numberInGroup": 1,
+    "stem": "変なにおい（　）しますね。ごみ（　）燃えているよう",
     "options": [
       {
         "key": "A",
@@ -3153,19 +3292,24 @@
     ],
     "answerKey": "A",
     "answerText": "が/が",
-    "translation": "",
-    "explanation": "「においがする」「ごみが燃えている」两处都用「が」提示主语，故选A。注：本页选项仅印到C，末句「燃えているよう」后疑有缺字。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "有股怪味呢，像是垃圾在烧。",
+    "explanation": "考点：格助词「が」（感官对象、自动词主语）。选A：「においがする」（闻到气味）是固定搭配；「ごみが燃えている」自动词主语用が。排他：B「で/を」：“においでする”不成立；C「を/を」：自动词燃える、感官动词する均不取を。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "助词"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "五、助词填空",
       "position": 73
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：stem（A 路「五、（　）に入れるのに最もよいものを、A・B・C・D から選なさい。（1×5=6）」/ B 路「五、（　）に入れるのに最もよいものを、A・B・C・D から一つ選んでください。（1×5=6）」）"
+      "选项缺D项（卷面/OCR缺失，勿编造，须核对原卷）",
+      "句末'燃えているよう'后疑缺结句（です/だ等），须核对原卷",
+      "大题分值'（1×5=6）'算式不成立，疑OCR误识或卷面印错，须核对原卷"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -3173,10 +3317,10 @@
   {
     "id": "jp-3-2024-q083",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 83,
-    "stem": "読解・空欄補充\n母は妹（　）塾（　）通わせています。",
+    "groupId": "jp-3-2024-g09",
+    "groupTitle": "五、助词填空",
+    "numberInGroup": 2,
+    "stem": "母は妹（　）塾（　）通わせています。",
     "options": [
       {
         "key": "A",
@@ -3193,19 +3337,23 @@
     ],
     "answerKey": "B",
     "answerText": "を/に",
-    "translation": "",
-    "explanation": "使役句「妹を塾に通わせる」：被使役者用「を」，目的地用「に」，故选B。本页选项仅印到C，疑缺D。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "妈妈让妹妹去上补习班。",
+    "explanation": "考点：使役句助词（被使役者+を/に，移动目的+に）。选B：「妹を塾に通わせる」让妹妹去补习班。排他：A「に/を」：塾是去的地方须用に，“塾を通わせる”搭配错误；C「に/に」：双に别扭，应避免。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "助词",
+      "使役"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "五、助词填空",
       "position": 74
     },
     "answerProvenance": "printed",
     "status": "needs_review",
     "reviewNotes": [
-      "模型标记待复核（置信度 medium）"
+      "选项缺D项（卷面/OCR缺失，勿编造，须核对原卷）"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -3213,10 +3361,10 @@
   {
     "id": "jp-3-2024-q084",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 84,
-    "stem": "読解・空欄補充\n大連理工大学（　）励めております。",
+    "groupId": "jp-3-2024-g09",
+    "groupTitle": "五、助词填空",
+    "numberInGroup": 3,
+    "stem": "大連理工大学（　）励んでおります。",
     "options": [
       {
         "key": "A",
@@ -3229,19 +3377,22 @@
     ],
     "answerKey": "B",
     "answerText": "で",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\n「励む」表示在某处努力，用「で」提示地点。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "（我）在大连理工大学勤奋努力。（原句疑有缺字）",
+    "explanation": "考点：场所格助词「で」；谦辞。选B：「大連理工大学で励む」在某地努力，动作场所用で。排他：A「を」：励む是自动词，不取宾语。注：「励んでおります」是「励んでいる」的谦辞（おる）。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "助词"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "五、助词填空",
       "position": 75
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
     "reviewNotes": [
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
+      "题干疑有缺字（'励む'的对象缺失，如'勉強に'等），且选项仅A/B两项（C/D缺失），须核对原卷补全；现有两项内B为定解"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -3249,10 +3400,10 @@
   {
     "id": "jp-3-2024-q085",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 85,
-    "stem": "読解・空欄補充\n．<u>読んで、□</u>の中に入れる最もよいものを、A・B・C・Dから一つ選びなさい。(2×5=10分)\nある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の話です。\nアメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る<u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でした。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。\n飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われました。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也就是説）、一日<u>98</u>のです。\nところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさんの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験できない船の旅となりました。\n私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。",
+    "groupId": "jp-3-2024-g10",
+    "groupTitle": "完形填空·船旅",
+    "numberInGroup": 1,
+    "stem": "ある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の話です。\nアメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る<u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でした。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。\n飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われました。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也就是説）、一日<u>98</u>のです。\nところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさんの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験できない船の旅となりました。\n私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。",
     "options": [
       {
         "key": "A",
@@ -3273,32 +3424,31 @@
     ],
     "answerKey": "A",
     "answerText": "ことにしました",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\nAI 两路解题结果不一致（A=A / B=B），暂采用 A，请人工确认。『帰りは船で帰ることにしました』が自然で、自分の意志で決めたことを表します。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "回程因为想坐船，便决定乘货客船回去。（96空所在句）",
+    "explanation": "考点：「ことにする」（主观决定）vs「ことになる」（客观决定）。选A：回程想坐船是个人愿望（～てみたくて），“决定乘货客船回去”用表主观决定的「ことにしました」。排他：B「ことになっていました」表客观规定/安排，前文是个人愿望而非外部安排；C/D「ものにする/になる」：「ものだ」表道理感慨，此处接续语义均不成立。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "阅读",
+      "ことにした"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "完形填空·船旅",
       "position": 76
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「．<u>読んで、□</u>の中に入れる最もよいものを、A・B・C・Dから一つ選びなさい。(2×5=10分)」/ B 路「・読んで、□の中に入れる最もよいものを、A・B・C・Dから一つ選びなさい。(2×5=10分)」）",
-      "OCR 冲突：stem（A 路「毎日寝る前に１時間時計を遅らせる／失われた１日」/ B 路「毎日寝る前に1時間時計を遅らせる／失われた1日」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q086",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 86,
-    "stem": "読解・空欄補充\n．<u>読んで、□</u>の中に入れる最もよいものを、A・B・C・Dから一つ選びなさい。(2×5=10分)\nある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の話です。\nアメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る<u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でした。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。\n飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われました。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也就是説）、一日<u>98</u>のです。\nところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさんの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験できない船の旅となりました。\n読解・空欄補充\n言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。",
+    "groupId": "jp-3-2024-g10",
+    "groupTitle": "完形填空·船旅",
+    "numberInGroup": 2,
+    "stem": "ある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の話です。\nアメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る<u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でした。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。\n飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われました。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也就是説）、一日<u>98</u>のです。\nところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさんの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験できない船の旅となりました。\n私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。\n言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。",
     "options": [
       {
         "key": "A",
@@ -3319,20 +3469,23 @@
     ],
     "answerKey": "B",
     "answerText": "しかし",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\nAI 两路解题结果不一致（A=B / B=D），暂采用 A，请人工确认。前後は対比関係にあり、『しかし』が文脈に合います。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "换句话说，一天变成了25小时。然而，每当越过日期变更线，就要把日期往前拨一天。",
+    "explanation": "考点：接续词（转折）。选B：前句“一天变25小时（多出时间）”与后句“拨快日期（丢掉一天）”构成转折，用「しかし」。排他：A「ところで」用于转换话题，此处话题连贯；C「ながら」须接动词连用形，不能接在のです后；D「もちろん」（当然）表顺接肯定，与下文“失去一天”的意外展开矛盾。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "阅读",
+      "接续词"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "完形填空·船旅",
       "position": 77
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
     "reviewNotes": [
-      "OCR 冲突：stem（A 路「ときに、日付を一日先に進めるようになりました。」/ B 路「ときに、日付を一日先に進めることになりました。」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
+      "B路'日付を一日先に進めることになりました'与A路'～ようになりました'两可（本文采用A路），不影响97题作答，待核对原卷"
     ],
     "explanationSource": "generated",
     "questionType": "single"
@@ -3340,10 +3493,10 @@
   {
     "id": "jp-3-2024-q087",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 87,
-    "stem": "読解・空欄補充\n．<u>読んで、□</u>の中に入れる最もよいものを、A・B・C・Dから一つ選びなさい。(2×5=10分)\nある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の話です。\nアメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る<u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でした。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。\n飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われました。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也就是説）、一日<u>98</u>のです。\nところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさんの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験できない船の旅となりました。\n読解・空欄補充\nつまり（也就是説）、一日<u>98</u>のです。",
+    "groupId": "jp-3-2024-g10",
+    "groupTitle": "完形填空·船旅",
+    "numberInGroup": 3,
+    "stem": "ある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の話です。\nアメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る<u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でした。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。\n飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われました。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也就是説）、一日<u>98</u>のです。\nところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさんの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験できない船の旅となりました。\n私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。\nつまり（也就是説）、一日<u>98</u>のです。",
     "options": [
       {
         "key": "A",
@@ -3364,30 +3517,30 @@
     ],
     "answerKey": "B",
     "answerText": "失った",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\n前文の『失われた一日』と一致し、『つまり、一日失ったのです』となります。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "也就是说，失去了一天。",
+    "explanation": "考点：上下文词汇（呼应后文）。选B：日期前拨一天即“失去一天”，「つまり、一日失ったのです」；后文明示「失われた１日」，前后呼应。排他：A得た（得到）/Cもらった（收到）/D残った（剩下）均与“日期被拨快、生日消失”的情节相反。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "阅读"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "完形填空·船旅",
       "position": 78
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q088",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 88,
-    "stem": "読解・空欄補充\n．<u>読んで、□</u>の中に入れる最もよいものを、A・B・C・Dから一つ選びなさい。(2×5=10分)\nある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の話です。\nアメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る<u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でした。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。\n飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われました。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也就是説）、一日<u>98</u>のです。\nところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさんの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験できない船の旅となりました。\n読解・空欄補充\nこれを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。",
+    "groupId": "jp-3-2024-g10",
+    "groupTitle": "完形填空·船旅",
+    "numberInGroup": 4,
+    "stem": "ある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の話です。\nアメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る<u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でした。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。\n飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われました。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也就是説）、一日<u>98</u>のです。\nところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさんの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験できない船の旅となりました。\n私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。\nこれを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。",
     "options": [
       {
         "key": "A",
@@ -3408,31 +3561,31 @@
     ],
     "answerKey": "A",
     "answerText": "ために",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\n『シックラーさんのためにパーティーを開く』が正しい用法です。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "船长知道后，觉得这实在太可怜了，便决定为西克拉女士举办派对，大家一起庆祝了她的生日。",
+    "explanation": "考点：「ために」表受益对象（为了……）。选A：「シックラーさんのためにパーティーを開く」为西克拉女士举办派对。排他：B「ように」前须接动词/形容词，“さんのように”不成立；C「ような」后须接名词，“像她那样的派对”不合情节；D「ことに」接续错误。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "阅读",
+      "ために"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "完形填空·船旅",
       "position": 79
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「そのシックラーさんの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。」/ B 路「そのシックラーさんの誕生日がきたま（碰巧）日付変更線を越えるときに失われた1日だったのです。」）",
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   },
   {
     "id": "jp-3-2024-q089",
     "category": "jp-3-2024",
-    "groupId": "jp-3-2024-g01",
-    "groupTitle": "理工大学（B）2024年12月6日",
-    "numberInGroup": 89,
-    "stem": "読解・空欄補充\n．<u>読んで、□</u>の中に入れる最もよいものを、A・B・C・Dから一つ選びなさい。(2×5=10分)\nある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の話です。\nアメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る<u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でした。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。\n飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われました。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也就是説）、一日<u>98</u>のです。\nところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさんの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験できない船の旅となりました。\n読解・空欄補充\n私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。",
+    "groupId": "jp-3-2024-g10",
+    "groupTitle": "完形填空·船旅",
+    "numberInGroup": 5,
+    "stem": "ある日、知人と喫茶店で話していた時、おもしろい話を聞きました。知人は大学時代に交換留学の機会を得て、9か月間アメリカの大学に留学したそうですが、その留学を終えて帰国する時、心に残る思い出ができたということです。以下、その知人の話です。\nアメリカに行くときは飛行機でしたが、帰りは船に乗ってみたくて、貨客船で帰る<u>96</u>。貨客船は基本的に貨物船ですが、乗客も11人まで乗せることのできる船でした。その貨客船に乗ってアメリカ西海岸の港を出て横浜に向かいました。\n飛行機なら到着時とかに時計を一度だけ調節するのが普通ですが、船旅では、港を出てから横浜に着くまで毎日寝る前に１時間時計を遅らせるように船員に言われました。言ってみれば（換句活説）、１日が25時間になったのです。<u>97</u>、日付変更線を越える（越過日期変更線）ときに、日付を一日先に進めるようになりました。つまり（也就是説）、一日<u>98</u>のです。\nところで、その船には小学校の教師を定年退職（退休）し、息子さんと一緒に日本へ旅行に行くシックラーさんという女性が乗っていました。そして、そのシックラーさんの誕生日がたまたま（碰巧）日付変更線を越えるときに失われた１日だったのです。これを知った船長が、それはあまりにもかわいそう（太可伶）だということで、シックラーさんの<u>99</u>パーティーを開くことにして、みんなでシックラーさんの誕生日を祝いました。おかげでみんな特別なパーティーを楽しむことができてなかなか経験できない船の旅となりました。\n私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。\n私は、この知人の話を聞いて、このような船旅も<u>100</u>と思いました。今は仕事で忙しくて時間の余裕がないが、私もいつか船旅をしてみたくなりました。",
     "options": [
       {
         "key": "A",
@@ -3453,20 +3606,21 @@
     ],
     "answerKey": "C",
     "answerText": "悪くない",
-    "translation": "",
-    "explanation": "> 🤖 答案由 AI 推得（卷面无答案，未经人工核对）\n\n船旅の話を聞いて『悪くない』と思い、自分もしてみたくなったという流れです。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "translation": "听了这位朋友的话，我觉得这样的船旅也不错。现在工作很忙没有时间，但我也想哪天去坐一次船。",
+    "explanation": "考点：双重否定「悪くない」（不错）。选C：听完故事觉得船旅“不坏/不错”，与后文“自己也想去坐一次”一致。排他：A悪い/B辛い/Dよくない均为否定评价，与后文想去的愿望矛盾。",
     "grammarPoints": [],
-    "tags": [],
+    "tags": [
+      "期末2024",
+      "阅读",
+      "双重否定"
+    ],
     "source": {
       "file": "jp-3-2024.md",
-      "group": "理工大学（B）2024年12月6日",
+      "group": "完形填空·船旅",
       "position": 80
     },
-    "answerProvenance": "generated",
+    "answerProvenance": "handwritten",
     "status": "needs_review",
-    "reviewNotes": [
-      "答案由 AI 推得（卷面无答案，未经人工核对）"
-    ],
     "explanationSource": "generated",
     "questionType": "single"
   }

@@ -7,7 +7,7 @@
  * 或题面是第44–50课作业、习题集、课堂测试的原句、同型句；
  * 单词题看 headword 是否出自第44–50课单词表。
  *
- * 首页「按范围练习」区从这里取按钮，刷题页用 URL 的 scope 参数过滤题目池。
+ * 题库页从这里读取范围配置，刷题页按 URL 中的分组与范围参数取交集。
  * 改动清单后跑 `npx vitest run src/config/scopeFilters.test.ts`，
  * 测试会逐条核对题号在对应题库里真实存在。
  */
@@ -23,6 +23,8 @@ export interface ScopeFilter {
   desc: string
   /** 范围内的题目 id（原卷题号顺序） */
   questionIds: string[]
+  /** 只在原题分组提供范围入口 */
+  groupOnly?: boolean
 }
 
 const JP_3_2022_FINAL: ScopeFilter = {
@@ -192,7 +194,8 @@ const homeworkIds = [
 function grammarScope(category: Category, ids: string[]): ScopeFilter {
   return {
     key: 'grammar-44-50',
-    label: '第44–50课语法专项',
+    label: '第44–50课范围',
+    groupOnly: true,
     desc: '按实际考点筛选分课题与复习题',
     questionIds: ids.map((id) => `${category}-${id}`),
   }

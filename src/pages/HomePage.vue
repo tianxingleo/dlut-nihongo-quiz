@@ -330,7 +330,7 @@ function startTagQuiz(tag: string) {
 function startGroupQuiz(
   groupId: string,
   mode: 'sequential' | 'random' | 'wrong' | 'untouched',
-  options?: { shuffle?: boolean; questionType?: string },
+  options?: { shuffle?: boolean; questionType?: string; scope?: string },
 ) {
   const s = groupStats.value[groupId]
   if (!s) return
@@ -342,6 +342,7 @@ function startGroupQuiz(
   }
   if (options?.shuffle) params.shuffle = '1'
   if (options?.questionType) params.questionType = options.questionType
+  if (options?.scope) params.scope = options.scope
   if (mode === 'wrong' && s.wrongIds.length > 0) {
     params.ids = s.wrongIds.join(',')
   } else if (mode === 'untouched' && s.untouchedIds.length > 0) {
@@ -442,12 +443,31 @@ function handleResetGroup(groupId: string) {
 
 const meta = computed(() => getCategoryMeta(activeCategory.value))
 
-/** 当前分类配置的范围筛选（往年卷的期末范围子集），没有就是空数组 */
 const scopeFilters = computed(() => getScopeFilters(activeCategory.value))
+const bankScopeFilters = computed(() => scopeFilters.value.filter((scope) => !scope.groupOnly))
+const groupScopes = computed(() => {
+  const byGroup = new Map<string, { key: string; label: string; count: number }[]>()
+  for (const scope of scopeFilters.value) {
+    const ids = new Set(scope.questionIds)
+    const counts = new Map<string, number>()
+    for (const question of questions.value) {
+      if (ids.has(question.id)) {
+        counts.set(question.groupId, (counts.get(question.groupId) ?? 0) + 1)
+      }
+    }
+    for (const [groupId, count] of counts) {
+      const groupScope = { key: scope.key, label: scope.label, count }
+      const scopes = byGroup.get(groupId)
+      if (scopes) scopes.push(groupScope)
+      else byGroup.set(groupId, [groupScope])
+    }
+  }
+  return byGroup
+})
 /** 每个范围内的错题/未做数：全科统计与范围取交集 */
 const scopeCounts = computed(() => {
   const counts: Record<string, { wrong: number; untouched: number }> = {}
-  for (const scope of scopeFilters.value) {
+  for (const scope of bankScopeFilters.value) {
     const set = new Set(scope.questionIds)
     counts[scope.key] = {
       wrong: wrongIds.value.filter((id) => set.has(id)).length,
@@ -642,9 +662,9 @@ const groupViewHint = computed(() => {
       </div>
     </section>
 
-    <section v-if="scopeFilters.length > 0" class="section">
+    <section v-if="bankScopeFilters.length > 0" class="section">
       <h2>按范围练习</h2>
-      <div v-for="scope in scopeFilters" :key="scope.key" class="full-set-bar">
+      <div v-for="scope in bankScopeFilters" :key="scope.key" class="full-set-bar">
         <div class="full-set-info">
           <h2>{{ scope.label }}</h2>
           <p class="full-set-desc">{{ scope.desc }} · {{ scope.questionIds.length }} 题</p>
@@ -856,6 +876,14 @@ const groupViewHint = computed(() => {
               @click="startGroupQuiz(g.groupId, 'sequential', { questionType: 'fill' })"
             >
               填空题
+            </button>
+            <button
+              v-for="scope in groupScopes.get(g.groupId)"
+              :key="scope.key"
+              class="btn btn-outline btn-sm"
+              @click="startGroupQuiz(g.groupId, 'sequential', { scope: scope.key })"
+            >
+              刷{{ scope.label }}（{{ scope.count }}题）
             </button>
             <ActionMenuButton
               variant="danger"

@@ -82,9 +82,8 @@ export const ENTRIES: EntryMeta[] = [
     key: 'jp-3',
     name: '综合日语3',
     icon: '组',
-    desc: '第44–50课语法与单词 · 习题集 · 学习通练习 · 2022/2024期末',
+    desc: '第37–43课单词 · 第44–50课期末单词 · 习题集 · 学习通练习 · 2022/2024期末',
     papers: [
-      'japanese3-final-grammar',
       'japanese3',
       'japanese3-final-vocabulary',
       'jp-3-2022',

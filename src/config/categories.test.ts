@@ -27,7 +27,6 @@ describe('CATEGORIES config', () => {
       'japanese3',
       'japanese3-classroom-grammar',
       'japanese3-classroom-words',
-      'japanese3-final-grammar',
       'japanese3-final-vocabulary',
       'japanese3-homework',
       'japanese3-n3',

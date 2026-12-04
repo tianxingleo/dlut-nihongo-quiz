@@ -21,27 +21,33 @@ async function controlled(page: Page) {
     .toBe(true)
 }
 
-test('综合日语3可一键练习自编语法，并在学习通作业使用专项与改编单选', async ({ page }) => {
-  await page.goto('#/jp-3')
-  await page.getByRole('link', { name: '开始第44–50课语法专项' }).click()
-  await expect(page).toHaveURL(/category=japanese3-final-grammar/)
-  await expect(page.getByRole('radio')).toHaveCount(4)
-
-  await page.goto('#/home?category=japanese3-homework')
-  await page.getByRole('button', { name: '确认离开' }).click()
-  const scope = page.locator('.full-set-bar').filter({ hasText: '第44–50课语法专项' })
-  await expect(scope).toContainText('70 题')
-  await scope.getByRole('button', { name: '顺序', exact: true }).click()
+test('习题集的两组复习各自提供第44–50课范围按钮', async ({ page }) => {
+  await page.goto('#/home?category=japanese3-workbook')
+  await expect(page.getByRole('heading', { name: '按范围练习' })).toHaveCount(0)
+  const review43 = page.locator('.group-card').filter({ hasText: '复习（43～50课）' })
+  const review26 = page.locator('.group-card').filter({ hasText: '复习（26～50课）' })
+  await expect(review43.getByRole('button', { name: '刷第44–50课范围（45题）' })).toBeVisible()
+  await review26.getByRole('button', { name: '刷第44–50课范围（19题）' }).click()
+  await expect(page).toHaveURL(/group=review-26/)
   await expect(page).toHaveURL(/scope=grammar-44-50/)
-  await expect(page.locator('.q-stem')).toContainText('カレーライス')
+  await expect(page.getByRole('progressbar')).toHaveAccessibleName(/共 19 题/)
+  await expect(page.locator('.q-stem')).toContainText('変なにおい')
+})
 
-  await page.goto('#/quiz?category=japanese3-homework&group=review-l')
-  await page.getByRole('button', { name: '确认离开' }).click()
+test('学习通作业的復習L和総復習各自提供范围按钮并保留改编单选', async ({ page }) => {
+  await page.goto('#/home?category=japanese3-homework')
+  await expect(page.getByRole('heading', { name: '按范围练习' })).toHaveCount(0)
+  const reviewL = page.locator('.group-card').filter({ hasText: '復習L' })
+  const final = page.locator('.group-card').filter({ hasText: '総復習' })
+  await expect(final.getByRole('button', { name: '刷第44–50课范围（15题）' })).toBeVisible()
+  await reviewL.getByRole('button', { name: '刷第44–50课范围（27题）' }).click()
+  await expect(page).toHaveURL(/group=review-l/)
+  await expect(page).toHaveURL(/scope=grammar-44-50/)
+  await expect(page.getByRole('progressbar')).toHaveAccessibleName(/共 27 题/)
   await expect(page.locator('.q-stem')).toContainText('変な におい')
   await page.getByRole('radio', { name: /① が.*② が/ }).click()
   await page.getByRole('button', { name: '提交答案' }).click()
   await expect(page.locator('.result-badge')).toHaveText('正确')
-  await expect(page.getByRole('button', { name: '下一题', exact: true })).toBeVisible()
 })
 
 test('全库搜索按需加载索引和题库，首页与仪表盘统计一致', async ({ page }) => {

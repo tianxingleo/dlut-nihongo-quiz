@@ -32,7 +32,6 @@ const banks = [
   ...[
     'japanese3-classroom-words',
     'japanese3-classroom-grammar',
-    'japanese3-final-grammar',
     'japanese3-final-vocabulary',
     'computer-2021-final',
     'computer-2024-final',
