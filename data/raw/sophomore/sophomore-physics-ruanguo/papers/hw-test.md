@@ -34,6 +34,8 @@ $v(t) = dx/dt = 9.60t - 0.600t^5 = t(9.60 - 0.600t^4) = 0$ 得 $t = 0$ 或 $t^4 
 
 (Test 3) Figure 1 shows two concentric rings, of radii $R$ and $R' = 3.00R$, that lie on the same plane. Point $P$ lies on the central z axis, at distance $D = 2.00R$ from the center of the rings. The smaller ring has uniformly distributed charge $+Q$. In terms of $Q$, what is the uniformly distributed charge on the larger ring if the net electric field at $P$ is zero? [原卷附图：hw_test.pdf Figure 1]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/hw-test-01.webp)
+
 #### 答案与解析
 
 **正确答案：$Q' = -(13/5)^{3/2}Q \approx -4.19Q$。**
@@ -45,6 +47,8 @@ $v(t) = dx/dt = 9.60t - 0.600t^5 = t(9.60 - 0.600t^4) = 0$ 得 $t = 0$ 或 $t^4 
 #### 题目
 
 (Test 4) For the circuit shown in Figure 2 find the reading of the idealized ammeter (i.e. the current) if the battery has an internal resistance of $3.26\ \Omega$. (Figure 2: the middle branch contains a 25.0 V battery, an $18.0\ \Omega$ resistor and the ammeter in series; the top branch is a $45.0\ \Omega$ resistor and the bottom branch is a $15.0\ \Omega$ resistor, both connected across the middle branch.) [原卷附图：hw_test.pdf Figure 2]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/hw-test-02.webp)
 
 #### 答案与解析
 

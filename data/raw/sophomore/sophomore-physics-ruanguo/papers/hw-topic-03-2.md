@@ -10,6 +10,8 @@
 
 (Topic 03.2-1) Find the magnetic field produced by the wire with current at point $O$ (see Fig.3), if $I = 5.0\ \mathrm{A}$, $R = 120\ \mathrm{mm}$, and the angle $2\varphi = 90^\circ$. (The wire is a closed loop consisting of a circular arc of radius $R$ spanning the angle $2\pi - 2\varphi$ plus a straight chord closing the gap; $O$ is the arc center.) [原卷附图：hw_topic_03-2.pdf Figure 1（题中称 Fig.3）]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/hw-topic-03-2-01.webp)
+
 #### 答案与解析
 
 **正确答案：$B = (\pi - \varphi + \tan\varphi)\mu_0 I/(2\pi R) = 28\ \mu\mathrm{T}$（方向垂直纸面）。**

@@ -58,6 +58,8 @@
 
 (Topic 03.1-5) Find the potential difference between A and B of the circuit shown on Fig.1 if the emf is equal to $\mathcal{E} = 110\ \mathrm{V}$ and the capacitance ratio $C_2/C_1 = \eta = 2.0$. (Fig.1: two $C_1$ in series on the top rail, two $C_2$ shunting to the bottom rail; A is the top-right node, B is the bottom-right node.) [原卷附图：hw_topic_03-1.pdf Figure 1]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/hw-topic-03-1-01.webp)
+
 #### 答案与解析
 
 **正确答案：$V_{AB} = \mathcal{E}/(1 + 3\eta + \eta^2) = 10\ \mathrm{V}$。**
@@ -70,6 +72,8 @@
 
 (Topic 03.1-6) Calculate the potential energy of a system of point charges located at the corners of a square with the side $a$ (see Fig.2: $+q$ at top-left, $-q$ at top-right, $-q$ at bottom-left, $+q$ at bottom-right). [原卷附图：hw_topic_03-1.pdf Figure 2]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/hw-topic-03-1-02.webp)
+
 #### 答案与解析
 
 **正确答案：$U = (\sqrt{2} - 4)q^2/(4\pi\varepsilon_0 a)$。**
@@ -81,6 +85,8 @@
 #### 题目
 
 (Topic 03.1-7, ADVANCED LEVEL) Fig.4 shows a generic electric quadrupole. It consists of two dipoles with dipole moments that are equal in magnitude but opposite in direction. Find the value of $E$ on the axis of the quadrupole for a point $P$ a distance $z$ from its center (assume $z \gg d$). Introduce the quadrupole moment $Q = 2qd^2$ into your answer by the corresponding substitution of quantities. (Fig.4: linear quadrupole $+q$ at $x = -d$, $-2q$ at center, $+q$ at $x = +d$.) [原卷附图：hw_topic_03-1.pdf Figure 4]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/hw-topic-03-1-03.webp)
 
 #### 答案与解析
 

@@ -82,6 +82,8 @@ $A = \{1,2,3\}$ 上关系 $R =$＿＿＿时，$R$ 既是对称的又是反对称
 
 偏序集 $\langle A, R_{\le} \rangle$ 的哈斯图为：$a$ 在最下；$b, c$ 在 $a$ 上层；$d, e$ 在 $b$ 上层；$f, g$ 在 $c$ 上层[原卷附图：试卷九哈斯图]。则 $R_{\le} =$＿＿＿。
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-09-01.webp)
+
 #### 答案与解析
 
 **正确答案：$\{\langle a,b \rangle, \langle a,d \rangle, \langle a,e \rangle, \langle b,d \rangle, \langle b,e \rangle, \langle a,c \rangle, \langle a,f \rangle, \langle a,g \rangle, \langle c,f \rangle, \langle c,g \rangle\}$（另含 $7$ 个自反对）**
@@ -260,6 +262,8 @@ $A$ 上的二元关系是 $A \times A$ 的子集，$|A \times A| = n^2$，子集
 
 设 $r$ 为集合 $A$ 上的相容关系，其简化关系图为：左三角形 $x_1x_2x_3$、右三角形 $x_2x_4x_5$ 共用顶点 $x_2$，另有边 $x_3x_4$[原卷附图：试卷九相容图]。[I] $r$ 产生的最大相容类为（多选）（ ）。
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-09-02.webp)
+
 A. $\{x_1,x_2\}$
 B. $\{x_1,x_2,x_3\}$
 C. $\{x_4,x_5\}$
@@ -293,6 +297,10 @@ D. $\{\{x_1,x_2\}, \{x_3\}, \{x_4,x_5\}\}$
 #### 题目
 
 集合 $A = \{1,2,3,4\}$ 上的偏序关系图为：四结点各有自环，另有边 $1 \to 2$，$3 \to 1$，$3 \to 2$，$3 \to 4$，$1 \to 4$[原卷附图：试卷九偏序图]。则它的哈斯图为（ ）。四个选项分别为：A 为 $3$ 在下、$1$ 居中、$2$ 与 $4$ 在上的 Y 形；B 为交叉形；C 为 $3$-$1$-$4$-$2$ 垂直链；D 为 $4$ 在下的 V 形[原卷附图：试卷九哈斯图选项]。
+
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-09-03a.webp)
+
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-09-03b.webp)
 
 A. Y 形图（$3$ 下、$1$ 中、$2$ 与 $4$ 上）
 B. 交叉形图

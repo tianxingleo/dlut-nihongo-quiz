@@ -22,6 +22,8 @@
 
 集合 $A$，$B$，$C$ 的文氏图中，阴影部分为仅属于 $B$ 的区域与仅属于 $C$ 的区域（两处均不含 $A$ 的部分）[原卷附图：试卷一文氏图]。阴影部分的集合表达式为＿＿＿。
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-01.webp)
+
 #### 答案与解析
 
 **正确答案：$(B \oplus C) - A$**
@@ -70,6 +72,8 @@
 
 设 $A = \{1,2,3,4\}$，$A$ 上关系 $R = \{\langle 1,2 \rangle, \langle 2,1 \rangle, \langle 2,3 \rangle, \langle 3,4 \rangle\}$（由原卷关系图读出，图中有边 $1 \to 2$，$2 \to 1$，$2 \to 3$，$3 \to 4$）[原卷附图：试卷一关系图]，则 $R^2 =$＿＿＿。
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-02.webp)
+
 #### 答案与解析
 
 **正确答案：$\{\langle 1,1 \rangle, \langle 1,3 \rangle, \langle 2,2 \rangle, \langle 2,4 \rangle\}$**
@@ -82,6 +86,8 @@ $R^2 = R \circ R$ 由长度为 $2$ 的通路决定：$1 \to 2 \to 1$ 得 $\langl
 
 设 $A = \{a,b,c,d\}$，其上偏序关系 $R$ 的哈斯图为菱形：$a$ 在最下，$b$ 与 $c$ 在中间层，$d$ 在最上[原卷附图：试卷一哈斯图]，则 $R =$＿＿＿。
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-03.webp)
+
 #### 答案与解析
 
 **正确答案：$\{\langle a,b \rangle, \langle a,c \rangle, \langle a,d \rangle, \langle b,d \rangle, \langle c,d \rangle\} \cup I_A$**
@@ -93,6 +99,8 @@ $R^2 = R \circ R$ 由长度为 $2$ 的通路决定：$1 \to 2 \to 1$ 得 $\langl
 #### 题目
 
 无向图 $G$ 的顶点为 $a, b, c, d, e$，边为 $ac, ad, bc, cd, de$（$a$ 在顶部连 $c, d$；$b$ 在左侧连 $c$；$c, d$ 在底部相连；$e$ 在右侧连 $d$）[原卷附图：试卷一无向图]，则 $G$ 的补图为＿＿＿。
+
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-04.webp)
 
 #### 答案与解析
 
@@ -126,6 +134,8 @@ $a$ 行与 $a$ 列均为原序，故 $a$ 是幺元。该运算表是 $4$ 阶循�
 #### 题目
 
 下图所示的三个偏序集(a)(b)(c)中：(a)为菱形下方再悬挂一个与左右两结点都相连的底结点；(b)为顶部带三分支、中部菱形、底部两结点交叉连接的复杂偏序集；(c)为立方体形八元偏序集[原卷附图：试卷一格判断三图]。其中是格的为＿＿＿。
+
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-05.webp)
 
 #### 答案与解析
 
@@ -226,6 +236,8 @@ $R$ 按子集基数分类，是等价关系，商集有 $5$ 个等价类（基�
 
 设 $A = \{\Phi, \{1\}, \{1,3\}, \{1,2,3\}\}$，则 $A$ 上包含关系"$\subseteq$"的哈斯图为（ ）。四个选项的图形分别为：A 为菱形；B 为带水平交叉边的菱形；C 为四结点垂直链；D 为带垂直连线的菱形[原卷附图：试卷一选择6哈斯图]。
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-06.webp)
+
 A. 菱形图
 B. 带水平边的菱形图
 C. 四结点垂直链
@@ -260,6 +272,8 @@ A 项：$f(x) = 2x$ 既单又满，是 $I$ 到 $E$ 的双射。B 项：值域只
 
 有向图顶点为 $v_1, v_2, v_3, v_4$，边为：$v_1$ 上的环，$v_1 \to v_3$，$v_1 \to v_4$，$v_2 \to v_1$，$v_3 \to v_2$，$v_4 \to v_1$，$v_4 \to v_3$[原卷附图：试卷一有向图]。图中从 $v_1$ 到 $v_3$ 长度为 $3$ 的通路有（ ）条。
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-07.webp)
+
 A. $0$
 B. $1$
 C. $2$
@@ -276,6 +290,8 @@ D. $3$
 #### 题目
 
 下图中既不是 Eular 图，也不是 Hamilton 图的图是（ ）。四个选项分别为：A 为三角形；B 为三角形与菱形共用一个顶点连接而成的图；C 为蝴蝶形图（左右两个三角形共用中间顶点）；D 为正方形加两条对角线（对角线交点为第五个顶点）[原卷附图：试卷一欧拉哈密顿四图]。
+
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-08.webp)
 
 A. 三角形
 B. 三角形与菱形共点连接图
@@ -388,6 +404,8 @@ $G = \langle V, E \rangle$（$|V| = v$，$|E| = e$）是每一个面至少由 $k
 #### 题目
 
 赋权无向图表示七个城市 $v_1, v_2, \cdots, v_7$ 及它们之间直接通信线路造价，边权为：$v_1v_2 = 20$，$v_2v_3 = 15$，$v_3v_4 = 3$，$v_4v_5 = 17$，$v_5v_6 = 28$，$v_1v_6 = 23$，$v_1v_7 = 1$，$v_2v_7 = 4$，$v_3v_7 = 9$，$v_4v_7 = 16$，$v_5v_7 = 25$，$v_6v_7 = 36$[原卷附图：试卷一赋权图]。试给出一个设计方案，使得各城市之间能够通信而且总造价最小。（9分）
+
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-09.webp)
 
 #### 答案与解析
 

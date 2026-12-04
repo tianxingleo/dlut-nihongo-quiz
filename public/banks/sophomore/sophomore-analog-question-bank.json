@@ -230,7 +230,7 @@
     "groupId": "sophomore-analog-midterm-2015",
     "groupTitle": "2015 年期中真题",
     "numberInGroup": 10,
-    "stem": "（原卷第 2 大题，5%）$E_1=40\\mathrm{V}$，$E_2=20\\mathrm{V}$，$R_1=R_2=4\\Omega$，$R_3=13\\Omega$，试用戴维宁定理求电流 $I_3$。[原卷附图：2015模电期中.pdf 第 2 页，$E_1$ 与 $R_1$ 串联支路、$E_2$ 与 $R_2$ 串联支路并联后接负载 $R_3$，两电源正极均在上方]",
+    "stem": "（原卷第 2 大题，5%）$E_1=40\\mathrm{V}$，$E_2=20\\mathrm{V}$，$R_1=R_2=4\\Omega$，$R_3=13\\Omega$，试用戴维宁定理求电流 $I_3$。[原卷附图：2015模电期中.pdf 第 2 页，$E_1$ 与 $R_1$ 串联支路、$E_2$ 与 $R_2$ 串联支路并联后接负载 $R_3$，两电源正极均在上方]\n![原卷附图](./banks/sophomore/img/sophomore-analog/midterm-2015-01.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$I_3=2\\mathrm{A}$（方向与图示参考方向一致）",

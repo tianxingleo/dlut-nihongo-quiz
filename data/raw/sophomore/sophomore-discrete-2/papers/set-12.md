@@ -343,6 +343,8 @@ $K = \{1,2,5,10,11,22,55,110\}$ 是 $110$ 的所有整因子的集合，证明�
 
 **正确答案：先证 $\langle K, \mid \rangle$ 是分配格（Hass 图为八元布尔格，不含 $M_3$、$N_5$ 子格），再证每元有补元，证明如下**
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-12-01.webp)
+
 （1）$\langle K, \mathrm{LCM}, \mathrm{GCD}, ' \rangle$ 是由格 $\langle K, \mid \rangle$ 诱导的。$110 = 2 \times 5 \times 11$ 无平方因子，Hass 图为八元立方体（底层 $1$，中层 $2, 5, 11$ 与 $10, 22, 55$，顶层 $110$）[原卷附图：卷十二哈斯图]，不含与五元格 $M_3$、$N_5$ 同构的子格，故 $\langle K, \mid \rangle$ 是分配格。（2）$\forall x \in K$，取 $x' = 110/x$，则 $\mathrm{LCM}(x,x') = 110$，$\mathrm{GCD}(x,x') = 1$（如 $22' = 5$，$\mathrm{LCM}(22,5) = 110$，$\mathrm{GCD}(22,5) = 1$），即每元有补元。故 $\langle K, \mathrm{LCM}, \mathrm{GCD}, ' \rangle$ 是有补分配格，即布尔代数。
 
 ## 题组五：布尔表达式（共1题）

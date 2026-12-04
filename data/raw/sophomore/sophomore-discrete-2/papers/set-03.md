@@ -38,6 +38,8 @@ $s(R) = R \cup R^{-1}$。$R$ 中缺少逆对的序偶是 $\langle a,b \rangle$ �
 
 **正确答案：$T = \{\langle 2,1 \rangle, \langle 3,1 \rangle, \langle 5,1 \rangle, \langle 4,2 \rangle, \langle 6,2 \rangle, \langle 6,3 \rangle\}$；关系图为 $6$ 个结点带上述 $6$ 条有向边（$2 \to 1$，$3 \to 1$，$5 \to 1$，$4 \to 2$，$6 \to 2$，$6 \to 3$）[原卷附图：试卷三关系图]；$T$ 具有反自反性与反对称性**
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-03-01.webp)
+
 $x/y$ 为素数要求 $y$ 整除 $x$ 且商为素数：$2/1, 3/1, 5/1, 4/2, 6/2, 6/3$ 满足，其余皆不满足。$T$ 无自环故反自反；无互逆边对故反对称；$\langle 6,3 \rangle, \langle 3,1 \rangle \in T$ 但 $\langle 6,1 \rangle \notin T$（$6$ 非素数），故不传递。
 
 ### 第4题
@@ -211,6 +213,8 @@ A 项是开口向下的抛物线，既非单射也非满射。B 项：$\ln x$ �
 #### 题目
 
 设 $S = \{1,2,3\}$，$R$ 为 $S$ 上的关系，其关系图为三个结点各带一个自环且无其他边[原卷附图：试卷三关系图]。则 $R$ 具有（ ）的性质。
+
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-03-02.webp)
 
 A. 自反、对称、传递
 B. 什么性质也没有

@@ -82,6 +82,8 @@
 
 (Topic 02.7) Two bars are placed next to each other on the inclined plane (with the angle of inclination $\alpha$), as shown on Fig.1 (bar 1 below, bar 2 above). The masses of the bars are $m_1$ and $m_2$, and the friction coefficients are $k_1$ and $k_2$ ($k_1 > k_2$), respectively. Find (a) the reaction forces which the bars exert on each other in the process of motion; (b) the minimal value of the angle $\alpha$ at which the bars start sliding down. [原卷附图：hw_topic_02.pdf Figure 1]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/hw-topic-02-01.webp)
+
 #### 答案与解析
 
 **正确答案：(a) $F = (k_1 - k_2)m_1 m_2 g\cos\alpha/(m_1 + m_2)$；(b) $\tan\alpha_{\min} = (k_1 m_1 + k_2 m_2)/(m_1 + m_2)$。**
@@ -93,6 +95,8 @@
 #### 题目
 
 (Topic 02.8) A bar of mass $m$ is pulled up along the inclined plane (with the angle of inclination $\alpha$) by means of a thread (see Fig.2). The coefficient of kinetic friction is equal to $k$. Find the angle $\beta$ (in respect to the inclined plane surface) so that the tension of the thread is minimal. [原卷附图：hw_topic_02.pdf Figure 2]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/hw-topic-02-02.webp)
 
 #### 答案与解析
 
