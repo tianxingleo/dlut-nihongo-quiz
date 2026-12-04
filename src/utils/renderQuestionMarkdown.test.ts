@@ -45,4 +45,13 @@ describe('computer question rendering', () => {
     expect(html).not.toContain('<script')
     expect(html).toContain('题目')
   })
+
+  it('renders LaTeX bracket delimiters and leaves fenced examples unchanged', () => {
+    const html = renderQuestionMarkdown(
+      '行内 \\(x^2\\)\n\n\\[\n\\frac{1}{2}\n\\]\n\n```tex\n\\(y\\)\n```',
+    )
+    expect(html.match(/class="katex"/g)).toHaveLength(2)
+    expect(html).toContain('class="katex-display"')
+    expect(html).toContain('<code class="language-tex">\\(y\\)')
+  })
 })

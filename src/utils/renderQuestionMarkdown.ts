@@ -1,4 +1,5 @@
 import { Marked } from 'marked'
+import katex from 'katex'
 import markedKatex from 'marked-katex-extension'
 import { sanitizeHtml } from './renderMarkdown'
 import 'katex/dist/katex.min.css'
@@ -8,6 +9,27 @@ renderer.use(markedKatex({ throwOnError: false, nonStandard: true }))
 // MIPS register names use a literal dollar sign; two registers are not a math span.
 renderer.use({
   extensions: [
+    {
+      name: 'latexDelimiters',
+      level: 'inline',
+      start: (source) => {
+        const index = source.search(/\\(?:\(|\[)/)
+        if (index !== -1) return index
+      },
+      tokenizer(source) {
+        const match = /^\\\(([\s\S]+?)\\\)|^\\\[([\s\S]+?)\\\]/.exec(source)
+        if (match) {
+          return {
+            type: 'latexDelimiters',
+            raw: match[0],
+            text: (match[1] ?? match[2]).trim(),
+            displayMode: match[2] !== undefined,
+          }
+        }
+      },
+      renderer: (token) =>
+        katex.renderToString(token.text, { displayMode: token.displayMode, throwOnError: false }),
+    },
     {
       name: 'mipsRegister',
       level: 'inline',
