@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { dirname, resolve } from 'node:path'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
-const swPath = resolve(__dirname, '../dist/sw.js')
+const swPath = resolve(__dirname, '../../dist/sw.js')
 
 try {
   const version = `${Date.now()}`

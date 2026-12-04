@@ -1,16 +1,13 @@
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { CATEGORIES } from '../src/config/categories'
-import type { Question } from '../src/types/question'
+import { CATEGORIES, isHiddenQuestionGroup } from '../../src/config/categories'
+import type { Question } from '../../src/types/question'
 
 export function generateQuestionCatalog() {
   const ids = new Set<string>()
   const explanations: Record<string, string> = {}
-  const banks = CATEGORIES.map(({ key: category, bankFile, subBanks }) => {
+  const banks = CATEGORIES.map(({ key: category, bankFile }) => {
     const questions: Question[] = JSON.parse(readFileSync(resolve('public', bankFile), 'utf8'))
-    const hiddenGroups = new Set(
-      subBanks?.filter((bank) => bank.requireUnlock).flatMap((bank) => bank.groupOrder),
-    )
     return {
       category,
       bankFile,
@@ -21,7 +18,7 @@ export function generateQuestionCatalog() {
           throw new Error(`题目归属错误：${q.id} / ${q.category} / ${category}`)
         ids.add(q.id)
         if (q.explanation) explanations[q.id] = q.explanation
-        return { ...q, category, hidden: hiddenGroups.has(q.groupId) }
+        return { ...q, category, hidden: isHiddenQuestionGroup(category, q.groupId) }
       }),
     }
   })

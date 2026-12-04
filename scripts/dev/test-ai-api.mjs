@@ -3,7 +3,7 @@
  *
  * 使用 .env 中的配置测试 DeepSeek API 连接
  * 支持 Anthropic 格式和 OpenAI 格式
- * 用法: node scripts/test-ai-api.mjs
+ * 用法: node scripts/dev/test-ai-api.mjs
  */
 import fs from 'fs'
 import path from 'path'
@@ -13,7 +13,7 @@ const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
 
 // 加载 .env
-const envPath = path.resolve(__dirname, '../.env')
+const envPath = path.resolve(__dirname, '../../.env')
 const envOverrides = {}
 if (fs.existsSync(envPath)) {
   for (const line of fs.readFileSync(envPath, 'utf-8').split('\n')) {

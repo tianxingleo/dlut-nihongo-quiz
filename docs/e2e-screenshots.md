@@ -13,20 +13,20 @@ npm run dev                                  # 默认 http://localhost:5173
 npm i --no-save playwright-core
 
 # 3) 拍图（13 张 → docs/screenshots/e2e-*.jpg）
-node scripts/e2e-screenshots.mjs
+node scripts/dev/e2e-screenshots.mjs
 ```
 
 想看着它点：
 
 ```bash
-node scripts/e2e-screenshots.mjs --headed
+node scripts/dev/e2e-screenshots.mjs --headed
 ```
 
 拍线上站点 / 换成别的卷：
 
 ```bash
-node scripts/e2e-screenshots.mjs --base https://tianxingleo.top/dlut-nihongo-quiz/
-node scripts/e2e-screenshots.mjs --entry-key marxism --paper 马原试卷5
+node scripts/dev/e2e-screenshots.mjs --base https://tianxingleo.top/dlut-nihongo-quiz/
+node scripts/dev/e2e-screenshots.mjs --entry-key marxism --paper 马原试卷5
 ```
 
 > **为什么不写进 `package.json`**：截图是本地人工验证，不该让 CI 的 `npm ci` 多装几十 MB。

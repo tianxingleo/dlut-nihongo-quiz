@@ -3,10 +3,10 @@
  *
  * 用法（先起站点，再跑脚本）：
  *   npm run dev                                   # 另开一个终端，默认 http://localhost:5173
- *   node scripts/e2e-screenshots.mjs              # 截图落到 docs/screenshots/e2e-*.png
- *   node scripts/e2e-screenshots.mjs --headed      # 想看着它跑
- *   node scripts/e2e-screenshots.mjs --mobile-only # 只拍手机视口
- *   node scripts/e2e-screenshots.mjs --base https://tianxingleo.top/dlut-nihongo-quiz/
+ *   node scripts/dev/e2e-screenshots.mjs              # 截图落到 docs/screenshots/e2e-*.png
+ *   node scripts/dev/e2e-screenshots.mjs --headed      # 想看着它跑
+ *   node scripts/dev/e2e-screenshots.mjs --mobile-only # 只拍手机视口
+ *   node scripts/dev/e2e-screenshots.mjs --base https://tianxingleo.top/dlut-nihongo-quiz/
  *
  * 依赖：本脚本**不写进 package.json**（避免给 CI 的 npm ci 加几十 MB 依赖），
  * 需要自己装一次浏览器驱动（浏览器本体一般已经在 ms-playwright 里了）：

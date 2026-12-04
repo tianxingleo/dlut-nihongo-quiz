@@ -2,7 +2,7 @@ import { defineConfig, type Plugin } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { generateQuestionCatalog } from './scripts/generate-question-catalog'
+import { generateQuestionCatalog } from './scripts/build/generate-question-catalog'
 
 // 读取 package.json 的版本号
 const packageJson = JSON.parse(readFileSync(resolve(process.cwd(), 'package.json'), 'utf8'))
