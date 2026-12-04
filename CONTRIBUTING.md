@@ -33,8 +33,8 @@
 git clone https://github.com/<your-name>/dlut-nihongo-quiz.git
 cd dlut-nihongo-quiz
 
-# 2. 安装依赖（需 Node.js 18+，CI 使用 Node 24）
-npm install
+# 2. 安装依赖（使用与持续集成环境一致的 Node.js 24）
+npm ci
 
 # 3. 启动 dev server
 npm run dev
@@ -42,7 +42,7 @@ npm run dev
 # 4. 改代码、加题目...
 
 # 5. 本地全套验证（提交前都跑一遍）
-npm run test           # 单元测试（vitest）
+npm run test           # 应用与题库解析测试
 npm run audit:banks    # 题库 schema + 内部去重检查
 npm run format:check   # Prettier 风格检查
 npm run build          # 类型检查 + 生产构建

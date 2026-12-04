@@ -65,7 +65,7 @@
 ```bash
 git clone https://github.com/tianxingleo/dlut-nihongo-quiz.git
 cd dlut-nihongo-quiz
-npm install
+npm ci
 npm run dev          # http://localhost:5173/
 ```
 
@@ -137,7 +137,7 @@ A Vue 3 + Vite + TypeScript + Dexie single-page quiz app built for final-exam re
 
 **Live:** https://tianxingleo.top/dlut-nihongo-quiz/
 
-**Run locally:** `git clone`, `npm install`, `npm run dev` (Node 18+, CI uses 24).
+**Run locally:** `git clone`, `npm ci`, `npm run dev` (Node.js 24).
 
 **Question bank:** For generated banks, Markdown and structured JSON under `data/raw/` are the sources of truth; `npm run parse:*` scripts generate the runtime JSON. Do not edit those generated files by hand. The Japanese 3 vocabulary bank is maintained directly in `public/japanese3-question-bank.json`; its Markdown is a source archive.
 
