@@ -720,6 +720,11 @@ const dragOpacity = computed(() => {
   max-width: 100%;
   height: auto;
 }
+.exp-text :deep(img),
+.q-explanation :deep(img) {
+  max-width: 100%;
+  height: auto;
+}
 .q-stem :deep(strong) {
   font-weight: 700;
   color: var(--text-primary);
