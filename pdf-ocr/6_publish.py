@@ -188,6 +188,7 @@ def patch_categories_array(text: str, key: str, meta: dict, order: dict) -> tupl
     if re.search(rf"(?m)^    key: '{re.escape(key)}',$", text):
         return text, "已存在"
     quote = lambda value: str(value).replace("\\", "\\\\").replace("'", "\\'")  # noqa: E731
+    bank_file = str(meta.get("bankFile") or f"{key}-question-bank.json")
     block = (
         "  {\n"
         f"    key: '{key}',\n"
@@ -195,7 +196,7 @@ def patch_categories_array(text: str, key: str, meta: dict, order: dict) -> tupl
         f"    long: '{quote(meta['long'])}',\n"
         f"    desc: '{quote(meta['desc'])}',\n"
         f"    icon: '{quote(meta['icon'])}',\n"
-        f"    bankFile: '{key}-question-bank.json',\n"
+        f"    bankFile: '{bank_file}',\n"
         f"    groupViewTitle: '{quote(meta['groupViewTitle'])}',\n"
         f"    groupViewHint: '{quote(meta['groupViewHint'])}',\n"
         "  },\n"
@@ -214,6 +215,9 @@ def patch_course_tree(text: str, key: str, meta: dict, order: dict) -> tuple[str
 
     以前第 3 种情况直接报错"请手动往 courseTree.ts 加叶子" —— 那是把工具该干的活推给人。
     位置规则与 CATEGORIES 一致，**保证侧栏顺序和「选择试卷」区顺序相同**。
+
+    只支持顶层分组：`--course-group` 不要指向嵌套子分组（children 结尾按顶层
+    缩进锚定，嵌套分组的叶子会被挂错层；嵌套树由调用方整体重建）。
     """
     leaf_re = re.compile(r"(?m)^      \{\n        type: 'leaf',\n        key: '([^']+)',")
     remove_re = re.compile(
@@ -332,9 +336,19 @@ def patch_meta_keys(text: str, key: str, meta: dict, order: dict) -> tuple[str, 
     数组**单行**时按单行插入、**多行**时才整段重排成有序多行。
     结尾锚点用数组自己的 `]`，不要写死 `.map((key) =>` —— 仓库里这个数组曾经是单行，
     `.map(` 后面的换行位置不一样（实测踩过）。
+
+    子目录题库（`meta['bankFile']` 含 `/`，如大二课的 `banks/sophomore/…`）不适用
+    `.map(key => key + '-question-bank.json')` 推导，改为在 `...[` 展开项之前插入
+    `{ key, file }` 显式条目。
     """
-    if f"'{key}'," in text:
+    if f"'{key}'," in text or f"key: '{key}'" in text:
         return text, "已存在"
+    bank_file = str(meta.get("bankFile") or "")
+    if "/" in bank_file:
+        marker = "  ...["
+        start = text.index(marker)
+        line = f"  {{ key: '{key}', file: '{bank_file}' }},\n"
+        return text[:start] + line + text[start:], f"显式条目 file='{bank_file}'"
     marker = "  ...["
     start = text.index(marker) + len(marker)
     end = text.index("]", start)
@@ -351,8 +365,9 @@ def patch_audit_banks(text: str, key: str, meta: dict, order: dict) -> tuple[str
 
     这个列表本来就不是排好序的（BANKS 前面是 question/word/history/party/military），
     所以**保持原顺序、追加到末尾**，避免把无关的行也重排（diff 越小越好）。
+    子目录题库用 `meta['bankFile']` 全相对路径（如 `banks/sophomore/…`）。
     """
-    name = f"{key}-question-bank.json"
+    name = str(meta.get("bankFile") or f"{key}-question-bank.json")
     if f"'{name}'" in text:
         return text, "已存在"
     marker = "const BANKS = ["
@@ -404,6 +419,19 @@ def parse_entries(text: str) -> tuple[str, list[dict], str]:
         papers_block = re.search(r"papers: \[(.*?)\]", chunk, re.S)
         if not key:
             continue
+        groups: list[dict] = []
+        groups_block = re.search(r"groups: \[(.*)\]", chunk, re.S)
+        if groups_block:
+            for gm in re.findall(r"\{(.*?)\}", groups_block.group(1), re.S):
+                gk = re.search(r"key: '([^']+)'", gm)
+                gn = re.search(r"name: '([^']+)'", gm)
+                gp = re.search(r"papers: \[(.*?)\]", gm, re.S)
+                if gk:
+                    groups.append({
+                        "key": gk.group(1),
+                        "name": gn.group(1) if gn else gk.group(1),
+                        "papers": re.findall(r"'([^']+)'", gp.group(1)) if gp else [],
+                    })
         entries.append(
             {
                 "key": key.group(1),
@@ -411,6 +439,7 @@ def parse_entries(text: str) -> tuple[str, list[dict], str]:
                 "icon": icon.group(1) if icon else "组",
                 "desc": desc.group(1) if desc else "",
                 "papers": re.findall(r"'([^']+)'", papers_block.group(1)) if papers_block else [],
+                "groups": groups,
             }
         )
     return text[:start], entries, text[end:]
@@ -435,6 +464,12 @@ def render_entries(entries: list[dict]) -> str:
         lines.append("    papers: [")
         lines.extend(f"      '{paper}'," for paper in entry["papers"])
         lines.append("    ],")
+        if entry.get("groups"):
+            lines.append("    groups: [")
+            for group in entry["groups"]:
+                papers = ", ".join(f"'{p}'" for p in group["papers"])
+                lines.append(f"      {{ key: '{group['key']}', name: '{group['name']}', papers: [{papers}] }},")
+            lines.append("    ],")
         lines.append("  },")
         blocks.append("\n".join(lines))
     return "\n" + "\n".join(blocks)
@@ -642,6 +677,7 @@ def remove_test_key(text: str, key: str) -> tuple[str, str]:
 def remove_meta_key(text: str, key: str) -> tuple[str, str]:
     """`scripts/generate-meta.mjs` 的 banks 列表（多行/单行、末项/中间项都要吃得下）。"""
     for pattern in (
+        rf"(?m)^  \{{ key: '{re.escape(key)}', file: '[^']*' \}},\n",  # 子目录显式条目
         rf"(?m)^    '{re.escape(key)}',\n",  # 多行写法：整行删掉
         rf"'{re.escape(key)}',\s*",  # 单行、不是最后一项
         rf",\s*'{re.escape(key)}'",  # 单行、是最后一项 → 连前面的逗号一起摘
@@ -653,9 +689,9 @@ def remove_meta_key(text: str, key: str) -> tuple[str, str]:
 
 
 def remove_audit_bank(text: str, key: str) -> tuple[str, str]:
-    """`scripts/audit-banks.mjs` 的 BANKS 列表。"""
+    """`scripts/audit-banks.mjs` 的 BANKS 列表（含子目录写法）。"""
     new, count = re.subn(
-        rf"(?m)^  '{re.escape(key)}-question-bank\.json',\n", "", text, count=1
+        rf"(?m)^  '(?:[^']*/)?{re.escape(key)}-question-bank\.json',\n", "", text, count=1
     )
     return (new, "从审计清单里摘掉") if count else (text, "审计清单里没有这个题库")
 
