@@ -167,6 +167,7 @@ scripts/debug/_*.txt
 
 # Temporary files
 /tmp/
+.tmp*/
 
 /test-results/
 /playwright-report/
