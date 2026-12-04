@@ -670,13 +670,14 @@ function onKeydown(e: KeyboardEvent) {
   if (!submitted.value && currentQuestion.value?.questionType === 'fill') {
     if (e.key === 'Enter' && selectedKey.value) handleSubmit()
   } else if (!submitted.value) {
+    // 选项数量不限（A–Z / 1–9）：只接受当前题目真实存在的选项键
+    const validKeys = currentQuestion.value?.options.map((o) => o.key) ?? []
     const k = e.key.toUpperCase()
-    if (['A', 'B', 'C', 'D', 'E'].includes(k)) {
+    if (/^[A-Z]$/.test(k) && validKeys.includes(k)) {
       handleSelect(k)
-    } else if (['1', '2', '3', '4', '5'].includes(e.key)) {
-      const keyIndex = Number(e.key) - 1
-      const key = ['A', 'B', 'C', 'D', 'E'][keyIndex]
-      handleSelect(key)
+    } else if (/^[1-9]$/.test(e.key)) {
+      const opt = currentQuestion.value?.options[Number(e.key) - 1]
+      if (opt) handleSelect(opt.key)
     } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
       e.preventDefault()
       const keys = currentQuestion.value?.options.map((o) => o.key) || []
@@ -815,7 +816,7 @@ const practiceLabel = computed(() => {
           剩余时间: {{ formattedRemainingTime }}
         </span>
         <span class="shortcut-hint">
-          A/B/C/D 选择，Enter 提交或下一题，N 下一题，P 上一题，B 收藏，E 解析
+          A–Z / 1–9 选择，Enter 提交或下一题，N 下一题，P 上一题，B 收藏，E 解析
         </span>
       </div>
       <!-- Sticky exam timer for long questions -->
