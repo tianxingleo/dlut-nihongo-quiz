@@ -445,6 +445,8 @@ Draw the Hasse Diagram of $A = \{1, 2, 3, 4, 6, 8, 12\}$ with integral division 
 
 **正确答案：覆盖关系为 $\{(1,2),(1,3),(2,4),(2,6),(3,6),(4,8),(4,12),(6,12)\}$；自底向上四层为 $\{1\}$、$\{2,3\}$、$\{4,6\}$、$\{8,12\}$**
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-ruanguo/review-final-01.webp)
+
 整除偏序的覆盖对即"直接整除"（中间无第三元）：1 被 2、3 直接覆盖；2 被 4、6 直接覆盖；3 被 6 直接覆盖；4 被 8、12 直接覆盖；6 被 12 直接覆盖。去掉自环与传递边、按层排列即得哈斯图。
 
 ### 第37题
@@ -456,6 +458,8 @@ Draw the Hasse Diagram of $(P(S), \subseteq)$ with $S = \{a, b, c\}$ [原卷附�
 #### 答案与解析
 
 **正确答案：底层 $\{\emptyset\}$；第二层 $\{a\},\{b\},\{c\}$；第三层 $\{a,b\},\{a,c\},\{b,c\}$；顶层 $\{a,b,c\}$；覆盖关系为相差恰一个元素的集合对，共 12 条边**
+
+![原卷附图](./banks/sophomore/img/sophomore-discrete-ruanguo/review-final-02.webp)
 
 幂集包含序的覆盖关系是"添一个元素"：$\emptyset$ 被三个单集覆盖；每个单集被含它的两个二元集覆盖；每个二元集被 $\{a, b, c\}$ 覆盖。图形为立方体：底层 1 点、逐层 3、3、顶层 1 点。
 
@@ -491,6 +495,8 @@ In a poset $S$, an element $z$ is a Least element if $\forall b \in S, z \le b$.
 
 Given a directed multigraph with vertices $\{1, 2, 3\}$ and edges: two edges $1 \to 2$, one loop $2 \to 2$, two edges $2 \to 3$, two loops $3 \to 3$ [原卷附图：Review-final.pdf 第102页]. What are in-degrees and out-degrees of all the vertices?
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-ruanguo/review-final-03.webp)
+
 #### 答案与解析
 
 **正确答案：顶点 1 入度 0、出度 2；顶点 2 入度 3、出度 3；顶点 3 入度 4、出度 2**
@@ -515,6 +521,8 @@ In a party of 5 people can each person be friends with exactly three others? Exp
 
 Given a directed multigraph with vertices $\{1, 2, 3, 4\}$ and edges: three edges $1 \to 2$, one edge $1 \to 4$, one loop $2 \to 2$, two edges $2 \to 3$, one edge $3 \to 2$, two loops $3 \to 3$ [原卷附图：Review-final.pdf 第105页]. Write its adjacency matrix (rows and columns ordered 1, 2, 3, 4).
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-ruanguo/review-final-04.webp)
+
 #### 答案与解析
 
 **正确答案：$\begin{pmatrix}0&3&0&1\\0&1&2&0\\0&1&2&0\\0&0&0&0\end{pmatrix}$**
@@ -526,6 +534,8 @@ Given a directed multigraph with vertices $\{1, 2, 3, 4\}$ and edges: three edge
 #### 题目
 
 Given an undirected pseudograph with vertices $\{1, 2, 3, 4\}$ and edges: two edges between 1 and 2, one edge between 1 and 3, one edge between 2 and 3, two loops at 2, one loop at 4 [原卷附图：Review-final.pdf 第106页]. Write its adjacency matrix (rows and columns ordered 1, 2, 3, 4).
+
+![原卷附图](./banks/sophomore/img/sophomore-discrete-ruanguo/review-final-05.webp)
 
 #### 答案与解析
 
@@ -539,6 +549,9 @@ Given an undirected pseudograph with vertices $\{1, 2, 3, 4\}$ and edges: two ed
 
 Consider two graphs. Left graph $U$: path $u_1-u_2-u_3-u_4-u_5-u_6$ with pendant $u_7$ at $u_2$ and pendant $u_8$ at $u_5$. Boxed graph $V$: path $v_1-v_2-v_3-v_4-v_5$ with pendant $v_7$ at $v_2$ and pendant $v_8$ at $v_4$ [原卷附图：Review-final.pdf 第110页]. Prove that the boxed graph is not isomorphic to any subgraph of the left graph.
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-ruanguo/review-final-06a.webp)
+![原卷附图](./banks/sophomore/img/sophomore-discrete-ruanguo/review-final-06b.webp)
+
 #### 答案与解析
 
 **正确答案：用度数论证推出矛盾，证明如下**
@@ -550,6 +563,8 @@ Consider two graphs. Left graph $U$: path $u_1-u_2-u_3-u_4-u_5-u_6$ with pendant
 #### 题目
 
 Given a weighted $3 \times 3$ grid graph with vertices $v_{ij}$ (row $i$, column $j$). Horizontal edges: $v_{11}$-$v_{12}$: 1, $v_{12}$-$v_{13}$: 5, $v_{21}$-$v_{22}$: 4, $v_{22}$-$v_{23}$: 1, $v_{31}$-$v_{32}$: 3, $v_{32}$-$v_{33}$: 6. Vertical edges: $v_{11}$-$v_{21}$: 3, $v_{21}$-$v_{31}$: 2, $v_{12}$-$v_{22}$: 5, $v_{22}$-$v_{32}$: 5, $v_{13}$-$v_{23}$: 2, $v_{23}$-$v_{33}$: 7 [原卷附图：Review-final.pdf 第115页]. Find the minimum spanning tree.
+
+![原卷附图](./banks/sophomore/img/sophomore-discrete-ruanguo/review-final-07.webp)
 
 #### 答案与解析
 

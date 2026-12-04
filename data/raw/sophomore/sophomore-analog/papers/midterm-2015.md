@@ -136,6 +136,8 @@ P 型半导体掺入三价元素，空穴为多数载流子。PN 结形成时 N 
 
 （原卷第 3 大题，5%）$E=10\mathrm{V}$、$I_S=1\mathrm{A}$，$R_1=10\Omega$，$R_2=R_3=5\Omega$，用叠加原理求 $R_2$ 的电流 $I_2$。[原卷附图：2015模电期中.pdf 第 2 页，电压源 $E$（上正下负）与 $R_1$ 并联于左侧，$R_2$ 横接于上部、电流 $I_2$ 参考方向向右，$R_3$ 与电流源 $I_S$（向上）并联于右侧]
 
+![原卷附图](./banks/sophomore/img/sophomore-analog/midterm-2015-02.webp)
+
 #### 答案与解析
 
 **正确答案：$I_2=0.5\mathrm{A}$（方向与图示参考方向一致）**
@@ -150,6 +152,8 @@ P 型半导体掺入三价元素，空穴为多数载流子。PN 结形成时 N 
 
 （原卷第 4 大题，5%）输入电压 $U_I=15\mathrm{V}$ 存在 $\pm 20\%$ 波动，稳压二极管 $U_Z=6\mathrm{V}$，$I_{Zmin}=10\mathrm{mA}$，$I_{Zmax}=40\mathrm{mA}$，$R_L=100\sim 250\Omega$，求限流电阻 $R$。[原卷附图：2015模电期中.pdf 第 3 页，$R$ 串联于输入回路，稳压管 $D_Z$ 与负载 $R_L$ 并联输出 $U_O$]
 
+![原卷附图](./banks/sophomore/img/sophomore-analog/midterm-2015-03.webp)
+
 #### 答案与解析
 
 **正确答案：$R$ 须同时满足 $R\le 85.7\Omega$ 与 $R\ge 187.5\Omega$，所给参数下不存在能正常稳压的 $R$（无可行解）**
@@ -163,6 +167,8 @@ P 型半导体掺入三价元素，空穴为多数载流子。PN 结形成时 N 
 #### 题目
 
 （原卷第 5 大题第（1）小题，$R_b=565\mathrm{k}\Omega$，$R_c=R_L=4\mathrm{k}\Omega$，$\beta=50$，$U_{BE}=0.7\mathrm{V}$，$V_{cc}=12\mathrm{V}$）画直流通路。[原卷附图：2015模电期中.pdf 第 3 页，基极偏置电阻 $R_b$ 接 $V_{cc}$ 的共射放大电路，发射极直接接地，输入经 $C_1$ 接基极，输出经 $C_2$ 由集电极接 $R_L$]
+
+![原卷附图](./banks/sophomore/img/sophomore-analog/midterm-2015-04.webp)
 
 #### 答案与解析
 
@@ -214,6 +220,8 @@ $I_{EQ}\approx I_C=1\mathrm{mA}$，$r_{be}=200+51\times 26/1=1526\Omega\approx 1
 
 （原卷第 6 大题第（1）小题）判断反馈类型，计算 $u_o$。[原卷附图：2015模电期中.pdf 第 4 页，运放同相端接地，输入 $u_i$ 经 $R_i$ 接反相端，反馈电阻 $R_1$ 接反相端与 $u'$ 节点之间，负载 $R_L$ 接运放输出与 $u'$ 节点之间，$R_2$ 由 $u'$ 节点接地，输出 $u_o$ 取运放输出与 $u'$ 节点之间电压]
 
+![原卷附图](./banks/sophomore/img/sophomore-analog/midterm-2015-05.webp)
+
 #### 答案与解析
 
 **正确答案：并联电流负反馈；$u_o=-\dfrac{(R_2+R_L)R_1}{R_iR_2}u_i$**
@@ -225,6 +233,8 @@ $I_{EQ}\approx I_C=1\mathrm{mA}$，$r_{be}=200+51\times 26/1=1526\Omega\approx 1
 #### 题目
 
 （原卷第 6 大题第（2）小题）计算 $u_o$。[原卷附图：2015模电期中.pdf 第 4 页，三运放仪用放大器：$A_1$、$A_2$ 同相输入 $u_{i1}$、$u_{i2}$，$R_1$、$R_2$、$R_1$ 串联于两输出 $u_{o1}$、$u_{o2}$ 之间，$A_3$ 与 $R$、$R_f$ 构成减法器]
+
+![原卷附图](./banks/sophomore/img/sophomore-analog/midterm-2015-06.webp)
 
 #### 答案与解析
 
@@ -265,6 +275,8 @@ $I_{EQ}\approx I_C=1\mathrm{mA}$，$r_{be}=200+51\times 26/1=1526\Omega\approx 1
 #### 题目
 
 （原卷第 8 大题，5%）CW117 输出电压 $U_{12}=1.5\mathrm{V}$，求 $u_o$ 变化范围。[原卷附图：2015模电期中.pdf 第 5 页，CW117 三端可调稳压器，$R_1=240\Omega$ 接输出端与调整端之间，$R_2$ 为电位器接调整端与地之间]
+
+![原卷附图](./banks/sophomore/img/sophomore-analog/midterm-2015-07.webp)
 
 #### 答案与解析
 
