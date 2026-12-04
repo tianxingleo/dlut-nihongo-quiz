@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, onMounted, computed, watch } from 'vue'
+import { ref, onMounted, computed, watch, defineAsyncComponent } from 'vue'
 import { useRoute } from 'vue-router'
 import { pruneInactiveSessions, sessionActivityMs } from '../features/quiz/sessionResume'
 import { loadCatalog, summarizeProgress } from '../features/question-bank/questionCatalog'
@@ -8,10 +8,18 @@ import { CATEGORIES } from '../config/categories'
 import { findScopeFilter } from '../config/scopeFilters'
 import { ENTRIES, findEntry, entryOfCategory } from '../config/entries'
 import { db } from '../db/database'
+import {
+  filterVisibleQuestions,
+  loadQuestionBank,
+} from '../features/question-bank/questionRepository'
+import type { PaperExportSource } from '../features/quiz/paperExport'
 import type { Category } from '../types/question'
 import type { CategoryMeta } from '../config/categories'
 
 const route = useRoute()
+const PaperExportDialog = defineAsyncComponent(
+  () => import('../components/quiz/PaperExportDialog.vue'),
+)
 const { isUnlocked } = useHiddenSite()
 /** 当前是不是某个入口的二级页（路由 `/<入口 key>`，入口清单在 src/config/entries.ts） */
 const currentEntry = computed(() => findEntry(route.params.entryKey as string | undefined))
@@ -62,6 +70,9 @@ const totalDone = ref(0)
 const totalQuestions = ref(0)
 const loading = ref(true)
 const error = ref('')
+const paperExport = ref<PaperExportSource | null>(null)
+const loadingPaper = ref<Category | null>(null)
+const paperExportError = ref('')
 const currentYear = new Date().getFullYear()
 const recent = ref<{
   key: string
@@ -70,6 +81,33 @@ const recent = ref<{
   index: number
   total: number
 }>()
+
+async function openPaperExport(category: Category, title: string) {
+  const from = route.fullPath
+  paperExportError.value = ''
+  loadingPaper.value = category
+  try {
+    const bank = await loadQuestionBank(category)
+    if (route.fullPath !== from) return
+    const questions = filterVisibleQuestions(bank, isUnlocked.value)
+    if (!questions.length) {
+      paperExportError.value = title + '暂无可导出的题目。'
+      return
+    }
+    paperExport.value = { title, questions }
+  } catch (e) {
+    if (route.fullPath === from) {
+      paperExportError.value = e instanceof Error ? e.message : '试卷加载失败，请重试。'
+    }
+  } finally {
+    loadingPaper.value = null
+  }
+}
+
+watch([() => route.fullPath, isUnlocked], () => {
+  paperExport.value = null
+  paperExportError.value = ''
+})
 
 async function refresh() {
   loading.value = true
@@ -162,6 +200,7 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
 
 <template>
   <div class="landing">
+    <PaperExportDialog v-if="paperExport" :source="paperExport" @close="paperExport = null" />
     <!-- Hero -->
     <header v-if="currentEntry" class="paper-header">
       <RouterLink class="btn btn-ghost" :to="currentGroup ? '/' + currentEntry.key : '/'">{{
@@ -233,36 +272,46 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
             <div class="sc-count">{{ loading || error ? '—' : e.questions }} 题</div>
           </RouterLink>
         </template>
-        <RouterLink
-          v-for="s in subjects"
-          :key="s.key"
-          class="subject-card subject-link"
-          :to="{ path: '/home', query: { category: s.key } }"
-        >
-          <div class="sc-body">
-            <h3 class="sc-title">{{ s.title }}</h3>
-            <p class="sc-desc">{{ s.desc }}</p>
-            <div class="sc-progress" v-if="categoryProgress[s.key]?.done">
-              <div class="sc-progress-bar">
-                <div
-                  class="sc-progress-fill"
-                  :style="{
-                    width:
-                      Math.min(
-                        100,
-                        ((categoryProgress[s.key]?.done ?? 0) / (counts[s.key] || 1)) * 100,
-                      ) + '%',
-                  }"
-                />
+        <div v-for="s in subjects" :key="s.key" :class="{ 'paper-row': currentEntry }">
+          <RouterLink
+            class="subject-card subject-link"
+            :to="{ path: '/home', query: { category: s.key } }"
+          >
+            <div class="sc-body">
+              <h3 class="sc-title">{{ s.title }}</h3>
+              <p class="sc-desc">{{ s.desc }}</p>
+              <div class="sc-progress" v-if="categoryProgress[s.key]?.done">
+                <div class="sc-progress-bar">
+                  <div
+                    class="sc-progress-fill"
+                    :style="{
+                      width:
+                        Math.min(
+                          100,
+                          ((categoryProgress[s.key]?.done ?? 0) / (counts[s.key] || 1)) * 100,
+                        ) + '%',
+                    }"
+                  />
+                </div>
+                <span class="sc-progress-text">
+                  已做 {{ categoryProgress[s.key]?.done ?? 0 }} 题 · 正确率
+                  {{ categoryProgress[s.key]?.rate }}%
+                </span>
               </div>
-              <span class="sc-progress-text">
-                已做 {{ categoryProgress[s.key]?.done ?? 0 }} 题 · 正确率
-                {{ categoryProgress[s.key]?.rate }}%
-              </span>
             </div>
-          </div>
-          <div class="sc-count">{{ counts[s.key] || '—' }} 题</div>
-        </RouterLink>
+            <div class="sc-count">{{ counts[s.key] || '—' }} 题</div>
+          </RouterLink>
+          <button
+            v-if="currentEntry"
+            type="button"
+            class="btn btn-outline btn-sm"
+            :disabled="loadingPaper !== null"
+            :aria-label="'导出试卷：' + s.title"
+            @click="openPaperExport(s.key, s.title)"
+          >
+            {{ loadingPaper === s.key ? '正在加载…' : '导出试卷' }}
+          </button>
+        </div>
         <RouterLink v-if="!currentEntry" class="subject-card subject-link" to="/calculus-notes">
           <div class="sc-body">
             <h3 class="sc-title">微积分2</h3>
@@ -271,6 +320,7 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
           <div class="sc-count">18 课</div>
         </RouterLink>
       </div>
+      <p v-if="paperExportError" role="alert">{{ paperExportError }}</p>
       <p v-if="loading" role="status">正在读取题库目录…</p>
       <div v-else-if="error" role="status">
         {{ error }} <button class="btn btn-outline" @click="refresh">重试</button>
@@ -456,6 +506,16 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
 }
 .subject-card:focus-visible {
   outline-offset: -2px;
+}
+.paper-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.paper-row .subject-card {
+  border-bottom: 0;
 }
 .sc-body {
   flex: 1;

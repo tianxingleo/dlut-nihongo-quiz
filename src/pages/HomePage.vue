@@ -1,6 +1,14 @@
 <script setup lang="ts">
 import { summarizeProgress } from '../features/question-bank/questionCatalog'
-import { ref, shallowRef, computed, onMounted, onBeforeUnmount, watch } from 'vue'
+import {
+  ref,
+  shallowRef,
+  computed,
+  onMounted,
+  onBeforeUnmount,
+  watch,
+  defineAsyncComponent,
+} from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import {
@@ -38,6 +46,7 @@ import StatCard from '../components/ui/StatCard.vue'
 import TagBadge from '../components/ui/TagBadge.vue'
 import PageSkeleton from '../components/ui/PageSkeleton.vue'
 import ActionMenuButton from '../components/ui/ActionMenuButton.vue'
+import type { PaperExportSource } from '../features/quiz/paperExport'
 import type { Recommendation } from '../features/review/reviewScheduler'
 import type { Question, QuestionStats, QuizMode } from '../types/question'
 
@@ -48,12 +57,16 @@ const ORDER_ITEMS = [
 ]
 
 const router = useRouter()
+const PaperExportDialog = defineAsyncComponent(
+  () => import('../components/quiz/PaperExportDialog.vue'),
+)
 const route = useRoute()
 const activeCategory = useActiveCategory()
 const { isUnlocked } = useHiddenSite()
 const loading = ref(true)
 const error = ref('')
 const questions = ref<Question[]>([])
+const paperExport = shallowRef<PaperExportSource | null>(null)
 const groupsWithFillQuestions = computed(
   () => new Set(questions.value.filter((q) => q.questionType === 'fill').map((q) => q.groupId)),
 )
@@ -301,6 +314,7 @@ onMounted(async () => {
 })
 
 watch([activeCategory, isUnlocked], () => {
+  paperExport.value = null
   refresh()
 })
 
@@ -502,6 +516,25 @@ const titleText = computed(() => {
   if (meta.value.long === '综合日语2' && currentSubBank.value) return currentSubBank.value.name
   return meta.value.long === '综合日语2' ? '综合日语2' : meta.value.long
 })
+
+function openPaperExport(
+  group?: { groupId: string; groupTitle: string },
+  scope?: { label: string; questionIds: string[] },
+) {
+  const groupIds = group ? [group.groupId] : currentSubBank.value?.groupOrder
+  const groups = groupIds ? new Set(groupIds) : null
+  const ids = scope ? new Set(scope.questionIds) : null
+  const selected = questions.value.filter(
+    (question) => (!groups || groups.has(question.groupId)) && (!ids || ids.has(question.id)),
+  )
+  if (selected.length) {
+    paperExport.value = {
+      title: scope?.label ?? group?.groupTitle ?? currentSubBank.value?.name ?? titleText.value,
+      questions: selected,
+    }
+  }
+}
+
 const subtitleText = computed(() => {
   const n = totals.value.total
   const k = activeCategory.value
@@ -615,6 +648,7 @@ const groupViewHint = computed(() => {
     </div>
   </div>
   <div v-else class="home">
+    <PaperExportDialog v-if="paperExport" :source="paperExport" @close="paperExport = null" />
     <!-- 计算机组成各套卷的返回入口：贴在 main 左上角（见 App.vue 的 .main 定位上下文），不占文档流 -->
     <RouterLink
       v-if="activeCategory.startsWith('computer-')"
@@ -652,6 +686,9 @@ const groupViewHint = computed(() => {
             顺序
           </button>
           <button class="btn btn-outline" @click="startScopeQuiz(scope.key, 'random')">随机</button>
+          <button class="btn btn-outline" @click="openPaperExport(undefined, scope)">
+            导出试卷
+          </button>
           <ActionMenuButton
             :label="`未做 (${scopeCounts[scope.key]?.untouched ?? 0})`"
             :items="ORDER_ITEMS"
@@ -694,6 +731,9 @@ const groupViewHint = computed(() => {
       <div class="quick-actions">
         <button class="btn btn-accent" @click="startQuiz('sequential')">顺序刷题</button>
         <button class="btn btn-outline" @click="startQuiz('random')">随机刷题</button>
+        <button class="btn btn-outline" :disabled="!totals.total" @click="openPaperExport()">
+          导出试卷
+        </button>
         <ActionMenuButton
           v-if="reviewDueIds.length > 0"
           :label="`待复习 (${reviewDueIds.length})`"
@@ -778,6 +818,9 @@ const groupViewHint = computed(() => {
             <button class="btn btn-outline" @click="startSubBankFull('random')">
               刷整套 · 随机
             </button>
+            <button class="btn btn-outline" :disabled="!totals.total" @click="openPaperExport()">
+              导出试卷
+            </button>
             <ActionMenuButton
               label="未做"
               :items="ORDER_ITEMS"
@@ -804,6 +847,9 @@ const groupViewHint = computed(() => {
         <div class="full-set-actions">
           <button class="btn btn-accent" @click="startQuiz('sequential')">刷整套 · 顺序</button>
           <button class="btn btn-outline" @click="startQuiz('random')">刷整套 · 随机</button>
+          <button class="btn btn-outline" :disabled="!totals.total" @click="openPaperExport()">
+            导出试卷
+          </button>
           <ActionMenuButton
             label="未做"
             :items="ORDER_ITEMS"
@@ -847,6 +893,13 @@ const groupViewHint = computed(() => {
             </button>
             <button class="btn btn-outline btn-sm" @click="startGroupQuiz(g.groupId, 'random')">
               随机
+            </button>
+            <button
+              class="btn btn-outline btn-sm"
+              :disabled="!groupStats[g.groupId]?.total"
+              @click="openPaperExport(g)"
+            >
+              导出试卷
             </button>
             <button
               v-if="groupsWithFillQuestions.has(g.groupId)"

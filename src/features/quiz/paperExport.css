@@ -1,0 +1,191 @@
+@page {
+  size: A4;
+  margin: 16mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  --ink: #202936;
+  --muted: #5c6571;
+  --rule: #a1a8b1;
+  --accent: #243b58;
+  margin: 0;
+  color: var(--ink);
+  background: white;
+  font:
+    11pt/1.55 'Microsoft YaHei',
+    'PingFang SC',
+    'Noto Sans CJK SC',
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+
+body.exam {
+  font-family: 'Songti SC', SimSun, 'Noto Serif CJK SC', serif;
+}
+
+body.minimal {
+  --ink: #1d1d1d;
+  --muted: #595959;
+  --accent: #1d1d1d;
+}
+
+body.study {
+  --accent: #08685d;
+  --rule: #78a39b;
+}
+
+main {
+  max-width: 178mm;
+  margin: auto;
+}
+
+header {
+  margin-bottom: 1.4em;
+  padding-bottom: 0.8em;
+  border-bottom: 2px solid var(--accent);
+}
+
+.exam header {
+  text-align: center;
+}
+
+.minimal header {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.study header {
+  padding-left: 0.9em;
+  border: 0;
+  border-left: 4px solid var(--accent);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  break-after: avoid;
+}
+
+h1 {
+  margin: 0 0 0.2em;
+  font-size: 21pt;
+  line-height: 1.25;
+}
+
+h2,
+h3,
+h4 {
+  margin: 0 0 0.3em;
+  color: var(--accent);
+  font-size: 1em;
+}
+
+header p {
+  margin: 0;
+  color: var(--muted);
+}
+
+p,
+pre,
+table,
+ul,
+ol,
+blockquote {
+  margin: 0 0 0.5em;
+}
+
+.question {
+  margin-bottom: 1.35em;
+  break-inside: avoid;
+}
+
+.option {
+  padding-left: 2em;
+  position: relative;
+}
+
+.option > b {
+  position: absolute;
+  left: 0;
+}
+
+.slot-title {
+  margin-top: 0.55em;
+}
+
+.writing-space {
+  margin-top: 0.5em;
+  break-inside: avoid;
+}
+
+.reference {
+  padding-left: 0.8em;
+  margin: 0.85em 0;
+  border-left: 2px solid var(--rule);
+  break-inside: avoid;
+}
+
+.appendix > h2 {
+  font-size: 1.35em;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+img {
+  max-height: 150mm;
+  object-fit: contain;
+}
+
+pre {
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: 0.65em;
+  white-space: pre-wrap;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.2em 0.45em;
+  border: 1px solid var(--rule);
+}
+
+tr {
+  break-inside: avoid;
+}
+
+.katex-display {
+  overflow-x: auto;
+}
+
+@media screen {
+  body {
+    padding: 22px 18px;
+  }
+}
+
+@media print {
+  .appendix {
+    break-before: page;
+  }
+
+  .katex-display {
+    overflow: visible;
+  }
+
+  .katex-display > .katex {
+    white-space: normal;
+  }
+}

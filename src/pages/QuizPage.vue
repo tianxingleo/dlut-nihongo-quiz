@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { SELF_CORRECT, isSelfAssessmentVerdict } from '../features/quiz/selfAssessment'
-import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
+import { ref, computed, onMounted, onUnmounted, watch, defineAsyncComponent } from 'vue'
 import {
   useRoute,
   useRouter,
@@ -50,12 +50,24 @@ import { findScopeFilter } from '../config/scopeFilters'
 import type { Question, QuizMode, Category } from '../types/question'
 
 const route = useRoute()
+const PaperExportDialog = defineAsyncComponent(
+  () => import('../components/quiz/PaperExportDialog.vue'),
+)
 const router = useRouter()
 const activeCategory = ref<Category>('japanese2')
 const { isUnlocked } = useHiddenSite()
 const { initAI } = useAI()
 
 const questions = ref<Question[]>([])
+const showPaperExport = ref(false)
+const paperExportTitle = computed(() => {
+  const category = CATEGORIES.find((item) => item.key === activeCategory.value)
+  const first = questions.value[0]
+  if (first && questions.value.every((question) => question.groupId === first.groupId)) {
+    return first.groupTitle || category?.long || '练习试卷'
+  }
+  return category?.long || '练习试卷'
+})
 const currentIndex = ref(0)
 const selectedKey = ref('')
 const submitted = ref(false)
@@ -664,7 +676,7 @@ watch(currentQuestion, (q) => {
 })
 
 function onKeydown(e: KeyboardEvent) {
-  if (finished.value) return
+  if (finished.value || showPaperExport.value) return
   if (e.isComposing || (e.target instanceof HTMLElement && e.target.closest('input, select')))
     return
   if (!submitted.value && currentQuestion.value?.questionType === 'fill') {
@@ -794,6 +806,11 @@ const practiceLabel = computed(() => {
 </script>
 <template>
   <div class="quiz-page">
+    <PaperExportDialog
+      v-if="showPaperExport"
+      :source="{ title: paperExportTitle, questions }"
+      @close="showPaperExport = false"
+    />
     <template v-if="!finished && currentQuestion">
       <ProgressBar
         :current="progress.current"
@@ -818,6 +835,9 @@ const practiceLabel = computed(() => {
         <span class="shortcut-hint">
           A–Z / 1–9 选择，Enter 提交或下一题，N 下一题，P 上一题，B 收藏，E 解析
         </span>
+        <button v-if="!isExamMode" class="btn btn-outline btn-sm" @click="showPaperExport = true">
+          导出试卷
+        </button>
       </div>
       <!-- Sticky exam timer for long questions -->
       <div
@@ -862,6 +882,7 @@ const practiceLabel = computed(() => {
       <div class="finish-actions">
         <button class="btn btn-accent" @click="restart">再来一轮</button>
         <button class="btn btn-outline" @click="goHome">返回首页</button>
+        <button class="btn btn-outline" @click="showPaperExport = true">导出试卷</button>
         <button
           class="btn btn-outline"
           v-if="wrongList.length > 0"
