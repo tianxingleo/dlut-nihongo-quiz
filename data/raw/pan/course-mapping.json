@@ -83,7 +83,7 @@
    "note": "试题 + 演習 + 复习讲义；与现有计算机组成题库注意去重",
    "priority": "P1",
    "sync": {
-    "downloaded": 5,
+    "downloaded": 6,
     "blocked": 1,
     "failed": 0
    }
@@ -184,8 +184,8 @@
    "note": "直属 2014/2018/2019/2020/2022 试卷 + 参考答案 + exam 各年",
    "priority": "P2",
    "sync": {
-    "downloaded": 8,
-    "blocked": 11,
+    "downloaded": 7,
+    "blocked": 17,
     "failed": 0
    }
   },
@@ -201,7 +201,7 @@
    "priority": "P2",
    "sync": {
     "downloaded": 12,
-    "blocked": 79,
+    "blocked": 81,
     "failed": 0
    }
   },
@@ -217,7 +217,7 @@
    "priority": "P2",
    "sync": {
     "downloaded": 1,
-    "blocked": 19,
+    "blocked": 33,
     "failed": 0
    }
   },
@@ -232,8 +232,8 @@
    "note": "2018-2026 真题 + 上机 + 学习通测试/作业；SQL 平台与上机目录需复查",
    "priority": "P2",
    "sync": {
-    "downloaded": 14,
-    "blocked": 49,
+    "downloaded": 13,
+    "blocked": 48,
     "failed": 0
    }
   },
@@ -317,7 +317,7 @@
    "priority": "P2",
    "sync": {
     "downloaded": 7,
-    "blocked": 84,
+    "blocked": 86,
     "failed": 0
    }
   },
@@ -367,7 +367,7 @@
    "priority": "P2",
    "sync": {
     "downloaded": 0,
-    "blocked": 17,
+    "blocked": 21,
     "failed": 0
    }
   },
@@ -418,7 +418,7 @@
    "priority": "P4",
    "sync": {
     "downloaded": 1,
-    "blocked": 15,
+    "blocked": 22,
     "failed": 0
    }
   },
@@ -465,8 +465,8 @@
    "note": "2020-2025 exam + hw 系列",
    "priority": "P4",
    "sync": {
-    "downloaded": 10,
-    "blocked": 33,
+    "downloaded": 9,
+    "blocked": 35,
     "failed": 0
    }
   },
@@ -482,7 +482,7 @@
    "priority": "P4",
    "sync": {
     "downloaded": 2,
-    "blocked": 27,
+    "blocked": 28,
     "failed": 0
    }
   },
@@ -578,7 +578,7 @@
    "note": "核查完毕：5 个源均为无题干答案代码与脚本，无可收录题目，本轮不建库",
    "priority": "P3",
    "sync": {
-    "downloaded": 5,
+    "downloaded": 4,
     "blocked": 31,
     "failed": 0
    }
@@ -665,7 +665,7 @@
    "priority": "P3",
    "sync": {
     "downloaded": 10,
-    "blocked": 24,
+    "blocked": 48,
     "failed": 0
    }
   },
@@ -701,8 +701,8 @@
    "note": "云盘 03大三基础必修课程下；本地合集：2022 真题 + 慕课测试答案",
    "priority": "P5",
    "sync": {
-    "downloaded": 0,
-    "blocked": 0,
+    "downloaded": 25,
+    "blocked": 2,
     "failed": 0
    }
   },
@@ -719,7 +719,7 @@
    "note": "exam 期末2014-2024 + 期中照片 + 过程考核题库 + 上机 + 课本习题答案",
    "priority": "P6",
    "sync": {
-    "downloaded": 7,
+    "downloaded": 16,
     "blocked": 60,
     "failed": 0
    }
@@ -738,7 +738,7 @@
    "note": "exam 期末2012-2025 + 手拍卷 + 作业及答案 + 课堂练习题；聊天记录暂缓",
    "priority": "P6",
    "sync": {
-    "downloaded": 8,
+    "downloaded": 14,
     "blocked": 49,
     "failed": 0
    }
@@ -753,11 +753,11 @@
    "entry_stage": "freshman",
    "icon": "思",
    "name": "思想道德与法治",
-   "note": "思修题库 + 上机题 + 学习通习题 + 模拟冲刺",
+   "note": "自查表无答案、回忆表无题干，空登记暂缓",
    "priority": "P6",
    "sync": {
-    "downloaded": 0,
-    "blocked": 0,
+    "downloaded": 2,
+    "blocked": 19,
     "failed": 0
    }
   },
@@ -869,7 +869,7 @@
    "priority": "P7",
    "sync": {
     "downloaded": 0,
-    "blocked": 0,
+    "blocked": 1,
     "failed": 0
    }
   },
@@ -886,7 +886,7 @@
    "priority": "P7",
    "sync": {
     "downloaded": 0,
-    "blocked": 0,
+    "blocked": 2,
     "failed": 0
    }
   },
@@ -903,7 +903,7 @@
    "priority": "P7",
    "sync": {
     "downloaded": 0,
-    "blocked": 0,
+    "blocked": 3,
     "failed": 0
    }
   },
@@ -920,7 +920,7 @@
    "priority": "P7",
    "sync": {
     "downloaded": 0,
-    "blocked": 0,
+    "blocked": 2,
     "failed": 0
    }
   },
@@ -993,6 +993,640 @@
     "blocked": 4,
     "failed": 0
    }
+  },
+  {
+   "bank": "public/banks/freshman/freshman-complex-function-question-bank.json",
+   "category": "freshman-complex-function",
+   "data_dir": "data/raw/freshman/freshman-complex-function",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_stage": "freshman",
+   "icon": "复",
+   "name": "复变函数与积分变换",
+   "note": "exam 2013-2025 A卷9套；2011/单图500",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 9,
+    "blocked": 3,
+    "failed": 0
+   },
+   "entry_kind": "basic"
+  },
+  {
+   "bank": "public/banks/freshman/freshman-ai-intro-question-bank.json",
+   "category": "freshman-ai-intro",
+   "data_dir": "data/raw/freshman/freshman-ai-intro",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_stage": "freshman",
+   "icon": "智",
+   "name": "人工智能概论",
+   "note": "2026回忆+选择50+复习题+简答",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 4,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entry_kind": "basic"
+  },
+  {
+   "bank": "public/banks/freshman/freshman-smart-hardware-question-bank.json",
+   "category": "freshman-smart-hardware",
+   "data_dir": "data/raw/freshman/freshman-smart-hardware",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_stage": "freshman",
+   "icon": "硬",
+   "name": "智能硬件设计基础",
+   "note": "2025期末+5次课后作业+实验报告",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 7,
+    "blocked": 3,
+    "failed": 0
+   },
+   "entry_kind": "basic"
+  },
+  {
+   "bank": "public/banks/freshman/freshman-analog-digital-question-bank.json",
+   "category": "freshman-analog-digital",
+   "data_dir": "data/raw/freshman/freshman-analog-digital",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_stage": "freshman",
+   "icon": "模",
+   "name": "模拟与数字电路（软院）",
+   "note": "2024/2025回忆+2025作业73+期末答案；2015-2022期末500",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 82,
+    "blocked": 8,
+    "failed": 0
+   },
+   "entry_kind": "major",
+   "entry_track": "hardware"
+  },
+  {
+   "bank": "public/banks/freshman/freshman-digital-ruanguo-question-bank.json",
+   "category": "freshman-digital-ruanguo",
+   "data_dir": "data/raw/freshman/freshman-digital-ruanguo",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_stage": "freshman",
+   "icon": "电",
+   "name": "数字电路（软国）",
+   "note": "2019/2022英文卷+3份作业；并入笔记入口转正",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 5,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entry": "digital-circuit"
+  },
+  {
+   "bank": "public/banks/freshman/freshman-chemistry-question-bank.json",
+   "category": "freshman-chemistry",
+   "data_dir": "data/raw/freshman/freshman-chemistry",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_stage": "freshman",
+   "icon": "化",
+   "name": "普通化学",
+   "note": "syb模拟卷2套+参考答案；习题/作业照500",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 4,
+    "blocked": 33,
+    "failed": 0
+   },
+   "entry_kind": "basic"
+  },
+  {
+   "bank": "public/banks/freshman/freshman-english-1-question-bank.json",
+   "category": "freshman-english-1",
+   "data_dir": "data/raw/freshman/freshman-english-1",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_stage": "freshman",
+   "icon": "英",
+   "name": "大学英语1",
+   "note": "单元自测2+学习通答案（薄；截图500）",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 3,
+    "blocked": 29,
+    "failed": 0
+   },
+   "entry_kind": "language"
+  },
+  {
+   "bank": "public/banks/freshman/freshman-english-2-question-bank.json",
+   "category": "freshman-english-2",
+   "data_dir": "data/raw/freshman/freshman-english-2",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_stage": "freshman",
+   "icon": "语",
+   "name": "大学英语2",
+   "note": "单词检测3带解析+学习通答案",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 4,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entry_kind": "language"
+  },
+  {
+   "bank": "public/banks/freshman/freshman-thermology-question-bank.json",
+   "category": "freshman-thermology",
+   "data_dir": "data/raw/freshman/freshman-thermology",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_stage": "freshman",
+   "icon": "热",
+   "name": "热学",
+   "note": "1pdf+3图",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 4,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entry_kind": "basic"
+  },
+  {
+   "bank": "public/banks/freshman/freshman-ic-intro-question-bank.json",
+   "category": "freshman-ic-intro",
+   "data_dir": "data/raw/freshman/freshman-ic-intro",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_stage": "freshman",
+   "icon": "芯",
+   "name": "集成电路导论",
+   "note": "考试题库+简答/问答/考点汇总",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 4,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entry_kind": "basic"
+  },
+  {
+   "bank": "public/banks/freshman/freshman-c-programming-question-bank.json",
+   "category": "freshman-c-programming",
+   "data_dir": "data/raw/freshman/freshman-c-programming",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_stage": "freshman",
+   "icon": "C",
+   "name": "程序设计基础与C程序设计",
+   "note": "题型讲解+25软国上机真题（薄；祖传/他校500）",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 2,
+    "blocked": 121,
+    "failed": 0
+   },
+   "bankTitle": "C程序设计",
+   "entry_kind": "basic"
+  },
+  {
+   "bank": "public/banks/junior/junior-protocol-stack-question-bank.json",
+   "category": "junior-protocol-stack",
+   "data_dir": "data/raw/junior/junior-protocol-stack",
+   "direction": "junior",
+   "direction_name": "大三基础必修",
+   "entry_stage": "junior",
+   "icon": "协",
+   "name": "网络协议栈分析与设计",
+   "note": "2024回忆+作业+小测+课后习题",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 5,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entry_kind": "major",
+   "entry_track": "software"
+  },
+  {
+   "bank": "public/banks/junior/junior-semiconductor-device-question-bank.json",
+   "category": "junior-semiconductor-device",
+   "data_dir": "data/raw/junior/junior-semiconductor-device",
+   "direction": "junior",
+   "direction_name": "大三基础必修",
+   "entry_stage": "junior",
+   "icon": "器",
+   "name": "半导体器件物理",
+   "note": "期中21-24合集（仅1份；期末500）",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 23,
+    "failed": 0
+   },
+   "entry_kind": "major",
+   "entry_track": "hardware"
+  },
+  {
+   "bank": "public/banks/general/general-cosmos-question-bank.json",
+   "category": "general-cosmos",
+   "data_dir": "data/raw/general/general-cosmos",
+   "direction": "public",
+   "direction_name": "公共基础通识",
+   "entry_stage": "general",
+   "icon": "宙",
+   "name": "从爱因斯坦到霍金的宇宙",
+   "note": "题目汇总docx+35图全活",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 36,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-pop-music-question-bank.json",
+   "category": "general-pop-music",
+   "data_dir": "data/raw/general/general-pop-music",
+   "direction": "public",
+   "direction_name": "公共基础通识",
+   "entry_stage": "general",
+   "icon": "乐",
+   "name": "从草根到殿堂：流行音乐导论",
+   "note": "学习通章节测试答案",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 0,
+    "failed": 0
+   },
+   "bankTitle": "流行音乐导论"
+  },
+  {
+   "bank": "public/banks/general/general-art-philosophy-question-bank.json",
+   "category": "general-art-philosophy",
+   "data_dir": "data/raw/general/general-art-philosophy",
+   "direction": "public",
+   "direction_name": "公共基础通识",
+   "entry_stage": "general",
+   "icon": "美",
+   "name": "艺术哲学_美是如何诞生的",
+   "note": "超星题库含完整答案",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 0,
+    "failed": 0
+   },
+   "bankTitle": "艺术哲学"
+  },
+  {
+   "bank": "public/banks/general/general-software-testing-question-bank.json",
+   "category": "general-software-testing",
+   "data_dir": "data/raw/general/general-software-testing",
+   "direction": "elective",
+   "direction_name": "04软件工程专业选修课",
+   "entry_stage": "general",
+   "icon": "测",
+   "name": "软件测试与质量保证",
+   "note": "学堂在线测验10份；上机1978噪音已滤",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 10,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-design-patterns-question-bank.json",
+   "category": "general-design-patterns",
+   "data_dir": "data/raw/general/general-design-patterns",
+   "direction": "elective",
+   "direction_name": "04软件工程专业选修课",
+   "entry_stage": "general",
+   "icon": "式",
+   "name": "设计模式",
+   "note": "迷宫zip纯代码无题面，空登记暂缓",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-analog-ic-question-bank.json",
+   "category": "general-analog-ic",
+   "data_dir": "data/raw/general/general-analog-ic",
+   "direction": "elective",
+   "direction_name": "06集成电路设计与集成系统专业选修课",
+   "entry_stage": "general",
+   "icon": "集",
+   "name": "模拟集成电路设计",
+   "note": "2025作业+答案+练习题7份；期末500/Cadence已滤",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 7,
+    "blocked": 29,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-digital-ic-question-bank.json",
+   "category": "general-digital-ic",
+   "data_dir": "data/raw/general/general-digital-ic",
+   "direction": "elective",
+   "direction_name": "06集成电路设计与集成系统专业选修课",
+   "entry_stage": "general",
+   "icon": "晶",
+   "name": "数字集成电路设计",
+   "note": "2026期末1卷（薄）",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 2,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-power-device-question-bank.json",
+   "category": "general-power-device",
+   "data_dir": "data/raw/general/general-power-device",
+   "direction": "elective",
+   "direction_name": "06集成电路设计与集成系统专业选修课",
+   "entry_stage": "general",
+   "icon": "率",
+   "name": "半导体功率器件",
+   "note": "平时作业1份（薄）",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-ai-question-bank.json",
+   "category": "general-ai",
+   "data_dir": "data/raw/general/general-ai",
+   "direction": "elective",
+   "direction_name": "08软件工程（软国）专业选修课",
+   "entry_stage": "general",
+   "icon": "慧",
+   "name": "人工智能",
+   "note": "2020真题答案+2022-6/2022-12+2020A卷",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-computational-intelligence-question-bank.json",
+   "category": "general-computational-intelligence",
+   "data_dir": "data/raw/general/general-computational-intelligence",
+   "direction": "elective",
+   "direction_name": "08软件工程（软国）专业选修课",
+   "entry_stage": "general",
+   "icon": "算",
+   "name": "计算智能",
+   "note": "2023+2020答案+复习",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 3,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-advanced-ds-question-bank.json",
+   "category": "general-advanced-ds",
+   "data_dir": "data/raw/general/general-advanced-ds",
+   "direction": "elective",
+   "direction_name": "08软件工程（软国）专业选修课",
+   "entry_stage": "general",
+   "icon": "构",
+   "name": "高级数据结构与算法",
+   "note": "2021真题照+2020期末+上机zip",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 6,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-distributed-system-question-bank.json",
+   "category": "general-distributed-system",
+   "data_dir": "data/raw/general/general-distributed-system",
+   "direction": "elective",
+   "direction_name": "08软件工程（软国）专业选修课",
+   "entry_stage": "general",
+   "icon": "布",
+   "name": "分布式系统",
+   "note": "study.pdf（薄，未验内容）",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-lingshui-circuit-analog-question-bank.json",
+   "category": "general-lingshui-circuit-analog",
+   "data_dir": "data/raw/general/general-lingshui-circuit-analog",
+   "direction": "lingshui",
+   "direction_name": "凌水计算机专业课程",
+   "entry_stage": "general",
+   "icon": "电",
+   "name": "电路与模拟电子技术",
+   "note": "模电期末+试卷含答案+2017-2020英文卷+评分标准",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 24,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entryName": "电路与模拟电子技术（凌水）",
+   "tree": "file-tree-lingshui.json"
+  },
+  {
+   "bank": "public/banks/general/general-lingshui-integral-field-question-bank.json",
+   "category": "general-lingshui-integral-field",
+   "data_dir": "data/raw/general/general-lingshui-integral-field",
+   "direction": "lingshui",
+   "direction_name": "凌水计算机专业课程",
+   "entry_stage": "general",
+   "icon": "积",
+   "name": "积分变换与场论",
+   "note": "2009-2023考题/A/B卷",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 13,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entryName": "积分变换与场论（凌水）",
+   "tree": "file-tree-lingshui.json"
+  },
+  {
+   "bank": "public/banks/general/general-lingshui-discrete-question-bank.json",
+   "category": "general-lingshui-discrete",
+   "data_dir": "data/raw/general/general-lingshui-discrete",
+   "direction": "lingshui",
+   "direction_name": "凌水计算机专业课程",
+   "entry_stage": "general",
+   "icon": "散",
+   "name": "离散数学",
+   "note": "2020-2024期末+2025作业测验",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 8,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entryName": "离散数学（凌水）",
+   "tree": "file-tree-lingshui.json"
+  },
+  {
+   "bank": "public/banks/general/general-lingshui-ds-question-bank.json",
+   "category": "general-lingshui-ds",
+   "data_dir": "data/raw/general/general-lingshui-ds",
+   "direction": "lingshui",
+   "direction_name": "凌水计算机专业课程",
+   "entry_stage": "general",
+   "icon": "结",
+   "name": "数据结构与算法",
+   "note": "22期末png14",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 14,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entryName": "数据结构与算法（凌水）",
+   "tree": "file-tree-lingshui.json"
+  },
+  {
+   "bank": "public/banks/general/general-lingshui-logic-question-bank.json",
+   "category": "general-lingshui-logic",
+   "data_dir": "data/raw/general/general-lingshui-logic",
+   "direction": "lingshui",
+   "direction_name": "凌水计算机专业课程",
+   "entry_stage": "general",
+   "icon": "逻",
+   "name": "数字逻辑",
+   "note": "习题答案+2025数字电路试卷",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 7,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entryName": "数字逻辑（凌水）",
+   "tree": "file-tree-lingshui.json"
+  },
+  {
+   "bank": "public/banks/general/general-lingshui-compiler-question-bank.json",
+   "category": "general-lingshui-compiler",
+   "data_dir": "data/raw/general/general-lingshui-compiler",
+   "direction": "lingshui",
+   "direction_name": "凌水计算机专业课程",
+   "entry_stage": "general",
+   "icon": "译",
+   "name": "编译原理",
+   "note": "真题合集5份",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 5,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entryName": "编译原理（凌水）",
+   "tree": "file-tree-lingshui.json"
+  },
+  {
+   "bank": "public/banks/general/general-lingshui-network-question-bank.json",
+   "category": "general-lingshui-network",
+   "data_dir": "data/raw/general/general-lingshui-network",
+   "direction": "lingshui",
+   "direction_name": "凌水计算机专业课程",
+   "entry_stage": "general",
+   "icon": "网",
+   "name": "计算机网络",
+   "note": "补考卷+作业汇编；谢希仁教材已滤",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 2,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entryName": "计算机网络（凌水）",
+   "tree": "file-tree-lingshui.json"
+  },
+  {
+   "bank": "public/banks/general/general-lingshui-arch-question-bank.json",
+   "category": "general-lingshui-arch",
+   "data_dir": "data/raw/general/general-lingshui-arch",
+   "direction": "lingshui",
+   "direction_name": "凌水计算机专业课程",
+   "entry_stage": "general",
+   "icon": "组",
+   "name": "计算机组成原理",
+   "note": "课堂练习1份（薄）",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entryName": "计算机组成原理（凌水）",
+   "tree": "file-tree-lingshui.json"
+  },
+  {
+   "bank": "public/banks/general/general-lingshui-physics-exp-question-bank.json",
+   "category": "general-lingshui-physics-exp",
+   "data_dir": "data/raw/general/general-lingshui-physics-exp",
+   "direction": "lingshui",
+   "direction_name": "凌水计算机专业课程",
+   "entry_stage": "general",
+   "icon": "验",
+   "name": "大学物理实验2",
+   "note": "章节测验2份",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 2,
+    "blocked": 0,
+    "failed": 0
+   },
+   "entryName": "大学物理实验2（凌水）",
+   "tree": "file-tree-lingshui.json"
+  },
+  {
+   "bank": "public/banks/freshman/japanese1-workbook-question-bank.json",
+   "category": "japanese1-workbook",
+   "data_dir": "data/raw/japanese1",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry": "japanese1",
+   "entry_stage": "freshman",
+   "icon": "日",
+   "name": "综合日语1（软国）习题集",
+   "note": "标准习题集复习1-15课两卷；24期中照片实为综日2卷已上线，本课不收",
+   "priority": "P8",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 0,
+    "failed": 0
+   },
+   "bankTitle": "标准习题集"
   }
  ],
  "deferred": [

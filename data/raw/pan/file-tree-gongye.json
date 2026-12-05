@@ -1,0 +1,292 @@
+{
+ "root": "/00课程资料/大型工业软件创新班",
+ "root_id": "ak7an4chdvtq",
+ "courses": [
+  {
+   "name": "CAE软件基础与实践",
+   "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践",
+   "id": "v36kwwg67g2q",
+   "files": 16,
+   "dirs": 4,
+   "bytes": 704754894,
+   "children": [
+    {
+     "name": "网格相关软件",
+     "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/网格相关软件",
+     "id": "dmn6musrt8yp",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "July 9, 2025 4:33 PM",
+     "children": [
+      {
+       "name": "lecturecfd.pdf",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/网格相关软件/lecturecfd.pdf",
+       "id": "djvru4srs1vr",
+       "is_dir": false,
+       "size": 8315236,
+       "md5": "/2025/07/09/16/ed61aa9c-f0ea-4447-a7ee-bee38fd916cb",
+       "modified": "July 9, 2025 4:34 PM"
+      }
+     ]
+    },
+    {
+     "name": "绵阳气动中心",
+     "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/绵阳气动中心",
+     "id": "dfhh32srtu3c",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "July 9, 2025 4:33 PM",
+     "children": []
+    },
+    {
+     "name": "中望软件",
+     "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/中望软件",
+     "id": "df7wnhsrty7h",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "July 9, 2025 4:32 PM",
+     "children": [
+      {
+       "name": "01计算流体力学网格及软件介绍(1).pptx",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/中望软件/01计算流体力学网格及软件介绍(1).pptx",
+       "id": "dmg4u8srsv4x",
+       "is_dir": false,
+       "size": 102104015,
+       "md5": "/2025/07/09/16/3157fc84-61d2-4290-8e3f-7a17fa181613",
+       "modified": "July 9, 2025 4:34 PM"
+      },
+      {
+       "name": "02-NNW工程介绍(1).pptx",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/中望软件/02-NNW工程介绍(1).pptx",
+       "id": "dm6w9jsrsz81",
+       "is_dir": false,
+       "size": 24455297,
+       "md5": "/2025/07/09/16/ec5a559e-2273-45c7-a319-96a262689d61",
+       "modified": "July 9, 2025 4:34 PM"
+      },
+      {
+       "name": "NNW-GridStar最新进展.pptx",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/中望软件/NNW-GridStar最新进展.pptx",
+       "id": "dkxtyysrsmd4",
+       "is_dir": false,
+       "size": 81759784,
+       "md5": "/2025/07/09/16/74ab6bcb-8824-4bd9-969b-47757b8e2846",
+       "modified": "July 9, 2025 4:34 PM"
+      }
+     ]
+    },
+    {
+     "name": "英特仿真",
+     "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真",
+     "id": "d9in8dsrvnar",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "July 9, 2025 4:32 PM",
+     "children": [
+      {
+       "name": "ws5_排气歧管流动分析.pdf",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/ws5_排气歧管流动分析.pdf",
+       "id": "scd9gzg6u7ug",
+       "is_dir": false,
+       "size": 2097370,
+       "md5": "/2025/06/24/15/8fc85df6-d407-4154-a781-4bec680a0c47",
+       "modified": "June 24, 2025 3:24 PM"
+      },
+      {
+       "name": "第一章 多物理场耦合技术及工程应用概述.pptx",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/第一章 多物理场耦合技术及工程应用概述.pptx",
+       "id": "spkn2rg6uc7k",
+       "is_dir": false,
+       "size": 231834105,
+       "md5": "/2025/06/24/15/3efedeca-26f2-4b51-b3ad-0692e2f3cc30",
+       "modified": "June 24, 2025 3:24 PM"
+      },
+      {
+       "name": "第三章 多物理场耦合仿真案例实践.pptx",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/第三章 多物理场耦合仿真案例实践.pptx",
+       "id": "scw6gqg6tzmf",
+       "is_dir": false,
+       "size": 2246652,
+       "md5": "/2025/06/24/15/af0f7bed-546a-4175-bf8c-0ad7b44aacab",
+       "modified": "June 24, 2025 3:23 PM"
+      },
+      {
+       "name": "第二章 多场耦合分析的一般流程.pptx",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/第二章 多场耦合分析的一般流程.pptx",
+       "id": "s95497g6t4z1",
+       "is_dir": false,
+       "size": 2747836,
+       "md5": "/2025/06/24/15/86f3f448-7976-488a-8578-8584ec7b9604",
+       "modified": "June 24, 2025 3:23 PM"
+      },
+      {
+       "name": "英特仿真低频电磁软件V7.0-20250510.pptx",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/英特仿真低频电磁软件V7.0-20250510.pptx",
+       "id": "s9ehu6g6t8v8",
+       "is_dir": false,
+       "size": 159560974,
+       "md5": "/2025/06/24/15/3bdce637-ce18-438f-852a-02de5fa6ca34",
+       "modified": "June 24, 2025 3:23 PM"
+      },
+      {
+       "name": "功率电感器谐态电感计算.pdf",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/功率电感器谐态电感计算.pdf",
+       "id": "sdvqpug6th4t",
+       "is_dir": false,
+       "size": 4450518,
+       "md5": "/2025/06/24/15/88b31b39-1ad6-4628-a900-459c12613063",
+       "modified": "June 24, 2025 3:23 PM"
+      },
+      {
+       "name": "IGBT电流场分析.pdf",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/IGBT电流场分析.pdf",
+       "id": "sa4kfqg6smhr",
+       "is_dir": false,
+       "size": 5422386,
+       "md5": "/2025/06/24/15/a0de6a01-e12a-4d1e-93b6-a7730f3f77c8",
+       "modified": "June 24, 2025 3:23 PM"
+      },
+      {
+       "name": "ws1_RAE2822翼型跨音速流动分析.pdf",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/ws1_RAE2822翼型跨音速流动分析.pdf",
+       "id": "sadywng6srdi",
+       "is_dir": false,
+       "size": 1115279,
+       "md5": "/2025/06/24/15/53345bb1-304d-4862-85be-809f5d47ee82",
+       "modified": "June 24, 2025 3:23 PM"
+      },
+      {
+       "name": "02_流体仿真流程案例分析.pptx",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/02_流体仿真流程案例分析.pptx",
+       "id": "s9p2dng6swnf",
+       "is_dir": false,
+       "size": 3255533,
+       "md5": "/2025/06/24/15/719a7928-26e8-4dde-b776-ece55b6326d6",
+       "modified": "June 24, 2025 3:23 PM"
+      },
+      {
+       "name": "01_流体仿真通用流程讲解.pptx",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/01_流体仿真通用流程讲解.pptx",
+       "id": "sgwe36g6s1iq",
+       "is_dir": false,
+       "size": 70067485,
+       "md5": "/2025/06/24/15/f5834452-d8a6-40df-af58-fa8a9a59157a",
+       "modified": "June 24, 2025 3:23 PM"
+      },
+      {
+       "name": "前后处理基本功能介绍.pdf",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/前后处理基本功能介绍.pdf",
+       "id": "sgfp6dg6s9sw",
+       "is_dir": false,
+       "size": 3773536,
+       "md5": "/2025/06/24/15/bdc9343a-dd14-450c-b2aa-4a36664082ee",
+       "modified": "June 24, 2025 3:23 PM"
+      },
+      {
+       "name": "结构仿真分析流程.pdf",
+       "path": "/00课程资料/大型工业软件创新班/CAE软件基础与实践/英特仿真/结构仿真分析流程.pdf",
+       "id": "sanm23g6se52",
+       "is_dir": false,
+       "size": 1548888,
+       "md5": "/2025/06/24/15/4f205506-93ab-42e9-959d-cdcd33d70a84",
+       "modified": "June 24, 2025 3:23 PM"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "工业软件导论",
+   "path": "/00课程资料/大型工业软件创新班/工业软件导论",
+   "id": "v4pvsqg66qas",
+   "files": 8,
+   "dirs": 0,
+   "bytes": 1426175,
+   "children": [
+    {
+     "name": "Thumbs.db",
+     "path": "/00课程资料/大型工业软件创新班/工业软件导论/Thumbs.db",
+     "id": "8kfsrwsf8piw",
+     "is_dir": false,
+     "size": 66048,
+     "md5": "/2026/06/11/18/086b18ad-61c9-434d-b78e-5d98eaae44f1",
+     "modified": "June 11, 2026 6:36 PM"
+    },
+    {
+     "name": "工业软件导论大作业评分标准2025.docx",
+     "path": "/00课程资料/大型工业软件创新班/工业软件导论/工业软件导论大作业评分标准2025.docx",
+     "id": "vhmma4g68neh",
+     "is_dir": false,
+     "size": 17646,
+     "md5": "/2025/06/24/15/2c55684c-9cb2-4ac5-8cd7-74232f134bf1",
+     "modified": "June 24, 2025 3:22 PM"
+    },
+    {
+     "name": "6.5.jpg",
+     "path": "/00课程资料/大型工业软件创新班/工业软件导论/6.5.jpg",
+     "id": "vhys2gg68tqa",
+     "is_dir": false,
+     "size": 255590,
+     "md5": "/2025/06/24/15/b8f3cff8-22cb-4c88-9c20-6738090a81e2",
+     "modified": "June 24, 2025 3:22 PM"
+    },
+    {
+     "name": "5.29.jpg",
+     "path": "/00课程资料/大型工业软件创新班/工业软件导论/5.29.jpg",
+     "id": "vh7vdng68xmm",
+     "is_dir": false,
+     "size": 259752,
+     "md5": "/2025/06/24/15/425ac237-3eab-43da-af0e-b04107ec1c9d",
+     "modified": "June 24, 2025 3:22 PM"
+    },
+    {
+     "name": "5.22.jpg",
+     "path": "/00课程资料/大型工业软件创新班/工业软件导论/5.22.jpg",
+     "id": "vff2ugg682zi",
+     "is_dir": false,
+     "size": 202021,
+     "md5": "/2025/06/24/15/a115bf7d-24d3-48c4-b1eb-831e6069c342",
+     "modified": "June 24, 2025 3:22 PM"
+    },
+    {
+     "name": "5.15.jpg",
+     "path": "/00课程资料/大型工业软件创新班/工业软件导论/5.15.jpg",
+     "id": "vep3egg686vp",
+     "is_dir": false,
+     "size": 127798,
+     "md5": "/2025/06/24/15/b6356409-7473-4489-b1f8-302bb65a3619",
+     "modified": "June 24, 2025 3:22 PM"
+    },
+    {
+     "name": "5.8.jpg",
+     "path": "/00课程资料/大型工业软件创新班/工业软件导论/5.8.jpg",
+     "id": "vewa85g68a8c",
+     "is_dir": false,
+     "size": 240459,
+     "md5": "/2025/06/24/15/00b25060-3d86-4803-9155-0d70928abbf5",
+     "modified": "June 24, 2025 3:22 PM"
+    },
+    {
+     "name": "6.12.jpg",
+     "path": "/00课程资料/大型工业软件创新班/工业软件导论/6.12.jpg",
+     "id": "ve5pjag68f4h",
+     "is_dir": false,
+     "size": 256861,
+     "md5": "/2025/06/24/15/c7b4dff4-6f3b-48a6-bc02-6c7ecf44ff2a",
+     "modified": "June 24, 2025 3:22 PM"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "files": 24,
+  "dirs": 4,
+  "bytes": 706181069,
+  "errors": 0
+ },
+ "generated_at": "2026-12-06T00:00:06.226984+08:00"
+}

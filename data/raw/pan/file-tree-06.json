@@ -1,0 +1,4441 @@
+{
+ "root": "/00课程资料/06集成电路设计与集成系统专业选修课",
+ "root_id": "ak7an4chdvtq",
+ "courses": [
+  {
+   "name": "新建文件夹",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/新建文件夹",
+   "id": "64xsh7pridef",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "children": []
+  },
+  {
+   "name": "模拟集成电路课程设计",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路课程设计",
+   "id": "686vucv72a77",
+   "files": 2,
+   "dirs": 1,
+   "bytes": 1121977487,
+   "children": [
+    {
+     "name": "软件",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路课程设计/软件",
+     "id": "62r2fdv73jgx",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "January 5, 2026 3:51 PM",
+     "children": [
+      {
+       "name": "VMware16.2-win11不蓝屏.rar",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路课程设计/软件/VMware16.2-win11不蓝屏.rar",
+       "id": "kdc42wv2tr5i",
+       "is_dir": false,
+       "size": 550636531,
+       "md5": "/2026/01/05/15/cc9d5d8f-0396-415e-873d-935a16df7fc9",
+       "modified": "January 5, 2026 3:56 PM"
+      },
+      {
+       "name": "Tanner EDA Tools 16.30.rar",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路课程设计/软件/Tanner EDA Tools 16.30.rar",
+       "id": "juqucsv146sk",
+       "is_dir": false,
+       "size": 571340956,
+       "md5": "/2026/01/05/15/b6374c99-ab19-452b-9832-9e2c1345f757",
+       "modified": "January 5, 2026 3:55 PM"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "半导体功率器件",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/半导体功率器件",
+   "id": "5tsv4g8hh68s",
+   "files": 2,
+   "dirs": 2,
+   "bytes": 15273027,
+   "children": [
+    {
+     "name": "hw_2025",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/半导体功率器件/hw_2025",
+     "id": "5uyihw8hhjys",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "June 15, 2025 2:54 PM",
+     "children": [
+      {
+       "name": "半导体功率器件平时作业2025.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/半导体功率器件/hw_2025/半导体功率器件平时作业2025.pdf",
+       "id": "5u7xad8hhxux",
+       "is_dir": false,
+       "size": 115268,
+       "md5": "/2025/06/15/14/e9714034-e6f2-400a-81ca-b21736479e88",
+       "modified": "June 15, 2025 2:55 PM"
+      }
+     ]
+    },
+    {
+     "name": "ebook_2025",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/半导体功率器件/ebook_2025",
+     "id": "5s1yx88hh2dv",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "June 15, 2025 2:53 PM",
+     "children": [
+      {
+       "name": "电力半导体器件原理与应用.pdf (袁立强,赵争鸣,宋_ (Z-Library).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/半导体功率器件/ebook_2025/电力半导体器件原理与应用.pdf (袁立强,赵争鸣,宋_ (Z-Library).pdf",
+       "id": "5taphw8hhfhq",
+       "is_dir": false,
+       "size": 15157759,
+       "md5": "/2025/06/15/14/2eb0202e-f626-4b1a-8a50-b66377aea9cc",
+       "modified": "June 15, 2025 2:53 PM"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "电科实验2",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电科实验2",
+   "id": "2h7wupc91t4e",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "children": []
+  },
+  {
+   "name": "电科实验1",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电科实验1",
+   "id": "22rgmqc9129p",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "children": []
+  },
+  {
+   "name": "数字集成电路设计",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计",
+   "id": "sva3vqnqhngg",
+   "files": 37,
+   "dirs": 5,
+   "bytes": 224995739,
+   "children": [
+    {
+     "name": "exam_2026",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/exam_2026",
+     "id": "id5wvzgtvnff",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "June 5, 2026 9:25 PM",
+     "children": [
+      {
+       "name": "2026年数字集成电路期末考试.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/exam_2026/2026年数字集成电路期末考试.pdf",
+       "id": "idei22gtvsa3",
+       "is_dir": false,
+       "size": 455891,
+       "md5": "/2026/06/05/21/7bf16794-e533-479b-82f2-458ecfad4fc3",
+       "modified": "June 5, 2026 9:26 PM"
+      }
+     ]
+    },
+    {
+     "name": "新建文件夹",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/新建文件夹",
+     "id": "iqtt6xeup9gk",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "May 6, 2026 1:33 PM",
+     "children": []
+    },
+    {
+     "name": "exam_2025",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/exam_2025",
+     "id": "am2mek4kuac9",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "May 31, 2025 1:05 PM",
+     "children": [
+      {
+       "name": "2025数集A.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/exam_2025/2025数集A.pdf",
+       "id": "amqx2q4ku24k",
+       "is_dir": false,
+       "size": 276357,
+       "md5": "/2025/05/31/13/365c47d5-5f35-49d1-919a-0ce3ecf779b1",
+       "modified": "May 31, 2025 1:05 PM"
+      }
+     ]
+    },
+    {
+     "name": "ppt_2025",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025",
+     "id": "yxp56ji7kpex",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "May 26, 2025 10:54 PM",
+     "children": [
+      {
+       "name": "CMOS VLSI_4_02_传输门电路改进.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_4_02_传输门电路改进.pdf",
+       "id": "ypty65i7qsw2",
+       "is_dir": false,
+       "size": 743305,
+       "md5": "/2025/05/26/22/fc80803f-442e-4672-9a2b-fde2a5fc3dcc",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_4_01_标准CMOS的改进.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_4_01_标准CMOS的改进.pdf",
+       "id": "yn1c8mi7qwi5",
+       "is_dir": false,
+       "size": 1172986,
+       "md5": "/2025/05/26/22/cb02bd0d-0ce7-4f13-9179-b68be75640ed",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_3-02-logic-effort.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_3-02-logic-effort.pdf",
+       "id": "yp9d79i7qipv",
+       "is_dir": false,
+       "size": 448198,
+       "md5": "/2025/05/26/22/8bc1941d-6c0f-4950-94e5-a42d5b30849d",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_3-01-静态CMOS门.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_3-01-静态CMOS门.pdf",
+       "id": "ypj75mi7qpax",
+       "is_dir": false,
+       "size": 958527,
+       "md5": "/2025/05/26/22/49775110-61be-4237-b6f7-99e4fec97db5",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_2-04反相器动态特性-续.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_2-04反相器动态特性-续.pdf",
+       "id": "yswdxgi7jafq",
+       "is_dir": false,
+       "size": 1399031,
+       "md5": "/2025/05/26/22/00d3c6d3-7f9d-4c74-9ce9-83632bfd6373",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_2-03反相器动态特性.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_2-03反相器动态特性.pdf",
+       "id": "yv88dsi7jf2m",
+       "is_dir": false,
+       "size": 469213,
+       "md5": "/2025/05/26/22/054a6839-3092-414b-9563-3213d278fee5",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_2-02-反相器动静态特性.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_2-02-反相器动静态特性.pdf",
+       "id": "ysheihi7j26e",
+       "is_dir": false,
+       "size": 1315045,
+       "md5": "/2025/05/26/22/25e1dab8-7d71-415c-b9d8-5161b4b35739",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_2-01-器件.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_2-01-器件.pdf",
+       "id": "yspz8ki7j6ta",
+       "is_dir": false,
+       "size": 1832825,
+       "md5": "/2025/05/26/22/34751012-ba41-466b-917e-33cffb233cb0",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_01-5-集成电路工艺简介.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_01-5-集成电路工艺简介.pdf",
+       "id": "yvuukfi7jtwu",
+       "is_dir": false,
+       "size": 727418,
+       "md5": "/2025/05/26/22/a94f8d96-73ff-4642-aecd-03c6e77e0d6e",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_01-4-设计方法学.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_01-4-设计方法学.pdf",
+       "id": "yu6cmri7jxky",
+       "is_dir": false,
+       "size": 1626550,
+       "md5": "/2025/05/26/22/fcd4d825-9a97-4a25-9aa3-68b46d125225",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_01-3-产业形势及思考.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_01-3-产业形势及思考.pdf",
+       "id": "yvkhuki7jqa2",
+       "is_dir": false,
+       "size": 1368768,
+       "md5": "/2025/05/26/22/88d8307f-b96c-4ce4-b381-4b26ce51f414",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_01-2发展史.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_01-2发展史.pdf",
+       "id": "x7xpidi7icf5",
+       "is_dir": false,
+       "size": 1811694,
+       "md5": "/2025/05/26/22/6d9cc247-d9fb-4fbb-8d2c-6c0b0f1668ff",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_01-1课程简介+三步法-本-2025.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_01-1课程简介+三步法-本-2025.pdf",
+       "id": "yt522ni7ig2h",
+       "is_dir": false,
+       "size": 1403641,
+       "md5": "/2025/05/26/22/f6dc137e-e410-4c7d-b510-f02254e21ae4",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "实验02-工具使用-增加mix的后仿真 (1).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/实验02-工具使用-增加mix的后仿真 (1).pdf",
+       "id": "x7ef3ai7i36p",
+       "is_dir": false,
+       "size": 2747104,
+       "md5": "/2025/05/26/22/d512e38e-0362-493e-bbda-6a02a6981b90",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "参考书02-数字集成电路：电路系统与设计（第二版）.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/参考书02-数字集成电路：电路系统与设计（第二版）.pdf",
+       "id": "x7kyssi7i7tk",
+       "is_dir": false,
+       "size": 43329948,
+       "md5": "/2025/05/26/22/d218843d-e23d-400a-8ce8-22d9a242be50",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "参考书01-CMOS超大规模集成电路设计第4版(中文版).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/参考书01-CMOS超大规模集成电路设计第4版(中文版).pdf",
+       "id": "ytvss5i7iuxz",
+       "is_dir": false,
+       "size": 98288220,
+       "md5": "/2025/05/26/22/9673d54a-44c0-4cd4-9659-fd5b81b1e64e",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "H06-物理综合-ICC.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/H06-物理综合-ICC.pdf",
+       "id": "ys3r63i7iyjn",
+       "is_dir": false,
+       "size": 41998869,
+       "md5": "/2025/05/26/22/aec01db8-1e0a-4419-9d5e-eac49de3c0fe",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "H05-逻辑综合.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/H05-逻辑综合.pdf",
+       "id": "ytcwami7ikna",
+       "is_dir": false,
+       "size": 3032078,
+       "md5": "/2025/05/26/22/04460f86-fdd6-45e5-b5a3-aabb5fb017fd",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "H04-Cache.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/H04-Cache.pdf",
+       "id": "ytma1xi7ir9g",
+       "is_dir": false,
+       "size": 2056898,
+       "md5": "/2025/05/26/22/cdb4c74e-6137-4f48-83c3-a86e4e87f3fd",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "H-03Pipelining-MIPS.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/H-03Pipelining-MIPS.pdf",
+       "id": "yz79iui7mde4",
+       "is_dir": false,
+       "size": 1216587,
+       "md5": "/2025/05/26/22/6e67415c-6bfb-4839-87e0-40d82208962e",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "H02-MIPS Instruction & implement.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/H02-MIPS Instruction & implement.pdf",
+       "id": "yz25c8i7mh11",
+       "is_dir": false,
+       "size": 903782,
+       "md5": "/2025/05/26/22/1a542d3c-a507-4598-ad67-c07c28785862",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "H01-可综合设计.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/H01-可综合设计.pdf",
+       "id": "ywa2x2i7m45x",
+       "is_dir": false,
+       "size": 511440,
+       "md5": "/2025/05/26/22/8a69f641-3219-4411-9a74-806e3b78cf75",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_9-03-实验-design_rule.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_9-03-实验-design_rule.pdf",
+       "id": "ywzkhzi7m8su",
+       "is_dir": false,
+       "size": 442595,
+       "md5": "/2025/05/26/22/a2aa6e8d-fde3-4090-af7e-00591b27023f",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_9-02-工具使用.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_9-02-工具使用.pdf",
+       "id": "yy5wrhi7mvwq",
+       "is_dir": false,
+       "size": 2965597,
+       "md5": "/2025/05/26/22/1df68430-26fa-48ed-8916-a590f725f0ca",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_9-01 实验-pre.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_9-01 实验-pre.pdf",
+       "id": "yyhak6i7mzif",
+       "is_dir": false,
+       "size": 1606240,
+       "md5": "/2025/05/26/22/a02eaf31-dee4-4237-8401-1dacd7bc5e4a",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_8 memories.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_8 memories.pdf",
+       "id": "yzrdj2i7mmri",
+       "is_dir": false,
+       "size": 1977469,
+       "md5": "/2025/05/26/22/b5cd261b-5081-4816-aa94-c3075dc3a866",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_7_03 shifters.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_7_03 shifters.pdf",
+       "id": "yzn3rsi7mndr",
+       "is_dir": false,
+       "size": 891287,
+       "md5": "/2025/05/26/22/31722706-2fc8-4126-b4e2-a5806ade3ecf",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_7_02 multipliers.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_7_02 multipliers.pdf",
+       "id": "yuze3ii7k9hu",
+       "is_dir": false,
+       "size": 369423,
+       "md5": "/2025/05/26/22/49004376-2ed5-46bd-b0c9-546306026a9f",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_7_01 adders.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_7_01 adders.pdf",
+       "id": "yx8st4i7ke4t",
+       "is_dir": false,
+       "size": 672320,
+       "md5": "/2025/05/26/22/63051d6d-5b20-446a-8bcb-7da3d6fc82ce",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_6_04_aysnc circuit.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_6_04_aysnc circuit.pdf",
+       "id": "yug38ti7k185",
+       "is_dir": false,
+       "size": 644471,
+       "md5": "/2025/05/26/22/281e5105-b9cb-469b-b10f-3c9475ca3b7a",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_6_03 timing issue.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_6_03 timing issue.pdf",
+       "id": "yunpsri7k5x1",
+       "is_dir": false,
+       "size": 1408190,
+       "md5": "/2025/05/26/22/bf0581f4-c689-4cc1-94bf-05f2918ea4b9",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_6_02-dynamic seq.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_6_02-dynamic seq.pdf",
+       "id": "yxwiuti7ksjf",
+       "is_dir": false,
+       "size": 846418,
+       "md5": "/2025/05/26/22/63e03498-d88e-4998-9def-1988598f93a2",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_6_01static seq.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_6_01static seq.pdf",
+       "id": "yw5ewui7kwp7",
+       "is_dir": false,
+       "size": 621737,
+       "md5": "/2025/05/26/22/22c47566-a8b9-4c93-830f-f5987e6fba5a",
+       "modified": "May 26, 2025 10:54 PM"
+      },
+      {
+       "name": "CMOS VLSI_5_dynamic logic.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/ppt_2025/CMOS VLSI_5_dynamic logic.pdf",
+       "id": "yxfai5i7kj9u",
+       "is_dir": false,
+       "size": 542528,
+       "md5": "/2025/05/26/22/b1cfce06-2026-4d8a-91f2-501d7bb65598",
+       "modified": "May 26, 2025 10:54 PM"
+      }
+     ]
+    },
+    {
+     "name": "exam_2020",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/exam_2020",
+     "id": "46fmkfiaf2sg",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "May 26, 2025 10:53 PM",
+     "children": [
+      {
+       "name": "2020年试题.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/exam_2020/2020年试题.pdf",
+       "id": "455rx3iaff5m",
+       "is_dir": false,
+       "size": 1913089,
+       "md5": "/2025/05/26/22/8ee64e83-2008-4aa5-8a54-907e67a249d2",
+       "modified": "May 26, 2025 10:53 PM"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "模拟集成电路设计",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计",
+   "id": "tn97gchfjhg5",
+   "files": 87,
+   "dirs": 15,
+   "bytes": 1697863658,
+   "children": [
+    {
+     "name": "hw_2025",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025",
+     "id": "5j9cjk1upddr",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "May 15, 2026 9:23 PM",
+     "children": [
+      {
+       "name": "练习题答案.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/练习题答案.pdf",
+       "id": "5mt4uq1un5ej",
+       "is_dir": false,
+       "size": 692011,
+       "md5": "/2026/05/15/21/33a70b5d-65db-48bf-b76b-c11e47b814c4",
+       "modified": "May 15, 2026 9:25 PM"
+      },
+      {
+       "name": "练习题.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/练习题.pdf",
+       "id": "5mj71j1un99k",
+       "is_dir": false,
+       "size": 365824,
+       "md5": "/2026/05/15/21/0944d964-3179-4dcb-a2d0-cfa0f7d62267",
+       "modified": "May 15, 2026 9:25 PM"
+      },
+      {
+       "name": "2025第一次作业答案2.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/2025第一次作业答案2.pdf",
+       "id": "5maugr1une5r",
+       "is_dir": false,
+       "size": 8790038,
+       "md5": "/2026/05/15/21/285eea9f-c93a-4f68-a068-aa07777e82ef",
+       "modified": "May 15, 2026 9:25 PM"
+      },
+      {
+       "name": "2025第一次作业答案.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/2025第一次作业答案.pdf",
+       "id": "5j3sxd1upi19",
+       "is_dir": false,
+       "size": 1393781,
+       "md5": "/2026/05/15/21/ddf93d36-4358-408e-ac14-10dca4901d09",
+       "modified": "May 15, 2026 9:25 PM"
+      },
+      {
+       "name": "2025第一次作业.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/2025第一次作业.pdf",
+       "id": "5inxej1upnwf",
+       "is_dir": false,
+       "size": 322712,
+       "md5": "/2026/05/15/21/7a83ba3d-af9b-4bf7-bf12-69085102eb22",
+       "modified": "May 15, 2026 9:25 PM"
+      },
+      {
+       "name": "2025第二次作业答案.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/2025第二次作业答案.pdf",
+       "id": "5iejyc1upss7",
+       "is_dir": false,
+       "size": 9611524,
+       "md5": "/2026/05/15/21/c385ce57-e26f-4b0b-8b79-7cbc03fb0750",
+       "modified": "May 15, 2026 9:25 PM"
+      },
+      {
+       "name": "2025第二次作业.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/2025第二次作业.pdf",
+       "id": "5i5ndv1upwmx",
+       "is_dir": false,
+       "size": 342946,
+       "md5": "/2026/05/15/21/71aad0ed-9d46-41aa-815e-4b082c48c28d",
+       "modified": "May 15, 2026 9:25 PM"
+      }
+     ]
+    },
+    {
+     "name": "ebook_2025",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2025",
+     "id": "p9g2hsg8814r",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 3, 2025 4:07 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2025/Thumbs.db",
+       "id": "k6dnj2inj7je",
+       "is_dir": false,
+       "size": 12288,
+       "md5": "/2025/11/18/14/598c7e13-31a7-462a-99e8-2e5fa2a22e42",
+       "modified": "November 18, 2025 2:19 PM"
+      },
+      {
+       "name": "现代模拟集成电路设计_(孙楠,_刘佳欣,_揭路).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2025/现代模拟集成电路设计_(孙楠,_刘佳欣,_揭路).pdf",
+       "id": "pdj6u1g8745d",
+       "is_dir": false,
+       "size": 119284943,
+       "md5": "/2025/11/03/16/5ea4070d-bafd-4fe5-b8de-6114c1f1480c",
+       "modified": "November 3, 2025 4:09 PM"
+      }
+     ]
+    },
+    {
+     "name": "Cadence软件使用教程",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程",
+     "id": "nvs59wg7ydi1",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 3, 2025 4:03 PM",
+     "children": [
+      {
+       "name": "candence仿真基础操作下",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作下",
+       "id": "pcvavrg86qdu",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "November 3, 2025 4:06 PM",
+       "children": [
+        {
+         "name": "仿真操作第十一讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作下/仿真操作第十一讲.pptx",
+         "id": "p89fqfg85imd",
+         "is_dir": false,
+         "size": 2722630,
+         "md5": "/2025/11/03/16/47dc0e91-dfe8-41f5-97ef-fa1c41fdb766",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第十五讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作下/仿真操作第十五讲.pptx",
+         "id": "p5iy1ug85nre",
+         "is_dir": false,
+         "size": 2821698,
+         "md5": "/2025/11/03/16/cb9f8dca-219f-4517-8db9-e72a8b8bacc0",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第十四讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作下/仿真操作第十四讲.pptx",
+         "id": "p5ygdig85tf1",
+         "is_dir": false,
+         "size": 2071047,
+         "md5": "/2025/11/03/16/a6301d09-7b4d-4434-8f56-8f18582999ef",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第十三讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作下/仿真操作第十三讲.pptx",
+         "id": "p58ugvg85x24",
+         "is_dir": false,
+         "size": 3196272,
+         "md5": "/2025/11/03/16/4b5f36a9-5ffe-4dde-90dc-7431cc536f1b",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第十七讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作下/仿真操作第十七讲.pptx",
+         "id": "p7h1xjg8525y",
+         "is_dir": false,
+         "size": 2129136,
+         "md5": "/2025/11/03/16/d06aceb8-2b89-4888-b443-a40970c5dd42",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第十六讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作下/仿真操作第十六讲.pptx",
+         "id": "p8qgspg856sq",
+         "is_dir": false,
+         "size": 3760379,
+         "md5": "/2025/11/03/16/4eccdc48-f941-4b61-9abd-6b09fec3efd7",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第十讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作下/仿真操作第十讲.pptx",
+         "id": "p8yuqkg85awm",
+         "is_dir": false,
+         "size": 2631059,
+         "md5": "/2025/11/03/16/73be8075-d9f4-4aaf-9122-8003aec5f6bc",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第十二讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作下/仿真操作第十二讲.pptx",
+         "id": "p87etug85fmi",
+         "is_dir": false,
+         "size": 2269970,
+         "md5": "/2025/11/03/16/fe561050-203f-43cb-90f8-ae3218ed5c66",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第十八讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作下/仿真操作第十八讲.pptx",
+         "id": "p6fuyxg86jrp",
+         "is_dir": false,
+         "size": 2573316,
+         "md5": "/2025/11/03/16/1d9725fc-aaa6-432d-8658-0b68796918bd",
+         "modified": "November 3, 2025 4:06 PM"
+        }
+       ]
+      },
+      {
+       "name": "candence仿真基础操作上",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作上",
+       "id": "nqugw4g7vw4e",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "November 3, 2025 4:05 PM",
+       "children": [
+        {
+         "name": "仿真操作第一讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作上/仿真操作第一讲.pptx",
+         "id": "pc4np5g86uhz",
+         "is_dir": false,
+         "size": 2765312,
+         "md5": "/2025/11/03/16/c92c5ed4-f47c-4bd2-b2ea-51c06d9b87e2",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第五讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作上/仿真操作第五讲.pptx",
+         "id": "pc5smvg86y15",
+         "is_dir": false,
+         "size": 2582785,
+         "md5": "/2025/11/03/16/efeb8660-1fbb-431a-9ceb-19649d2ef0cd",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第四讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作上/仿真操作第四讲.pptx",
+         "id": "p5e33eg86352",
+         "is_dir": false,
+         "size": 2638602,
+         "md5": "/2025/11/03/16/67749a44-afb8-4912-8121-0a39e2961f39",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第三讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作上/仿真操作第三讲.pptx",
+         "id": "p6vi7wg867sg",
+         "is_dir": false,
+         "size": 2020794,
+         "md5": "/2025/11/03/16/3eb0724b-886a-4c1f-8100-a89603d82763",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第七讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作上/仿真操作第七讲.pptx",
+         "id": "p64w1vg86cwd",
+         "is_dir": false,
+         "size": 3214257,
+         "md5": "/2025/11/03/16/19894e37-4739-4935-8934-257c4195b6fd",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第六讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作上/仿真操作第六讲.pptx",
+         "id": "p6ddcyg86gis",
+         "is_dir": false,
+         "size": 2644044,
+         "md5": "/2025/11/03/16/a995d88a-b810-44d8-b73f-0ad709f81bc3",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第九讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作上/仿真操作第九讲.pptx",
+         "id": "nm75kxg7uknw",
+         "is_dir": false,
+         "size": 2453591,
+         "md5": "/2025/11/03/16/f22d8c51-812e-43d5-bc6f-987150bf1fbb",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第二讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作上/仿真操作第二讲.pptx",
+         "id": "nmfm4qg7ur9m",
+         "is_dir": false,
+         "size": 2837693,
+         "md5": "/2025/11/03/16/71d3a4eb-1f5f-4271-b330-429d829b495c",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "仿真操作第八讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作上/仿真操作第八讲.pptx",
+         "id": "nipzj4g7uveq",
+         "is_dir": false,
+         "size": 2717744,
+         "md5": "/2025/11/03/16/eb5a23cd-42ea-4f5e-99d9-351c81f4b2a5",
+         "modified": "November 3, 2025 4:06 PM"
+        },
+        {
+         "name": "补充内容：Result Browser.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence仿真基础操作上/补充内容：Result Browser.pptx",
+         "id": "nixczmg7uz2f",
+         "is_dir": false,
+         "size": 2033542,
+         "md5": "/2025/11/03/16/f56d9880-706b-4187-95c7-fc3ab1041fc6",
+         "modified": "November 3, 2025 4:06 PM"
+        }
+       ]
+      },
+      {
+       "name": "candence软件基础操作",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence软件基础操作",
+       "id": "nfyyvzg7tgpp",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "November 3, 2025 4:05 PM",
+       "children": [
+        {
+         "name": "~$candence操作第二讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence软件基础操作/~$candence操作第二讲.pptx",
+         "id": "s1cir3wxuggh",
+         "is_dir": false,
+         "size": 0,
+         "md5": "/2026/11/24/17/083dd69e-ed1c-41c6-a7a6-6db074ba44bd",
+         "modified": "11 days ago"
+        },
+        {
+         "name": "~$candence操作第一讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence软件基础操作/~$candence操作第一讲.pptx",
+         "id": "vr9jnzwxzuky",
+         "is_dir": false,
+         "size": 0,
+         "md5": "/2026/11/24/17/18225e6d-3f06-4f6c-a426-a525bba6207b",
+         "modified": "11 days ago"
+        },
+        {
+         "name": "candence操作第一讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence软件基础操作/candence操作第一讲.pptx",
+         "id": "nfai7xg7tq9t",
+         "is_dir": false,
+         "size": 3898542,
+         "md5": "/2025/11/03/16/ccfc908b-2588-4ba4-8380-0846ca162138",
+         "modified": "November 3, 2025 4:05 PM"
+        },
+        {
+         "name": "candence操作第五讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence软件基础操作/candence操作第五讲.pptx",
+         "id": "nkj45cg7tuey",
+         "is_dir": false,
+         "size": 2117519,
+         "md5": "/2025/11/03/16/5a22877e-f0cc-4e5e-a05f-e585415bbf5b",
+         "modified": "November 3, 2025 4:05 PM"
+        },
+        {
+         "name": "candence操作第四讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence软件基础操作/candence操作第四讲.pptx",
+         "id": "nktd97g7ty84",
+         "is_dir": false,
+         "size": 1957741,
+         "md5": "/2025/11/03/16/d119c2c6-44f4-41a9-8a0d-5e2b9faad4c6",
+         "modified": "November 3, 2025 4:05 PM"
+        },
+        {
+         "name": "candence操作第三讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence软件基础操作/candence操作第三讲.pptx",
+         "id": "ne7zk2g7t3v1",
+         "is_dir": false,
+         "size": 2985971,
+         "md5": "/2025/11/03/16/3aeee6dd-7c5b-48fc-8162-4d1423ba176a",
+         "modified": "November 3, 2025 4:05 PM"
+        },
+        {
+         "name": "candence操作第六讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence软件基础操作/candence操作第六讲.pptx",
+         "id": "negqjyg7t7xe",
+         "is_dir": false,
+         "size": 2546856,
+         "md5": "/2025/11/03/16/18fe8883-7c18-4ea8-a95d-978821cf7e3b",
+         "modified": "November 3, 2025 4:05 PM"
+        },
+        {
+         "name": "candence操作第二讲.pptx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/candence软件基础操作/candence操作第二讲.pptx",
+         "id": "nfjdqag7tcjd",
+         "is_dir": false,
+         "size": 2815849,
+         "md5": "/2025/11/03/16/885182ab-9bdb-4120-822a-5f781f0b5a94",
+         "modified": "November 3, 2025 4:05 PM"
+        }
+       ]
+      },
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/Thumbs.db",
+       "id": "k5kcp7injt9k",
+       "is_dir": false,
+       "size": 4608,
+       "md5": "/2025/11/18/14/de603d9f-f3db-48b0-a6c7-eed008ae88e2",
+       "modified": "November 18, 2025 2:19 PM"
+      },
+      {
+       "name": "模拟版图入门操作（初稿）.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/模拟版图入门操作（初稿）.pdf",
+       "id": "nv9ak4g7ymay",
+       "is_dir": false,
+       "size": 9168154,
+       "md5": "/2025/11/03/16/df5c32eb-a55a-45d0-9af8-e9f8a4f782b8",
+       "modified": "November 3, 2025 4:04 PM"
+      },
+      {
+       "name": "readme.txt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/readme.txt",
+       "id": "nsjx51g7yrfm",
+       "is_dir": false,
+       "size": 1332,
+       "md5": "/2025/11/03/16/cbe96d5a-0c2a-40fe-95b6-0131b8ac4e7f",
+       "modified": "November 3, 2025 4:04 PM"
+      },
+      {
+       "name": "IC_design_based_on _Cadence.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Cadence软件使用教程/IC_design_based_on _Cadence.pdf",
+       "id": "nssjgfg7yv2n",
+       "is_dir": false,
+       "size": 5216393,
+       "md5": "/2025/11/03/16/5927e37c-7d94-4554-b4b6-aafd422ac1a9",
+       "modified": "November 3, 2025 4:04 PM"
+      }
+     ]
+    },
+    {
+     "name": "exam_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam_2024",
+     "id": "cnv9rmeag6jw",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "January 2, 2025 1:36 PM",
+     "children": [
+      {
+       "name": "新建文件夹",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam_2024/新建文件夹",
+       "id": "v7dmv7cvkkuc",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "September 5, 2026 5:32 PM",
+       "children": []
+      },
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam_2024/Thumbs.db",
+       "id": "11sym2ivic8x",
+       "is_dir": false,
+       "size": 9728,
+       "md5": "/2025/11/18/14/bc9dfc59-4648-4129-b808-6d7dcfd31dd3",
+       "modified": "November 18, 2025 2:54 PM"
+      },
+      {
+       "name": "2024模集A.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam_2024/2024模集A.pdf",
+       "id": "nqcwh8ecge97",
+       "is_dir": false,
+       "size": 327608,
+       "md5": "/2025/01/02/14/83541f5b-5e0a-438c-a364-f489f4e078b7",
+       "modified": "January 2, 2025 2:34 PM"
+      }
+     ]
+    },
+    {
+     "name": "exam",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam",
+     "id": "9sgkj8e9ekaf",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "January 2, 2025 12:16 PM",
+     "children": [
+      {
+       "name": "期末",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末",
+       "id": "944qgie9c633",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "January 2, 2025 12:18 PM",
+       "children": [
+        {
+         "name": "Thumbs.db",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末/Thumbs.db",
+         "id": "6s6xy3wrht1q",
+         "is_dir": false,
+         "size": 10752,
+         "md5": "/2025/11/23/19/55d8a1a1-051b-4927-9fd7-c8d24700692e",
+         "modified": "November 23, 2025 7:32 PM"
+        },
+        {
+         "name": "5.png",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末/5.png",
+         "id": "92agzfe9a1t3",
+         "is_dir": false,
+         "size": 77118,
+         "md5": "/2025/01/02/12/3094a5bd-3d54-4a46-a069-babfa9d2c9e4",
+         "modified": "January 2, 2025 12:18 PM"
+        },
+        {
+         "name": "4.png",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末/4.png",
+         "id": "9ws7jze9cshr",
+         "is_dir": false,
+         "size": 27060,
+         "md5": "8b645757483727519e50d9569a58e76d",
+         "modified": "January 2, 2025 12:18 PM"
+        },
+        {
+         "name": "3.png",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末/3.png",
+         "id": "9wfyyee9cjrj",
+         "is_dir": false,
+         "size": 34715,
+         "md5": "/2025/01/02/12/2ae4054b-0ee7-4d9e-b220-913fa4a96df8",
+         "modified": "January 2, 2025 12:18 PM"
+        },
+        {
+         "name": "2 (1).png",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末/2 (1).png",
+         "id": "94xna5e9cayd",
+         "is_dir": false,
+         "size": 66519,
+         "md5": "/2025/01/02/12/0343dfc5-2e93-4fd2-b4d7-bd9a4d3812eb",
+         "modified": "January 2, 2025 12:18 PM"
+        },
+        {
+         "name": "1 (1).png",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末/1 (1).png",
+         "id": "94dknre9c276",
+         "is_dir": false,
+         "size": 37169,
+         "md5": "/2025/01/02/12/71d78e04-00a7-4fa9-9c48-7bd87a544455",
+         "modified": "January 2, 2025 12:18 PM"
+        }
+       ]
+      },
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/Thumbs.db",
+       "id": "ntkz83ipgud8",
+       "is_dir": false,
+       "size": 13824,
+       "md5": "/2025/11/18/14/f6cf96e9-6528-4f93-beae-a05c2b877821",
+       "modified": "November 18, 2025 2:20 PM"
+      },
+      {
+       "name": "2021期末题.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/2021期末题.pdf",
+       "id": "96dazke983ui",
+       "is_dir": false,
+       "size": 5673454,
+       "md5": "/2025/01/02/12/df0fb28d-4bf6-4482-804a-dabbf098868a",
+       "modified": "January 2, 2025 12:25 PM"
+      },
+      {
+       "name": "模拟集成电路设计试卷.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/模拟集成电路设计试卷.pdf",
+       "id": "98e5jee994vv",
+       "is_dir": false,
+       "size": 3386156,
+       "md5": "/2025/01/02/12/2d8f26d4-5c39-4a63-b38a-e7dc2859458a",
+       "modified": "January 2, 2025 12:21 PM"
+      }
+     ]
+    },
+    {
+     "name": "hw_2022",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2022",
+     "id": "9vh5mze9g2d5",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "January 2, 2025 12:13 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2022/Thumbs.db",
+       "id": "28vwj6ivyjge",
+       "is_dir": false,
+       "size": 8704,
+       "md5": "/2025/11/18/14/80011892-1b77-45dd-a61d-3edf12058a00",
+       "modified": "November 18, 2025 2:54 PM"
+      },
+      {
+       "name": "2022第一次作业_1122.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2022/2022第一次作业_1122.pdf",
+       "id": "9tc17pe9f1ce",
+       "is_dir": false,
+       "size": 1258812,
+       "md5": "/2025/01/02/12/0e2ca2c5-6923-4865-a81a-0234043eb6d6",
+       "modified": "January 2, 2025 12:14 PM"
+      },
+      {
+       "name": "2022第二次作业答案.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2022/2022第二次作业答案.pdf",
+       "id": "9nwz63e9gs3q",
+       "is_dir": false,
+       "size": 4587465,
+       "md5": "/2025/01/02/12/ab473424-4516-458c-b54c-af0782fd621e",
+       "modified": "January 2, 2025 12:14 PM"
+      },
+      {
+       "name": "2022第二次作业.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2022/2022第二次作业.pdf",
+       "id": "9n2nvde9gjui",
+       "is_dir": false,
+       "size": 1558263,
+       "md5": "/2025/01/02/12/290eeb93-97e6-403d-bdb7-1b8ab3359433",
+       "modified": "January 2, 2025 12:14 PM"
+      }
+     ]
+    },
+    {
+     "name": "hw_2023",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2023",
+     "id": "endxmmye7jjj",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "December 19, 2024 5:44 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2023/Thumbs.db",
+       "id": "gcdc9diupgtg",
+       "is_dir": false,
+       "size": 9728,
+       "md5": "/2025/11/18/14/5f1ce926-2d79-4a23-8ac8-abf741fb0c5e",
+       "modified": "November 18, 2025 2:53 PM"
+      },
+      {
+       "name": "1_第一次习题.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2023/1_第一次习题.pdf",
+       "id": "erx8usye5vsa",
+       "is_dir": false,
+       "size": 1961417,
+       "md5": "/2024/12/19/17/5bd39510-a71f-4628-aae4-71897ff1458d",
+       "modified": "December 19, 2024 5:47 PM"
+      },
+      {
+       "name": "第二次作业答案.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2023/第二次作业答案.pdf",
+       "id": "eq9kexye6iku",
+       "is_dir": false,
+       "size": 129725,
+       "md5": "/2024/12/19/17/ab37ab0c-8a81-4d07-9004-26f76ceb407f",
+       "modified": "December 19, 2024 5:44 PM"
+      },
+      {
+       "name": "第二次作业.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2023/第二次作业.pdf",
+       "id": "er8q7gye69a5",
+       "is_dir": false,
+       "size": 168693,
+       "md5": "/2024/12/19/17/f77d91db-3bd4-45a9-adb9-817e313ad2bc",
+       "modified": "December 19, 2024 5:44 PM"
+      },
+      {
+       "name": "第一次作业答案.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2023/第一次作业答案.pdf",
+       "id": "evwnk9ye7tts",
+       "is_dir": false,
+       "size": 4790572,
+       "md5": "5732a1e437e66ca41a3feabf874cae74",
+       "modified": "December 19, 2024 5:44 PM"
+      }
+     ]
+    },
+    {
+     "name": "note_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024",
+     "id": "f749csyexax2",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "December 19, 2024 5:37 PM",
+     "children": [
+      {
+       "name": "模拟集成电路设计拍照扫描版.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模拟集成电路设计拍照扫描版.pdf",
+       "id": "esswfun6chi2",
+       "is_dir": false,
+       "size": 108417422,
+       "md5": "/2026/05/26/21/74a4706e-7acc-4f76-83ed-d78ac9eb64f5",
+       "modified": "May 26, 2026 9:39 PM"
+      },
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/Thumbs.db",
+       "id": "c65hrtish4f6",
+       "is_dir": false,
+       "size": 13824,
+       "md5": "/2025/11/18/14/6de51550-df83-4a8e-bb99-bcaabd78c4d7",
+       "modified": "November 18, 2025 2:55 PM"
+      },
+      {
+       "name": "模拟集成电路生肉.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模拟集成电路生肉.pdf",
+       "id": "95g1vfe97pqi",
+       "is_dir": false,
+       "size": 78364837,
+       "md5": "/2025/01/02/12/d287857b-a82b-4f1c-a24c-c9d33368081a",
+       "modified": "January 2, 2025 12:27 PM"
+      },
+      {
+       "name": "模拟集成电路设计笔记_1.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模拟集成电路设计笔记_1.pdf",
+       "id": "9djqgge97fzg",
+       "is_dir": false,
+       "size": 79922933,
+       "md5": "/2025/01/02/12/78c673d9-6dce-43df-85f9-c9a7e4080049",
+       "modified": "January 2, 2025 12:27 PM"
+      },
+      {
+       "name": "模拟集成电路设计笔记.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模拟集成电路设计笔记.pdf",
+       "id": "9774dqe98t4z",
+       "is_dir": false,
+       "size": 29392602,
+       "md5": "/2025/01/02/12/3a96b00a-14da-4df4-9d89-97e59b4417cd",
+       "modified": "January 2, 2025 12:27 PM"
+      },
+      {
+       "name": "模拟集成电路设计 (2).pdf(2).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模拟集成电路设计 (2).pdf(2).pdf",
+       "id": "97awyte98jad",
+       "is_dir": false,
+       "size": 26402034,
+       "md5": "/2025/01/02/12/2403a619-67d1-4688-beb5-7d6b6fa55acb",
+       "modified": "January 2, 2025 12:27 PM"
+      },
+      {
+       "name": "模拟集成电路设计笔记_2.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模拟集成电路设计笔记_2.pdf",
+       "id": "96vhnse98cpg",
+       "is_dir": false,
+       "size": 86872426,
+       "md5": "/2025/01/02/12/d63414a1-af9d-49c1-a15e-1cb084736e62",
+       "modified": "January 2, 2025 12:27 PM"
+      },
+      {
+       "name": "模集带题目.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模集带题目.pdf",
+       "id": "f23eceg5s54a",
+       "is_dir": false,
+       "size": 13618436,
+       "md5": "/2024/12/31/14/f31b12e9-8b3e-4adf-93a9-3be073f4cf84",
+       "modified": "December 31, 2024 2:06 PM"
+      },
+      {
+       "name": "（b站韸耶哦）模拟cmos笔记.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/（b站韸耶哦）模拟cmos笔记.pdf",
+       "id": "f5vpyiyexx6m",
+       "is_dir": false,
+       "size": 191430254,
+       "md5": "/2024/12/19/17/b8a98506-421e-47a1-90ac-a5842b4cbea8",
+       "modified": "December 19, 2024 5:37 PM"
+      }
+     ]
+    },
+    {
+     "name": "ebook_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2024",
+     "id": "huexjdv18g2t",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 26, 2024 5:59 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2024/Thumbs.db",
+       "id": "k6thwninjgz8",
+       "is_dir": false,
+       "size": 10752,
+       "md5": "/2025/11/18/14/cfc2336a-5069-4ecc-9880-67b9afeda703",
+       "modified": "November 18, 2025 2:19 PM"
+      },
+      {
+       "name": "拉扎维模拟CMOS集成电路第二版最新答案.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2024/拉扎维模拟CMOS集成电路第二版最新答案.pdf",
+       "id": "9qugzae9hqva",
+       "is_dir": false,
+       "size": 71770176,
+       "md5": "/2025/01/02/12/1965c729-c154-484c-a4d9-44709a5e6011",
+       "modified": "January 2, 2025 12:13 PM"
+      },
+      {
+       "name": "集成电路器件工艺.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2024/集成电路器件工艺.pdf",
+       "id": "9pmhcte9hcjh",
+       "is_dir": false,
+       "size": 6421468,
+       "md5": "/2025/01/02/12/18840077-5b4c-433b-9eec-904179d8141e",
+       "modified": "January 2, 2025 12:13 PM"
+      },
+      {
+       "name": "silicon-analog-components-device-design-process-integration-characterization-and-reliability-2nd-ed-2020-978-3-030-15084-6-978-3-030-15085-3_compress.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2024/silicon-analog-components-device-design-process-integration-characterization-and-reliability-2nd-ed-2020-978-3-030-15084-6-978-3-030-15085-3_compress.pdf",
+       "id": "9qcx8ne9hgqi",
+       "is_dir": false,
+       "size": 24340062,
+       "md5": "/2025/01/02/12/383b5d38-32c1-4b75-9843-ad2df3234d27",
+       "modified": "January 2, 2025 12:13 PM"
+      },
+      {
+       "name": "CMOS模拟集成电路设计 (（美）艾伦，（美）霍尔伯格著) (Z-Library)_3.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2024/CMOS模拟集成电路设计 (（美）艾伦，（美）霍尔伯格著) (Z-Library)_3.pdf",
+       "id": "9p4tx2e9h3cp",
+       "is_dir": false,
+       "size": 91707912,
+       "md5": "/2025/01/02/12/cc769369-0bfc-4f65-8d61-32d8eb3dd51f",
+       "modified": "January 2, 2025 12:13 PM"
+      },
+      {
+       "name": "模拟集成电路的分析与设计 （第四版） （翻译版） (（美）PAUL R.GRAY等著；张晓林等译, (美)PAUL R. GRAY等著 etc.) (Z-Library).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2024/模拟集成电路的分析与设计 （第四版） （翻译版） (（美）PAUL R.GRAY等著；张晓林等译, (美)PAUL R. GRAY等著 etc.) (Z-Library).pdf",
+       "id": "9pvnmke9h7gy",
+       "is_dir": false,
+       "size": 34324872,
+       "md5": "/2025/01/02/12/32baf647-3428-48e5-b257-034ea70eb824",
+       "modified": "January 2, 2025 12:13 PM"
+      },
+      {
+       "name": "模拟CMOS集成电路设计 (Behzad Razavi) (Z-Library).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2024/模拟CMOS集成电路设计 (Behzad Razavi) (Z-Library).pdf",
+       "id": "eknuewye4hre",
+       "is_dir": false,
+       "size": 197668148,
+       "md5": "/2024/12/19/17/3dc5bd11-1474-4397-900f-c5ecd3951fc4",
+       "modified": "December 19, 2024 5:39 PM"
+      },
+      {
+       "name": "模拟电路版图的艺术 第二版 (Alan Hastings) (Z-Library).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/ebook_2024/模拟电路版图的艺术 第二版 (Alan Hastings) (Z-Library).pdf",
+       "id": "f4grt9yeusen",
+       "is_dir": false,
+       "size": 31036914,
+       "md5": "a7f4ca53e0cfae3bf87d5195eddd5266",
+       "modified": "December 19, 2024 5:33 PM"
+      }
+     ]
+    },
+    {
+     "name": "hw_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2024",
+     "id": "g77izyv1f92a",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 26, 2024 5:47 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2024/Thumbs.db",
+       "id": "ny17txipg4mf",
+       "is_dir": false,
+       "size": 17920,
+       "md5": "/2025/11/18/14/c334ae64-ece9-4e61-b213-818e2f69a28b",
+       "modified": "November 18, 2025 2:21 PM"
+      },
+      {
+       "name": "第二次作业参考答案.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2024/第二次作业参考答案.pdf",
+       "id": "9tx9ine9f9jx",
+       "is_dir": false,
+       "size": 2002311,
+       "md5": "e88fe29bdfe46f4ef3c9e1a8480e6c56",
+       "modified": "January 2, 2025 12:15 PM"
+      },
+      {
+       "name": "2024第二次作业.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2024/2024第二次作业.pdf",
+       "id": "32yp9mydea2p",
+       "is_dir": false,
+       "size": 269520,
+       "md5": "/2024/12/19/17/f5aa4e02-6f6c-4f94-a323-05bff1273031",
+       "modified": "December 19, 2024 5:24 PM"
+      },
+      {
+       "name": "第一次作业参考答案.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2024/第一次作业参考答案.pdf",
+       "id": "hhkm7yv138us",
+       "is_dir": false,
+       "size": 18683828,
+       "md5": "/2024/11/26/17/9c4db476-40d6-47ba-bf23-8eb08a1768f1",
+       "modified": "November 26, 2024 5:48 PM"
+      },
+      {
+       "name": "第一次作业.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2024/第一次作业.pdf",
+       "id": "hf4dksv13zkk",
+       "is_dir": false,
+       "size": 228015,
+       "md5": "4d2c7fcf4670c98f36f49bd4e66c0b00",
+       "modified": "November 26, 2024 5:48 PM"
+      }
+     ]
+    },
+    {
+     "name": "gude-2026-01-07.log",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/gude-2026-01-07.log",
+     "id": "hv5jw8ftv2df",
+     "is_dir": false,
+     "size": 239,
+     "md5": "/2026/01/07/22/b725b81a-c21a-4192-a9c6-ffab14bd09f7",
+     "modified": "January 7, 2026 10:09 PM"
+    },
+    {
+     "name": "Thumbs.db",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/Thumbs.db",
+     "id": "iq2et8rzrtit",
+     "is_dir": false,
+     "size": 12288,
+     "md5": "/2025/11/08/14/0d104639-a34f-4879-9714-056100f390c8",
+     "modified": "November 8, 2025 2:40 PM"
+    },
+    {
+     "name": "芯片设计——cmos模拟集成电路设计与仿真实例：基于cadence ic 617 (李潇然 王兴华 陈志铭 张蕾) (z-library).pdf",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/芯片设计——cmos模拟集成电路设计与仿真实例：基于cadence ic 617 (李潇然 王兴华 陈志铭 张蕾) (z-library).pdf",
+     "id": "tuipiyhfivjp",
+     "is_dir": false,
+     "size": 31650438,
+     "md5": "/2024/11/20/23/44d3a43f-ffb4-4c3d-a51f-24eaeb58d1ce",
+     "modified": "November 20, 2024 11:45 PM"
+    },
+    {
+     "name": "模拟cmos集成电路设计 （美）毕查德·拉扎维（behzad razavi）著-ai.pdf",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/模拟cmos集成电路设计 （美）毕查德·拉扎维（behzad razavi）著-ai.pdf",
+     "id": "tvsgu5hfj8py",
+     "is_dir": false,
+     "size": 255763466,
+     "md5": "/2024/11/20/23/d84fb8fc-bec2-4c5a-92d9-4429a51375c9",
+     "modified": "November 20, 2024 11:45 PM"
+    },
+    {
+     "name": "拉扎维模拟CMOS集成电路第二版最新答案.pdf",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/拉扎维模拟CMOS集成电路第二版最新答案.pdf",
+     "id": "tvhf5whfj4av",
+     "is_dir": false,
+     "size": 71770176,
+     "md5": "/2024/11/20/23/c2062ed4-5e2c-4931-a196-64156c2ac3f5",
+     "modified": "November 20, 2024 11:29 PM"
+    }
+   ]
+  },
+  {
+   "name": "电磁场与电磁波",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波",
+   "id": "a66msgarea1d",
+   "files": 14,
+   "dirs": 4,
+   "bytes": 115453017,
+   "children": [
+    {
+     "name": "hw_2022",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/hw_2022",
+     "id": "1fsyfeyckur9",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "December 19, 2024 5:06 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/hw_2022/Thumbs.db",
+       "id": "wnfe1hkijpt5",
+       "is_dir": false,
+       "size": 25088,
+       "md5": "/2025/11/06/15/6784d264-9fbf-4571-bb8b-f479ff1965df",
+       "modified": "November 6, 2025 3:15 PM"
+      },
+      {
+       "name": "电磁场期末总结笔记.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/hw_2022/电磁场期末总结笔记.pdf",
+       "id": "7tkvzwyaadh4",
+       "is_dir": false,
+       "size": 42586890,
+       "md5": "/2024/12/19/17/fecc4228-c3a1-4116-be82-f1c629432b9f",
+       "modified": "December 19, 2024 5:04 PM"
+      }
+     ]
+    },
+    {
+     "name": "ebook_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/ebook_2024",
+     "id": "7453t9yaeit7",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "December 19, 2024 5:05 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/ebook_2024/Thumbs.db",
+       "id": "wnx7gykijxju",
+       "is_dir": false,
+       "size": 16384,
+       "md5": "/2025/11/06/15/60859532-4c87-4b41-be52-0230111dbf8b",
+       "modified": "November 6, 2025 3:15 PM"
+      },
+      {
+       "name": "电磁场与电磁波（第5版） (谢处方等) (Z-Library).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/ebook_2024/电磁场与电磁波（第5版） (谢处方等) (Z-Library).pdf",
+       "id": "7taw5vyaarvd",
+       "is_dir": false,
+       "size": 54358503,
+       "md5": "ee2f091488f49a8ce10cbf8df1e1ac5a",
+       "modified": "December 19, 2024 5:04 PM"
+      }
+     ]
+    },
+    {
+     "name": "ppt_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/ppt_2024",
+     "id": "hkiypwvhvg47",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 26, 2024 6:04 PM",
+     "children": [
+      {
+       "name": "5缺失.txt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/ppt_2024/5缺失.txt",
+       "id": "hn69jwvhy421",
+       "is_dir": false,
+       "size": 0,
+       "md5": "/2024/11/26/18/6ec28877-3c49-483d-b4b6-549de7719cdc",
+       "modified": "November 26, 2024 6:07 PM"
+      },
+      {
+       "name": "4缺失.txt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/ppt_2024/4缺失.txt",
+       "id": "hprwk7vhyvtz",
+       "is_dir": false,
+       "size": 0,
+       "md5": "/2024/11/26/18/452a6ebf-cbe1-4072-86af-3a6b00dfed74",
+       "modified": "November 26, 2024 6:07 PM"
+      },
+      {
+       "name": "6.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/ppt_2024/6.pdf",
+       "id": "hph9msvhyrpi",
+       "is_dir": false,
+       "size": 2684888,
+       "md5": "/2024/11/26/18/c3c8f222-539c-48e2-8376-aa4729199db2",
+       "modified": "November 26, 2024 6:07 PM"
+      },
+      {
+       "name": "3.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/ppt_2024/3.pdf",
+       "id": "hgc3dhvhte3q",
+       "is_dir": false,
+       "size": 2060519,
+       "md5": "/2024/11/26/18/970a531a-6c20-42f1-8310-fcf41460bd9b",
+       "modified": "November 26, 2024 6:07 PM"
+      },
+      {
+       "name": "2.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/ppt_2024/2.pdf",
+       "id": "havv59vht5uw",
+       "is_dir": false,
+       "size": 4509392,
+       "md5": "/2024/11/26/18/85006a3e-2263-497c-8071-318a8b80f9e6",
+       "modified": "November 26, 2024 6:07 PM"
+      },
+      {
+       "name": "1.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/ppt_2024/1.pdf",
+       "id": "hhdkmvvhtwk3",
+       "is_dir": false,
+       "size": 3927367,
+       "md5": "/2024/11/26/18/c47a2909-3ac2-4e38-86e1-fb0e77858d8f",
+       "modified": "November 26, 2024 6:07 PM"
+      },
+      {
+       "name": "0.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/ppt_2024/0.pdf",
+       "id": "hh67whvhtpdr",
+       "is_dir": false,
+       "size": 4858127,
+       "md5": "/2024/11/26/18/3e2de3fd-ae65-4832-b67f-320b349dddff",
+       "modified": "November 26, 2024 6:07 PM"
+      }
+     ]
+    },
+    {
+     "name": "exam_2024_期末真题",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/exam_2024_期末真题",
+     "id": "a6pne1are292",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 12, 2024 7:41 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/exam_2024_期末真题/Thumbs.db",
+       "id": "mfr1v9mmgkay",
+       "is_dir": false,
+       "size": 12288,
+       "md5": "/2025/11/04/17/d900a9cf-fd7c-413d-b70c-5bc9ad780462",
+       "modified": "November 4, 2025 5:19 PM"
+      },
+      {
+       "name": "mid-term_test.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/exam_2024_期末真题/mid-term_test.jpg",
+       "id": "7ks2tyya63ku",
+       "is_dir": false,
+       "size": 293584,
+       "md5": "802ea3017558d0fa18735e1c1ce4a74b",
+       "modified": "December 19, 2024 5:04 PM"
+      },
+      {
+       "name": "2024电磁场与电磁波A卷.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/电磁场与电磁波/exam_2024_期末真题/2024电磁场与电磁波A卷.pdf",
+       "id": "a7erikardnwh",
+       "is_dir": false,
+       "size": 119987,
+       "md5": "/2024/11/12/19/28f16d58-cbb8-4012-9ad5-3203cd892cc5",
+       "modified": "November 12, 2024 7:44 PM"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "自动控制原理实验",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验",
+   "id": "vj874c9qfpfg",
+   "files": 12,
+   "dirs": 2,
+   "bytes": 7809538,
+   "children": [
+    {
+     "name": "ppt_2018",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/ppt_2018",
+     "id": "sfqhsr9qhwkr",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:11 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/ppt_2018/Thumbs.db",
+       "id": "gx9qp28qdqme",
+       "is_dir": false,
+       "size": 5632,
+       "md5": "/2025/02/28/20/0167973c-ed5a-4641-b1f9-f91181ab4a3f",
+       "modified": "February 28, 2025 8:47 PM"
+      },
+      {
+       "name": "自控实验2.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/ppt_2018/自控实验2.pptx",
+       "id": "shdsaw9qgudq",
+       "is_dir": false,
+       "size": 2781619,
+       "md5": "/2024/10/11/12/3c813140-23cf-4cc8-9636-87c37c8b3952",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "第6章-wjq1.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/ppt_2018/第6章-wjq1.ppt",
+       "id": "sht7hm9qh4mw",
+       "is_dir": false,
+       "size": 321536,
+       "md5": "/2024/10/11/12/017cb87f-aefd-4481-aebb-409253ecb208",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "第5章-wjq.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/ppt_2018/第5章-wjq.ppt",
+       "id": "se9htn9qhdvf",
+       "is_dir": false,
+       "size": 399872,
+       "md5": "/2024/10/11/12/7e584e50-3473-493a-bae1-ac230443612f",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "第3章-wjq-v1.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/ppt_2018/第3章-wjq-v1.ppt",
+       "id": "setr5j9qhm48",
+       "is_dir": false,
+       "size": 904704,
+       "md5": "/2024/10/11/12/6dd1d75a-a2a5-407b-ac76-e35e74fe6fcc",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "1、Matlab环境-基本运算-程序设计.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/ppt_2018/1、Matlab环境-基本运算-程序设计.pptx",
+       "id": "sf9j3w9qhvgs",
+       "is_dir": false,
+       "size": 154756,
+       "md5": "/2024/10/11/12/2486b9b9-1bd5-4dda-98a5-3f7f24d15849",
+       "modified": "October 11, 2024 12:11 PM"
+      }
+     ]
+    },
+    {
+     "name": "hw_2018",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/hw_2018",
+     "id": "vizn1f9qfj7p",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:11 PM",
+     "children": [
+      {
+       "name": "6.自控原理第六次实验.docx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/hw_2018/6.自控原理第六次实验.docx",
+       "id": "vptmz29qe5vj",
+       "is_dir": false,
+       "size": 677988,
+       "md5": "/2024/10/11/12/3ccb76eb-8b48-4d53-8f81-31d8a39a98b8",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "5.自控原理第五次实验.docx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/hw_2018/5.自控原理第五次实验.docx",
+       "id": "vkcv2m9qee4v",
+       "is_dir": false,
+       "size": 545140,
+       "md5": "/2024/10/11/12/8c57be61-58af-443c-b585-0dc1bb0fb622",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "4.自控原理第四次实验.docx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/hw_2018/4.自控原理第四次实验.docx",
+       "id": "vkuenn9qenc7",
+       "is_dir": false,
+       "size": 518884,
+       "md5": "/2024/10/11/12/de4730a0-6205-4893-85c0-ebb0eaad5e5a",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "3.自控原理第三次实验.docx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/hw_2018/3.自控原理第三次实验.docx",
+       "id": "vmrckd9qexke",
+       "is_dir": false,
+       "size": 978959,
+       "md5": "/2024/10/11/12/c0b5f4e7-b25c-4a44-9560-0192fa683e95",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "2.自控原理第二次实验.docx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/hw_2018/2.自控原理第二次实验.docx",
+       "id": "vi7iac9qf6uu",
+       "is_dir": false,
+       "size": 282955,
+       "md5": "/2024/10/11/12/c50555d6-653e-4b57-8261-d3347947f53a",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "1.自控原理第一次实验.docx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理实验/hw_2018/1.自控原理第一次实验.docx",
+       "id": "virvcz9qff3i",
+       "is_dir": false,
+       "size": 237493,
+       "md5": "/2024/10/11/12/994aa232-d58a-451d-9fe1-be10f1d93673",
+       "modified": "October 11, 2024 12:11 PM"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "自动控制原理",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理",
+   "id": "th47kz9qyggr",
+   "files": 52,
+   "dirs": 10,
+   "bytes": 142717368,
+   "children": [
+    {
+     "name": "ppt_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2024",
+     "id": "hqa6tuv16jd9",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 26, 2024 6:00 PM",
+     "children": [
+      {
+       "name": "Chapter 4(2024微电子学院用）-20240925改.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2024/Chapter 4(2024微电子学院用）-20240925改.pptx",
+       "id": "hk2q96vhv7ve",
+       "is_dir": false,
+       "size": 2171471,
+       "md5": "/2024/11/26/18/78745f47-97a7-4460-8478-54c3617df20f",
+       "modified": "November 26, 2024 6:04 PM"
+      },
+      {
+       "name": "Chapter 3.（2024年9月微电子学院）.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2024/Chapter 3.（2024年9月微电子学院）.pptx",
+       "id": "hmk9ehvhvymk",
+       "is_dir": false,
+       "size": 3768509,
+       "md5": "/2024/11/26/18/bd4b4507-bf62-4866-a6ed-99f30f1e568c",
+       "modified": "November 26, 2024 6:04 PM"
+      },
+      {
+       "name": "Chapter7(2024微电子学院用20241020）-20241020-1.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2024/Chapter7(2024微电子学院用20241020）-20241020-1.pptx",
+       "id": "hm41qivhvrds",
+       "is_dir": false,
+       "size": 3851181,
+       "md5": "/2024/11/26/18/b2056cbc-6220-4172-8da5-59dae31e9b3f",
+       "modified": "November 26, 2024 6:04 PM"
+      },
+      {
+       "name": "Chapter 6（2024微电子学院用）.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2024/Chapter 6（2024微电子学院用）.pptx",
+       "id": "hejw66vhuh3g",
+       "is_dir": false,
+       "size": 8652574,
+       "md5": "/2024/11/26/18/2e2a52d6-e589-4a64-8294-009b6318a943",
+       "modified": "November 26, 2024 6:04 PM"
+      },
+      {
+       "name": "Chapter 5（2024微电子学院用1008修改）.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2024/Chapter 5（2024微电子学院用1008修改）.pptx",
+       "id": "he3ptmvhu8u5",
+       "is_dir": false,
+       "size": 8231340,
+       "md5": "/2024/11/26/18/b71b8a3c-a94b-4fed-8b26-dbc01a095cc8",
+       "modified": "November 26, 2024 6:04 PM"
+      },
+      {
+       "name": "Chapter 2（202409）.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2024/Chapter 2（202409）.pptx",
+       "id": "hfmhurvhuzkv",
+       "is_dir": false,
+       "size": 8300685,
+       "md5": "/2024/11/26/18/8a9f812d-9455-4eed-a1e2-069d9ae1e3c1",
+       "modified": "November 26, 2024 6:04 PM"
+      },
+      {
+       "name": "Chapter 1.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2024/Chapter 1.ppt",
+       "id": "hf5c45vhuncj",
+       "is_dir": false,
+       "size": 1230336,
+       "md5": "/2024/11/26/18/1ebf1575-78ce-4da0-9b64-b6580251d07d",
+       "modified": "November 26, 2024 6:04 PM"
+      }
+     ]
+    },
+    {
+     "name": "ppt_2020",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020",
+     "id": "vuy3zp9q9nh2",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:10 PM",
+     "children": [
+      {
+       "name": "自动控制原理第五章-孟华-机械工业出版社.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020/自动控制原理第五章-孟华-机械工业出版社.ppt",
+       "id": "vtigwd9qc3p6",
+       "is_dir": false,
+       "size": 1417728,
+       "md5": "/2024/10/11/12/4f4b2cbb-6a82-4d68-bf1c-fe5fbab4a935",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "自动控制原理第二章-孟华-机械工业出版社.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020/自动控制原理第二章-孟华-机械工业出版社.ppt",
+       "id": "vqhq4t9qccx4",
+       "is_dir": false,
+       "size": 949760,
+       "md5": "/2024/10/11/12/590c9b8b-f919-490c-a797-89cf89fe1e2e",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "自动控制原理第三章-孟华-机械工业出版社.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020/自动控制原理第三章-孟华-机械工业出版社.ppt",
+       "id": "vqipir9qck8g",
+       "is_dir": false,
+       "size": 1446912,
+       "md5": "/2024/10/11/12/541e70dc-66a4-4b2e-883a-bd40f52f3ec0",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "自动控制原理第一章-孟华-机械工业出版社.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020/自动控制原理第一章-孟华-机械工业出版社.ppt",
+       "id": "vrhvn89qcugi",
+       "is_dir": false,
+       "size": 120832,
+       "md5": "/2024/10/11/12/9ab58a07-0f0a-40dd-8ad1-1dd82255b432",
+       "modified": "October 11, 2024 12:11 PM"
+      },
+      {
+       "name": "自动控制原理-邹伯敏-第一章.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020/自动控制原理-邹伯敏-第一章.ppt",
+       "id": "vrx5cm9qd4qu",
+       "is_dir": false,
+       "size": 691712,
+       "md5": "/2024/10/11/12/665e9f15-55d8-426a-adbb-512e562a4636",
+       "modified": "October 11, 2024 12:10 PM"
+      },
+      {
+       "name": "~$自动控制原理第一章-孟华-机械工业出版社.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020/~$自动控制原理第一章-孟华-机械工业出版社.ppt",
+       "id": "vnefss9qddyf",
+       "is_dir": false,
+       "size": 165,
+       "md5": "/2024/10/11/12/6cc0a726-359c-4464-9131-d37163883577",
+       "modified": "October 11, 2024 12:10 PM"
+      },
+      {
+       "name": "Chapter 5.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020/Chapter 5.ppt",
+       "id": "vnxp6z9qdm78",
+       "is_dir": false,
+       "size": 12907008,
+       "md5": "/2024/10/11/12/5520577b-2433-4800-86a3-07856d7af3c7",
+       "modified": "October 11, 2024 12:10 PM"
+      },
+      {
+       "name": "Chapter 5(20181105).ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020/Chapter 5(20181105).ppt",
+       "id": "vp3i2k9qdsjt",
+       "is_dir": false,
+       "size": 12921344,
+       "md5": "/2024/10/11/12/505a97da-ffa9-465f-9e22-3fa8ce22d6be",
+       "modified": "October 11, 2024 12:10 PM"
+      },
+      {
+       "name": "Chapter 3.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020/Chapter 3.ppt",
+       "id": "vxq4sx9q91tm",
+       "is_dir": false,
+       "size": 5492736,
+       "md5": "/2024/10/11/12/d407f83f-8ba5-43e2-b3b0-75a404022a01",
+       "modified": "October 11, 2024 12:10 PM"
+      },
+      {
+       "name": "Chapter 2.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020/Chapter 2.ppt",
+       "id": "vu8egy9q993p",
+       "is_dir": false,
+       "size": 10458112,
+       "md5": "/2024/10/11/12/a3625308-019c-4ef7-99cc-2545bfdc2d7d",
+       "modified": "October 11, 2024 12:10 PM"
+      },
+      {
+       "name": "Chapter 2.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/ppt_2020/Chapter 2.pdf",
+       "id": "vuqpe89q9icw",
+       "is_dir": false,
+       "size": 2024091,
+       "md5": "/2024/10/11/12/963b09e7-a9a4-4d1d-bbda-81ab731a348b",
+       "modified": "October 11, 2024 12:10 PM"
+      }
+     ]
+    },
+    {
+     "name": "hw_2022",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022",
+     "id": "v5fje69q4hcf",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:09 PM",
+     "children": [
+      {
+       "name": "作业标准答案",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案",
+       "id": "vwj83s9q8md5",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "October 11, 2024 12:10 PM",
+       "children": [
+        {
+         "name": "第三次作业答案",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案/第三次作业答案",
+         "id": "vt94369qayq5",
+         "is_dir": true,
+         "size": 0,
+         "md5": "",
+         "modified": "October 11, 2024 12:10 PM",
+         "children": [
+          {
+           "name": "图4.jpg",
+           "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案/第三次作业答案/图4.jpg",
+           "id": "vvdfa29q9xrh",
+           "is_dir": false,
+           "size": 6118893,
+           "md5": "/2024/10/11/12/402000f0-2588-41f9-9405-5cf0e9f33ab6",
+           "modified": "October 11, 2024 12:10 PM"
+          },
+          {
+           "name": "图3.jpg",
+           "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案/第三次作业答案/图3.jpg",
+           "id": "vvuk7s9qa6xn",
+           "is_dir": false,
+           "size": 5965901,
+           "md5": "/2024/10/11/12/2928a9d2-e73a-40a0-b504-407c66e6db44",
+           "modified": "October 11, 2024 12:10 PM"
+          },
+          {
+           "name": "图2.jpg",
+           "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案/第三次作业答案/图2.jpg",
+           "id": "vsdtfv9qaf6k",
+           "is_dir": false,
+           "size": 6493522,
+           "md5": "/2024/10/11/12/e76fab24-6e23-4956-bf7f-8118b2d5bf2d",
+           "modified": "October 11, 2024 12:10 PM"
+          },
+          {
+           "name": "图1.jpg",
+           "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案/第三次作业答案/图1.jpg",
+           "id": "vt1z329qauk9",
+           "is_dir": false,
+           "size": 6032040,
+           "md5": "/2024/10/11/12/2b1ece2b-49c2-4194-acf7-31be414f286c",
+           "modified": "October 11, 2024 12:10 PM"
+          }
+         ]
+        },
+        {
+         "name": "第二次作业（2021年10月4日）.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案/第二次作业（2021年10月4日）.pdf",
+         "id": "v2vyxm9q77yy",
+         "is_dir": false,
+         "size": 150817,
+         "md5": "/2024/10/11/12/b6cba594-0847-4969-9416-ab1dc37d7886",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "第二次作业答案.docx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案/第二次作业答案.docx",
+         "id": "vyf9z49q7g79",
+         "is_dir": false,
+         "size": 121132,
+         "md5": "/2024/10/11/12/b2c2ed98-5136-4cd6-853c-d05b4bb759d7",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "第三次作业（2021年10月15日）.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案/第三次作业（2021年10月15日）.pdf",
+         "id": "vywf689q7qhk",
+         "is_dir": false,
+         "size": 131580,
+         "md5": "/2024/10/11/12/b8aacf85-8d39-4312-a9e2-47271d4aed5b",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "第三次作业答案.docx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案/第三次作业答案.docx",
+         "id": "vza4mm9q7zrw",
+         "is_dir": false,
+         "size": 632106,
+         "md5": "/2024/10/11/12/5ec8da79-5293-40b8-bd69-18afed006a45",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "第一次作业（2021年9月22日）.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案/第一次作业（2021年9月22日）.pdf",
+         "id": "vzsv2x9q88z8",
+         "is_dir": false,
+         "size": 256711,
+         "md5": "/2024/10/11/12/82c262b9-1be1-4346-90d3-a844eed70dad",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "第一次作业答案.docx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业标准答案/第一次作业答案.docx",
+         "id": "vwannq9q8h82",
+         "is_dir": false,
+         "size": 95001,
+         "md5": "/2024/10/11/12/7e3f916c-86d4-4048-ac0b-8b8aee2eef6b",
+         "modified": "October 11, 2024 12:10 PM"
+        }
+       ]
+      },
+      {
+       "name": "作业3",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业3",
+       "id": "v4iv5k9q663p",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "October 11, 2024 12:10 PM",
+       "children": [
+        {
+         "name": "第三次作业.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业3/第三次作业.pdf",
+         "id": "vx7rwi9q8siy",
+         "is_dir": false,
+         "size": 101499,
+         "md5": "/2024/10/11/12/42157133-4159-4d52-ad0e-2c1de99c18b2",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "5.jpg",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业3/5.jpg",
+         "id": "v6cay39q51ym",
+         "is_dir": false,
+         "size": 366025,
+         "md5": "/2024/10/11/12/a48de65e-0590-41ab-bc37-2f5e1822703f",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "4.jpg",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业3/4.jpg",
+         "id": "v6v1r89q597a",
+         "is_dir": false,
+         "size": 156476,
+         "md5": "/2024/10/11/12/d9eaf68a-595f-4a50-8992-aea0bac38595",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "3.jpg",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业3/3.jpg",
+         "id": "v3c5kz9q5ihy",
+         "is_dir": false,
+         "size": 478574,
+         "md5": "/2024/10/11/12/fd0b4a16-6ac9-469c-a645-02b0e0af7d19",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "2.jpg",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业3/2.jpg",
+         "id": "v48ygm9q5tq5",
+         "is_dir": false,
+         "size": 214391,
+         "md5": "/2024/10/11/12/7e9e3a56-1d04-4664-be1b-d86eb5ae5051",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "1.jpg",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业3/1.jpg",
+         "id": "v4qrfu9q62yc",
+         "is_dir": false,
+         "size": 327213,
+         "md5": "/2024/10/11/12/94a6bfb6-e472-40b7-b026-0f2233090621",
+         "modified": "October 11, 2024 12:10 PM"
+        }
+       ]
+      },
+      {
+       "name": "作业2",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业2",
+       "id": "vazp8h9q37xx",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "October 11, 2024 12:10 PM",
+       "children": [
+        {
+         "name": "第二章作业.jpg",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业2/第二章作业.jpg",
+         "id": "v1hmi49q6fcm",
+         "is_dir": false,
+         "size": 3982219,
+         "md5": "/2024/10/11/12/f6bb60aa-f670-4761-bd76-ae8ec2049b9d",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "第二次作业（2022年9月27日）.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业2/第二次作业（2022年9月27日）.pdf",
+         "id": "v25p649q6uja",
+         "is_dir": false,
+         "size": 254935,
+         "md5": "/2024/10/11/12/fc6f245d-d217-4d31-b505-305d47133e32",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "第二次作业答案.docx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业2/第二次作业答案.docx",
+         "id": "va98379q33t1",
+         "is_dir": false,
+         "size": 282735,
+         "md5": "/2024/10/11/12/97b51e8d-47bd-464a-9bed-d3ad37a69195",
+         "modified": "October 11, 2024 12:10 PM"
+        }
+       ]
+      },
+      {
+       "name": "作业1",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业1",
+       "id": "v5734h9q4d71",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "October 11, 2024 12:09 PM",
+       "children": [
+        {
+         "name": "第一次作业答案.docx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业1/第一次作业答案.docx",
+         "id": "v72fin9q3g6r",
+         "is_dir": false,
+         "size": 95001,
+         "md5": "/2024/10/11/12/7c2b0ff5-f439-47f7-be4e-26731b262d37",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "QQ图片20220918151047.jpg",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业1/QQ图片20220918151047.jpg",
+         "id": "v7yg4q9q3rki",
+         "is_dir": false,
+         "size": 179411,
+         "md5": "/2024/10/11/12/9f6179ce-93d9-4117-ae95-adb46ef6be48",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "QQ图片20220918151043.jpg",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业1/QQ图片20220918151043.jpg",
+         "id": "v8f2qm9q3zuu",
+         "is_dir": false,
+         "size": 136114,
+         "md5": "/2024/10/11/12/206efac8-99d3-4ef1-ac48-46ed0487d3aa",
+         "modified": "October 11, 2024 12:10 PM"
+        },
+        {
+         "name": "QQ图片20220918151036.jpg",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2022/作业1/QQ图片20220918151036.jpg",
+         "id": "v8yy2h9q4838",
+         "is_dir": false,
+         "size": 80791,
+         "md5": "/2024/10/11/12/99ebcaa9-1a68-4003-a780-704f8e54e2d5",
+         "modified": "October 11, 2024 12:10 PM"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "hw_2020",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2020",
+     "id": "va1d1g9q2yy4",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:09 PM",
+     "children": [
+      {
+       "name": "第二次作业（2021年10月4日）.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2020/第二次作业（2021年10月4日）.pdf",
+       "id": "v5mfpg9q4njv",
+       "is_dir": false,
+       "size": 150817,
+       "md5": "/2024/10/11/12/3a5c895d-8029-43b0-88d1-8a1605caa0eb",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第二次作业答案.docx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2020/第二次作业答案.docx",
+       "id": "v635an9q4wtj",
+       "is_dir": false,
+       "size": 121132,
+       "md5": "/2024/10/11/12/3dde9b40-8cbb-403d-8053-35f460ca5b7d",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第三次作业（2021年10月15日）.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2020/第三次作业（2021年10月15日）.pdf",
+       "id": "vfrqse9q152h",
+       "is_dir": false,
+       "size": 131580,
+       "md5": "/2024/10/11/12/a9ab9244-dd88-42cc-b919-4b970f5351af",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第一次作业（2021年9月22日）.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2020/第一次作业（2021年9月22日）.pdf",
+       "id": "vc8fc89q1ea5",
+       "is_dir": false,
+       "size": 256711,
+       "md5": "/2024/10/11/12/44258e3b-99fa-4410-8906-6252af5dca67",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第一次作业答案.docx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2020/第一次作业答案.docx",
+       "id": "vcnd8z9q1pr3",
+       "is_dir": false,
+       "size": 95001,
+       "md5": "/2024/10/11/12/1dbd8ace-a610-495f-b562-3fbd2e146b73",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "图4.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2020/图4.jpg",
+       "id": "vd4ev69q1xz9",
+       "is_dir": false,
+       "size": 6118893,
+       "md5": "/2024/10/11/12/b33eda26-404e-4a15-8d1f-34b12b0090ad",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "图3.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2020/图3.jpg",
+       "id": "vdn6hu9q268q",
+       "is_dir": false,
+       "size": 5965901,
+       "md5": "/2024/10/11/12/6e313205-f422-4fbd-8995-547ea3f9ad10",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "图2.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2020/图2.jpg",
+       "id": "v95avh9q2fav",
+       "is_dir": false,
+       "size": 6493522,
+       "md5": "/2024/10/11/12/f280710a-4b8c-447a-8643-09d15b0159e0",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "图1.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/hw_2020/图1.jpg",
+       "id": "v9t9y29q2uke",
+       "is_dir": false,
+       "size": 6032040,
+       "md5": "/2024/10/11/12/b0c5acbe-09cd-4130-83c5-52150f9d17cb",
+       "modified": "October 11, 2024 12:09 PM"
+      }
+     ]
+    },
+    {
+     "name": "exam_2022",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/exam_2022",
+     "id": "tgwddi9qyc3s",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:09 PM",
+     "children": [
+      {
+       "name": "~$复习大纲.docx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/exam_2022/~$复习大纲.docx",
+       "id": "3s3ih9412ee4",
+       "is_dir": false,
+       "size": 162,
+       "md5": "/2026/11/25/09/55c98748-9766-42e8-a84c-4689fc8ff332",
+       "modified": "10 days ago"
+      },
+      {
+       "name": "复习大纲.docx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/自动控制原理/exam_2022/复习大纲.docx",
+       "id": "tgnh7a9qy77x",
+       "is_dir": false,
+       "size": 62026,
+       "md5": "/2024/10/11/12/87313637-29b1-4d2b-8ea1-9e2afddf56cc",
+       "modified": "October 11, 2024 12:09 PM"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "信号与系统",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统",
+   "id": "tx62vm9r89mq",
+   "files": 77,
+   "dirs": 6,
+   "bytes": 329849119,
+   "children": [
+    {
+     "name": "exam_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/exam_2024",
+     "id": "xakd3ktc6a9k",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "December 5, 2024 9:37 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/exam_2024/Thumbs.db",
+       "id": "x6hs9tpzhkks",
+       "is_dir": false,
+       "size": 7680,
+       "md5": "/2025/11/28/17/28c50901-2614-4461-93cc-27856db4d22f",
+       "modified": "November 28, 2025 5:06 PM"
+      },
+      {
+       "name": "信号与系统_A卷2024.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/exam_2024/信号与系统_A卷2024.pdf",
+       "id": "wnh8rrtccwzy",
+       "is_dir": false,
+       "size": 135567,
+       "md5": "/2024/12/05/21/dc2acc27-5534-44a9-92cc-3f52cad7f005",
+       "modified": "December 5, 2024 9:37 PM"
+      }
+     ]
+    },
+    {
+     "name": "ppt_2022",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2022",
+     "id": "smgukj9qwjrz",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:09 PM",
+     "children": [
+      {
+       "name": "第8章.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2022/第8章.pdf",
+       "id": "thi4xv9qyrrj",
+       "is_dir": false,
+       "size": 535045,
+       "md5": "/2024/10/11/12/d1e81a50-4945-4a7f-9959-d86607339d55",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第7章.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2022/第7章.pdf",
+       "id": "tehuq59qyzzv",
+       "is_dir": false,
+       "size": 1116067,
+       "md5": "/2024/10/11/12/d122769b-df20-4a68-b656-45e98c306c91",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第6章.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2022/第6章.pdf",
+       "id": "teimcy9qz887",
+       "is_dir": false,
+       "size": 473685,
+       "md5": "/2024/10/11/12/322ee607-83fe-4b82-8f5b-53d5dde1bd05",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第5章.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2022/第5章.pdf",
+       "id": "tf1c8n9qzhhe",
+       "is_dir": false,
+       "size": 1075289,
+       "md5": "/2024/10/11/12/b632b1d1-7b62-417a-ab67-8cf702b788d1",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第4章.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2022/第4章.pdf",
+       "id": "tfpk5q9qzniu",
+       "is_dir": false,
+       "size": 830032,
+       "md5": "/2024/10/11/12/2e6e05ee-1de0-4f93-b5cc-a3812f8be348",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第3章.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2022/第3章.pdf",
+       "id": "tc6dsw9qzwsi",
+       "is_dir": false,
+       "size": 1333504,
+       "md5": "/2024/10/11/12/efe90f41-f976-4f6e-a36b-c359788ea340",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第2章.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2022/第2章.pdf",
+       "id": "skcwh29qw53h",
+       "is_dir": false,
+       "size": 681736,
+       "md5": "/2024/10/11/12/45f34e07-e065-4101-afbc-05c06135881b",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第1章.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2022/第1章.pdf",
+       "id": "sktn5s9qwec3",
+       "is_dir": false,
+       "size": 793978,
+       "md5": "/2024/10/11/12/50b0d8a0-fc68-4d69-9c9e-c952029350ed",
+       "modified": "October 11, 2024 12:09 PM"
+      }
+     ]
+    },
+    {
+     "name": "ppt_2021",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021",
+     "id": "sp2m5d9qviqa",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:08 PM",
+     "children": [
+      {
+       "name": "第四章（New).ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021/第四章（New).ppt",
+       "id": "smyh8x9qwtya",
+       "is_dir": false,
+       "size": 1510400,
+       "md5": "/2024/10/11/12/e82fae9f-4465-4da1-961c-5a505663a0bb",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第六章(new).ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021/第六章(new).ppt",
+       "id": "sih8589qx27m",
+       "is_dir": false,
+       "size": 486912,
+       "md5": "/2024/10/11/12/c74c98c7-0a4e-4a8e-b843-1b040d4828dd",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第五章（new-2）.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021/第五章（new-2）.ppt",
+       "id": "siywzt9qxagx",
+       "is_dir": false,
+       "size": 900608,
+       "md5": "/2024/10/11/12/af2a4e48-181b-49be-a2c3-a4b278570867",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第五章（new-1）.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021/第五章（new-1）.ppt",
+       "id": "sjmm289qxqj8",
+       "is_dir": false,
+       "size": 1060352,
+       "md5": "/2024/10/11/12/413b124f-253b-4817-ab56-f4b10ce35aaa",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第二章 .ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021/第二章 .ppt",
+       "id": "tg49rg9qxyt1",
+       "is_dir": false,
+       "size": 1747456,
+       "md5": "/2024/10/11/12/31443d29-c7bc-4739-8918-6b15eca7ab07",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第三章.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021/第三章.ppt",
+       "id": "sq9xqp9qu72u",
+       "is_dir": false,
+       "size": 2670592,
+       "md5": "/2024/10/11/12/c63ab5b1-4a31-4a80-a200-94d3e5fcffb4",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第七章（new）.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021/第七章（new）.ppt",
+       "id": "sr8p2d9qugan",
+       "is_dir": false,
+       "size": 1051648,
+       "md5": "/2024/10/11/12/e3eb9212-e7f0-43b7-a09e-2ada35a8e9f1",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "第1章-.ppt",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021/第1章-.ppt",
+       "id": "srpcec9qurig",
+       "is_dir": false,
+       "size": 1420800,
+       "md5": "/2024/10/11/12/536e322c-22ab-4d99-bb8b-4c75753ea2b6",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "00 第03章.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021/00 第03章.pdf",
+       "id": "sn59ze9quzuv",
+       "is_dir": false,
+       "size": 2277446,
+       "md5": "/2024/10/11/12/7ba12b63-4d8f-47e9-80ac-c8ef73db5da5",
+       "modified": "October 11, 2024 12:09 PM"
+      },
+      {
+       "name": "00 第02章.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021/00 第02章.pdf",
+       "id": "snpy8h9qv831",
+       "is_dir": false,
+       "size": 1328090,
+       "md5": "/2024/10/11/12/e8825155-865d-449d-935f-aa21230b600a",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "00 第01章.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ppt_2021/00 第01章.pdf",
+       "id": "sp5tug9qvhcg",
+       "is_dir": false,
+       "size": 1082809,
+       "md5": "/2024/10/11/12/86a13913-eefa-4136-8d31-0715a4cd6f27",
+       "modified": "October 11, 2024 12:08 PM"
+      }
+     ]
+    },
+    {
+     "name": "hw_2022",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022",
+     "id": "qes76q9rh44z",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:08 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/Thumbs.db",
+       "id": "j5eeah4d8niy",
+       "is_dir": false,
+       "size": 11776,
+       "md5": "/2025/11/25/20/3e8c1e1f-04f9-4e8d-800b-ce7c331c76d2",
+       "modified": "November 25, 2025 8:25 PM"
+      },
+      {
+       "name": "课后作业 第8章-4.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第8章-4.jpg",
+       "id": "spj1wd9qvstz",
+       "is_dir": false,
+       "size": 2339092,
+       "md5": "/2024/10/11/12/9fcff86a-66bd-4b4d-970c-62481fea9ef1",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第8章-3.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第8章-3.jpg",
+       "id": "su7k519qs12p",
+       "is_dir": false,
+       "size": 2280553,
+       "md5": "/2024/10/11/12/98c8951c-976c-41ad-b452-25eca868eacf",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第8章-2.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第8章-2.jpg",
+       "id": "suqc2u9qs9ad",
+       "is_dir": false,
+       "size": 2138821,
+       "md5": "/2024/10/11/12/af5a256d-2650-4f97-a350-035a75c6560b",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第8章-1.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第8章-1.jpg",
+       "id": "sv44179qsjiy",
+       "is_dir": false,
+       "size": 2881187,
+       "md5": "/2024/10/11/12/d7c97075-a64b-4cfa-8cce-4e71bacfc583",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第7章-5.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第7章-5.jpg",
+       "id": "svk1h69qstv9",
+       "is_dir": false,
+       "size": 2131095,
+       "md5": "/2024/10/11/12/36fb5771-b2a2-4e70-91d4-b4a7b478d743",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第7章-4.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第7章-4.jpg",
+       "id": "ss4tdz9qt24k",
+       "is_dir": false,
+       "size": 2383712,
+       "md5": "/2024/10/11/12/cde654ba-6b8b-4b12-81d5-c22323dcc7e1",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第7章-3.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第7章-3.jpg",
+       "id": "sskksi9qtadw",
+       "is_dir": false,
+       "size": 2207682,
+       "md5": "/2024/10/11/12/d3ba6b17-d487-4f44-9c00-2532737e6c66",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第7章-2.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第7章-2.jpg",
+       "id": "str6an9qtqy8",
+       "is_dir": false,
+       "size": 2475262,
+       "md5": "/2024/10/11/12/948ac1f5-d4dc-4154-894d-3c5d75a3c035",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第7章-1.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第7章-1.jpg",
+       "id": "stswqk9qty73",
+       "is_dir": false,
+       "size": 2270019,
+       "md5": "/2024/10/11/12/8c6b55e0-240b-4a50-9a9b-f4de464d42e2",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第6章-6.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第6章-6.jpg",
+       "id": "sydh959qq7gs",
+       "is_dir": false,
+       "size": 2027394,
+       "md5": "/2024/10/11/12/b9406b19-7f5a-49a2-bfed-524db8538c24",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第6章-5.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第6章-5.jpg",
+       "id": "sytpy89qqhqq",
+       "is_dir": false,
+       "size": 2299101,
+       "md5": "/2024/10/11/12/c3207c9e-b28e-4119-b8d6-4510c535f8a9",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第6章-4.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第6章-4.jpg",
+       "id": "sz9vmy9qqrze",
+       "is_dir": false,
+       "size": 2180228,
+       "md5": "/2024/10/11/12/b65ecb8b-9baa-4c88-be88-391c5c3b7001",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第6章-3.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第6章-3.jpg",
+       "id": "szt48f9qqz8u",
+       "is_dir": false,
+       "size": 1933186,
+       "md5": "/2024/10/11/12/1b14a121-650b-48f7-abdb-935d563aa6d8",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第6章-2.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第6章-2.jpg",
+       "id": "sw9env9qr8h2",
+       "is_dir": false,
+       "size": 2016477,
+       "md5": "/2024/10/11/12/3d928862-cad3-4cff-a401-8ca97d48be12",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第6章-1.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第6章-1.jpg",
+       "id": "swypfh9qrerh",
+       "is_dir": false,
+       "size": 2503884,
+       "md5": "/2024/10/11/12/b8a04342-0eb9-4758-b292-b88bbb503db3",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第5章-7.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第5章-7.jpg",
+       "id": "sxf37x9qrnwp",
+       "is_dir": false,
+       "size": 1941382,
+       "md5": "/2024/10/11/12/1e3ab308-5e81-438f-8cbe-558d341bffbf",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第5章-6.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第5章-6.jpg",
+       "id": "sxydjz9qrw5m",
+       "is_dir": false,
+       "size": 2138182,
+       "md5": "/2024/10/11/12/6dfd7b15-9db6-4398-8979-d93be7b1abbc",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第5章-5.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第5章-5.jpg",
+       "id": "s33weu9qn5cg",
+       "is_dir": false,
+       "size": 2060207,
+       "md5": "/2024/10/11/12/c0788d60-dce8-445b-a627-8a5067dfd5dc",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第5章-4.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第5章-4.jpg",
+       "id": "s3z6679qnfk2",
+       "is_dir": false,
+       "size": 1957192,
+       "md5": "/2024/10/11/12/b78002e1-8710-49de-b0bc-bc953eabcf8c",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第5章-3.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第5章-3.jpg",
+       "id": "s4gagp9qnpvv",
+       "is_dir": false,
+       "size": 2141949,
+       "md5": "/2024/10/11/12/7b08d691-8156-498a-8058-74cdce0c8fa7",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第5章-2.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第5章-2.jpg",
+       "id": "s4ikxc9qnx3f",
+       "is_dir": false,
+       "size": 2037624,
+       "md5": "/2024/10/11/12/1de675cc-795b-42ff-beb0-d28d419ff9c5",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第5章-1.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第5章-1.jpg",
+       "id": "s1hvih9qp6cr",
+       "is_dir": false,
+       "size": 2146710,
+       "md5": "/2024/10/11/12/019f89a0-b0a2-441e-b645-0eb228d05c1f",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第4章-4.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第4章-4.jpg",
+       "id": "s25xvj9qpkkt",
+       "is_dir": false,
+       "size": 2177366,
+       "md5": "/2024/10/11/12/1b32a8df-c4d0-45ba-be95-d43fcc12b243",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第4章-3.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第4章-3.jpg",
+       "id": "s2m7z99qput1",
+       "is_dir": false,
+       "size": 2044385,
+       "md5": "/2024/10/11/12/525893da-f81c-48b7-a9e0-08b6e7ec1f3f",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第4章-2.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第4章-2.jpg",
+       "id": "satr8i9qk327",
+       "is_dir": false,
+       "size": 2301122,
+       "md5": "/2024/10/11/12/8ea9b6c1-1ccc-46c4-a425-7632e2c892ef",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第4章-1.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第4章-1.jpg",
+       "id": "s79t269qkcaw",
+       "is_dir": false,
+       "size": 2771192,
+       "md5": "/2024/10/11/12/b0153fc1-abe1-439a-b599-6da544fb0afd",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第3章-7.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第3章-7.jpg",
+       "id": "s861dc9qkmjk",
+       "is_dir": false,
+       "size": 1864609,
+       "md5": "/2024/10/11/12/5f361e0c-036e-4e92-9a38-1b6b2c65e340",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第3章-6.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第3章-6.jpg",
+       "id": "s8ng9g9qkvs9",
+       "is_dir": false,
+       "size": 1955683,
+       "md5": "/2024/10/11/12/8e06c9ce-3463-486f-acc6-424cd6f26320",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第3章-5.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第3章-5.jpg",
+       "id": "s56u4i9qm4g1",
+       "is_dir": false,
+       "size": 1948388,
+       "md5": "/2024/10/11/12/89520cdb-f1a4-4826-bbfe-071628f9ce03",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第3章-4.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第3章-4.jpg",
+       "id": "s5c1u59qm9qc",
+       "is_dir": false,
+       "size": 1793039,
+       "md5": "/2024/10/11/12/d8c6a0ad-5717-45e1-adc2-f9381db4a14f",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第3章-3.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第3章-3.jpg",
+       "id": "s5tazt9qmixn",
+       "is_dir": false,
+       "size": 2143317,
+       "md5": "/2024/10/11/12/9adeb010-e2f7-4033-9bd2-34da5e193bf7",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第3章-2.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第3章-2.jpg",
+       "id": "s6di489qms6y",
+       "is_dir": false,
+       "size": 2175928,
+       "md5": "/2024/10/11/12/8316a4fe-a97f-43bd-82f8-18ab392cd5e3",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第3章-1.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第3章-1.jpg",
+       "id": "sfy3vz9qi1f9",
+       "is_dir": false,
+       "size": 2592379,
+       "md5": "/2024/10/11/12/dcf5000c-4b59-47d2-b7c5-d4e9a63b04e9",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第2章-8.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第2章-8.jpg",
+       "id": "scddc49qiap4",
+       "is_dir": false,
+       "size": 2112600,
+       "md5": "/2024/10/11/12/3e034685-74bc-4332-b95c-bc591c99a1ef",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第2章-7.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第2章-7.jpg",
+       "id": "scvmhj9qijwx",
+       "is_dir": false,
+       "size": 2535608,
+       "md5": "/2024/10/11/12/fdffbdf4-8bcf-4fac-9cde-5c17f66dbce3",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第2章-6.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第2章-6.jpg",
+       "id": "sdevky9qit5r",
+       "is_dir": false,
+       "size": 2245021,
+       "md5": "/2024/10/11/12/46d01516-823b-4585-9272-82358aafc5c0",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第2章-5.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第2章-5.jpg",
+       "id": "sdwijk9qj24j",
+       "is_dir": false,
+       "size": 2414381,
+       "md5": "/2024/10/11/12/a30dd20b-fa11-4fec-9396-e11e18bce5a3",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第2章-4.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第2章-4.jpg",
+       "id": "s9iict9qjgvv",
+       "is_dir": false,
+       "size": 2188072,
+       "md5": "/2024/10/11/12/c86718e4-4d3f-4f18-83f6-668e237b941f",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第2章-3.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第2章-3.jpg",
+       "id": "sa1ns79qjqq8",
+       "is_dir": false,
+       "size": 2570002,
+       "md5": "/2024/10/11/12/525e6b04-9073-43e5-ad59-67dc058e26f3",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第2章-2.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第2章-2.jpg",
+       "id": "saixes9qjygf",
+       "is_dir": false,
+       "size": 2714924,
+       "md5": "/2024/10/11/12/b2adf3e1-bc1f-45b3-a243-4bad1017767f",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第2章-1.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第2章-1.jpg",
+       "id": "qh4yu89rg77v",
+       "is_dir": false,
+       "size": 2612949,
+       "md5": "/2024/10/11/12/3aee12f8-f4ff-477b-9921-0b89f0c760fe",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第1章-3.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第1章-3.jpg",
+       "id": "qhz6ei9rghyj",
+       "is_dir": false,
+       "size": 2765755,
+       "md5": "/2024/10/11/12/e1bec5a7-e5ba-4058-90ba-d1079d9717a7",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第1章-2.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第1章-2.jpg",
+       "id": "qeh42x9rgrrh",
+       "is_dir": false,
+       "size": 2719400,
+       "md5": "/2024/10/11/12/c3093d6a-8c3e-43d1-b312-9c02087904ef",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "课后作业 第1章-1.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/hw_2022/课后作业 第1章-1.jpg",
+       "id": "qezdp49rgzh6",
+       "is_dir": false,
+       "size": 2963780,
+       "md5": "/2024/10/11/12/0f2b62ed-a2ea-48ee-9a37-26037a038366",
+       "modified": "October 11, 2024 12:08 PM"
+      }
+     ]
+    },
+    {
+     "name": "exam",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/exam",
+     "id": "tq89yp9raq92",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:08 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/exam/Thumbs.db",
+       "id": "j6cxi44d852k",
+       "is_dir": false,
+       "size": 30208,
+       "md5": "/2025/11/25/20/fa472a7e-d029-422c-8b78-8814f4afaecf",
+       "modified": "November 25, 2025 8:25 PM"
+      },
+      {
+       "name": "IMG_20120417_193946.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/exam/IMG_20120417_193946.jpg",
+       "id": "qfea6p9rh9va",
+       "is_dir": false,
+       "size": 1521868,
+       "md5": "/2024/10/11/12/aa61f44d-7696-45f5-ba66-a392a7f71ccc",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "IMG_20120417_193938.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/exam/IMG_20120417_193938.jpg",
+       "id": "tvu1q89r9pex",
+       "is_dir": false,
+       "size": 1492977,
+       "md5": "/2024/10/11/12/a529f026-142e-4cfd-8d04-a84f50f70ef2",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "IMG_20120417_193928.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/exam/IMG_20120417_193928.jpg",
+       "id": "tsdr3s9r9x5m",
+       "is_dir": false,
+       "size": 1410532,
+       "md5": "/2024/10/11/12/326632a2-5abb-428c-a29e-dbf7acd00f12",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "IMG_20120417_193851.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/exam/IMG_20120417_193851.jpg",
+       "id": "tthp8q9racwa",
+       "is_dir": false,
+       "size": 1385233,
+       "md5": "/2024/10/11/12/c49dec19-2bc6-4550-acd8-6216bc055ccc",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "IMG_20120417_193839.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/exam/IMG_20120417_193839.jpg",
+       "id": "ttznqc9rakrz",
+       "is_dir": false,
+       "size": 1454188,
+       "md5": "/2024/10/11/12/bed40d07-0bcf-440e-9e28-e8228c140f0e",
+       "modified": "October 11, 2024 12:08 PM"
+      }
+     ]
+    },
+    {
+     "name": "ebook_2022",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ebook_2022",
+     "id": "twxwq19r85zv",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:08 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ebook_2022/Thumbs.db",
+       "id": "e3xwvrps86k6",
+       "is_dir": false,
+       "size": 12288,
+       "md5": "/2025/11/28/17/6df8d588-5ffa-4011-becd-922f209ba6f0",
+       "modified": "November 28, 2025 5:05 PM"
+      },
+      {
+       "name": "信号与线性系统 上 第六版 (管致中，夏恭恪，孟桥原著) (Z-Library).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ebook_2022/信号与线性系统 上 第六版 (管致中，夏恭恪，孟桥原著) (Z-Library).pdf",
+       "id": "3n5pxgyd87m6",
+       "is_dir": false,
+       "size": 72949391,
+       "md5": "/2024/12/19/17/b90bee92-c806-4859-a717-8ebadf9a2afb",
+       "modified": "December 19, 2024 5:20 PM"
+      },
+      {
+       "name": "信号与线性系统辅导与题解_13206843.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ebook_2022/信号与线性系统辅导与题解_13206843.pdf",
+       "id": "tyi7119r74up",
+       "is_dir": false,
+       "size": 49074642,
+       "md5": "/2024/10/11/12/57b0623e-04da-4b0b-9355-fd80ccdd5a80",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "信号.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ebook_2022/信号.pdf",
+       "id": "tz125u9r7dkz",
+       "is_dir": false,
+       "size": 4295614,
+       "md5": "/2024/10/11/12/9cd90425-394f-4410-885e-a7016ea52696",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "《通信之道 -从微积分到5G》.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/信号与系统/ebook_2022/《通信之道 -从微积分到5G》.pdf",
+       "id": "twpaht9r81vw",
+       "is_dir": false,
+       "size": 73589867,
+       "md5": "/2024/10/11/12/d03086e5-4eaa-462a-94f4-ffe3ec9cd8a3",
+       "modified": "October 11, 2024 12:08 PM"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "计算机组成原理",
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理",
+   "id": "q61unf9rm5ey",
+   "files": 118,
+   "dirs": 19,
+   "bytes": 969254327,
+   "children": [
+    {
+     "name": "考察的PPT范围",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/考察的PPT范围",
+     "id": "xfgr2rnutcen",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "January 6, 2025 10:03 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/考察的PPT范围/Thumbs.db",
+       "id": "ye59srd6cv4p",
+       "is_dir": false,
+       "size": 16896,
+       "md5": "/2025/11/01/20/dfe6889c-eec5-4517-82ab-5603a53d4e9d",
+       "modified": "November 1, 2025 8:04 PM"
+      },
+      {
+       "name": "微信图片_20250106220438.jpg",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/考察的PPT范围/微信图片_20250106220438.jpg",
+       "id": "xhdcitnuu9ju",
+       "is_dir": false,
+       "size": 2689094,
+       "md5": "/2025/01/06/22/50207f59-fffb-4a32-bd76-c07ba117d0d7",
+       "modified": "January 6, 2025 10:05 PM"
+      }
+     ]
+    },
+    {
+     "name": "ebook_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024",
+     "id": "442gfjydvci4",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "December 19, 2024 5:17 PM",
+     "children": [
+      {
+       "name": "ARM Cortex-M0资料包",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/ARM Cortex-M0资料包",
+       "id": "4t5w29ydsfsi",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "December 19, 2024 5:18 PM",
+       "children": [
+        {
+         "name": "Joseph Yiu (Auth.) - The Definitive Guide to the ARM Cortex-M0 (2011, Elsevier professional) - libgen.lc.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/ARM Cortex-M0资料包/Joseph Yiu (Auth.) - The Definitive Guide to the ARM Cortex-M0 (2011, Elsevier professional) - libgen.lc.pdf",
+         "id": "48zns1ydx1nm",
+         "is_dir": false,
+         "size": 14331943,
+         "md5": "a562227f4115472c8a6225db4b58820e",
+         "modified": "December 19, 2024 5:18 PM"
+        },
+        {
+         "name": "DDI0432C_cortex_m0_r0p0_trm.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/ARM Cortex-M0资料包/DDI0432C_cortex_m0_r0p0_trm.pdf",
+         "id": "457tsvydyve9",
+         "is_dir": false,
+         "size": 472236,
+         "md5": "/2024/12/19/17/f5cc87de-e074-465c-91ac-dc136a2b6152",
+         "modified": "December 19, 2024 5:18 PM"
+        },
+        {
+         "name": "DDI0419C.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/ARM Cortex-M0资料包/DDI0419C.pdf",
+         "id": "45qdhiydym6y",
+         "is_dir": false,
+         "size": 2747841,
+         "md5": "/2024/12/19/17/79982143-8a27-4a60-92c9-b995ab0a53f7",
+         "modified": "December 19, 2024 5:18 PM"
+        },
+        {
+         "name": "cortexm0_designstart.zip",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/ARM Cortex-M0资料包/cortexm0_designstart.zip",
+         "id": "468girydydw5",
+         "is_dir": false,
+         "size": 1336497,
+         "md5": "/2024/12/19/17/38e0a755-6e04-4b1a-82c1-36bef269fd43",
+         "modified": "December 19, 2024 5:18 PM"
+        },
+        {
+         "name": "AT510-BU-98000-r1p0-00rel0.tar.gz",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/ARM Cortex-M0资料包/AT510-BU-98000-r1p0-00rel0.tar.gz",
+         "id": "4axsrhydzy9p",
+         "is_dir": false,
+         "size": 1191665,
+         "md5": "851001dc7484d3de324587bec6f64193",
+         "modified": "December 19, 2024 5:18 PM"
+        },
+        {
+         "name": "Arm_Cortex_M_SOC_2019_pdf_Oct19.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/ARM Cortex-M0资料包/Arm_Cortex_M_SOC_2019_pdf_Oct19.pdf",
+         "id": "4cf24qydzq1m",
+         "is_dir": false,
+         "size": 8201142,
+         "md5": "/2024/12/19/17/e3d504a4-3874-444a-9dac-a7b1dc61389c",
+         "modified": "December 19, 2024 5:18 PM"
+        },
+        {
+         "name": "ARM Cortex-M0使用教程.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/ARM Cortex-M0资料包/ARM Cortex-M0使用教程.pdf",
+         "id": "4svuvhydsj4e",
+         "is_dir": false,
+         "size": 152257856,
+         "md5": "f88aaa283b888369702bc5b6bc9a74bb",
+         "modified": "December 19, 2024 5:18 PM"
+        }
+       ]
+      },
+      {
+       "name": "大作业参考资料",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/大作业参考资料",
+       "id": "4w3ztryduvha",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "December 19, 2024 5:17 PM",
+       "children": [
+        {
+         "name": "照着做.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/大作业参考资料/照着做.pdf",
+         "id": "4tn51myds6it",
+         "is_dir": false,
+         "size": 14325168,
+         "md5": "/2024/12/19/17/e343d5d5-d0a2-4a33-b1c7-d7adfb4ac9a3",
+         "modified": "December 19, 2024 5:18 PM"
+        },
+        {
+         "name": "大作业报告范例.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/大作业参考资料/大作业报告范例.pdf",
+         "id": "4y4fpkydtw98",
+         "is_dir": false,
+         "size": 2372246,
+         "md5": "af6a260ab51a96a872a6b6f5e33228b9",
+         "modified": "December 19, 2024 5:18 PM"
+        },
+        {
+         "name": "MicroprocessorDesign_20111005.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/大作业参考资料/MicroprocessorDesign_20111005.pdf",
+         "id": "4yknaeydtn1f",
+         "is_dir": false,
+         "size": 4252085,
+         "md5": "/2024/12/19/17/fa45717c-483a-43dc-8d5b-5e6ebffbddef",
+         "modified": "December 19, 2024 5:18 PM"
+        },
+        {
+         "name": "HDL参考资料.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/大作业参考资料/HDL参考资料.pdf",
+         "id": "4z55asydtevv",
+         "is_dir": false,
+         "size": 14797534,
+         "md5": "/2024/12/19/17/67d893b2-9a11-4406-9085-15099ed857fe",
+         "modified": "December 19, 2024 5:17 PM"
+        },
+        {
+         "name": "Computer Principles and Design in Verilog HDL.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/大作业参考资料/Computer Principles and Design in Verilog HDL.pdf",
+         "id": "44us4myduzdg",
+         "is_dir": false,
+         "size": 21646500,
+         "md5": "875315ae2ad6e5563050db41d16724b5",
+         "modified": "December 19, 2024 5:17 PM"
+        }
+       ]
+      },
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/Thumbs.db",
+       "id": "ycrvtrd6c4sc",
+       "is_dir": false,
+       "size": 18944,
+       "md5": "/2025/11/01/20/adb07df7-61c3-431c-af6c-4b9f03027019",
+       "modified": "November 1, 2025 8:04 PM"
+      },
+      {
+       "name": "计算机组成原理 (艾伦·克莱门茨 (Alan Clements)) (Z-Library).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/计算机组成原理 (艾伦·克莱门茨 (Alan Clements)) (Z-Library).pdf",
+       "id": "2hjdykyd2i18",
+       "is_dir": false,
+       "size": 90139311,
+       "md5": "/2024/12/19/17/ee3120ee-935d-4b5e-a6aa-8558e1e92d5d",
+       "modified": "December 19, 2024 5:19 PM"
+      },
+      {
+       "name": "主要参考书--RISCV版本.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/主要参考书--RISCV版本.pdf",
+       "id": "46un7mydxxp8",
+       "is_dir": false,
+       "size": 31286644,
+       "md5": "/2024/12/19/17/af96ad56-3cde-40e3-8065-0b6ee89bfae8",
+       "modified": "December 19, 2024 5:18 PM"
+      },
+      {
+       "name": "主要参考书--MIPS版本.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/主要参考书--MIPS版本.pdf",
+       "id": "47rk1nydxnf2",
+       "is_dir": false,
+       "size": 35556242,
+       "md5": "5d0f6dbc1410e10bc489167afe8192df",
+       "modified": "December 19, 2024 5:18 PM"
+      },
+      {
+       "name": "主要参考书--ARM版本（上课用）.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2024/主要参考书--ARM版本（上课用）.pdf",
+       "id": "4886xsydxe7v",
+       "is_dir": false,
+       "size": 33016362,
+       "md5": "25d1d50046d9d066a765f07826ab96ba",
+       "modified": "December 19, 2024 5:18 PM"
+      }
+     ]
+    },
+    {
+     "name": "note_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/note_2024",
+     "id": "hn6muev17d66",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 26, 2024 5:56 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/note_2024/Thumbs.db",
+       "id": "z2ksr2d6pia6",
+       "is_dir": false,
+       "size": 15872,
+       "md5": "/2025/11/01/21/37b9a89d-e60d-4e84-9ac3-13c4ea1238d4",
+       "modified": "November 1, 2025 9:38 PM"
+      },
+      {
+       "name": "Notes_期末复习.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/note_2024/Notes_期末复习.pdf",
+       "id": "hvgu1rv18yqp",
+       "is_dir": false,
+       "size": 25921360,
+       "md5": "6ea8baebd80f5b5ff102f13b4db1d5bd",
+       "modified": "November 26, 2024 5:58 PM"
+      }
+     ]
+    },
+    {
+     "name": "note_2023",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/note_2023",
+     "id": "hdeixwv112zp",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 26, 2024 5:55 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/note_2023/Thumbs.db",
+       "id": "w12huy96rrfy",
+       "is_dir": false,
+       "size": 19968,
+       "md5": "/2025/11/02/15/43004a8a-68fb-449a-a915-9a2454b6ce61",
+       "modified": "November 2, 2025 3:59 PM"
+      },
+      {
+       "name": "流水线可能的考点_202311211220_56646.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/note_2023/流水线可能的考点_202311211220_56646.pdf",
+       "id": "hn9598v17ifi",
+       "is_dir": false,
+       "size": 3841547,
+       "md5": "/2024/11/26/17/5f7ddeba-f1bd-46ca-81d5-88dd97bb1c7c",
+       "modified": "November 26, 2024 5:55 PM"
+      },
+      {
+       "name": "指令集+复习_202311211220_40947.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/note_2023/指令集+复习_202311211220_40947.pdf",
+       "id": "ha4m3cv121yw",
+       "is_dir": false,
+       "size": 3106905,
+       "md5": "/2024/11/26/17/fc59dd0c-798d-4d05-ab36-7dc610a78a20",
+       "modified": "November 26, 2024 5:55 PM"
+      },
+      {
+       "name": "多周期考点 修改版_202311211220_53238.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/note_2023/多周期考点 修改版_202311211220_53238.pdf",
+       "id": "hgf4syv12jga",
+       "is_dir": false,
+       "size": 6760081,
+       "md5": "/2024/11/26/17/ac09accc-215d-4b1f-80cd-d0fe68e17b47",
+       "modified": "November 26, 2024 5:55 PM"
+      },
+      {
+       "name": "单周期考点_202311211220_52570.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/note_2023/单周期考点_202311211220_52570.pdf",
+       "id": "hdmsgyv11a8m",
+       "is_dir": false,
+       "size": 2345499,
+       "md5": "ac676e49ac87515590c855de8aa56796",
+       "modified": "November 26, 2024 5:55 PM"
+      }
+     ]
+    },
+    {
+     "name": "exam_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2024",
+     "id": "g224a5v1etkh",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 26, 2024 5:35 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2024/Thumbs.db",
+       "id": "z4dcfvd6qdjz",
+       "is_dir": false,
+       "size": 11776,
+       "md5": "/2025/11/01/21/bf8afeb8-056e-482c-a47c-51fec113ddfb",
+       "modified": "November 1, 2025 9:40 PM"
+      },
+      {
+       "name": "计组回忆.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2024/计组回忆.pdf",
+       "id": "g2iekrv1f1v3",
+       "is_dir": false,
+       "size": 473713,
+       "md5": "/2024/11/26/17/692011cd-97b3-438c-bd2f-d88d7c71bbb7",
+       "modified": "November 26, 2024 5:40 PM"
+      }
+     ]
+    },
+    {
+     "name": "exam_2023",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2023",
+     "id": "7mvz5sry9gtg",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 25, 2024 11:29 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2023/Thumbs.db",
+       "id": "z4vawzd6qmgw",
+       "is_dir": false,
+       "size": 14336,
+       "md5": "/2025/11/01/21/2c47db12-3c0b-4923-b9d6-cb903b01d9c3",
+       "modified": "November 1, 2025 9:42 PM"
+      },
+      {
+       "name": "指令集+复习_202311211220_40947.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2023/指令集+复习_202311211220_40947.pdf",
+       "id": "7tp3m6rydhs2",
+       "is_dir": false,
+       "size": 3106905,
+       "md5": "/2024/11/25/23/85d0c025-dc06-43dd-a938-ac8e07d3e2b0",
+       "modified": "November 25, 2024 11:30 PM"
+      },
+      {
+       "name": "单周期考点_202311211220_52570.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2023/单周期考点_202311211220_52570.pdf",
+       "id": "7uap2erydq1h",
+       "is_dir": false,
+       "size": 2345499,
+       "md5": "/2024/11/25/23/6bb18e23-c565-4572-a9d4-393d63d877a8",
+       "modified": "November 25, 2024 11:30 PM"
+      },
+      {
+       "name": "流水线可能的考点_202311211220_56646.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2023/流水线可能的考点_202311211220_56646.pdf",
+       "id": "7uqiv9rydyap",
+       "is_dir": false,
+       "size": 3841547,
+       "md5": "/2024/11/25/23/401741c0-d846-4616-a5a0-3be1e2de401e",
+       "modified": "November 25, 2024 11:30 PM"
+      },
+      {
+       "name": "多周期考点 修改版_202311211220_53238.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2023/多周期考点 修改版_202311211220_53238.pdf",
+       "id": "7md7sqry97jn",
+       "is_dir": false,
+       "size": 6760081,
+       "md5": "84ddbd79b12a782516fa21833e3a0de4",
+       "modified": "November 25, 2024 11:30 PM"
+      }
+     ]
+    },
+    {
+     "name": "exam_2019",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2019",
+     "id": "7pc7exrya6kr",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 25, 2024 11:27 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2019/Thumbs.db",
+       "id": "9rsdud9dyv5j",
+       "is_dir": false,
+       "size": 10240,
+       "md5": "/2025/11/02/20/76f5338d-c0ea-4b48-8c89-25b0494c72b5",
+       "modified": "November 2, 2025 8:50 PM"
+      },
+      {
+       "name": "计算机组成原理2019考试 .pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2019/计算机组成原理2019考试 .pdf",
+       "id": "7nxgimry9xcx",
+       "is_dir": false,
+       "size": 991231,
+       "md5": "/2024/11/25/23/75d95d32-f7c7-483c-8ea8-8b5677c662d7",
+       "modified": "November 25, 2024 11:27 PM"
+      }
+     ]
+    },
+    {
+     "name": "ppt_2024",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024",
+     "id": "9awf52j5e8sx",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "November 24, 2024 7:41 PM",
+     "children": [
+      {
+       "name": "常用指令查询.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/常用指令查询.pptx",
+       "id": "3eansjydm298",
+       "is_dir": false,
+       "size": 2140341,
+       "md5": "/2024/12/19/17/4ba3011d-d498-45e5-9206-72821834a565",
+       "modified": "December 19, 2024 5:12 PM"
+      },
+      {
+       "name": "2024届汇编实验授课.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/2024届汇编实验授课.pptx",
+       "id": "16knh1ycgrs2",
+       "is_dir": false,
+       "size": 9186079,
+       "md5": "e08b55fe0bc8ae0d8cb993e889748e3c",
+       "modified": "December 19, 2024 5:11 PM"
+      },
+      {
+       "name": "24届汇编实验课-李世豪.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/24届汇编实验课-李世豪.pptx",
+       "id": "1749jwycghjv",
+       "is_dir": false,
+       "size": 6779829,
+       "md5": "d8b02b2a4b2d3ec2fad05f524be50d95",
+       "modified": "December 19, 2024 5:11 PM"
+      },
+      {
+       "name": "9.12 PPT.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/9.12 PPT.pptx",
+       "id": "17qf26ycg79f",
+       "is_dir": false,
+       "size": 6106648,
+       "md5": "/2024/12/19/17/e5260ffa-0e9e-4425-b91c-45dafd5aca1d",
+       "modified": "December 19, 2024 5:11 PM"
+      },
+      {
+       "name": "12 - Pipelining introduction.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/12 - Pipelining introduction.pptx",
+       "id": "9yysnjj52vy3",
+       "is_dir": false,
+       "size": 486331,
+       "md5": "/2024/11/24/19/318e32bf-2068-455a-9706-669ca78c6486",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "11 - Multi Cycle.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/11 - Multi Cycle.pptx",
+       "id": "9x8nc7j52zk8",
+       "is_dir": false,
+       "size": 819408,
+       "md5": "/2024/11/24/19/b7a2aeed-d51d-4f5b-8674-00e59637e1f2",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "10 - Single Cycle.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/10 - Single Cycle.pptx",
+       "id": "9yhi7qj52mqf",
+       "is_dir": false,
+       "size": 521937,
+       "md5": "/2024/11/24/19/47b6bd45-f4a5-4225-beb9-d9c42d237005",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "09 - Sequential Logic and FSM.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/09 - Sequential Logic and FSM.pptx",
+       "id": "9yiepvj52rc9",
+       "is_dir": false,
+       "size": 1954703,
+       "md5": "/2024/11/24/19/5fad582f-0a6b-4549-b8ba-353ebbcfe08f",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "08 - Combinational Logic.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/08 - Combinational Logic.pptx",
+       "id": "9zs93ej52dgr",
+       "is_dir": false,
+       "size": 8877309,
+       "md5": "/2024/11/24/19/0a202233-473a-41e5-ac65-d6a32e822b10",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "07 - Linker and loader floating point.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/07 - Linker and loader floating point.pptx",
+       "id": "9y25jjj52h3k",
+       "is_dir": false,
+       "size": 580804,
+       "md5": "/2024/11/24/19/96b2f412-f77c-45c0-9b7e-28b5ebec38aa",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "06 - Caller Callee and Linker.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/06 - Caller Callee and Linker.pptx",
+       "id": "9za2zkj5247j",
+       "is_dir": false,
+       "size": 705705,
+       "md5": "/2024/11/24/19/7d8eac1a-cd65-4a69-bdd8-a35e527cd92f",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "05 - More assembly and functions.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/05 - More assembly and functions.pptx",
+       "id": "94dhkfj5guxd",
+       "is_dir": false,
+       "size": 656185,
+       "md5": "/2024/11/24/19/90e01a26-2f86-45a8-babd-48910fd8eca3",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "04 - ARM ISA and C to assembly.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/04 - ARM ISA and C to assembly.pptx",
+       "id": "94mrprj5gyrf",
+       "is_dir": false,
+       "size": 6484014,
+       "md5": "/2024/11/24/19/7a7ac902-be17-4b56-b309-43d58fca74a4",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "03 - LC2K and ARM ISAs.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/03 - LC2K and ARM ISAs.pptx",
+       "id": "95nwqvj5gkd7",
+       "is_dir": false,
+       "size": 6586762,
+       "md5": "/2024/11/24/19/c3f4b2c6-3594-4c60-84a0-b5d5e61321a2",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "02 -ISA.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/02 -ISA.pptx",
+       "id": "95w9iqj5gqh4",
+       "is_dir": false,
+       "size": 223166,
+       "md5": "/2024/11/24/19/20a28415-69bb-4567-9dc0-ceea9f6e4bb0",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "01 - Introduction and ISA.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/01 - Introduction and ISA.pptx",
+       "id": "956d9rj5gc4x",
+       "is_dir": false,
+       "size": 4249268,
+       "md5": "/2024/11/24/19/7acc3b78-2b4f-4a6d-9ef4-cc9c958047e9",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "26 - Final Review.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/26 - Final Review.pptx",
+       "id": "96y1amj5g6vd",
+       "is_dir": false,
+       "size": 160024,
+       "md5": "/2024/11/24/19/c5d77c86-5b15-47a2-bcc4-f50db52dfbdd",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "25 - Hot Topics.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/25 - Hot Topics.pptx",
+       "id": "9254e4j5htzg",
+       "is_dir": false,
+       "size": 4038642,
+       "md5": "/2024/11/24/19/d2a8b607-d2dc-4ef1-b2ee-4b4f48724007",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "24 - Virtual Memory--making it fast.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/24 - Virtual Memory--making it fast.pptx",
+       "id": "92etpnj5hxkj",
+       "is_dir": false,
+       "size": 1582789,
+       "md5": "/2024/11/24/19/48d937f7-cd5f-48c8-8150-8fac159a4a52",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "23 - Virtual Memory Multi-level and TLB.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/23 - Virtual Memory Multi-level and TLB.pptx",
+       "id": "93p6zvj5hjqn",
+       "is_dir": false,
+       "size": 470115,
+       "md5": "/2024/11/24/19/087e32bd-2a81-42da-9b01-b347302ec8a3",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "22 - Virtual Memory Intro.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/22 - Virtual Memory Intro.pptx",
+       "id": "93xj2zj5hpcz",
+       "is_dir": false,
+       "size": 3522881,
+       "md5": "/2024/11/24/19/43de21b3-947d-4635-90de-5350c02b015d",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "21 - Cache wrapup.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/21 - Cache wrapup.pptx",
+       "id": "936wdpj5hagu",
+       "is_dir": false,
+       "size": 455737,
+       "md5": "/2024/11/24/19/e3b85545-cdba-46ce-8fda-e523640fa54b",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "20 - Set Associative and 3Cs.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/20 - Set Associative and 3Cs.pptx",
+       "id": "93gdzhj5hf36",
+       "is_dir": false,
+       "size": 431202,
+       "md5": "/2024/11/24/19/7632a2ae-2c06-4a9a-b1db-13ee5d65c6bb",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "19 - Directed mapped.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/19 - Directed mapped.pptx",
+       "id": "94qq61j5h271",
+       "is_dir": false,
+       "size": 411974,
+       "md5": "/2024/11/24/19/b68ca7ff-41f3-49f1-972c-0d8b865cd16b",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "18 - Block size and writing.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/18 - Block size and writing.pptx",
+       "id": "94z3tuj5h5u5",
+       "is_dir": false,
+       "size": 1191239,
+       "md5": "/2024/11/24/19/3729ba2f-c8b2-4ed3-b322-5e8bbfbc33f0",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "17 - Cache introduction.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/17 - Cache introduction.pptx",
+       "id": "982cxtj5esxt",
+       "is_dir": false,
+       "size": 1369753,
+       "md5": "/2024/11/24/19/0842b487-cd7c-452c-9bff-32bdbc8f3ab7",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "16 - Pipelining performance and finish up.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/16 - Pipelining performance and finish up.pptx",
+       "id": "98c7ygj5ewjy",
+       "is_dir": false,
+       "size": 478861,
+       "md5": "/2024/11/24/19/899a20ca-d8d2-4553-8dcc-6a70a75063e7",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "15 - Pipelining control hazards and prediction.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/15 - Pipelining control hazards and prediction.pptx",
+       "id": "99kfszj5eipm",
+       "is_dir": false,
+       "size": 845565,
+       "md5": "/2024/11/24/19/c90d67fd-3a4e-4e3f-b3bf-b39865c45b83",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "14 - midtermReview.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/14 - midtermReview.pptx",
+       "id": "99ut6mj5enai",
+       "is_dir": false,
+       "size": 266443,
+       "md5": "/2024/11/24/19/e8db7c3f-4683-4148-80c8-a2a0da483a16",
+       "modified": "November 24, 2024 7:42 PM"
+      },
+      {
+       "name": "13 - Pipelining data hazards.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2024/13 - Pipelining data hazards.pptx",
+       "id": "9945duj5e9ff",
+       "is_dir": false,
+       "size": 724209,
+       "md5": "/2024/11/24/19/7e87009c-06b7-4104-bd5f-266d9150f7af",
+       "modified": "November 24, 2024 7:42 PM"
+      }
+     ]
+    },
+    {
+     "name": "ppt_2020",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020",
+     "id": "qigpd79rwj8m",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:07 PM",
+     "children": [
+      {
+       "name": "07-03-虚拟内存-综合.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/07-03-虚拟内存-综合.pptx",
+       "id": "txqz4y9r8i9i",
+       "is_dir": false,
+       "size": 203407,
+       "md5": "/2024/10/11/12/ab5c1a39-7434-495c-b4af-cb3eb1528eac",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "07-02-虚拟内存-多级-TLB.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/07-02-虚拟内存-多级-TLB.pptx",
+       "id": "t3q5sv9r52s5",
+       "is_dir": false,
+       "size": 356916,
+       "md5": "/2024/10/11/12/1491c555-caf6-48f3-8a63-a3ec13ac2815",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "07-01-虚拟内存-基础.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/07-01-虚拟内存-基础.pptx",
+       "id": "t4za4s9r5p4x",
+       "is_dir": false,
+       "size": 34746527,
+       "md5": "/2024/10/11/12/fb7b02ec-c718-4d08-b4e3-efd787060ea6",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "06-05-高速缓存-复习.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/06-05-高速缓存-复习.pptx",
+       "id": "t1mdyq9r63vm",
+       "is_dir": false,
+       "size": 526801,
+       "md5": "/2024/10/11/12/7ee623ed-f8f7-4b09-8c44-b3e8a384100e",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "06-04-高速缓存-部分关联.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/06-04-高速缓存-部分关联.pptx",
+       "id": "t243m19r6cma",
+       "is_dir": false,
+       "size": 333590,
+       "md5": "/2024/10/11/12/90d92ca5-4eb5-41de-af9c-e5b5fa7bcb47",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "06-03-高速缓存-全关联直接映射.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/06-03-高速缓存-全关联直接映射.pptx",
+       "id": "ty5r4c9r6u2c",
+       "is_dir": false,
+       "size": 407038,
+       "md5": "/2024/10/11/12/88ad9dfc-44cb-4a29-8ad3-16c1511ce87e",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "06-02-高速缓存-基本思路2.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/06-02-高速缓存-基本思路2.pptx",
+       "id": "t7n4z59r34tn",
+       "is_dir": false,
+       "size": 455071,
+       "md5": "/2024/10/11/12/afb9e9c9-f01e-4bb4-8ff4-c7c7e20addc5",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "06-01-高速缓存-基本思路1.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/06-01-高速缓存-基本思路1.pptx",
+       "id": "t86vd79r3djy",
+       "is_dir": false,
+       "size": 1262648,
+       "md5": "/2024/10/11/12/6a062418-557c-43bc-96d1-b459dc6d5e58",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "05-08-课外阅读-乱序执行.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/05-08-课外阅读-乱序执行.pdf",
+       "id": "t56gp69r3v13",
+       "is_dir": false,
+       "size": 964789,
+       "md5": "/2024/10/11/12/31e77d01-90da-4851-bea5-7ba819a51a79",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "05-07-课外阅读-超标量.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/05-07-课外阅读-超标量.pptx",
+       "id": "t5a8ck9r41sx",
+       "is_dir": false,
+       "size": 112512,
+       "md5": "/2024/10/11/12/ea22b9a1-daca-4abf-b1e3-8f851c2acaa1",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "05-06-处理器-流水线性能.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/05-06-处理器-流水线性能.pptx",
+       "id": "t5t4ym9r49qn",
+       "is_dir": false,
+       "size": 363201,
+       "md5": "/2024/10/11/12/45c826a3-b433-4751-8c2c-d752daf1c8bf",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "05-05-处理器-流水线跳转.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/05-05-处理器-流水线跳转.pptx",
+       "id": "t6ctv89r4ifk",
+       "is_dir": false,
+       "size": 378938,
+       "md5": "/2024/10/11/12/d7bd87be-f5ff-4b8b-9d15-4c313b3f8832",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "05-04-处理器-流水线数据冲突.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/05-04-处理器-流水线数据冲突.pptx",
+       "id": "t6ui7t9r4s6s",
+       "is_dir": false,
+       "size": 1583542,
+       "md5": "/2024/10/11/12/a402d609-4e01-49f1-98eb-121a1dd7cc1c",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "05-03-处理器-流水线设计.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/05-03-处理器-流水线设计.pptx",
+       "id": "tcu5hp9r1apf",
+       "is_dir": false,
+       "size": 371367,
+       "md5": "/2024/10/11/12/b47220b7-0472-44d5-9c19-5d3c432e2976",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "05-02-处理器-多周期设计.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/05-02-处理器-多周期设计.pptx",
+       "id": "t9zavq9r27wh",
+       "is_dir": false,
+       "size": 697806,
+       "md5": "/2024/10/11/12/c822be7f-27b6-4585-b68b-ffdd892586be",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "05-01-处理器-单周期设计.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/05-01-处理器-单周期设计.pptx",
+       "id": "ta9nde9r2k91",
+       "is_dir": false,
+       "size": 302448,
+       "md5": "/2024/10/11/12/9dd53e72-f3c3-429d-ac08-f53c1b69c058",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "04-03-处理器性能评价指标.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/04-03-处理器性能评价指标.pptx",
+       "id": "t7ehr69r2zyh",
+       "is_dir": false,
+       "size": 660520,
+       "md5": "/2024/10/11/12/26acb232-4858-480e-863f-c78987f98e25",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "04-02-ARM指令集.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/04-02-ARM指令集.pptx",
+       "id": "rhzce59ry8qj",
+       "is_dir": false,
+       "size": 9368268,
+       "md5": "/2024/10/11/12/e2d2c95b-834d-4d64-9085-05ae5a865a9e",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "04-01-指令集初步.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/04-01-指令集初步.pptx",
+       "id": "reh5su9ryhgv",
+       "is_dir": false,
+       "size": 171693,
+       "md5": "/2024/10/11/12/0921ff15-2d77-4178-a83b-55f57bc1928c",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "03-02-浮点运算.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/03-02-浮点运算.pdf",
+       "id": "rez4p89ryr8f",
+       "is_dir": false,
+       "size": 334188,
+       "md5": "/2024/10/11/12/b95f0a03-a4a0-4618-8de8-784a46263f75",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "03-01-定点运算.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/03-01-定点运算.pdf",
+       "id": "rfnew49rz5ru",
+       "is_dir": false,
+       "size": 2495247,
+       "md5": "/2024/10/11/12/a07fe9fb-9cf4-469e-90f5-5e1f9ad37b51",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "02-02-硬件描述语言.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/02-02-硬件描述语言.pptx",
+       "id": "rc56mg9rzehi",
+       "is_dir": false,
+       "size": 27023890,
+       "md5": "/2024/10/11/12/a3bb54cd-d8e7-43fd-9781-a8c207ed081e",
+       "modified": "October 11, 2024 12:08 PM"
+      },
+      {
+       "name": "02-01-数字IC基础.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/02-01-数字IC基础.pptx",
+       "id": "rcpkhu9rzn1q",
+       "is_dir": false,
+       "size": 1167992,
+       "md5": "/2024/10/11/12/cd40b40d-d055-48d8-82ad-1d444850982e",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "01-02-技术发展趋势.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/01-02-技术发展趋势.pptx",
+       "id": "qmqz7y9rw6i4",
+       "is_dir": false,
+       "size": 2897696,
+       "md5": "/2024/10/11/12/47470720-1258-46d2-870b-ab7e23328d54",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "01-01-课程介绍.pptx",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ppt_2020/01-01-课程介绍.pptx",
+       "id": "qi7qcw9rwf9a",
+       "is_dir": false,
+       "size": 237267,
+       "md5": "/2024/10/11/12/2b64a914-9a9e-4b1a-88ca-25c31e97a0c9",
+       "modified": "October 11, 2024 12:07 PM"
+      }
+     ]
+    },
+    {
+     "name": "hw_2020",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/hw_2020",
+     "id": "qni5k69rusw2",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:07 PM",
+     "children": [
+      {
+       "name": "第二次作业",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/hw_2020/第二次作业",
+       "id": "qjcmsr9rx3vc",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "October 11, 2024 12:07 PM",
+       "children": [
+        {
+         "name": "计算机组成原理大作业2-F.docx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/hw_2020/第二次作业/计算机组成原理大作业2-F.docx",
+         "id": "qj3nq89rwyzp",
+         "is_dir": false,
+         "size": 3256385,
+         "md5": "/2024/10/11/12/59b8c438-89d7-4f64-bf6e-1f458a2df110",
+         "modified": "October 11, 2024 12:07 PM"
+        }
+       ]
+      },
+      {
+       "name": "第一次作业",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/hw_2020/第一次作业",
+       "id": "qnncph9rur13",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "October 11, 2024 12:07 PM",
+       "children": [
+        {
+         "name": "实验2",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/hw_2020/第一次作业/实验2",
+         "id": "rgmk5p9rxq1u",
+         "is_dir": true,
+         "size": 0,
+         "md5": "",
+         "modified": "October 11, 2024 12:07 PM",
+         "children": [
+          {
+           "name": "tb.v",
+           "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/hw_2020/第一次作业/实验2/tb.v",
+           "id": "qjudp69rxcm5",
+           "is_dir": false,
+           "size": 334,
+           "md5": "/2024/10/11/12/fb244d67-2b2c-4ba2-9f67-199c0c0c39ba",
+           "modified": "October 11, 2024 12:07 PM"
+          },
+          {
+           "name": "adder.v",
+           "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/hw_2020/第一次作业/实验2/adder.v",
+           "id": "rgdqpk9rxk5z",
+           "is_dir": false,
+           "size": 3071,
+           "md5": "/2024/10/11/12/5e5c4f7a-1c41-43ff-8250-d535725dd1b4",
+           "modified": "October 11, 2024 12:07 PM"
+          }
+         ]
+        },
+        {
+         "name": "实验1",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/hw_2020/第一次作业/实验1",
+         "id": "qnegdt9rum58",
+         "is_dir": true,
+         "size": 0,
+         "md5": "",
+         "modified": "October 11, 2024 12:07 PM",
+         "children": [
+          {
+           "name": "实验1.docx",
+           "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/hw_2020/第一次作业/实验1/实验1.docx",
+           "id": "rhhaw69rxzte",
+           "is_dir": false,
+           "size": 13010,
+           "md5": "/2024/10/11/12/b662bb70-406c-4723-a17f-99b0a7d644c0",
+           "modified": "October 11, 2024 12:07 PM"
+          },
+          {
+           "name": "利用Verilog将32位定点数转为16位半精度浮点数研究报告.docx",
+           "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/hw_2020/第一次作业/实验1/利用Verilog将32位定点数转为16位半精度浮点数研究报告.docx",
+           "id": "qn5r8g9ruhas",
+           "is_dir": false,
+           "size": 78306,
+           "md5": "/2024/10/11/12/770555a3-ea8c-40d1-9ef8-1486ca33d5e8",
+           "modified": "October 11, 2024 12:07 PM"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "exam_2020",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2020",
+     "id": "qtrtsd9rt7ig",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:07 PM",
+     "children": [
+      {
+       "name": "期中复习",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2020/期中复习",
+       "id": "qthxq39rt3na",
+       "is_dir": true,
+       "size": 0,
+       "md5": "",
+       "modified": "October 11, 2024 12:07 PM",
+       "children": [
+        {
+         "name": "汇编语言编程.docx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2020/期中复习/汇编语言编程.docx",
+         "id": "qp2z9j9rv1ns",
+         "is_dir": false,
+         "size": 62274,
+         "md5": "/2024/10/11/12/9b1810b3-8078-489c-a36a-3b0c71a46fb4",
+         "modified": "October 11, 2024 12:07 PM"
+        },
+        {
+         "name": "汇编指令说明.docx",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2020/期中复习/汇编指令说明.docx",
+         "id": "qpjuii9rv9gr",
+         "is_dir": false,
+         "size": 168791,
+         "md5": "/2024/10/11/12/da446b9a-1034-47d7-927b-4d81f8ca679f",
+         "modified": "October 11, 2024 12:07 PM"
+        },
+        {
+         "name": "Lecture3.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2020/期中复习/Lecture3.pdf",
+         "id": "qk2a889rvi2f",
+         "is_dir": false,
+         "size": 2162275,
+         "md5": "/2024/10/11/12/84a844da-7e3a-464f-88cf-b393f7d8fa6a",
+         "modified": "October 11, 2024 12:07 PM"
+        },
+        {
+         "name": "IAR单步调试.mp4",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2020/期中复习/IAR单步调试.mp4",
+         "id": "qkx38y9rvttv",
+         "is_dir": false,
+         "size": 13539118,
+         "md5": "/2024/10/11/12/4d74804f-601d-46b3-85d2-9b005fb5c9e4",
+         "modified": "October 11, 2024 12:07 PM"
+        },
+        {
+         "name": "IAR初步使用.mp4",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2020/期中复习/IAR初步使用.mp4",
+         "id": "qvkffs9rsaa9",
+         "is_dir": false,
+         "size": 14641627,
+         "md5": "/2024/10/11/12/00036854-4849-49a4-a66c-d11474d4c017",
+         "modified": "October 11, 2024 12:07 PM"
+        },
+        {
+         "name": "DDI0419C.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2020/期中复习/DDI0419C.pdf",
+         "id": "qs34sm9rsj1k",
+         "is_dir": false,
+         "size": 2747841,
+         "md5": "/2024/10/11/12/9d648e8b-d864-4b9a-99c0-f79ed3e9eefc",
+         "modified": "October 11, 2024 12:07 PM"
+        },
+        {
+         "name": "arm_cortex_a55_software_optimization_guide_v2.pdf",
+         "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/exam_2020/期中复习/arm_cortex_a55_software_optimization_guide_v2.pdf",
+         "id": "qt72fj9rsysn",
+         "is_dir": false,
+         "size": 615058,
+         "md5": "/2024/10/11/12/0a54c0fa-133d-4095-94fd-3597ba9f1a2f",
+         "modified": "October 11, 2024 12:07 PM"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "ebook_2020",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020",
+     "id": "q5srge9rm1iv",
+     "is_dir": true,
+     "size": 0,
+     "md5": "",
+     "modified": "October 11, 2024 12:07 PM",
+     "children": [
+      {
+       "name": "Thumbs.db",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/Thumbs.db",
+       "id": "ycyfxyd6c9gz",
+       "is_dir": false,
+       "size": 18944,
+       "md5": "/2025/11/01/20/0368b8aa-4710-432e-b09d-a44ac8f4e7e4",
+       "modified": "November 1, 2025 8:03 PM"
+      },
+      {
+       "name": "计算机组成原理 (艾伦·克莱门茨 (Alan Clements)) (Z-Library).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/计算机组成原理 (艾伦·克莱门茨 (Alan Clements)) (Z-Library).pdf",
+       "id": "13t9h1ycefpe",
+       "is_dir": false,
+       "size": 90139311,
+       "md5": "/2024/12/19/17/3a7f86bb-1ab9-4a52-ba19-205b2f4fa3b1",
+       "modified": "December 19, 2024 5:11 PM"
+      },
+      {
+       "name": "设计与验证：Verilog+HDL.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/设计与验证：Verilog+HDL.pdf",
+       "id": "qr44jd9rtzsf",
+       "is_dir": false,
+       "size": 14797534,
+       "md5": "/2024/10/11/12/85931154-54ef-4a81-abbe-001d6c5c142d",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "设计与验证：Verilog+HDL(清晰带书签).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/设计与验证：Verilog+HDL(清晰带书签).pdf",
+       "id": "qzscqd9rqh7u",
+       "is_dir": false,
+       "size": 14997904,
+       "md5": "/2024/10/11/12/5b5de87d-5ca6-407b-bbc3-fe3f4683344d",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "设计与验证：Verilog HDL(清晰PDF).pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/设计与验证：Verilog HDL(清晰PDF).pdf",
+       "id": "qwfyz59rqnz1",
+       "is_dir": false,
+       "size": 14744153,
+       "md5": "/2024/10/11/12/59364aed-a572-4d52-9084-946bfa8bb257",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "夏宇闻-Verilog经典教程.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/夏宇闻-Verilog经典教程.pdf",
+       "id": "qww7f89rqwr8",
+       "is_dir": false,
+       "size": 1891527,
+       "md5": "/2024/10/11/12/5c6e7858-32f2-4ece-a563-5db9d18955c1",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "Structured Computer Organization.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/Structured Computer Organization.pdf",
+       "id": "qxnjz39rr9di",
+       "is_dir": false,
+       "size": 6169473,
+       "md5": "/2024/10/11/12/f64b7730-7cfe-4094-b021-bf124e34e5f5",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "RISCV -Computer Organization and Design_ The Hardware Software Interface.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/RISCV -Computer Organization and Design_ The Hardware Software Interface.pdf",
+       "id": "qud2hg9rrpwa",
+       "is_dir": false,
+       "size": 31286644,
+       "md5": "/2024/10/11/12/b9107c6a-2325-4773-8dc3-fff4ce6d6b99",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "MIPS -- Computer Organization and Design The Hardware_Software Interface.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/MIPS -- Computer Organization and Design The Hardware_Software Interface.pdf",
+       "id": "q4hr9t9rn6ec",
+       "is_dir": false,
+       "size": 35556242,
+       "md5": "/2024/10/11/12/af0303b8-0880-4e9c-bda5-e5dacdb628ee",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "MicroprocessorDesign_20111005.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/MicroprocessorDesign_20111005.pdf",
+       "id": "q4zxvj9rnf6n",
+       "is_dir": false,
+       "size": 4252085,
+       "md5": "/2024/10/11/12/050f4f5d-78dc-4e3b-abd2-3290e22a12c2",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "Microprocessor Final Design Document.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/Microprocessor Final Design Document.pdf",
+       "id": "q23cd19rp3ma",
+       "is_dir": false,
+       "size": 2372246,
+       "md5": "/2024/10/11/12/5f22d60c-c67d-4b7a-b6d9-21bbcdaf710a",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "Deep Learning for Computer Architects.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/Deep Learning for Computer Architects.pdf",
+       "id": "q2kk8r9rpcd4",
+       "is_dir": false,
+       "size": 2905223,
+       "md5": "/2024/10/11/12/2a92d8df-044c-4044-a425-54a0deb79910",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "Computer Principles and Design in Verilog HDL.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/Computer Principles and Design in Verilog HDL.pdf",
+       "id": "qy3y5r9rpk1y",
+       "is_dir": false,
+       "size": 21646500,
+       "md5": "/2024/10/11/12/dccd9b12-70af-4a6e-a5f5-fb06ff2ea1c3",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "Arm_Cortex_M_SOC_2019_pdf_Oct19.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/Arm_Cortex_M_SOC_2019_pdf_Oct19.pdf",
+       "id": "q8xwtd9rkh6x",
+       "is_dir": false,
+       "size": 8201142,
+       "md5": "/2024/10/11/12/6225348b-8ebd-4831-9fc6-90b34d842418",
+       "modified": "October 11, 2024 12:07 PM"
+      },
+      {
+       "name": "ARM -- Computer Organization and Design The Hardware Software Interface.pdf",
+       "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/ebook_2020/ARM -- Computer Organization and Design The Hardware Software Interface.pdf",
+       "id": "q5iiau9rkwn9",
+       "is_dir": false,
+       "size": 33016362,
+       "md5": "/2024/10/11/12/793421d2-36b4-46fe-885c-b645b65e7d27",
+       "modified": "October 11, 2024 12:07 PM"
+      }
+     ]
+    },
+    {
+     "name": "Thumbs.db",
+     "path": "/00课程资料/06集成电路设计与集成系统专业选修课/计算机组成原理/Thumbs.db",
+     "id": "hei2e68qkyuh",
+     "is_dir": false,
+     "size": 16896,
+     "md5": "/2025/02/28/20/791fe1c4-6773-4433-91ac-040bed33d1bc",
+     "modified": "February 28, 2025 8:48 PM"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "files": 401,
+  "dirs": 64,
+  "bytes": 4625193280,
+  "errors": 0
+ },
+ "generated_at": "2026-12-05T23:59:29.583036+08:00"
+}

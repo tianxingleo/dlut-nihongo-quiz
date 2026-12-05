@@ -1,0 +1,468 @@
+{
+ "root": "/00课程资料/02其他资料（非课程）",
+ "root_id": "ak7an4chdvtq",
+ "courses": [
+  {
+   "name": "软件学院PPT模板",
+   "path": "/00课程资料/02其他资料（非课程）/软件学院PPT模板",
+   "id": "vqfei7dr7ghm",
+   "files": 4,
+   "dirs": 0,
+   "bytes": 67617026,
+   "children": [
+    {
+     "name": "软件学院毕业答辩模板.pptx",
+     "path": "/00课程资料/02其他资料（非课程）/软件学院PPT模板/软件学院毕业答辩模板.pptx",
+     "id": "vqmxskdr6zzg",
+     "is_dir": false,
+     "size": 58964518,
+     "md5": "/2026/06/10/01/3b2c0ac5-990b-4d1d-b570-b9ed2e9d8abf",
+     "modified": "June 10, 2026 1:27 AM"
+    },
+    {
+     "name": "研究型答辩ppt.pptx",
+     "path": "/00课程资料/02其他资料（非课程）/软件学院PPT模板/研究型答辩ppt.pptx",
+     "id": "vrdit7dr6vvd",
+     "is_dir": false,
+     "size": 4333710,
+     "md5": "/2026/06/12/22/c670a7ea-b183-444d-aacc-54e91a9b70b6",
+     "modified": "June 12, 2026 10:51 PM"
+    },
+    {
+     "name": "ppt模板2.pptx",
+     "path": "/00课程资料/02其他资料（非课程）/软件学院PPT模板/ppt模板2.pptx",
+     "id": "vrw4txdr6q8s",
+     "is_dir": false,
+     "size": 965521,
+     "md5": "/2026/06/12/22/1f827954-67c5-4630-81b5-f166042bc9f4",
+     "modified": "June 12, 2026 10:51 PM"
+    },
+    {
+     "name": "ppt模板1.pptx",
+     "path": "/00课程资料/02其他资料（非课程）/软件学院PPT模板/ppt模板1.pptx",
+     "id": "vrrrz1dr6k4x",
+     "is_dir": false,
+     "size": 3353277,
+     "md5": "/2026/06/12/22/9f4b5110-d5c8-49ab-a2b8-aed80935abd2",
+     "modified": "June 12, 2026 10:51 PM"
+    }
+   ]
+  },
+  {
+   "name": "大连理工大学抬头纸",
+   "path": "/00课程资料/02其他资料（非课程）/大连理工大学抬头纸",
+   "id": "vun14qdr91yu",
+   "files": 10,
+   "dirs": 0,
+   "bytes": 2523139,
+   "children": [
+    {
+     "name": "大连理工大学3.pdf",
+     "path": "/00课程资料/02其他资料（非课程）/大连理工大学抬头纸/大连理工大学3.pdf",
+     "id": "vn8y58dr8acg",
+     "is_dir": false,
+     "size": 61620,
+     "md5": "/2024/12/02/16/8e9ffff4-6620-453e-9976-5ef1dd7cc94e",
+     "modified": "December 2, 2024 4:22 PM"
+    },
+    {
+     "name": "大连理工大学3.docx",
+     "path": "/00课程资料/02其他资料（非课程）/大连理工大学抬头纸/大连理工大学3.docx",
+     "id": "vnwimudr86pq",
+     "is_dir": false,
+     "size": 76079,
+     "md5": "/2024/12/02/16/ed3da718-a4d7-47ec-964b-06c45ad9c095",
+     "modified": "December 2, 2024 4:22 PM"
+    },
+    {
+     "name": "大连理工大学2.pdf",
+     "path": "/00课程资料/02其他资料（非课程）/大连理工大学抬头纸/大连理工大学2.pdf",
+     "id": "vnn56gdr82jm",
+     "is_dir": false,
+     "size": 180240,
+     "md5": "/2024/12/02/16/a4dafbbe-6020-4a0c-8d6e-8dbba8d52e66",
+     "modified": "December 2, 2024 4:22 PM"
+    },
+    {
+     "name": "大连理工大学2.docx",
+     "path": "/00课程资料/02其他资料（非课程）/大连理工大学抬头纸/大连理工大学2.docx",
+     "id": "vvfuiwdr8xxw",
+     "is_dir": false,
+     "size": 406577,
+     "md5": "/2024/12/02/16/17fc0c60-94ab-4319-96fb-cae460b116a6",
+     "modified": "December 2, 2024 4:22 PM"
+    },
+    {
+     "name": "大连理工大学1.pdf",
+     "path": "/00课程资料/02其他资料（非课程）/大连理工大学抬头纸/大连理工大学1.pdf",
+     "id": "vv7jyjdr8ttt",
+     "is_dir": false,
+     "size": 185488,
+     "md5": "/2024/12/02/16/fe21112e-05b5-4318-ad68-826a452bb013",
+     "modified": "December 2, 2024 4:22 PM"
+    },
+    {
+     "name": "大连理工大学1.docx",
+     "path": "/00课程资料/02其他资料（非课程）/大连理工大学抬头纸/大连理工大学1.docx",
+     "id": "vvu1yidr8n6c",
+     "is_dir": false,
+     "size": 408600,
+     "md5": "/2024/12/02/16/c1afa065-f1ae-45e5-9d89-3e991f4f3e4a",
+     "modified": "December 2, 2024 4:22 PM"
+    },
+    {
+     "name": "大连理工大学1 英文.pdf",
+     "path": "/00课程资料/02其他资料（非课程）/大连理工大学抬头纸/大连理工大学1 英文.pdf",
+     "id": "vvpidxdr8ihg",
+     "is_dir": false,
+     "size": 185776,
+     "md5": "/2024/12/02/16/ccbfae22-a5ae-4f9f-911c-65d76e50b910",
+     "modified": "December 2, 2024 4:22 PM"
+    },
+    {
+     "name": "大连理工大学1 英文.docx",
+     "path": "/00课程资料/02其他资料（非课程）/大连理工大学抬头纸/大连理工大学1 英文.docx",
+     "id": "vuewaxdr9ed2",
+     "is_dir": false,
+     "size": 408565,
+     "md5": "/2024/12/02/16/69aa260e-e178-4ed0-84c4-2502bc242ab4",
+     "modified": "December 2, 2024 4:22 PM"
+    },
+    {
+     "name": "大连理工大学1 红色.pdf",
+     "path": "/00课程资料/02其他资料（非课程）/大连理工大学抬头纸/大连理工大学1 红色.pdf",
+     "id": "vu58zhdr99r5",
+     "is_dir": false,
+     "size": 194270,
+     "md5": "/2024/12/02/16/5b1e6c65-8b2f-44a6-9bd8-81ec4e5b126f",
+     "modified": "December 2, 2024 4:22 PM"
+    },
+    {
+     "name": "大连理工大学1 红色.docx",
+     "path": "/00课程资料/02其他资料（非课程）/大连理工大学抬头纸/大连理工大学1 红色.docx",
+     "id": "vuwn6zdr95kz",
+     "is_dir": false,
+     "size": 415924,
+     "md5": "/2024/12/02/16/7455f768-1c5a-4526-a711-c3d594a19377",
+     "modified": "December 2, 2024 4:22 PM"
+    }
+   ]
+  },
+  {
+   "name": "大连市数学竞赛试题及答案",
+   "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案",
+   "id": "vy6ze5drc7vc",
+   "files": 13,
+   "dirs": 0,
+   "bytes": 21527794,
+   "children": [
+    {
+     "name": "2021年二十九届高等数学竞赛试题及答案.docx",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2021年二十九届高等数学竞赛试题及答案.docx",
+     "id": "vthd8gdr9wuk",
+     "is_dir": false,
+     "size": 5957618,
+     "md5": "/2024/11/16/14/bc937edf-2cb1-454e-9ff4-0aaa86eb52d3",
+     "modified": "November 16, 2024 2:01 PM"
+    },
+    {
+     "name": "2019年第二十八届大连大学生数学竞赛试题.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2019年第二十八届大连大学生数学竞赛试题.doc",
+     "id": "vt3tdqdr9r7h",
+     "is_dir": false,
+     "size": 5578240,
+     "md5": "/2024/11/16/14/3dc9f4c7-eadd-44b6-a748-31ec3e1522b9",
+     "modified": "November 16, 2024 2:00 PM"
+    },
+    {
+     "name": "2018年大连数学竞赛试题及答案.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2018年大连数学竞赛试题及答案.doc",
+     "id": "vtuhuvdr9mfn",
+     "is_dir": false,
+     "size": 4220416,
+     "md5": "/2024/11/16/14/6a8279b6-a8c3-4777-9956-6f6b79c018d6",
+     "modified": "November 16, 2024 2:01 PM"
+    },
+    {
+     "name": "2017年大连市高等数学竞赛试卷A答案.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2017年大连市高等数学竞赛试卷A答案.doc",
+     "id": "vzkci4drah2t",
+     "is_dir": false,
+     "size": 1886720,
+     "md5": "/2024/11/16/14/2d5c4f1d-4bf1-45b0-8c9c-ca604abc5a31",
+     "modified": "November 16, 2024 2:00 PM"
+    },
+    {
+     "name": "2016(A)-参考答案.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2016(A)-参考答案.doc",
+     "id": "vsc67cdrad6y",
+     "is_dir": false,
+     "size": 527030,
+     "md5": "/2024/11/16/14/04949986-067c-40c1-ab53-e58c4cff7eb5",
+     "modified": "November 16, 2024 2:00 PM"
+    },
+    {
+     "name": "2015年大连市高等数学竞赛试题A.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2015年大连市高等数学竞赛试题A.doc",
+     "id": "vs62zedra8u4",
+     "is_dir": false,
+     "size": 219136,
+     "md5": "/2024/11/16/14/f74533ce-3c90-40b1-9901-0e05ac7545c9",
+     "modified": "November 16, 2024 2:00 PM"
+    },
+    {
+     "name": "2015年大连市高等数学竞赛试卷A答案.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2015年大连市高等数学竞赛试卷A答案.doc",
+     "id": "vswxjfdra4y1",
+     "is_dir": false,
+     "size": 386560,
+     "md5": "/2024/11/16/14/913ef4e3-9939-4af5-968a-019e51f067ea",
+     "modified": "November 16, 2024 2:00 PM"
+    },
+    {
+     "name": "2014年大连市高等数学竞赛试题A.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2014年大连市高等数学竞赛试题A.doc",
+     "id": "vynrcydrazkf",
+     "is_dir": false,
+     "size": 243712,
+     "md5": "/2024/11/16/14/b22560ac-322c-49fc-8535-1c478930dcad",
+     "modified": "November 16, 2024 2:00 PM"
+    },
+    {
+     "name": "2014年大连市高等数学竞赛试卷A答案.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2014年大连市高等数学竞赛试卷A答案.doc",
+     "id": "vzekwzdravqc",
+     "is_dir": false,
+     "size": 480768,
+     "md5": "/2024/11/16/14/2837dab2-b7c3-4c56-a629-8e0867bdf066",
+     "modified": "November 16, 2024 2:00 PM"
+    },
+    {
+     "name": "2013年大连市数学竞赛试题A答案.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2013年大连市数学竞赛试题A答案.doc",
+     "id": "vz4jnsdraqcr",
+     "is_dir": false,
+     "size": 786506,
+     "md5": "/2024/11/16/14/6983a08e-6de5-4a6e-8873-18d0520349bc",
+     "modified": "November 16, 2024 2:00 PM"
+    },
+    {
+     "name": "2012年大连市数学竞赛试题及答案.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2012年大连市数学竞赛试题及答案.doc",
+     "id": "vzvfcjdrakgw",
+     "is_dir": false,
+     "size": 329728,
+     "md5": "/2024/11/16/14/391848c8-3b87-400d-a5b0-d9d718a86dc4",
+     "modified": "November 16, 2024 2:00 PM"
+    },
+    {
+     "name": "2011年大连市高等数学竞赛试题A卷答案.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2011年大连市高等数学竞赛试题A卷答案.doc",
+     "id": "vxmagsdrcg3i",
+     "is_dir": false,
+     "size": 359424,
+     "md5": "/2024/11/16/14/4f48e165-db59-49a6-9b15-60921edc7910",
+     "modified": "November 16, 2024 2:00 PM"
+    },
+    {
+     "name": "2010年大连市数学竞赛试题A答案.doc",
+     "path": "/00课程资料/02其他资料（非课程）/大连市数学竞赛试题及答案/2010年大连市数学竞赛试题A答案.doc",
+     "id": "vyd3medrcc7r",
+     "is_dir": false,
+     "size": 551936,
+     "md5": "/2024/11/16/14/b2872ebb-2b17-4b8b-a297-2324b31be8b4",
+     "modified": "November 16, 2024 2:00 PM"
+    }
+   ]
+  },
+  {
+   "name": "大工PPT模板",
+   "path": "/00课程资料/02其他资料（非课程）/大工PPT模板",
+   "id": "vw3qx1drd6yi",
+   "files": 7,
+   "dirs": 0,
+   "bytes": 21989246,
+   "children": [
+    {
+     "name": "主旋律.pptx",
+     "path": "/00课程资料/02其他资料（非课程）/大工PPT模板/主旋律.pptx",
+     "id": "vyxv7vdrc3za",
+     "is_dir": false,
+     "size": 7457835,
+     "md5": "/2024/11/16/13/44900d75-1e9d-40dd-8df3-40cd82546503",
+     "modified": "November 16, 2024 1:57 PM"
+    },
+    {
+     "name": "README.md",
+     "path": "/00课程资料/02其他资料（非课程）/大工PPT模板/README.md",
+     "id": "vwpns7drcym5",
+     "is_dir": false,
+     "size": 17,
+     "md5": "/2024/11/16/13/7923679d-194e-4d66-9549-10df66d07427",
+     "modified": "November 16, 2024 1:57 PM"
+    },
+    {
+     "name": "7.pptx",
+     "path": "/00课程资料/02其他资料（非课程）/大工PPT模板/7.pptx",
+     "id": "vx9g1hdrcta1",
+     "is_dir": false,
+     "size": 724188,
+     "md5": "/2024/11/16/13/9505c753-c994-42f4-9a72-ef04aee1ba69",
+     "modified": "November 16, 2024 1:57 PM"
+    },
+    {
+     "name": "6.pptx",
+     "path": "/00课程资料/02其他资料（非课程）/大工PPT模板/6.pptx",
+     "id": "vx196hdrcpfx",
+     "is_dir": false,
+     "size": 9722444,
+     "md5": "/2024/11/16/13/4897d114-0673-40ad-a9a8-5b839c2a742b",
+     "modified": "November 16, 2024 1:57 PM"
+    },
+    {
+     "name": "3.pptx",
+     "path": "/00课程资料/02其他资料（非课程）/大工PPT模板/3.pptx",
+     "id": "vxt7ftdrcj27",
+     "is_dir": false,
+     "size": 224366,
+     "md5": "/2024/11/16/13/5f9a50da-7bff-40ec-bb70-1b4c05e311c2",
+     "modified": "November 16, 2024 1:57 PM"
+    },
+    {
+     "name": "2.pptx",
+     "path": "/00课程资料/02其他资料（非课程）/大工PPT模板/2.pptx",
+     "id": "u4i4qsdrdf6d",
+     "is_dir": false,
+     "size": 1190747,
+     "md5": "/2024/11/16/13/c0e4c866-4fe9-4713-a85c-3d5fa895bb88",
+     "modified": "November 16, 2024 1:57 PM"
+    },
+    {
+     "name": "1.pptx",
+     "path": "/00课程资料/02其他资料（非课程）/大工PPT模板/1.pptx",
+     "id": "vwcwrudrdate",
+     "is_dir": false,
+     "size": 2669649,
+     "md5": "/2024/11/16/13/936f9f7f-bead-4033-9b47-d1b663b7532f",
+     "modified": "November 16, 2024 1:57 PM"
+    }
+   ]
+  },
+  {
+   "name": "图书馆借书证考试",
+   "path": "/00课程资料/02其他资料（非课程）/图书馆借书证考试",
+   "id": "u3kejqdrdxqy",
+   "files": 1,
+   "dirs": 0,
+   "bytes": 1098752,
+   "children": [
+    {
+     "name": "借书证考证题库.doc",
+     "path": "/00课程资料/02其他资料（非课程）/图书馆借书证考试/借书证考证题库.doc",
+     "id": "vwvk9gdrd2km",
+     "is_dir": false,
+     "size": 1098752,
+     "md5": "/2024/11/16/14/45d52f29-230a-426e-8b38-c69603883beb",
+     "modified": "November 16, 2024 2:01 PM"
+    }
+   ]
+  },
+  {
+   "name": "软件学院2023级学生推荐免试攻读研究生成绩排序办法.pdf",
+   "path": "/00课程资料/02其他资料（非课程）/软件学院2023级学生推荐免试攻读研究生成绩排序办法.pdf",
+   "id": "vq61kadr7cdq",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "error": "列目录多次失败（网盘 502/超时）",
+   "children": []
+  },
+  {
+   "name": "软件学院2023级保研参算课程.pdf",
+   "path": "/00课程资料/02其他资料（非课程）/软件学院2023级保研参算课程.pdf",
+   "id": "vqxj43dr77qf",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "error": "列目录多次失败（网盘 502/超时）",
+   "children": []
+  },
+  {
+   "name": "软件学院2022级学生推荐免试攻读研究生成绩排序办法.pdf",
+   "path": "/00课程资料/02其他资料（非课程）/软件学院2022级学生推荐免试攻读研究生成绩排序办法.pdf",
+   "id": "vqp6ijdr73k9",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "error": "列目录多次失败（网盘 502/超时）",
+   "children": []
+  },
+  {
+   "name": "必修课参与排名课程明细_2024.pdf",
+   "path": "/00课程资料/02其他资料（非课程）/必修课参与排名课程明细_2024.pdf",
+   "id": "vnku99dr7yy8",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "error": "列目录多次失败（网盘 502/超时）",
+   "children": []
+  },
+  {
+   "name": "必修课参与排名课程明细_2022.pdf",
+   "path": "/00课程资料/02其他资料（非课程）/必修课参与排名课程明细_2022.pdf",
+   "id": "vpcgfvdr7uu3",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "error": "列目录多次失败（网盘 502/超时）",
+   "children": []
+  },
+  {
+   "name": "必修课参与排名课程明细_2020.pdf",
+   "path": "/00课程资料/02其他资料（非课程）/必修课参与排名课程明细_2020.pdf",
+   "id": "vpz1a8dr7p72",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "error": "列目录多次失败（网盘 502/超时）",
+   "children": []
+  },
+  {
+   "name": "必修课参与排名课程明细_2019.pdf",
+   "path": "/00课程资料/02其他资料（非课程）/必修课参与排名课程明细_2019.pdf",
+   "id": "vpqncwdr7j35",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "error": "列目录多次失败（网盘 502/超时）",
+   "children": []
+  },
+  {
+   "name": "必修课参与排名课程明细_2018.pdf",
+   "path": "/00课程资料/02其他资料（非课程）/必修课参与排名课程明细_2018.pdf",
+   "id": "vnecgedr8fgd",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "error": "列目录多次失败（网盘 502/超时）",
+   "children": []
+  },
+  {
+   "name": "全国大学生数学竞赛(CMC)历年题.pdf",
+   "path": "/00课程资料/02其他资料（非课程）/全国大学生数学竞赛(CMC)历年题.pdf",
+   "id": "u4aaendrdsct",
+   "files": 0,
+   "dirs": 0,
+   "bytes": 0,
+   "error": "列目录多次失败（网盘 502/超时）",
+   "children": []
+  }
+ ],
+ "stats": {
+  "files": 35,
+  "dirs": 0,
+  "bytes": 114755957,
+  "errors": 9
+ },
+ "generated_at": "2026-12-06T00:13:46.605491+08:00"
+}

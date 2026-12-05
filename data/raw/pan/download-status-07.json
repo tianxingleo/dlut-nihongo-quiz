@@ -1,0 +1,60 @@
+{
+ "downloadable": [],
+ "blocked": [
+  {
+   "name": "材料往届考试题整理(1).pdf",
+   "path": "/00课程资料/07电子科学与技术专业选修课/半导体材料/exam_2020/材料往届考试题整理(1).pdf",
+   "id": "56m1a9y9ht2e",
+   "is_dir": false,
+   "size": 8666796,
+   "md5": "/2024/12/19/16/06d77b64-3452-40ed-9e69-db41d3c3c7c2",
+   "modified": "December 19, 2024 4:49 PM",
+   "reason": "答案类文件保留",
+   "probe": "HTTP500"
+  },
+  {
+   "name": "材料知识点整理(1).pdf",
+   "path": "/00课程资料/07电子科学与技术专业选修课/半导体材料/hw_2020/材料知识点整理(1).pdf",
+   "id": "574u6jy9hiuk",
+   "is_dir": false,
+   "size": 28717115,
+   "md5": "85f8a89818e6ed183cf163ba29f91b65",
+   "modified": "December 19, 2024 4:49 PM",
+   "reason": "命中题目关键词",
+   "probe": "HTTP500"
+  },
+  {
+   "name": "2024电磁场与电磁波A卷.pdf",
+   "path": "/00课程资料/07电子科学与技术专业选修课/电磁场与电磁波/exam_2024/2024电磁场与电磁波A卷.pdf",
+   "id": "yc3x4mtanc2x",
+   "is_dir": false,
+   "size": 119987,
+   "md5": "f6c90729688d96a91bc415be1221e89c",
+   "modified": "December 5, 2024 9:19 PM",
+   "reason": "命中题目关键词",
+   "probe": "HTTP500"
+  },
+  {
+   "name": "mid-term_test.jpg",
+   "path": "/00课程资料/07电子科学与技术专业选修课/电磁场与电磁波/exam_2024/mid-term_test.jpg",
+   "id": "xwknmjtaywcy",
+   "is_dir": false,
+   "size": 293584,
+   "md5": "/2024/12/05/21/8cc07aee-52ec-44cd-99c1-3dcfa21174ab",
+   "modified": "December 5, 2024 9:29 PM",
+   "reason": "命中题目关键词",
+   "probe": "HTTP500"
+  },
+  {
+   "name": "电磁场期末总结笔记.pdf",
+   "path": "/00课程资料/07电子科学与技术专业选修课/电磁场与电磁波/hw_2024/电磁场期末总结笔记.pdf",
+   "id": "xkh1kptas7n3",
+   "is_dir": false,
+   "size": 42586890,
+   "md5": "/2024/12/05/21/3ae2c6f2-7f92-4d27-8018-2c5ba683f375",
+   "modified": "December 5, 2024 9:25 PM",
+   "reason": "命中题目关键词",
+   "probe": "HTTP500"
+  }
+ ]
+}

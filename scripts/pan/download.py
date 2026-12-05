@@ -33,7 +33,7 @@ DOWNLOAD_ROOT = REPO_ROOT / "data" / "downloads" / "sophomore"
 
 # 路径命中任一即视为题目（目录名或文件名）
 INCLUDE_RE = re.compile(
-    r"exam|真题|试卷|学习通|test_|测试|exercise|练习|习题|作业|hw|上机|模拟|期中|期末"
+    r"exam|真题|试卷|学习通|test_|测试|测验|检测|exercise|练习|习题|作业|hw|上机|模拟|期中|期末"
     r"|往年|自测|mock|quiz|试题|演習|期中期末题|期末突击|作业及答案|习题集|课后"
     r"|答案补全|单词测试答案|学习通答案|answer_2018|anser_2018|回忆版|答案详解"
     r"|题库|刷题",
@@ -47,10 +47,16 @@ EXCLUDE_RE = re.compile(
 )
 # 文件名命中任一即排除
 EXCLUDE_FILE_RE = re.compile(r"^Thumbs\.db$|^~\$|^\.~?\$|^\.DS_Store$", re.IGNORECASE)
-# 允许下载的后缀（zip 下载后需手工解包复查）
-ALLOWED_EXTS = {".pdf", ".doc", ".docx", ".md", ".txt", ".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tiff", ".tif", ".zip"}
-# 答案类文件即使在排除目录里也保留（如模电 ebook 下的习题解答）
-ANSWER_FILE_RE = re.compile(r"习题解答|习题答案|课后习题答案|作业.*答案|答案.*详解", re.IGNORECASE)
+# 允许下载的后缀（zip 下载后需手工解包复查；xlsx/xls/csv 用 openpyxl 转写）
+ALLOWED_EXTS = {".pdf", ".doc", ".docx", ".md", ".txt", ".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tiff", ".tif", ".zip", ".xlsx", ".xls", ".csv"}
+# 文件名命中任一即保留，不受课件/教材目录排除影响（如 ppt 目录下的真题、期末试卷）
+ANSWER_FILE_RE = re.compile(
+    r"习题解答|习题答案|课后习题答案|课后题答案|作业.*答案|答案.*详解"
+    r"|真题|原题|试卷|试题|考题|回忆版|样卷|模拟题|模拟卷|模拟考试"
+    r"|期中|期末考试|题库|刷题|习题|练习题"
+    r"|作业\.(pdf|docx?|md|txt|xlsx?|csv)$",
+    re.IGNORECASE,
+)
 
 
 def load_overrides() -> dict:
@@ -80,7 +86,16 @@ def wanted(course: str, path: str, name: str, overrides: dict) -> tuple[bool, st
     return False, "未命中题目关键词"
 
 
-def course_key_of(name: str, mapping: dict) -> str | None:
+def course_key_of(name: str, mapping: dict, tree: str = "") -> str | None:
+    cands = [c for c in mapping.get("courses", []) if c["name"] == name]
+    if len(cands) > 1 and tree:
+        # 同名课程（如凌水与开发区的编译原理）：优先用标注了来源树的条目
+        scoped = [c for c in cands if c.get("tree") and Path(tree).name == c["tree"]]
+        if scoped:
+            return scoped[0]["category"]
+        unscoped = [c for c in cands if not c.get("tree")]
+        if unscoped:
+            return unscoped[0]["category"]
     for course in mapping.get("courses", []):
         if course["name"] == name:
             return course["category"]
@@ -120,7 +135,7 @@ def main() -> None:
     if args.status and not status_json.is_absolute():
         status_json = REPO_ROOT / status_json
     download_root = (REPO_ROOT / args.dest) if args.dest else DOWNLOAD_ROOT
-    raw_root = (REPO_ROOT / args.raw) if args.raw else REPO_ROOT / "data" / "raw" / "sophomore"
+    raw_root = (REPO_ROOT / args.raw) if args.raw else None
     tree = json.loads(tree_json.read_text(encoding="utf-8"))
     mapping = json.loads(MAPPING_JSON.read_text(encoding="utf-8"))
     overrides = load_overrides()
@@ -144,7 +159,7 @@ def main() -> None:
     total_files = total_bytes = 0
     for course in sorted(courses, key=lambda c: c["name"]):
         name = course["name"]
-        key = course_key_of(name, mapping)
+        key = course_key_of(name, mapping, str(tree_json))
         picked, skipped = collect(course, overrides)
         size = sum(f["size"] for f in picked)
         total_files += len(picked)
@@ -189,7 +204,13 @@ def main() -> None:
                 print(f"    ! 下载失败 {rel}：{exc}", flush=True)
             manifest.append(entry)
             time.sleep(0.1)
-        out_dir = raw_root / key
+        # 清单落盘：显式给了 --raw 就听它的（如毛中特根目录包进 staging 待合并），
+        # 否则跟映射的 data_dir 走（ai-basics 这类 data_dir 与下载分区不一致的课）
+        if raw_root is not None:
+            out_dir = raw_root / key
+        else:
+            entry = next(c for c in mapping["courses"] if c["category"] == key)
+            out_dir = REPO_ROOT / entry["data_dir"]
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "sources-manifest.json").write_text(
             json.dumps({"course": name, "key": key, "files": manifest}, ensure_ascii=False, indent=1),

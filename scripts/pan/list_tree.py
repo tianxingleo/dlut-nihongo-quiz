@@ -55,7 +55,7 @@ def walk(root_id: str, path: str, token: str, depth: int, max_depth: int, stats:
             time.sleep(0.15)  # 轻微限速，避免触发网盘限流
             try:
                 item.update(walk(root_id, ent["path"], token, depth + 1, max_depth, stats))
-            except Exception as exc:  # noqa: BLE001 - 单目录失败不中断全量
+            except (Exception, SystemExit) as exc:  # noqa: BLE001 - 单目录失败不中断全量
                 item["error"] = str(exc)[:300]
                 stats["errors"] += 1
                 print(f"  ! 子目录失败：{ent['path']} {exc}", flush=True)
@@ -123,8 +123,8 @@ def main() -> None:
         course_stats = {"files": 0, "dirs": 0, "bytes": 0, "errors": 0}
         try:
             node = walk(ROOT_ID, path, token, 1, args.max_depth, course_stats)
-        except Exception as exc:  # noqa: BLE001
-            node = {"path": path, "error": str(exc)[:300], "children": []}
+        except (Exception, SystemExit):  # noqa: BLE001 - 502 等单课失败记账后继续
+            node = {"path": path, "error": "列目录多次失败（网盘 502/超时）", "children": []}
             course_stats["errors"] += 1
         for key in stats:
             stats[key] += course_stats[key]

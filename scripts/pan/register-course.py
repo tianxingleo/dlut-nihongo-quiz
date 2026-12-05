@@ -73,7 +73,7 @@ def build_meta(course: dict) -> dict:
         "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。",
         # 入口：一门课一个入口，挂在所在培养阶段下；映射里写了 entry 就并进那门已有的课
         "entryKey": course.get("entry") or key,
-        "entryName": name,
+        "entryName": course.get("entryName") or name,
         "entryIcon": course.get("icon", "书"),
         "entryStage": stage,
         # 课程类别与方向：入口已存在时用不上，新建入口时必须有（见 src/config/courseKinds.ts）
