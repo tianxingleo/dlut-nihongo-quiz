@@ -80,6 +80,17 @@ const BANKS = [
   'banks/sophomore/sophomore-thermo-question-bank.json',
   'banks/sophomore/sophomore-discrete-2-question-bank.json',
   'banks/sophomore/sophomore-physics-a2-question-bank.json',
+  'banks/general/general-video-question-bank.json',
+  'banks/general/general-econ-question-bank.json',
+  'banks/junior/junior-se-question-bank.json',
+  'banks/junior/junior-compiler-question-bank.json',
+  'banks/junior/junior-xi-thought-question-bank.json',
+  'banks/junior/junior-ic-packaging-question-bank.json',
+  'banks/junior/junior-adv-stats-question-bank.json',
+  'banks/freshman/freshman-physics-a1-question-bank.json',
+  'banks/freshman/freshman-circuit-question-bank.json',
+  'banks/freshman/freshman-discrete-1-question-bank.json',
+  'banks/freshman/freshman-linear-algebra-question-bank.json',
 ]
 
 const REQUIRED_FIELDS = ['id', 'groupId', 'stem', 'options', 'answerKey', 'explanation']

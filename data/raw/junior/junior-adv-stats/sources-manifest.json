@@ -1,0 +1,534 @@
+{
+ "course": "高级统计方法",
+ "key": "junior-adv-stats",
+ "files": [
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/2024高统期末卷回忆版/2024高统回忆版.pdf",
+   "name": "2024高统回忆版.pdf",
+   "id": "sw9wf58jr5kq",
+   "size": 12158703,
+   "local": "data\\downloads\\junior\\高级统计方法\\2024高统期末卷回忆版\\2024高统回忆版.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/2025高统期末卷/25软件高统.pdf",
+   "name": "25软件高统.pdf",
+   "id": "9shtkcp3mcr1",
+   "size": 3374535,
+   "local": "data\\downloads\\junior\\高级统计方法\\2025高统期末卷\\25软件高统.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/2025高统期末卷/夸克扫描王_大连理工大学_001.jpg",
+   "name": "夸克扫描王_大连理工大学_001.jpg",
+   "id": "sxumcd8jqfyd",
+   "size": 714466,
+   "local": "data\\downloads\\junior\\高级统计方法\\2025高统期末卷\\夸克扫描王_大连理工大学_001.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/2025高统期末卷/夸克扫描王_大连理工大学_002.jpg",
+   "name": "夸克扫描王_大连理工大学_002.jpg",
+   "id": "sxkzkd8jqjuf",
+   "size": 793902,
+   "local": "data\\downloads\\junior\\高级统计方法\\2025高统期末卷\\夸克扫描王_大连理工大学_002.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/2025高统期末卷/夸克扫描王_大连理工大学_003.jpg",
+   "name": "夸克扫描王_大连理工大学_003.jpg",
+   "id": "sy2qj78jqak7",
+   "size": 796322,
+   "local": "data\\downloads\\junior\\高级统计方法\\2025高统期末卷\\夸克扫描王_大连理工大学_003.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/2025高统期末卷/夸克扫描王_大连理工大学_004.jpg",
+   "name": "夸克扫描王_大连理工大学_004.jpg",
+   "id": "sx4ixi8jqu7i",
+   "size": 911007,
+   "local": "data\\downloads\\junior\\高级统计方法\\2025高统期末卷\\夸克扫描王_大连理工大学_004.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/2025高统期末卷/夸克扫描王_大连理工大学_005.jpg",
+   "name": "夸克扫描王_大连理工大学_005.jpg",
+   "id": "syajsk8jq6jx",
+   "size": 931929,
+   "local": "data\\downloads\\junior\\高级统计方法\\2025高统期末卷\\夸克扫描王_大连理工大学_005.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/2025高统期末卷/高统25.pdf",
+   "name": "高统25.pdf",
+   "id": "g2167h9cjnyw",
+   "size": 3751381,
+   "local": "data\\downloads\\junior\\高级统计方法\\2025高统期末卷\\高统25.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/2026高统期末卷/2026年(2024级)高级统计方法期末试题.pdf",
+   "name": "2026年(2024级)高级统计方法期末试题.pdf",
+   "id": "a9scsdf8w4su",
+   "size": 1168583,
+   "local": "data\\downloads\\junior\\高级统计方法\\2026高统期末卷\\2026年(2024级)高级统计方法期末试题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/Linxi!_复习总结笔记/example2022.md",
+   "name": "example2022.md",
+   "id": "q5nmwrdd9msx",
+   "size": 6993,
+   "local": "data\\downloads\\junior\\高级统计方法\\Linxi!_复习总结笔记\\example2022.md",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/exam_2022_期末真题/20届高级统计真题.doc",
+   "name": "20届高级统计真题.doc",
+   "id": "zq8h4miiph92",
+   "size": 13586432,
+   "local": "data\\downloads\\junior\\高级统计方法\\exam_2022_期末真题\\20届高级统计真题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/exam_2022_期末真题/20高统参考答案.pdf",
+   "name": "20高统参考答案.pdf",
+   "id": "868aej4k2pkt",
+   "size": 2882981,
+   "local": "data\\downloads\\junior\\高级统计方法\\exam_2022_期末真题\\20高统参考答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241014/Handin/27-王琪瑞-第2次作业.docx",
+   "name": "27-王琪瑞-第2次作业.docx",
+   "id": "wpjc3rii82rn",
+   "size": 1136004,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241014\\Handin\\27-王琪瑞-第2次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241014/Handin/27-王琪瑞-第3次作业.docx",
+   "name": "27-王琪瑞-第3次作业.docx",
+   "id": "w95ky5ii1uec",
+   "size": 1174043,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241014\\Handin\\27-王琪瑞-第3次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241014/Handin/27-王琪瑞-第4次作业.docx",
+   "name": "27-王琪瑞-第4次作业.docx",
+   "id": "whu39qii2z25",
+   "size": 4579673,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241014\\Handin\\27-王琪瑞-第4次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241014/Handin/27-王琪瑞-第5次作业.docx",
+   "name": "27-王琪瑞-第5次作业.docx",
+   "id": "we1un3ii3w1m",
+   "size": 1627707,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241014\\Handin\\27-王琪瑞-第5次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241014/Handin/27-王琪瑞-第6次作业.docx",
+   "name": "27-王琪瑞-第6次作业.docx",
+   "id": "wkf4d1ii4ns6",
+   "size": 684989,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241014\\Handin\\27-王琪瑞-第6次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241014/Handin/27-王琪瑞-第7次作业.docx",
+   "name": "27-王琪瑞-第7次作业.docx",
+   "id": "wkwempii4fis",
+   "size": 1282009,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241014\\Handin\\27-王琪瑞-第7次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241014/Handin/27-王琪瑞-第8次作业.docx",
+   "name": "27-王琪瑞-第8次作业.docx",
+   "id": "s2rvzwijw3jj",
+   "size": 1420618,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241014\\Handin\\27-王琪瑞-第8次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241014/Notes.pdf",
+   "name": "Notes.pdf",
+   "id": "wjhm39ii64n5",
+   "size": 11565419,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241014\\Notes.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241455/新建 Microsoft Word 文档 (2).docx",
+   "name": "新建 Microsoft Word 文档 (2).docx",
+   "id": "scz2w1ijyez1",
+   "size": 1831962,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241455\\新建 Microsoft Word 文档 (2).docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241455/高级统计第七次作业-尹高彤-20202241455.docx",
+   "name": "高级统计第七次作业-尹高彤-20202241455.docx",
+   "id": "sdqtfpijz2id",
+   "size": 1917013,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241455\\高级统计第七次作业-尹高彤-20202241455.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241455/高级统计第三次作业-尹高彤-20202241455.docx",
+   "name": "高级统计第三次作业-尹高彤-20202241455.docx",
+   "id": "ttkeapijs7wn",
+   "size": 11460287,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241455\\高级统计第三次作业-尹高彤-20202241455.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241455/高级统计第九次作业-尹高彤-20202241455.docx",
+   "name": "高级统计第九次作业-尹高彤-20202241455.docx",
+   "id": "tw8wqxijtvt3",
+   "size": 4854701,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241455\\高级统计第九次作业-尹高彤-20202241455.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241455/高级统计第二次作业－尹高彤－２０２０２２４１４５５.docx",
+   "name": "高级统计第二次作业－尹高彤－２０２０２２４１４５５.docx",
+   "id": "s3x8wfijui1p",
+   "size": 10244484,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241455\\高级统计第二次作业－尹高彤－２０２０２２４１４５５.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241455/高级统计第五次作业-尹高彤-20202241455.docx",
+   "name": "高级统计第五次作业-尹高彤-20202241455.docx",
+   "id": "tx54p5ijueng",
+   "size": 1362220,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241455\\高级统计第五次作业-尹高彤-20202241455.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241455/高级统计第八次作业-尹高彤-20202241455.docx",
+   "name": "高级统计第八次作业-尹高彤-20202241455.docx",
+   "id": "s13s9fijvx6m",
+   "size": 1451101,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241455\\高级统计第八次作业-尹高彤-20202241455.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241455/高级统计第六次作业-尹高彤-20202241455.docx",
+   "name": "高级统计第六次作业-尹高彤-20202241455.docx",
+   "id": "s42h1aijvfp8",
+   "size": 1626686,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241455\\高级统计第六次作业-尹高彤-20202241455.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241455/高级统计第十次作业-尹高彤-20202241455.docx",
+   "name": "高级统计第十次作业-尹高彤-20202241455.docx",
+   "id": "tjrri8ijn7jr",
+   "size": 436839,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241455\\高级统计第十次作业-尹高彤-20202241455.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/hw_2020/20202241455/高级统计第四次作业-尹高彤-20202241455.docx",
+   "name": "高级统计第四次作业-尹高彤-20202241455.docx",
+   "id": "tnn89uijpr1d",
+   "size": 8420847,
+   "local": "data\\downloads\\junior\\高级统计方法\\hw_2020\\20202241455\\高级统计第四次作业-尹高彤-20202241455.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/个人杂乱笔记/习题/第七章习题.pdf",
+   "name": "第七章习题.pdf",
+   "id": "z3np791ahyma",
+   "size": 155212,
+   "local": "data\\downloads\\junior\\高级统计方法\\个人杂乱笔记\\习题\\第七章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/个人杂乱笔记/习题/第三章习题.pdf",
+   "name": "第三章习题.pdf",
+   "id": "z34c651ahqvz",
+   "size": 756461,
+   "local": "data\\downloads\\junior\\高级统计方法\\个人杂乱笔记\\习题\\第三章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/个人杂乱笔记/习题/第九章习题.pdf",
+   "name": "第九章习题.pdf",
+   "id": "z4p9j31ahg2d",
+   "size": 172689,
+   "local": "data\\downloads\\junior\\高级统计方法\\个人杂乱笔记\\习题\\第九章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/个人杂乱笔记/习题/第二章习题.pdf",
+   "name": "第二章习题.pdf",
+   "id": "z463cv1ah79p",
+   "size": 426985,
+   "local": "data\\downloads\\junior\\高级统计方法\\个人杂乱笔记\\习题\\第二章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/个人杂乱笔记/习题/第五章习题.pdf",
+   "name": "第五章习题.pdf",
+   "id": "y12g8p1a1ziz",
+   "size": 172398,
+   "local": "data\\downloads\\junior\\高级统计方法\\个人杂乱笔记\\习题\\第五章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/个人杂乱笔记/习题/第八章习题.pdf",
+   "name": "第八章习题.pdf",
+   "id": "y2j9d31a1rsa",
+   "size": 138095,
+   "local": "data\\downloads\\junior\\高级统计方法\\个人杂乱笔记\\习题\\第八章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/个人杂乱笔记/习题/第六章习题.pdf",
+   "name": "第六章习题.pdf",
+   "id": "y243xm1a1h14",
+   "size": 189963,
+   "local": "data\\downloads\\junior\\高级统计方法\\个人杂乱笔记\\习题\\第六章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/个人杂乱笔记/习题/第十章习题.pdf",
+   "name": "第十章习题.pdf",
+   "id": "y3kc7s1a18hw",
+   "size": 393545,
+   "local": "data\\downloads\\junior\\高级统计方法\\个人杂乱笔记\\习题\\第十章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/个人杂乱笔记/习题/第四章习题.pdf",
+   "name": "第四章习题.pdf",
+   "id": "y774jn1a2wrq",
+   "size": 262752,
+   "local": "data\\downloads\\junior\\高级统计方法\\个人杂乱笔记\\习题\\第四章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/作业/1-杨程瑜-第10次作业.docx",
+   "name": "1-杨程瑜-第10次作业.docx",
+   "id": "uat1m2ikzgwc",
+   "size": 3252311,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\作业\\1-杨程瑜-第10次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/作业/1-杨程瑜-第1次作业.docx",
+   "name": "1-杨程瑜-第1次作业.docx",
+   "id": "vzje27iksqmw",
+   "size": 174633,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\作业\\1-杨程瑜-第1次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/作业/1-杨程瑜-第2次作业.docx",
+   "name": "1-杨程瑜-第2次作业.docx",
+   "id": "vwz5n1ikszdq",
+   "size": 392251,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\作业\\1-杨程瑜-第2次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/作业/1-杨程瑜-第3次作业.docx",
+   "name": "1-杨程瑜-第3次作业.docx",
+   "id": "vyiynniks84d",
+   "size": 494681,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\作业\\1-杨程瑜-第3次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/作业/1-杨程瑜-第4次作业.docx",
+   "name": "1-杨程瑜-第4次作业.docx",
+   "id": "vzypdqikshv2",
+   "size": 915494,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\作业\\1-杨程瑜-第4次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/作业/1-杨程瑜-第5次作业.docx",
+   "name": "1-杨程瑜-第5次作业.docx",
+   "id": "vxg1i1iktrf8",
+   "size": 800450,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\作业\\1-杨程瑜-第5次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/作业/1-杨程瑜-第6次作业.docx",
+   "name": "1-杨程瑜-第6次作业.docx",
+   "id": "vxdq3ziktspf",
+   "size": 187302,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\作业\\1-杨程瑜-第6次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/作业/1-杨程瑜-第7次作业.docx",
+   "name": "1-杨程瑜-第7次作业.docx",
+   "id": "vwwgq2ikt1xm",
+   "size": 1423228,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\作业\\1-杨程瑜-第7次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/作业/1-杨程瑜-第8次作业.docx",
+   "name": "1-杨程瑜-第8次作业.docx",
+   "id": "vwf7t5ikt96s",
+   "size": 1116703,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\作业\\1-杨程瑜-第8次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/作业/1-杨程瑜-第9次作业.docx",
+   "name": "1-杨程瑜-第9次作业.docx",
+   "id": "u4v4heikuigg",
+   "size": 1555620,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\作业\\1-杨程瑜-第9次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/作业/序号-姓名-第n次作业.docx",
+   "name": "序号-姓名-第n次作业.docx",
+   "id": "u49v5nikutsv",
+   "size": 194925,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\作业\\序号-姓名-第n次作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/电子书/[BOOK]统计学习导论 基于R应用-高清中文.pdf",
+   "name": "[BOOK]统计学习导论 基于R应用-高清中文.pdf",
+   "id": "u33fe1ikuf5k",
+   "size": 23691208,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\电子书\\[BOOK]统计学习导论 基于R应用-高清中文.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/高级统计方法考前QA1-5.md",
+   "name": "高级统计方法考前QA1-5.md",
+   "id": "t27ejnijekut",
+   "size": 3033,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\高级统计方法考前QA1-5.md",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/高级统计方法考前QA6-10.md",
+   "name": "高级统计方法考前QA6-10.md",
+   "id": "t7rqgfijeumh",
+   "size": 5713,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\高级统计方法考前QA6-10.md",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/笔记上机作业_仅供参考/高级统计简答题汇总.pdf",
+   "name": "高级统计简答题汇总.pdf",
+   "id": "t17uxdije4av",
+   "size": 1423082,
+   "local": "data\\downloads\\junior\\高级统计方法\\笔记上机作业_仅供参考\\高级统计简答题汇总.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统上机+作业整理 By 于栖浩/作业/第七次作业.pdf",
+   "name": "第七次作业.pdf",
+   "id": "zzhsyskf55ys",
+   "size": 2145256,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统上机+作业整理 By 于栖浩\\作业\\第七次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统上机+作业整理 By 于栖浩/作业/第三次作业.pdf",
+   "name": "第三次作业.pdf",
+   "id": "zxzkfxkf5wrg",
+   "size": 894131,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统上机+作业整理 By 于栖浩\\作业\\第三次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统上机+作业整理 By 于栖浩/作业/第九次作业.pdf",
+   "name": "第九次作业.pdf",
+   "id": "zuhaqwkf6nge",
+   "size": 5168485,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统上机+作业整理 By 于栖浩\\作业\\第九次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统上机+作业整理 By 于栖浩/作业/第二次作业.pdf",
+   "name": "第二次作业.pdf",
+   "id": "zu1it9kf6vq6",
+   "size": 835515,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统上机+作业整理 By 于栖浩\\作业\\第二次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统上机+作业整理 By 于栖浩/作业/第五次作业.pdf",
+   "name": "第五次作业.pdf",
+   "id": "zx3937kf6dca",
+   "size": 3149948,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统上机+作业整理 By 于栖浩\\作业\\第五次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统上机+作业整理 By 于栖浩/作业/第八次作业.pdf",
+   "name": "第八次作业.pdf",
+   "id": "zxjiq1kf64k4",
+   "size": 4360532,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统上机+作业整理 By 于栖浩\\作业\\第八次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统上机+作业整理 By 于栖浩/作业/第六次作业.pdf",
+   "name": "第六次作业.pdf",
+   "id": "zz2hmukf5e7k",
+   "size": 642093,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统上机+作业整理 By 于栖浩\\作业\\第六次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统上机+作业整理 By 于栖浩/作业/第十次作业.pdf",
+   "name": "第十次作业.pdf",
+   "id": "zwhgxikf5p26",
+   "size": 559394,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统上机+作业整理 By 于栖浩\\作业\\第十次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统上机+作业整理 By 于栖浩/作业/第四次作业.pdf",
+   "name": "第四次作业.pdf",
+   "id": "zquwzykf8ftn",
+   "size": 3230494,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统上机+作业整理 By 于栖浩\\作业\\第四次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统上机+作业整理 By 于栖浩/课后题考点（图炸版）.pdf",
+   "name": "课后题考点（图炸版）.pdf",
+   "id": "jhq4pyn351pe",
+   "size": 408985,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统上机+作业整理 By 于栖浩\\课后题考点（图炸版）.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统上机+作业整理 By 于栖浩/课后题考点（有图版）.pdf",
+   "name": "课后题考点（有图版）.pdf",
+   "id": "msi579n4gxfp",
+   "size": 393587,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统上机+作业整理 By 于栖浩\\课后题考点（有图版）.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/高级统计方法/高统作业2025下半年整理-ZC/所有作业.zip",
+   "name": "所有作业.zip",
+   "id": "mkkke83ewu7j",
+   "size": 31288847,
+   "local": "data\\downloads\\junior\\高级统计方法\\高统作业2025下半年整理-ZC\\所有作业.zip",
+   "status": "downloaded"
+  }
+ ]
+}

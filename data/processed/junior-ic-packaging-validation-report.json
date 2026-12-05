@@ -1,0 +1,19 @@
+{
+  "category": "junior-ic-packaging",
+  "papers": [
+    "quiz-bank"
+  ],
+  "questions": 146,
+  "groups": [
+    "随堂检测题库（自制）"
+  ],
+  "questionTypes": {
+    "single": 21,
+    "multi": 79,
+    "judgement": 0,
+    "fill": 46
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T11:48:43.025Z"
+}

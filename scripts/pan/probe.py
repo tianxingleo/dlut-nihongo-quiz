@@ -6,6 +6,8 @@
 用法：
   python -I scripts/pan/probe.py                       # 探测全部精选文件
   python -I scripts/pan/probe.py --course 操作系统     # 只探某课
+  python -I scripts/pan/probe.py --tree data/raw/pan/file-tree-01.json \\
+      --status data/raw/pan/download-status-01.json --course 线性代数
 
 产物：data/raw/pan/download-status.json（downloadable / blocked / errors）
 """
@@ -47,15 +49,24 @@ def probe_one(file_id: str, token: str, timeout: int = 20) -> tuple[bool, str]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--course", default="")
+    ap.add_argument("--tree", default="", help="文件树（默认 data/raw/pan/file-tree.json）")
+    ap.add_argument("--status", default="", help="输出探测结论（默认 data/raw/pan/download-status.json）")
     args = ap.parse_args()
 
-    tree = json.loads(TREE_JSON.read_text(encoding="utf-8"))
+    tree_json = Path(args.tree) if args.tree else TREE_JSON
+    status_json = Path(args.status) if args.status else STATUS_JSON
+    if args.tree and not tree_json.is_absolute():
+        tree_json = REPO_ROOT / tree_json
+    if args.status and not status_json.is_absolute():
+        status_json = REPO_ROOT / status_json
+    tree = json.loads(tree_json.read_text(encoding="utf-8"))
     overrides = load_overrides()
     token = load_token()
 
     courses = tree["courses"]
     if args.course:
-        courses = [c for c in courses if args.course in c["name"]]
+        keys = [k.strip() for k in args.course.split(",") if k.strip()]
+        courses = [c for c in courses if any(k in c["name"] for k in keys)]
     print(f"待探测 {len(courses)} 门课程", flush=True)
 
     downloadable, blocked = [], []
@@ -69,7 +80,7 @@ def main() -> None:
             time.sleep(0.15)
         print(f"  {course['name']}：可下 {ok_count}/{len(picked)}", flush=True)
 
-    STATUS_JSON.write_text(
+    status_json.write_text(
         json.dumps({"downloadable": downloadable, "blocked": blocked}, ensure_ascii=False, indent=1),
         encoding="utf-8",
     )
@@ -77,7 +88,7 @@ def main() -> None:
     bad_bytes = sum(f["size"] for f in blocked)
     print(f"\n可下载 {len(downloadable)} 个（{ok_bytes / 1024 / 1024:.0f}MB）", flush=True)
     print(f"被拦 {len(blocked)} 个（{bad_bytes / 1024 / 1024:.0f}MB）", flush=True)
-    print(f"已保存 {STATUS_JSON}", flush=True)
+    print(f"已保存 {status_json}", flush=True)
 
 
 if __name__ == "__main__":

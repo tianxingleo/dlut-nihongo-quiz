@@ -205,6 +205,9 @@ describe('ENTRIES config', () => {
       'listening-speaking': '01',
       military: '01', // 00 与 01 下各有一份，按 01 算
       history: '01',
+      'freshman-circuit': '01',
+      'freshman-discrete-1': '01',
+      'freshman-linear-algebra': '01',
       // 02 大二基础必修课程
       'sophomore-os': '02',
       'sophomore-network': '02',
@@ -231,9 +234,16 @@ describe('ENTRIES config', () => {
       'sophomore-mao': '02',
       // 03 大三基础必修课程
       'ai-basics': '03',
+      'junior-se': '03',
+      'junior-compiler': '03',
+      'junior-adv-stats': '03',
+      'junior-xi-thought': '03',
+      'junior-ic-packaging': '03',
       // 00 公共基础通识课程
       party: '00',
       creativity: '00',
+      'general-video': '00',
+      'general-econ': '00',
     }
     // 阶段声明的网盘目录（stages.ts 的 source）以两位编号开头，如 01大一基础必修课程
     const stageOfDir = Object.fromEntries(STAGES.map((s) => [s.source.slice(0, 2), s.key]))
@@ -257,7 +267,8 @@ describe('ENTRIES config', () => {
       query: { category: 'military' },
     })
     expect(entryTarget(findEntry('jp-3')!)).toBe('/jp-3')
-    expect(entryTarget(findEntry('physics1')!)).toBe('/physics-notes')
+    expect(entryTarget(findEntry('physics1')!)).toBe('/physics1')
+    expect(entryTarget(findEntry('digital-circuit')!)).toBe('/digital-circuit-notes')
     const japanese2 = findEntry('japanese2-exams')!
     expect(visibleNotes(japanese2, false)).toHaveLength(0)
     expect(visibleNotes(japanese2, true)).toHaveLength(1)

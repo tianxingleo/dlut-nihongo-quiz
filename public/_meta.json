@@ -131,6 +131,39 @@
   "sophomore-physics-a2": {
     "count": 699
   },
+  "general-video": {
+    "count": 262
+  },
+  "general-econ": {
+    "count": 29
+  },
+  "junior-se": {
+    "count": 92
+  },
+  "junior-compiler": {
+    "count": 67
+  },
+  "junior-xi-thought": {
+    "count": 259
+  },
+  "junior-ic-packaging": {
+    "count": 146
+  },
+  "junior-adv-stats": {
+    "count": 195
+  },
+  "freshman-physics-a1": {
+    "count": 145
+  },
+  "freshman-circuit": {
+    "count": 80
+  },
+  "freshman-discrete-1": {
+    "count": 189
+  },
+  "freshman-linear-algebra": {
+    "count": 920
+  },
   "ai-basics": {
     "count": 159
   },

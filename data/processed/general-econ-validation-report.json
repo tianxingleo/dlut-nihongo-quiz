@@ -1,0 +1,19 @@
+{
+  "category": "general-econ",
+  "papers": [
+    "exam-2023"
+  ],
+  "questions": 29,
+  "groups": [
+    "2023年回忆版真题"
+  ],
+  "questionTypes": {
+    "single": 8,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 21
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T11:48:38.348Z"
+}

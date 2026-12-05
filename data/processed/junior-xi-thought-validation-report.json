@@ -1,0 +1,21 @@
+{
+  "category": "junior-xi-thought",
+  "papers": [
+    "exam-2022-bank",
+    "exam-2025-recall"
+  ],
+  "questions": 259,
+  "groups": [
+    "2022年机考题库",
+    "2025年真题回忆"
+  ],
+  "questionTypes": {
+    "single": 128,
+    "multi": 66,
+    "judgement": 65,
+    "fill": 0
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T14:03:02.649Z"
+}

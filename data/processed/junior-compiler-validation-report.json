@@ -1,0 +1,31 @@
+{
+  "category": "junior-compiler",
+  "papers": [
+    "exam-2017",
+    "exam-2022",
+    "exercises",
+    "hw-2024-lab4",
+    "hw-2024-lab5",
+    "hw-2024-lab6",
+    "hw-2024-lex"
+  ],
+  "questions": 67,
+  "groups": [
+    "2017年真题",
+    "2022年真题",
+    "练习题及答案",
+    "2024上机 第四次语法分析",
+    "2024上机 第五次语法分析",
+    "2024上机 第六次语义分析",
+    "2024上机 flex词法实验"
+  ],
+  "questionTypes": {
+    "single": 30,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 37
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T11:48:40.661Z"
+}

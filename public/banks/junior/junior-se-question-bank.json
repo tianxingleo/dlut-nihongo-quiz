@@ -1,0 +1,3582 @@
+[
+  {
+    "id": "junior-se-exam-2023-q001",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 1,
+    "stem": "在软件危机的典型表现中，说法错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "对软件开发成本和进度的估计往往不准确"
+      },
+      {
+        "key": "B",
+        "text": "软件产品的质量往往靠不住"
+      },
+      {
+        "key": "C",
+        "text": "软件开发生产率提高的速度远远超过计算机应用普及深入的趋势"
+      },
+      {
+        "key": "D",
+        "text": "软件通常没有适当的文档资料"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "软件开发生产率提高的速度远远超过计算机应用普及深入的趋势",
+    "translation": "",
+    "explanation": "软件危机表现为：成本进度估计不准、质量靠不住、缺少文档、生产率提高跟不上应用普及。C把生产率与应用普及的关系说反了，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q002",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 2,
+    "stem": "在软件工程基本原理中有一条“用分阶段的生命周期计划严格管理”，它的意义是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "把软件生命周期划分成若干个阶段"
+      },
+      {
+        "key": "B",
+        "text": "制定出切实可行的计划"
+      },
+      {
+        "key": "C",
+        "text": "严格按照计划进行软件的开发、维护工作"
+      },
+      {
+        "key": "D",
+        "text": "以上说法都对"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "以上说法都对",
+    "translation": "",
+    "explanation": "该原理要求划分阶段、制定计划并严格执行，A、B、C三项都是其含义，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q003",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 3,
+    "stem": "用面向对象方法学开发软件时，选择哪一个过程模型更好（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "瀑布模型"
+      },
+      {
+        "key": "B",
+        "text": "喷泉迭代模型"
+      },
+      {
+        "key": "C",
+        "text": "增量模型"
+      },
+      {
+        "key": "D",
+        "text": "快速原型模型"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "喷泉迭代模型",
+    "translation": "",
+    "explanation": "喷泉模型以迭代、无间隙的方式支持面向对象开发，最能体现面向对象的反复求精特点，故选B。瀑布模型是线性顺序模型，与面向对象风格不合。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q004",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 4,
+    "stem": "SWEBOK的中文全称是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "软件工程知识体系"
+      },
+      {
+        "key": "B",
+        "text": "软件工程教育体系"
+      },
+      {
+        "key": "C",
+        "text": "软件工程开发体系"
+      },
+      {
+        "key": "D",
+        "text": "软件工程过程体系"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "软件工程知识体系",
+    "translation": "",
+    "explanation": "SWEBOK即软件工程知识体系（Software Engineering Body of Knowledge），故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q005",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 5,
+    "stem": "在IEEE对软件工程的定义中，将什么样的工程原则和方法应用于软件开发和维护（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "管理化、规范化、可测性"
+      },
+      {
+        "key": "B",
+        "text": "系统化、规范化、可量化"
+      },
+      {
+        "key": "C",
+        "text": "目标化、规范化、人性化"
+      },
+      {
+        "key": "D",
+        "text": "过程化、规范化、灵活性"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "系统化、规范化、可量化",
+    "translation": "",
+    "explanation": "IEEE定义强调把系统化、规范化、可量化的方法应用于软件的开发、运行和维护，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q006",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 6,
+    "stem": "以下不属于软件设计内容的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "定义系统的体系结构"
+      },
+      {
+        "key": "B",
+        "text": "定义系统的接口"
+      },
+      {
+        "key": "C",
+        "text": "算法逻辑"
+      },
+      {
+        "key": "D",
+        "text": "定义业务领域的特征"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "定义业务领域的特征",
+    "translation": "",
+    "explanation": "“业务领域的特征”属于业务需求，是在需求分析阶段定义的，不属于软件设计内容；体系结构、接口、算法都是软件设计的任务，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q007",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 7,
+    "stem": "系统流程图是描绘物理系统的工具，以下说法正确的一项是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "表达数据在系统各部件间的流动情况"
+      },
+      {
+        "key": "B",
+        "text": "与程序流程图等效"
+      },
+      {
+        "key": "C",
+        "text": "描述系统部件时用白盒法"
+      },
+      {
+        "key": "D",
+        "text": "表达数据在系统进行加工处理时的控制流程"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "表达数据在系统各部件间的流动情况",
+    "translation": "",
+    "explanation": "程序流程图描述程序逻辑，与描绘软件物理系统的系统流程图不等价，故B错；系统流程图描述系统部件时用黑盒法，故C错；D选项描述的是数据流图，故D错；只有A正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q008",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 8,
+    "stem": "下列不属于访谈技术的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "准备具体问题"
+      },
+      {
+        "key": "B",
+        "text": "学习搜集相关领域知识"
+      },
+      {
+        "key": "C",
+        "text": "采用情景分析技术"
+      },
+      {
+        "key": "D",
+        "text": "分发调查表"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "学习搜集相关领域知识",
+    "translation": "",
+    "explanation": "在获取需求过程中，相关领域知识可以通过领域专家获取，不需要系统分析员把时间浪费在学习领域知识上；准备具体问题、情景分析、分发调查表都属于访谈相关技术，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q009",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 9,
+    "stem": "一篇论文只能发表在一个期刊上，一个期刊能发表多篇论文，论文和期刊的关系类型是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "多对一"
+      },
+      {
+        "key": "B",
+        "text": "一对多"
+      },
+      {
+        "key": "C",
+        "text": "一对一"
+      },
+      {
+        "key": "D",
+        "text": "多对多"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "一对多",
+    "translation": "",
+    "explanation": "按“论文和期刊”的叙述顺序：每篇论文对应一个期刊（“一”），每个期刊对应多篇论文（“多”），故为一对多，选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q010",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 10,
+    "stem": "表示输入、处理、输出关系的图形是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "Warnier图"
+      },
+      {
+        "key": "B",
+        "text": "N-S图"
+      },
+      {
+        "key": "C",
+        "text": "E-R图"
+      },
+      {
+        "key": "D",
+        "text": "IPO图"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "IPO图",
+    "translation": "",
+    "explanation": "IPO图专门描述输入、处理、输出关系；Warnier图描述数据结构，N-S图（盒图）描述程序逻辑，E-R图描述实体联系，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q011",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 11,
+    "stem": "在软件分析过程中，建立静态模型是为了提供系统的（ ）视图",
+    "options": [
+      {
+        "key": "A",
+        "text": "流程"
+      },
+      {
+        "key": "B",
+        "text": "行为"
+      },
+      {
+        "key": "C",
+        "text": "结构"
+      },
+      {
+        "key": "D",
+        "text": "功能"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "结构",
+    "translation": "",
+    "explanation": "静态模型指的是类图，而在面向对象方法学中，软件系统的结构就是类与类之间的关系，因此类图提供系统的结构视图，选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q012",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 12,
+    "stem": "在快速原型的定义中，其目的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "将软件设计提前，更快开发出系统"
+      },
+      {
+        "key": "B",
+        "text": "检验原型工具是否适合构造系统"
+      },
+      {
+        "key": "C",
+        "text": "用户和开发者达成共识，获取用户真实需求"
+      },
+      {
+        "key": "D",
+        "text": "在原型中使用真实数据，检验数据可用性"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "用户和开发者达成共识，获取用户真实需求",
+    "translation": "",
+    "explanation": "快速原型的根本目的是澄清需求、促使用户与开发者达成共识，而不是提前设计或检验工具、数据，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q013",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 13,
+    "stem": "Scrum是敏捷开发框架，下列说法错误的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "将开发过程分为多个冲刺Sprint周期"
+      },
+      {
+        "key": "B",
+        "text": "每天开发团队都会进行一次会议"
+      },
+      {
+        "key": "C",
+        "text": "每个Sprint周期结束后都会产生一个可以使用的系统交付客户"
+      },
+      {
+        "key": "D",
+        "text": "每个Sprint周期的开发工作都是近期提出的产品需求"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "每个Sprint周期的开发工作都是近期提出的产品需求",
+    "translation": "",
+    "explanation": "近期提出的产品需求可以纳入下一个Sprint周期，但每个Sprint周期的开发工作既包括近期的产品需求，也包括原先的工作计划，并非全是近期需求，故D错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q014",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 14,
+    "stem": "关于结构程序设计说法错误的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "代码块通过顺序、选择、循环控制结构连接"
+      },
+      {
+        "key": "B",
+        "text": "每个代码块只有一个入口和出口"
+      },
+      {
+        "key": "C",
+        "text": "不能使用GOTO语句"
+      },
+      {
+        "key": "D",
+        "text": "可以用DO_CASE、DO_UNTIL和BREAK"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "不能使用GOTO语句",
+    "translation": "",
+    "explanation": "扩展的结构程序设计允许使用DO_CASE型多分支和DO_UNTIL型循环结构，修正的结构程序设计还允许使用BREAK语句，故D正确；A、B是结构程序设计的基本要求，故正确；按卷面答案，C为错误说法。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q015",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 15,
+    "stem": "在下列代码中，Employee类和ProjectTask类实现了哪种关系（ ）\n```java\npublic class ProjectTask {\nprivate Employee director;\npublic Employee getDirector (){\nreturn director;\n}\npublic void setDirector(Employee director){\nthis.director = director;\n}\n}\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "关联"
+      },
+      {
+        "key": "B",
+        "text": "继承"
+      },
+      {
+        "key": "C",
+        "text": "组合"
+      },
+      {
+        "key": "D",
+        "text": "依赖"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "关联",
+    "translation": "",
+    "explanation": "ProjectTask以成员变量形式持有Employee对象并可长期引用，这是典型的关联关系；无继承、无整体部分共存关系，也不是临时性的依赖，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q016",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 16,
+    "stem": "在软件测试准则中，把Pareto原理运用到软件测试中，其含义是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "测试发现的错误中的$20\\%$很可能是由程序中的$80\\%$的模块造成的"
+      },
+      {
+        "key": "B",
+        "text": "测试发现的错误中的$80\\%$很可能是由程序中的$20\\%$的模块造成的"
+      },
+      {
+        "key": "C",
+        "text": "测试发现的错误中的$40\\%$很可能是由程序中的$60\\%$的模块造成的"
+      },
+      {
+        "key": "D",
+        "text": "测试发现的错误中的$60\\%$很可能是由程序中的$40\\%$的模块造成的"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "测试发现的错误中的$80\\%$很可能是由程序中的$20\\%$的模块造成的",
+    "translation": "",
+    "explanation": "Pareto原理（80-20定律）在测试中的含义是：约$80\\%$的错误集中在约$20\\%$的模块中，测试应重点关注这些模块，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q017",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 17,
+    "stem": "在集成测试过程中，回归测试是常用的策略，以下说法不正确的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "回归测试是指重新执行以往做过的测试的某个子集"
+      },
+      {
+        "key": "B",
+        "text": "可以使用捕获回放测试工具，先捕获测试用例，再回放执行重新执行测试用例"
+      },
+      {
+        "key": "C",
+        "text": "测试用例集可以是专门针对可能受修改影响的软件功能的附加测试"
+      },
+      {
+        "key": "D",
+        "text": "重新执行每个功能的全部测试用例是十分必要和高效的"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "重新执行每个功能的全部测试用例是十分必要和高效的",
+    "translation": "",
+    "explanation": "一旦修改软件就重新执行每个功能的全部测试用例，是低效而且不切实际的，一般只重测受影响的子集，故D不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q018",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 18,
+    "stem": "在面向对象技术中，对象中的数据表示对象的状态，改变对象状态的方式是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "该对象的操作"
+      },
+      {
+        "key": "B",
+        "text": "其他对象的操作"
+      },
+      {
+        "key": "C",
+        "text": "该对象接收的信息"
+      },
+      {
+        "key": "D",
+        "text": "其他对象发出的信息"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "该对象的操作",
+    "translation": "",
+    "explanation": "封装要求对象的状态只能由该对象自己的操作改变，外部只能通过消息请求其服务，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q019",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 19,
+    "stem": "顺序图如下，其中操作f4(y)属于哪一个类来执行（ ）。[原卷附图：A:C1、B:C2、C:C3三对象顺序图，含5条消息]\n![原卷附图](./banks/junior/img/junior-se/exam-2023-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "C1"
+      },
+      {
+        "key": "B",
+        "text": "C2"
+      },
+      {
+        "key": "C",
+        "text": "C3"
+      },
+      {
+        "key": "D",
+        "text": "以上都不对"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "C2",
+    "translation": "",
+    "explanation": "f4消息由“A:C1”发送，由接收方调用并执行，即“B:C2”，故f4属于C2类执行，选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q020",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 20,
+    "stem": "用面向对象方法开发软件，通常要建立三种形式的模型，分别是对象模型、功能模型和（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "数据模型"
+      },
+      {
+        "key": "B",
+        "text": "动态模型"
+      },
+      {
+        "key": "C",
+        "text": "用例模型"
+      },
+      {
+        "key": "D",
+        "text": "类模型"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "动态模型",
+    "translation": "",
+    "explanation": "面向对象三模型为对象模型、动态模型、功能模型，分别描述结构、行为、功能，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q021",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 21,
+    "stem": "面向对象方法学开发软件时的启示是前人的经验总结，以下不属于开发软件时的启发的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "类的一般-特殊深度应适当"
+      },
+      {
+        "key": "B",
+        "text": "应该设计复杂的类"
+      },
+      {
+        "key": "C",
+        "text": "使用简单的协议和服务"
+      },
+      {
+        "key": "D",
+        "text": "设计变动减至最小"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "应该设计复杂的类",
+    "translation": "",
+    "explanation": "经验启示要求设计简单的类、简单的协议、把变动减至最小、继承深度适当；“设计复杂的类”与之相悖，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q022",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 22,
+    "stem": "两个类的关联关系的多重性是一对多，在代码实现中用哪个变量类型实现“多”（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "字符"
+      },
+      {
+        "key": "B",
+        "text": "数值"
+      },
+      {
+        "key": "C",
+        "text": "数组"
+      },
+      {
+        "key": "D",
+        "text": "整型"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "数组",
+    "translation": "",
+    "explanation": "“多”端需要容纳多个对象引用，用数组或集合类实现；字符、数值、整型都只能存单个值，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q023",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 23,
+    "stem": "关于下图说法正确的是（ ）。[原卷附图：“计算奖金”用例以<<extend>>关系指向“计算工资”用例]",
+    "options": [
+      {
+        "key": "A",
+        "text": "计算工资时需要计算奖金"
+      },
+      {
+        "key": "B",
+        "text": "计算奖金时需要计算工资"
+      },
+      {
+        "key": "C",
+        "text": "计算奖金时不一定要计算工资"
+      },
+      {
+        "key": "D",
+        "text": "计算工资时不一定要计算奖金"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "计算工资时不一定要计算奖金",
+    "translation": "",
+    "explanation": "<<extend>>是扩展关系：扩展用例（计算奖金）只在满足扩展条件时才插入基用例（计算工资），基用例本身完整可用，因此计算工资时不一定要计算奖金，选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q024",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 24,
+    "stem": "在面向对象活动图建模中，当活动有多个角色参与时，应用如下方式建模（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "泳道"
+      },
+      {
+        "key": "B",
+        "text": "同步"
+      },
+      {
+        "key": "C",
+        "text": "对象流"
+      },
+      {
+        "key": "D",
+        "text": "复合条件"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "泳道",
+    "translation": "",
+    "explanation": "多角色参与时用泳道划分各角色负责的活动分区，故选A；同步表示并发汇合，对象流表示数据传递，都不是按角色划分的手段。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q025",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 25,
+    "stem": "在面向对象用例规约中，备选事件流的数量为（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "一个"
+      },
+      {
+        "key": "B",
+        "text": "零到多个"
+      },
+      {
+        "key": "C",
+        "text": "多个"
+      },
+      {
+        "key": "D",
+        "text": "一到多个"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "零到多个",
+    "translation": "",
+    "explanation": "用例至少有一条基本事件流，备选事件流可有可无、可以有多条，故为零到多个，选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q026",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 26,
+    "stem": "在MVC软件架构中，以下哪一项不是对控制器C的描述（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "定义应用程序的行为"
+      },
+      {
+        "key": "B",
+        "text": "将用户动作映射成模型更新"
+      },
+      {
+        "key": "C",
+        "text": "选择响应的视图"
+      },
+      {
+        "key": "D",
+        "text": "封装应用程序状态"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "封装应用程序状态",
+    "translation": "",
+    "explanation": "A、B、C都是控制器的职责；D选项描述的是MVC中的“M模型”，它负责封装应用程序状态，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q027",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 27,
+    "stem": "在以下哪一种情况下使用判定表来设计程序逻辑（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "程序判断条件多，且各条件相互组合，有多种输出结果"
+      },
+      {
+        "key": "B",
+        "text": "程序判断条件少，但各条件没有相互组合，有多种输出结果"
+      },
+      {
+        "key": "C",
+        "text": "程序判断条件少，但各条件没有相互组合，有唯一输出结果"
+      },
+      {
+        "key": "D",
+        "text": "只要有程序判断条件就可以使用"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "程序判断条件多，且各条件相互组合，有多种输出结果",
+    "translation": "",
+    "explanation": "判定表适合条件多、条件组合复杂、动作多样的逻辑；条件少或无组合时用判定表反而繁琐，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q028",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 28,
+    "stem": "在软件设计原则中一条是“接口隔离原则”，下列说法不正确的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "尽量使用接口继承，而不使用实现继承"
+      },
+      {
+        "key": "B",
+        "text": "接口不仅关注类对象的概貌抽象，也关注类对象的实现细节"
+      },
+      {
+        "key": "C",
+        "text": "通过接口将需要的操作呈现给需要的类"
+      },
+      {
+        "key": "D",
+        "text": "接口充当类的视图"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "接口不仅关注类对象的概貌抽象，也关注类对象的实现细节",
+    "translation": "",
+    "explanation": "接口仅仅展示需要的操作，而不需要对操作进行实现，不应关注实现细节，故B不正确；A、C、D都符合接口隔离原则。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q029",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 29,
+    "stem": "抽象工厂模式属于哪一类型的设计模式（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "层次"
+      },
+      {
+        "key": "B",
+        "text": "行为"
+      },
+      {
+        "key": "C",
+        "text": "结构"
+      },
+      {
+        "key": "D",
+        "text": "创建"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "创建",
+    "translation": "",
+    "explanation": "抽象工厂模式负责创建一系列相关对象，属于创建型模式，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q030",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 30,
+    "stem": "进程间通信使用同步调用最容易产生哪种问题（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "活锁"
+      },
+      {
+        "key": "B",
+        "text": "死锁"
+      },
+      {
+        "key": "C",
+        "text": "竞争"
+      },
+      {
+        "key": "D",
+        "text": "原子性"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "死锁",
+    "translation": "",
+    "explanation": "同步调用时调用方阻塞等待应答，若双方互相等待就会形成死锁，这是同步调用最典型的问题，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q031",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 31,
+    "stem": "以下对断言的描述正确的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "在程序中某些关键位置确认某种假设是正确的"
+      },
+      {
+        "key": "B",
+        "text": "断言和异常处理的语义是相同的"
+      },
+      {
+        "key": "C",
+        "text": "断言不会占用存储空间和程序运行时间"
+      },
+      {
+        "key": "D",
+        "text": "断言指令不可以处于程序起始处"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "在程序中某些关键位置确认某种假设是正确的",
+    "translation": "",
+    "explanation": "断言用于在关键位置检查假设成立；它与异常处理语义不同、会占用时间和空间、可以放在程序起始处，故B、C、D错，选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q032",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 32,
+    "stem": "在项目计划开始时要确定具体完成的任务，通过哪一个机制来实现（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "评审"
+      },
+      {
+        "key": "B",
+        "text": "计算机资源"
+      },
+      {
+        "key": "C",
+        "text": "估算"
+      },
+      {
+        "key": "D",
+        "text": "工作分解结构"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "工作分解结构",
+    "translation": "",
+    "explanation": "工作分解结构（WBS）把项目逐层分解为具体可完成的任务，是任务确定的机制，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q033",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 33,
+    "stem": "在软件项目管理中，可以使用以下哪一个工具完成工作量的估算（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "工程网络图"
+      },
+      {
+        "key": "B",
+        "text": "功能点"
+      },
+      {
+        "key": "C",
+        "text": "COCOMO图"
+      },
+      {
+        "key": "D",
+        "text": "甘特图"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "COCOMO图",
+    "translation": "",
+    "explanation": "工程网络图和甘特图用来估算进度，功能点用来估算软件规模，COCOMO模型用来估算工作量，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q034",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 34,
+    "stem": "挣值分析中，SPI小于1表示（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "低于预算"
+      },
+      {
+        "key": "B",
+        "text": "超出预算"
+      },
+      {
+        "key": "C",
+        "text": "进度延误"
+      },
+      {
+        "key": "D",
+        "text": "进度超前"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "进度延误",
+    "translation": "",
+    "explanation": "$SPI=BCWP/BCWS$为进度绩效指数，小于1表示实际进度落后于计划，即进度延误，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q035",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 35,
+    "stem": "软件版本管理中，主要工作描述正确的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "保留最新版本，历史版本作废"
+      },
+      {
+        "key": "B",
+        "text": "确保每个人的工作内容是当前所需要的版本"
+      },
+      {
+        "key": "C",
+        "text": "需要构造版本仓库，并且共享所有仓库操作权给所有开发者"
+      },
+      {
+        "key": "D",
+        "text": "通过版本管理系统，在版本仓库中复制某一个版本产品的动作称为检入"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "确保每个人的工作内容是当前所需要的版本",
+    "translation": "",
+    "explanation": "版本管理要求保留历史版本、按权限管理仓库操作，从仓库复制版本到本地的动作称为检出而非检入，故A、C、D错，选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q036",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 36,
+    "stem": "质量保证的目的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用软件测试技术查找缺陷"
+      },
+      {
+        "key": "B",
+        "text": "度量分析软件项目的进度和成本"
+      },
+      {
+        "key": "C",
+        "text": "验证项目在软件开发过程中是否遵循合适的过程和标准"
+      },
+      {
+        "key": "D",
+        "text": "由开发人员独立完成"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "验证项目在软件开发过程中是否遵循合适的过程和标准",
+    "translation": "",
+    "explanation": "质量保证（SQA）关注过程是否合规，而查找缺陷属于质量控制，进度成本度量属于项目跟踪，SQA也不是开发人员独立完成的工作，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q037",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 37,
+    "stem": "关于敏捷开发，下列说法正确的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "个体和交互胜过过程和工具"
+      },
+      {
+        "key": "B",
+        "text": "面面俱到的文档胜过可以工作的软件"
+      },
+      {
+        "key": "C",
+        "text": "合同谈判胜过客户合作"
+      },
+      {
+        "key": "D",
+        "text": "遵循计划胜过响应变化"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "个体和交互胜过过程和工具",
+    "translation": "",
+    "explanation": "敏捷宣言的四条价值观是：个体交互胜过过程工具、可用软件胜过面面俱到的文档、客户合作胜过合同谈判、响应变化胜过遵循计划；B、C、D都把顺序说反了，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q038",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 38,
+    "stem": "DevOps将哪两个环节合作作为一体化过程（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "个体、团队"
+      },
+      {
+        "key": "B",
+        "text": "开发、运维"
+      },
+      {
+        "key": "C",
+        "text": "技术、管理"
+      },
+      {
+        "key": "D",
+        "text": "产品、质量"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "开发、运维",
+    "translation": "",
+    "explanation": "DevOps即开发（Development）与运维（Operations）一体化，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q039",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 39,
+    "stem": "关于CMMI已管理级描述正确的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "没有定义软件过程，项目成功取决于个人成功"
+      },
+      {
+        "key": "B",
+        "text": "定义了完整的、标准化和文档化的软件过程"
+      },
+      {
+        "key": "C",
+        "text": "过程和产品都建立了定量的质量目标，软件过程可度量"
+      },
+      {
+        "key": "D",
+        "text": "建立了基本的项目管理过程，可跟踪成本、进度、功能和质量"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "建立了基本的项目管理过程，可跟踪成本、进度、功能和质量",
+    "translation": "",
+    "explanation": "已管理级是CMMI第2级，要求建立基本项目管理过程并跟踪成本、进度、功能和质量；A描述的是初始级，B是已定义级，C是量化管理级，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q040",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 40,
+    "stem": "在PSP的哪一阶段，开发者可以计划本人的工作安排（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "PSP0"
+      },
+      {
+        "key": "B",
+        "text": "PSP1"
+      },
+      {
+        "key": "C",
+        "text": "PSP2"
+      },
+      {
+        "key": "D",
+        "text": "以上都是"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "PSP1",
+    "translation": "",
+    "explanation": "PSP0建立度量基线，PSP1引入计划（规模与时间估算），PSP2引入质量管理（设计与代码评审）；计划个人工作安排属于PSP1，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2023-q041",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 41,
+    "stem": "(1)根据图一，回答问题（6分）\n①\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_是和医疗接待员的交互界面。\n②report方法是\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_对象调用的。\n③片段alt的作用是\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_。\n[原卷附图：医疗接待员查看病人信息的顺序图，含alt组合片段]\n![原卷附图](./banks/junior/img/junior-se/exam-2023-02.webp)\n(2)找出图二中的两处错误（4分）\n[原卷附图：货币物料批量识别系统顶层图与0层数据流图]\n![原卷附图](./banks/junior/img/junior-se/exam-2023-03.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)①P:Patientinfo；②D:Mentcare-DB；③根据authorization返回的结果，由D:Mentcare-DB对象向P:Patientinfo对象发送不同的消息。(2)错误一：父图与子图不平衡，顶层图中系统输出给物料员的数据流名为“物料统计表”，底层图中加工6输出给物料员的数据流名为“带格式的物料统计表”，名称不一致；错误二：加工5“批量统计货币物料”到数据存储“物料统计表”的数据流缺少命名。",
+    "translation": "",
+    "explanation": "(1)①医疗接待员（参与者）直接发送ViewInfo(PID)消息的对象是P:Patientinfo，它是与接待员的交互界面。②report(Info,PID,UID)消息由D:Mentcare-DB对象接收执行。③alt是二选一组合片段：授权通过（authorization OK）时返回Patient info，授权失败时返回Error(no access)。\n\n(2)为独立求解：按数据流图规则，父子图对应数据流必须同名、每条数据流都必须命名。顶层“物料统计表”与底层“带格式的物料统计表”违反父子图平衡；加工5到数据存储的箭头无任何标注，违反数据流命名规则。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 41
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-se-exam-2023-q042",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 42,
+    "stem": "根据描述画出微波炉的状态图\n①一个微波炉初始时处于关闭状态，执行OpenDoor操作，微波炉进入打开状态；\n②执行PlaceItem操作，微波炉进入打开且内置食物状态；\n③执行CloseDoor操作，进入关闭且内置食物状态；\n④执行EnterTime操作，微波炉进入准备状态；\n⑤执行StartCooking操作，微波炉进入烹饪状态并计时10分钟，然后开始倒计时，倒计时结束后触发TimeExpired操作；\n⑥在准备状态可通过EnterTime操作设置微波炉烹饪时间；\n⑦烹饪好后进入打开内置食物状态；\n⑧执行RemoveItem操作，进入打开状态；\n⑨执行CloseDoor操作，进入关闭状态。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "状态图要点：初态→关闭状态；关闭状态—OpenDoor→打开状态，打开状态—CloseDoor→关闭状态；打开状态—PlaceItem→打开且内置食物状态，打开且内置食物状态—RemoveItem→打开状态；打开且内置食物状态—CloseDoor→关闭且内置食物状态；关闭且内置食物状态—EnterTime→准备状态（do/设置烹饪时间，准备状态内EnterTime自转移设置时间）；准备状态—StartCooking→烹饪状态（Time=10min，do/倒计时）；烹饪状态—TimeExpired→打开且内置食物状态。",
+    "translation": "",
+    "explanation": "按卷面答案转写：共5个主要状态（关闭、打开、打开且内置食物、关闭且内置食物、准备、烹饪），转移如上；准备状态含“设置烹饪时间”活动，烹饪状态含计时10分钟与倒计时活动，计时结束触发TimeExpired回到打开且内置食物状态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 42
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-se-exam-2023-q043",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 43,
+    "stem": "结合下列代码回答问题（10分）\n```java\npublic static void search (int key, int[ ] elemArray, Result r) {\nint bottom = 0;\nint top = elemArray.length - 1;\nint mid;\nr.found = false;\nr.index = -1;\nwhile (bottom <= top) {\nmid = (mid + bottom) / 2;\nif (elemArray[mid] == key) {\nr.index = mid;\nr.found = true;\nreturn;\n}\nelse {\nif (elemArray[mid] < key ) {\nbottom = mid + 1;\n}\nelse {\ntop = mid - 1;\n}\n}\n}\n}\n```\n(1)画出盒图\n(2)计算环形复杂度\n(3)利用基本路径测试法设计测试用例",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)盒图（N-S图）：自上而下为5个顺序框int bottom=0、int top=elemArray.length-1、int mid、r.found=false、r.index=-1；下方是条件为bottom<=top的WHILE循环框，循环体内先是mid=(mid+bottom)/2顺序框，再是条件elemArray[mid]==key的IF-ELSE框，T分支为r.index=mid、r.found=true、return三个顺序框，F分支内嵌条件elemArray[mid]<key的IF-ELSE框，T分支bottom=mid+1，F分支top=mid-1。(2)环形复杂度为4。(3)基本路径与测试用例：路径1（①②③④⑤⑥⑮）：elemArray=空集，key为任意正整数，预期r.index=-1、r.found=false；路径2（①②③④⑤⑥⑦⑧⑨⑩⑪⑮）：elemArray={1,2,3}，key=2，预期r.index=1、r.found=true；路径3（①②③④⑤⑥⑦⑧⑫⑬⑥…）：elemArray={1,2,3}，key=3，预期r.index=2、r.found=true；路径4（①②③④⑤⑥⑦⑧⑫⑭⑥…）：elemArray={1,2,3}，key=1，预期r.index=0、r.found=true。",
+    "translation": "",
+    "explanation": "按卷面答案转写：程序流程图节点编号为①int bottom=0、②int top、③int mid、④r.found、⑤r.index、⑥bottom<=top判定、⑦求mid、⑧相等判定、⑨⑩⑪命中分支、⑫小于判定、⑬bottom=mid+1、⑭top=mid-1、⑮结束。判定节点3个加循环结构，环形复杂度$V(G)=4$，对应4条基本路径。注意循环体内含return，循环代码块有两个出口，属于非结构化程序，而盒图只能表示结构化程序，作图时需留意该矛盾（卷面答案注记）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 43
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-se-exam-2023-q044",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 44,
+    "stem": "根据Java代码画出类图\n```java\npublic class Person {\nprivate String name;\nprivate int age;\npublic Person (String name, int age) {\nthis.name = name;\nthis.age = age;\n}\npublic void setName (String name) {\nthis.name = name;\n}\npublic String getName () {\nreturn name;\n}\npublic void setAge () {\nthis.age = age;\n}\npublic int getAge () {\nreturn age;\n}\n}\npublic class Book {\nprivate String name;\nprivate ArrayList<Person> authors;\npublic Book () {}\npublic ArrayList<Person> getAuthors () {\nreturn authors;\n}\npublic void setAuthors (ArrayList<Person> authors) {\nthis.authors = authors;\n}\n}\n```",
+    "options": [],
+    "answerKey": "",
+    "answerText": "类图要点：Person类含私有属性name:string、age:int，操作Person(name:string,age:int)、setName(name:string):void、getName():string、setAge(age:int):void、getAge():int；Book类含私有属性name:string、authors:ArrayList<Person>，操作Book()、getAuthors():ArrayList<Person>、setAuthors(authors:ArrayList<Person>):void；Book到Person为聚合关系（空心菱形在Book端，角色名authors，Person端多重性*）。",
+    "translation": "",
+    "explanation": "按卷面答案转写：Book以ArrayList持有多个Person对象且二者独立存在，故为空心菱形的共享聚合而非组合；注意原卷setAge方法无参数（疑为原卷笔误），类图中按setAge(age:int)补全形式参数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 44
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-se-exam-2023-q045",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 45,
+    "stem": "某公司打算开发网上招聘系统以提高招聘效率，其主要需求描述如下：\n(1)人事招聘员制定员工需求计划，计划通过人事主管的审批才能发布；\n(2)认识部门根据员工需求发布求职信息，若是技术岗，还要进一步发布资格信息；\n(3)求职真浏览职位信息，按流程完成求职，主要有递交简历、提交补充材料；\n(4)人事招聘员完成录用工作；\n(5)人事主管对信息确认；\n(6)所有人都要先登录，若不能登录，可按提示进行注册，完成设置等。\n根据以上描述画出用例图",
+    "options": [],
+    "answerKey": "",
+    "answerText": "用例图要点：参与者4个——人事主管、人事招聘员、人事部门、求职者。用例：人事主管关联审批计划、信息确认；人事招聘员关联制定员工需求计划、录用；人事部门关联发布求职信息；求职者关联浏览职位信息；4个参与者都关联登录。关系：发布计划—扩展→制定员工需求计划（扩展条件：审批通过）；注册—扩展→登录；发布资格信息—扩展→发布求职信息；浏览职位信息—使用（包含）→提交材料。",
+    "translation": "",
+    "explanation": "按卷面答案转写：原卷(2)(3)中“认识部门”“求职真”“递交简历”疑为原卷笔误，分别指人事部门、求职者、递交简历，转写时保留原字，作图按正确语义处理。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 45
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-se-exam-2023-q046",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2023",
+    "groupTitle": "2023年真题",
+    "numberInGroup": 46,
+    "stem": "图一表示的是合成模式的结构，图二表示的是挣值分析模型，回答下列问题。\n[原卷附图：合成模式结构类图，Component接口与Leaf、Composite类]\n![原卷附图](./banks/junior/img/junior-se/exam-2023-04.webp)\n[原卷附图：挣值分析模型曲线图，含ACWP、BCWS、BCWP三条曲线及CV、SV标注]\n![原卷附图](./banks/junior/img/junior-se/exam-2023-05.webp)\n(1)根据图一合成模式的结构补充下方Client类代码中的空缺部分（8分）\n```java\npublic class Client {\npublic static void main (String[] args) {\nComposite root = new Composite (\"服装\");\nComposite c1 = new Composite (\"男装\");\nComposite c2 = new Composite (\"男装\");\n①______________________________;\nComposite c4 = new Composite (\"男装\");\n②__________________ = new Leaf (\"衬衫\");\nLeaf leaf2 = new Leaf (\"夹克\");\nLeaf leaf3 = new Leaf (\"裙子\");\nLeaf leaf4 = new Leaf (\"套装\");\nroot.addChild (c1);\nroot.addChild (c2);\nroot.addChild (c3);\n③______________________________;\nc1.addChild (leaf1);\nc2.addChild (leaf2);\n④______________________________;\nc4.addChild (leaf4);\nroot.printStruct (\"\");\n}\n}\n```\n(2)根据图二的挣值分析模型回答问题（7分）\n①图中“BCWP”的含义是\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_；\n②图中“SV”的含义是\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_；\n③图中“CV”的含义是\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_；\n④依据图中当前日期的CV和SV能得出什么结论\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_；\n⑤当前日期的BCWP / BCWS < 1表示什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)①Composite c3 = new Composite(\"女装\");；②Leaf leaf1；③root.addChild(c4);；④c3.addChild(leaf3);。(2)①已完成工作的预算成本（挣值）；②进度偏差（已完成工作的预算成本-计划完成工作的预算成本，BCWP-BCWS）；③成本偏差（已完成工作的预算成本-已完成工作的实际成本，BCWP-ACWP）；④CV<0且SV<0，项目成本超支且进度延误；⑤BCWP/BCWS即进度绩效指数SPI小于1，表示实际进度落后于计划进度（进度延误）。",
+    "translation": "",
+    "explanation": "(1)按卷面答案转写：①补c3的定义（女装），②补leaf1的声明，③把c4挂到root下，④把leaf3挂到c3下；结构与合成模式类图一致。(2)①②③按卷面答案转写；④⑤因卷面答案缺失（答案页在此处截断）为独立求解：图中当前日期处BCWP同时低于ACWP与BCWS，故$CV=BCWP-ACWP<0$（超支）、$SV=BCWP-BCWS<0$（延误）；$BCWP/BCWS<1$即$SPI<1$，表示进度延误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023.md",
+      "group": "2023年真题",
+      "position": 46
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-se-exam-2024-q001",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 1,
+    "stem": "软件工程具有多种特性，其中属于中心课题的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "关注大型程序的构造"
+      },
+      {
+        "key": "B",
+        "text": "重视软件开发的效率"
+      },
+      {
+        "key": "C",
+        "text": "控制软件的复杂性"
+      },
+      {
+        "key": "D",
+        "text": "有效支持用户"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "控制软件的复杂性",
+    "translation": "",
+    "explanation": "软件工程的本质特性之一就是控制软件的复杂性，这也是软件工程的中心课题，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q002",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 2,
+    "stem": "在软件工程的基本原理中，有一条是“实行严格的产品控制”，它的意义是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "控制软件成本不超标"
+      },
+      {
+        "key": "B",
+        "text": "避免修改软件需求"
+      },
+      {
+        "key": "C",
+        "text": "确保软件功能符合需求"
+      },
+      {
+        "key": "D",
+        "text": "规范需求修改流程"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "规范需求修改流程",
+    "translation": "",
+    "explanation": "“实行严格的产品控制”指建立基线与变更控制机制，规范需求的修改流程，而不是不许修改或单纯控成本，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q003",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 3,
+    "stem": "以下哪个方法是软件工程中应用最广泛的方法（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "原型化方法"
+      },
+      {
+        "key": "B",
+        "text": "结构化方法"
+      },
+      {
+        "key": "C",
+        "text": "面向对象方法"
+      },
+      {
+        "key": "D",
+        "text": "敏捷方法"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "结构化方法",
+    "translation": "",
+    "explanation": "结构化方法应用最广泛，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q004",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 4,
+    "stem": "下列不属于软件定义时期任务的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "确认软件的目标"
+      },
+      {
+        "key": "B",
+        "text": "估计软件开发需要的资源和成本"
+      },
+      {
+        "key": "C",
+        "text": "明确软件的功能"
+      },
+      {
+        "key": "D",
+        "text": "确定软件由哪些模块组成"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "确定软件由哪些模块组成",
+    "translation": "",
+    "explanation": "D选项属于总体设计的任务；确认目标、估计资源成本、明确功能都属于定义时期任务，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q005",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 5,
+    "stem": "在软件维护过程中，以下哪种类型的维护是根据用户的反馈和需求进行的（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "预防性维护"
+      },
+      {
+        "key": "B",
+        "text": "改正性维护"
+      },
+      {
+        "key": "C",
+        "text": "适应性维护"
+      },
+      {
+        "key": "D",
+        "text": "完善性维护"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "完善性维护",
+    "translation": "",
+    "explanation": "完善性维护是根据用户反馈增加新功能、改进性能的维护；改正性维护改错，适应性维护适应环境变化，预防性维护防患未然，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q006",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 6,
+    "stem": "“结对编程”在（ ）中是一种行之有效的实践.",
+    "options": [
+      {
+        "key": "A",
+        "text": "喷泉模型"
+      },
+      {
+        "key": "B",
+        "text": "极限编程"
+      },
+      {
+        "key": "C",
+        "text": "微软过程"
+      },
+      {
+        "key": "D",
+        "text": "螺旋模型"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "极限编程",
+    "translation": "",
+    "explanation": "结对编程是极限编程（XP）的核心实践之一，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q007",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 7,
+    "stem": "利用数据流图建模时，数据存储中保存的数据是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "静止的数据存储"
+      },
+      {
+        "key": "B",
+        "text": "运动的数据存储"
+      },
+      {
+        "key": "C",
+        "text": "不可重复的"
+      },
+      {
+        "key": "D",
+        "text": "可用“≠”表示存储在多处存在"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "静止的数据存储",
+    "translation": "",
+    "explanation": "数据存储保存静止的数据，数据流传递运动的数据，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q008",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 8,
+    "stem": "在数据规范化过程中，通常用“范式”定义消除数据冗余的程度。下列可用于描述第三范式意义的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "每个属性必须是原子型"
+      },
+      {
+        "key": "B",
+        "text": "非关键字由整个关键字决定"
+      },
+      {
+        "key": "C",
+        "text": "一个非关键字不依赖于另一个非关键字"
+      },
+      {
+        "key": "D",
+        "text": "每个属性都是简单值，不含内部结构"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "一个非关键字不依赖于另一个非关键字",
+    "translation": "",
+    "explanation": "A、D描述的是第一范式（原子性），B是第二范式的要点，只有C是第三范式（消除传递依赖）的意义，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q009",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 9,
+    "stem": "在一个项目管理系统中，约定每个员工只可以参加一个项目，一个项目可以有多个员工参加，则员工和项目间存在（ ）联系.",
+    "options": [
+      {
+        "key": "A",
+        "text": "多对一"
+      },
+      {
+        "key": "B",
+        "text": "一对多"
+      },
+      {
+        "key": "C",
+        "text": "一对一"
+      },
+      {
+        "key": "D",
+        "text": "多对多"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "一对多",
+    "translation": "",
+    "explanation": "按“员工和项目”的叙述顺序：每名员工对应一个项目（“一”），每个项目对应多名员工（“多”），故为一对多，选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q010",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 10,
+    "stem": "Petri网是一种形式化说明技术，其主要原理是基于（ ）来描述问题.",
+    "options": [
+      {
+        "key": "A",
+        "text": "状态"
+      },
+      {
+        "key": "B",
+        "text": "输入输出转换"
+      },
+      {
+        "key": "C",
+        "text": "集合"
+      },
+      {
+        "key": "D",
+        "text": "功能"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "输入输出转换",
+    "translation": "",
+    "explanation": "Petri网通过位置与变迁之间的输入输出转换关系描述系统行为，按卷面答案选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q011",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 11,
+    "stem": "下列耦合从强到弱关系排序正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "数据耦合 内容耦合 控制耦合"
+      },
+      {
+        "key": "B",
+        "text": "控制耦合 内容耦合 数据耦合"
+      },
+      {
+        "key": "C",
+        "text": "内容耦合 控制耦合 数据耦合"
+      },
+      {
+        "key": "D",
+        "text": "数据耦合 控制耦合 内容耦合"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "内容耦合 控制耦合 数据耦合",
+    "translation": "",
+    "explanation": "耦合强度由强到弱为内容耦合最强，其次控制耦合，数据耦合最弱，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q012",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 12,
+    "stem": "下列关于模块扇入、扇出说法正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "扇入越大，表示调用上层模块的数量就越多"
+      },
+      {
+        "key": "B",
+        "text": "扇出越小，表示中间需要增加控制模块"
+      },
+      {
+        "key": "C",
+        "text": "一个模块越好，扇出就越小"
+      },
+      {
+        "key": "D",
+        "text": "好的软件结构通常具有较高的顶层扇出和底层扇入"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "好的软件结构通常具有较高的顶层扇出和底层扇入",
+    "translation": "",
+    "explanation": "A把扇入方向说反了（扇入是被上层调用的数量）；B无此结论；C过于绝对，扇出过小意味着分解不足；D正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q013",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 13,
+    "stem": "在敏捷开发框架scrum中，产品拥有者的工作是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "项目开发"
+      },
+      {
+        "key": "B",
+        "text": "指导开发"
+      },
+      {
+        "key": "C",
+        "text": "确定任务优先级"
+      },
+      {
+        "key": "D",
+        "text": "确定利益关系"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "确定任务优先级",
+    "translation": "",
+    "explanation": "产品拥有者负责维护产品需求列表并确定任务优先级，具体开发由开发团队完成，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q014",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 14,
+    "stem": "仓库/黑板架构中的构件包括（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "中央数据结构和触发器"
+      },
+      {
+        "key": "B",
+        "text": "数据库和触发器"
+      },
+      {
+        "key": "C",
+        "text": "中央数据结构和中央数据结构上可执行的构件"
+      },
+      {
+        "key": "D",
+        "text": "中央数据结构和黑板"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "中央数据结构和中央数据结构上可执行的构件",
+    "translation": "",
+    "explanation": "仓库/黑板架构由中央数据结构与在其上操作的可执行构件组成，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q015",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 15,
+    "stem": "关于对象和类的关系，下列说法不正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "类是对象的集合"
+      },
+      {
+        "key": "B",
+        "text": "对象是静态的，类是动态的"
+      },
+      {
+        "key": "C",
+        "text": "每个对象都是某个类的实例"
+      },
+      {
+        "key": "D",
+        "text": "同一个类创建的对象互不关联"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "对象是静态的，类是动态的",
+    "translation": "",
+    "explanation": "类是静态的抽象模板，对象是动态的运行时实例，B把二者说反了，故B不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q016",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 16,
+    "stem": "关于软件流程图里的基本路径测试，下列说法正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "独立路径的数量和程序中的语句数量有关"
+      },
+      {
+        "key": "B",
+        "text": "一个程序的独立路径是唯一的"
+      },
+      {
+        "key": "C",
+        "text": "从程序开头到结束的任意一条路径均为独立路径"
+      },
+      {
+        "key": "D",
+        "text": "应对每条独立路径都设计测试用例"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "应对每条独立路径都设计测试用例",
+    "translation": "",
+    "explanation": "独立路径数量由环形复杂度决定且不唯一，并非任意路径都是独立路径；基本路径测试要求为每条独立路径设计测试用例，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q017",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 17,
+    "stem": "在高速公路超速检测中，车速范围为$80 < 车速 \\le 120$公里/小时，在使用包含健壮性的边界值测试时，下列哪个测试用例正确（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "79 80 81 119 120 121"
+      },
+      {
+        "key": "B",
+        "text": "80 81 119 120 121"
+      },
+      {
+        "key": "C",
+        "text": "79 80 81 119 120"
+      },
+      {
+        "key": "D",
+        "text": "81 119 120"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "79 80 81 119 120 121",
+    "translation": "",
+    "explanation": "包含健壮性的边界值测试要求覆盖边界值及其两侧邻近值（含越界值）：下边界80取79、80、81，上边界120取119、120、121，共6个值，故选A。B漏掉了越界值79，C漏掉了121，D取值不全。注：卷面答案作B，疑似有误，已按健壮性边界值理论独立求解更正为A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q018",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 18,
+    "stem": "包是软件架构的组织形式，下列说法不正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "体系结构中，包之间的关系可以用依赖关系表示"
+      },
+      {
+        "key": "B",
+        "text": "包与包之间可相互嵌套成层次关系"
+      },
+      {
+        "key": "C",
+        "text": "包与包接口要复杂，以增强耦合"
+      },
+      {
+        "key": "D",
+        "text": "包可以对外使用接口类增强内聚性"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "包与包接口要复杂，以增强耦合",
+    "translation": "",
+    "explanation": "包间接口应简单、降低耦合，C主张复杂接口、增强耦合，明显错误，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q019",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 19,
+    "stem": "对象的状态和状态变化可以利用状态图进行描述，下列关于状态图的说法不正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "可以对规模较大的状态图进行分组描述"
+      },
+      {
+        "key": "B",
+        "text": "状态图里的前置条件决定了转换是否可以发生，后置条件则定义了转换发生后的结果和行为"
+      },
+      {
+        "key": "C",
+        "text": "状态图的历史状态用于表示对象的初始状态"
+      },
+      {
+        "key": "D",
+        "text": "对于不同的子状态图可以为每个子状态图设置一个结束状态"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "状态图的历史状态用于表示对象的初始状态",
+    "translation": "",
+    "explanation": "状态图中的历史状态不用于表示对象的初始状态，而是用于表示对象在状态转换过程中的历史状态，以便在状态转换中恢复到之前的状态；对象的初始状态通常在状态图中通过初始节点来表示，故C不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q020",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 20,
+    "stem": "用户可以通过人机界面对事物进行修改，这主要是借助（ ）进行的.",
+    "options": [
+      {
+        "key": "A",
+        "text": "界面类"
+      },
+      {
+        "key": "B",
+        "text": "实体类"
+      },
+      {
+        "key": "C",
+        "text": "控制类"
+      },
+      {
+        "key": "D",
+        "text": "抽象类"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "界面类",
+    "translation": "",
+    "explanation": "人机交互由界面类承担，实体类封装业务数据，控制类协调流程，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q021",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 21,
+    "stem": "在类关联中，表示一个类有任意多个对象但不包括5个的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "*"
+      },
+      {
+        "key": "B",
+        "text": "0..*, 5"
+      },
+      {
+        "key": "C",
+        "text": "0..4, 6"
+      },
+      {
+        "key": "D",
+        "text": "0..4, 6..*"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "0..4, 6..",
+    "translation": "",
+    "explanation": "$0..4, 6..*$表示0到4个以及6个以上，即任意多个但不包括5个；A表示任意多个（含5），B写法不规范，C只表示0到4个或恰6个，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q022",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 22,
+    "stem": "顺序图中对象排列有高有低，这表示的意义是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "顺序图可以任意放置高低"
+      },
+      {
+        "key": "B",
+        "text": "因为消息有先后"
+      },
+      {
+        "key": "C",
+        "text": "因为对象创建"
+      },
+      {
+        "key": "D",
+        "text": "因为对象删除"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "因为对象创建",
+    "translation": "",
+    "explanation": "顺序图对象纵向位置不同是因为对象的创建（与消亡）时刻不同，生命线起点高度反映创建时间，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q023",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 23,
+    "stem": "在软件架构的“4+1”视图中，进程视图主要的功能是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "描述系统的静态结构和组件之间的关系"
+      },
+      {
+        "key": "B",
+        "text": "展示系统的行为和交互方式"
+      },
+      {
+        "key": "C",
+        "text": "显示系统的并发和并行处理能力"
+      },
+      {
+        "key": "D",
+        "text": "提供系统的物理部署和资源管理信息"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "显示系统的并发和并行处理能力",
+    "translation": "",
+    "explanation": "进程视图关注并发、同步与运行时行为；A是逻辑视图，B偏向场景，D是部署（物理）视图，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q024",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 24,
+    "stem": "软件处理流程的活动图是基于哪一项创建的（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "用例规约的事件流"
+      },
+      {
+        "key": "B",
+        "text": "用例规约的前置条件"
+      },
+      {
+        "key": "C",
+        "text": "用例规约的非功能需求"
+      },
+      {
+        "key": "D",
+        "text": "用例规约的简介"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "用例规约的事件流",
+    "translation": "",
+    "explanation": "活动图刻画处理流程，对应用例规约中的事件流展开建模，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q025",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 25,
+    "stem": "以下哪一项不是需求跟踪矩阵RTM的跟踪内容（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "需求之间的派生关系"
+      },
+      {
+        "key": "B",
+        "text": "需求的实现方法"
+      },
+      {
+        "key": "C",
+        "text": "需求的责任分配关系"
+      },
+      {
+        "key": "D",
+        "text": "需求之间的接口关系"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "需求的实现方法",
+    "translation": "",
+    "explanation": "RTM跟踪需求的派生、分配、接口等关系，实现方法是设计阶段的内容，不属于RTM跟踪范围，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q026",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 26,
+    "stem": "关于软件架构的组成元素，下列说法不正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "连接件表示构件之间的交互"
+      },
+      {
+        "key": "B",
+        "text": "构件是实现某个功能的模板单元"
+      },
+      {
+        "key": "C",
+        "text": "连接件上有端口和角色"
+      },
+      {
+        "key": "D",
+        "text": "配置表示构件和连接件的拓扑逻辑和约束"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "连接件上有端口和角色",
+    "translation": "",
+    "explanation": "端口在构件上，角色在连接件上，C把二者混在一起，故不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q027",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 27,
+    "stem": "下图所示的边数、节点数、McCabe值分别是（ ）.[原卷附图：4节点控制流图，含一条回边]\n![原卷附图](./banks/junior/img/junior-se/exam-2024-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "4、4、1"
+      },
+      {
+        "key": "B",
+        "text": "4、4、2"
+      },
+      {
+        "key": "C",
+        "text": "3、3、1"
+      },
+      {
+        "key": "D",
+        "text": "3、3、2"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "4、4、2",
+    "translation": "",
+    "explanation": "图中节点数$n=4$（4个圆圈），边数$e=4$（两条顺序边、一条回边、一条分支边）；McCabe值$V(G)=e-n+2=4-4+2=2$，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q028",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 28,
+    "stem": "关于开放封闭原则(Open Closed Principle，OCP)，下列说法正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "模块对扩展和修改都开放"
+      },
+      {
+        "key": "B",
+        "text": "体现了最佳复用性和可维护性"
+      },
+      {
+        "key": "C",
+        "text": "修改代码满足需求"
+      },
+      {
+        "key": "D",
+        "text": "对扩展封闭"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "体现了最佳复用性和可维护性",
+    "translation": "",
+    "explanation": "开放封闭原则要求对扩展开放、对修改封闭，体现最佳复用性和可维护性；A、D表述错误，C违背该原则，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q029",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 29,
+    "stem": "观察者模式属于（ ）的设计模式.",
+    "options": [
+      {
+        "key": "A",
+        "text": "层次型"
+      },
+      {
+        "key": "B",
+        "text": "行为型"
+      },
+      {
+        "key": "C",
+        "text": "结构型"
+      },
+      {
+        "key": "D",
+        "text": "创建型"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "行为型",
+    "translation": "",
+    "explanation": "观察者模式描述对象间一对多的行为依赖关系，属于行为型模式，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q030",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 30,
+    "stem": "关于可扩展标记语言XML，下列说法正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "适合重量级数据库存储"
+      },
+      {
+        "key": "B",
+        "text": "不需要查询大量代码解析"
+      },
+      {
+        "key": "C",
+        "text": "如需查询XML文档，DOM可以快速扫描一个大型的XML文档"
+      },
+      {
+        "key": "D",
+        "text": "XML与平台和语言无关，可用于数据交换"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "XML与平台和语言无关，可用于数据交换",
+    "translation": "",
+    "explanation": "XML的核心优势是平台语言无关、适合数据交换；它不适合重量级存储，DOM解析大文档缓慢，故A、B、C错，选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q031",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 31,
+    "stem": "模型驱动架构(Model Drive Architecture)可以应用于数据库的设计中，其中结构化查询语言（Structure Query Language，SQL）对应于（ ）阶段.",
+    "options": [
+      {
+        "key": "A",
+        "text": "CDM (Conceptual Design Model)"
+      },
+      {
+        "key": "B",
+        "text": "LDM (Logical Design Model)"
+      },
+      {
+        "key": "C",
+        "text": "PDM (Physical Design Model)"
+      },
+      {
+        "key": "D",
+        "text": "Coding"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Coding",
+    "translation": "",
+    "explanation": "SQL语句是面向具体数据库平台的实现代码，按卷面答案对应编码（Coding）阶段，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q032",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 32,
+    "stem": "在利用功能点技术估算软件规模时，技术复杂性因子TCF的计算值范围是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.5-1.5"
+      },
+      {
+        "key": "B",
+        "text": "0.65-1.5"
+      },
+      {
+        "key": "C",
+        "text": "0.65-1.35"
+      },
+      {
+        "key": "D",
+        "text": "0.5-1.35"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "0.65-1.35",
+    "translation": "",
+    "explanation": "$TCF=0.65+0.01\\times\\sum F_i$，14个影响因子每项0到5分，总分0到70分，故取值范围为0.65到1.35，选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q033",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 33,
+    "stem": "在软件项目管理中，可以使用以下哪个工具来完成软件规模估算（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "工程网络图"
+      },
+      {
+        "key": "B",
+        "text": "代码行"
+      },
+      {
+        "key": "C",
+        "text": "COCOMO模型"
+      },
+      {
+        "key": "D",
+        "text": "甘特图"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "代码行",
+    "translation": "",
+    "explanation": "代码行（与功能点）用来估算软件规模；COCOMO模型估算工作量，工程网络图和甘特图估算进度，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q034",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 34,
+    "stem": "在软件项目的挣值分析中，CPI大于1表示什么意思（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "低于预算"
+      },
+      {
+        "key": "B",
+        "text": "超出预算"
+      },
+      {
+        "key": "C",
+        "text": "进度延误"
+      },
+      {
+        "key": "D",
+        "text": "进度超前"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "低于预算",
+    "translation": "",
+    "explanation": "$CPI=BCWP/ACWP$为成本绩效指数，大于1表示实际成本低于预算，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q035",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 35,
+    "stem": "通过软件版本管理，系统将最新版本复制到本地的动作被称为（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "检入"
+      },
+      {
+        "key": "B",
+        "text": "检出"
+      },
+      {
+        "key": "C",
+        "text": "下载"
+      },
+      {
+        "key": "D",
+        "text": "拷贝"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "检出",
+    "translation": "",
+    "explanation": "从版本仓库复制版本到本地称为检出（check out），把本地修改提交回仓库称为检入，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q036",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 36,
+    "stem": "以下对软件质量管理描述正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "质量管理的关键是检查重于预防"
+      },
+      {
+        "key": "B",
+        "text": "质量管理只关注交付物标准而不关注执行过程应遵循的流程和规范"
+      },
+      {
+        "key": "C",
+        "text": "质量管理是保证项目满足其目标要求所需要的过程"
+      },
+      {
+        "key": "D",
+        "text": "是由软件质量管理人员独立完成的工作"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "质量管理是保证项目满足其目标要求所需要的过程",
+    "translation": "",
+    "explanation": "质量管理强调预防重于检查、兼顾交付物与过程、全员参与；A、B、D都与之相悖，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q037",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 37,
+    "stem": "关于工程网络图，下列说法正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "关键路径的机动时间不可为0"
+      },
+      {
+        "key": "B",
+        "text": "关键路径工作包越多越好"
+      },
+      {
+        "key": "C",
+        "text": "关键路径最多只能有一条"
+      },
+      {
+        "key": "D",
+        "text": "若关键路径的工作包延期，整个项目也会延期"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "若关键路径的工作包延期，整个项目也会延期",
+    "translation": "",
+    "explanation": "关键路径机动时间为0、可有多条、工作包并非越多越好；关键路径上任何延期都会导致项目延期，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q038",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 38,
+    "stem": "确保开发过程遵循了合适的过程标准，这个工作为（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "软件质量规划"
+      },
+      {
+        "key": "B",
+        "text": "软件质量保证"
+      },
+      {
+        "key": "C",
+        "text": "软件质量控制"
+      },
+      {
+        "key": "D",
+        "text": "软件产品质量"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "软件质量保证",
+    "translation": "",
+    "explanation": "确保过程遵循合适标准属于软件质量保证（SQA）；质量控制关注产品缺陷查找，质量规划制定质量计划，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q039",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 39,
+    "stem": "关于CMMI过程域，说法正确的是（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "每个过程域有特定目标来描述该过程的独特特征"
+      },
+      {
+        "key": "B",
+        "text": "不是所有的过程域都需要满足通用目标"
+      },
+      {
+        "key": "C",
+        "text": "达到特定目标要做好通用和特定实践"
+      },
+      {
+        "key": "D",
+        "text": "每个过程域都有自己的特定要求范围，不会和其他过程域有关系"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "每个过程域有特定目标来描述该过程的独特特征",
+    "translation": "",
+    "explanation": "每个过程域都有特定目标刻画其独特特征，且都要满足通用目标；B、D错误，C表述颠倒，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q040",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 40,
+    "stem": "软件工程风险管理包括（ ）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "风险识别"
+      },
+      {
+        "key": "B",
+        "text": "风险分析"
+      },
+      {
+        "key": "C",
+        "text": "风险回避措施计划"
+      },
+      {
+        "key": "D",
+        "text": "以上都对"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "以上都对",
+    "translation": "",
+    "explanation": "风险管理包括风险识别、风险分析、风险计划与应对措施，A、B、C都对其组成部分，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-se-exam-2024-q041",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 41,
+    "stem": "在车辆管理系统中，每辆车的车牌号由7位字符组成，其中第一位是省的汉字简称，第二位是大写英文字母，后五位是数字或大写英文字母。回答下列问题：\n(1)写出车牌号的数据字典表示（5分）\n(2)根据车牌号的组成规则划分出等价类（5分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)数据字典：①车牌号=省的汉字简称+大写英文字母+5{数字|大写英文字母}5；②省的汉字简称=[京|津|冀|晋|蒙|辽|吉|黑|沪|苏|浙|皖|闽|赣|鲁|豫|鄂|湘|粤|桂|琼|渝|川|黔|滇|藏|陕|甘|青|宁|新|港|澳|台]；③大写英文字母=[A..Z]；④数字=[0..9]。(2)等价类：有效等价类为符合车牌号规则的有效车牌号，示例：京A12345、粤B6789C；无效等价类1：车牌号长度不为7的非法车牌号，示例：京A1234、粤BC678；无效等价类2：车牌号第一位不是省的汉字简称的非法车牌号，示例：A12345、1B6789C；无效等价类3：车牌号第二位不是大写英文字母的非法车牌号，示例：京112345、粤56789C；无效等价类4：车牌号后五位包含非数字和非大写英文字母的非法车牌号，示例：京A1234%、粤B6789C。",
+    "translation": "",
+    "explanation": "按卷面答案转写：(1)用数据字典的顺序、选择、重复符号定义车牌号组成；(2)按长度、第一位、第二位、后五位四个维度各划分一个无效等价类并给出示例。注：卷面无效等价类4第二个示例“粤B6789C”实为有效车牌号，疑为原答案笔误，转写时保留原样。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 41
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-se-exam-2024-q042",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 42,
+    "stem": "阅读下列代码，回答问题。（10分）\n(1)下列代码中只能有一个President实例，找出错误并更改。\n```java\npublic class President{\nprivate President instance;\nprivate String name;\npublic President(String name){\nthis.name = name;\n}\nprivate President getInstance(String name){\nif(instance == null && !name.equals(null)){\ninstance = new President(name);\n}\nreturn instance;\n}\n}\n```\n(2)\n```java\npublic class ProjectMan {\nprivate Project selectedProject;\npublic void addProjectTask(String name){\nProjectTask ta = new ProjectTask(name);\nselectedProject.addTask(ta);\n}\n}\n```\nProjectMan与Project是\\_\\_\\_\\_\\_\\_\\_\\_关系；\nProjectMan与ProjectTask是\\_\\_\\_\\_\\_\\_\\_\\_关系.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)第一个错误：构造方法President的可见性由public改为private；第二个错误：getInstance方法的可见性由private改为public。(2)ProjectMan与Project是关联关系；ProjectMan与ProjectTask是依赖关系。",
+    "translation": "",
+    "explanation": "(1)按卷面答案转写：单例模式要求构造方法私有化、全局访问点公开，故改两处可见性。注：严格的单例还要求instance与getInstance为static，且条件中的!name.equals(null)写法不当，但卷面答案只要求上述两处修改。(2)ProjectMan以成员变量长期持有Project对象故为关联；ProjectTask只在方法内临时创建使用故为依赖。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 42
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-se-exam-2024-q043",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 43,
+    "stem": "根据下列描述画出电梯的状态图。（10分）\n电梯通电以后进入工作状态，然后到达第一层。当接到上行指令时，电梯向上移动到达对应的楼层，紧接着电梯处于空闲状态。电梯在空闲状态下有三种情形，当接到上行指令时，向上移动；当接到下行指令时，向下移动。到达对应的楼层后，电梯处于空闲状态。空闲状态增加了一个计时，时间到了会自动到第一层。断电以后，电梯进入不工作状态。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "状态图要点：初态—通电→工作状态（复合状态），工作状态—断电→终态（不工作状态）。工作状态内：在第一层—上行→向上移动—到达→空闲；空闲—上行→向上移动，空闲—下行→向下移动，向下移动—到达→空闲；空闲含计时变量与do/计时活动，超时—超时→向第一层移动—到达→在第一层。",
+    "translation": "",
+    "explanation": "按卷面答案转写：工作状态为复合状态，内含在第一层、向上移动、空闲、向下移动、向第一层移动5个子状态；空闲状态设有计时变量，超时自动返回第一层；断电从工作状态直接转到终止状态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 43
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-se-exam-2024-q044",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 44,
+    "stem": "根据下面给定的类图，转换得到对应的Java代码。（10分）\n[原卷附图：适配器模式类图，Client关联Target接口、Adapter实现Target并关联Adaptee]\n![原卷附图](./banks/junior/img/junior-se/exam-2024-02.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "Java代码：Client类持有Target类型成员theTarget并在构造方法中传入，含operation()方法；Target为接口，声明request()方法；Adapter类实现Target接口，持有Adaptee类型成员adaptee，含构造方法与request()方法；Adaptee类含specificRequest()方法。参考代码如下。",
+    "translation": "",
+    "explanation": "按卷面答案转写，参考代码：\n\n```java\npublic class Client{\n    private Target theTarget = new Adapter();\n    public Client(Target theTarget){\n        ...\n    }\n    public void operation(){\n        ...\n    }\n}\n\npublic interface Target{\n    void request();\n}\n\npublic class Adapter implements Target{\n    private Adaptee adaptee = new Adaptee();\n    public Adapter(){\n        ...\n    }\n    public void request(){\n        ...\n    }\n}\n\npublic class Adaptee{\n    public void specificRequest(){\n        ...\n    }\n}\n```\n\n类图对应关系：Client到Target为关联（角色名theTarget），Adapter到Target为实现，Adapter到Adaptee为关联（角色名adaptee）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 44
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-se-exam-2024-q045",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 45,
+    "stem": "根据下面的程序流程图，回答问题：（15分）\n[原卷附图：求平均分程序流程图，初值i=1,n1=n2=0,sum=0，两层判定嵌套循环]\n![原卷附图](./banks/junior/img/junior-se/exam-2024-03.webp)\n(1)画出流程图转换得到的盒图\n(2)画出对应的控制流图，并求出V(G)\n(3)识别独立路径，并给出测试用例",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)盒图：顶层顺序框i=1,n1=n2=0,sum=0；下方是条件为score[i]<>-1 and n2<50的WHILE循环框，循环体内先是n2=n2+1顺序框，再是条件score[i]>0 and score[i]<100的IF框（T分支n1=n1+1,sum=sum+score[i]，F分支为空），最后是i=i+1顺序框；循环框下方是条件n1>0的IF-ELSE框，F分支avg=-1，T分支avg=sum/n1。(2)控制流图节点为1、2.1、2.2、3、4.1、4.2、5、6、7、8、9、10，V(G)=5+1=6。(3)6条独立路径及测试用例：路径1（1-2.1-2.2-3-4.1-4.2-5-6-2.1-…）：输入score=[60,70,80]，预期avg=70；路径2（1-2.1-2.2-3-4.1-4.2-6-2.1-…）：输入score=[120]，预期avg=-1；路径3（1-2.1-2.2-3-4.1-6-2.1-…）：输入score=[-10,-1]，预期avg=-1；路径4（1-2.1-7-8-10）：输入score=[-1]，预期avg=-1；路径5（1-2.1-7-9-10）：输入score=[10,20,-1]，预期avg=15，该路径无法单独测试，需作为路径1或2或3的一部分测试；路径6（1-2.1-2.2-7-9-10）：score中有51个或更多的值、前50个数值是有效数值，预期输出前50个数的平均值，该路径无法单独测试，需作为路径1或2或3的一部分测试。",
+    "translation": "",
+    "explanation": "按卷面答案转写：流图编号中1为初值框，2.1为循环判定，2.2为n2累加，3为内层判定入口，4.1为内层判定，4.2为有效分支汇合，5为累加框，6为i递增，7为n1>0判定，8为avg=-1分支，9为avg=sum/n1分支，10为结束；判定条件5个故$V(G)=5+1=6$。另注：原卷流程图首个判定的提取文字作“score[i]<>-1 and n2<50”，“<>”为不等于号。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 45
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-se-exam-2024-q046",
+    "category": "junior-se",
+    "groupId": "junior-se-exam-2024",
+    "groupTitle": "2024年真题",
+    "numberInGroup": 46,
+    "stem": "下列是机票销售系统的需求描述，根据要求回答问题。（15分）\n1.操作员负责维护航班信息，包括查看、录入和修改信息；\n2.旅客可以查看航班信息，可以订票，可以查看订单信息，并可以退票，旅客也可以自己维护个人信息，操作员可以统计订单信息；\n3.系统审核员负责审核旅客订票、退票信息并通知旅客订票或者退票成功；\n4.所有人使用系统都需要注册或者登录\n5.系统时钟会发送行程消息，提醒旅客的航班消息和飞行时间\n(1)画出机票销售系统的用例图\n(2)画出系统的ER图，每个实体至少有三个属性",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)用例图要点：参与者4个——操作员、旅客、系统审核员、系统时钟。操作员关联维护航班信息、统计订单信息；旅客关联查看航班信息、查看订单信息、维护个人信息、订票；系统审核员关联审核旅客订单信息、通知旅客；系统时钟关联发送行程信息。关系：维护航班信息、统计订单信息、查看航班信息、查看订单信息、维护个人信息、订票、审核旅客订单信息—include→登录；注册—extend→登录；退票—extend→订票；审核旅客订单信息—include→通知旅客。(2)ER图要点：实体6个——操作员（编号、姓名、联系方式）、航班（航班号、出发地、目的地）、机票（编号、座位号、登机日期）、旅客（身份证号、姓名、联系方式）、订单（日期、金额、数量）、系统审核员。联系：操作员n—维护—m航班；航班1—属于—n机票；航班m—查看—n旅客；旅客1—订购—n机票；旅客1—属于—n订单；机票n—属于—1订单；旅客n—通知—1系统审核员；订单n—审核—1系统审核员。",
+    "translation": "",
+    "explanation": "按卷面答案转写：(1)登录被各业务用例包含，注册扩展登录，退票扩展订票；(2)注：卷面答案的系统审核员实体未画出属性，其余每实体三个属性，转写时保留原样。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年真题",
+      "position": 46
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

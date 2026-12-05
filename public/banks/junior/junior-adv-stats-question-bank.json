@@ -1,0 +1,5390 @@
+[
+  {
+    "id": "junior-adv-stats-exam-2024-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 1,
+    "stem": "（原卷第1题，回忆版页首截断）下列哪个函数可用来输出矩阵（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "sizeof()"
+      },
+      {
+        "key": "B",
+        "text": "dim()"
+      },
+      {
+        "key": "C",
+        "text": "name()"
+      },
+      {
+        "key": "D",
+        "text": "table()"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "dim()",
+    "translation": "",
+    "explanation": "在R语言中，`dim()`用于查看矩阵的维度（行数与列数），是四个选项中唯一与矩阵直接相关的函数。`sizeof()`是C语言中的运算符，R中不存在；R中也没有`name()`函数（只有取行列名的`names()`/`dimnames()`）；`table()`用于生成列联表，不是查看矩阵的函数。本题为独立求解：回忆版题干首部被裁去，按可见文字转写，待复核。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2024-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 2,
+    "stem": "自由度为8的三次样条结点个数为（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "8"
+      },
+      {
+        "key": "C",
+        "text": "5"
+      },
+      {
+        "key": "D",
+        "text": "12"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "4",
+    "translation": "",
+    "explanation": "含K个结点的三次样条共使用K+4个自由度（K+1个区间各4个参数，共4K+4个，减去每个结点处函数值、一阶导、二阶导连续的3K个约束，剩K+4）。由K+4=8得K=4。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2024-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 3,
+    "stem": "在多元线性回归中，当广告预算被分别使用在两种媒体时，模型低估了sales，线性回归模型不能够准确地反映这种明显的非线性模式。上述现象说明广告媒体间存在（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "协同效应"
+      },
+      {
+        "key": "B",
+        "text": "实验分层原则"
+      },
+      {
+        "key": "C",
+        "text": "连续变量"
+      },
+      {
+        "key": "D",
+        "text": "多重共线性"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "协同效应",
+    "translation": "",
+    "explanation": "两种媒体同时投放时的销量超过各自单独效应的加总，说明媒体间存在交互作用，即协同效应（synergy），建模时需要加入乘积交互项。实验分层、连续变量、多重共线性都不能解释“联合效果大于单独效果之和”这一现象。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2024-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 4,
+    "stem": "假设通过最小化以下式子来估计一个线性回归模型中的回归系数：$\\sum_i(y_i-\\beta_0-\\sum_j\\beta_jx_{ij})^2$（注：回忆版漏写平方，按套索目标函数补上），$\\sum_j|\\beta_j|\\le s$，随着s从0开始增加，训练集RSS会：（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "最初增长，然后开始减小，图像呈现一个倒U形"
+      },
+      {
+        "key": "B",
+        "text": "最初减小，然后开始增加，图像呈现一个U形"
+      },
+      {
+        "key": "C",
+        "text": "稳定增长"
+      },
+      {
+        "key": "D",
+        "text": "稳定减小"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "稳定减小",
+    "translation": "",
+    "explanation": "这是套索（LASSO）回归的约束形式。s从0开始增大相当于逐步放松约束、可用的模型柔性单调增加，因此训练集上的残差平方和只能单调下降。呈U形的是测试集均方误差，不是训练集RSS。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2024-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 5,
+    "stem": "下列选项中哪个可用于判断非线性（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "方差膨胀因子"
+      },
+      {
+        "key": "B",
+        "text": "残差图"
+      },
+      {
+        "key": "C",
+        "text": "相关系数矩阵"
+      },
+      {
+        "key": "D",
+        "text": "杠杆统计量"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "残差图",
+    "translation": "",
+    "explanation": "残差图中若残差呈现明显的曲线形态（如U形），说明线性假设不成立、存在非线性关系。方差膨胀因子用于诊断多重共线性，相关系数矩阵只反映两两线性相关，杠杆统计量用于发现高杠杆点，都不能判断非线性。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2024-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 6,
+    "stem": "```r",
+    "options": [
+      {
+        "key": "A",
+        "text": "<- matrix(c(1,5,2,9,11,15,12,19,3,4,5,6), nrow=3)"
+      },
+      {
+        "key": "B",
+        "text": "<- matrix(c(4,7,8,10,25,29,26,22,44,52,77,80), nrow=3)"
+      },
+      {
+        "key": "C",
+        "text": "<- A+B"
+      },
+      {
+        "key": "A",
+        "text": "56"
+      },
+      {
+        "key": "B",
+        "text": "38"
+      },
+      {
+        "key": "C",
+        "text": "42"
+      },
+      {
+        "key": "D",
+        "text": "44"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "38",
+    "translation": "",
+    "explanation": "按选项反推，本题按行填充理解：A的第2行第3列元素为12，B的第2行第3列元素为26，相加得38。本题为独立求解。注意：严格按R语言按列填充的规则，A[2,3]=19、B[2,3]=22，和为41，不在选项中，故回忆版可能漏记了`byrow=TRUE`参数或数字，待复核。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2024-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 7,
+    "stem": "写出提升法的3个参数及其含义。（6分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "树的棵数B、收缩参数λ、每棵树的分裂次数d（交互深度）。",
+    "translation": "",
+    "explanation": "提升法（boosting）有三个常用的调节参数：一是树的棵数B（迭代次数），控制依次拟合的树的总数，B过大容易过拟合；二是收缩参数λ（学习率），控制每棵树对集成的贡献权重，λ越小学习越慢、一般需要更大的B；三是每棵树的最大分裂次数d（交互深度），控制单棵树的复杂度与模型可捕捉的最高交互阶数。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2024-q008",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 8,
+    "stem": "观察表1和表2回答以下问题。\n表1：\n|  | 系数 | 标准误差 | Z统计量 | P值 |\n| --- | --- | --- | --- | --- |\n| Intercept | -3.5041 | 0.0707 | -49.55 | <0.0001 |\n| student[Yes] | 0.4049 | 0.1150 | 3.52 | 0.0004 |\n表2：\n|  | 系数 | 标准误差 | Z统计量 | P值 |\n| --- | --- | --- | --- | --- |\n| Intercept | -10.8690 | 0.4923 | -22.08 | <0.0001 |\n| balance | 0.0057 | 0.0002 | 24.74 | <0.0001 |\n| income | 0.0030 | 0.0082 | 0.37 | 0.7115 |\n| student[Yes] | -0.6468 | 0.2362 | -2.74 | 0.0062 |\n①观察表1，为逻辑斯蒂回归模型的系数估计，说明是否是学生对预测有影响吗？说明理由。观察表2，为多元逻辑斯蒂回归模型的系数估计，说明是否是学生对预测有影响吗？说明理由。（4分）\n②根据表中的信息，计算学生群体的违约概率（不用化简也不用计算，写出公式即可）。（2分）\n③表1和表2中的student[Yes]系数一正一负，这种现象称为什么？（2分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "①两表中的学生变量都显著、对预测都有影响；②学生违约概率公式为$e^{-3.5041+0.4049}/(1+e^{-3.5041+0.4049})$；③混杂现象。",
+    "translation": "",
+    "explanation": "①表1中student[Yes]的P值约0.0004，显著小于0.05，拒绝系数为0的原假设，说明是否是学生对违约预测有显著影响。表2在控制balance与income之后，student[Yes]的P值约0.0062，依然显著，说明学生身份对违约预测仍有显著影响。\n\n②只用student预测时，学生（student=1）的对数发生比为$-3.5041+0.4049$，由逻辑斯蒂函数得违约概率为$e^{-3.5041+0.4049}/(1+e^{-3.5041+0.4049})$。\n\n③同一个变量在单变量模型与多元模型中系数符号相反、差异很大，这是混杂（confounding）现象：学生身份与账单余额相关，单变量模型中student系数吸收了balance的效应。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2024-q009",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 9,
+    "stem": "下表为sales对TV、radio等做的回归模型的最小二乘估计，模型为$Y=\\beta_0+\\beta_1\\times TV+\\beta_2\\times radio+\\beta_3\\times radio\\times TV$。\n|  | 系数 | 标准误差 | t统计量 | P值 |\n| --- | --- | --- | --- | --- |\n| Intercept | 6.7502 | 0.248 | 27.23 | <0.0001 |\n| TV | 0.0191 | 0.002 | 12.70 | <0.0001 |\n| radio | 0.0289 | 0.009 | 3.24 | 0.0014 |\n| TV×radio | 0.0011 | 0.000 | 20.73 | <0.0001 |\n①TV×radio说明模型具有什么效应？该效应称作什么作用？这项能否去掉？为什么？（4分）\n②当radio增加一个单位时，TV如何变化？（2分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "①TV×radio是交互项，表征两种广告的协同效应，显著、不能去掉；②radio每增加一个单位，TV的边际效应（斜率）增加0.0011。",
+    "translation": "",
+    "explanation": "①TV×radio是TV与radio的乘积交互项，说明两种广告之间存在交互效应，即协同效应：一种广告的效果会随着另一种广告投入的增加而增强。该项P值小于0.0001，在统计上高度显著，不能去掉，否则会遗漏重要的交互关系。\n\n②在该模型中TV的边际效应为$\\beta_1+\\beta_3\\times radio$，估计值为$0.0191+0.0011\\times radio$。因此radio每增加一个单位，TV的斜率就增加0.0011。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2024-q010",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 10,
+    "stem": "如图所示为一分类器（图中点坐标均为整数）。图中圆点（•）为一类，编号为点1至点4；叉号（×）为另一类，编号为X5至X7，各点坐标约为：点1(2,4)、点2(2,5)、点3(1,5)、点4(4,6)、X5(4,4)、X6(2,2)、X7(5,2)。\n[原卷附图：二分类散点图，横轴X1、纵轴X2]\n![原卷附图](./banks/junior/img/junior-adv-stats/exam-2024-01.webp)\n(1)画出支持向量分类器的最大间隔超平面（实线）及其间隔边界（虚线）。(2分)\n(2)写出最大间隔超平面直线方程。(2分)\n(3)写出支持向量。(1分)\n(4)加一个点，记为点8，使得两个类别不能被一个超平面分离。(1分)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)超平面为过(2,3)与(3,4)的直线，两条间隔边界分别过点1、点4与X5、X6；(2)超平面方程为$X_2=X_1+1$；(3)支持向量为点1、点4、X5、X6；(4)例如加•类点8=(4,3)。",
+    "translation": "",
+    "explanation": "直线$X_2=X_1+1$把所有圆点（在线上方）与所有叉号（在线下方）完全分开。圆点一侧最近的是点1(2,4)与点4(4,6)，叉号一侧最近的是X5(4,4)与X6(2,2)，它们到该直线的距离都是$1/\\sqrt{2}$，其余点（点2、点3、X7）距离更大，因此这就是最大间隔超平面，间隔边界为$X_2=X_1$与$X_2=X_1+2$，支持向量为点1、点4、X5、X6。\n\n点8=(4,3)若归为圆点类，它落在X5、X6、X7三点构成的三角形内部，两类凸包相交，不再存在能完全分离两类的超平面。本题为独立求解。注意：回忆版为手绘示意图，点坐标为整数读取值，待复核。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2024-q011",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 11,
+    "stem": "如下为三个模型的拟合指标：模型1：RSS=1，AIC=2.57，BIC=2.99；模型2：RSS=2，AIC=2.0，BIC=1.99；模型3：RSS=3，AIC=0.99，BIC=1.01。\n①根据RSS，选择你认为最好的模型，说明理由。(1分)\n②根据BIC，选择你认为最好的模型，说明理由。(1分)\n③综合考虑RSS、AIC、BIC，在真实情况下，我们应该选择哪个模型，说明理由。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "①按RSS选模型1；②按BIC选模型3；③综合选模型3。",
+    "translation": "",
+    "explanation": "①RSS越小说明训练拟合越好，三个模型中模型1的RSS=1最小，按RSS应选模型1。\n\n②信息准则越小越好，三个模型的BIC分别为2.99、1.99、1.01，模型3最小，按BIC应选模型3。\n\n③真实情况下应选模型3。RSS只反映训练集拟合，会随模型复杂度单调下降，单独用它选模型必然偏向最复杂的模型，容易过拟合；AIC与BIC在拟合优度之外惩罚了模型复杂度，两者都以模型3最小，说明模型3在拟合与简约之间取得了最好的平衡。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2024-q012",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2024",
+    "groupTitle": "2024年期末回忆版",
+    "numberInGroup": 12,
+    "stem": "代码题（R语言，①②③段连续）：\n```r\n①\nlibrary(ISLR)\nset.seed(1)\ntrain = sample(392, 196)\nattach(Auto)\nmean((mpg - predict(lm.fit, Auto))[-train]^2)\n②\nset.seed(17)\ncv.error.10 = rep(0, 10)\nfor (i in 1:10) {\nglm.fit = glm(mpg ~ poly(horsepower, i), data = Auto)\ncv.error.10[i] = cv.glm(Auto, glm.fit, K = 10)$delta[1]\n}\ncv.error.10\n③\nset.seed(18)\nalpha.fn(Portfolio, sample(100, 100, replace = T))\nboot(Portfolio, alpha.fn, R = 1000)\n```\n②的输出结果如下（i=1到10）：24.21，19.19，19.21，19.24，19.18，19.02，19.71，19.90，19.95，20.01。\n1. ①②③代码段分别使用了什么方法来估计测试集误差？\n2. 解释replace=T、R=1000分别代表什么含义。\n3. 使用①中方法，用不同的样本划分进行训练，结果相差很大，说明什么？\n4. ②中输出结果如上，应选择哪一个模型预测？为什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "1. ①验证集法、②10折交叉验证、③自助法；2. replace=T表示有放回抽样，R=1000表示自助重复1000次；3. 说明验证集法估计波动大、对随机划分敏感；4. 选择6次多项式（i=6），因为它的10折交叉验证误差最小（19.02）。",
+    "translation": "",
+    "explanation": "1. 代码①随机抽一半样本作训练集、在剩下的一半上计算均方误差，是验证集法；代码②对1到10次多项式分别做10折交叉验证，是K折交叉验证（K=10）；代码③用`boot`函数重复自助抽样，是自助法。\n2. `replace=T`表示抽样时有放回，这是自助抽样的核心特征；`R=1000`表示生成1000个自助样本、重复估计1000次，用于估计统计量的标准误差。\n3. 不同划分下验证集误差相差很大，说明验证集法的估计方差大、结果高度依赖于训练集与验证集的随机划分，稳定性差。\n4. 10次多项式的10折交叉验证误差中，i=6时最小（19.02），按交叉验证选模型应选6次多项式。本题为独立求解。注意：回忆版代码①中漏记了在训练集上拟合lm.fit的一行，待复核。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆版",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 1,
+    "stem": "（原卷1.1）Bayes公式中，$P(B_i)$叫什么？\n$$P(B_i|A)=\\frac{P(B_i)P(A|B_i)}{\\sum_j P(B_j)P(A|B_j)}$$\nA: 似然值\nB: 先验概率\nC: 全概率\nD: 后验概率",
+    "options": [],
+    "answerKey": "",
+    "answerText": "B先验概率",
+    "translation": "",
+    "explanation": "贝叶斯公式中$P(B_i)$是在观测到数据A之前对各类的信念，称为先验概率；$P(A|B_i)$是似然，分母是全概率，左边的$P(B_i|A)$是后验概率。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 2,
+    "stem": "（原卷1.2）“简单线性回归”中的“简单”是指什么意思？\nA: 预测变量X与响应变量Y之间的关系是线性的\nB: X和Y之间的关系是有监督的\nC: 预测变量X是一维的\nD: 响应变量Y是定量的",
+    "options": [],
+    "answerKey": "",
+    "answerText": "C预测变量X是一维的",
+    "translation": "",
+    "explanation": "“简单”指只有一个预测变量（X是一维的），以区别于多元线性回归。线性关系、有监督、定量响应都是线性回归的一般特征，不是“简单”二字的含义。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 3,
+    "stem": "（原卷1.3）线性回归假设$y=\\beta_0+\\beta_1x+\\varepsilon$，其中随机误差$\\varepsilon$的方差记为$\\sigma^2$，如何估计$\\sigma$？\nA: $\\sigma=y_i-\\hat{y}_i$\nB: $\\sigma=(y_i-\\hat{y}_i)^2$\nC: $\\sigma=\\sqrt{RSS/(n-2)}$\nD: $\\sigma=RSS/(n-2)$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "C$\\sigma=\\sqrt{RSS/(n-2)}$",
+    "translation": "",
+    "explanation": "$\\sigma$用残差标准误估计，即残差平方和除以自由度n-2后再开方。A只是单个残差，B是单个残差的平方，D是方差$\\sigma^2$的估计而不是$\\sigma$的估计。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 4,
+    "stem": "（原卷1.4）线性回归中，我们经常需要创建哑变量，以下说法错误的是：\nA: 哑变量一般用于处理定性的预测变量\nB: 所设置的哑变量作为模型的新的预测变量\nC: 哑变量的个数比相应的定性预测变量的取值个数少1\nD: 哑变量只能用于多元线性回归中",
+    "options": [],
+    "answerKey": "",
+    "answerText": "D哑变量只能用于多元线性回归中",
+    "translation": "",
+    "explanation": "哑变量用于把定性预测变量数值化，k个水平一般设k-1个哑变量并作为新预测变量进入模型，简单回归、多元回归乃至其他模型都可以使用，因此D错误，A、B、C正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 5,
+    "stem": "（原卷1.5）线性回归中关于高杠杆点的表述，下面表述错误的是：\nA: 它是指观测点$x$是明显异常的点\nB: 如果是多元线性回归，如果$x$的各个维度都在正常范围，那么$x$就不是高杠杆点\nC: 相较于离群点，高杠杆点对回归结果的影响一般比较大\nD: 可以使用杠杆统计量发现高杠杆点",
+    "options": [],
+    "answerKey": "",
+    "answerText": "B如果是多元线性回归，如果$x$的各个维度都在正常范围，那么$x$就不是高杠杆点",
+    "translation": "",
+    "explanation": "多元回归中，即使每个变量单独看都在正常范围，整个变量向量组合起来仍可能远离数据主体、成为高杠杆点，因此B错误。高杠杆点指预测变量取值异常的点，可用杠杆统计量发现，它对回归拟合的影响一般比普通离群点更大。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 6,
+    "stem": "（原卷1.6）在预测变量维度$p>1$的情况下，线性判别分析LDA和二次判别分析QDA都假设每一类观测的$f_k(x)$服从一个多元高斯分布，以下哪一项不正确？\nA: LDA假设每一类观测的$f_k(x)$对应的多元高斯分布的均值是不同的\nB: QDA假设每一类观测的$f_k(x)$对应的多元高斯分布的均值是不同的\nC: LDA假设每一类观测的$f_k(x)$对应的多元高斯分布的协方差矩阵是不同的\nD: QDA假设每一类观测的$f_k(x)$对应的多元高斯分布的协方差矩阵是不同的",
+    "options": [],
+    "answerKey": "",
+    "answerText": "CLDA假设每一类观测的$f_k(x)$对应的多元高斯分布的协方差矩阵是不同的",
+    "translation": "",
+    "explanation": "LDA与QDA都假设各类均值不同，区别在于：LDA假设各类共享同一个协方差矩阵，QDA允许各类协方差矩阵不同。因此C错误，A、B、D正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 7,
+    "stem": "（原卷1.7）在$\\xi$处有一个结点的三次回归样条有如下形式，其中$(x-\\xi)^3_+=0$（$\\forall x\\le\\xi$）：\n$$f(x)=\\beta_0+\\beta_1x+\\beta_2x^2+\\beta_3x^3+\\beta_4(x-\\xi)^3_+$$\n结点右侧样条的三次项系数为：\nA: 0\nB: $\\beta_3$\nC: $\\beta_4$\nD: $\\beta_3+\\beta_4$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "D$\\beta_3+\\beta_4$",
+    "translation": "",
+    "explanation": "结点右侧$(x-\\xi)^3_+=(x-\\xi)^3=x^3-3\\xi x^2+\\cdots$，其三次项系数为1。因此右侧整体的三次项系数为原来的$\\beta_3$加上新增的$\\beta_4$，即$\\beta_3+\\beta_4$。这正是回归样条用截断幂基实现分段三次拟合的原理。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q008",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 8,
+    "stem": "（原卷1.8）与下图区域划分对应的决策树有几个内部节点？\n[原卷附图：X1-X2平面决策树区域划分图，共5个矩形区域，标定值分别为15、3、0、10、5]\n![原卷附图](./banks/junior/img/junior-adv-stats/exam-2025-01.webp)\nA: 0\nB: 4\nC: 5\nD: 6",
+    "options": [],
+    "answerKey": "",
+    "answerText": "B4",
+    "translation": "",
+    "explanation": "图中平面被划分为5个矩形区域，对应决策树的5个叶节点。二叉决策树的内部节点数等于叶节点数减1，即5-1=4。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q009",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 9,
+    "stem": "（原卷1.9）支持向量分类器最大化了软间隔，即最大化允许了一些误分之后的间隔，对所有样本$x_i$满足如下优化描述，请问调节参数$C=0$意味着什么？\n$$\\max_{\\beta_0,\\beta_1,\\ldots,\\beta_p,\\epsilon_1,\\ldots,\\epsilon_n} M \\text{ subject to } \\sum_{j=1}^p\\beta_j^2=1,$$\n$$y_i(\\beta_0+\\beta_1x_{i1}+\\beta_2x_{i2}+\\ldots+\\beta_px_{ip})\\ge M(1-\\epsilon_i),$$\n$$\\epsilon_i\\ge 0,\\ \\sum_{i=1}^n\\epsilon_i\\le C,$$\nA: 能容忍穿过软间隔的样本数目为0\nB: 能容忍样本穿过软间隔，但容忍穿过超平面的样本数为0\nC: 支持向量数目为0\nD: 允许样本穿过分割超平面",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A能容忍穿过软间隔的样本数目为0",
+    "translation": "",
+    "explanation": "$C=0$时所有松弛变量$\\epsilon_i$都必须为0，没有任何样本可以穿过间隔或被误分，此时支持向量分类器退化为要求完全可分的最大间隔分类器。B、C、D都不符合$C=0$的含义。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q010",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 10,
+    "stem": "（原卷1.10）有时形如支持向量分类器那样的线性边界根本不起作用，可以通过把样本变换包含进来扩大特征空间，以下哪种变换方式不能实现非线性边界？\nA: $X_1^2$\nB: 多项式核函数\nC: 向量内积核函数\nD: 径向核函数",
+    "options": [],
+    "answerKey": "",
+    "answerText": "C向量内积核函数",
+    "translation": "",
+    "explanation": "向量内积核（线性核）只计算原始特征的内积，得到的是线性决策边界。增加平方项、多项式核、径向核都能把特征映射到更高维空间从而实现非线性边界。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q011",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 11,
+    "stem": "（原卷1.11）随着模型光滑度（flexibility，柔性水平）的增加，模型的方差和偏差会分别？\nA: 增加、减小\nB: 减小、增加\nC: 增加、增加\nD: 减小、减小",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A增加、减小",
+    "translation": "",
+    "explanation": "模型越柔性，对训练数据的拟合能力越强，偏差越小，但对数据扰动越敏感，方差越大。这是偏差—方差权衡的基本结论。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q012",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 12,
+    "stem": "（原卷1.12）下列关于验证集法说法错误的是？\nA: 验证集法随机的把观测集分为两部分：训练集和验证集\nB: 验证集错误率一般会高估在整个数据集上拟合模型所得到的测试错误率\nC: 测试错误率的验证集法估计的波动很小\nD: 验证集方法优点在于原理简单且易于执行",
+    "options": [],
+    "answerKey": "",
+    "answerText": "C测试错误率的验证集法估计的波动很小",
+    "translation": "",
+    "explanation": "验证集法的两大缺点是估计波动大（高度依赖随机划分）和会高估测试错误率（只用部分数据训练）。因此C错误，A、B、D正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q013",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 13,
+    "stem": "（原卷1.13）在利用岭回归建立线性回归模型时，随着$\\lambda$从0开始增加，模型的偏差会：\nA: 最初增长，然后开始减小，图像呈现一个倒U形\nB: 最初减小，然后开始增加，图像呈现一个U形\nC: 持续增长\nD: 持续减小",
+    "options": [],
+    "answerKey": "",
+    "answerText": "C持续增长",
+    "translation": "",
+    "explanation": "$\\lambda$增大使系数估计向零收缩得越来越多，模型柔性单调下降，因此偏差持续增长（同时方差持续下降，测试均方误差呈U形）。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q014",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 14,
+    "stem": "（原卷1.14）关于主成分分析PCA，下列说法错误的是？\nA: 第一主成分是变量标准化线性组合中方差最大的组合\nB: 在进行PCA之前，变量应该中心化使均值为零\nC: 在不考虑符号变化的情况下，每个主成分载荷向量是不唯一的\nD: 主成分分析可以用于数据降维",
+    "options": [],
+    "answerKey": "",
+    "answerText": "C在不考虑符号变化的情况下，每个主成分载荷向量是不唯一的",
+    "translation": "",
+    "explanation": "主成分载荷向量是样本协方差矩阵的特征向量，在不计符号翻转时是唯一的（特征值互异时），因此C错误。第一主成分是方差最大的标准化线性组合，分析前通常中心化，PCA可用于降维，A、B、D正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q015",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 15,
+    "stem": "（原卷1.15）系统聚类法中，下列哪种距离计算方式会发生倒置现象？\nA: 最长距离法\nB: 最短距离法\nC: 类平均法\nD: 重心法",
+    "options": [],
+    "answerKey": "",
+    "answerText": "D重心法",
+    "translation": "",
+    "explanation": "重心法用类重心间距离作为类间距离，合并后的距离可能小于合并前的距离，导致谱系图出现倒置（交叉）。最长距离、最短距离、类平均法的合并距离单调不减，不会倒置。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q016",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 16,
+    "stem": "（原卷2.1）关于线性回归的表述，下面的表述正确的有（多选）\nA: 是一种监督学习的方法\nB: 假定预测变量$X$和响应变量$Y$之间有线性关系\nC: 也可用于建模变量$X$和响应变量$Y$之间是非线性关系的情况\nD: 响应变量$Y$必须是定量的",
+    "options": [],
+    "answerKey": "",
+    "answerText": "ABCD四项均正确",
+    "translation": "",
+    "explanation": "线性回归是有监督学习，要求响应变量定量，基本假设是预测变量与响应变量线性相关；同时线性回归框架可通过多项式、样条等基函数扩展，用于拟合变量间的非线性关系，因此四项都正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q017",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 17,
+    "stem": "（原卷2.2）关于多元线性回归$y=\\beta_0+\\beta_1x_1+\\cdots\\beta_jx_j+\\cdots+\\beta_px_p+\\varepsilon$，下面的表述中正确的有（多选）\nA: 这里做的假设是$x_j$之间是不相关的\nB: 也可以使用最小二乘方法进行系数估计\nC: $\\beta_j$可解释为在所有其他预测变量保持不变的情况下，$x_j$增加一个单位对$y$产生的平均效果\nD: 预测变量和响应变量的线性关系同时代表二者之间存在因果关系",
+    "options": [],
+    "answerKey": "",
+    "answerText": "BCB与C正确",
+    "translation": "",
+    "explanation": "多元回归不假设预测变量不相关（相关只会引起多重共线性问题），回归关系也不代表因果关系，因此A、D错误。系数可用最小二乘估计，$\\beta_j$是在控制其他变量下$x_j$的偏效应，因此B、C正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q018",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 18,
+    "stem": "（原卷2.3）下列哪些模型可以拟合出非线性曲线？（多选）\nA: 三次样条\nB: 自然样条\nC: 局部回归\nD: 光滑样条",
+    "options": [],
+    "answerKey": "",
+    "answerText": "ABCD四项均正确",
+    "translation": "",
+    "explanation": "三次样条、自然样条、局部回归、光滑样条都是非线性回归方法，都能拟合出非线性曲线。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q019",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 19,
+    "stem": "（原卷2.4）为了提高基于树的方法的预测准确性，可以组合多棵树，下列哪些方法属于这个范畴？（多选）\nA: 随机森林\nB: 装袋法\nC: 提升法\nD: 代价复杂性剪枝",
+    "options": [],
+    "answerKey": "",
+    "answerText": "ABC随机森林、装袋法与提升法",
+    "translation": "",
+    "explanation": "随机森林、装袋法、提升法都是通过组合多棵树来提高预测准确性的集成方法。代价复杂性剪枝是对单棵树做正则化以控制规模，不属于组合多棵树的范畴。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q020",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 20,
+    "stem": "（原卷2.5）对包含1000个样本的数据集进行k折交叉验证，下列说法错误的是？（多选）\nA: 当k=10时，每次用100个样本拟合模型\nB: k折交叉验证采用有放回抽样的方法构造k个规模大致相同的数据集\nC: 与k=10相比，当k=1000时所产生的测试误差估计的方差要更大\nD: k折交叉验证划分的k份数据是可以有交集的",
+    "options": [],
+    "answerKey": "",
+    "answerText": "ABDA、B、D错误",
+    "translation": "",
+    "explanation": "k=10时每次用900个样本拟合、100个验证，因此A错误；k折划分是无放回地把数据分成互不相交的k份，因此B、D错误；k=1000即留一交叉验证，其估计方差比10折更大，C正确、不选。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q021",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 21,
+    "stem": "（原卷3.1）线性回归中，使用多个数据集拟合时，所得到的拟合结果是相同的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "不同的数据集拟合出的系数估计一般不同。软件扫描版卷面有学生手写答案“错”，经独立核对一致。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q022",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 22,
+    "stem": "（原卷3.2）本质上，线性判别分析LDA是贝叶斯分类器的在特殊场景下的化简。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "LDA假设各类服从均值不同、协方差相同的高斯分布，此时贝叶斯分类器化简为线性判别函数。软件扫描版卷面有学生手写答案“对”，经独立核对一致。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q023",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 23,
+    "stem": "（原卷3.3）对于所有二分类样本的情况，一定都能找到分割超平面将样本按类别分开。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "只有线性可分的数据才能被超平面分开，线性不可分时不存在这样的超平面。软件扫描版卷面有学生手写答案“错”，经独立核对一致。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q024",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 24,
+    "stem": "（原卷3.4）$\\hat{Y}$作为响应变量$Y$的预测，其精确性依赖于可约误差和不可约误差。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "预测误差可分解为可约误差（偏差与方差，可通过改进模型减小）与不可约误差（随机噪声，无法消除），预测精度取决于两者。软件扫描版卷面有学生手写答案“对”，经独立核对一致。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q025",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 25,
+    "stem": "（原卷3.5）每个观测被随机分配到的初始类，对K均值聚类算法的结果没有影响。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "K均值只能保证收敛到局部最优，不同的初始类会导致不同的最终聚类结果，因此初始分配有影响。软件扫描版卷面有学生手写答案“错”，经独立核对一致。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q026",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 26,
+    "stem": "（原卷4.1）Advertising数据集是一个探究TV、radio和newspaper三种广告投放与销量sales之间关系的数据集；我们校验了sales和newspaper之间的关系，得到如下所示的结果。\nSimple regression of sales on newspaper\n|  | Coefficient | Std. error | t-statistic | p-value |\n| --- | --- | --- | --- | --- |\n| Intercept | 12.351 | 0.621 | 19.88 | <0.0001 |\n| newspaper | 0.055 | 0.017 | 3.30 | <0.0001 |\n1）请回答newspaper和sales之间有无关系，为什么？（2分）\n2）如果此时newspaper=1000，其对应sales的估计值为多少（需给出计算公式和计算结果）？（2分）\n3）请写出newspaper变量所对应系数的95%置信区间的计算公式和计算结果。（2分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "1）有关系，newspaper系数高度显著；2）估计值为67.351；3）95%置信区间约为[0.021, 0.089]。",
+    "translation": "",
+    "explanation": "1）newspaper系数的P值小于0.0001，显著拒绝系数为0的原假设，说明newspaper与sales之间存在显著的线性关系。\n\n2）回归方程为$\\widehat{sales}=12.351+0.055\\times newspaper$，代入newspaper=1000得$12.351+0.055\\times 1000=67.351$。\n\n3）系数95%置信区间近似为估计值加减两倍标准误差：$0.055\\pm 2\\times 0.017$，即$[0.021, 0.089]$。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q027",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 27,
+    "stem": "（原卷4.2）以Credit数据集为例，我们希望建立从收入income和学生student两个预测变量预测债务balance的回归模型。请回答以下问题。\n1）请写出模型的数学表达式，并进一步化简得到是学生和不是学生的表达式。其中：请将income设定为第一个预测变量，将student设置为第二个预测变量。（2分）\n2）在你所写出的模型中，请回答：用哪个参数来衡量学生和非学生的平均债务差异。（2分）\n3）假设收入income和学生student有交互作用，请写出模型的数学表达式，并进一步化简得到是学生和不是学生的表达式。其中：请将income设定为第一个预测变量，将student设置为第二个预测变量。（2分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "1）$balance=\\beta_0+\\beta_1\\times income+\\beta_2\\times student+\\varepsilon$；2）用$\\beta_2$衡量学生与非学生的平均债务差异；3）加入交互项$balance=\\beta_0+\\beta_1\\times income+\\beta_2\\times student+\\beta_3\\times income\\times student+\\varepsilon$。",
+    "translation": "",
+    "explanation": "1）设student为哑变量（学生取1、非学生取0），模型为$balance=\\beta_0+\\beta_1\\times income+\\beta_2\\times student+\\varepsilon$。是学生时化简为$balance=(\\beta_0+\\beta_2)+\\beta_1\\times income+\\varepsilon$，不是学生时为$balance=\\beta_0+\\beta_1\\times income+\\varepsilon$，两条直线斜率相同、截距相差$\\beta_2$。\n\n2）$\\beta_2$就是在收入相同的情况下学生与非学生的平均债务之差，用它衡量两组差异。\n\n3）有交互作用时加入乘积项：$balance=\\beta_0+\\beta_1\\times income+\\beta_2\\times student+\\beta_3\\times income\\times student+\\varepsilon$。是学生时化简为$balance=(\\beta_0+\\beta_2)+(\\beta_1+\\beta_3)\\times income+\\varepsilon$，不是学生时为$balance=\\beta_0+\\beta_1\\times income+\\varepsilon$。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q028",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 28,
+    "stem": "（原卷4.3）假设通过最小化以下式子来估计一个线性回归模型中的回归系数：$\\sum_{i=1}^n(y_i-\\beta_0-\\sum_{j=1}^p\\beta_jx_{ij})^2$（注：原卷漏印平方，按套索目标函数补上），$\\sum_{j=1}^p|\\beta_j|\\le s$，$s$为某给定值。则随着$s$从0开始增加，拟合的模型在训练集的偏差（2分）、训练集的方差（2分），以及测试集的均方误差（2分），请说明分别呈现怎样的变化。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "训练集偏差持续减小，训练集方差持续增大，测试集均方误差先减小后增大、呈U形。",
+    "translation": "",
+    "explanation": "这是套索回归的约束形式，$s$从0开始增大相当于逐步放松约束、模型柔性单调增加：训练集偏差随拟合能力增强而持续减小；训练集方差随柔性增加而持续增大；测试集均方误差是偏差与方差权衡的结果，先因偏差下降而减小、后因方差上升而增大，整体呈U形。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q029",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 29,
+    "stem": "（原卷4.4）已知一维空间有五个数据点，分别是$X_1=1$，$X_2=4$，$X_3=5$，$X_4=7$，$X_5=11$。试用K均值聚类方法将它们划分为两类。请描述出具体的计算过程，并给出最终聚类结果。假设初始类为$G_1^{(0)}=\\{X_1,X_3\\}$和$G_2^{(0)}=\\{X_2,X_4,X_5\\}$。（6分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最终聚为$G_1=\\{X_1,X_2,X_3\\}=\\{1,4,5\\}$与$G_2=\\{X_4,X_5\\}=\\{7,11\\}$。",
+    "translation": "",
+    "explanation": "初始质心为$c_1=(1+5)/2=3$，$c_2=(4+7+11)/3\\approx 7.33$。按最近质心重分配：1、4、5离$c_1$更近，7、11离$c_2$更近，得$G_1=\\{1,4,5\\}$、$G_2=\\{7,11\\}$。更新质心为$c_1=(1+4+5)/3\\approx 3.33$，$c_2=(7+11)/2=9$，再按最近质心分配，各点归属不再变化，算法收敛。最终$G_1=\\{X_1,X_2,X_3\\}$、$G_2=\\{X_4,X_5\\}$。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q030",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 30,
+    "stem": "（原卷4.5）光滑样条函数$g(x)$拟合某些数据的准则如下，其中$\\lambda$是一个非负的调节参数，请描述1）$\\lambda=0$，以及2）$\\lambda\\to\\infty$，对函数$g$的影响。（每项3分；注：软件扫描版此处印为“每项2分”，按6分题采清晰版“每项3分”）\n$$\\min_{g\\in\\mathcal{S}}\\sum_{i=1}^n(y_i-g(x_i))^2+\\lambda\\int g''(t)^2dt$$\n其中第一项为损失函数，第二项为波动性惩罚。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "1）$\\lambda=0$时$g$插值全部数据点；2）$\\lambda\\to\\infty$时$g$退化为最小二乘直线。",
+    "translation": "",
+    "explanation": "1）$\\lambda=0$时波动性惩罚消失，准则只剩残差平方和，$g$会精确穿过每一个数据点，成为完全插值但非常粗糙的函数（严重过拟合）。\n\n2）$\\lambda\\to\\infty$时波动性惩罚主导，为使准则有限必须$g''(t)\\to 0$，即$g$趋向一条直线，也就是数据的最小二乘回归直线（最光滑但可能欠拟合）。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q031",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 31,
+    "stem": "（原卷5.1）Default数据集包含了一系列信用卡违约人群的信息，是典型的分类任务的数据集。假设如下所示是某分类算法在某独立测试集上的性能表现。\n|  |  | 真实违约情况 |  |  |\n| --- | --- | --- | --- | --- |\n|  |  | 没有 | 有 | 共计 |\n| 预测违约情况 | 没有 | 6400 | 1500 | 7900 |\n|  | 有 | 1600 | 500 | 2100 |\n|  | 共计 | 8000 | 2000 | 10000 |\n1）在分类算法的性能评价中，本矩阵被称为什么矩阵？（2分）\n2）请给出本算法总体错误率的计算公式（使用TP，TN，FP，FN中的一个或多个进行表达）及最终计算结果（2分）\n3）请给出预测阳性率的计算公式（使用TP，TN，FP，FN中的一个或多个进行表达），并给出本算法的预测阳性率（代入数字即可）。（2分）\n4）假设本算法非常稳定（即：真阳性率、假阳性率、真阴性率、假阴性率均保持不变），如果在另一个3000人的测试集上（包含1000个违约人，2000个未违约人）进行测试，那么：大约有多少违约的人会被成功检测出来，请给出公式及最终计算结果（2分）；大约有多少未违约的人会被错判为违约，请给出公式及最终计算结果（2分）。\n（原卷5.2因三份来源均缺A-11页，只收录a、b段，见下题。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "1）混淆矩阵；2）总体错误率为0.31；3）预测阳性率为0.21；4）约250名违约者被检出，约400名未违约者被错判。",
+    "translation": "",
+    "explanation": "记违约为阳性：TP=500，TN=6400，FP=1600，FN=1500。\n\n1）本矩阵是混淆矩阵。\n\n2）总体错误率=(FP+FN)/(TP+TN+FP+FN)=(1600+1500)/10000=0.31。\n\n3）预测阳性率=(TP+FP)/(TP+TN+FP+FN)=(500+1600)/10000=0.21，即预测为违约的样本占全部样本的比例。本题为独立求解：此处按字面“预测为阳性的比率”求解，若出题人指精确率则为500/2100≈0.238，待复核。\n\n4）真阳性率=TP/(TP+FN)=500/2000=0.25，在1000名违约人中约检出1000×0.25=250人；假阳性率=FP/(FP+TN)=1600/8000=0.2，在2000名未违约人中约错判2000×0.2=400人。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2025-q032",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2025",
+    "groupTitle": "2025年期末真题（软件学院A卷）",
+    "numberInGroup": 32,
+    "stem": "（原卷5.2，部分收录）用提升法在Hitters数据集上预测Salary的代码如下（a、b段；原卷c、d、e段在缺失的A-11页，原第1问之c问及第2、3问无法收录，见弃题说明）。请回答下列问题：（注意，下面的代码是连续的，a-e用花括号括起来标记只是方便提问，不是代码。）\n```r\nlibrary(ISLR)\nsum(is.na(Hitters$Salary))\na{\ntrain = 1:200\nHitters.train = Hitters[train, ]\nHitters.test = Hitters[-train, ]\n}\nlibrary(gbm)\nset.seed(103)\npows = seq(-10, -0.2, by = 0.1)\nlambdas = 10^pows\nlength.lambdas = length(lambdas)\ntrain.errors = rep(NA, length.lambdas)\ntest.errors = rep(NA, length.lambdas)\nfor (i in 1:length.lambdas) {\nb{\nboost.hitters = gbm(Salary ~ ., data = Hitters.train, distribution = \"gaussian\",\nn.trees = 1000, shrinkage = lambdas[i])\n```\n1）a、b代码段在做什么？（2分+2分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "a段划分训练集与测试集；b段用不同收缩参数拟合提升回归模型。",
+    "translation": "",
+    "explanation": "a段把前200个样本作为训练集、其余样本作为测试集，完成训练测试划分（其上的`sum(is.na(Hitters$Salary))`用于检查Salary缺失值个数）。b段在循环中对收缩参数网格lambdas的每一个取值，用`gbm`拟合一个1000棵树、高斯分布（回归任务）、收缩参数为当前λ值的提升回归模型，以便比较不同λ下的训练误差与测试误差。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末真题（软件学院A卷）",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 1,
+    "stem": "（原卷单选1）统计学习的最终优化目标是最小化（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "训练误差."
+      },
+      {
+        "key": "B",
+        "text": "测试误差."
+      },
+      {
+        "key": "C",
+        "text": "偏差."
+      },
+      {
+        "key": "D",
+        "text": "方差."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "测试误差.",
+    "translation": "",
+    "explanation": "统计学习关心模型在未见数据上的表现，最终目标是最小化测试误差。训练误差、偏差、方差都是分析手段：只压低训练误差会导致过拟合，偏差与方差需要权衡。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 2,
+    "stem": "（原卷单选2）下列任务中通常属于回归问题的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "手写数字识别."
+      },
+      {
+        "key": "B",
+        "text": "股票价格预测."
+      },
+      {
+        "key": "C",
+        "text": "肿瘤良性恶性识别."
+      },
+      {
+        "key": "D",
+        "text": "垃圾邮件识别."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "股票价格预测.",
+    "translation": "",
+    "explanation": "回归问题的响应变量是定量的，股票价格是连续数值，属于回归。手写数字识别、肿瘤良恶性识别、垃圾邮件识别的响应都是类别，属于分类问题。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 3,
+    "stem": "（原卷单选3）标准误差告诉我们一个估计值偏离真实值的程度，对于线性回归$Y=\\beta_0+\\beta_1X+\\epsilon$，不正确的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "最小二乘法可计算出$\\hat{\\beta}_0$与$\\hat{\\beta}_1$的标准误差."
+      },
+      {
+        "key": "B",
+        "text": "$\\hat{\\beta}_0$与$\\hat{\\beta}_1$的标准误差可进一步估计$\\beta_0$与$\\beta_1$的置信区间."
+      },
+      {
+        "key": "C",
+        "text": "$\\hat{\\beta}_0$与$\\hat{\\beta}_1$的标准误差可进一步估计$\\hat{\\beta}_0$与$\\hat{\\beta}_1$的置信区间."
+      },
+      {
+        "key": "D",
+        "text": "使用残差标准误来对$\\epsilon$的标准误差进行估计."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\hat{\\beta}_0$与$\\hat{\\beta}_1$的标准误差可进一步估计$\\hat{\\beta}_0$与$\\hat{\\beta}_1$的置信区间.",
+    "translation": "",
+    "explanation": "置信区间是针对未知真值$\\beta_0$、$\\beta_1$构造的，不是针对估计值$\\hat{\\beta}_0$、$\\hat{\\beta}_1$的，因此C错误。最小二乘给出系数估计及其标准误差公式，标准误差可用于构造真值的置信区间，残差标准误用于估计误差项的标准差，A、B、D正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 4,
+    "stem": "（原卷单选4）对于多元线性回归$Y=\\beta_0+\\beta_1X_1+...+\\beta_jX_j+...+\\beta_pX_p+\\epsilon$，不正确的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "它假设预测变量$X$之间不相关."
+      },
+      {
+        "key": "B",
+        "text": "它假设预测变量$X$与响应变量$Y$之间的关系为线性的."
+      },
+      {
+        "key": "C",
+        "text": "可用最小二乘法对系数进行估计."
+      },
+      {
+        "key": "D",
+        "text": "若预测变量$X$之间有相关性，则多元线性回归无法解决."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "它假设预测变量$X$之间不相关.",
+    "translation": "",
+    "explanation": "多元线性回归假设的是预测变量与响应变量之间的线性关系，并不假设预测变量之间不相关，因此A错误。B、C是标准结论。本题为独立求解。注意：D项“无法解决”说法过于绝对（相关只会导致多重共线性、影响系数估计精度，回归仍可拟合），严格说也有问题，本题按出题意图选A，待复核。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 5,
+    "stem": "（原卷单选5）使用最小二乘法进行简单线性回归时，若将训练数据复制了一遍，用这个扩大的数据集所得出的结果，错误的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "相较于使用原数据集，系数估计几乎不变."
+      },
+      {
+        "key": "B",
+        "text": "相较于使用原数据集，$\\hat{\\beta}$的标准误差会下降."
+      },
+      {
+        "key": "C",
+        "text": "相较于使用原数据集，得到的$\\beta$置信区间会变宽."
+      },
+      {
+        "key": "D",
+        "text": "在残差图中发现残差有明显的相关现象."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "相较于使用原数据集，得到的$\\beta$置信区间会变宽.",
+    "translation": "",
+    "explanation": "复制数据不改变最小二乘点估计，但样本量翻倍使标准误差大约缩小为原来的$1/\\sqrt{2}$，置信区间变窄而非变宽，因此C错误。每对复制点的残差完全相同，残差图会呈现明显相关，A、B、D正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 6,
+    "stem": "（原卷单选6）线性模型中，关于离群点、高杠杆点的说法，错误的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "可用学生化残差发现离群点."
+      },
+      {
+        "key": "B",
+        "text": "可用杠杆统计量发现高杠杆点."
+      },
+      {
+        "key": "C",
+        "text": "多元回归中，即使各变量的值都在正常范围，整个变量向量仍可能为高杠杆点."
+      },
+      {
+        "key": "D",
+        "text": "多数情况下，它们都会对线性模型的参数估计产生巨大的影响."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "多数情况下，它们都会对线性模型的参数估计产生巨大的影响.",
+    "translation": "",
+    "explanation": "离群点与高杠杆点不一定对拟合产生大影响，影响大小还取决于杠杆与残差的组合等因素，D把话说得过于绝对。学生化残差用于发现响应异常的离群点，杠杆统计量用于发现预测变量异常的高杠杆点，多元时各变量正常也可能整体成高杠杆点，A、B、C正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 7,
+    "stem": "（原卷单选7）关于逻辑斯蒂回归模型表达式$\\log(\\frac{p(X)}{1-p(X)})=\\beta_0+\\beta_1X+\\epsilon$，下列说法错误的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "等式左边的部分是对数发生比."
+      },
+      {
+        "key": "B",
+        "text": "逻辑斯蒂回归模型可视为分对数变换下的关于$X$的线性模型."
+      },
+      {
+        "key": "C",
+        "text": "$\\beta_1$表示$X$上升一个单位时$p(X)$的变化量."
+      },
+      {
+        "key": "D",
+        "text": "等式左边的部分也叫分对数."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\beta_1$表示$X$上升一个单位时$p(X)$的变化量.",
+    "translation": "",
+    "explanation": "$\\beta_1$表示$X$上升一个单位时对数发生比（分对数）的变化量，而不是概率$p(X)$本身的变化量，因此C错误。等式左边$\\log(p/(1-p))$既是对数发生比也叫分对数，模型在线性变换后是关于$X$的线性模型，A、B、D正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q008",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 8,
+    "stem": "（原卷单选8）关于自助法，下列说法错误的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "自助法可用于估计回归系数的标准误差."
+      },
+      {
+        "key": "B",
+        "text": "自助法通过从原始数据集中有放回地抽样来生成新的数据集."
+      },
+      {
+        "key": "C",
+        "text": "大约$\\frac{2}{3}$的原始数据会出现在每个自助数据集中."
+      },
+      {
+        "key": "D",
+        "text": "自助法要求原始数据集服从正态分布."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "自助法要求原始数据集服从正态分布.",
+    "translation": "",
+    "explanation": "自助法是非参数方法，不要求数据服从正态分布，因此D错误。自助法通过有放回抽样生成与原样本等大的自助数据集，可用于估计系数标准误差等统计量的变异性，每个自助集中约含$1-(1-1/n)^n\\approx 0.632$（约三分之二）的原始观测，A、B、C正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q009",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 9,
+    "stem": "（原卷单选9）关于岭回归，下列说法正确的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "岭回归的最终模型会包含所有的预测变量."
+      },
+      {
+        "key": "B",
+        "text": "岭回归通过压缩系数估计值，以达到减小模型偏差的目的."
+      },
+      {
+        "key": "C",
+        "text": "岭回归要求数据样本数小于模型参数的数量."
+      },
+      {
+        "key": "D",
+        "text": "做岭回归之前，必须先对响应变量归一化."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "岭回归的最终模型会包含所有的预测变量.",
+    "translation": "",
+    "explanation": "岭回归只把系数向零压缩而不将其压缩到零，因此最终模型保留所有预测变量、不做变量选择。压缩系数的目的是减小方差（代价是增加偏差），岭回归不要求样本数小于参数个数，标准化针对的是预测变量而非响应变量，B、C、D错误。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q010",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 10,
+    "stem": "（原卷单选10）关于系统聚类，下列说法正确的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "系统聚类需要预先指定聚类数$K$."
+      },
+      {
+        "key": "B",
+        "text": "最短距离法通常会产生较为均衡的聚类."
+      },
+      {
+        "key": "C",
+        "text": "谱系图可以用来选择聚类数."
+      },
+      {
+        "key": "D",
+        "text": "系统聚类对初始聚类中心的选择敏感."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "谱系图可以用来选择聚类数.",
+    "translation": "",
+    "explanation": "系统聚类自底向上合并全部样本，不需要预先指定聚类数，可通过观察谱系图在合适高度切割来选择聚类数。最短距离法容易产生链状、不均衡的聚类，对初始中心敏感的是K均值而非系统聚类，A、B、D错误。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q011",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 11,
+    "stem": "（原卷单选11）关于交叉验证，下列说法正确的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "LOOCV比验证集法更易高估测试错误率."
+      },
+      {
+        "key": "B",
+        "text": "10折交叉验证的估计方差比验证集法小."
+      },
+      {
+        "key": "C",
+        "text": "验证集法的估计偏差比LOOCV大."
+      },
+      {
+        "key": "D",
+        "text": "交叉验证只适用于回归问题."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "验证集法的估计偏差比LOOCV大.",
+    "translation": "",
+    "explanation": "验证集法只用部分数据训练，拟合的模型较差，因而系统性高估测试错误率、估计偏差比几乎无偏的LOOCV大；交叉验证同样适用于分类问题。本题为独立求解。注意：B项“10折交叉验证的估计方差比验证集法小”按标准理论也成立，本题存在两个正确选项，按与A项镜像的出题意图选C，待复核。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q012",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 12,
+    "stem": "（原卷单选12）下列关于主成分分析的说法，错误的是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "主成分分析可以用于数据降维与可视化."
+      },
+      {
+        "key": "B",
+        "text": "主成分分析假设数据中的主要信息集中于少量主成分中."
+      },
+      {
+        "key": "C",
+        "text": "主成分分析通常要求变量在分析前先做标准化."
+      },
+      {
+        "key": "D",
+        "text": "主成分分析是一种指导学习方法."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "主成分分析是一种指导学习方法.",
+    "translation": "",
+    "explanation": "主成分分析是无监督（非指导）学习方法，不使用响应变量，因此D错误。主成分分析通过保留前几个主成分实现降维与可视化，分析前通常对变量标准化以免量纲主导结果，A、B、C正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q013",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 13,
+    "stem": "（原卷单选13）决策树回归任务中，默认使用的节点分裂方式是使（）最优.",
+    "options": [
+      {
+        "key": "A",
+        "text": "RSS."
+      },
+      {
+        "key": "B",
+        "text": "基尼系数."
+      },
+      {
+        "key": "C",
+        "text": "互熵."
+      },
+      {
+        "key": "D",
+        "text": "误分类率."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "RSS.",
+    "translation": "",
+    "explanation": "回归树以最小化分裂后残差平方和（RSS）为准则选择分裂变量与分裂点。基尼系数、互熵、误分类率都是分类树的分裂准则。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q014",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 14,
+    "stem": "（原卷单选14）袋装法的袋外数据（OOB）的主要作用是（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "加速模型的训练."
+      },
+      {
+        "key": "B",
+        "text": "无需交叉验证即可评估模型的泛化能力."
+      },
+      {
+        "key": "C",
+        "text": "提高模型拟合的精度."
+      },
+      {
+        "key": "D",
+        "text": "优化特征权重."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "无需交叉验证即可评估模型的泛化能力.",
+    "translation": "",
+    "explanation": "袋外数据是每次自助抽样未被抽中的样本，可直接作为验证集估计袋装模型的测试误差，起到内置交叉验证的作用。袋外数据不参与加速训练、提高拟合精度或优化特征权重。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q015",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 15,
+    "stem": "（原卷单选15）下列哪个不是支持向量机常用的核函数（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "多项式核."
+      },
+      {
+        "key": "B",
+        "text": "向量内积核."
+      },
+      {
+        "key": "C",
+        "text": "径向核."
+      },
+      {
+        "key": "D",
+        "text": "苹果核."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "苹果核.",
+    "translation": "",
+    "explanation": "多项式核、线性（向量内积）核、径向核都是支持向量机常用核函数，“苹果核”是干扰项。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q016",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 16,
+    "stem": "（原卷多选1）关于简单线性回归，下列说法正确的有（）（多选）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "假设了预测变量$X$与响应变量$Y$有线性关系."
+      },
+      {
+        "key": "B",
+        "text": "是一种无监督学习方法."
+      },
+      {
+        "key": "C",
+        "text": "假设了预测变量$X$是一维的."
+      },
+      {
+        "key": "D",
+        "text": "预测变量$X$可以是定量的或者定性的."
+      }
+    ],
+    "answerKey": "ACD",
+    "answerText": "A、C、D正确",
+    "translation": "",
+    "explanation": "简单线性回归是有监督学习，假设响应与单个预测变量线性相关，因此A、C正确，B错误。预测变量可以是定量的，也可以是定性的（定性变量用哑变量进入模型），D正确。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q017",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 17,
+    "stem": "（原卷多选2）在预测变量$X$的维度p大于1的情况下，下列关于LDA与QDA的说法正确的有（）（多选）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "LDA与QDA均为贝叶斯分类器在特殊情况下的化简."
+      },
+      {
+        "key": "B",
+        "text": "LDA与QDA均假设每类观测中的$f_k(x)$对应的多元高斯分布的均值不同."
+      },
+      {
+        "key": "C",
+        "text": "LDA与QDA均假设每类观测中的$f_k(x)$对应的多元高斯分布的协方差矩阵不同."
+      },
+      {
+        "key": "D",
+        "text": "与LDA相比，QDA更光滑."
+      }
+    ],
+    "answerKey": "AB",
+    "answerText": "A、B正确",
+    "translation": "",
+    "explanation": "LDA与QDA都是高斯假设下贝叶斯分类器的特例，都假设各类均值不同，因此A、B正确。只有QDA假设各类协方差不同（LDA假设共享协方差），且QDA比LDA更柔性、更不光滑，C、D错误。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q018",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 18,
+    "stem": "（原卷多选3）关于LASSO回归与岭回归，下列说法正确的有（）（多选）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "岭回归的惩罚项为$\\lambda\\sum\\beta_j^2$，LASSO回归的惩罚项为$\\lambda\\sum|\\beta_j|$."
+      },
+      {
+        "key": "B",
+        "text": "$\\lambda$足够大时，LASSO回归可将某些回归系数精确压缩到0."
+      },
+      {
+        "key": "C",
+        "text": "LASSO回归适用于响应变量与许多预测变量相关、且系数大小相近的情况."
+      },
+      {
+        "key": "D",
+        "text": "在预测变量与响应变量高度相关时，LASSO回归的变量选择结果比岭回归更稳定."
+      }
+    ],
+    "answerKey": "AB",
+    "answerText": "A、B正确",
+    "translation": "",
+    "explanation": "岭回归用平方惩罚，LASSO用绝对值惩罚，且LASSO可把部分系数精确压缩到零、实现变量选择，A、B正确。响应与许多预测变量相关且系数相近时适合用岭回归；高度相关时LASSO的变量选择不稳定，岭回归更稳定，C、D错误。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q019",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 19,
+    "stem": "（原卷多选4）关于验证集法、留一交叉验证与K折交叉验证比较，下列说法正确的有（）（多选）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "验证集法的估计结果波动性最大."
+      },
+      {
+        "key": "B",
+        "text": "留一交叉验证的的偏差比K折交叉验证小."
+      },
+      {
+        "key": "C",
+        "text": "K折交叉验证的方差比验证集法小."
+      },
+      {
+        "key": "D",
+        "text": "当K=n的时候，K折交叉验证等价于验证集法."
+      }
+    ],
+    "answerKey": "ABC",
+    "answerText": "A、B、C正确",
+    "translation": "",
+    "explanation": "验证集法只做一次随机划分，估计波动最大；留一法几乎用全部数据训练，偏差小于K折；K折通过平均降低波动，方差小于验证集法，A、B、C正确。K=n时K折交叉验证等价于留一交叉验证而非验证集法，D错误。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q020",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 20,
+    "stem": "（原卷多选5）下列方法可以抑制过拟合的有（）（多选）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "通过剪枝限制决策树规模."
+      },
+      {
+        "key": "B",
+        "text": "增加训练样本数量."
+      },
+      {
+        "key": "C",
+        "text": "在支持向量机中引入软间隔惩罚系数$C$."
+      },
+      {
+        "key": "D",
+        "text": "增加线性回归模型中参数的个数."
+      }
+    ],
+    "answerKey": "ABC",
+    "answerText": "A、B、C正确",
+    "translation": "",
+    "explanation": "剪枝限制树规模、增加训练样本、软间隔正则化都能降低模型复杂度或变异性、抑制过拟合。增加回归参数个数会提高模型柔性、加剧过拟合，D错误。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q021",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 21,
+    "stem": "（原卷判断1）线性回归使用哑变量表示定性预测变量，需要的哑变量个数至少与定性预测变量的取值水平数相等（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "k个水平的定性变量一般只需要k-1个哑变量（为避免完全共线性而留出基准水平），而不是“至少与水平数相等”。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q022",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 22,
+    "stem": "（原卷判断2）LDA的参数数量小于QDA的参数数量，因此LDA更适用于训练集较小的情况（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "LDA各类共享一个协方差矩阵，参数远少于每类单独估计协方差的QDA，训练集较小时估计更稳定、更不容易过拟合。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q023",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 23,
+    "stem": "（原卷判断3）在LASSO回归中，随着$\\lambda$从0逐渐增大，测试集MSE呈U形变化（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "$\\lambda$增大时偏差上升、方差下降，两者权衡使测试集均方误差先减小后增大，呈U形。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q024",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 24,
+    "stem": "（原卷判断4）主成分分析中，若不对变量做标准化处理，则方差较大的变量会在第一主成分中起主导作用（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "主成分追求方差最大，未标准化时量纲大、方差大的变量会主导第一主成分，这正是分析前通常要求标准化的原因。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q025",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 25,
+    "stem": "（原卷判断5）线性不可分的数据分类问题，可用最大间隔分类器处理（）.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "最大间隔分类器要求两类完全可分，线性不可分时没有可行解，应使用允许误分的支持向量分类器（软间隔）或核方法。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q026",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 26,
+    "stem": "（原卷简答1）基于Advertising数据集探究TV、radio这两种广告的投入与销量sales之间的关系，使用最小二乘法进行多元线性回归分析，回归估计结果如下：\n|  | Coefficient | Std. Error | t-statistic | p-value |\n| --- | --- | --- | --- | --- |\n| Intercept | 6.7502 | 0.248 | 27.23 | <0.0001 |\n| TV | 0.0191 | 0.002 | 12.70 | <0.0001 |\n| radio | 0.0289 | 0.009 | 3.24 | 0.0014 |\n| TV×radio | 0.0011 | 0.000 | 20.73 | <0.0001 |\n（1）请写出销量（sales）的多元线性回归方程表达式。并计算：当电视广告（TV）投入为1000美元，广播广告（radio）投入为2000美元时，预测的销量数值是多少？（3分）\n（2）TV×radio项表征了什么作用？该项在统计上是否显著？若保持其他条件不变，当电视广告（TV）投入增加1000美元时，销量将增加多少？（3分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）回归方程为$\\widehat{sales}=6.7502+0.0191\\times TV+0.0289\\times radio+0.0011\\times TV\\times radio$，预测销量为2283.6502；（2）TV×radio表征交互（协同）效应，高度显著，在radio=2000时TV增加1000将使销量增加2219.1。",
+    "translation": "",
+    "explanation": "（1）由系数表得回归方程$\\widehat{sales}=6.7502+0.0191\\times TV+0.0289\\times radio+0.0011\\times TV\\times radio$。代入TV=1000、radio=2000：$6.7502+0.0191\\times 1000+0.0289\\times 2000+0.0011\\times 1000\\times 2000=6.7502+19.1+57.8+2200=2283.6502$。\n\n（2）TV×radio是交互项，表征两种广告的协同效应：一种广告的边际效果随另一种广告投入增加而增强。该项P值小于0.0001，高度显著。TV增加1000带来的销量增量为$1000\\times(0.0191+0.0011\\times radio)$，在radio=2000时为$1000\\times(0.0191+2.2)=2219.1$。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q027",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 27,
+    "stem": "（原卷简答2）基于信用卡违约数据集，探究持卡人信用违约状态default与信用卡账单余额balance、年收入income以及是否为学生student[Yes](1为学生，0为非学生)之间的关系。\n首先只使用student变量作为预测变量进行预测，结果如下：\n|  | Coefficient | Std. Error | t-statistic | p-value |\n| --- | --- | --- | --- | --- |\n| Intercept | -3.5041 | 0.0707 | -49.55 | <0.0001 |\n| student[Yes] | 0.4049 | 0.1150 | 3.52 | 0.0004 |\n（1）根据上述结果，是否是学生对是否违约的影响在统计学上是否显著？如果是学生，更容易违约还是更不容易违约？（2分）\n然后，同时引入student与balance、income三个预测变量进行预测，结果如下：\n|  | Coefficient | Std. Error | t-statistic | p-value |\n| --- | --- | --- | --- | --- |\n| Intercept | -10.8690 | 0.4923 | -22.08 | <0.0001 |\n| balance | 0.0057 | 0.0002 | 24.74 | <0.0001 |\n| income | 0.0030 | 0.0082 | 0.37 | 0.7115 |\n| student[Yes] | -0.6468 | 0.2362 | -2.74 | 0.0062 |\n（2）根据上述结果，在balance与income一定的情况下，是否是学生对是否违约的影响在统计学上是否显著？如果是学生，更容易违约还是更不容易违约？这个系数和只使用student作为预测变量时差异较大，这种现象叫什么？（4分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）显著，学生更容易违约；（2）显著，学生更不容易违约，这种现象叫混杂。",
+    "translation": "",
+    "explanation": "（1）单变量模型中student[Yes]系数为0.4049，P值约0.0004，显著，系数为正说明学生比非学生更容易违约。\n\n（2）多元模型中student[Yes]系数为-0.6468，P值约0.0062，依然显著，但符号变为负：在balance与income相同的条件下，学生反而更不容易违约。同一变量在单变量与多元模型中系数差异大甚至符号反转，是混杂（confounding）现象：学生身份与账单余额相关，单变量模型中student系数吸收了balance的效应。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q028",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 28,
+    "stem": "（原卷简答3）如何使用自助法对线性回归的回归系数的标准误差进行估计？写出核心步骤。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "有放回重复抽样拟合回归，用多次估计的标准差作为标准误差估计。",
+    "translation": "",
+    "explanation": "核心步骤：一是从原始n个样本中有放回地抽取n个，构成一个自助样本；二是在该自助样本上用最小二乘拟合线性回归，得到一组系数估计；三是重复上述过程B次（如1000次），得到B组系数估计；四是对每一回归系数，用B次估计值的样本标准差作为其标准误差的估计。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q029",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 29,
+    "stem": "（原卷简答4）给定5个样本点{A, B, C, D, E}，它们两两之间的欧氏距离矩阵如下表所示。要求使用系统聚类分析中的最远距离法对这5个样本进行系统聚类。写出初始类与每步聚类的结果。\n|  | A | B | C | D | E |\n| --- | --- | --- | --- | --- | --- |\n| A | 0 | 3 | 4 | 6 | 7 |\n| B | 3 | 0 | 5 | 8 | 9 |\n| C | 4 | 5 | 0 | 2 | 5 |\n| D | 6 | 8 | 2 | 0 | 3 |\n| E | 7 | 9 | 5 | 3 | 0 |",
+    "options": [],
+    "answerKey": "",
+    "answerText": "初始类为{A}、{B}、{C}、{D}、{E}；依次合并{C,D}、{A,B}、{C,D,E}，最后合并为{A,B,C,D,E}。",
+    "translation": "",
+    "explanation": "初始类为五个单点类。最远距离（完全连接）法每次合并类间最远距离最小的两类：第一步最小距离是C与D的2，合并为{C,D}；更新后最小距离是A与B的3，合并为{A,B}；此时d({C,D},E)=max(5,3)=5最小，合并为{C,D,E}；最后d({A,B},{C,D,E})=max(8,9)=9，两类合并为{A,B,C,D,E}，聚类高度依次为2、3、5、9。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q030",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 30,
+    "stem": "（原卷简答5）\n[原卷附图：决策树区域划分图，横轴个数（0、4、16、20）、纵轴时长，各区域响应值如图所示]\n![原卷附图](./banks/junior/img/junior-adv-stats/exam-2026-01.webp)\n（1）如图，有个数和时长两个预测变量。绘制相应的决策树。要求先按照个数属性分裂，并且先分裂低值。\n（2）若一个新样本点的时长=1，个数=5，预测响应值应该为多少？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）根节点按“个数<4”分裂，右分支按“个数<16”分裂，中间分支按“时长<2”分裂，四个叶节点预测值依次为23、12、50、60；（2）预测响应值为12。",
+    "translation": "",
+    "explanation": "（1）图中平面先被个数=4与个数=16两条竖线分成三列，中间列再被时长=2横线分成上下两块。按先个数后时长、先分裂低值的要求：根节点分裂“个数<4”，左叶为个数<4区域（响应值26、20，均值23）；右分支分裂“个数<16”，右叶为个数≥16区域（响应值60）；中间分支分裂“时长<2”，下叶（时长<2：8、10、14、16，均值12）与上叶（时长≥2：50、50，均值50）。\n\n（2）时长=1、个数=5落入“4≤个数<16且时长<2”区域，该叶预测值为(8+10+14+16)/4=12。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q031",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 31,
+    "stem": "（原卷计算1）基于信用卡违约数据集（Default）训练一个二分类模型，用于预测持卡人是否会发生信用违约。该模型在包含5000个测试样本的测试集上进行了测试。给定测试结果的混淆矩阵如下：\n|  |  | 真实情况 |  |  |\n| --- | --- | --- | --- | --- |\n|  |  | 未违约（阴） | 违约（阳） | 总计 |\n| 预测情况 | 未违约（阴） | 3200 | 400 | 3600 |\n|  | 违约（阳） | 800 | 600 | 1400 |\n|  | 总计 | 4000 | 1000 | 5000 |\n（1）求模型的总体错误率、真阳性率、假阳性率、真阴性率、假阴性率。（5分）\n（2）在实际违约的“坏人”中，被成功检出的比例有多少？（1分）\n（3）在检测出的“坏人”中，正确率有多少？这一指标叫做什么？（2分）\n（4）如果想要减少“误伤好人”（即将未违约者预测为违约）的情况，应当调高分类阈值还是调低分类阈值？（2分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）总体错误率0.24、真阳性率0.6、假阳性率0.2、真阴性率0.8、假阴性率0.4；（2）60%；（3）约0.4286，叫精确率（查准率）；（4）调高分类阈值。",
+    "translation": "",
+    "explanation": "记违约为阳性：TP=600，TN=3200，FP=800，FN=400。\n\n（1）总体错误率=(FP+FN)/总数=(800+400)/5000=0.24；真阳性率=TP/(TP+FN)=600/1000=0.6；假阳性率=FP/(FP+TN)=800/4000=0.2；真阴性率=TN/(TN+FP)=3200/4000=0.8；假阴性率=FN/(TP+FN)=400/1000=0.4。\n\n（2）实际违约者中被检出的比例就是真阳性率，为0.6（60%）。\n\n（3）预测为违约者中真正违约的比例为TP/(TP+FP)=600/1400≈0.4286，这一指标叫精确率（查准率，precision）。\n\n（4）“误伤好人”即假阳性，调高分类阈值使模型更难判为违约，可减少假阳性（代价是可能漏掉更多真违约者）。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exam-2026-q032",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exam-2026",
+    "groupTitle": "2026年期末真题（2024级）",
+    "numberInGroup": 32,
+    "stem": "（原卷计算2）根据下面的R语言代码，回答问题：\n（1）请简述代码段a、b、d分别实现了什么核心功能？（6分）\n（2）补全代码段c处的代码。（2分）\n（3）指出哪种模型在这个数据集上表现更好。（2分）\na.\n```r\nlibrary(ISLR)\nset.seed(9004)\ntrain = sample(dim(OJ)[1], 800)\nOJ.train = OJ[train, ]\n```\nb.\n```r\nlibrary(e1071)\nsvm.linear = svm(Purchase ~ ., kernel = \"linear\", data = OJ.train, cost = 0.01)\ntrain.pred = predict(svm.linear, OJ.train)\ntable(OJ.train$Purchase, train.pred)\n```\n输出：\n|  | CH | MM |\n| --- | --- | --- |\n| CH | 439 | 53 |\n| MM | 82 | 226 |\nc.\n```r\ntable(OJ.test$Purchase, test.pred)\n```\n输出：\n|  | CH | MM |\n| --- | --- | --- |\n| CH | 142 | 19 |\n| MM | 29 | 80 |\nd.\n```r\ntune.out = tune(svm, Purchase ~ ., data = OJ.train, kernel = \"linear\",\nranges = list(cost = c(0.01, 0.1, 1, 5, 10)))\nbest.linear = tune.out$best.model\ntable(OJ.train$Purchase, predict(best.linear, OJ.train))\n```\n输出：\n|  | CH | MM |\n| --- | --- | --- |\n| CH | 435 | 57 |\n| MM | 71 | 237 |\n```r\ntable(OJ.test$Purchase, predict(best.linear, OJ.test))\n```\n输出：\n|  | CH | MM |\n| --- | --- | --- |\n| CH | 141 | 20 |\n| MM | 29 | 80 |\ne.\n```r\nsvm.radial = svm(Purchase ~ ., kernel = \"radial\", data = OJ.train)\ntable(OJ.train$Purchase, predict(svm.radial, OJ.train))\n```\n输出：\n|  | CH | MM |\n| --- | --- | --- |\n| CH | 452 | 40 |\n| MM | 77 | 231 |\n```r\ntable(OJ.test$Purchase, predict(svm.radial, OJ.test))\n```\n输出：\n|  | CH | MM |\n| --- | --- | --- |\n| CH | 146 | 15 |\n| MM | 28 | 81 |",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）a段划分训练集，b段训练线性SVM并在训练集评估，d段交叉验证调参选最优线性SVM并评估；（2）c段补全为构造OJ.test并用svm.linear预测的两行代码；（3）径向核SVM表现更好。",
+    "translation": "",
+    "explanation": "（1）a段加载OJ数据、固定随机种子后随机抽800个样本构成训练集OJ.train；b段用训练集拟合cost=0.01的线性核支持向量机，并在训练集上预测、输出混淆矩阵；d段用`tune`对cost在{0.01,0.1,1,5,10}上做交叉验证调参，取出最优线性模型best.linear，分别在训练集与测试集上评估。\n\n（2）c段在输出测试集混淆矩阵之前缺少测试集构造与预测两行，补全为：`OJ.test = OJ[-train, ]`与`test.pred = predict(svm.linear, OJ.test)`。\n\n（3）比较测试误差：初始线性模型错分(19+29)/270≈17.8%，调参后线性模型错分(20+29)/270≈18.1%，径向核模型错分(15+28)/270≈15.9%。径向核SVM测试误差最小，在该数据集上表现更好。本题为独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末真题（2024级）",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 1,
+    "stem": "（第二章概念题）如何利用偏差与方差的分析来选择模型的合适光滑度？若真实关系是一条弯弯曲曲的曲线，应选择光滑度更高还是更低的模型？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "比较偏差与方差中较大的一项并设法减小它；真实关系弯曲时应选光滑度更高的模型，以减小偏差。",
+    "translation": "",
+    "explanation": "解析：模型选择的要点是分析偏差和方差，减小其中比较大的那一项。若真实关系弯弯绕绕，宜用光滑度（灵活度）较高的模型去拟合，可以减小偏差。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 2,
+    "stem": "（第二章概念题）简述分类与回归的区别，以及推断与预测的区别。同一个数据源对应的任务类型是固定不变的吗？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "分类输出定性类别、回归输出定量数值；推断关注变量关系解释、预测关注新观测取值；同一数据源的任务类型不固定，要看具体分析什么。",
+    "translation": "",
+    "explanation": "解析：分类与回归的区别在于响应变量是定性还是定量；推断与预测的区别在于目标是理解变量间关系还是对新数据给出准确取值。同一个数据源既可做分类也可做回归、既可做推断也可做预测，取决于分析目的。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 3,
+    "stem": "（第二章概念题）解释偏差、方差、训练误差、测试误差、贝叶斯误差的概念，并说明它们随模型光滑度变化的趋势。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "偏差与训练误差随光滑度增加单调下降；方差随光滑度增加单调上升；测试误差呈先降后升的 U 形；贝叶斯误差（不可约误差）为水平线，不随光滑度变化。",
+    "translation": "",
+    "explanation": "解析：光滑度越高，模型对样本拟合越好，偏差与训练误差越小，但对方差越敏感；测试误差等于偏差平方、方差与不可约误差之和，先降后升；贝叶斯误差由数据内在噪声决定，不随模型改变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 4,
+    "stem": "（第二章概念题）比较高光滑度模型与低光滑度模型的优缺点，并说明各自更适用的场景。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "高光滑度模型偏差小、训练误差低，但方差大、易过拟合，适合以预测准确为首要目标的场景；低光滑度模型方差小、稳定可解释，但偏差大、易欠拟合，适合以推断解释为首要目标的场景。",
+    "translation": "",
+    "explanation": "解析：优缺点围绕偏差与方差展开。光滑度高适合预测，准确最重要；光滑度低适合推断，能讲明白最好。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 5,
+    "stem": "（第二章概念题）比较参数方法与非参数方法的优缺点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "参数方法计算高效、所需数据少、可解释性强、不易过拟合，但存在模型失配风险，灵活性有限；非参数方法灵活、假设少，但需要大量数据、计算成本高、易过拟合、可解释性差。",
+    "translation": "",
+    "explanation": "解析：参数方法的核心风险是模型失配，例如用线性模型永远拟合不出 U 形关系；非参数方法不对数据分布做强假设，结构更灵活，但代价是数据需求与计算成本更高，且常被视为黑箱。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 6,
+    "stem": "（第二章概念题）简述 K 近邻方法的基本思想，并说明近邻数 k 的大小对决策边界形状的影响。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "K 近邻按最近的 k 个训练观测的多数类别（或均值）做预测；k 越小决策边界越曲折、非线性程度越高、模型越灵活。",
+    "translation": "",
+    "explanation": "解析：k 小时模型只参考极少数近邻，决策边界弯弯曲曲，方差大；k 增大后边界趋于平滑。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 7,
+    "stem": "（第二章应用题）对 College 数据集做探索性分析时，下列 R 操作各起什么作用：`read.csv`、`fix`、`college[,1]`、`college[,-1]`、`summary`、`pairs`、`plot`、按是否私立分组的箱线图、`rep`、`Elite[college$Top10perc > 50] = \"Yes\"`、`as.factor`、`data.frame`、`par(mfrow=c(2,2))`、`hist`？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "依次为读取数据、查看数据、取第一列、去掉第一列、数值汇总、散点图矩阵、绘图、分组对比、新建重复向量、条件筛选赋值、转分类变量、合并列、分割画板、直方图。",
+    "translation": "",
+    "explanation": "解析：`college <- read.csv(\"\")` 读取数据；`fix()` 查看数据；`college[,1]` 取第一列；`college[,-1]` 取除第一列外的所有数据；`summary()` 做数据总结；`pairs()` 两两配对画散点图矩阵；`plot()` 画图；箱线图对比两组数据量；`rep` 重复生成向量用于新建变量；`Elite[college$Top10perc > 50] = \"Yes\"` 做条件筛选；`as.factor()` 把 Elite 转成分类变量；`data.frame(a,b)` 把 b 粘到 a 后面作为最后一列；`par(mfrow=c(2,2))` 分割画板；`hist()` 画直方图。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q008",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 8,
+    "stem": "（第二章应用题）对 Auto 数据集做描述统计时，`na.omit`、`sapply`、`range`、`mean`、`var`、`sd` 各起什么作用？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "`na.omit` 删除含缺失值的行；`sapply` 遍历各列批量计算；`range`、`mean`、`var`、`sd` 分别计算定量变量的取值范围、均值、方差与标准差。",
+    "translation": "",
+    "explanation": "解析：先用 `na.omit()` 删去有缺失值的行，再用 `sapply()` 遍历，对每个定量变量计算取值范围、均值、方差与标准差。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q009",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 9,
+    "stem": "（第二章应用题）对 Boston 数据集做探索性分析时，完成下列任务各用什么 R 函数：数行列数、看变量间关系、新建查尔斯河岸虚拟变量相关计数、求中位数、找最小值所在行、条件计数？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "`dim`（或 `nrow`/`ncol`）、`cor`、散点图与 `table`、`median`、`which.min`、`sum` 配合逻辑筛选。",
+    "translation": "",
+    "explanation": "解析：`dim()` 或 `nrow()`/`ncol()` 回答有多少行、多少列；`cor()` 画散点图并计算相关系数，回答变量间是否有关；`table()` 计算定性变量频次，如数查尔斯河岸附近郊区个数；`median()` 求中位数；`which.min()` 找出最小值在第几行；`sum(Boston$rm > 7)` 筛选并计数，逻辑向量生成是非值后由 `sum` 数出个数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q010",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 10,
+    "stem": "（第三章概念题）在以销售额为响应变量、以电视、广播、报纸投入为预测变量的多元回归中，写出每个变量系数检验对应的零假设，并根据检验结论判断报纸投入是否显著。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "零假设为在其他变量存在的情况下，该变量系数与销售额无关；电视与广播的检验显著，报纸的 p 值不显著，故报纸投入在另两变量存在时对销售额没有显著影响。",
+    "translation": "",
+    "explanation": "解析：关于电视的零假设是存在广播和报纸时电视系数与销售额无关，广播、报纸同理。根据 p 值可证报纸确实无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q011",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 11,
+    "stem": "（第三章概念题）对同一预测变量做简单线性回归与多元线性回归，得到的回归系数是否相同？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不同。简单回归系数与多元回归系数的结果不一样。",
+    "translation": "",
+    "explanation": "解析：多元回归系数是在控制其他变量的条件下估计的，与简单回归的边际估计一般不相等。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q012",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 12,
+    "stem": "（第三章概念题）在线性回归与三次回归的比较中，(a)线性关系下两者的训练与测试表现如何？(b)在未知真实线性程度时，能否判断训练与测试表现的优劣？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)三次回归训练误差小、测试误差大，存在过拟合；(b)未知线性程度时，训练集总是高次拟合更好，但测试集无法判断。",
+    "translation": "",
+    "explanation": "解析：线性关系指的是响应与预测变量间为一次关系而非高次关系。三次回归灵活度更高，训练误差恒更小，但测试表现取决于真实关系，更接近哪一方哪一方更好，故无法预先判断。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q013",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 13,
+    "stem": "（第三章概念题）推导无截距简单线性回归下预测值的加权平均形式，并解释它与帽子矩阵、杠杆作用的关系。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "预测值可写成全体真实观测的加权平均，权重为 $a_{ii'} = x_i x_{i'} / \\sum_j x_j^2$；该权重即帽子矩阵元素，远离中心的点权重更大，因而具有高杠杆作用。",
+    "translation": "",
+    "explanation": "解析：该结论揭示预测的本质不是创造而是拼凑：预测值是把全体真实数据各切一块拼成的新数值。权重矩阵即帽子矩阵，它把 $y$ 变成 $\\hat y$。若某点 $x_{i'}$ 特别大，则权重 $a_{ii'}$ 很大，该点真实值在预测中话语权巨大，稍有变动就会带着整条回归线跑，这就是高杠杆点的数学来源。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q014",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 14,
+    "stem": "（第三章应用题）`plot()` 作用于线性模型对象会生成哪四张诊断图？每张图的作用与看法是什么？结合 Auto 数据说明。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "残差对拟合值图、正态 Q-Q 图、位置尺度图、残差对杠杆图；分别检查线性假设、正态性、同方差性与强影响点；Auto 数据呈先降后升的非线性趋势，存在离群与高杠杆点。",
+    "translation": "",
+    "explanation": "解析：残差对拟合值图检查线性假设，理想为围绕零的随机散布，U 形说明遗漏非线性，Auto 数据先降后升提示需引入二次项；正态 Q-Q 图检查残差正态性，点落对角线为好，Auto 数据大致成立；位置尺度图检查同方差性，喇叭口为异方差，标准化残差平方根随机分布说明方差稳定；残差对杠杆图用库克距离找强影响点，落红线外（如 14 号点）需单独分析。变量间相关系数用 `cor()` 计算。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q015",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 15,
+    "stem": "（第四章概念题）证明：找到使后验概率 $p_k(x)$ 最大的类别 $k$，等价于找到使线性判别函数 $\\delta_k(x)$ 最大的类别 $k$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "后验概率分母与 $k$ 无关，直接让分子最大再取对数即得线性判别函数，故两者等价。",
+    "translation": "",
+    "explanation": "解析：$p_k(x)$ 的分母为全概率求和，与类别 $k$ 无关；直接让分子 $\\pi_k f_k(x)$ 最大，再取对数化简即得 $\\delta_k(x)$，因此最大化后验概率等价于最大化线性判别函数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q016",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 16,
+    "stem": "（第四章概念题）用 K 近邻做预测时，一个测试点需要参考观测集中的多少数据？这与维度灾难有什么关系？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "低维时邻域内有足够观测可参考；维度升高后，固定比例的邻域包含的数据比例按指数下降，高维下邻域几乎为空，即维度灾难。",
+    "translation": "",
+    "explanation": "解析：该题即考察预测一个数据需要看观测集里的多少数据。维度越大，测试点附近出现邻居的概率越接近零，K 近邻找到的邻居实际距离很远，模型效果变差，称为维度灾难。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q017",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 17,
+    "stem": "（第四章概念题）比较线性判别分析与二次判别分析在下列情形下训练集与测试集的表现：(a)真实边界为线性；(b)真实边界为非线性；(c)样本量很大时；(d)能否说灵活模型恒优？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)训练集二次判别分析好、测试集线性判别分析好；(b)训练集与测试集都是二次判别分析好；(c)样本量很大时二次判别分析的预测更好；(d)不能，简单问题用复杂模型只会引入不必要的误差。",
+    "translation": "",
+    "explanation": "解析：真实线性时，二次判别在训练集上靠灵活度占优，测试集上线性判别更接近真实；真实非线性时两边都是二次判别好；大样本下二次判别方差被抵消后预测更好。所谓杀鸡焉用牛刀，用复杂模型拟合简单问题只会引入不必要误差。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q018",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 18,
+    "stem": "（第四章概念题）已知 1 近邻法的训练误差为 0，且训练集与测试集的平均误差为 18%，求其测试误差。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "测试误差为 36%。",
+    "translation": "",
+    "explanation": "解析：1 近邻的训练误差恒为 0（每个训练点最近邻就是自身），由平均误差 18% 可得测试误差为 36%。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q019",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 19,
+    "stem": "（第四章概念题）写出发生比的定义与公式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "发生比是事件发生与不发生的比例，即 $Odds = P/(1-P)$，其中 $P$ 为发生的概率。",
+    "translation": "",
+    "explanation": "解析：发生比的分母是不发生的次数（概率），分子是发生的次数（概率），故公式为发生的概率除以不发生的概率。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q020",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 20,
+    "stem": "（第五章概念题）比较验证集法、K 折交叉验证与留一交叉验证的优缺点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "验证集法计算成本小但单次划分方差大；K 折多次划分取平均，偏差小、结果稳定，但计算成本较大；留一法几乎用全数据训练、偏差最小，但计算成本巨大且验证集过小导致方差可能较高。",
+    "translation": "",
+    "explanation": "解析：原笔记此处把三者的优缺点写反了，此处已据考点与作业核对勘正。验证集法只划分一次，浪费信息且结果随机；K 折每条数据都轮流做验证，数据利用率高、评估稳定；留一法是 $K=n$ 的 K 折，训练集最大故偏差最小，但要训练 $n$ 次且每次只验证一个样本。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q021",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 21,
+    "stem": "（第五章概念题）简述自助法的基本步骤。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "从原始数据有放回地重复抽样生成多个自助样本，在每个样本上拟合模型并预测，最后汇总得到估计及其标准误差。",
+    "translation": "",
+    "explanation": "解析：自助法的核心就是有放回重采样：设定重复次数 $B$，每次抽取与原数据等大的样本并拟合模型，对给定预测点得到 $B$ 个预测值，再计算其标准差作为标准误差估计。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q022",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 22,
+    "stem": "（第五章应用题）`cv.glm` 返回的 `delta` 两个分量各是什么？`glmnet` 对输入数据的格式有什么要求？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "`delta[1]` 为估计的交叉验证误差，`delta[2]` 为带偏差校正的交叉验证误差；`glmnet` 要求预测变量为矩阵格式、响应变量为向量格式。",
+    "translation": "",
+    "explanation": "解析：做 K 折交叉验证时取 `delta[1]` 或 `delta[2]` 均可报告；调用 `glmnet` 前须把预测变量整理成矩阵、响应变量整理成向量，否则报错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q023",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 23,
+    "stem": "（第六章概念题）在最优子集选择、前向逐步选择、后向逐步选择得到的含 $k$ 个变量的模型中，(a)谁的训练误差最小？(b)谁的测试误差最小？(c)判断各嵌套关系陈述的正误。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)最优子集选择的训练误差最小；(b)测试误差无法确定；(c)前向的 $M_k$ 是 $M_{k+1}$ 子集为真，后向的 $M_k$ 是 $M_{k+1}$ 子集为真，其余跨方法与最优子集的嵌套陈述均为假。",
+    "translation": "",
+    "explanation": "解析：最优子集属穷举，训练误差最小；测试误差取决于偏差方差权衡，不确定。前向只加不减、后向只减不加，各自路径内嵌套成立；最优子集在不同规模下分别最优，彼此无关；前向与后向跨方法也不保证嵌套。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch2-6-q024",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch2-6",
+    "groupTitle": "第二至六章习题笔记",
+    "numberInGroup": 24,
+    "stem": "（第六章概念题）约束为 $\\sum |\\beta_j| \\le s$ 的套索回归中，$s$ 增大时训练误差、测试误差、方差、偏差、不可约误差如何变化？约束改为岭回归的 $\\lambda$ 增大时结论有何不同？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "套索中 $s$ 增大等价于 $\\lambda$ 减小，模型变复杂，训练误差稳定减小、测试误差呈 U 形、方差增大、偏差减小、不可约误差不变；岭回归随 $\\lambda$ 增大变化方向恰相反。",
+    "translation": "",
+    "explanation": "解析：$s$ 最大时可碰到最小二乘解，此时训练误差最小；测试集呈 U 形源于偏差方差均衡；$s$ 增大等价于惩罚 $\\lambda$ 减小。岭回归考的是随 $\\lambda$ 增大：训练误差稳定增长（$\\lambda=0$ 即最小二乘）、测试误差 U 形、方差减小、偏差增大、不可约误差不变，与上一题方向相反。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch2-6.md",
+      "group": "第二至六章习题笔记",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch7-10-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch7-10",
+    "groupTitle": "第七至十章习题笔记",
+    "numberInGroup": 1,
+    "stem": "（第七章概念题）验证单结点三次样条在结点 $\\xi$ 处的连续性条件时，基本的求解思路是什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "对结点两侧的三次多项式分别求一阶、二阶导数，再代入 $\\xi$ 验证函数值、一阶导、二阶导左右相等。",
+    "translation": "",
+    "explanation": "解析：就一直求导，然后代入 $\\xi$ 算就完事了：先写出两侧多项式系数，再验证 $f_1(\\xi)=f_2(\\xi)$、$f_1'(\\xi)=f_2'(\\xi)$、$f_1''(\\xi)=f_2''(\\xi)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch7-10.md",
+      "group": "第七至十章习题笔记",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch7-10-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch7-10",
+    "groupTitle": "第七至十章习题笔记",
+    "numberInGroup": 2,
+    "stem": "（第七章概念题）惩罚样条中，当 $\\lambda \\to \\infty$ 与 $\\lambda = 0$ 时解分别是什么？$m=3$ 的极限情形叫什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\lambda \\to \\infty$ 时惩罚积分项必须为零，解退化为多项式拟合，$m=3$ 时称为最小二乘二次多项式；$\\lambda = 0$ 时为插值样条，与 $m$ 的取值无关。",
+    "translation": "",
+    "explanation": "解析：$\\lambda$ 趋于正无穷时，后面的积分项必须为零才能使目标有限，解由惩罚阶数决定；$\\lambda = 0$ 时正则化消失，解为穿过所有数据点的插值样条，和 $m$ 的取值其实无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch7-10.md",
+      "group": "第七至十章习题笔记",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch7-10-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch7-10",
+    "groupTitle": "第七至十章习题笔记",
+    "numberInGroup": 3,
+    "stem": "（第七章概念题）比较两个惩罚阶数不同的样条拟合 $\\hat g_1$ 与 $\\hat g_2$：$\\lambda = 0$ 时训练误差如何？$\\lambda \\to \\infty$ 时阶数与复杂度的关系如何？测试误差能否一概而论？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\lambda = 0$ 时训练误差为 0；$\\lambda \\to \\infty$ 时阶数越高模型越复杂；测试误差总是不确定，无法一概而论。",
+    "translation": "",
+    "explanation": "解析：$\\lambda = 0$ 时两者都是插值样条，训练误差为 0；$\\lambda$ 趋于正无穷时，惩罚阶数越高，极限多项式的阶数越高，模型越复杂；测试误差取决于真实函数，无法预先判定优劣。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch7-10.md",
+      "group": "第七至十章习题笔记",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch7-10-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch7-10",
+    "groupTitle": "第七至十章习题笔记",
+    "numberInGroup": 4,
+    "stem": "（第八章概念题）证明：当提升法的基本学习器为深度 $d=1$ 的回归树（树桩）时，整体模型为加法模型。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "树桩每次分裂只用一个预测变量，每棵树的预测只依赖单个变量，把与同一变量有关的树分别加总即得各变量的单变量函数之和，不含交互项。",
+    "translation": "",
+    "explanation": "解析：$d=1$ 代表每一次分裂都只能使用一个预测变量，于是 $\\hat f^b(x)$ 变成了针对特定变量的函数 $g$；把和 $X_1$ 有关的树全部加起来变成 $f(X_1)$，其余变量同理，整体即为加法模型。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch7-10.md",
+      "group": "第七至十章习题笔记",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch7-10-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch7-10",
+    "groupTitle": "第七至十章习题笔记",
+    "numberInGroup": 5,
+    "stem": "（第八章概念题）写出分类树三种不纯度度量（基尼系数、分类误差、互熵）的公式，并说明其含义。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "基尼系数 $Gini = \\sum_k p_k(1-p_k) = 1-\\sum_k p_k^2$，分类误差 $1-\\max_k p_k$，互熵 $-\\sum_k p_k \\log p_k$；三者都度量结点不纯程度，值越小纯度越高。",
+    "translation": "",
+    "explanation": "解析：原笔记仅记代公式，此处据教材补全。基尼系数衡量样本集纯度，值越小纯度越高；分类误差反映结点中错误分类的比例；互熵衡量预测概率分布与真实分布的差异，值越小预测越准确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch7-10.md",
+      "group": "第七至十章习题笔记",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch7-10-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch7-10",
+    "groupTitle": "第七至十章习题笔记",
+    "numberInGroup": 6,
+    "stem": "（第九章概念题）如何把非线性决策边界化为超平面形式？以含平方项的边界为例说明。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "先令曲线方程等于零得到边界，再把平方项等非线性项统一换元为新变量，边界在新变量下即为超平面。",
+    "translation": "",
+    "explanation": "解析：如把 $x_1^2$ 等统一换元换成新变量 $x, y, z, w$，原非线性方程在新变量下成为线性方程，即超平面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch7-10.md",
+      "group": "第七至十章习题笔记",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch7-10-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch7-10",
+    "groupTitle": "第七至十章习题笔记",
+    "numberInGroup": 7,
+    "stem": "（第九章概念题）写出最优超平面分类规则时，在系数上需要注意什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "超平面的系数与题目表述有关，写分类规则时注意按实际超平面方程改变系数，不能照搬。",
+    "translation": "",
+    "explanation": "解析：超平面方程的系数取决于具体拟合结果，表述分类规则时须与方程一致，若方程形式变化，系数也要相应改变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch7-10.md",
+      "group": "第七至十章习题笔记",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch7-10-q008",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch7-10",
+    "groupTitle": "第七至十章习题笔记",
+    "numberInGroup": 8,
+    "stem": "（第九章应用题）R 语言 `svm` 函数默认使用哪种核？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "默认使用径向基核。",
+    "translation": "",
+    "explanation": "解析：如果在代码里不写 `kernel = \"...\"`，R 语言会默认使用径向基核。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch7-10.md",
+      "group": "第七至十章习题笔记",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch7-10-q009",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch7-10",
+    "groupTitle": "第七至十章习题笔记",
+    "numberInGroup": 9,
+    "stem": "（第十章概念题）证明类内任意两点间距离平方和的平均值等价于所有点到类中心距离平方和的 2 倍，并由此证明 K 均值算法每步迭代都不增加目标值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "由等价关系把目标改写为到中心距离平方和；分配步固定中心、每点取最近中心使该项变小，更新步取类均值使平方和最小，故目标单调下降。",
+    "translation": "",
+    "explanation": "解析：K 均值每一次都想让类内两两距离平方和最小，关注等号右边：迭代第一步类中心不变，把每个点分配到最近的中心，后面的平方项变小，总距离平方和必然减小；第二步固定分类重算类中心，新中心是类内均值，而均值是使各点到该值距离平方和最小的点，任何其他值都会使平方和变大，故目标进一步减小，得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch7-10.md",
+      "group": "第七至十章习题笔记",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch7-10-q010",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch7-10",
+    "groupTitle": "第七至十章习题笔记",
+    "numberInGroup": 10,
+    "stem": "（第十章概念题）系统聚类中，点与点之间、集合与集合之间、集合与点之间各用什么距离？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "点与点之间始终用最短距离（最小相异性）；涉及集合时才用最长距离、最短距离或平均距离等连接方式。",
+    "translation": "",
+    "explanation": "解析：剩下的最长距离、最短距离等是用来处理集合与集合、集合与点之间情形的，点对点直接取相异性即可。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch7-10.md",
+      "group": "第七至十章习题笔记",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-exercises-ch7-10-q011",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-exercises-ch7-10",
+    "groupTitle": "第七至十章习题笔记",
+    "numberInGroup": 11,
+    "stem": "（第十章实验题）做主成分分析与聚类分析时，`apply`、`prcomp`、`biplot`、`kmeans`、`hclust`、`scale` 各起什么作用？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "`apply` 按行或列批量计算；`prcomp` 做主成分分析；`biplot` 可视化主成分结果；`kmeans` 做 K 均值聚类；`hclust` 做系统聚类；`scale` 做标准化。",
+    "translation": "",
+    "explanation": "解析：`apply` 第二个参数为 1 时按行计算，为 2 时按列计算；`prcomp()` 默认对变量中心化，加 `scale=TRUE` 可进一步标准化到均值零方差一；`biplot()` 可视化主成分结果；`kmeans()` 输入为数据与类数 $K$，`nstart` 指定多次随机初始取最优，避免单次随机性；`hclust()` 做系统聚类，`method` 取 `complete`、`average`、`single` 分别为最长、平均、最短距离法；聚类前可用 `scale()` 对变量标准化。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises-ch7-10.md",
+      "group": "第七至十章习题笔记",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 1,
+    "stem": "（2.4.1、2.4.5）在下列四种情况下应选择灵活度更高还是更低的模型：样本量大而预测变量少、样本量小而预测变量多、预测变量与响应变量非线性、误差项方差大？并比较高灵活度与低灵活度模型的优缺点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "依次选灵活度高、低、高、低的模型；高灵活度拟合好但易过拟合，低灵活度稳定但易欠拟合。",
+    "translation": "",
+    "explanation": "解析：样本量大、变量少时选灵活度高；样本量小、变量多时选灵活度低；非线性关系选灵活度高；误差方差大时选灵活度低，否则高灵活度会过拟合方差。高灵活度模型优点是训练集拟合好、偏差与训练误差低，缺点是易过拟合、方差与测试误差高；低灵活度模型优点是不易过拟合、方差低，缺点是易欠拟合、偏差与训练误差高，测试误差视真实情况判断。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 2,
+    "stem": "（2.4.2）画出偏差、方差、训练误差、测试误差、不可约误差随模型灵活度变化的曲线，并解释每条曲线的形状。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "贝叶斯误差为水平线；偏差与训练误差单调递减；方差单调递增；测试误差先降后升。",
+    "translation": "",
+    "explanation": "解析：贝叶斯（不可约）误差由数据内噪声决定，不随模型改变，为水平线。偏差单调递减：光滑度越高拟合越好，偏差越小。训练误差单调递减：光滑度越高训练效果越好。方差单调递增：过大光滑度会拟合噪声，对数据敏感度增加。测试误差先降后升：初期拟合改善使误差减小，之后过拟合使误差增加，且测试误差等于偏差、方差与不可约误差之和，恒大于不可约误差。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 3,
+    "stem": "（3.7.1）回归系数 p 值对应的零假设与备择假设是什么？如何根据 p 值做判定？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "零假设为预测变量 $X_i$ 与响应变量 $Y$ 无关（$\\beta_i = 0$），备择假设为两者有关；p 小于显著性水平则拒绝零假设，否则接受零假设。",
+    "translation": "",
+    "explanation": "解析：零假设即系数为零，备择假设即系数有关。原卷两版均把显著性水平印为 0.5，疑为 0.05 之误，此处据作业与惯例勘正为 0.05：p 小于 0.05 拒绝零假设，p 大于 0.05 接受零假设。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 4,
+    "stem": "（3.7.4）比较线性回归与三次回归的训练误差与测试误差。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "三次回归的训练误差更低；测试误差取决于真实关系更接近线性还是三次。",
+    "translation": "",
+    "explanation": "解析：三次回归灵活度高、拟合效果好，故训练误差低；测试误差要看实际情况更接近哪一方，无法预先判定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 5,
+    "stem": "（4.7.4）什么是 K 近邻中的维度灾难？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "维度越高，测试点附近出现邻居的概率越接近零，K 近邻找到的邻居实际距离很远，模型效果变差，称为维度灾难。",
+    "translation": "",
+    "explanation": "解析：在高维空间中，即使每个维度上取一个看似不小的邻域，该邻域包含的训练观测也极少，局部邻域失去局部意义，K 近邻难以找到足够近的邻居做可靠预测。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 6,
+    "stem": "（4.7.5）真实决策边界为线性和非线性时，线性判别分析与二次判别分析在训练集和测试集上各表现如何？样本量很大时结论如何？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "真实线性时训练集二次判别好、测试集线性判别好；真实非线性时训练集与测试集都是二次判别好；样本量很大时二次判别表现更好。",
+    "translation": "",
+    "explanation": "解析：真实线性时，二次判别靠更高灵活性在训练集上拟合更好，但多估计的参数只增加方差不减少偏差，故测试集上线性判别更好；真实非线性时二次判别更接近真实，两边都更好。样本量很大时，二次判别的方差被大样本抵消，表现更好。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 7,
+    "stem": "（5.4.3）写出 K 折交叉验证的步骤，并比较验证集法与 K 折交叉验证、留一交叉验证与 K 折交叉验证的优缺点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "K 折将数据随机分成 K 个等大子集，轮流取一折验证、其余训练，最后平均 K 次评估结果；验证集法计算小但单次划分偏差大，K 折稳定但计算大；留一法偏差最小但计算巨大且方差可能较高。",
+    "translation": "",
+    "explanation": "解析：步骤为选定 $K$ 并随机分成 $D_1, \\dots, D_K$；每次取一折做测试、其余合并训练并评估；最终取 $K$ 次平均。留一法即 $K=N$ 的 K 折，每次只留一个样本验证。验证集法是随机划分为互不重叠的一套训练测试集。验证集优点是计算消耗小，缺点是单次划分带来偏差；K 折优点是多次拆分减少偏差、每条数据都参与训练与测试，缺点是计算消耗大。留一法优点是利用全部数据点、偏差很小，缺点是计算消耗巨大；K 折相对只需 $K$ 次拆分、测试集更大更符合实际，缺点是可能出现较高方差。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q008",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 8,
+    "stem": "（5.4.4）如何用自助法和 K 折交叉验证估计某预测点处预测结果的标准误差？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "自助法有放回重采样拟合 $B$ 个模型并预测，取 $B$ 个预测值的标准差；K 折轮流拟合 $K$ 个模型并预测，取 $K$ 个预测值的标准差。",
+    "translation": "",
+    "explanation": "解析：自助法：从原始数据有放回抽取 $B$ 个等大自助样本 $D^{(1)}, \\dots, D^{(B)}$，各拟合模型 $M^{(b)}$，对新点 $X_0$ 得预测 $\\hat Y_0^{(1)}, \\dots, \\hat Y_0^{(B)}$ 及均值 $\\bar{\\hat Y}_0$，标准误差为 $SE(\\hat Y_0) = \\sqrt{\\frac{1}{B-1}\\sum_{b=1}^B(\\hat Y_0^{(b)}-\\bar{\\hat Y}_0)^2}$。K 折法：划分 $D_1, \\dots, D_K$，各拟合模型 $M^{(i)}$ 并预测得 $\\hat Y_0^{(1)}, \\dots, \\hat Y_0^{(K)}$ 及均值，标准误差为 $SE(\\hat Y_0) = \\sqrt{\\frac{1}{K-1}\\sum_{k=1}^K(\\hat Y_0^{(k)}-\\bar{\\hat Y}_0)^2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q009",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 9,
+    "stem": "（6.8.1）写出最优子集选择、前向逐步选择、后向逐步选择的做法，并比较三者在含 $k$ 个变量时训练误差、测试误差的大小，以及各嵌套关系是否成立。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最优子集对每种规模穷举取训练误差最小者，前向从空模型逐步加入，后向从全模型逐步删除；训练误差最优子集最小，测试误差无法确定；同方法前后规模嵌套成立，跨方法及最优子集跨规模嵌套不成立。",
+    "translation": "",
+    "explanation": "解析：最优子集对每个规模 $k$ 计算全部组合并选训练集误差最小者；前向从空模型起每步加入使训练误差最小的变量直至规模 $p$；后向从全模型起每步删去使训练误差最小的变量直至空模型。含 $k$ 个变量时训练误差最优子集最小，前向后向不一定得该规模最优；测试误差无法确定。记规模 $k$ 模型为 $M_k$：前向中 $M_k$ 是 $M_{k+1}$ 子集为真，后向中 $M_k$ 是 $M_{k+1}$ 子集为真，最优子集中两者无关，前向的 $M_k$ 与后向的 $M_{k+1}$ 无关，后向的 $M_k$ 与前向的 $M_{k+1}$ 无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q010",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 10,
+    "stem": "（6.8.3）套索回归的约束为 $\\sum |\\beta_j| \\le s$（或惩罚 $RSS + \\lambda\\sum|\\beta_j|$）时，$s$ 增大（约束从严到宽）与 $\\lambda$ 增大（约束从宽到严）时，约束情况、自由度、训练集误差、测试集误差、方差、偏差、不可约误差如何变化？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$s$ 增大时自由度增加、训练误差减小、测试误差 U 形、方差增大、偏差减小、不可约误差不变；$\\lambda$ 增大时变化方向相反。",
+    "translation": "",
+    "explanation": "解析：$s$ 增大即从严格到宽松：自由度增加，训练集误差减小，测试集误差先减后增呈 U 形，方差增大，偏差减小，不可约误差不变。$\\lambda$ 增大即从宽松到严格：自由度降低，训练误差增加，测试误差同样 U 形，方差减小，偏差增大，不可约误差不变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q011",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 11,
+    "stem": "（6.8.4）岭回归的约束为 $\\sum \\beta_j^2 \\le s$（或惩罚 $RSS + \\lambda\\sum\\beta_j^2$）时，$s$ 增大与 $\\lambda$ 增大时各项统计量如何变化？与套索有何不同？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "变化方向与套索一致，但普通自由度恒不变，只有有效自由度随约束变化。",
+    "translation": "",
+    "explanation": "解析：$s$ 增大时约束从严到宽：自由度不变，有效自由度增加，训练误差减小，测试误差 U 形，方差增大，偏差减小，不可约误差不变。$\\lambda$ 增大时方向相反。区别在于岭回归不做变量筛选，普通自由度恒为全变量数，只有有效自由度随惩罚变化。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q012",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 12,
+    "stem": "（7.9.1）三次回归样条在结点处满足什么条件？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "模型为三次多项式，且在结点 $\\epsilon$ 处函数值、一阶导、二阶导左右相等。",
+    "translation": "",
+    "explanation": "解析：即 $f_1(\\epsilon) = f_2(\\epsilon)$，$f_1'(\\epsilon) = f_2'(\\epsilon)$，$f_1''(\\epsilon) = f_2''(\\epsilon)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q013",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 13,
+    "stem": "（8.4.3）写出基尼系数、分类误差、互熵的公式并解释含义。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "基尼系数 $Gini = \\sum_k p_k(1-p_k) = 1-\\sum_k p_k^2$，分类误差 $1-\\max_k p_k$，互熵 $-\\sum_k y_k \\log \\hat p_k$；三者都度量结点不纯或预测偏离，值越小越好。",
+    "translation": "",
+    "explanation": "解析：基尼系数衡量样本集纯度，值越小纯度越高；分类误差反映结点中错误分类的比例；互熵衡量预测概率分布与真实分布的相似程度，值越小预测越准确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-keypoints-q014",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-keypoints",
+    "groupTitle": "课后题考点",
+    "numberInGroup": 14,
+    "stem": "（综合）验证集法、K 折交叉验证、留一交叉验证三者在数据划分上的本质区别是什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "验证集法只做一次划分，K 折做 K 次轮换划分并平均，留一法是每次留一个样本的 N 折特例。",
+    "translation": "",
+    "explanation": "解析：验证集法随机划分一套互不重叠的训练测试集；K 折将数据分成 K 个等大子集轮流验证；留一法每次仅用一个样本验证、其余训练。划分次数与验证集大小决定了三者在偏差、方差与计算成本上的权衡。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "keypoints.md",
+      "group": "课后题考点",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-1-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-1",
+    "groupTitle": "2025 年第 1 次作业",
+    "numberInGroup": 1,
+    "stem": "给出 P 值的定义，并解释零假设与备择假设的含义。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "P 值是在零假设成立的前提下，观测到当前样本数据或更极端结果的概率；零假设代表没有差异或没有效应的情形，备择假设是研究者真正想证明的情形。",
+    "translation": "",
+    "explanation": "解析：P 值全称为概率值。零假设往往代表没有差异或没有效应的情形，例如某药物对血压没有影响；备择假设代表研究者真正想要证明的情况，比如药物能显著降低血压。P 值衡量的是数据与零假设的相容性：如果 P 值很小，说明在零假设成立的前提下出现实际观测数据非常罕见，使人怀疑零假设是否合理。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-1.md",
+      "group": "2025 年第 1 次作业",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-1-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-1",
+    "groupTitle": "2025 年第 1 次作业",
+    "numberInGroup": 2,
+    "stem": "简述 P 值的计算步骤，并以单尾 t 检验为例说明。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "确定零备择假设、选择统计量、计算观测统计量、由零分布求尾概率；单尾 t 检验先算 t 统计量再查表或用软件求尾概率。",
+    "translation": "",
+    "explanation": "解析：步骤为确定零假设和备择假设，如新药与安慰剂对血压影响没有差异 versus 显著不同；选择合适的统计量，均值比较常用 t 检验、分类变量独立性常用卡方检验；根据样本计算观测统计量，如 t 统计量由两组均值差除以标准误差得到；在零假设下统计量服从已知分布，求对应尾概率即 P 值，如双侧 t 检验统计量对应概率 0.02 则 P 为 0.02。单尾 t 检验先计算 t 统计量，再查 t 分布表或用统计软件计算尾概率。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-1.md",
+      "group": "2025 年第 1 次作业",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-1-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-1",
+    "groupTitle": "2025 年第 1 次作业",
+    "numberInGroup": 3,
+    "stem": "解释 P 值的统计意义：它与零假设兼容性、显著性水平、证据强度的关系是什么？P 值能否反映效应大小？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "P 值衡量数据与零假设的兼容性而非零假设成立的概率；P 小于显著性水平则拒绝零假设；P 越小证据越强，但不能反映效应大小与实际意义。",
+    "translation": "",
+    "explanation": "解析：P 值大说明数据与零假设相容、不足以拒绝，P 值小说明不相容、有理由怀疑。实践中常设阈值 0.05：P 小于阈值则拒绝零假设、认为统计显著，P 不小于阈值则暂无证据推翻，但不等于证明零假设为真。P 为 0.05 意味着零假设下有 5% 概率出现同样极端数据，P 为 0.01 更能动摇对零假设的信任。但 P 值不能直接反映效应大小，也不能说明实际意义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-1.md",
+      "group": "2025 年第 1 次作业",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-2-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-2",
+    "groupTitle": "2025 年第 2 次作业",
+    "numberInGroup": 1,
+    "stem": "（原卷题干略，题干据教材与作答整理）在下列四种情况下，应选择光滑度更高还是更低的模型：(a)样本量很大；(b)高维小样本；(c)真实关系非线性；(d)数据噪声大？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)光滑度更高；(b)光滑度更低；(c)光滑度更高；(d)光滑度更低。",
+    "translation": "",
+    "explanation": "解析：(a)样本量很大时，高光滑度模型更贴合数据，拟合效果更好。(b)高维小样本时，低光滑度模型可避免过拟合，提高泛化能力。(c)真实关系非线性时，高光滑度模型更灵活，能更好拟合非线性模式，减少模型假设不当带来的偏差。(d)噪声大时，低光滑度模型对噪声敏感度低，能给出更稳定的预测。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025 年第 2 次作业",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-2-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-2",
+    "groupTitle": "2025 年第 2 次作业",
+    "numberInGroup": 2,
+    "stem": "（原卷题干略，题干据教材与作答整理）判断下列三个案例各属于回归还是分类、推断还是预测，并指出样本量与预测变量：(a)根据公司特征研究首席执行官薪水；(b)根据历史产品特征预测新产品成败；(c)根据各国市场变化预测美元汇率变化。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)回归、推断，n 为 500 家企业，p 为利润、员工数、行业；(b)分类、预测，n 为 20 个历史产品，p 为 10 个变量；(c)回归、预测，n 为全年各周数据，p 为三国市场变化。",
+    "translation": "",
+    "explanation": "解析：(a)目标是由公司特征得到首席执行官薪水这一连续输出，属回归；重在理解关系，属推断。(b)目标是预测新产品成功还是失败这一类别，属分类；重在对新产品做判断，属预测。(c)目标是预测美元百分比变化率这一连续输出，属回归；重在预测未来，属预测。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025 年第 2 次作业",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-2-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-2",
+    "groupTitle": "2025 年第 2 次作业",
+    "numberInGroup": 3,
+    "stem": "（原卷题干略，题干据教材与作答整理）(a)画出偏差平方、方差、训练误差、测试误差、贝叶斯误差随模型光滑度变化的曲线；(b)解释各曲线的变化趋势。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "偏差平方与训练误差单调下降，方差单调上升，测试误差呈 U 形，贝叶斯误差为水平线且测试误差恒不低于它。",
+    "translation": "",
+    "explanation": "解析：偏差平方随光滑度增加单调下降，因为欠拟合减少、拟合越来越接近真实关系；方差单调上升，因为过拟合风险增大；训练误差下降，因为模型越来越贴合训练数据；测试误差先降后升，先由偏差减少主导下降，后由方差增加主导上升；贝叶斯误差为水平线，表示不可约误差，与光滑度无关，测试误差不能低于它。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025 年第 2 次作业",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-2-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-2",
+    "groupTitle": "2025 年第 2 次作业",
+    "numberInGroup": 4,
+    "stem": "（原卷题干略，题干据教材与作答整理）(a)举三个分类问题的实例并说明响应变量、预测变量与目标；(b)举三个回归问题的实例并说明；(c)举三个聚类问题的实例并说明。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)垃圾邮件过滤、医疗诊断、信用卡欺诈检测；(b)房价预测、广告与销售额分析、气候变化建模；(c)电商客户分群、文档分组、生物物种分类。",
+    "translation": "",
+    "explanation": "解析：(a)垃圾邮件过滤响应为邮件类别，预测变量为关键词频率、发件人信誉等，目标主要为预测；医疗诊断响应为肿瘤良恶性，预测变量为影像特征、年龄等，预测与推断兼有但更重预测；欺诈检测响应为交易是否欺诈，预测变量为金额、地点、时间等，主要为预测。(b)房价预测响应为售价，预测变量为面积、地段等，主要为预测；广告分析响应为销售额，预测变量为预算、渠道等，推断更常见；气候建模响应为年均温，预测变量为二氧化碳浓度等，主要为推断。(c)电商分群按购买行为聚类做营销；文档分组按文本内容聚类做管理；物种分类按基因或形态聚类发现新物种。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025 年第 2 次作业",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-2-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-2",
+    "groupTitle": "2025 年第 2 次作业",
+    "numberInGroup": 5,
+    "stem": "（原卷题干略，题干据教材与作答整理）比较高光滑度模型与低光滑度模型的优缺点，并说明什么情况下更需要高光滑度方法、什么情况下更需要低光滑度模型。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "高光滑度灵活、训练误差低但易过拟合、方差高、解释性差；低光滑度稳定、方差低、解释性强但易欠拟合；数据大、信噪比高、重精度时用前者，数据小、噪声大、重解释时用后者。",
+    "translation": "",
+    "explanation": "解析：高光滑度优点是灵活、能捕捉复杂非线性关系、训练误差低，缺点是易过拟合、方差高、解释性差、计算成本高、需更多数据。低光滑度优点是不易过拟合、方差低、稳定、解释性强、计算高效、适合小数据，缺点是可能欠拟合、偏差高、无法捕捉复杂模式。数据量大、信噪比高、预测精度首要且解释性不重要时（如图像语音），或真实关系复杂非线性时，更需要高光滑度；数据量小、信噪比低、需避免过拟合或解释性重要时，更需要低光滑度。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025 年第 2 次作业",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-2-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-2",
+    "groupTitle": "2025 年第 2 次作业",
+    "numberInGroup": 6,
+    "stem": "（原卷题干略，题干据教材与作答整理）解释参数模型与非参数模型的概念，并比较两者的优缺点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "参数模型预设分布形式、用有限参数描述关系；非参数模型不做强假设、复杂度随数据增长；前者高效稳定可解释但有失配风险，后者灵活通用但数据与计算需求大、易过拟合。",
+    "translation": "",
+    "explanation": "解析：参数模型预先假设数据服从特定分布形式并用有限参数描述，复杂度固定；非参数模型不对分布做强假设，结构灵活适应数据，复杂度随数据量增长。参数优点是计算高效、需数据少、小样本稳定、解释性强、不易过拟合，缺点是假设错误则偏差大、灵活性有限、对异常值敏感。非参数优点是灵活、假设少、适用广、数据多时精度可能更高，缺点是需大量数据、计算成本高、易过拟合、解释性差。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025 年第 2 次作业",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-2-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-2",
+    "groupTitle": "2025 年第 2 次作业",
+    "numberInGroup": 7,
+    "stem": "（原卷题干略，题干据教材与作答整理）有 6 个三维观测（类别为红、红、红、绿、绿、红），测试点为原点。(a)计算各观测到测试点的欧氏距离；(b)K 取 1 时预测类别；(c)K 取 3 时预测类别；(d)若贝叶斯边界非线性，应取较大的 K 还是较小的 K？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)各距离约为 3、2、3.16、2.24、1.41、1.73；(b)绿；(c)红；(d)较小的 K。",
+    "translation": "",
+    "explanation": "解析：(b)K 取 1 时最近邻为第 5 个观测，类别为绿。(c)K 取 3 时最近的三个邻居为第 2、5、6 个观测，红占多数，故预测为红。(d)贝叶斯边界非线性时期望 K 较小，小 K 更灵活，更能捕捉非线性边界。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025 年第 2 次作业",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-2-q008",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-2",
+    "groupTitle": "2025 年第 2 次作业",
+    "numberInGroup": 8,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 College 数据集完成下列探索：(a)读入数据；(b)把第一列设为行名并查看；(c)做数值汇总、散点图矩阵、公私立学费箱线图、新建 Elite 变量及学费箱线图、部分变量直方图，并继续探索。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "按读入、行名处理、汇总绘图、构造变量、分组对比的流程完成；结论为例精英大学毕业率更高、生师比多在 10 到 15 之间。",
+    "translation": "",
+    "explanation": "解析：关键代码为读入 `college = read.csv(\"./dataset/College.csv\")`；行名处理 `rownames(college)=college[,1]; fix(college); college=college[,-1]`；汇总 `summary(college)`；散点图矩阵 `pairs(college[,2:10])`；箱线图 `boxplot(Outstate ~ Private, data = college)`；新建变量 `Elite = rep(\"No\", nrow(college)); Elite[college$Top10perc > 50] = \"Yes\"; Elite = as.factor(Elite); college = data.frame(college, Elite)`；直方图用 `par(mfrow = c(2,2))` 分板绘制申请、录取、入学与学费分布。继续探索发现学生与教师比例在 10 到 15 的学校最多，精英大学毕业率高于非精英大学，可能受生源因素影响。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025 年第 2 次作业",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-2-q009",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-2",
+    "groupTitle": "2025 年第 2 次作业",
+    "numberInGroup": 9,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Auto 数据集完成下列探索：(a)读入并处理缺失值，指出定性与定量变量；(b)求定量变量取值范围；(c)求均值与方差；(d)去掉第 10、85 行后重算范围、均值、标准差；(e)画散点图矩阵；(f)哪些变量可用于预测油耗？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "origin 与 name 为定性变量；油耗与车重、排量、马力负相关，与加速度、年份正相关，多数变量可用于预测油耗。",
+    "translation": "",
+    "explanation": "解析：关键代码为 `Auto = read.csv(\"./dataset/Auto.csv\", na.strings = \"?\"); Auto = na.omit(Auto)`；`sapply(Auto[,-c(8,9)], range/mean/var)` 求范围、均值、方差；`Auto2 = Auto[-c(10,85),]` 后重算；`pairs(Auto[,-c(8,9)])` 画散点图矩阵。由散点图看出油耗与车重、排量、马力负相关，与加速度、年份正相关，故大多数变量都与油耗相关、可用于预测。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025 年第 2 次作业",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-2-q010",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-2",
+    "groupTitle": "2025 年第 2 次作业",
+    "numberInGroup": 10,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Boston 数据集完成下列探索：(a)行列数；(b)变量间关系；(c)犯罪率与其他变量的相关性；(d)高犯罪、高税、高师生比郊区分布；(e)临河郊区数；(f)师生比中位数；(g)房价最低郊区；(h)大房间数郊区特征。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "506 行 14 列；房价与房间数正相关、与低收入比例师生比税率负相关；犯罪率与可达性税率等正相关；临河郊区、低师生比中位数、最低房价郊区与大房间郊区特征如解析。",
+    "translation": "",
+    "explanation": "解析：(a)506 行 14 列。(b)房价与房间数正相关，与低收入人群比例、师生比、税率负相关。(c)犯罪率与高速可达性、税率、氮氧化物浓度、非零售用地比例较强正相关，与到就业中心距离、房价、黑人比例负相关。(d)多数城市犯罪率较低，18 个郊区犯罪率超 20，最高超 80，税率在 660 到 680 处现高峰，师生比右偏。(e)用 `sum(Boston$chas == 1)` 计数。(f)用 `median(Boston$ptratio)` 求中位数。(g)中位数最低的郊区为第 399 与 406 行，各项多处较差水平。(h)大房间郊区犯罪率较低、低收入比例较低。关键代码为 `dim`、`pairs`、`cor`、`hist`、`sum` 条件计数与 `subset` 对比。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025 年第 2 次作业",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-3-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-3",
+    "groupTitle": "2025 年第 3 次作业",
+    "numberInGroup": 1,
+    "stem": "（原卷题干略，题干据教材与作答整理）在销售额对电视、广播、报纸的多元回归中，(a)写出各变量 p 值对应的零假设；(b)根据检验结果判断各变量是否显著。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "零假设为在另两变量存在时该变量对销售额无显著影响；电视与广播显著，报纸不显著。",
+    "translation": "",
+    "explanation": "解析：关于电视的零假设是在存在广播和报纸时电视对销售额没有显著影响，广播、报纸同理。电视与广播 p 值远小于 0.05，拒绝零假设，即在另两变量存在时对销售额有显著影响；报纸 p 值大于 0.05，零假设成立，即无显著影响。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025 年第 3 次作业",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-3-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-3",
+    "groupTitle": "2025 年第 3 次作业",
+    "numberInGroup": 2,
+    "stem": "（原卷题干略，题干据教材与作答整理）在含学历定性变量及其与成绩交互项的薪水回归中，(a)四个陈述中哪一个正确；(b)求给定条件下的薪水估计值；(c)交互项系数能否直接说明存在交互作用？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)第 iii 个陈述正确；(b)估计值为 137.1；(c)不能，须看交互项系数的 p 值是否显著。",
+    "translation": "",
+    "explanation": "解析：(a)经比较四个陈述，第 iii 个正确。(b)代入给定条件计算得薪水估计值 137.1。(c)错误，交互项系数的大小不能直接说明二者间是否存在交互作用，必须计算回归系数 p 值才能判断交互项是否统计显著。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025 年第 3 次作业",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-3-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-3",
+    "groupTitle": "2025 年第 3 次作业",
+    "numberInGroup": 3,
+    "stem": "（原卷题干略，题干据教材与作答整理）设真实关系为线性：(a)比较线性回归与三次回归的训练误差；(b)比较两者的测试误差。真实关系未知时：(c)比较训练误差；(d)比较测试误差。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)线性回归训练误差更大；(b)线性回归测试误差更小；(c)线性回归训练误差更大；(d)无法判断。",
+    "translation": "",
+    "explanation": "解析：(a)三次回归更紧密拟合数据，训练误差更小。(b)三次回归过拟合导致测试误差更大，线性回归测试误差更小。(c)三次回归灵活性更高，无论真实关系如何都更贴近数据点，训练误差恒更小。(d)无法判断：真实接近线性则线性回归测试误差更低，真实接近三次则三次回归更低。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025 年第 3 次作业",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-3-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-3",
+    "groupTitle": "2025 年第 3 次作业",
+    "numberInGroup": 4,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Auto 数据拟合油耗对马力的简单回归：(a)判断两者关系、报告拟合优度、相关方向，并预测马力 98 处的油耗及区间；(b)画散点图与回归线；(c)做回归诊断并指出问题。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "马力与油耗显著负相关，决定系数约 0.61，预测值约 24.27；诊断显示存在非线性与异常点，简单线性模型不理想。",
+    "translation": "",
+    "explanation": "解析：(a)回归代码为 `lm.fit <- lm(mpg ~ horsepower, data=Auto)`。F 统计量 599.7 远大于 1 且 p 值近零，拒绝原假设，两者显著相关；决定系数 0.6059，马力解释约 60.59% 的油耗变异，残差标准误 4.906；回归系数为负，故负相关；马力 98 处预测值 24.26708，95% 置信区间约 23.97 到 24.96，预测区间约 14.81 到 34.12。(b)散点图加回归线。(c)四张诊断图显示：残差随拟合值增大向下弯曲，提示非线性；位置尺度图辅助判断方差稳定性；Q-Q 图检验正态性；杠杆图显示存在高杠杆与大残差点。综合判断两者可能非线性，需考虑非线性模型或数据变换。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025 年第 3 次作业",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-3-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-3",
+    "groupTitle": "2025 年第 3 次作业",
+    "numberInGroup": 5,
+    "stem": "（原卷题干略，题干据教材与作答整理）生成模拟数据 $y = 2x + \\epsilon$：(a)拟合无截距的 y 对 x 回归并检验；(b)拟合无截距的 x 对 y 回归并检验；(c)比较两者；(d)按公式手算 t 统计量；(e)证明交换 x、y 后 t 统计量不变并用 R 验证；(f)加截距重做并比较。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)(b)两回归的 t 统计量与 p 值均相同、均拒绝原假设；(d)(e)手算公式与交换不变性成立；(f)加截距后两回归 t 统计量仍相同。",
+    "translation": "",
+    "explanation": "解析：(a)(b)代码为 `lm(y~x+0)` 与 `lm(x~y+0)`，t 统计量 p 值均近零，均拒绝原假设。(c)两者反映同一条直线，t 统计量与 p 值相同，线性关系本身未变。(d)手算公式为 $t = \\sqrt{n-1}\\sum xy/\\sqrt{\\sum x^2\\sum y^2-(\\sum xy)^2}$。(e)由公式对称性，交换 x、y 时 t 统计量不变，R 验证两者相等。(f)加截距后两回归 t 统计量仍然相同。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025 年第 3 次作业",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-3-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-3",
+    "groupTitle": "2025 年第 3 次作业",
+    "numberInGroup": 6,
+    "stem": "（原卷题干略，题干据教材与作答整理）生成 $y = -1 + 0.5x + \\epsilon$（$\\epsilon$ 方差 0.25）：(a)-(c)生成数据并报告长度与真实系数；(d)画散点图；(e)拟合并检验；(f)画最小二乘线与总体回归线；(g)加二次项拟合；(h)(i)改噪声方差为 0.1 与 0.5 重做；(j)比较三组置信区间。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "拟合系数接近真实值负 1 与 0.5，二次项不显著；噪声越小拟合越好、置信区间越窄。",
+    "translation": "",
+    "explanation": "解析：向量 y 长度 100，真实截距负 1、斜率 0.5；散点图呈正斜率线性关系；拟合系数与真值接近，F 统计量大、p 值近零，拒绝零假设。(g)加二次项后拟合度略升，但二次项 p 值不显著。(h)噪声方差降为 0.1 后拟合更好，(i)升为 0.5 后拟合变差。(j)截距置信区间在负 1 附近、斜率区间中心在 0.5 左右，噪声 0.25 的区间窄于 0.5、宽于 0.1。注：原卷 (i) 问代码中响应变量误用 x1 而非 x2，转写保留原样。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025 年第 3 次作业",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-4-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-4",
+    "groupTitle": "2025 年第 4 次作业",
+    "numberInGroup": 1,
+    "stem": "（原卷题干略，题干据作答整理）简述 K 近邻分类与 K 近邻回归的区别。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "K 近邻分类预测离散类别标签，K 近邻回归预测连续数值。",
+    "translation": "",
+    "explanation": "解析：K 近邻分类解决分类问题，输出具体类别，如判断邮件是否垃圾、图片是猫是狗；K 近邻回归解决回归问题，输出具体数字，如预测房价、气温、销售额。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025 年第 4 次作业",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-4-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-4",
+    "groupTitle": "2025 年第 4 次作业",
+    "numberInGroup": 2,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Auto 数据拟合油耗的多元回归：(a)画散点图矩阵；(b)求相关矩阵；(c)拟合全模型并判断关系、显著变量与年份系数的含义；(d)做回归诊断；(e)研究变量间交互作用；(f)对部分变量做变换并比较。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "预测变量与油耗显著相关，车重、排量、年份、产地显著；诊断显示可能非线性并存在异常与高杠杆点；仅车重与排量交互显著；对数变换拟合最好。",
+    "translation": "",
+    "explanation": "解析：(c)全模型 F 统计量远大于 1 且 p 值近零，预测变量与响应变量有关；由 p 值与显著星号知车重、排量、年份、产地显著；年份系数 0.750773，每增一年油耗增加约 0.75，两者正相关。(d)残差图有点远离零值线即异常值，且呈先降后升曲线，提示非线性，第 14 个点杠杆异常高。(e)对油耗、排量、车重、年份做交互拟合，仅车重与排量交互显著。(f)对排量、马力、车重分别做对数、平方根、平方变换，对数变换后决定系数最高、拟合最好。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025 年第 4 次作业",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-4-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-4",
+    "groupTitle": "2025 年第 4 次作业",
+    "numberInGroup": 3,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Carseats 数据拟合销售额对价格、城市位置、店址的回归：(a)拟合模型；(b)解释各系数；(c)写出拟合方程；(d)哪些系数显著；(e)去掉不显著变量重拟合；(f)比较两模型；(g)求置信区间；(h)做回归诊断。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "价格负向显著、美国店址正向显著、城市位置不显著；精简模型拟合稍好；诊断显示存在离群与高杠杆点。",
+    "translation": "",
+    "explanation": "解析：(b)价格系数负且 p 值低，价格每增 1 销售额降约 0.05；城市位置 p 值高、无显著关系；美国店址系数约 1.20 且显著，位于美国销售额增约 1.2。(d)价格与美国店址可拒绝零假设。(e)精简模型为销售额对价格与店址回归。(f)两模型决定系数相同、残差标准误接近，精简模型略低、拟合稍好。(g)用 `confint` 求区间。(h)残差图部分点残差大即离群点，杠杆图部分观测杠杆高。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025 年第 4 次作业",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-4-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-4",
+    "groupTitle": "2025 年第 4 次作业",
+    "numberInGroup": 4,
+    "stem": "（原卷题干略，题干据教材与作答整理）生成共线性模拟数据 $y = 2 + 2x_1 + 0.3x_2 + \\epsilon$：(a)写出函数形式与真实系数；(b)求两预测变量相关并作图；(c)拟合二元回归并检验；(d)(e)分别拟合一元回归并检验；(f)解释结果是否矛盾；(g)加入一个特殊点后重做并诊断。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两预测变量高度相关约 0.84；二元回归中 $x_2$ 不显著而单独回归时两者都显著，源于共线性；新加入的点成为高杠杆点并改变显著性。",
+    "translation": "",
+    "explanation": "解析：(b)相关系数 0.8351212。(c)二元回归系数约为 2.13、1.44、1.01，截距接近真值、斜率偏离较大，仅 $x_1$ 可拒绝零假设。(d)(e)单独回归时两者 p 值均近零，都可拒绝零假设。(f)不矛盾：共线性使联合回归难区分各自影响，单独回归时线性关系更清晰。(g)加入点后二元回归中 $x_1$ 变不显著、$x_2$ 变显著，该点在各模型中都成为高杠杆点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025 年第 4 次作业",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-5-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-5",
+    "groupTitle": "2025 年第 5 次作业",
+    "numberInGroup": 1,
+    "stem": "（原卷题干略，题干据教材与作答整理）由逻辑斯蒂函数 $p(X) = e^{\\beta_0+\\beta_1 X}/(1+e^{\\beta_0+\\beta_1 X})$ 证明发生比公式 $p(X)/(1-p(X)) = e^{\\beta_0+\\beta_1 X}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "由逻辑斯蒂函数得 $1-p(X) = 1/(1+e^{\\beta_0+\\beta_1 X})$，两式相除即得发生比公式，证明完毕。",
+    "translation": "",
+    "explanation": "解析：原卷作答为手写推导，已核对转写。由式一得 $1-p(X) = 1 - e^{\\beta_0+\\beta_1 X}/(1+e^{\\beta_0+\\beta_1 X}) = 1/(1+e^{\\beta_0+\\beta_1 X})$，再用 $p(X)$ 除以 $1-p(X)$，分母相消即得 $e^{\\beta_0+\\beta_1 X}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025 年第 5 次作业",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-5-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-5",
+    "groupTitle": "2025 年第 5 次作业",
+    "numberInGroup": 2,
+    "stem": "（原卷题干略，题干据教材与作答整理）证明：找到使后验概率 $p_k(x)$ 最大的类别 $k$，等价于找到使线性判别函数 $\\delta_k(x)$ 最大的类别 $k$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "后验分母与 $k$ 无关故最大化分子即可；取对数后与 $k$ 无关的常数项可略去，剩下部分恰为线性判别函数，指数单调性保证等价。",
+    "translation": "",
+    "explanation": "解析：原卷作答为手写推导，已核对转写。记 $f_k(x)$ 为正态密度，$p_k(x)$ 分母与 $k$ 无关，故最大化后验等价于最大化 $\\pi_k f_k(x)$；把密度拆成与 $k$ 无关的常数 $C$ 与指数部分，取对数后得 $\\delta_k(x) = x\\mu_k/\\sigma^2 - \\mu_k^2/(2\\sigma^2) + \\log\\pi_k$；指数函数单调递增，故最大化 $\\pi_k f_k(x)$ 等价于最大化 $e^{\\delta_k(x)}$，等价于最大化 $\\delta_k(x)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025 年第 5 次作业",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-5-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-5",
+    "groupTitle": "2025 年第 5 次作业",
+    "numberInGroup": 3,
+    "stem": "（原卷题干略，题干据教材与作答整理）设特征在单位超立方体上均匀分布，每维取 10% 的邻域：(a)一维时平均需要多少数据；(b)二维时需要多少；(c)一百维时需要多少；(d)解释维度灾难；(e)反求包含 10% 数据时每维边长在一维、二维、一百维下各为多少。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)10%；(b)1%；(c)$0.1^{100}$ 近乎零；(d)邻域占比按 $0.1^p$ 指数下降；(e)依次为 0.1、约 0.32、约 0.98。",
+    "translation": "",
+    "explanation": "解析：(a)区间长度 0.1，忽略边界效应，占比即 0.1。(b)矩形面积 0.01，占比 1%。(c)超立方体体积 $0.1^{100}$，几乎为零。(d)随维度增加，固定比例邻域的数据占比指数下降，高维下邻域几乎不含训练观测，K 近邻找不到足够近的邻居。(e)设边长为 $l$，则 $l^p = 0.1$，故 $l = 0.1^{1/p}$：一维 0.1，二维约 0.316，一百维约 0.977。维度越高每维区间必须越大，高维下邻域几乎覆盖整个空间，失去局部意义。注：原卷公式在提取中丢失，数值据标准计算补全。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025 年第 5 次作业",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-5-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-5",
+    "groupTitle": "2025 年第 5 次作业",
+    "numberInGroup": 4,
+    "stem": "（原卷题干略，题干据教材与作答整理）(a)真实边界为线性时，线性判别与二次判别在训练集和测试集上各表现如何；(b)真实边界为非线性时如何；(c)样本量增大时相对表现如何变化；(d)判断灵活模型恒优的说法是否正确。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)训练集二次判别好、测试集线性判别好；(b)两边都是二次判别好；(c)样本量大时二次判别相对更好；(d)说法错误。",
+    "translation": "",
+    "explanation": "解析：(a)真实线性时二次判别多估计的参数只增方差不减偏差，训练集上过拟合占优，测试集上线性判别更好。(b)真实非线性时二次判别假设更符合真实，训练测试都更好。(c)二次判别更灵活，小样本时方差大而不如线性判别，随样本增加拟合改善、方差被抵消，相对更好。(d)错误：样本少时灵活方法的方差导致过拟合，测试错误率高于线性判别。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025 年第 5 次作业",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-5-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-5",
+    "groupTitle": "2025 年第 5 次作业",
+    "numberInGroup": 5,
+    "stem": "（原卷题干略，题干据教材与作答整理）1 近邻法在训练集与测试集上的平均误差为 18%，逻辑斯蒂回归的测试误差为 30%，应选择哪种方法？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "应选择逻辑斯蒂回归。",
+    "translation": "",
+    "explanation": "解析：模型好坏看测试误差。1 近邻训练误差恒为 0，由平均误差 18% 得测试误差 36%，大于逻辑斯蒂回归的 30%，故选逻辑斯蒂回归。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025 年第 5 次作业",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-5-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-5",
+    "groupTitle": "2025 年第 5 次作业",
+    "numberInGroup": 6,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Weekly 数据完成下列分析：(a)数值汇总与相关性；(b)拟合方向对全部滞后与成交量的逻辑回归并找显著变量；(c)全数据预测并列表；(d)以 2009 年为界划分训练测试，用显著变量拟合并评估；(e)(f)(g)用线性判别、二次判别、1 近邻重做；(h)比较；(i)尝试改进。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "仅二阶滞后显著；逻辑回归与线性判别总体准确率最高约 62.5%，扩展方法未能超越。",
+    "translation": "",
+    "explanation": "解析：(a)年份与成交量明显相关，其余模式不明显。(b)仅二阶滞后 p 值小于 0.05，为显著预测变量。(c)全数据预测在实际上涨时多正确、实际下跌时多错误。(d)2009 年前训练、后测试，显著变量模型总体准确率约 62.5%。(e)(f)(g)三法中逻辑回归与线性判别并列最好。(i)尝试滞后交互的逻辑回归、加非线性变换的二次判别与 5 近邻，准确率都不如原始两法。关键代码为 `glm`、`lda`、`qda`、`knn` 配合训练测试划分与混淆矩阵。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025 年第 5 次作业",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-5-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-5",
+    "groupTitle": "2025 年第 5 次作业",
+    "numberInGroup": 7,
+    "stem": "（原卷题干略，题干据教材与作答整理）由 Auto 油耗中位数构造二分类变量后：(a)构造变量；(b)探索变量间关系；(c)按年份奇偶划分训练测试；(d)(e)(f)用线性判别、二次判别、逻辑回归拟合并报告测试误差；(g)用不同 K 的近邻法拟合并选优。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "线性判别测试误差约 12.6%，二次判别约 13.2%，逻辑回归约 12.1%，近邻法 K 取 3 时最好约 13.7%。",
+    "translation": "",
+    "explanation": "解析：(a)中位数二分构造 0/1 变量。(b)散点图效果不佳，箱线图显示气缸、排量、马力、车重对分类有影响。(c)偶数年训练、奇数年测试。(d)(e)(f)三法测试误差分别约 12.6%、13.2%、12.1%。(g)K 取 1、3、5、7、9 时误差分别约 15.4%、13.7%、14.8%、14.8%、15.9%，故 K 取 3 最好。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025 年第 5 次作业",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-5-q008",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-5",
+    "groupTitle": "2025 年第 5 次作业",
+    "numberInGroup": 8,
+    "stem": "（原卷题干略，题干据教材与作答整理）(a)写输出 8 的函数；(b)写幂函数并求 3 的 8 次方；(c)再求三组幂；(d)改写为返回值的函数；(e)画平方函数在普通与对数刻度下的图像；(f)写通用绘图函数并画立方。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "依次定义 `Power`、`Power2`、`Power3` 与 `PlotPower` 函数并运行作图，平方曲线在双对数刻度下呈直线。",
+    "translation": "",
+    "explanation": "解析：(a)`Power` 输出 8。(b)`Power2(x,a)` 输出 $x^a$，求 3 的 8 次方。(c)求 10 的 3 次方、8 的 17 次方、131 的 3 次方。(d)`Power3` 用 `return` 返回结果。(e)对 1 到 10 画普通、x 对数、y 对数、双对数四张平方图。(f)`PlotPower(x,a)` 通用绘制 $y = x^a$，演示画立方曲线。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025 年第 5 次作业",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-6-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-6",
+    "groupTitle": "2025 年第 6 次作业",
+    "numberInGroup": 1,
+    "stem": "（原卷题干略，题干据教材与作答整理）(a)写出 K 折交叉验证估计测试误差的步骤；(b)比较 K 折与验证集法的优劣、K 折与留一法的优劣。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "K 折轮换验证取平均估计测试误差；相对验证集法利用率高、结果稳定但计算大，相对留一法计算小、权衡好但估计略有偏且结果随划分变化。",
+    "translation": "",
+    "explanation": "解析：(a)将数据分成 K 个等大子集，轮流取一折验证、其余训练，重复 K 次，测试误差取 K 次均方误差的平均。(b)相对验证集法：优点是数据利用率高、多次训练取平均使评估稳定，缺点是需训练 K 次、计算复杂。相对留一法：优点是只训练 K 次而非 n 次、偏差方差权衡更合理（留一验证集太小、方差大），缺点是训练集略少致估计精度略低、随机划分使结果略有变化。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-6.md",
+      "group": "2025 年第 6 次作业",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-6-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-6",
+    "groupTitle": "2025 年第 6 次作业",
+    "numberInGroup": 2,
+    "stem": "（原卷题干略，题干据教材与作答整理）如何用自助法估计给定预测点处预测结果的标准差？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "有放回重采样生成 B 个自助样本，各拟合模型并预测，取 B 个预测值的标准差为标准差估计。",
+    "translation": "",
+    "explanation": "解析：设定较大的重采样次数 B，从原始数据有放回抽取 B 个等大自助样本，每个样本重拟合模型并计算给定点预测值，得到 B 个预测值后算其标准差或均方根误差，作为预测标准差的估计，反映样本随机性导致的不确定性。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-6.md",
+      "group": "2025 年第 6 次作业",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-6-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-6",
+    "groupTitle": "2025 年第 6 次作业",
+    "numberInGroup": 3,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Default 数据拟合违约对收入与余额的逻辑回归：(a)拟合模型；(b)写自助函数估计两系数；(c)用自助包重复估计标准误；(d)比较两种标准误。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "模型拟合显著；自助估计与模型输出的标准误相差不大。",
+    "translation": "",
+    "explanation": "解析：(a)代码为 `glm(default~income+balance, family=binomial)`。(b)自助函数在给定下标子集上重拟合并返回两系数。(c)用 `boot` 包重复 100 次（附录代码作 50 次）估计标准误。(d)两种方式得到的标准误差估计相差不大。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-6.md",
+      "group": "2025 年第 6 次作业",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-6-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-6",
+    "groupTitle": "2025 年第 6 次作业",
+    "numberInGroup": 4,
+    "stem": "（原卷题干略，题干据教材与作答整理）生成二次关系模拟数据：(a)报告样本量、维数与方程；(b)画散点图并讨论；(c)用留一法比较一到四次多项式的误差；(d)换随机种子重做并解释；(e)选最优模型；(f)用回归显著性验证。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "n 为 100、p 为 2，真模型为二次；留一误差以二次模型最低且与种子无关；显著性检验仅线性和二次项显著，一致。",
+    "translation": "",
+    "explanation": "解析：(a)n 是 100，p 是 2，方程为 $y = x - 2x^2 + \\epsilon$。(b)散点图呈开口向下的抛物线趋势，与真模型吻合，噪声使点云离散。(c)一到四次多项式的留一误差中二次最低。(d)换种子结果一样，因为留一法共 n 折、划分确定，不受种子影响。(e)二次模型误差最低，与真函数形式相符。(f)线性与二次项 p 值显著、三四次项不显著，与交叉验证一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-6.md",
+      "group": "2025 年第 6 次作业",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-6-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-6",
+    "groupTitle": "2025 年第 6 次作业",
+    "numberInGroup": 5,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Boston 房价中位数：(a)求均值；(b)求均值标准误并解释；(c)用自助法估计均值标准误并比较；(d)给出自助区间并与 t 检验比较；(e)(f)求中位数并用自助估计其标准误；(g)(h)求十分位数并用自助估计其标准误。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "均值标准误约 0.41，自助估计与公式及 t 检验都接近；中位数与十分位数的自助标准误分别约 0.36 与 0.49，估计稳定。",
+    "translation": "",
+    "explanation": "解析：(b)标准误为标准差除以根号样本量，含义为重复抽样时样本均值约在正负 0.41 内波动。(c)自助 1000 次的估计与公式结果大致相同。(d)均值加减两倍自助标准误的区间与 t 检验相差不大。(e)(f)中位数的自助标准误约 0.36，估计稳定。(g)(h)十分位数的自助标准误约 0.49，估计稳定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-6.md",
+      "group": "2025 年第 6 次作业",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-7-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-7",
+    "groupTitle": "2025 年第 7 次作业",
+    "numberInGroup": 1,
+    "stem": "（原卷题干略，题干据教材与作答整理）在最优子集、前向、后向选择得到的含 k 个变量的模型中：(a)谁的训练误差最小；(b)谁的测试误差最小；(c)判断五个嵌套陈述的正误。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)最优子集训练误差最小；(b)无法确定；(c)同方法前后规模嵌套两句为真，其余三句为假。",
+    "translation": "",
+    "explanation": "解析：(a)最优子集在全部含 k 个变量的模型中挑训练误差最小者，前向后向只探索一小部分，故两者训练误差大于等于最优子集。(b)测试误差取决于偏差方差权衡与数据偶然性，三者选出的变量集合不同，训练误差小不保证测试误差小，不存在必然优劣。(c)前向只加不减、后向只减不加，各自路径内嵌套为真；跨方法路径不同不保证嵌套；最优子集在不同规模分别最优但不要求嵌套，故后三句为假。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-7.md",
+      "group": "2025 年第 7 次作业",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-7-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-7",
+    "groupTitle": "2025 年第 7 次作业",
+    "numberInGroup": 2,
+    "stem": "（原卷题干略，题干据教材与作答整理）套索约束 $\\sum|\\beta_j| \\le s$ 中 s 从 0 开始增大时，(a)训练误差、(b)测试误差、(c)方差、(d)偏差、(e)不可约误差各呈现哪种趋势（备选：倒 U 形、U 形、稳定增长、稳定减小、保持不变）？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)稳定减小；(b)U 形先减后增；(c)稳定增长；(d)稳定减小；(e)保持不变。",
+    "translation": "",
+    "explanation": "解析：(a)s 为 0 时只能预测常数、训练误差最大，s 增大约束放松、拟合改善，足够大时等价于最小二乘，训练误差不断减少。(b)s 小时欠拟合测试误差高，增大后拟合改善而下降，继续增大则过拟合而上升，呈 U 形。(c)模型由常数变为多变量，对训练样本更敏感，方差稳定增长。(d)模型越来越逼近真实关系，系统偏差稳定减小。(e)不可约误差来自随机噪声，与模型及 s 无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-7.md",
+      "group": "2025 年第 7 次作业",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-7-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-7",
+    "groupTitle": "2025 年第 7 次作业",
+    "numberInGroup": 3,
+    "stem": "（原卷题干略，题干据教材与作答整理）岭回归惩罚 $\\lambda$ 从 0 开始增大时，(a)训练误差、(b)测试误差、(c)方差、(d)偏差、(e)不可约误差各呈现哪种趋势（备选项同上题）？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)稳定增长；(b)U 形先减后增；(c)稳定减小；(d)稳定增长；(e)保持不变。",
+    "translation": "",
+    "explanation": "解析：(a)$\\lambda$ 为 0 时取最小二乘估计、训练误差最小，增大后惩罚变强、系数收缩、拟合能力下降，训练误差稳定上升。(b)$\\lambda$ 为 0 时过拟合测试误差高，增大后收缩降低复杂度、测试误差下降，过大则欠拟合而上升，呈 U 形。(c)系数被收缩向零，对训练数据敏感度下降，方差减小，趋于无穷时接近零。(d)模型越来越简单、逼近能力下降，偏差上升，趋于无穷时只预测常数、偏差最大。(e)不可约误差与模型及 $\\lambda$ 无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-7.md",
+      "group": "2025 年第 7 次作业",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-7-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-7",
+    "groupTitle": "2025 年第 7 次作业",
+    "numberInGroup": 4,
+    "stem": "（原卷题干略，题干据教材与作答整理）设两自变量完全相同：(a)写出岭回归目标函数并代入条件；(b)证明最优解处两系数相等；(c)写出套索目标函数；(d)分析套索最优解的情形。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "岭回归目标对称故两系数相等；套索等误差线与菱形约束边平行，最优解不唯一，全体满足线性关系的系数组合都是最优解。",
+    "translation": "",
+    "explanation": "解析：(a)(b)两自变量相同使模型与惩罚项对称，交换两系数目标不变，故最小化解必满足两者相等，体现岭回归给高度相关变量相似系数。(c)(d)代入条件后目标化简，只要满足线性关系平方误差即最小；套索菱形约束下等误差斜线与菱形边平行，相切线段上所有点都是最优解：全体解满足该线性关系，正负情形下最优解分别落在第一、三象限边界上。注：原卷公式在提取中丢失，推导结构转写原卷，公式据标准形式补全。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-7.md",
+      "group": "2025 年第 7 次作业",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-7-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-7",
+    "groupTitle": "2025 年第 7 次作业",
+    "numberInGroup": 5,
+    "stem": "（原卷题干略，题干据教材与作答整理）(a)设响应为 10、惩罚为 1，画出单变量岭回归目标函数并标出理论最优解；(b)对三组响应与惩罚组合画出单变量套索目标函数并验证理论最优解分别为 1、负 1、0。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)最优解为 5，图像最低点正在此处；(b)三组最优解分别为 1、负 1、0，与图像一致。",
+    "translation": "",
+    "explanation": "解析：(a)目标为平方误差加二次惩罚，理论最优解为响应除以一加惩罚，即 5，图像最低点正在此处。(b)三组参数下由软阈值公式得理论最优解分别为 1、负 1、0，与三张图像的最低点一致。关键代码为构造系数网格、计算目标函数、绘图并标出最优点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-7.md",
+      "group": "2025 年第 7 次作业",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-7-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-7",
+    "groupTitle": "2025 年第 7 次作业",
+    "numberInGroup": 6,
+    "stem": "（原卷题干略，题干据教材与作答整理）生成三次多项式模拟数据：(a)(b)生成自变量、噪声与响应；(c)做十次多项式最优子集选择并用三种准则选优；(d)用前向后向重做；(e)用交叉验证套索拟合；(f)改真模型为七次单项后重做最优子集与套索。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "三种准则选出的最优子集都以真实变量为核心且系数接近真值；套索同样选中真实变量；七次单项下各法都找回七次项。",
+    "translation": "",
+    "explanation": "解析：(c)按 Cp、BIC、调整决定系数选出的最优模型分别含 4、3、4 个变量，前两者选一次到三次项，后者选一到三次项中部分，系数都接近真值 1、2、3、4。(d)前向后向各准则下也以真实变量为核心，个别准则多选极小项。(e)交叉验证套索选出一到三次项及个别高次小系数项。(f)真模型改为截距加七次项后，BIC 只留下七次项，Cp 与调整决定系数多选极小项但都以七次项为核心、系数接近真值，套索仅保留七次项，与真实模型一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-7.md",
+      "group": "2025 年第 7 次作业",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-7-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-7",
+    "groupTitle": "2025 年第 7 次作业",
+    "numberInGroup": 7,
+    "stem": "（原卷题干略，题干据教材与作答整理）将 College 数据对半分为训练测试，对申请人数：(a)划分数据；(b)拟合最小二乘并报告测试误差；(c)交叉验证岭回归并报告；(d)交叉验证套索并报告；(e)交叉验证主成分回归并报告；(f)交叉验证偏最小二乘并报告；(g)比较各模型测试决定系数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最小二乘测试误差约 141 万，岭回归约 150 万，套索约 148 万，主成分回归约 148 万，偏最小二乘约 143 万；各模型测试决定系数都在 0.9 左右，偏最小二乘略高。",
+    "translation": "",
+    "explanation": "解析：(c)岭回归最优惩罚约 28.48。(d)套索最优惩罚约 12.33，非零系数 15 个（含截距）；注原卷未附本问代码，仅有结论。(e)主成分回归最优成分数 16。(f)偏最小二乘最优成分数 8。(g)各模型测试决定系数都在 0.9 左右、预测效果较好，偏最小二乘略高于其他模型。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-7.md",
+      "group": "2025 年第 7 次作业",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-7-q008",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-7",
+    "groupTitle": "2025 年第 7 次作业",
+    "numberInGroup": 8,
+    "stem": "（原卷题干略，题干据教材与作答整理）生成 20 维模拟数据（6 个真零系数）：(a)(b)生成数据并划分 100 个训练样本；(c)拟合最优子集并画训练误差曲线；(d)画测试误差曲线；(e)解释最优点；(f)检查最优模型的选变量情况；(g)画系数误差曲线并比较两个最优点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "测试误差在 13 个变量处最小；该模型找回 13 个非零真变量、排除全部零变量；系数误差在 16 个变量处最小，说明系数拟合最优不等于测试误差最优。",
+    "translation": "",
+    "explanation": "解析：(e)13 个变量时测试误差最小：小模型偏差大、捕捉不住信号，大模型方差大、易过拟合噪声。(f)该模型在 6 个真零变量中排除全部，在 14 个非零变量中找出 13 个，仅错排一个。(g)系数误差在 16 个变量处最小，而测试误差在 13 个变量处最小，说明对真实系数的更优拟合不意味着更低的测试误差。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-7.md",
+      "group": "2025 年第 7 次作业",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-8-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-8",
+    "groupTitle": "2025 年第 8 次作业",
+    "numberInGroup": 1,
+    "stem": "（原卷题干略，题干据教材与作答整理）设单结点三次样条 $f(X) = \\beta_0 + \\beta_1 X + \\beta_2 X^2 + \\beta_3 X^3 + \\beta_4 (X-\\xi)_+^3$：(a)写出 $X \\le \\xi$ 一侧的多项式系数；(b)写出 $X > \\xi$ 一侧的系数；(c)验证结点处函数值连续；(d)验证一阶导连续；(e)验证二阶导连续。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两侧系数如解析，代入 $\\xi$ 验证函数值、一阶导、二阶导左右相等，样条条件成立。",
+    "translation": "",
+    "explanation": "解析：原卷作答为手写推导，已读图核对转写。(a)$X \\le \\xi$ 时截断项为零，$f_1(X) = \\beta_0 + \\beta_1 X + \\beta_2 X^2 + \\beta_3 X^3$，系数依次为四个贝塔。(b)$X > \\xi$ 时展开 $(X-\\xi)^3$，合并得 $f_2$ 系数为 $a_2 = \\beta_0-\\beta_4\\xi^3$、$b_2 = \\beta_1+3\\beta_4\\xi^2$、$c_2 = \\beta_2-3\\beta_4\\xi$、$d_2 = \\beta_3+\\beta_4$。(c)代入 $\\xi$ 得 $f_1(\\xi) = f_2(\\xi) = \\beta_0+\\beta_1\\xi+\\beta_2\\xi^2+\\beta_3\\xi^3$。(d)求导后代入，两侧一阶导都等于 $\\beta_1+2\\beta_2\\xi+3\\beta_3\\xi^2$。(e)二阶导两侧都等于 $2\\beta_2+6\\beta_3\\xi$，故连续。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-8.md",
+      "group": "2025 年第 8 次作业",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-8-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-8",
+    "groupTitle": "2025 年第 8 次作业",
+    "numberInGroup": 2,
+    "stem": "（原卷题干略，题干据教材与作答整理）设分段函数在 $X < 1$ 时为 $1+X$、在 $X \\ge 1$ 时为 $1+X-2(X-1)^2$，用 R 画出 $X$ 在负 2 到 2 之间的拟合曲线并标出转折点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "曲线在 $X=1$ 左侧为直线、右侧开口向下，$X=1$ 处连续，转折点标红线示出。",
+    "translation": "",
+    "explanation": "解析：关键代码为定义 `fit_curve` 分段函数，在 500 个网格点上求值并连线，红色虚线标 $X=1$。图像显示左侧直线上升、右侧先升后降，转折点处函数连续。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-8.md",
+      "group": "2025 年第 8 次作业",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-8-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-8",
+    "groupTitle": "2025 年第 8 次作业",
+    "numberInGroup": 3,
+    "stem": "（原卷题干略，题干据教材与作答整理）设基函数 $b_1$、$b_2$ 为分段示性函数组合，回归系数为 1、1、3，用 R 画出拟合曲线并标出转折点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "按基函数定义与系数构造回归函数并连线作图，转折点处标红绿虚线。",
+    "translation": "",
+    "explanation": "解析：关键代码为定义 $b_1$、$b_2$ 与回归函数 `beta_0 + beta_1*b1 + beta_2*b2`，在网格上求值连线，$X=1$、$X=2$ 处标虚线。注：原卷作图范围取负 2 到 2，该范围内 $b_2$ 恒为零，曲线实际只反映截距与 $b_1$ 部分，转写保留原样。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-8.md",
+      "group": "2025 年第 8 次作业",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-8-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-8",
+    "groupTitle": "2025 年第 8 次作业",
+    "numberInGroup": 4,
+    "stem": "（原卷题干略，题干据教材与作答整理）设两条惩罚样条惩罚阶数不同：(a)$\\lambda \\to \\infty$ 时谁的训练误差更小；(b)谁的测试误差更小；(c)$\\lambda = 0$ 时两者训练与测试误差如何？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)高阶惩罚的训练误差更小；(b)原卷作低阶惩罚的测试误差更小，但结论存疑，严格说无法一概而论；(c)两者相同。",
+    "translation": "",
+    "explanation": "解析：原卷作答为手写，已读图核对。(a)$\\lambda$ 趋于无穷时正则化主导，高阶惩罚的极限多项式阶数更高、更灵活，故训练误差更小。(b)原卷称低阶者测试误差更小，但其理由把更灵活与更平滑混为一谈；测试误差取决于真实函数，严格说无法预先判定，此处保留原卷结论并注存疑。(c)$\\lambda = 0$ 时正则化消失，两者都是插值样条，训练与测试误差都相等。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-8.md",
+      "group": "2025 年第 8 次作业",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-8-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-8",
+    "groupTitle": "2025 年第 8 次作业",
+    "numberInGroup": 5,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Boston 数据研究氮氧化物浓度与距离的关系：(a)拟合三次多项式并作图；(b)拟合一到十次多项式并画误差曲线；(c)十折交叉验证选最优阶数；(d)拟合四自由度样条；(e)拟合三到十六自由度样条并画误差曲线；(f)交叉验证选最优自由度。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "交叉验证选出的最优多项式阶数为 4，最优样条自由度为 12；自由度增加时训练误差下降、交叉验证误差先降后升。",
+    "translation": "",
+    "explanation": "解析：(a)三次多项式拟合并叠加红线。(b)一到十次拟合叠图，误差随阶数下降。(c)十折交叉验证误差先降后升，最小在 4 阶。(d)四自由度样条各项显著，除极端值外拟合良好。(e)三到十六自由度叠图，误差下降渐缓，过高有过拟合风险。(f)交叉验证误差在自由度 12 处最小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-8.md",
+      "group": "2025 年第 8 次作业",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-8-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-8",
+    "groupTitle": "2025 年第 8 次作业",
+    "numberInGroup": 6,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 College 数据研究州外学费：(a)前向选择并用三种准则选最优规模；(b)用所选变量拟合广义加法模型并作图；(c)报告测试误差与决定系数；(d)判断哪些变量呈非线性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "三种准则分别选 14、13、15 个变量，取 13 个变量的模型；测试决定系数约 0.78；支出、生师比、博士比例等呈非线性。",
+    "translation": "",
+    "explanation": "解析：(a)按 Cp、BIC、调整决定系数最优规模分别为 14、13、15，为减少过拟合取最少的 13 个变量。(b)对半划分训练测试，拟合 13 变量广义加法模型并分板作图。(c)测试决定系数约 0.782，解释约 78.2% 方差。(d)由平滑项图像与非参数效应方差分析知：支出强非线性，随支出快升后趋平；生师比较显著非线性；博士与终身教职比例存在非线性。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-8.md",
+      "group": "2025 年第 8 次作业",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-8-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-8",
+    "groupTitle": "2025 年第 8 次作业",
+    "numberInGroup": 7,
+    "stem": "（原卷题干略，题干据教材与作答整理）生成二元线性模拟数据并演示后向拟合：(a)生成数据；(b)初始化系数；(c)-(e)交替拟合偏残差并迭代 1000 次、画系数轨迹；(f)与最小二乘比较；(g)什么情况下一次迭代即得较好近似？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "后向拟合系数收敛到最小二乘解；两预测变量不相关时一次迭代即得较好近似。",
+    "translation": "",
+    "explanation": "解析：(a)真模型为截距负 0.3、斜率 1.2 与 0.36。(b)-(e)固定其一、拟合偏残差更新另一，交替迭代并画三条系数轨迹。(f)轨迹收敛到的水平虚线恰为最小二乘系数，两者一致。(g)当两预测变量不相关时，一次迭代就足以获得较好近似。注：原卷本问公式在提取中丢失，结论据教材标准表述补全。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-8.md",
+      "group": "2025 年第 8 次作业",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 1,
+    "stem": "（原卷题干略，题干据教材与作答整理）证明：当提升法的基本学习器为树桩时，整体模型为加法模型。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "树桩每次只用一个变量划分，每棵树只依赖单个变量，加总后为各变量单变量函数之和，不含交互项。",
+    "translation": "",
+    "explanation": "解析：树桩在一条路径上只做一次单变量划分，预测只依赖某个单一特征，为该特征的分段常数函数；代回提升输出求和式，把同一变量的树合并，整体即纯加法模型。树桩只能刻画主效应，更深的树沿不同特征多次划分才会引入交互。注：原卷公式在提取中丢失，推导结构转写原卷，公式据标准形式补全。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 2,
+    "stem": "（原卷题干略，题干据教材与作答整理）用 R 画出基尼系数、分类误差、交叉熵随正类概率变化的曲线并比较。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "三条曲线都在 0.5 处取最大、两端取零，交叉熵最高、分类误差最低，基尼居中。",
+    "translation": "",
+    "explanation": "解析：关键代码为在 0 到 1 网格上计算 $2p(1-p)$、$\\min(p,1-p)$、$-[p\\log p+(1-p)\\log(1-p)]$ 并连线，端点处把非有限值置零。三者形状相似，都是不纯度度量，越大越不纯。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 3,
+    "stem": "（原卷题干略，题干据教材与作答整理）十棵树给出十个正类概率，其中 6 个大于 0.5、平均为 0.45：用多数投票法与平均概率法分类结果各是什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "多数投票法判为红，平均概率法判为绿。",
+    "translation": "",
+    "explanation": "解析：多数投票法下大于 0.5 的有 6 个、多数为红，故判红；平均概率 0.45 小于 0.5，故判绿。两种汇总方式结论不同。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 4,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Carseats 数据预测销售额：(a)对半划分训练测试；(b)拟合回归树并报告测试误差；(c)交叉验证剪枝并比较；(d)装袋法拟合并报告变量重要性；(e)随机森林拟合并扫描调参。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "回归树测试误差约 4.38，剪枝后约 4.45，装袋法约 2.53，随机森林约 3.25；货架位置与价格最重要。",
+    "translation": "",
+    "explanation": "解析：(b)回归树测试均方误差约 4.383。(c)十折交叉验证选最优树规模并剪枝，测试误差约 4.453，剪枝未降低误差。(d)装袋法测试误差约 2.533，货架位置与价格最重要。(e)随机森林测试误差约 3.253，同样两者最重要；调参扫描显示每次分裂候选变量数增大时测试误差逐渐减小，在取全变量时最小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 5,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 OJ 数据预测购买品牌：(a)划分 800 个训练样本；(b)拟合分类树并报告所用变量、训练误差与叶结点数；(c)(d)解读树结构；(e)报告测试误差；(f)-(i)交叉验证并剪枝；(j)(k)比较剪枝前后训练与测试误差。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "树用忠诚度与价格差两个变量，训练误差约 0.165、测试误差约 0.185；交叉验证选 5 个叶结点，剪枝前后误差一样。",
+    "translation": "",
+    "explanation": "解析：(b)树使用忠诚度与价格差，训练错误率 0.165，终端结点 8 个。(c)所选结点分裂值 0.5036，下含 350 个样本、偏差 415.10，非终端，预测为 MM，其中 28% 为 CH、72% 为 MM。(d)忠诚度最重要：高于 0.5036 多买 CH，除非价格差过低；低于 0.276 多买 MM；居间则对价格敏感。(e)测试错误率约 0.185。(f)-(i)交叉验证错误最小的规模为 5，按此剪枝。(j)(k)剪枝前后训练与测试错误率都一样高。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 6,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Hitters 数据预测对数薪水：(a)处理缺失值并取对数；(b)划分 200 个训练样本；(c)(d)扫描压缩参数并画测试误差曲线；(e)与最小二乘、岭回归、套索比较；(f)报告重要变量；(g)装袋法比较。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "提升法测试误差低于线性、岭回归与套索；击球、打点、安打最重要；装袋法测试误差约 0.16。",
+    "translation": "",
+    "explanation": "解析：(c)(d)压缩参数取对数网格、1000 棵树，画测试误差曲线并找最小。(e)线性模型、岭回归、套索的测试误差都高于最优提升法。(f)最优提升模型下击球数、打点数、安打数最重要。(g)装袋法测试均方误差约 0.1590。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 7,
+    "stem": "（原卷题干略，题干据教材与作答整理）设决策边界为 $(1+X_1)^2+(2-X_2)^2 = 4$：(a)画出边界并说明形状；(b)指出内外区域；(c)判断四个给定点的类别；(d)边界对原变量是否线性？对增广变量是否线性？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "边界是圆心负 1、2、半径 2 的圆；四点依次为蓝、红、蓝、蓝；对原变量非线性，对含平方项的增广变量线性。",
+    "translation": "",
+    "explanation": "解析：(a)曲线是圆，圆心负 1、2，半径 2。(b)大于 4 为圆外区域，小于等于 4 为圆内区域。(c)四点依次判为蓝、红、蓝、蓝。(d)展开含平方项，故对 $X_1$、$X_2$ 非线性；但对 $X_1$、$X_2$、$X_1^2$、$X_2^2$ 增广变量是线性的。注：原卷本问公式在提取中丢失，结论转写原卷，公式据展开式补全。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q008",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 8,
+    "stem": "（原卷题干略，题干据教材与作答整理）给定 7 个二维观测（4 红 3 蓝）：(a)画散点图；(b)求最优分割超平面；(c)写出分类规则；(d)求间隔与间隔线；(e)指出支持向量；(f)移动第七点是否影响超平面；(g)给一个非最优超平面；(h)加一个使数据不可分的点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最优超平面为 $x_2 = x_1 - 0.5$，间隔线为 $x_2 = x_1$ 与 $x_2 = x_1 - 1$，支持向量为四个紧贴间隔线的点；第七点非支持向量，移动不影响。",
+    "translation": "",
+    "explanation": "解析：(b)最优分割线平行于两对异类中点连线，为 $x_2 = x_1-0.5$，即 $x_1-x_2-0.5 = 0$。(c)若 $x_2 > x_1-0.5$ 判红，否则判蓝。(d)间隔线为 $x_2 = x_1$ 与 $x_2 = x_1-1$，间隔宽度为 $1/\\sqrt{2}$。(e)支持向量为红类的 (2,2)、(4,4) 与蓝类的 (2,1)、(4,3)。(f)第七点 (4,1) 远离间隔线，轻微移动不改变超平面。(g)如 $x_2 = x_1-0.2$ 即为非最优超平面。(h)在红区加一个蓝点 (2,4) 即实现要求。注：原卷部分公式在提取中丢失，结论转写原卷代码与文字，公式据代码补全。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q009",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 9,
+    "stem": "（原卷题干略，题干据教材与作答整理）生成抛物线型非线性可分模拟数据：(a)生成数据并作图；(b)构造训练测试集并拟合线性核支持向量机；(c)拟合多项式核；(d)拟合径向核；(e)在测试集上比较三者。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "径向核在测试集上表现最好。",
+    "translation": "",
+    "explanation": "解析：(a)沿抛物线生成两类并在纵轴方向分离。(b)两类各取 25 个训练、其余测试，线性核拟合并列表。(c)多项式核拟合并列表。(d)径向核拟合并列表。(e)三者在测试集上可视化并计错误数，径向核错误最少、表现最好。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q010",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 10,
+    "stem": "（原卷题干略，题干据教材与作答整理）生成 $x_1^2-x_2^2 > 0$ 型非线性模拟数据：(a)(b)生成数据并作图；(c)(d)拟合线性逻辑回归并画预测图；(e)(f)拟合非线性逻辑回归并画预测图；(g)(h)拟合线性核与径向核支持向量机；(i)比较四者错误率。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "非线性逻辑回归与径向核支持向量机效果非常好，线性逻辑回归与线性核无法找到决策边界。",
+    "translation": "",
+    "explanation": "解析：(i)比较显示非线性逻辑回归与径向核错误率低、拟合效果非常好，带非线性核的支持向量机在找非线性边界时效果很好；不含交互项的逻辑回归与线性核都找不到边界；给逻辑回归添加二次项与对数项可达到径向核类似的效果。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q011",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 11,
+    "stem": "（原卷题干略，题干据教材与作答整理）生成含噪线性可分模拟数据：(a)生成数据并作图；(b)调成本参数看训练错分数；(c)在测试集上看测试错分数；(d)解释成本参数的影响。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "成本从小增大时训练误差总体下降、测试误差先减后增，中等成本泛化最好。",
+    "translation": "",
+    "explanation": "解析：(b)成本从 0.01 增大到 10000 时训练误差总体下降，成本极大时完美分类含噪声训练集，说明已过拟合。(c)测试错数先减，成本 5 或 10 时为零最佳，再增大反而上升。(d)小成本容忍训练误差、间隔宽而粗糙，训练测试误差都高即欠拟合；中成本忽略部分噪声、边界稳定，两边误差都低；大成本强迫完美分类、边界被噪声拖偏，训练误差为零但测试误差升高即过拟合。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-9-q012",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-9",
+    "groupTitle": "2025 年第 9 次作业",
+    "numberInGroup": 12,
+    "stem": "（原卷题干略，题干据教材与作答整理）对 Auto 数据：(a)由油耗中位数构造二分类变量；(b)线性核调成本参数；(c)多项式核与径向核调参；(d)画交叉验证误差图。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "线性核最优成本 0.1，多项式核最优成本 10、阶数 2，径向核最优成本 10、系数 0.01。",
+    "translation": "",
+    "explanation": "解析：(b)线性核下成本 0.1 时交叉验证误差最小。(c)多项式核下成本 10、阶数 2 时最低，径向核下成本 10、系数 0.01 时最低。(d)原卷仅有三张误差图代码、无文字结论。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-9.md",
+      "group": "2025 年第 9 次作业",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-10-q001",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-10",
+    "groupTitle": "2025 年第 10 次作业",
+    "numberInGroup": 1,
+    "stem": "（原卷题干略，题干据教材与作答整理）(a)证明类内任意两点间距离平方和的平均值等于所有点到类中心距离平方和的 2 倍；(b)由此证明 K 均值算法每步迭代都不增加目标值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "由平方展开求和得等价关系；分配步与更新步各使目标的一项减小，故目标单调下降。",
+    "translation": "",
+    "explanation": "解析：(a)展开平方并求和化简即得等式。(b)该式表明最小化类内平方欧氏距离总和等价于最小化类内方差：分配步固定中心、每点取最近中心使距离项变小，更新步取类均值使平方和最小，故算法每步都降低目标值。注：原卷公式在提取中丢失，证明结构转写原卷，公式据标准形式补全。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-10.md",
+      "group": "2025 年第 10 次作业",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-10-q002",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-10",
+    "groupTitle": "2025 年第 10 次作业",
+    "numberInGroup": 2,
+    "stem": "（原卷题干略，题干据教材与作答整理）给定 4 个观测的相异度矩阵（非对角元为 0.3、0.4、0.7、0.5、0.8、0.45）：(a)用最长距离法画谱系图；(b)用最短距离法画谱系图；(c)最长距离法分成两类结果如何；(d)最短距离法分成两类结果如何；(e)交换叶子位置重画。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最长距离法两类为观测 1、2 成一类，观测 3、4 成一类；最短距离法两类为观测 1、2、3 成一类，观测 4 单独成一类。",
+    "translation": "",
+    "explanation": "解析：关键代码为构造相异度矩阵并用 `hclust` 配合最长、最短距离法作图。(c)最长距离下两类分别为 (1,2) 与 (3,4)。(d)最短距离下两类分别为 (1,2,3) 与 (4)。(e)交换标签顺序重画谱系图。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-10.md",
+      "group": "2025 年第 10 次作业",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-10-q003",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-10",
+    "groupTitle": "2025 年第 10 次作业",
+    "numberInGroup": 3,
+    "stem": "（原卷题干略，题干据教材与作答整理）给定 6 个二维观测（坐标为 (1,4)、(1,3)、(0,4)、(5,1)、(6,2)、(4,0)），取 K 为 2：(a)画散点图；(b)随机分配初始标签；(c)计算两类中心；(d)按最近中心重分配；(e)迭代至收敛；(f)画最终聚类结果。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "初始标签为 1、1、2、1、2、1，初始中心为 (2.75,2) 与 (3,3)，重分配后为 2、2、2、1、2、1，最终收敛为 2、2、2、1、1、1。",
+    "translation": "",
+    "explanation": "解析：原卷 R 运行输出已读图核对转写。(b)固定种子后初始标签为 1、1、2、1、2、1。(c)两类中心为 (2.75,2.00) 与 (3,3)。(d)按最近中心重分配得 2、2、2、1、2、1。(e)循环迭代至标签不变，最终为 2、2、2、1、1、1。(f)按簇着色画散点图并标出两中心。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-10.md",
+      "group": "2025 年第 10 次作业",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-10-q004",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-10",
+    "groupTitle": "2025 年第 10 次作业",
+    "numberInGroup": 4,
+    "stem": "（原卷题干略，题干据教材与作答整理）(a)单连接与全连接下首次融合的高度是否一定相同；(b)叶节点到叶节点的融合高度是否受连接方式影响？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)信息不足，无法判断；(b)相同，不受影响。",
+    "translation": "",
+    "explanation": "解析：(a)最大簇间相异性可能等于也可能不等于最小簇间相异性：相等则在树状图同高度融合，不等则单连接在更低高度融合。(b)叶节点到叶节点的融合高度相同，因为连接方式不影响叶节点之间的融合。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-10.md",
+      "group": "2025 年第 10 次作业",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-10-q005",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-10",
+    "groupTitle": "2025 年第 10 次作业",
+    "numberInGroup": 5,
+    "stem": "（原卷题干略，题干据教材与作答整理）用购买记录（袜子数量、电脑数量）做聚类，比较三种处理：直接聚类、标准化后聚类、按花费聚类，各会得到什么分组？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "直接聚类按袜子多少分组，标准化后按是否买电脑分组，按花费也按是否买电脑分组。",
+    "translation": "",
+    "explanation": "解析：处理一按袜子多少分组：袜子数值范围远大于电脑，结果几乎只反映谁买袜子多。处理二按是否买电脑分组：标准化消除量纲后电脑购买史影响显现。处理三也按是否买电脑分组：电脑花费远超袜子花费。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-10.md",
+      "group": "2025 年第 10 次作业",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-10-q006",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-10",
+    "groupTitle": "2025 年第 10 次作业",
+    "numberInGroup": 6,
+    "stem": "（原卷题干略，题干据教材与作答整理）某基因研究中第一主成分解释 10% 变异，且样本按机器与时间顺序存在批次效应：(a)解释第一主成分的含义；(b)评价去掉第一主成分后再检验的做法并给出建议；(c)用模拟比较直接检验、去第一主成分后检验、显式建模三种流程。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "去掉第一主成分有过度校正风险，显式把机器与时间作为协变量建模最稳健：检出率 0.66、经验错误发现率 0.03，为三者最优权衡。",
+    "translation": "",
+    "explanation": "解析：(a)第一主成分解释 10% 变异意味着投影后 90% 信息丢失，90% 方差不在第一主成分中。(b)去掉第一主成分可能减少批次影响但有过度校正风险：第一主成分常混合技术因素与真实处理效应，扣掉它会削弱真实信号；已知机器与时间顺序，更合理的是在每个基因的线性模型中显式加入机器及时间做协变量，既控制混淆又保留效应。(c)模拟设定下直接检验检出 174 个、检出率 0.96 但经验错误发现率高达 0.448；去第一主成分后错误发现率压到 0.083 但检出率降至 0.55，明显过度校正；显式建模检出 68 个、检出率 0.66、错误发现率 0.029，为三者中错误发现率最低且兼顾检出率的方案。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-10.md",
+      "group": "2025 年第 10 次作业",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-adv-stats-hw-2025-10-q007",
+    "category": "junior-adv-stats",
+    "groupId": "junior-adv-stats-hw-2025-10",
+    "groupTitle": "2025 年第 10 次作业",
+    "numberInGroup": 7,
+    "stem": "（原卷题干略，题干据教材与作答整理）生成三类 60×50 模拟数据：(a)生成数据；(b)主成分分析并画前两主成分得分图；(c)在全数据上做三类 K 均值；(d)做两类 K 均值；(e)做四类 K 均值；(f)在前两主成分上做三类 K 均值；(g)标准化后做三类 K 均值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "三类 K 均值完全分开三类；两类合并相邻类，四类误分某类；主成分上与标准化后聚类仍然正确。",
+    "translation": "",
+    "explanation": "解析：(c)三类成功完全分开（标签编号随机故与真标签不同）。(d)两簇把相邻两类合并。(e)四簇把某真实类误分成两半。(f)前两主成分已保留主要类分离信息，聚类仍然正确。(g)标准化让各变量方差一致、避免高方差变量主导距离，本模拟各变量方差近似一致故结果相近，量纲差异大时标准化更稳定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-10.md",
+      "group": "2025 年第 10 次作业",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "category": "general-video",
+  "papers": [
+    "tiku-xuanze",
+    "tiku-panduan"
+  ],
+  "questions": 262,
+  "groups": [
+    "影视鉴赏题库·选择题",
+    "影视鉴赏题库·判断题"
+  ],
+  "questionTypes": {
+    "single": 82,
+    "multi": 45,
+    "judgement": 135,
+    "fill": 0
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T11:48:37.256Z"
+}

@@ -1,0 +1,542 @@
+{
+ "course": "线性代数与解析几何",
+ "key": "freshman-linear-algebra",
+ "files": [
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/25dwj各章线代练习题.zip",
+   "name": "25dwj各章线代练习题.zip",
+   "id": "uxhiwmqhy8mx",
+   "size": 5892168,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\25dwj各章线代练习题.zip",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/2020-线代-期末题.pdf",
+   "name": "2020-线代-期末题.pdf",
+   "id": "j6ifn4acrmcc",
+   "size": 143727,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\2020-线代-期末题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/2020年两套线性代数期末卷自制参考答案.docx",
+   "name": "2020年两套线性代数期末卷自制参考答案.docx",
+   "id": "9avk9wrk9e5n",
+   "size": 193027,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\2020年两套线性代数期末卷自制参考答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/2021线性代数期末.pdf",
+   "name": "2021线性代数期末.pdf",
+   "id": "3aw4qzd2j21a",
+   "size": 256207,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\2021线性代数期末.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/2022线性代数期末.pdf",
+   "name": "2022线性代数期末.pdf",
+   "id": "39qsxwd2jfee",
+   "size": 1226861,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\2022线性代数期末.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/2023线性代数期末.pdf",
+   "name": "2023线性代数期末.pdf",
+   "id": "3ah5cfd2ja98",
+   "size": 605913,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\2023线性代数期末.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/2024线代期末.pdf",
+   "name": "2024线代期末.pdf",
+   "id": "ya8dst5mdpep",
+   "size": 413852,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\2024线代期末.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/期末真题.pdf",
+   "name": "期末真题.pdf",
+   "id": "hnt2dr9via8a",
+   "size": 1362791,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\期末真题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/期末考试合集   线性代数11121~18191.pdf",
+   "name": "期末考试合集   线性代数11121~18191.pdf",
+   "id": "jckh72acr5kw",
+   "size": 12267552,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\期末考试合集   线性代数11121~18191.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代与几何A卷答案(2015.1).doc",
+   "name": "线代与几何A卷答案(2015.1).doc",
+   "id": "jc6du4acr9yg",
+   "size": 393216,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代与几何A卷答案(2015.1).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代与几何A卷答案（2016.1）.doc",
+   "name": "线代与几何A卷答案（2016.1）.doc",
+   "id": "j9dm2yacqi8n",
+   "size": 388096,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代与几何A卷答案（2016.1）.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2015/1.jpg",
+   "name": "1.jpg",
+   "id": "irt537aciuc2",
+   "size": 67815,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2015\\1.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2015/2.jpg",
+   "name": "2.jpg",
+   "id": "ipdxmuaci4ks",
+   "size": 83634,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2015\\2.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2015/3.jpg",
+   "name": "3.jpg",
+   "id": "inupriaciduk",
+   "size": 44819,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2015\\3.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2015/4.jpg",
+   "name": "4.jpg",
+   "id": "jfni81acmm6n",
+   "size": 54772,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2015\\4.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2015答案/1.jpg",
+   "name": "1.jpg",
+   "id": "jf5a6vacmvfy",
+   "size": 69667,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2015答案\\1.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2015答案/2.jpg",
+   "name": "2.jpg",
+   "id": "ik2nsmacmer2",
+   "size": 84234,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2015答案\\2.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2016/1.jpg",
+   "name": "1.jpg",
+   "id": "ijawncack2ka",
+   "size": 87424,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2016\\1.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2016/2.jpg",
+   "name": "2.jpg",
+   "id": "iism1wackau8",
+   "size": 99583,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2016\\2.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2016/3.jpg",
+   "name": "3.jpg",
+   "id": "jgcirsacpj6x",
+   "size": 48384,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2016\\3.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2016/4.jpg",
+   "name": "4.jpg",
+   "id": "ja6q57acptgc",
+   "size": 43262,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2016\\4.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2016/5.jpg",
+   "name": "5.jpg",
+   "id": "jgnggpacp3qi",
+   "size": 42700,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2016\\5.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2016答案/1.jpg",
+   "name": "1.jpg",
+   "id": "jg85twacpcyy",
+   "size": 79972,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2016答案\\1.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代期中/2016答案/2.jpg",
+   "name": "2.jpg",
+   "id": "jhpy8gacnk85",
+   "size": 68950,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代期中\\2016答案\\2.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线代近三年考题.pdf",
+   "name": "线代近三年考题.pdf",
+   "id": "jduwk1acqshk",
+   "size": 16825417,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线代近三年考题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数.pdf",
+   "name": "线性代数.pdf",
+   "id": "p5hkthjm59au",
+   "size": 2048180,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数2020年考题.pdf",
+   "name": "线性代数2020年考题.pdf",
+   "id": "j9p3z3acq2r9",
+   "size": 1711908,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数2020年考题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数A卷 2014.06.06.doc",
+   "name": "线性代数A卷 2014.06.06.doc",
+   "id": "j95fdnacqaz7",
+   "size": 343552,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数A卷 2014.06.06.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数A卷 2015.06.06.doc",
+   "name": "线性代数A卷 2015.06.06.doc",
+   "id": "j2qgnmactjcu",
+   "size": 302080,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数A卷 2015.06.06.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数A卷.doc",
+   "name": "线性代数A卷.doc",
+   "id": "j24dr4actume",
+   "size": 302080,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数A卷.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数A卷1.doc",
+   "name": "线性代数A卷1.doc",
+   "id": "j7mm45act3vq",
+   "size": 343552,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数A卷1.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数A卷答案(2014.6).doc",
+   "name": "线性代数A卷答案(2014.6).doc",
+   "id": "j71vyhactc4s",
+   "size": 480768,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数A卷答案(2014.6).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数A卷答案(2015.6).doc",
+   "name": "线性代数A卷答案(2015.6).doc",
+   "id": "j8je5dacskc3",
+   "size": 413184,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数A卷答案(2015.6).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷 2014.06.16.doc",
+   "name": "线性代数与解析几何A卷 2014.06.16.doc",
+   "id": "j83q8sacsvk5",
+   "size": 249344,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷 2014.06.16.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷 2015.01.16.doc",
+   "name": "线性代数与解析几何A卷 2015.01.16.doc",
+   "id": "j5kkjeacs4uz",
+   "size": 290304,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷 2015.01.16.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷 2015.06.24.doc",
+   "name": "线性代数与解析几何A卷 2015.06.24.doc",
+   "id": "j516eracsd3j",
+   "size": 204800,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷 2015.06.24.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷 2016.01.15.doc",
+   "name": "线性代数与解析几何A卷 2016.01.15.doc",
+   "id": "jxw1a3acvmad",
+   "size": 285696,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷 2016.01.15.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷(1).doc",
+   "name": "线性代数与解析几何A卷(1).doc",
+   "id": "j3y2p1acv5jx",
+   "size": 204800,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷(1).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷(2).doc",
+   "name": "线性代数与解析几何A卷(2).doc",
+   "id": "j3aakzacvet8",
+   "size": 285696,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷(2).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷(3).doc",
+   "name": "线性代数与解析几何A卷(3).doc",
+   "id": "j4zh6pacun8d",
+   "size": 248832,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷(3).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷(4).doc",
+   "name": "线性代数与解析几何A卷(4).doc",
+   "id": "j4gqa3acuwgj",
+   "size": 290304,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷(4).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷.doc",
+   "name": "线性代数与解析几何A卷.doc",
+   "id": "j1szwjacu6qr",
+   "size": 290304,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷答案(2014.6).doc",
+   "name": "线性代数与解析几何A卷答案(2014.6).doc",
+   "id": "j1978hacufyf",
+   "size": 421888,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷答案(2014.6).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷答案(2015.6).doc",
+   "name": "线性代数与解析几何A卷答案(2015.6).doc",
+   "id": "jtu4kfacxp74",
+   "size": 331776,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷答案(2015.6).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数与解析几何A卷答案92015.6).doc",
+   "name": "线性代数与解析几何A卷答案92015.6).doc",
+   "id": "jspd5racxxfq",
+   "size": 330752,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数与解析几何A卷答案92015.6).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/hw_2018/慕课第一章作业答案.pdf",
+   "name": "慕课第一章作业答案.pdf",
+   "id": "jzrmrhacwh6i",
+   "size": 121067,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\hw_2018\\慕课第一章作业答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/hw_2018/慕课第七章作业答案.pdf",
+   "name": "慕课第七章作业答案.pdf",
+   "id": "jw74c1acw8xu",
+   "size": 133557,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\hw_2018\\慕课第七章作业答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/hw_2018/慕课第三章作业答案.pdf",
+   "name": "慕课第三章作业答案.pdf",
+   "id": "jyniqeacwydg",
+   "size": 119561,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\hw_2018\\慕课第三章作业答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/hw_2018/慕课第二章作业答案.pdf",
+   "name": "慕课第二章作业答案.pdf",
+   "id": "jz6amgacwq45",
+   "size": 126165,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\hw_2018\\慕课第二章作业答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/hw_2018/慕课第五章作业答案.pdf",
+   "name": "慕课第五章作业答案.pdf",
+   "id": "jp4kzkaczrgg",
+   "size": 122199,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\hw_2018\\慕课第五章作业答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/hw_2018/慕课第八章作业答案.pdf",
+   "name": "慕课第八章作业答案.pdf",
+   "id": "jpf42yaczsq5",
+   "size": 111573,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\hw_2018\\慕课第八章作业答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/hw_2018/慕课第六章作业答案.pdf",
+   "name": "慕课第六章作业答案.pdf",
+   "id": "juxcxnacz1y3",
+   "size": 136947,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\hw_2018\\慕课第六章作业答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/hw_2018/慕课第四章作业答案.pdf",
+   "name": "慕课第四章作业答案.pdf",
+   "id": "ju3kv6acz97a",
+   "size": 127419,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\hw_2018\\慕课第四章作业答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/hw_2023_上机作业/24-25-1-1线性代数上机.pdf",
+   "name": "24-25-1-1线性代数上机.pdf",
+   "id": "v99xnk3mmun6",
+   "size": 699270,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\hw_2023_上机作业\\24-25-1-1线性代数上机.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/hw_2023_上机作业/24-25-1-2线性代数上机.pdf",
+   "name": "24-25-1-2线性代数上机.pdf",
+   "id": "1q38atxw6ri2",
+   "size": 497920,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\hw_2023_上机作业\\24-25-1-2线性代数上机.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/hw_2023_上机作业/README.md",
+   "name": "README.md",
+   "id": "s5gqdw3mxsir",
+   "size": 105,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\hw_2023_上机作业\\README.md",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代上机作业2022.pdf",
+   "name": "线代上机作业2022.pdf",
+   "id": "uajnkm982v38",
+   "size": 543762,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代上机作业2022.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代第二次过程考核题库！.pdf",
+   "name": "线代第二次过程考核题库！.pdf",
+   "id": "gzxswf9wdnuu",
+   "size": 23740309,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代第二次过程考核题库！.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代课本习题答案/第1章习题答案.doc",
+   "name": "第1章习题答案.doc",
+   "id": "u9a9rs982hpy",
+   "size": 516096,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代课本习题答案\\第1章习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代课本习题答案/第2章习题答案.doc",
+   "name": "第2章习题答案.doc",
+   "id": "vzza8w987rxi",
+   "size": 304640,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代课本习题答案\\第2章习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代课本习题答案/第3章习题答案.doc",
+   "name": "第3章习题答案.doc",
+   "id": "vys3pm9875ny",
+   "size": 616448,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代课本习题答案\\第3章习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代课本习题答案/第4章习题答案.doc",
+   "name": "第4章习题答案.doc",
+   "id": "vya7cs987ex5",
+   "size": 1044992,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代课本习题答案\\第4章习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代课本习题答案/第5章习题答案.doc",
+   "name": "第5章习题答案.doc",
+   "id": "vxvwsa988p6c",
+   "size": 770560,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代课本习题答案\\第5章习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代课本习题答案/第6章习题答案.doc",
+   "name": "第6章习题答案.doc",
+   "id": "vxepnm988xfi",
+   "size": 485888,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代课本习题答案\\第6章习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代课本习题答案/第7章习题答案.doc",
+   "name": "第7章习题答案.doc",
+   "id": "vwvcz29886qa",
+   "size": 550400,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代课本习题答案\\第7章习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代课本习题答案/第8章习题答案.doc",
+   "name": "第8章习题答案.doc",
+   "id": "vwe3dh988fy4",
+   "size": 1477120,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代课本习题答案\\第8章习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代课本习题答案/第9章习题答案.doc",
+   "name": "第9章习题答案.doc",
+   "id": "u63m919853gr",
+   "size": 491008,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代课本习题答案\\第9章习题答案.doc",
+   "status": "blocked-skipped"
+  }
+ ]
+}

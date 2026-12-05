@@ -705,6 +705,294 @@
     "blocked": 0,
     "failed": 0
    }
+  },
+  {
+   "bank": "public/banks/freshman/freshman-linear-algebra-question-bank.json",
+   "category": "freshman-linear-algebra",
+   "data_dir": "data/raw/freshman/freshman-linear-algebra",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_kind": "basic",
+   "entry_stage": "freshman",
+   "icon": "线",
+   "name": "线性代数与解析几何",
+   "note": "exam 期末2014-2024 + 期中照片 + 过程考核题库 + 上机 + 课本习题答案",
+   "priority": "P6",
+   "sync": {
+    "downloaded": 7,
+    "blocked": 60,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/freshman/freshman-physics-a1-question-bank.json",
+   "bankTitle": "期末真题（2023-2025）",
+   "category": "freshman-physics-a1",
+   "data_dir": "data/raw/freshman/freshman-physics-a1",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry": "physics1",
+   "entry_stage": "freshman",
+   "icon": "物",
+   "name": "大学物理A1",
+   "note": "exam 期末2012-2025 + 手拍卷 + 作业及答案 + 课堂练习题；聊天记录暂缓",
+   "priority": "P6",
+   "sync": {
+    "downloaded": 8,
+    "blocked": 49,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/freshman/freshman-ethics-question-bank.json",
+   "category": "freshman-ethics",
+   "data_dir": "data/raw/freshman/freshman-ethics",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_kind": "ideology",
+   "entry_stage": "freshman",
+   "icon": "思",
+   "name": "思想道德与法治",
+   "note": "思修题库 + 上机题 + 学习通习题 + 模拟冲刺",
+   "priority": "P6",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/junior/junior-se-question-bank.json",
+   "category": "junior-se",
+   "data_dir": "data/raw/junior/junior-se",
+   "direction": "junior",
+   "direction_name": "大三基础必修",
+   "entry_kind": "major",
+   "entry_stage": "junior",
+   "entry_track": "software",
+   "icon": "软",
+   "name": "软件工程",
+   "note": "exam 2007-2024 真题 + 练习题 + 雨课堂 + 作业答案；教材/巨包/纯笔记已滤",
+   "priority": "P5",
+   "sync": {
+    "downloaded": 4,
+    "blocked": 96,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/junior/junior-compiler-question-bank.json",
+   "category": "junior-compiler",
+   "data_dir": "data/raw/junior/junior-compiler",
+   "direction": "junior",
+   "direction_name": "大三基础必修",
+   "entry_kind": "major",
+   "entry_stage": "junior",
+   "entry_track": "software",
+   "icon": "编",
+   "name": "编译原理",
+   "note": "2017/2018/2020/2022 真题 + 早年3套扫描 + 上机实验题",
+   "priority": "P5",
+   "sync": {
+    "downloaded": 10,
+    "blocked": 19,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/junior/junior-xi-thought-question-bank.json",
+   "bankTitle": "习思想概论",
+   "category": "junior-xi-thought",
+   "data_dir": "data/raw/junior/junior-xi-thought",
+   "direction": "junior",
+   "direction_name": "大三基础必修",
+   "entry_kind": "ideology",
+   "entry_stage": "junior",
+   "icon": "习",
+   "name": "习近平新时代中国特色社会主义思想概论",
+   "note": "机考题库 + 单选/课后习题 + 真题回忆",
+   "priority": "P5",
+   "sync": {
+    "downloaded": 3,
+    "blocked": 9,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/junior/junior-adv-stats-question-bank.json",
+   "category": "junior-adv-stats",
+   "data_dir": "data/raw/junior/junior-adv-stats",
+   "direction": "junior",
+   "direction_name": "大三基础必修",
+   "entry_kind": "major",
+   "entry_stage": "junior",
+   "entry_track": "software",
+   "icon": "统",
+   "name": "高级统计方法",
+   "note": "2022/2024/2025/2026 期末 + 作业 + 章节习题 + 简答汇总；教材/笔记已滤",
+   "priority": "P5",
+   "sync": {
+    "downloaded": 21,
+    "blocked": 45,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/junior/junior-ic-packaging-question-bank.json",
+   "category": "junior-ic-packaging",
+   "data_dir": "data/raw/junior/junior-ic-packaging",
+   "direction": "junior",
+   "direction_name": "大三基础必修",
+   "entry_kind": "major",
+   "entry_stage": "junior",
+   "entry_track": "hardware",
+   "icon": "封",
+   "name": "IC封装",
+   "note": "随堂检测题库（自制）docx；刷题html非题目格式跳过",
+   "priority": "P5",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-sports-question-bank.json",
+   "category": "general-sports",
+   "data_dir": "data/raw/general/general-sports",
+   "direction": "public",
+   "direction_name": "公共基础通识",
+   "entry_stage": "general",
+   "icon": "体",
+   "name": "体育",
+   "note": "体育理论题库pdf",
+   "priority": "P7",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-mental-health-question-bank.json",
+   "category": "general-mental-health",
+   "data_dir": "data/raw/general/general-mental-health",
+   "direction": "public",
+   "direction_name": "公共基础通识",
+   "entry_stage": "general",
+   "icon": "心",
+   "name": "心理健康",
+   "note": "考试题库 + 上机练习题",
+   "priority": "P7",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-sociology-question-bank.json",
+   "category": "general-sociology",
+   "data_dir": "data/raw/general/general-sociology",
+   "direction": "public",
+   "direction_name": "公共基础通识",
+   "entry_stage": "general",
+   "icon": "社",
+   "name": "社会学概论",
+   "note": "3次测试题及参考答案",
+   "priority": "P7",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-health-edu-question-bank.json",
+   "category": "general-health-edu",
+   "data_dir": "data/raw/general/general-health-edu",
+   "direction": "public",
+   "direction_name": "公共基础通识",
+   "entry_stage": "general",
+   "icon": "健",
+   "name": "健康教育",
+   "note": "复习题库 + 纠错汇总",
+   "priority": "P7",
+   "sync": {
+    "downloaded": 0,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/freshman/freshman-discrete-1-question-bank.json",
+   "category": "freshman-discrete-1",
+   "data_dir": "data/raw/freshman/freshman-discrete-1",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_kind": "basic",
+   "entry_stage": "freshman",
+   "icon": "离",
+   "name": "离散数学1",
+   "note": "2020_2023_2024期末合集 + 2025回忆 + 参考答案；习题集15套待与离散2去重；教材本批暂缓",
+   "priority": "P6",
+   "sync": {
+    "downloaded": 6,
+    "blocked": 30,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/freshman/freshman-circuit-question-bank.json",
+   "category": "freshman-circuit",
+   "data_dir": "data/raw/freshman/freshman-circuit",
+   "direction": "freshman",
+   "direction_name": "大一基础必修",
+   "entry_kind": "basic",
+   "entry_stage": "freshman",
+   "icon": "路",
+   "name": "电路理论",
+   "note": "期末答案/评分标准 + 删减版真题 + 模拟考试；纯答案无题干的跳过",
+   "priority": "P6",
+   "sync": {
+    "downloaded": 11,
+    "blocked": 15,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-video-question-bank.json",
+   "category": "general-video",
+   "data_dir": "data/raw/general/general-video",
+   "direction": "public",
+   "direction_name": "公共基础通识",
+   "entry_stage": "general",
+   "icon": "影",
+   "name": "影视鉴赏",
+   "note": "自制题库docx",
+   "priority": "P7",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 0,
+    "failed": 0
+   }
+  },
+  {
+   "bank": "public/banks/general/general-econ-question-bank.json",
+   "category": "general-econ",
+   "data_dir": "data/raw/general/general-econ",
+   "direction": "public",
+   "direction_name": "公共基础通识",
+   "entry_stage": "general",
+   "icon": "经",
+   "name": "经济学原理",
+   "note": "2023期末pdf",
+   "priority": "P7",
+   "sync": {
+    "downloaded": 1,
+    "blocked": 4,
+    "failed": 0
+   }
   }
  ],
  "deferred": [

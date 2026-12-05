@@ -1,0 +1,25 @@
+{
+  "category": "freshman-physics-a1",
+  "papers": [
+    "final-2023",
+    "final-2024",
+    "final-2024-shaoji",
+    "final-2025"
+  ],
+  "questions": 145,
+  "groups": [
+    "2023年大物A1期末（主校区）",
+    "2024年大物期末（Lionk排版）",
+    "2024年大物A1期末（烧鸡版）",
+    "2025年大物A1期末"
+  ],
+  "questionTypes": {
+    "single": 20,
+    "multi": 0,
+    "judgement": 40,
+    "fill": 85
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T12:02:11.628Z"
+}

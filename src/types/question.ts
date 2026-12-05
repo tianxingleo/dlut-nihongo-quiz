@@ -66,6 +66,17 @@ export type Category =
   | 'sophomore-thermo'
   | 'sophomore-discrete-2'
   | 'sophomore-physics-a2'
+  | 'general-video'
+  | 'general-econ'
+  | 'junior-se'
+  | 'junior-compiler'
+  | 'junior-xi-thought'
+  | 'junior-ic-packaging'
+  | 'junior-adv-stats'
+  | 'freshman-physics-a1'
+  | 'freshman-circuit'
+  | 'freshman-discrete-1'
+  | 'freshman-linear-algebra'
 export interface SubBankMeta {
   key: string
   name: string

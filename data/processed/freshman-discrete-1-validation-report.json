@@ -1,0 +1,29 @@
+{
+  "category": "freshman-discrete-1",
+  "papers": [
+    "final-2020a",
+    "final-2020c",
+    "final-2023a",
+    "final-2023b",
+    "final-2024",
+    "final-2025"
+  ],
+  "questions": 189,
+  "groups": [
+    "2020年A卷",
+    "2020年C卷",
+    "2023年4月A卷",
+    "2023年11月B卷",
+    "2024年5月卷",
+    "2025年11月回忆版"
+  ],
+  "questionTypes": {
+    "single": 47,
+    "multi": 1,
+    "judgement": 30,
+    "fill": 111
+  },
+  "aiAnswers": 33,
+  "needsReview": 45,
+  "builtAt": "2026-12-05T13:28:45.789Z"
+}

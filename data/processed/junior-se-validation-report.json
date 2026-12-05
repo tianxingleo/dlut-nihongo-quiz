@@ -1,0 +1,21 @@
+{
+  "category": "junior-se",
+  "papers": [
+    "exam-2023",
+    "exam-2024"
+  ],
+  "questions": 92,
+  "groups": [
+    "2023年真题",
+    "2024年真题"
+  ],
+  "questionTypes": {
+    "single": 80,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 12
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T11:48:39.460Z"
+}

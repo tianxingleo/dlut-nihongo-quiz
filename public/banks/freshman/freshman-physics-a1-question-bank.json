@@ -1,0 +1,4267 @@
+[
+  {
+    "id": "freshman-physics-a1-final-2023-q001",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 1,
+    "stem": "（原卷一、1）一质量为 $m=2\\mathrm{kg}$ 的质点在 $xy$ 平面运动，其运动学方程为 $\\vec{r}=5\\vec{i}-2t^2\\vec{j}(\\mathrm{m})$，则质点所受合力 $\\vec{F}=$________$(\\mathrm{N})$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\vec{F}=-8\\vec{j}(\\mathrm{N})$",
+    "translation": "",
+    "explanation": "加速度 $\\vec{a}=\\mathrm{d}^2\\vec{r}/\\mathrm{d}t^2=-4\\vec{j}(\\mathrm{m/s^2})$，由牛顿第二定律 $\\vec{F}=m\\vec{a}=2\\times(-4\\vec{j})=-8\\vec{j}(\\mathrm{N})$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q002",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 2,
+    "stem": "（原卷一、2）如图所示，质量为 $m$ 的质点在竖直平面内以速率 $v$ 作半径为 $R$ 的匀速圆周运动。在质点由 A 点运动到 B 点的过程中，其所受到的冲量 $\\vec{I}=$________。（用矢量表示）[原卷附图：exam_2023_答案.pdf 第 1 页，$x$-$y$ 平面内圆周，A 点在 $x$ 轴正向 $(R,0)$ 处速度沿 $+y$ 方向，B 点在 $y$ 轴正向 $(0,R)$ 处速度沿 $-x$ 方向]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\vec{I}=-mv(\\vec{i}+\\vec{j})$",
+    "translation": "",
+    "explanation": "由动量定理，冲量等于动量的改变量。A 点动量 $\\vec{p}_A=mv\\vec{j}$，B 点动量 $\\vec{p}_B=-mv\\vec{i}$，故 $\\vec{I}=\\vec{p}_B-\\vec{p}_A=-mv\\vec{i}-mv\\vec{j}=-mv(\\vec{i}+\\vec{j})$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q003",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 3,
+    "stem": "（原卷一、3）真空中有一面电荷密度为 $\\sigma$ 的无限大带电平面（图示为其侧面），其右侧放置一电偶极子，电偶极矩为 $\\vec{p}=p\\vec{j}$（$\\vec{j}$ 为 $y$ 轴单位向量，坐标系如图所示），电偶极子到平面的垂直距离为 $d$。无限大带电平面产生的电场施加到电偶极子的力矩 $\\vec{M}=$________。（结果用直角坐标系的单位向量 $\\vec{i},\\vec{j},\\vec{k}$ 表示）[原卷附图：exam_2023_答案.pdf 第 1 页，左侧竖直带电平面（侧面），右侧距离 $d$ 处电偶极矩 $\\vec{p}$ 沿 $+y$ 方向，坐标系 $x$ 向右、$y$ 向上]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\vec{M}=-\\dfrac{\\sigma p}{2\\varepsilon_0}\\vec{k}$",
+    "translation": "",
+    "explanation": "无限大带电平面右侧电场为 $\\vec{E}=\\dfrac{\\sigma}{2\\varepsilon_0}\\vec{i}$。电偶极子所受力矩 $\\vec{M}=\\vec{p}\\times\\vec{E}=p\\vec{j}\\times\\dfrac{\\sigma}{2\\varepsilon_0}\\vec{i}=-\\dfrac{\\sigma p}{2\\varepsilon_0}\\vec{k}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q004",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 4,
+    "stem": "（原卷一、4）如图所示，空间中有一导体球，带电量为 $Q$，半径为 $R$。其右侧有一电介质球，半径同为 $R$，相对介电常数为 $\\varepsilon_r$。作一封闭曲面 $S$ 将导体球和部分电介质包到曲面内，其电通量为 $\\Phi$，则封闭曲面内包围的电介质的极化电荷电量 $Q'$ 为________。[原卷附图：exam_2023_答案.pdf 第 1 页，左侧带电导体球 $Q$，右侧电介质球，虚线封闭曲面 $S$ 包住导体球和部分电介质]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Q'=\\varepsilon_0\\Phi-Q$",
+    "translation": "",
+    "explanation": "由高斯定理，电通量 $\\Phi=\\dfrac{1}{\\varepsilon_0}(Q+Q')$，其中 $Q$ 为曲面内自由电荷，$Q'$ 为曲面内极化电荷。解得 $Q'=\\varepsilon_0\\Phi-Q$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q005",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 5,
+    "stem": "（原卷一、5）一静止质量为 $m_0$ 的粒子，其动能为静止能量的 2 倍，则该粒子的动量为________。（用静止质量 $m_0$ 和光速 $c$ 表示）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2\\sqrt{2}m_0c$",
+    "translation": "",
+    "explanation": "动能 $E_k=2m_0c^2$，总能量 $E=E_k+m_0c^2=3m_0c^2$。由质能动量关系 $E^2=(pc)^2+(m_0c^2)^2$ 得 $(pc)^2=9m_0^2c^4-m_0^2c^4=8m_0^2c^4$，故 $p=2\\sqrt{2}m_0c$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q006",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 6,
+    "stem": "（原卷一、6）一个在水平面上振动的谐振子，振子的质量为 $m$，弹簧的倔强系数为 $k$。开始时振子静止在弹簧原长位置，在水平方向射来一个质量为 $m$，速度为 $v_0$ 的子弹，嵌入振子内且与其一起在水平方向作简谐运动，则该振动系统的振幅 $A=$________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$A=v_0\\sqrt{\\dfrac{m}{2k}}$",
+    "translation": "",
+    "explanation": "子弹嵌入过程动量守恒：$mv_0=2mV$，得共同速度 $V=v_0/2$。此后机械能守恒：$\\dfrac{1}{2}(2m)V^2=\\dfrac{1}{2}kA^2$，即 $m(v_0/2)^2=\\dfrac{1}{2}kA^2$，解得 $A=v_0\\sqrt{m/(2k)}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q007",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 7,
+    "stem": "（原卷一、7）狭义相对论中的“同时的相对性”其根源是狭义相对论的基本假设之一：________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "光速不变原理",
+    "translation": "",
+    "explanation": "同时的相对性根源于光速不变原理：光在任何惯性系中速度均为 $c$，迫使不同惯性系对“同时”的判断不同，这直接体现在洛伦兹变换的时间变换式中。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q008",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 8,
+    "stem": "（原卷一、8）一逃逸车辆以速度 $v_1$ 沿平直公路行驶，一警车以速度 $v_2$ 追赶。设警车警笛频率为 $\\nu_s$，空气中声速为 $u$，则逃逸车辆接收到的警笛频率为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{u-v_1}{u-v_2}\\nu_s$",
+    "translation": "",
+    "explanation": "由多普勒效应，波源（警车）以 $v_2$ 追向接收者，接收者（逃逸车辆）以 $v_1$ 远离波源，故接收频率 $\\nu'=\\dfrac{u-v_1}{u-v_2}\\nu_s$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q009",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 9,
+    "stem": "（原卷一、9）一质量为 $m$ 的陨石从距离地面高 $2R$ 处由静止开始落向地面，则陨石下落到地面的过程中万有引力做功是________。（忽略空气阻力，地球质量为 $M$，半径为 $R$，万有引力常数为 $G$）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{2GMm}{3R}$",
+    "translation": "",
+    "explanation": "万有引力做功等于引力势能的减少：$W=-\\Delta E_p=\\left(-\\dfrac{GMm}{3R}\\right)-\\left(-\\dfrac{GMm}{R}\\right)=\\dfrac{2GMm}{3R}$，其中陨石初位置距地心 $3R$，末位置距地心 $R$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q010",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 10,
+    "stem": "（原卷一、10）一质点同时参与两个简谐振动，两分振动的振动曲线在图中分别用实线和虚线表示。从图中读出合振动的初相位为________。[原卷附图：exam_2023_答案.pdf 第 3 页，两分振动的 $x$-$t$ 曲线，实线振幅 1、虚线振幅 0.5，周期均为 2s，$t=0$ 时实线过零向上、虚线过零向下]\n![原卷附图](./banks/freshman/img/freshman-physics-a1/final-2023-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-\\dfrac{\\pi}{2}$",
+    "translation": "",
+    "explanation": "由图读出两分振动周期均为 $T=2\\mathrm{s}$，实线振幅 $A_1=1$ 且 $t=0$ 时过平衡位置向正向运动，$x_1=\\cos(\\pi t-\\pi/2)$；虚线振幅 $A_2=0.5$ 且 $t=0$ 时过平衡位置向负向运动，$x_2=0.5\\cos(\\pi t+\\pi/2)$。两分振动反相，合振幅 $A=1-0.5=0.5$，合振动与实线同相，故初相为 $-\\pi/2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q011",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 11,
+    "stem": "（原卷一、11）两段半径相同、电导率分别为 $\\sigma_1$ 和 $\\sigma_2$ 的导线通有电流 $I$，如图所示。如果两段导线中的电场强度之比为 $E_1/E_2=1/4$，则两段导线中的电导率之比 $\\sigma_1/\\sigma_2=$________。[原卷附图：exam_2023_答案.pdf 第 3 页，两段串联的圆柱导线，电流 $I$ 依次流过电导率 $\\sigma_1$、$\\sigma_2$ 段]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$4/1$",
+    "translation": "",
+    "explanation": "两段导线串联，电流密度 $J$ 相同。由欧姆定律微分形式 $J=\\sigma E$ 得 $\\sigma_1E_1=\\sigma_2E_2$，故 $\\sigma_1/\\sigma_2=E_2/E_1=4/1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q012",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 12,
+    "stem": "（原卷一、12）$K$ 系与 $K'$ 系是坐标轴相互平行的两个惯性系，$K'$ 系相对 $K$ 系沿 $Ox$ 轴正方向以速度 $u$ 运动。一根钢尺静止在 $K'$ 系中与 $Ox'$ 轴成 $45^{\\circ}$，今在 $K$ 系中观测该尺与 $Ox$ 轴夹角将________$45^{\\circ}$。（大于/等于/小于）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "大于",
+    "translation": "",
+    "explanation": "$K$ 系中沿运动方向（$x$ 方向）发生长度收缩，$L_x=L'_x\\sqrt{1-u^2/c^2}<L'_x$，而 $y$ 方向长度不变。$\\tan\\theta=L_y/L_x$ 增大，故夹角大于 $45^{\\circ}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q013",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 13,
+    "stem": "（原卷一、13）真空中，相对地面以速度 $v$ 沿 $Ox$ 轴正方向运动的粒子，沿 $x$ 方向发射一个光子，光子相对粒子的速度为 $c$，地面观测者测得该光子的速度 $u=$________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$c$",
+    "translation": "",
+    "explanation": "由光速不变原理，光在任何惯性系中的速度均为 $c$。用相对论速度变换验证：$u=\\dfrac{v+c}{1+vc/c^2}=c$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q014",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 14,
+    "stem": "（原卷一、14）形如“$\\dfrac{\\mathrm{d}^2\\xi}{\\mathrm{d}t^2}+C\\xi=0$（$C$ 为大于 0 的常数，$\\xi$ 代表某一物理量）”的方程，属于________的特征方程。（简谐波/简谐振动）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "简谐振动",
+    "translation": "",
+    "explanation": "该方程是关于时间的二阶常微分方程，解为 $\\xi=A\\cos(\\sqrt{C}t+\\varphi)$，描述单个物理量随时间的简谐振动。简谐波的特征方程是波动方程（含对空间坐标的二阶偏导）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q015",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 15,
+    "stem": "（原卷一、15）一驻波波函数为 $\\xi(x,t)=2A\\cos\\left(\\dfrac{2\\pi}{T}t\\right)\\cos\\left(\\dfrac{2\\pi}{\\lambda}x+\\pi\\right)$，则平衡位置在 $x=\\dfrac{\\lambda}{2}$ 的质元在 $t=\\dfrac{T}{4}$ 时刻（原卷误作 $x=T/4$）的振动速度为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-\\dfrac{4\\pi A}{T}$",
+    "translation": "",
+    "explanation": "振动速度 $v=\\dfrac{\\partial\\xi}{\\partial t}=-2A\\cdot\\dfrac{2\\pi}{T}\\sin\\left(\\dfrac{2\\pi}{T}t\\right)\\cos\\left(\\dfrac{2\\pi}{\\lambda}x+\\pi\\right)$。代入 $x=\\lambda/2$ 得 $\\cos(2\\pi)=1$，代入 $t=T/4$ 得 $\\sin(\\pi/2)=1$，故 $v=-\\dfrac{4\\pi A}{T}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q016",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 16,
+    "stem": "（原卷二、1）一个在平面上运动的质点，其运动方程为 $\\vec{r}=\\vec{r}(t)$。如果 $\\mathrm{d}r/\\mathrm{d}t=0$，$\\mathrm{d}\\vec{r}/\\mathrm{d}t\\ne 0$，则可判断出该质点作直线运动。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "$\\mathrm{d}r/\\mathrm{d}t=0$ 说明质点到原点的距离不变，$\\mathrm{d}\\vec{r}/\\mathrm{d}t\\ne 0$ 说明质点在运动，两者结合应为圆周运动（如匀速圆周运动），而非直线运动。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q017",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 17,
+    "stem": "（原卷二、2）质点系中，内力总是成对出现的，所以质点系内各质点的动量的变化与内力无关。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "内力成对出现、矢量和为零，只能说明内力不改变质点系的总动量。但单个质点的动量变化由它所受的内力和外力共同决定，例如爆炸后各碎片的动量就由内力改变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q018",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 18,
+    "stem": "（原卷二、3）两频率相差很大的同方向简谐振动合成后一定会形成拍现象，拍频为两分振动频率之差。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "拍现象要求两分振动频率相近（频差远小于频率本身），此时合振幅缓慢周期性变化才可观察。若频率相差很大，合振动不再是振幅缓慢调制的简谐振动，不形成拍。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q019",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 19,
+    "stem": "（原卷二、4）两列振幅相同的相干波在空间相遇，干涉加强处的波的强度是其中一个波强度的 2 倍。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "干涉加强处振幅为两列波振幅之和 $A=2A_0$，强度与振幅平方成正比，故加强处强度为单个波强度的 4 倍，而非 2 倍。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q020",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 20,
+    "stem": "（原卷二、5）无极分子电介质在外电场作用下，其分子正负电荷“重心”将分开一段小距离，从而产生感生电偶极矩，使电介质发生取向（或转向）极化。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "题干描述的是位移极化（正负电荷重心错开产生感生电偶极矩），这是无极分子的极化机制。取向极化是有极分子固有电偶极矩在外电场中转向排列的机制，两者不可混淆。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q021",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 21,
+    "stem": "（原卷二、6）作简谐运动的复摆在摆动的过程中相对于转轴始终满足角动量守恒。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "复摆摆动过程中重力对转轴的力矩不为零（仅在平衡位置为零），合外力矩不为零，故对转轴的角动量不守恒。复摆的简谐运动对应的是机械能守恒，而非角动量守恒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q022",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 22,
+    "stem": "（原卷二、7）空间中存在一均匀带电球面且球面内有一点电荷 $q$，在球面内移动电荷 $q$，静电力不会对该电荷 $q$ 做功。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "均匀带电球面内部电场处处为零（壳层定理），点电荷 $q$ 在球面内不受静电力（自身电场不对自身做功），移动过程中静电力做功为零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q023",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 23,
+    "stem": "（原卷二、8）在策动力驱动下作受迫振动的振子达到稳态后，其振幅与振动的初始条件无关。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "达到稳态后，振子的振动完全由策动力决定（频率等于策动力频率，振幅由策动力力幅、频率及系统固有参量决定），与初始条件无关。初始条件只影响暂态过程。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q024",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 24,
+    "stem": "（原卷二、9）不受外力，而内力都是保守力的系统，其动量和机械能同时守恒。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "不受外力则合外力为零，动量守恒；外力不做功且内力均为保守力，机械能守恒。两个条件同时满足，故动量和机械能同时守恒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q025",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 25,
+    "stem": "（原卷二、10）当电容器串联时，各个电容器所带电量相等，总电压等于各个电容器电压之和。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "串联电容器的中间极板为等势体，感应使各电容器带电量相等；总电压为各电容器电压降之和。这是电容器串联的基本性质。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q026",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 26,
+    "stem": "（原卷三、1，5 分）一个质量 $m=1\\mathrm{kg}$ 的质点在 $Oxy$ 平面运动，从 $O$ 点 $(0,0)$ 由静止开始出发沿直线到达 $P$ 点 $(2,2)$，运动轨迹如图（坐标采用国际单位制）。质点在运动过程中受力为 $\\vec{F}=2x\\vec{i}+\\vec{j}(\\mathrm{N})$。（1）求质点从 $O$ 点运动到 $P$ 点过程中，力 $\\vec{F}$ 所做的功；（2）此力 $\\vec{F}$ 是否为保守力？（3）计算当质点到达 $P$ 点时的速度大小。[原卷附图：exam_2023_答案.pdf 第 6 页，$x$-$y$ 坐标系中从原点 $O$ 到 $P(2,2)$ 的直线轨迹]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$6\\mathrm{J}$；（2）是保守力；（3）$2\\sqrt{3}\\mathrm{m/s}$",
+    "translation": "",
+    "explanation": "（1）$dA=\\vec{F}\\cdot d\\vec{r}=(2x\\vec{i}+\\vec{j})\\cdot(dx\\vec{i}+dy\\vec{j})=2xdx+dy$，沿直线积分：$A=\\int_0^2 2xdx+\\int_0^2 dy=4+2=6\\mathrm{J}$。\n\n（2）$\\vec{F}=2x\\vec{i}+\\vec{j}$ 满足 $\\dfrac{\\partial F_x}{\\partial y}=0=\\dfrac{\\partial F_y}{\\partial x}$，做功与路径无关（可写出势能函数 $V=-(x^2+y)$），是保守力。\n\n（3）由动能定理 $A=\\Delta E_k=\\dfrac{1}{2}mv^2-0$，得 $v=\\sqrt{2A/m}=\\sqrt{12}=2\\sqrt{3}\\mathrm{m/s}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q027",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 27,
+    "stem": "（原卷三、2，5 分）在 $S$ 系观察到同一地点发生两个事件，第二事件发生在第一事件之后 2s。在 $S'$ 系中观察到第二事件在第一事件之后 3s 发生。求在 $S'$ 系中测量这两个事件的空间距离。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\Delta x'=-\\sqrt{5}c=-3\\sqrt{5}\\times 10^8\\mathrm{m}$（大小为 $3\\sqrt{5}\\times 10^8\\mathrm{m}\\approx 6.71\\times 10^8\\mathrm{m}$）",
+    "translation": "",
+    "explanation": "$S$ 系中同一地点的时间间隔为原时 $\\Delta t_0=2\\mathrm{s}$，$S'$ 系中 $\\Delta t'=3\\mathrm{s}$。由时间膨胀 $\\Delta t'=\\Delta t_0/\\sqrt{1-u^2/c^2}$ 得 $u=\\sqrt{5}c/3$。由洛伦兹变换 $\\Delta x'=(\\Delta x-u\\Delta t)/\\sqrt{1-u^2/c^2}=(0-\\sqrt{5}c/3\\times 2)/(2/3)=-\\sqrt{5}c=-3\\sqrt{5}\\times 10^8\\mathrm{m}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q028",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 28,
+    "stem": "（原卷三、3，7 分）导体球 A 与导体球壳 B 同心放置。导体球 A 的半径为 $R_1$，带电量为 $Q$；导体球壳 B 的内半径为 $R_2$，外半径为 $R_3$，带电量为 $q$。在距导体球中心 O 点 $d$（$d>R_3$）处放置一个点电荷，带电量为 $q$。求：（1）导体球壳 B 内表面和外表面的感应电量；（2）导体球 A 的电势（设无穷远处电势为零）；（3）假设 $R_1=R$，$R_2=2R$，$R_3=3R$，$d=4R$，将导体球 A 接地，此时导体球 A 上的感应电量 $q'$。[原卷附图：exam_2023_答案.pdf 第 8 页，同心导体球 A 与球壳 B，球外距离 $d$ 处有点电荷 $q$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）内表面 $-Q$，外表面 $+Q$；（2）$U_O=\\dfrac{Q}{4\\pi\\varepsilon_0R_1}-\\dfrac{Q}{4\\pi\\varepsilon_0R_2}+\\dfrac{Q+q}{4\\pi\\varepsilon_0R_3}+\\dfrac{q}{4\\pi\\varepsilon_0d}$；（3）$q'=-0.7q$",
+    "translation": "",
+    "explanation": "（1）由静电平衡条件和高斯定理，球壳 B 内表面感应 $-Q$；球壳自身带电 $q$，故外表面电量为 $Q+q$，其中感应部分为 $+Q$。\n\n（2）导体球 A 与球心同电势，各球面电荷在球心处电势叠加：$U_O=\\dfrac{Q}{4\\pi\\varepsilon_0R_1}-\\dfrac{Q}{4\\pi\\varepsilon_0R_2}+\\dfrac{Q+q}{4\\pi\\varepsilon_0R_3}+\\dfrac{q}{4\\pi\\varepsilon_0d}$（外部点电荷 $q$ 因距球心 $d$，贡献 $q/4\\pi\\varepsilon_0d$）。\n\n（3）接地则 $U_O=0$，设 A 球电量变为 $q'$：$\\dfrac{q'}{R}-\\dfrac{q'}{2R}+\\dfrac{q'+q}{3R}+\\dfrac{q}{4R}=0$，即 $\\dfrac{5}{6}q'+\\dfrac{7}{12}q=0$，解得 $q'=-0.7q$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q029",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 29,
+    "stem": "（原卷三、4，8 分）一个带正电的无限长的金属圆柱面，半径为 $R$，电荷线密度为 $\\lambda$。圆柱面内充有相对介电常数为 $\\varepsilon_{r1}$ 的电介质 1，圆柱面外空间充满相对介电常数为 $\\varepsilon_{r2}$ 的电介质 2。求：（1）圆柱面内、外的电位移 $D$ 的大小；（2）圆柱面内、外的电场强度 $E$ 的大小；（3）设 $P$ 为柱面外一点，距离轴线 $r$（$r>R$），求由电介质 2 的极化电荷在 $P$ 点处产生的电场 $E'$ 的大小。[原卷附图：exam_2023_答案.pdf 第 10 页，金属圆柱面及内外电介质分布与高斯面示意]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$r<R$ 时 $D=0$，$r>R$ 时 $D=\\lambda/(2\\pi r)$；（2）$r<R$ 时 $E=0$，$r>R$ 时 $E=\\lambda/(2\\pi\\varepsilon_0\\varepsilon_{r2}r)$；（3）$E'=(\\varepsilon_{r2}-1)\\lambda/(2\\pi\\varepsilon_0\\varepsilon_{r2}r)$",
+    "translation": "",
+    "explanation": "（1）电场轴对称。取同轴圆柱高斯面，$r<R$ 时面内自由电荷为 0，$D=0$；$r>R$ 时 $D\\cdot 2\\pi rl=\\lambda l$，得 $D=\\lambda/(2\\pi r)$。\n\n（2）由 $\\vec{D}=\\varepsilon_0\\varepsilon_r\\vec{E}$：$r<R$ 时 $E=0$；$r>R$ 时 $E=D/(\\varepsilon_0\\varepsilon_{r2})=\\lambda/(2\\pi\\varepsilon_0\\varepsilon_{r2}r)$。\n\n（3）介质 2 极化强度 $P=\\varepsilon_0(\\varepsilon_{r2}-1)E$，分界面极化电荷面密度 $\\sigma'=P$，对应极化电荷线密度 $\\lambda'=\\sigma'\\cdot 2\\pi R=(\\varepsilon_{r2}-1)\\lambda/\\varepsilon_{r2}$，在 $P$ 点产生电场 $E'=\\lambda'/(2\\pi\\varepsilon_0r)=(\\varepsilon_{r2}-1)\\lambda/(2\\pi\\varepsilon_0\\varepsilon_{r2}r)$（亦可由 $E'=E_0-E$ 得出，其中 $E_0=\\lambda/(2\\pi\\varepsilon_0r)$ 为自由电荷单独产生的电场）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q030",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 30,
+    "stem": "（原卷三、5，7 分）弦上有一平面简谐波沿 $x$ 轴正方向传播，波长为 $\\lambda$。该简谐波引起 $x=\\lambda$ 处质元振动，其振动表达式为 $y_1=A\\cos\\omega t$。若此弦上还有另一简谐波 $y_2$，使弦上形成驻波，且在 $x=\\lambda$ 处恰好为波节。求：（1）另一简谐波在 $x=\\lambda$ 处的振动表达式 $y_2$；（2）另一简谐波的波函数 $y_2(x,t)$；（3）所有波节点的位置坐标；（4）弦线上两点 A（$x_A=3\\lambda/4$）和 B（$x_B=5\\lambda/4$）的相位差 $\\varphi_{AB}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$y_2(\\lambda,t)=A\\cos(\\omega t+\\pi)$；（2）$y_2(x,t)=A\\cos(\\omega t+2\\pi x/\\lambda+\\pi)$；（3）$x=n\\lambda/2$（$n=0,\\pm 1,\\pm 2,\\cdots$）；（4）$\\Delta\\varphi_{AB}=\\pi$",
+    "translation": "",
+    "explanation": "（1）波节处两列波振动相位相反，故 $y_2(\\lambda,t)=A\\cos(\\omega t+\\pi)$。\n\n（2）设沿 $-x$ 方向传播的波函数为 $y_2(x,t)=A\\cos[\\omega(t+x/u)+\\varphi_0]$（$u=\\omega\\lambda/2\\pi$）。代入 $x=\\lambda$ 得 $\\omega t+2\\pi+\\varphi_0=\\omega t+\\pi$（差 $2\\pi$ 整数倍），取 $\\varphi_0=-\\pi$，即 $y_2(x,t)=A\\cos(\\omega t+2\\pi x/\\lambda+\\pi)$（与取 $\\varphi_0=-\\pi$ 等价）。\n\n（3）驻波波节满足 $2\\pi x/\\lambda=n\\pi$，即 $x=n\\lambda/2$（$n=0,\\pm 1,\\pm 2,\\cdots$）。\n\n（4）$x_A=3\\lambda/4$ 与 $x_B=5\\lambda/4$ 之间隔一个波节（$x=\\lambda$），驻波中相邻波节两侧质元相位相反，故相位差为 $\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q031",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 31,
+    "stem": "（原卷三、6，8 分）如图所示，质量为 $m$，长为 $l$ 的均匀刚性细长杆，可绕过其一端的水平固定轴 $O$ 无摩擦旋转。开始时，长杆由水平放置无初速度释放，下落到最低点时与桌上位于 $O$ 点正下方的物块（质量为 $m$）发生碰撞（碰撞时间极短）。碰撞后，杆继续摆动，物块向前滑动 $s$ 距离后停止运动。设桌面与物块之间的滑动摩擦系数为 $\\mu$，求杆与物块在碰撞结束瞬间杆的角速度。（长杆的转动惯量为 $J=ml^2/3$）[原卷附图：exam_2023_答案.pdf 第 14 页，水平杆绕端点 $O$ 下摆至竖直位置撞击桌上物块，物块前滑距离 $s$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\omega'=\\sqrt{\\dfrac{3g}{l}}-\\dfrac{3\\sqrt{2\\mu gs}}{l}$",
+    "translation": "",
+    "explanation": "杆下摆过程机械能守恒：$mg\\cdot\\dfrac{l}{2}=\\dfrac{1}{2}J\\omega_0^2$，代入 $J=ml^2/3$ 得碰前角速度 $\\omega_0=\\sqrt{3g/l}$。碰撞过程对 $O$ 轴角动量守恒：$J\\omega_0=J\\omega'+mvl$。物块滑动过程由动能定理 $-\\mu mgs=-\\dfrac{1}{2}mv^2$ 得 $v=\\sqrt{2\\mu gs}$。联立得 $\\omega'=\\omega_0-3\\sqrt{2\\mu gs}/l=\\sqrt{3g/l}-3\\sqrt{2\\mu gs}/l$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q032",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 32,
+    "stem": "（原卷四、1，5 分）如图所示，一平板电容器带电量为 $Q$，极板间距为 $d$，面积为 $S$，如图（a），其存储的静电能为 $W_1$。现保持平板电容器带电量不变，在平板电容器内部平行于极板面方向插入厚度为 $d_1$（$d_1<d$）的金属导体板，金属导体板与电容器极板面积相等，如图（b），此时系统存储的静电能为 $W_2$，请比较 $W_1$ 和 $W_2$ 的大小，并说明原因。（忽略边缘效应）[原卷附图：exam_2023_答案.pdf 第 15 页，图（a）间距 $d$ 的平板电容器，图（b）中间插入厚度 $d_1$ 的金属板]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$W_1>W_2$。插入金属板后有效极板间距变为 $d-d_1$，电容增大而带电量不变，故静电能减小。",
+    "translation": "",
+    "explanation": "初始状态极板间电场 $E=Q/(\\varepsilon_0S)$，静电能 $W_1=\\dfrac{1}{2}\\varepsilon_0E^2\\cdot Sd=Q^2/(2C_1)$（$C_1=\\varepsilon_0S/d$）。插入金属板后板内电场为零，仅在厚度 $d-d_1$ 的空隙中存在电场，电容变为 $C_2=\\varepsilon_0S/(d-d_1)>C_1$，静电能 $W_2=Q^2/(2C_2)<W_1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q033",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 33,
+    "stem": "（原卷四、2，5 分）图（a）为沿 $x$ 轴正向传播的平面简谐波在 $t=0$ 时刻的波形曲线，波速 $u=2\\mathrm{m/s}$。（1）写出简谐波上各个质元的振动周期 $T$；（2）将平衡位置位于 $x=2\\mathrm{m}$ 的质元的振动曲线画在图（b）的 $y$-$t$ 图中；（3）平衡位置位于 $x=2\\mathrm{m}$ 的质元在哪些时刻势能最大。[原卷附图：exam_2023_答案.pdf 第 16 页，图（a）为 $t=0$ 时刻波形（实线，振幅 2m，波长 2m），图中虚线为作答辅助线，解题时忽略]\n![原卷附图](./banks/freshman/img/freshman-physics-a1/final-2023-02.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$T=1\\mathrm{s}$；（2）$y(t)=-2\\sin(2\\pi t)=2\\cos(2\\pi t+\\pi/2)$（振幅 2m、周期 1s、初相 $\\pi/2$ 的余弦曲线，$t=0$ 时过零向负方向运动）；（3）$t=k/2\\mathrm{s}$（$k=0,1,2,\\cdots$），即 $t=0,0.5\\mathrm{s},1\\mathrm{s},1.5\\mathrm{s},\\cdots$",
+    "translation": "",
+    "explanation": "（1）由图（a）读得波长 $\\lambda=2\\mathrm{m}$，$T=\\lambda/u=2/2=1\\mathrm{s}$。\n\n（2）$x=2\\mathrm{m}$ 处质元在 $t=0$ 时位移为 0；波沿 $+x$ 传播，用微平移法判断该质元速度沿 $y$ 负方向。振动方程为 $y(t)=-2\\sin(2\\pi t)=2\\cos(2\\pi t+\\pi/2)$。\n\n（3）行波中质元的动能与势能同相变化，在平衡位置处速度最大、波形最陡（形变最大），动能势能同时最大。由 $y(t)=0$ 得 $2\\pi t=k\\pi$，即 $t=k/2\\mathrm{s}$（$k=0,1,2,\\cdots$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q034",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 34,
+    "stem": "（原卷四、3，5 分）车轮组成简化为轮缘和辐条，如图所示。车轮 1 和车轮 2 采用相同的轮缘和辐条，但车轮 2 的辐条数目多于车轮 1。（1）如果作用在它们上面的外力矩相同，比较车轮 1 的角加速度 $\\alpha_1$ 和车轮 2 的角加速度 $\\alpha_2$ 的大小，并说明原因；（2）如果它们的角动量相等，哪个轮子转的快，并说明原因。[原卷附图：exam_2023_答案.pdf 第 17 页，车轮 1 辐条少、车轮 2 辐条多，轮缘相同]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$\\alpha_1>\\alpha_2$；（2）车轮 1 转得更快（$\\omega_1>\\omega_2$）。原因均为车轮 2 质量更大、转动惯量更大（$J_1<J_2$）。",
+    "translation": "",
+    "explanation": "（1）车轮 2 辐条多，总质量大，对转轴的转动惯量 $J_1<J_2$。由转动定律 $M=J\\alpha$，外力矩相同时 $\\alpha_1>\\alpha_2$。\n\n（2）由 $L=J\\omega$，角动量相等时 $\\omega$ 与 $J$ 成反比，故 $\\omega_1>\\omega_2$，车轮 1 转得更快。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2023-q035",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2023",
+    "groupTitle": "2023年大物A1期末（主校区）",
+    "numberInGroup": 35,
+    "stem": "（原卷四、4，5 分）在惯性系 $S$ 中有一长度为 $L$ 的静止的均匀带电直线，带电量为 $Q$。惯性系 $S'$ 相对于 $S$ 系以速度 $u$ 高速运动，速度方向沿带电直线方向。问：在 $S'$ 系中测量，（1）带电直线的电量是否改变？（2）空间电场场强是否改变？（不变/变强/变弱），说明原因。[原卷附图：exam_2023_答案.pdf 第 18 页，$S$ 系中静止带电直线，$S'$ 系沿直线方向以 $u$ 运动]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）电量不改变；（2）垂直于直线方向的电场变强。",
+    "translation": "",
+    "explanation": "（1）电量是相对论不变量，不随参考系变化，故 $S'$ 系中带电量仍为 $Q$。\n\n（2）沿运动方向发生长度收缩，$L'=L\\sqrt{1-u^2/c^2}<L$，线电荷密度增大为 $\\lambda'=Q/L'=\\lambda/\\sqrt{1-u^2/c^2}>\\lambda$。垂直于直线方向的电场与线电荷密度成正比，故场强变强。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2023.md",
+      "group": "2023年大物A1期末（主校区）",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q001",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 1,
+    "stem": "（原卷一、1）一质点做简谐振动，频率为 $v$，则其振动动能的变化频率为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2v$",
+    "translation": "",
+    "explanation": "简谐振动位移 $x=A\\cos(2\\pi vt+\\varphi)$，动能 $E_k=\\dfrac{1}{2}mv^2\\propto\\sin^2(2\\pi vt+\\varphi)=\\dfrac{1}{2}[1-\\cos(4\\pi vt+2\\varphi)]$，随时间以 $2v$ 的频率变化。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q002",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 2,
+    "stem": "（原卷一、2）人造地球卫星绕地球作椭圆轨道运动，在轨道近地点 A 和远地点 B 的角动量大小分别为 $L_A$ 和 $L_B$，如不考虑其它星体的影响，则 $L_A$________$L_B$（大于 / 等于 / 小于）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "等于",
+    "translation": "",
+    "explanation": "卫星所受地球引力为有心力，对地心力矩为零，角动量守恒，故 $L_A=L_B$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q003",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 3,
+    "stem": "（原卷一、3）在地面的坐标系测量，A、B 两船都以 $2\\mathrm{m/s}$ 的速率匀速行驶，A 船沿 $x$ 轴正向，B 船沿 $y$ 轴正向。则在 A 船的坐标系中测得的 B 船的速度为 $\\vec{v}_{BA}=$________$\\mathrm{m/s}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\vec{v}_{BA}=-2\\vec{i}+2\\vec{j}\\mathrm{m/s}$（大小为 $2\\sqrt{2}\\mathrm{m/s}$）",
+    "translation": "",
+    "explanation": "由相对运动公式 $\\vec{v}_{BA}=\\vec{v}_B-\\vec{v}_A=2\\vec{j}-2\\vec{i}=-2\\vec{i}+2\\vec{j}(\\mathrm{m/s})$，大小为 $\\sqrt{2^2+2^2}=2\\sqrt{2}\\mathrm{m/s}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q004",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 4,
+    "stem": "（原卷一、4）升降机中水平光滑桌面上的物体 A 通过轻滑轮和细绳与物体 B 相连，A 和 B 质量均为 $m$。当升降机以加速度 $a=g/2$ 上升时，升降机内的人观察到 B 的加速度大小 $a'=$________。[原卷附图：2024大物期末.pdf 第 1 页，升降机内水平桌面上物体 A 经桌边滑轮与竖直悬挂的物体 B 相连，升降机以加速度 $a$ 上升]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a'=\\dfrac{3g}{4}$",
+    "translation": "",
+    "explanation": "设升降机系中 B 相对加速度为 $a'$（向下），则 A 相对加速度为 $a'$（水平）。地面系中 A 水平加速度为 $a'$，$T=ma'$；B 相对地面竖直加速度为 $a'-a$（向下为正），$mg-T=m(a'-a)$。联立得 $m(g+a)=2ma'$，即 $a'=(g+a)/2$。代入 $a=g/2$ 得 $a'=3g/4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q005",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 5,
+    "stem": "（原卷一、5）一质点初始时静止在原点，在一外力作用下沿 $x$ 轴运动，经一段时间后获得的冲量为 $\\vec{I}=6\\vec{i}(\\mathrm{N\\cdot s})$，在这段时间内，该外力所做的功为 $3\\mathrm{J}$，则该质点的质量 $m=$________$\\mathrm{kg}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$6$",
+    "translation": "",
+    "explanation": "由动量定理 $p=|\\vec{I}|=6\\mathrm{kg\\cdot m/s}$。由动能定理 $p^2/(2m)=W$，即 $36/(2m)=3$，解得 $m=6\\mathrm{kg}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q006",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 6,
+    "stem": "（原卷一、6）以地球和陨石为系统，取陨石位于地球表面时系统势能为零，当质量为 $m$ 的陨石距离地面高 $3R$ 时（$R$ 为地球半径），系统的引力势能为________。（忽略空气阻力，地球质量为 $M$，万有引力常数为 $G$）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{3GMm}{4R}$（即 $\\dfrac{3}{4}mgR$）",
+    "translation": "",
+    "explanation": "陨石距地心 $4R$。以地面为势能零点：$E_p=\\left(-\\dfrac{GMm}{4R}\\right)-\\left(-\\dfrac{GMm}{R}\\right)=\\dfrac{3GMm}{4R}=\\dfrac{3}{4}mgR$（用 $GM=gR^2$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q007",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 7,
+    "stem": "（原卷一、7）质点沿半径为 $R$ 的圆周运动，其速率与时间的关系为 $v=at^2$（$a$ 为常数）。从 $t=0$ 时刻到 $t$ 时刻质点走过的路程为 $s(t)=$________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$s(t)=\\dfrac{at^3}{3}$",
+    "translation": "",
+    "explanation": "路程 $s(t)=\\int_0^t v(t')dt'=\\int_0^t at'^2dt'=at^3/3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q008",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 8,
+    "stem": "（原卷一、8）一弹簧振子沿 $x$ 轴做简谐振动，振幅为 $A$，设平衡位置为坐标原点及势能零点。当其动能等于势能时，振子处于 $x=$________处。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\pm\\dfrac{A}{\\sqrt{2}}$（即 $\\pm\\dfrac{\\sqrt{2}}{2}A$）",
+    "translation": "",
+    "explanation": "$E_k=E_p$ 时 $E_p=E/2$，即 $\\dfrac{1}{2}kx^2=\\dfrac{1}{2}\\cdot\\dfrac{1}{2}kA^2$，得 $x^2=A^2/2$，故 $x=\\pm A/\\sqrt{2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q009",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 9,
+    "stem": "（原卷一、9）一弹簧振子的固有角频率为 $\\omega_0$，受阻力作用（阻尼系数 $\\beta$ 较小）。现将一角频率为 $\\omega$ 的周期性策动力作用在该振子上，当 $\\omega=\\omega_0$ 时，振子的________具有最大值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "速度（振幅），即发生速度共振",
+    "translation": "",
+    "explanation": "小阻尼受迫振动的速度振幅在 $\\omega=\\omega_0$ 时取最大值（速度共振），此时速度与策动力同相。注意位移共振发生在 $\\omega=\\sqrt{\\omega_0^2-2\\beta^2}<\\omega_0$ 处，而非 $\\omega_0$ 处。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q010",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 10,
+    "stem": "（原卷一、10）半径为 $R$ 的带电球体，电荷体密度分布为 $\\rho=Ar$，式中 $r$ 为场点到球心的距离（$r\\le R$），则在距离球心为 $r$、厚度为 $dr$ 的薄球壳内的电荷量为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$4\\pi Ar^3dr$",
+    "translation": "",
+    "explanation": "薄球壳体积 $dV=4\\pi r^2dr$，电荷量 $dq=\\rho\\,dV=Ar\\cdot 4\\pi r^2dr=4\\pi Ar^3dr$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q011",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 11,
+    "stem": "（原卷一、11）A、B 两波源的振动曲线如一、11 题图（a）所示，分别发出的两列波在同一弹性介质中传播，A、B 两波源的间隔为 $\\lambda/2$。请按照一、11 题图（b）所示，确定波动传播到 P 点时，P 点质元的振幅 $A=$________$(\\mathrm{m})$。[原卷附图：2024大物期末.pdf 第 2 页，图（a）为 A（实线）、B（虚线）波源振动曲线，振幅均为 0.2m、周期相同，$t=0$ 时 A 过零向上、B 过零向下（两波源反相）；图（b）为 A、B 间隔 $\\lambda/2$，P 在 B 右侧延长线上]\n![原卷附图](./banks/freshman/img/freshman-physics-a1/final-2024-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0.4$",
+    "translation": "",
+    "explanation": "由图（a）两波源振幅均为 $0.2\\mathrm{m}$，且初相差 $\\pi$（反相）。P 在 B 外侧延长线上，A 到 P 比 B 到 P 多走 $\\lambda/2$，对应相位落后 $\\pi$。初相差 $\\pi$ 与路程差引入的 $\\pi$ 合计 $2\\pi$，两分振动在 P 点同相叠加，振幅 $A=0.2+0.2=0.4\\mathrm{m}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q012",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 12,
+    "stem": "（原卷一、12）一简谐横波在弹性介质中传播，其波函数为 $y(x,t)=2\\cos\\pi(t+x)$（SI），请根据数组 $(x=-1,t=4/3)$ 的物理意义，在一、12 题图中标出相应质点的实际位置。[原卷附图：2024大物期末.pdf 第 2 页，空白 $y$-$x$ 坐标系（$x\\in[-2,2]$，$y\\in[-2,2]$），供标出质点位置]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "该质点的位移 $y=1\\mathrm{m}$，在图中点 $(-1,1)$ 处标点",
+    "translation": "",
+    "explanation": "将 $x=-1$、$t=4/3$ 代入波函数：$y=2\\cos\\pi(4/3-1)=2\\cos(\\pi/3)=2\\times\\dfrac{1}{2}=1\\mathrm{m}$。即平衡位置在 $x=-1$ 的质元在 $t=4/3$ 时刻位于 $y=1$ 处，在一、12 题图坐标中标出点 $(-1,1)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q013",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 13,
+    "stem": "（原卷一、13）如图所示，一、13 题图（a）表示平面简谐波在 $t=1\\mathrm{s}$ 时刻的波形图，C 为该质点在 $x$ 轴上的平衡位置。请在一、13 题图（b）中画出平衡位置在 C 处的质元该时刻的旋转矢量。[原卷附图：2024大物期末.pdf 第 2 页，图（a）为 $t=1\\mathrm{s}$ 波形（波沿 $+x$ 传播，C 处为下降过零点），图（b）为空旋转矢量圆]\n![原卷附图](./banks/freshman/img/freshman-physics-a1/final-2024-02.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "C处质元振动初相为 $\\pi/2$，旋转矢量沿 $+y$ 方向（竖直向上）",
+    "translation": "",
+    "explanation": "由图（a），C 处质元位移 $y=0$；波沿 $+x$ 传播，用微平移法判断 C 处质元下一时刻位移为负，即速度沿 $-y$ 方向。以余弦型旋转矢量（$y=A\\cos\\varphi$，$v=-A\\omega\\sin\\varphi$），$y=0$ 且 $v<0$ 对应相位 $\\varphi=\\pi/2$，矢量指向 $+y$ 轴正向（逆时针旋转，下一时刻投影减小对应 $v<0$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q014",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 14,
+    "stem": "（原卷一、14）如图所示，假设空气静止。蝙蝠以速率 $V_s$ 追击飞蛾，飞蛾以速率 $V_p$ 逃逸，蝙蝠发出超声波的频率为 $\\nu$，在空气中的传播速度为 $u$，则飞蛾接收到的超声波的频率为________。[原卷附图：2024大物期末.pdf 第 2 页，蝙蝠追击飞蛾示意图，两者同向飞行]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{u-V_p}{u-V_s}\\nu$",
+    "translation": "",
+    "explanation": "波源（蝙蝠）以 $V_s$ 追向接收者，接收者（飞蛾）以 $V_p$ 远离波源。由多普勒效应，接收频率 $\\nu'=\\dfrac{u-V_p}{u-V_s}\\nu$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q015",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 15,
+    "stem": "（原卷一、15）高速列车以速度 $u$ 驶过站台，两个激光脉冲打孔机固定在车厢外壁，间距为 $10\\mathrm{m}$。在列车参考系中，两打孔机同时发射激光脉冲射向站台，并在站台上打出两个小孔。则在地面参考系测量两小孔的间距为 $l=$________。[原卷附图：2024大物期末.pdf 第 2 页，列车经过站台，两打孔机同时发射脉冲打孔示意]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$l=\\dfrac{10}{\\sqrt{1-u^2/c^2}}\\mathrm{m}$",
+    "translation": "",
+    "explanation": "两发射事件在列车系中同时（$\\Delta t'=0$）、空间间隔 $\\Delta x'=10\\mathrm{m}$。由洛伦兹变换，地面系中 $\\Delta x=\\gamma(\\Delta x'+u\\Delta t')=\\gamma\\cdot 10=10/\\sqrt{1-u^2/c^2}\\mathrm{m}$。小孔打在站台上静止，间距即两事件在地面系的空间间隔。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q016",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 16,
+    "stem": "（原卷一、16）如图所示，列车参考系（$S'$ 系）以速率 $u$ 相对地面参考系（$S$ 系）沿 $x$ 轴正向做匀速运动，假设初始时两坐标系原点重合。$S'$ 系测量某事件发生的时空坐标为 $(x',t')$，则在地面参考系测量该事件发生在 $x=$________处。[原卷附图：2024大物期末.pdf 第 2 页，$S'$ 系相对 $S$ 系沿 $x$ 正向以 $u$ 运动示意]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$x=\\dfrac{x'+ut'}{\\sqrt{1-u^2/c^2}}$",
+    "translation": "",
+    "explanation": "由洛伦兹逆变换 $x=\\gamma(x'+ut')=(x'+ut')/\\sqrt{1-u^2/c^2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q017",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 17,
+    "stem": "（原卷一、17）飞船相对地球以 $0.99c$（$c$ 为真空中光速）的速度飞向牛郎星，根据地球上测得的距离，飞船将飞行 17 年到达牛郎星。若以飞船上的时钟计算，到达牛郎星需要________天。（每年按 365 天计，结果四舍五入用整数表示）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$875$",
+    "translation": "",
+    "explanation": "飞船系测得的时间为原时：$\\tau=17\\times\\sqrt{1-0.99^2}=17\\times\\sqrt{0.0199}\\approx 17\\times 0.14107\\approx 2.398$ 年，合 $2.398\\times 365\\approx 875.3$ 天，四舍五入为 875 天。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q018",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 18,
+    "stem": "（原卷一、18）由 $x(y,t)=A\\cos[\\omega(t-y/u)+\\varphi_0]$ 描述的平面简谐波在弹性介质中传播，则介质中两质元 $y_1$、$y_2$ 的相位差可表示________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\Delta\\varphi=\\dfrac{\\omega}{u}|y_1-y_2|$（即 $\\dfrac{\\omega}{u}(y_1-y_2)$ 取绝对值）",
+    "translation": "",
+    "explanation": "质元 $y_1$、$y_2$ 的相位分别为 $\\varphi_1=\\omega(t-y_1/u)+\\varphi_0$、$\\varphi_2=\\omega(t-y_2/u)+\\varphi_0$，相位差 $\\Delta\\varphi=|\\varphi_1-\\varphi_2|=\\omega|y_1-y_2|/u$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q019",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 19,
+    "stem": "（原卷一、19）如图所示，一均匀带电直线，长为 $L$，电荷线密度为 $\\lambda$（$\\lambda>0$）。则在带电直线延长线（原卷作沿线）上距离一端为 $a$ 的 P 点的电势 $U=$________（设无穷远处为电势零点）。[原卷附图：2024大物期末.pdf 第 3 页，长为 $L$ 的带电直线，P 点在延长线上距近端为 $a$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$U=\\dfrac{\\lambda}{4\\pi\\varepsilon_0}\\ln\\dfrac{L+a}{a}$",
+    "translation": "",
+    "explanation": "取 P 点为原点、沿直线向远端为 $r$ 轴，线元 $dq=\\lambda dr$ 在 P 点电势 $dU=dq/(4\\pi\\varepsilon_0r)$。积分 $U=\\int_a^{L+a}\\dfrac{\\lambda dr}{4\\pi\\varepsilon_0r}=\\dfrac{\\lambda}{4\\pi\\varepsilon_0}\\ln\\dfrac{L+a}{a}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q020",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 20,
+    "stem": "（原卷一、20）电源的电动势是指单位正电荷从电源的负极通过电源内部移到正极时________所做的功。（静电力 / 非静电力）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "非静电力",
+    "translation": "",
+    "explanation": "电动势定义为非静电力把单位正电荷经电源内部从负极移送到正极所做的功。在电源内部，非静电力克服静电力做功。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q021",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 21,
+    "stem": "（原卷二、1）受保守内力的质点系，若外力对该系统做的功为零，则该系统的机械能和动量必然同时守恒。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "外力做功为零且内力保守，机械能守恒成立。但外力做功为零不能推出合外力为零（如匀速圆周运动的向心力做功为零但动量不守恒），故动量不一定守恒，“必然同时守恒”错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q022",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 22,
+    "stem": "（原卷二、2）驻波的性质不同于行波，在形成驻波的弹性介质中，各质元的机械能守恒。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "驻波中能量在相邻波节之间往返转移。以 $y=2A\\cos kx\\cos\\omega t$ 为例，质元动能 $\\propto\\sin^2\\omega t$、势能 $\\propto\\cos^2\\omega t$，两者之和随时间变化，单个质元机械能不守恒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q023",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 23,
+    "stem": "（原卷二、3）如图所示的李萨如图形，是当两个互相垂直的分振动的周期比为 $T_x:T_y=2:3$ 时，两振动叠加合成的结果。[原卷附图：2024大物期末.pdf 第 3 页，李萨如图形，顶部两峰、左右各一个切点，对应 $T_x:T_y=2:1$]\n![原卷附图](./banks/freshman/img/freshman-physics-a1/final-2024-03.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "由切点法：图形与顶部水平切线切于 2 点（左右两峰），与右侧垂直切线切于 1 点，故频率比 $f_x:f_y=1:2$，周期比 $T_x:T_y=2:1$，不是 $2:3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q024",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 24,
+    "stem": "（原卷二、4）恒定电流的电流线一定是闭合曲线。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "恒定电流满足 $\\nabla\\cdot\\vec{j}=0$（电荷守恒），电流线无头无尾，必为闭合曲线（或伸展到无穷远，在有限区域问题中视为闭合）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q025",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 25,
+    "stem": "（原卷二、5）如图，现有三个惯性系 S、S'、S''，其中 S' 系相对 S 系沿 $y$ 轴正方向以 $u$ 的速度匀速运动，S'' 系相对 S 系沿 $x$ 轴正方向以 $u$ 的速度匀速运动。如在 S 系中观测沿 $x$ 轴方向三个不同地点 A、B、C 同时发生三事件，根据相对论理论中同时的相对性，在 S' 和 S'' 系中测量，这三个事件将不是同时发生。[原卷附图：2024大物期末.pdf 第 3 页，S 系 $x$ 轴上有 A、B、C 三点，S' 系沿 $y$ 运动，S'' 系沿 $x$ 运动]",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "同时的相对性只发生在相对运动方向上有空间分离的事件之间。S' 系沿 $y$ 方向运动，而三事件分离沿 $x$ 方向（$y$ 坐标均为 0），由 $t'=\\gamma(t-uy/c^2)=\\gamma t$ 可知三事件在 S' 系中仍同时。故“在 S' 和 S'' 系中都不同时”错误（仅 S'' 系中不同时）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q026",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 26,
+    "stem": "（原卷二、6）如图所示，一光脉冲从 O 点发出到 P 点被接收。在 S 系中 $OP=l$ 且与 $x$ 轴的夹角为 $\\theta$。S' 系相对 S 系以 $v$ 的速度沿 $x$ 轴运动。设光脉冲发出时刻 $t_0=t_0'=0$ 且 O 与 O' 重合，则在 S' 系中测量光脉冲发出点到接收点的间距为 $l'=l\\sqrt{1-\\cos^2\\theta(v/c)^2}$。[原卷附图：2024大物期末.pdf 第 3 页，S 系中 O 到 P 距离 $l$、与 $x$ 轴夹角 $\\theta$，S' 系沿 $x$ 以 $v$ 运动]",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "题中公式是把 $OP$ 当作刚性杆做长度收缩（仅 $x$ 分量收缩）得到的，但发出与接收是两个非同时事件，不能直接套用长度收缩公式。正确做法是洛伦兹变换：发出事件 $(0,0,0,0)$，接收事件 $(l\\cos\\theta,l\\sin\\theta,0,l/c)$，在 S' 系中 $\\Delta x'=\\gamma l(\\cos\\theta-v/c)$、$\\Delta y'=l\\sin\\theta$，间距 $l'=l(1-(v/c)\\cos\\theta)/\\sqrt{1-v^2/c^2}$。反例：$\\theta=\\pi/2$ 时题中公式给出 $l'=l$，而正确结果为 $l'=\\gamma l>l$（S' 系看光走斜线）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q027",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 27,
+    "stem": "（原卷二、7）广义相对论的相对性原理指出加速度与引力场等效。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "“加速度与引力场等效”是等效原理的内容，而非相对性原理的内容。广义相对论有两个基本原理：广义相对性原理（物理规律在一切参考系中形式相同）与等效原理（均匀引力场与匀加速参考系局域等效）。题干张冠李戴，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q028",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 28,
+    "stem": "（原卷二、8）空间一确定点的电势为零，该点的电场强度不一定为零。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "电势是相对量（与零点选取有关），电场强度是电势的梯度（与零点无关）。例如等量异号电荷连线中点电势为零但场强不为零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q029",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 29,
+    "stem": "（原卷二、9）极化电荷激发的电场只对电介质内部空间的电场有影响，对外部空间无影响。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "极化电荷与自由电荷一样在全空间激发电场。例如均匀极化介质球在球外激发的电场等效于一个电偶极子的电场，对外部空间有影响。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q030",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 30,
+    "stem": "（原卷二、10）一电偶极子的电偶极矩与一均匀带电长直线平行，电偶极子的两电荷间距为 $l$，与长直线的距离为 $d$，且 $l$ 远小于 $d$。由静止释放电偶极子，电偶极子将平动靠近带电直线。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "电偶极矩与直线平行即与长直线的径向电场垂直，所受力矩 $\\vec{\\tau}=\\vec{p}\\times\\vec{E}\\ne 0$，偶极子在靠近直线的同时必然发生转动。题干“将平动靠近”（只有平动、无转动）错误，正确描述是“转动的同时向直线靠近”。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q031",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 31,
+    "stem": "（原卷三、1，6 分）(1) 在经典力学中，把一个静止的电子加速到光速需要多大的电势差？(2) 按照狭义相对论理论计算，利用 (1) 得到的电势差加速电子，电子所能达到的速度是光速的百分之几？（$e=1.60\\times 10^{-19}\\mathrm{C}$，$c=3\\times 10^8\\mathrm{m/s}$，$m_0=9.11\\times 10^{-31}\\mathrm{kg}$）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) $U\\approx 2.56\\times 10^5\\mathrm{V}$；(2) 约 $74.5\\%$",
+    "translation": "",
+    "explanation": "(1) 经典力学：$eU=\\dfrac{1}{2}m_0c^2$，则 $U=\\dfrac{m_0c^2}{2e}=\\dfrac{9.11\\times 10^{-31}\\times(3\\times 10^8)^2}{2\\times 1.60\\times 10^{-19}}\\approx 2.56\\times 10^5\\mathrm{V}$。\n\n(2) 相对论：$eU=(\\gamma-1)m_0c^2$，其中 $\\gamma=1/\\sqrt{1-v^2/c^2}$。$\\gamma=1+eU/(m_0c^2)=1+1/2=1.5$，$v/c=\\sqrt{1-1/\\gamma^2}=\\sqrt{1-1/2.25}=\\sqrt{5}/3\\approx 0.745$，即光速的 $74.5\\%$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q032",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 32,
+    "stem": "（原卷三、2，9 分）如图，一平行板电容器，极板面积为 $S$，两板间距为 $d$，且两板间无电介质。充电后使其保持电量 $Q$ 不变，将一块厚度为 $a$、面积同为 $S$ 的金属板平行于两极板插入，请计算：(1) 金属板面上的电荷密度是多少？并在图中标出感应电荷。(2) 与插入金属板之前相比，电容器中的能量改变多少？(3) 导体板缓慢进入时，外力（非静电力）做正功还是负功？金属板是被吸入还是需要推入？[原卷附图：2024大物期末.pdf 第 4 页，间距 $d$ 的平行板电容器（上正下负），中间插入厚度 $a$ 的金属板]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 金属板两表面感应电荷面密度大小均为 $\\sigma=Q/S$（上表面 $-\\sigma$、下表面 $+\\sigma$，与极板电荷等量异号）；(2) $\\Delta W=-Q^2a/(2\\varepsilon_0S)<0$，能量减少；(3) 外力做负功，金属板被吸入",
+    "translation": "",
+    "explanation": "(1) 插入金属板后板内 $E=0$，极板电荷 $Q=\\sigma S$ 不变故极板电荷面密度 $\\sigma$ 不变。金属板上、下表面分别感应出 $-\\sigma$、$+\\sigma$ 的电荷（设上极板为正）。\n\n(2) 原电容 $C_0=\\varepsilon_0S/d$，原能量 $W_0=Q^2/(2C_0)=Q^2d/(2\\varepsilon_0S)$。插入后等效电容 $C=\\varepsilon_0S/(d-a)$，新能量 $W=Q^2/(2C)=Q^2(d-a)/(2\\varepsilon_0S)$。$\\Delta W=W-W_0=-Q^2a/(2\\varepsilon_0S)<0$，能量减少。\n\n(3) 电场能量减少说明静电力做正功，金属板被吸入；缓慢插入时外力（非静电力）做负功。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q033",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 33,
+    "stem": "（原卷三、3，9 分）平面简谐波沿 $x$ 轴正向传播，某质元 A 的振动曲线如图。此波在 $x=6\\mathrm{m}$ 处遇一波密媒质反射面而反射，两波叠加形成驻波，相邻波节波腹间距离为 $3\\mathrm{m}$，以质元 A 的平衡位置为 $Ox$ 轴原点。（1）请写出该入射波波函数；（2）写出反射波波函数；（3）请确定平衡位置在 $x=4\\mathrm{m}$ 及 $x=5\\mathrm{m}$ 处两质元的相位差，并说明理由。[原卷附图：2024大物期末.pdf 第 4 页，质元 A 的 $y$-$t$ 振动曲线，振幅 $0.2\\mathrm{m}$，周期 $2\\mathrm{s}$，$t=0$ 时过零向上]\n![原卷附图](./banks/freshman/img/freshman-physics-a1/final-2024-04.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "由图 $A=0.2\\mathrm{m}$、$T=2\\mathrm{s}$（$\\omega=\\pi\\mathrm{rad/s}$），$\\lambda/4=3\\mathrm{m}$ 得 $\\lambda=12\\mathrm{m}$（$k=\\pi/6\\mathrm{rad/m}$）。（1）$y_i(x,t)=0.2\\cos(\\pi t-\\pi x/6-\\pi/2)(\\mathrm{m})$；（2）$y_r(x,t)=0.2\\cos(\\pi t+\\pi x/6+\\pi/2)(\\mathrm{m})$；（3）相位差为 0，两质元同相（位于同一波节区间内）",
+    "translation": "",
+    "explanation": "（1）A 在 $x=0$ 处，$t=0$ 时 $y=0$ 且向正向运动，初相 $-\\pi/2$。入射波（向 $+x$）：$y_i(x,t)=0.2\\cos(\\pi t-\\pi x/6-\\pi/2)(\\mathrm{m})$。\n\n（2）反射面在 $x=6\\mathrm{m}$ 处为固定端（波密介质），有相位突变 $\\pi$。反射波沿 $-x$ 传播，设 $y_r(x,t)=0.2\\cos(\\pi t+\\pi x/6+\\varphi)$。$x=6$ 处 $y_i(6,t)=0.2\\cos(\\pi t-3\\pi/2)=0.2\\cos(\\pi t+\\pi/2)$，由叠加为零（波节）得 $\\varphi=\\pi/2$，故 $y_r(x,t)=0.2\\cos(\\pi t+\\pi x/6+\\pi/2)(\\mathrm{m})$。\n\n（3）驻波 $y=y_i+y_r=0.4\\cos(\\pi x/6+\\pi/2)\\cos(\\pi t)$，波节在 $x=6n$（$n$ 为整数）。$x=4$ 与 $x=5$ 均在 $(0,6)\\mathrm{m}$ 同一波节区间内，振动同相，相位差为 0。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q034",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 34,
+    "stem": "（原卷三、4，9 分）如图，有一导体球与一同心介质球壳组成的带电系统，球的半径为 $R_1$，介质球壳的内、外半径分别为 $R_2$ 和 $R_3$，其间充以空气。导体球带电量 $+Q$，介质球壳的相对介电常数为 $\\varepsilon_r$。求：（1）电位移矢量的大小在空间的分布；（2）介质球壳内的电场强度；（3）介质球壳内外表面的电势差；（4）请画出极化电荷在介质球壳内产生的电场方向。[原卷附图：2024大物期末.pdf 第 4 页，半径 $R_1$ 的导体球与内、外半径 $R_2$、$R_3$ 的同心介质球壳]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$r<R_1$ 时 $D=0$，$r>R_1$ 时 $D=Q/(4\\pi r^2)$；（2）$E=Q/(4\\pi\\varepsilon_0\\varepsilon_rr^2)$（$R_2<r<R_3$）；（3）$U=\\dfrac{Q}{4\\pi\\varepsilon_0\\varepsilon_r}\\left(\\dfrac{1}{R_2}-\\dfrac{1}{R_3}\\right)$；（4）极化电荷在介质内产生的电场沿径向向内（与外电场反向的退极化场）",
+    "translation": "",
+    "explanation": "（1）由高斯定理 $\\oint\\vec{D}\\cdot d\\vec{S}=Q_{\\text{free}}$：导体球内（$r<R_1$）$D=0$；$r>R_1$ 时 $D\\cdot 4\\pi r^2=Q$，得 $D=Q/(4\\pi r^2)$。\n\n（2）介质球壳内（$R_2<r<R_3$）由 $\\vec{D}=\\varepsilon_0\\varepsilon_r\\vec{E}$ 得 $E=D/(\\varepsilon_0\\varepsilon_r)=Q/(4\\pi\\varepsilon_0\\varepsilon_rr^2)$。\n\n（3）$U=\\int_{R_2}^{R_3}Edr=\\dfrac{Q}{4\\pi\\varepsilon_0\\varepsilon_r}\\left(\\dfrac{1}{R_2}-\\dfrac{1}{R_3}\\right)$。\n\n（4）介质球壳内表面感应负极化电荷、外表面感应正极化电荷（外表面电荷对壳内场无贡献），极化电荷在介质内产生的电场沿径向向内，与外电场反向（退极化场）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q035",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 35,
+    "stem": "（原卷三、5，7 分）如图，一根质量为 $m$ 的均匀米尺，长度为 1 米，可以在竖直平面内自由转动。先让米尺保持水平，在 $60\\mathrm{cm}$ 刻度处被钉在墙上，然后释放。则刚释放时米尺的角加速度是多少？米尺转到竖直位置时的角速度是多少？质量 $m$，长度 $l$ 的均匀细杆对端点轴的转动惯量为 $J$ 等于 $ml$ 平方除以 3。[原卷附图：2024大物期末.pdf 第 5 页，水平米尺在 $60\\mathrm{cm}$ 刻度 $O$ 处转轴，转到竖直位置]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "刚释放时角加速度 $\\alpha=15g/14$；转到竖直位置时角速度 $\\omega=\\sqrt{15g/7}$",
+    "translation": "",
+    "explanation": "米尺质心在 $50\\mathrm{cm}$ 处，转轴在 $60\\mathrm{cm}$ 处，质心距轴 $d=0.1\\mathrm{m}$。对轴的转动惯量 $J=J_c+md^2=ml^2/12+md^2=(1/12+1/100)m=7m/75$（$l=1\\mathrm{m}$）。刚释放时重力矩 $M=mgd=0.1mg$，$\\alpha=M/J=0.1mg/(7m/75)=15g/14$。机械能守恒 $mgd=\\dfrac{1}{2}J\\omega^2$ 得 $\\omega=\\sqrt{2mgd/J}=\\sqrt{15g/7}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q036",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 36,
+    "stem": "（原卷四、1，6 分）如图，带电量为 0 的球形导体内含有两个空腔，在两空腔中心处分别有一点电荷 $q_b$ 和 $q_c$，导体球外距离导体球很远的 $r$（$r$ 远大于 $R$）处有另一点电荷 $q_d$。试分析 $q_b$、$q_c$ 和 $q_d$ 各受到多大的力？你给出的结果是严格的还是近似的？并说明理由。[原卷附图：2024大物期末.pdf 第 5 页，不带电球形导体含两球形空腔，腔中心各有一点电荷，导体球外很远处有点电荷 $q_d$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$q_b$、$q_c$ 受力为零（严格）；$q_d$ 受力近似为 $F_d\\approx(q_b+q_c)q_d/(4\\pi\\varepsilon_0r^2)$（近似，$r\\gg R$）",
+    "translation": "",
+    "explanation": "$q_b$ 位于球形空腔中心，由静电屏蔽，腔外电场对其无影响；空腔内壁感应 $-q_b$ 均匀分布，对中心电荷合力为零。同理 $q_c$ 受力为零。结果严格，源于中心位置的几何对称性与导体静电平衡。\n\n导体球外表面总电荷为 $0+q_b+q_c$（电荷守恒：内壁感应电荷 $-q_b$、$-q_c$ 把等量正电荷排至外表面）。$r\\gg R$ 时可将导体球视为点电荷，$q_d$ 受力近似 $F_d\\approx(q_b+q_c)q_d/(4\\pi\\varepsilon_0r^2)$。结果近似，因忽略了 $q_d$ 在导体球表面感应的非均匀电荷分布的影响（$r\\gg R$ 时近似程度很好）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-q037",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024",
+    "groupTitle": "2024年大物期末（Lionk排版）",
+    "numberInGroup": 37,
+    "stem": "（原卷四、2，4 分）如图所示，半径为 $R$ 的空心圆环可绕光滑竖直轴 $OO'$ 自由转动，转动惯量为 $J$，初始的角速度为 $\\omega_0$。一质量为 $m$ 的小球在环内 A 点由静止开始向下滑动。假设环内壁不光滑，在小球沿圆环滑到底端的过程中。（1）小球和圆环构成的系统，竖直方向的角动量是否守恒？为什么？（2）小球和圆环构成的系统，机械能是否守恒？为什么？[原卷附图：2024大物期末.pdf 第 5 页，空心圆环绕竖直轴 $OO'$ 转动，小球在环内从 A 点下滑]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）竖直方向角动量守恒；（2）机械能不守恒",
+    "translation": "",
+    "explanation": "（1）守恒。系统所受外力（重力、轴的支持力）对竖直轴 $OO'$ 的力矩为零（重力平行于轴，支持力通过轴），故系统对 $OO'$ 轴的角动量守恒。环内壁摩擦为内力，不影响总角动量。\n\n（2）不守恒。环内壁不光滑，小球与环之间摩擦力做功，把部分机械能转化为内能，系统机械能减少。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024.md",
+      "group": "2024年大物期末（Lionk排版）",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q001",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 1,
+    "stem": "（原卷一、1）一质点做简谐振动，频率为 $\\nu$，则其振动动能的变化频率为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2\\nu$",
+    "translation": "",
+    "explanation": "简谐振动位移 $x=A\\cos(2\\pi\\nu t+\\varphi)$，动能 $E_k=\\dfrac{1}{2}mv^2\\propto\\sin^2(2\\pi\\nu t+\\varphi)=\\dfrac{1}{2}[1-\\cos(4\\pi\\nu t+2\\varphi)]$，随时间以 $2\\nu$ 的频率变化。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q002",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 2,
+    "stem": "（原卷一、2）人造地球卫星绕地球作椭圆轨道运动，在轨道近地点 A 和远地点 B 的角动量大小分别为 $L_A$ 和 $L_B$，如不考虑其它星体的影响，则 $L_A$________$L_B$（填“大于”“等于”或“小于”）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "等于",
+    "translation": "",
+    "explanation": "卫星所受地球引力为有心力，对地心力矩为零，角动量守恒，故 $L_A=L_B$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q003",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 3,
+    "stem": "（原卷一、3）在地面的坐标系测量，A、B 两船都以 $2\\mathrm{m/s}$ 的速率匀速行驶，A 船沿 $x$ 轴正向，B 船沿 $y$ 轴正向。则在 A 船的坐标系中测得的 B 船的速度大小为 $v_{BA}=$________$\\mathrm{m/s}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2\\sqrt{2}$",
+    "translation": "",
+    "explanation": "由相对运动公式 $\\vec{v}_{BA}=\\vec{v}_B-\\vec{v}_A=2\\vec{j}-2\\vec{i}$，大小为 $\\sqrt{2^2+2^2}=2\\sqrt{2}\\mathrm{m/s}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q004",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 4,
+    "stem": "（原卷一、4）升降机中水平光滑桌面上的物体 A 通过轻滑轮和细绳与物体 B 相连，A 和 B 质量均为 $m$。当升降机以加速度 $a=g/2$ 上升时，升降机内的人观察到 B 的加速度大小 $a_B=$________。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 1 页，升降机内水平桌面上物体 A 经桌边滑轮与竖直悬挂的物体 B 相连，升降机以加速度 $a$ 上升]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a_B=\\dfrac{3g}{4}$",
+    "translation": "",
+    "explanation": "设升降机系中 B 相对加速度为 $a_B$（向下），则 A 相对加速度为 $a_B$（水平）。地面系中 A 水平加速度为 $a_B$，$T=ma_B$；B 相对地面竖直加速度为 $a_B-a$（向下为正），$mg-T=m(a_B-a)$。联立得 $m(g+a)=2ma_B$，即 $a_B=(g+a)/2$。代入 $a=g/2$ 得 $a_B=3g/4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q005",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 5,
+    "stem": "（原卷一、5）一质点初始时静止在原点，在一外力作用下沿 $x$ 轴运动，经一段时间后获得的冲量为 $\\vec{I}=6\\vec{i}(\\mathrm{N\\cdot s})$，在这段时间内，该外力所做的功为 $3\\mathrm{J}$，则该质点的质量 $m=$________$\\mathrm{kg}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$6$",
+    "translation": "",
+    "explanation": "由动量定理 $p=|\\vec{I}|=6\\mathrm{kg\\cdot m/s}$。由动能定理 $p^2/(2m)=W$，即 $36/(2m)=3$，解得 $m=6\\mathrm{kg}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q006",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 6,
+    "stem": "（原卷一、6）以地球和陨石为系统，取陨石位于地球表面时系统势能为零，当质量为 $m$ 的陨石距离地面高 $3R$ 时（$R$ 为地球半径），系统的引力势能为________。（忽略空气阻力，地球质量为 $M$，万有引力常数为 $G$）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{3}{4}mgR$（即 $\\dfrac{3GMm}{4R}$）",
+    "translation": "",
+    "explanation": "陨石距地心 $4R$。以地面为势能零点：$E_p=\\left(-\\dfrac{GMm}{4R}\\right)-\\left(-\\dfrac{GMm}{R}\\right)=\\dfrac{3GMm}{4R}=\\dfrac{3}{4}mgR$（用 $GM=gR^2$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q007",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 7,
+    "stem": "（原卷一、7）质点沿半径为 $R$ 的圆周运动，其速率与时间的关系为 $v=\\alpha t^2$（$\\alpha$ 为常数）。从 $t=0$ 时刻到 $t$ 时刻，质点走过的路程与 $t$ 时刻的切向加速度大小之比为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{t^2}{6}$",
+    "translation": "",
+    "explanation": "路程 $s(t)=\\int_0^t\\alpha t'^2dt'=\\alpha t^3/3$，切向加速度 $a_t=dv/dt=2\\alpha t$。两者之比 $s/a_t=(\\alpha t^3/3)/(2\\alpha t)=t^2/6$（量纲为时间平方）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q008",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 8,
+    "stem": "（原卷一、8）一质点做半径为 $R$ 的圆周运动，其速率与时间的关系为 $v=\\alpha t^2$（$\\alpha$ 为常数），则 $t$ 时刻质点的法向加速度大小为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{\\alpha^2t^4}{R}$",
+    "translation": "",
+    "explanation": "法向加速度 $a_n=v^2/R=(\\alpha t^2)^2/R=\\alpha^2t^4/R$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q009",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 9,
+    "stem": "（原卷一、9）一弹簧振子的固有角频率为 $\\omega_0$，受阻力作用做阻尼振动，在周期性策动力 $F=F_0\\cos\\omega t$ 作用在该振子上，当 $\\omega\\ll\\omega_0$ 时，振子的速度与策动力的相位关系为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "速度超前策动力 $\\pi/2$（两者不同相；此时是位移与策动力同相）",
+    "translation": "",
+    "explanation": "稳态受迫振动位移 $x=A\\cos(\\omega t-\\varphi)$，$\\tan\\varphi=2\\beta\\omega/(\\omega_0^2-\\omega^2)$。$\\omega\\ll\\omega_0$ 时 $\\varphi\\approx 0$，位移与策动力同相；速度 $v=dx/dt$ 超前位移 $\\pi/2$，故速度超前策动力 $\\pi/2$，两者不同相。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q010",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 10,
+    "stem": "（原卷一、10）半径为 $R$ 的带电球体，电荷体密度分布为 $\\rho=Ar$，式中 $r$ 为场点到球心的距离（$r<R$），$A$ 为常数。则在距离球心为 $r$、厚度为 $dr$ 的薄球壳内的电荷量为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$4\\pi Ar^3dr$",
+    "translation": "",
+    "explanation": "薄球壳体积 $dV=4\\pi r^2dr$，电荷量 $dq=\\rho\\,dV=Ar\\cdot 4\\pi r^2dr=4\\pi Ar^3dr$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q011",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 11,
+    "stem": "（原卷一、11）A、B 两波源的振动曲线如图（a）所示，分别发出的两列波在同一弹性介质中传播，A、B 两波源的间隔为 $\\lambda/2$。请按照图（b）所示，确定波动传播到 P 点时，P 点质元的振幅 $A_P=$________$\\mathrm{m}$。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 2 页，图（a）为 A（实线）、B（虚线）波源振动曲线，振幅均为 0.2m、周期相同，$t=0$ 时 A 过零向上、B 过零向下（两波源反相）；图（b）为 A、B 间隔 $\\lambda/2$，P 在 B 右侧延长线上]\n![原卷附图](./banks/freshman/img/freshman-physics-a1/final-2024-shaoji-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0.4$",
+    "translation": "",
+    "explanation": "由图（a）两波源振幅均为 $0.2\\mathrm{m}$，且初相差 $\\pi$（反相）。P 在 B 外侧延长线上，A 到 P 比 B 到 P 多走 $\\lambda/2$，对应相位落后 $\\pi$。初相差 $\\pi$ 与路程差引入的 $\\pi$ 合计 $2\\pi$，两分振动在 P 点同相叠加，振幅 $A_P=0.2+0.2=0.4\\mathrm{m}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q012",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 12,
+    "stem": "（原卷一、12）一简谐横波在弹性介质中传播，其波函数为 $y(x,t)=2\\cos\\pi(t+x)$（SI），请根据数据 $(x=-1,t=4/3)$ 的物理意义，在图中标出相应质点的实际位置。该质点的位移 $y=$________$\\mathrm{m}$。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 2 页，空白 $y$-$x$ 坐标系供标出质点位置]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$1$",
+    "translation": "",
+    "explanation": "将 $x=-1$、$t=4/3$ 代入波函数：$y=2\\cos\\pi(4/3-1)=2\\cos(\\pi/3)=2\\times\\dfrac{1}{2}=1\\mathrm{m}$。即平衡位置在 $x=-1$ 的质元在 $t=4/3$ 时刻位于 $y=1$ 处，在图中点 $(-1,1)$ 处标点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q013",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 13,
+    "stem": "（原卷一、13）如图所示，图（a）表示平面简谐波在 $t=1\\mathrm{s}$ 时刻的波形图，C 为该质点在 $x$ 轴上的平衡位置。请在图（b）中画出平衡位置在 C 处的质元该时刻的旋转矢量。C 处质元的振动初相为________。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 2 页，图（a）为 $t=1\\mathrm{s}$ 波形（波沿 $+x$ 传播，C 处为下降过零点），图（b）为空旋转矢量圆]\n![原卷附图](./banks/freshman/img/freshman-physics-a1/final-2024-shaoji-02.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{\\pi}{2}$（旋转矢量沿 $+y$ 方向，即竖直向上）",
+    "translation": "",
+    "explanation": "由图（a），C 处质元位移 $y=0$；波沿 $+x$ 传播，用微平移法判断 C 处质元下一时刻位移为负，即速度沿 $-y$ 方向。以余弦型旋转矢量（$y=A\\cos\\varphi$，$v=-A\\omega\\sin\\varphi$），$y=0$ 且 $v<0$ 对应相位 $\\varphi=\\pi/2$，矢量指向 $+y$ 轴正向。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q014",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 14,
+    "stem": "（原卷一、14）假设空气静止，蝙蝠以速率 $V_B$ 追击飞蛾，飞蛾以速率 $V_D$ 逃逸，蝙蝠发出超声波的频率为 $\\nu$，在空气中的传播速度为 $u$，则飞蛾接收到的超声波的频率为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{u-V_D}{u-V_B}\\nu$",
+    "translation": "",
+    "explanation": "波源（蝙蝠）以 $V_B$ 追向接收者，接收者（飞蛾）以 $V_D$ 远离波源。由多普勒效应，接收频率 $\\nu'=\\dfrac{u-V_D}{u-V_B}\\nu$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q015",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 15,
+    "stem": "（原卷一、15）高速列车以速度 $u$ 驶过站台，两个激光脉冲打孔机固定在车外壁，间距为 $10\\mathrm{m}$，在列车参考系中，两打孔机同时发射激光脉冲射向站台，并在站台上打出两个小孔。则在地面参考系测量两小孔的间距为________$\\mathrm{m}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{10}{\\sqrt{1-u^2/c^2}}$",
+    "translation": "",
+    "explanation": "两发射事件在列车系中同时（$\\Delta t'=0$）、空间间隔 $\\Delta x'=10\\mathrm{m}$。由洛伦兹变换，地面系中 $\\Delta x=\\gamma(\\Delta x'+u\\Delta t')=\\gamma\\cdot 10=10/\\sqrt{1-u^2/c^2}\\mathrm{m}$。小孔打在站台上静止，间距即两事件在地面系的空间间隔。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q016",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 16,
+    "stem": "（原卷一、16）如图所示，列车参考系（$S'$ 系）以速率 $u$ 相对地面参考系（$S$ 系）沿 $x$ 轴正向做匀速运动，假设初始时两坐标系原点重合。$S'$ 系测量某事件发生的时空坐标为 $(x',t')$，则在地面参考系测量该事件发生在 $x=$________处。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 3 页，$S'$ 系相对 $S$ 系沿 $x$ 正向以 $u$ 运动示意]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$x=\\dfrac{x'+ut'}{\\sqrt{1-u^2/c^2}}$",
+    "translation": "",
+    "explanation": "由洛伦兹逆变换 $x=\\gamma(x'+ut')=(x'+ut')/\\sqrt{1-u^2/c^2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q017",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 17,
+    "stem": "（原卷一、17）飞船相对地球以 $0.99c$（$c$ 为真空中光速）的速度飞向牛郎星，根据地球上测得的距离，飞船将飞行 17 年到达牛郎星。若以飞船上的时钟计算，到达牛郎星需________天。（每年按 365 天计，结果四舍五入用整数表示）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$875$",
+    "translation": "",
+    "explanation": "飞船系测得的时间为原时：$\\tau=17\\times\\sqrt{1-0.99^2}=17\\times\\sqrt{0.0199}\\approx 17\\times 0.14107\\approx 2.398$ 年，合 $2.398\\times 365\\approx 875.3$ 天，四舍五入为 875 天。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q018",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 18,
+    "stem": "（原卷一、18）由 $y(x,t)=A\\cos\\left[\\omega\\left(t-\\dfrac{x}{u}\\right)+\\varphi_0\\right]$ 描述的平面简谐波在弹性介质中传播，则介质中两质元 $x_1$、$x_2$ 的相位差可表示为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\Delta\\varphi=\\dfrac{\\omega}{u}|x_1-x_2|$（即 $\\dfrac{\\omega}{u}(x_1-x_2)$ 取绝对值）",
+    "translation": "",
+    "explanation": "质元 $x_1$、$x_2$ 的相位分别为 $\\varphi_1=\\omega(t-x_1/u)+\\varphi_0$、$\\varphi_2=\\omega(t-x_2/u)+\\varphi_0$，相位差 $\\Delta\\varphi=|\\varphi_1-\\varphi_2|=\\omega|x_1-x_2|/u$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q019",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 19,
+    "stem": "（原卷一、19）如图所示，一均匀带电直线，长为 $L$，电荷线密度为 $\\lambda$（$>0$）。则在带电直线延长线上距离一端为 $a$ 的 P 点的电势 $U=$________（设无穷远处为电势零点）。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 3 页，长为 $L$ 的带电直线，P 点在延长线上距近端为 $a$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$U=\\dfrac{\\lambda}{4\\pi\\varepsilon_0}\\ln\\dfrac{L+a}{a}$",
+    "translation": "",
+    "explanation": "取 P 点为原点、沿直线向远端为 $r$ 轴，线元 $dq=\\lambda dr$ 在 P 点电势 $dU=dq/(4\\pi\\varepsilon_0r)$。积分 $U=\\int_a^{L+a}\\dfrac{\\lambda dr}{4\\pi\\varepsilon_0r}=\\dfrac{\\lambda}{4\\pi\\varepsilon_0}\\ln\\dfrac{L+a}{a}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q020",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 20,
+    "stem": "（原卷一、20）电源的电动势是指________把单位正电荷从电源的负极通过电源内部移到正极时所做的功。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "非静电力",
+    "translation": "",
+    "explanation": "电动势定义为非静电力把单位正电荷经电源内部从负极移送到正极所做的功。在电源内部，非静电力克服静电力做功。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q021",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 21,
+    "stem": "（原卷二、1）受保守内力的质点系，若外力对该系统做的功为零，则该系统的机械能和动量必然同时守恒。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "外力做功为零且内力保守，机械能守恒成立。但外力做功为零不能推出合外力为零（如匀速圆周运动的向心力做功为零但动量不守恒），故动量不一定守恒，“必然同时守恒”错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q022",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 22,
+    "stem": "（原卷二、2）驻波的性质不同于行波，在形成驻波的弹性介质中，各质元的机械能守恒。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "驻波中能量在相邻波节之间往返转移。以 $y=2A\\cos kx\\cos\\omega t$ 为例，质元动能 $\\propto\\sin^2\\omega t$、势能 $\\propto\\cos^2\\omega t$，两者之和随时间变化，单个质元机械能不守恒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q023",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 23,
+    "stem": "（原卷二、3）如图所示的李萨如图形，是当两个互相垂直的分振动的周期比为 $T_x:T_y=2:3$ 时，两振动叠加合成的结果。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 3 页，李萨如图形，顶部两峰、左右各一个切点，对应 $T_x:T_y=2:1$]\n![原卷附图](./banks/freshman/img/freshman-physics-a1/final-2024-shaoji-03.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "由切点法：图形与顶部水平切线切于 2 点（左右两峰），与右侧垂直切线切于 1 点，故频率比 $f_x:f_y=1:2$，周期比 $T_x:T_y=2:1$，不是 $2:3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q024",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 24,
+    "stem": "（原卷二、4）恒定电流的电流线一定是闭合曲线。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "恒定电流满足 $\\nabla\\cdot\\vec{j}=0$（电荷守恒），电流线无头无尾，必为闭合曲线（或伸展到无穷远，在有限区域问题中视为闭合）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q025",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 25,
+    "stem": "（原卷二、5）如图所示，现有三个惯性系 S、S'、S''，其中 S' 系相对 S 系沿 $y$ 轴正方向以 $u$ 的速度匀速运动，S'' 系相对 S 系沿 $x$ 轴正方向以 $u$ 的速度匀速运动。如在 S 系中观测沿 $x$ 轴方向三个不同地点 A、B、C 同时发生三事件，根据相对论理论中同时的相对性，在 S' 和 S'' 系中测量，这三个事件将不是同时发生。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 3 页，S 系 $x$ 轴上有 A、B、C 三点，S' 系沿 $y$ 运动，S'' 系沿 $x$ 运动]",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "同时的相对性只发生在相对运动方向上有空间分离的事件之间。S' 系沿 $y$ 方向运动，而三事件分离沿 $x$ 方向（$y$ 坐标均为 0），由 $t'=\\gamma(t-uy/c^2)=\\gamma t$ 可知三事件在 S' 系中仍同时。故“在 S' 和 S'' 系中都不同时”错误（仅 S'' 系中不同时）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q026",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 26,
+    "stem": "（原卷二、6）如图所示，一光脉冲从 O 点发出到 P 点被接收。在 S 系中 $OP=l$ 且与 $x$ 轴的夹角为 $\\theta$。S' 系相对 S 系以 $v$ 的速度沿 $x$ 轴运动。设光脉冲发出时刻 $t_0=t_0'=0$ 且 O 与 O' 重合，则在 S' 系中测光脉冲发出点到接收点的间距为 $l'=l\\sqrt{1-\\cos^2\\theta(v/c)^2}$。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 3 页，S 系中 O 到 P 距离 $l$、与 $x$ 轴夹角 $\\theta$，S' 系沿 $x$ 以 $v$ 运动]",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "题中公式是把 $OP$ 当作刚性杆做长度收缩（仅 $x$ 分量收缩）得到的，但发出与接收是两个非同时事件，不能直接套用长度收缩公式。正确做法是洛伦兹变换：发出事件 $(0,0,0,0)$，接收事件 $(l\\cos\\theta,l\\sin\\theta,0,l/c)$，在 S' 系中 $\\Delta x'=\\gamma l(\\cos\\theta-v/c)$、$\\Delta y'=l\\sin\\theta$，间距 $l'=l(1-(v/c)\\cos\\theta)/\\sqrt{1-v^2/c^2}$。反例：$\\theta=\\pi/2$ 时题中公式给出 $l'=l$，而正确结果为 $l'=\\gamma l>l$（S' 系看光走斜线）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q027",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 27,
+    "stem": "（原卷二、7）广义相对论的相对性原理指出加速度与引力场等效。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "“加速度与引力场等效”是等效原理的内容，而非相对性原理的内容。广义相对论有两个基本原理：广义相对性原理（物理规律在一切参考系中形式相同）与等效原理（均匀引力场与匀加速参考系局域等效）。题干张冠李戴，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q028",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 28,
+    "stem": "（原卷二、8）空间一确定点的电势为零，该点的电场强度不一定为零。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "电势是相对量（与零点选取有关），电场强度是电势的梯度（与零点无关）。例如等量异号电荷连线中点电势为零但场强不为零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q029",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 29,
+    "stem": "（原卷二、9）极化电荷激发的电场只对电介质内部空间的电场有影响，对外部空间无影响。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "极化电荷与自由电荷一样在全空间激发电场。例如均匀极化介质球在球外激发的电场等效于一个电偶极子的电场，对外部空间有影响。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q030",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 30,
+    "stem": "（原卷二、10）一电偶极子的电偶极矩与一均匀带电长直线平行，电偶极子的两电荷间距为 $l$，与长直线的距离为 $d$，且 $l\\ll d$。由静止释放电偶极子，电偶极子将平动靠近带电直线。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "电偶极矩与直线平行即与长直线的径向电场垂直，所受力矩 $\\vec{\\tau}=\\vec{p}\\times\\vec{E}\\ne 0$，偶极子在靠近直线的同时必然发生转动。题干“将平动靠近”（只有平动、无转动）错误，正确描述是“转动的同时向直线靠近”。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q031",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 31,
+    "stem": "（原卷三、1）（1）在经典力学中，把一个静止的电子加速到光速需要多大的电势差？（2）按照狭义相对论理论计算，利用（1）得到的电势差加速，电子所能达到的速度是光速的百分之几？（$e=1.60\\times 10^{-19}\\mathrm{C}$，$c=3\\times 10^8\\mathrm{m/s}$，$m_0=9.11\\times 10^{-31}\\mathrm{kg}$）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) $U\\approx 2.56\\times 10^5\\mathrm{V}$；(2) 约 $74.5\\%$",
+    "translation": "",
+    "explanation": "(1) 经典力学：$eU=\\dfrac{1}{2}m_0c^2$，则 $U=\\dfrac{m_0c^2}{2e}=\\dfrac{9.11\\times 10^{-31}\\times(3\\times 10^8)^2}{2\\times 1.60\\times 10^{-19}}\\approx 2.56\\times 10^5\\mathrm{V}$。\n\n(2) 相对论：$eU=(\\gamma-1)m_0c^2$，其中 $\\gamma=1/\\sqrt{1-v^2/c^2}$。$\\gamma=1+eU/(m_0c^2)=1+1/2=1.5$，$v/c=\\sqrt{1-1/\\gamma^2}=\\sqrt{1-1/2.25}=\\sqrt{5}/3\\approx 0.745$，即光速的 $74.5\\%$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q032",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 32,
+    "stem": "（原卷三、2）如图，一平行板电容器，极板面积为 $S$，两板间距为 $d$，且两板间无电介质。充电后使其保持电量 $Q$ 不变，将一块厚度为 $a$、面积同为 $S$ 的金属板平行于两极板插入，请计算：（1）金属板面上的电荷密度是多少？并在图中标出感应电荷。（2）与插入金属板之前相比，电容器中的能量改变多少？（3）导体板缓慢进入时，外力（非静电力）做正功还是负功？金属板是被吸入还是需要推入？[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 5 页，间距 $d$ 的平行板电容器（上正下负），中间插入厚度 $a$ 的金属板]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 金属板两表面感应电荷面密度大小均为 $\\sigma=Q/S$（上表面 $-\\sigma$、下表面 $+\\sigma$，与极板电荷等量异号）；(2) $\\Delta W=-Q^2a/(2\\varepsilon_0S)<0$，能量减少；(3) 外力做负功，金属板被吸入",
+    "translation": "",
+    "explanation": "(1) 插入金属板后板内 $E=0$，极板电荷 $Q=\\sigma S$ 不变故极板电荷面密度 $\\sigma$ 不变。金属板上、下表面分别感应出 $-\\sigma$、$+\\sigma$ 的电荷（设上极板为正）。\n\n(2) 原电容 $C_0=\\varepsilon_0S/d$，原能量 $W_0=Q^2/(2C_0)=Q^2d/(2\\varepsilon_0S)$。插入后等效电容 $C=\\varepsilon_0S/(d-a)$，新能量 $W=Q^2/(2C)=Q^2(d-a)/(2\\varepsilon_0S)$。$\\Delta W=W-W_0=-Q^2a/(2\\varepsilon_0S)<0$，能量减少。\n\n(3) 电场能量减少说明静电力做正功，金属板被吸入；缓慢插入时外力（非静电力）做负功。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q033",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 33,
+    "stem": "（原卷三、3）平面简谐波沿 $x$ 轴正向传播，某质元 A 的振动曲线如图。此波在 $x=6\\mathrm{m}$ 处遇一波密媒质反射面而反射，两波叠加形成驻波，相邻波节波腹间距离为 $3\\mathrm{m}$，以质元 A 的平衡位置为 $Ox$ 轴原点。（1）请写出该入射波波函数；（2）写出反射波波函数；（3）请确定平衡位置在 $x=4\\mathrm{m}$ 及 $x=5\\mathrm{m}$ 处两质元的相位差，并说明理由。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 5 页，质元 A 的 $y$-$t$ 振动曲线，振幅 $0.2\\mathrm{m}$，周期 $2\\mathrm{s}$，$t=0$ 时过零向上]\n![原卷附图](./banks/freshman/img/freshman-physics-a1/final-2024-shaoji-04.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "由图 $A=0.2\\mathrm{m}$、$T=2\\mathrm{s}$（$\\omega=\\pi\\mathrm{rad/s}$），$\\lambda/4=3\\mathrm{m}$ 得 $\\lambda=12\\mathrm{m}$（$k=\\pi/6\\mathrm{rad/m}$）。（1）$y_i(x,t)=0.2\\cos(\\pi t-\\pi x/6-\\pi/2)(\\mathrm{m})$；（2）$y_r(x,t)=0.2\\cos(\\pi t+\\pi x/6+\\pi/2)(\\mathrm{m})$；（3）相位差为 0，两质元同相（位于同一波节区间内）",
+    "translation": "",
+    "explanation": "（1）A 在 $x=0$ 处，$t=0$ 时 $y=0$ 且向正向运动，初相 $-\\pi/2$。入射波（向 $+x$）：$y_i(x,t)=0.2\\cos(\\pi t-\\pi x/6-\\pi/2)(\\mathrm{m})$。\n\n（2）反射面在 $x=6\\mathrm{m}$ 处为固定端（波密介质），有相位突变 $\\pi$。反射波沿 $-x$ 传播，设 $y_r(x,t)=0.2\\cos(\\pi t+\\pi x/6+\\varphi)$。$x=6$ 处 $y_i(6,t)=0.2\\cos(\\pi t-3\\pi/2)=0.2\\cos(\\pi t+\\pi/2)$，由叠加为零（波节）得 $\\varphi=\\pi/2$，故 $y_r(x,t)=0.2\\cos(\\pi t+\\pi x/6+\\pi/2)(\\mathrm{m})$。\n\n（3）驻波 $y=y_i+y_r=0.4\\cos(\\pi x/6+\\pi/2)\\cos(\\pi t)$，波节在 $x=6n$（$n$ 为整数）。$x=4$ 与 $x=5$ 均在 $(0,6)\\mathrm{m}$ 同一波节区间内，振动同相，相位差为 0。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q034",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 34,
+    "stem": "（原卷三、4）如图，有一导体球与一同心介质球壳组成的带电系统，球的半径为 $R_1$，介质球壳的内、外半径分别为 $R_2$ 和 $R_3$，其间充以空气。导体球带电量 $+Q$，介质球壳的相对介电常数为 $\\varepsilon_r$。求：（1）电位移矢量的大小在空间的分布；（2）介质球壳内的电场强度；（3）介质球壳内外表面的电势差；（4）请画出极化电荷在介质球壳内产生的电场方向。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 6 页，半径 $R_1$ 的导体球与内、外半径 $R_2$、$R_3$ 的同心介质球壳]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$r<R_1$ 时 $D=0$，$r>R_1$ 时 $D=Q/(4\\pi r^2)$；（2）$E=Q/(4\\pi\\varepsilon_0\\varepsilon_rr^2)$（$R_2<r<R_3$）；（3）$U=\\dfrac{Q}{4\\pi\\varepsilon_0\\varepsilon_r}\\left(\\dfrac{1}{R_2}-\\dfrac{1}{R_3}\\right)$；（4）极化电荷在介质内产生的电场沿径向向内（与外电场反向的退极化场）",
+    "translation": "",
+    "explanation": "（1）由高斯定理 $\\oint\\vec{D}\\cdot d\\vec{S}=Q_{\\text{free}}$：导体球内（$r<R_1$）$D=0$；$r>R_1$ 时 $D\\cdot 4\\pi r^2=Q$，得 $D=Q/(4\\pi r^2)$。\n\n（2）介质球壳内（$R_2<r<R_3$）由 $\\vec{D}=\\varepsilon_0\\varepsilon_r\\vec{E}$ 得 $E=D/(\\varepsilon_0\\varepsilon_r)=Q/(4\\pi\\varepsilon_0\\varepsilon_rr^2)$。\n\n（3）$U=\\int_{R_2}^{R_3}Edr=\\dfrac{Q}{4\\pi\\varepsilon_0\\varepsilon_r}\\left(\\dfrac{1}{R_2}-\\dfrac{1}{R_3}\\right)$。\n\n（4）介质球壳内表面感应负极化电荷、外表面感应正极化电荷（外表面电荷对壳内场无贡献），极化电荷在介质内产生的电场沿径向向内，与外电场反向（退极化场）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q035",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 35,
+    "stem": "（原卷三、5）如图，一根质量为 $m$ 的均匀米尺（长度为 1 米），在 $60\\mathrm{cm}$ 刻度处被钉在墙上，且可以在竖直平面内自由转动。先让米尺保持水平，然后释放。则刚释放时米尺的角加速度是多少？米尺转到竖直位置时的角速度是多少？（质量 $m$，长度 $l=1\\mathrm{m}$ 的均匀细杆对端点轴的转动惯量为 $J=ml^2/3$）[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 7 页，水平米尺在 $60\\mathrm{cm}$ 刻度 $O$ 处转轴，转到竖直位置]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "刚释放时角加速度 $\\alpha=15g/14$；转到竖直位置时角速度 $\\omega=\\sqrt{15g/7}$",
+    "translation": "",
+    "explanation": "米尺质心在 $50\\mathrm{cm}$ 处，转轴在 $60\\mathrm{cm}$ 处，质心距轴 $d=0.1\\mathrm{m}$。对轴的转动惯量 $J=J_c+md^2=ml^2/12+md^2=(1/12+1/100)m=7m/75$（$l=1\\mathrm{m}$）。刚释放时重力矩 $M=mgd=0.1mg$，$\\alpha=M/J=0.1mg/(7m/75)=15g/14$。机械能守恒 $mgd=\\dfrac{1}{2}J\\omega^2$ 得 $\\omega=\\sqrt{2mgd/J}=\\sqrt{15g/7}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q036",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 36,
+    "stem": "（原卷四、1）如图，带电量为 $Q$ 的球形导体内含有两个空腔，在两空腔中心处分别有一点电荷 $q_b$ 和 $q_c$，导体球外距离导体球很远的 $r$（$r\\gg R$）处有另一点电荷 $q_d$。试分析 $q_b$、$q_c$ 和 $q_d$ 各受到多大的力？你给出的结果是严格的还是近似的？并说明理由。[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 7 页，带电 $Q$ 的球形导体含两球形空腔，腔中心各有一点电荷，球外很远处有点电荷 $q_d$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$q_b$、$q_c$ 受力为零（严格）；$q_d$ 受力近似为 $F_d\\approx(Q+q_b+q_c)q_d/(4\\pi\\varepsilon_0r^2)$（近似，$r\\gg R$）",
+    "translation": "",
+    "explanation": "$q_b$ 位于球形空腔中心，由静电屏蔽，腔外电场对其无影响；空腔内壁感应 $-q_b$ 均匀分布，对中心电荷合力为零。同理 $q_c$ 受力为零。结果严格，源于中心位置的几何对称性与导体静电平衡。\n\n导体球外表面总电荷为 $Q+q_b+q_c$（电荷守恒：内壁感应电荷 $-q_b$、$-q_c$ 把等量正电荷排至外表面，与原有 $Q$ 合并）。$r\\gg R$ 时可将导体球视为点电荷，$q_d$ 受力近似 $F_d\\approx(Q+q_b+q_c)q_d/(4\\pi\\varepsilon_0r^2)$。结果近似，因忽略了 $q_d$ 在导体球表面感应的非均匀电荷分布的影响（$r\\gg R$ 时近似程度很好）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2024-shaoji-q037",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2024-shaoji",
+    "groupTitle": "2024年大物A1期末（烧鸡版）",
+    "numberInGroup": 37,
+    "stem": "（原卷四、2）如图所示，半径为 $R$ 的空心圆环可绕光滑竖直轴 $OO'$ 自由转动，转动惯量为 $J$，初始的角速度为 $\\omega_0$，一质量为 $m$ 的小球在环内 A 点由静止开始向下滑动。假设环内壁不光滑，在小球沿圆环滑到底端的过程中：（1）小球和圆环构成的系统，竖直方向的角动量是否守恒？为什么？（2）小球和圆环构成的系统，机械能是否守恒？为什么？[原卷附图：大连理工_2024_大物A1_烧鸡.pdf 第 8 页，空心圆环绕竖直轴 $OO'$ 转动，小球在环内从 A 点下滑]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）竖直方向角动量守恒；（2）机械能不守恒",
+    "translation": "",
+    "explanation": "（1）守恒。系统所受外力（重力、轴的支持力）对竖直轴 $OO'$ 的力矩为零（重力平行于轴，支持力通过轴），故系统对 $OO'$ 轴的角动量守恒。环内壁摩擦为内力，不影响总角动量。\n\n（2）不守恒。环内壁不光滑，小球与环之间摩擦力做功，把部分机械能转化为内能，系统机械能减少。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2024-shaoji.md",
+      "group": "2024年大物A1期末（烧鸡版）",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q001",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 1,
+    "stem": "（原卷一、1）某闭合曲面 $S$ 的内部有两个点电荷 $Q_1$、$Q_2$，通过该闭合曲面的电通量可表示为 $\\oint_S\\vec{E}\\cdot d\\vec{S}$。若将 $Q_1$、$Q_2$ 交换位置，则因空间电场发生变化，通过该闭合曲面的电通量也会发生变化。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "由高斯定理，闭合曲面的电通量只取决于面内总电荷量，与电荷在面内的位置无关。交换 $Q_1$、$Q_2$ 位置后总电荷不变，电通量不变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q002",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 2,
+    "stem": "（原卷一、2）一直流电源的电动势，在数值上等于非静电力把单位正电荷经由电源内部从负极移送到正极所做的功，其方向是在电源内部从负极指向正极，这也是电源内部非静电场场强的方向。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "这正是电动势的定义：$\\mathcal{E}=\\int_{-}^{+} \\vec{E}_k\\cdot d\\vec{l}$，方向由负极指向正极，与非静电场强方向一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q003",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 3,
+    "stem": "（原卷一、3）质点做直线运动时，任意一段时间内，平均速度的大小等于平均速率。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "平均速度大小为 $|\\Delta x|/\\Delta t$，平均速率为路程 $s/\\Delta t$。若质点做直线往返运动，路程大于位移大小，两者不等。仅单向直线运动时才相等。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q004",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 4,
+    "stem": "（原卷一、4）一质点做半径为 $R$ 的圆周运动，其速率与时间的关系为 $v=\\alpha t^2$（$\\alpha$ 为常数）（SI），则 $t$ 时刻质点的加速度大小为 $\\alpha^2t^4/R$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "圆周运动加速度包含法向和切向两个分量：法向加速度 $a_n=v^2/R=\\alpha^2t^4/R$，切向加速度 $a_t=dv/dt=2\\alpha t$。总加速度大小 $a=\\sqrt{a_n^2+a_t^2}\\ne\\alpha^2t^4/R$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q005",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 5,
+    "stem": "（原卷一、5）人随升降机加速上升，以升降机为参考系，人所受支持力的大小与惯性力大小之和等于人的重力大小。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "以升降机为非惯性系，人受重力 $mg$（向下）、支持力 $N$（向上）、惯性力 $ma$（向下，$a$ 为升降机加速度）。平衡条件为 $N=mg+ma$，即支持力等于重力与惯性力之和，而非支持力与惯性力之和等于重力。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q006",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 6,
+    "stem": "（原卷一、6）质点系的内力可以改变质点系内各质点的运动状态，但不能改变质心的运动状态。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "内力成对出现、合力为零，由质心运动定理，内力不改变质心运动状态；但内力可以改变系统内各质点的相对运动状态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q007",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 7,
+    "stem": "（原卷一、7）在具有确定频率和力幅的策动力作用下，受迫振动的振子达到稳态后的振动频率与振子的初始条件、固有频率均无关。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "受迫振动达到稳态后，振动频率等于策动力频率，与振子固有频率和初始条件均无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q008",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 8,
+    "stem": "（原卷一、8）若质点同时参与两个相互垂直的简谐振动，则质点会在确定的平面内运动，而且运动轨迹一定是稳定、闭合的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "两相互垂直简谐振动的合成轨迹为李萨如图形。只有当两振动频率之比为有理数时轨迹才是稳定闭合的；若频率比为无理数，轨迹不闭合。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q009",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 9,
+    "stem": "（原卷一、9）由狭义相对论的相对性原理可知，力学、电磁学等物理规律在彼此做匀速直线运动的惯性系中的表述是相同的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "这正是狭义相对论相对性原理的内容：所有物理规律（力学、电磁学等）在一切惯性系中具有相同的形式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q010",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 10,
+    "stem": "（原卷一、10）在地面测得两枚火箭 A、B 分别以 $0.8c$ 和 $0.5c$（$c$ 为真空中光速）的速度沿 $x$ 轴同方向飞行，则在火箭 A 上测得火箭 B 的速度为 $-0.3c$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "应使用相对论速度变换公式。在 A 系中 B 的速度为 $v'=\\dfrac{0.5c-0.8c}{1-0.8\\times 0.5}=-0.5c$，而不是 $-0.3c$（后者是经典力学的结果）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q011",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 11,
+    "stem": "（原卷二、1）关于守恒定律，下列表述正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "无外力作用的系统，其动量和机械能均守恒"
+      },
+      {
+        "key": "B",
+        "text": "受外力作用但合外力为零的系统，其动量和角动量均守恒"
+      },
+      {
+        "key": "C",
+        "text": "无外力作用、内力为保守力的系统，其动量、角动量、机械能均守恒"
+      },
+      {
+        "key": "D",
+        "text": "受外力作用但合外力矩为零、内力为保守力的系统，其动量、角动量和机械能均守恒"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "无外力作用、内力为保守力的系统，其动量、角动量、机械能均守恒",
+    "translation": "",
+    "explanation": "选项 A 错误：无外力时动量守恒，但内力若非保守力（如摩擦力），机械能不守恒。选项 B 错误：合外力为零时动量守恒，但合外力矩不一定为零，角动量不一定守恒。选项 C 正确：无外力则动量守恒且合外力矩为零（角动量守恒），内力保守则机械能守恒。选项 D 错误：合外力矩为零不能推出合外力为零，动量不一定守恒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q012",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 12,
+    "stem": "（原卷二、2）如图所示，一轻绳绕在有水平转轴的定滑轮上，滑轮质量为 $M$，绳下端挂一物体，质量为 $m$、重力为 $P$。这时滑轮的角加速度为 $\\alpha$。若将物体去掉而用和物体重力相等的力 $P$ 直接向下拉绳子，这时滑轮的角加速度为 $\\alpha'$。则 $\\alpha$ 和 $\\alpha'$ 的正确关系是（ ）。[原卷附图：2025年大物A1期末.pdf 第 3 页，左图定滑轮挂重物 $P$，右图人用力 $P$ 直接下拉绳子]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\alpha>\\alpha'$"
+      },
+      {
+        "key": "B",
+        "text": "$\\alpha<\\alpha'$"
+      },
+      {
+        "key": "C",
+        "text": "$\\alpha=\\alpha'$"
+      },
+      {
+        "key": "D",
+        "text": "需要比较 $M$ 与 $m$ 才能确定"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\alpha<\\alpha'$",
+    "translation": "",
+    "explanation": "挂物体时，对物体 $mg-T=ma$，故绳中张力 $T<mg=P$，滑轮满足 $TR=J\\alpha$。直接用拉力 $P$ 下拉时绳中张力 $T'=P=mg>T$，$T'R=J\\alpha'$。因 $T'>T$，故 $\\alpha'>\\alpha$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q013",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 13,
+    "stem": "（原卷二、3）如图所示，质量为 $M$、半径为 $R$ 的细铁环，可绕其边缘处的垂直环面的轴在竖直面内旋转。环初始在最高位置，给环一微小的推力，铁环开始转动。铁环转到最低位置时的角速度为（ ）。（平行轴定理：$J=J_c+md^2$）[原卷附图：2025年大物A1期末.pdf 第 4 页，细铁环绕边缘转轴在竖直面内从最高位置摆到最低位置]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2\\sqrt{g/R}$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\sqrt{2g/R}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{2g/R}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{g/R}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\sqrt{2g/R}$",
+    "translation": "",
+    "explanation": "铁环绕边缘轴的转动惯量由平行轴定理 $J=J_c+MR^2=MR^2+MR^2=2MR^2$。质心从最高到最低下降 $2R$，机械能守恒：$Mg(2R)=\\dfrac{1}{2}(2MR^2)\\omega^2$，得 $\\omega=\\sqrt{2g/R}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q014",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 14,
+    "stem": "（原卷二、4）如图所示，质量为 $m$ 的质点在 $x$-$y$ 平面内以速率 $v$ 做半径为 $R$ 的匀速率圆周运动。在质点从 a 运动到 b 的过程中动量的改变量为（ ）。[原卷附图：2025年大物A1期末.pdf 第 4 页，a 点在 $x$ 轴正向 $(R,0)$ 处速度沿 $+y$ 方向，b 点在 $y$ 轴正向 $(0,R)$ 处速度沿 $-x$ 方向]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$mv$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{2}mv$"
+      },
+      {
+        "key": "D",
+        "text": "$2mv$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\sqrt{2}mv$",
+    "translation": "",
+    "explanation": "a 点动量 $\\vec{p}_a=mv\\vec{j}$，b 点动量 $\\vec{p}_b=-mv\\vec{i}$，动量改变量 $\\Delta\\vec{p}=\\vec{p}_b-\\vec{p}_a=-mv\\vec{i}-mv\\vec{j}$，大小为 $\\sqrt{2}mv$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q015",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 15,
+    "stem": "（原卷二、5）一质点沿 $x$ 轴运动，其加速度和位置的关系为 $a=2+3x$（SI）。$t=0$ 时，质点位于坐标原点，且速度为 $5\\mathrm{m/s}$。质点在任意位置 $x$ 的速度为（ ）（SI）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{3x^2+4x+25}$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\sqrt{3x^2+4x+25}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{3}{2}x^2+2x+5$"
+      },
+      {
+        "key": "D",
+        "text": "$-\\left(\\dfrac{3}{2}x^2+2x+5\\right)$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\sqrt{3x^2+4x+25}$",
+    "translation": "",
+    "explanation": "利用 $a=v\\,dv/dx$ 得 $vdv=(2+3x)dx$，积分得 $v^2/2=2x+3x^2/2+C$。由 $x=0$ 时 $v=5$ 得 $C=25/2$，故 $v^2=3x^2+4x+25$。因初速为正且运动连续，取正根 $v=\\sqrt{3x^2+4x+25}$。选项 C、D 错在把加速度直接对位置积分当作速度。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q016",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 16,
+    "stem": "（原卷二、6）一质点在 $xOy$ 平面内运动，其运动函数为 $\\vec{r}=5\\sin(10t)\\vec{i}+5\\cos(10t+3.1)\\vec{j}$（SI），那么该质点运动轨迹曲线的形状为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "抛物线"
+      },
+      {
+        "key": "B",
+        "text": "双曲线"
+      },
+      {
+        "key": "C",
+        "text": "椭圆"
+      },
+      {
+        "key": "D",
+        "text": "圆"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "椭圆",
+    "translation": "",
+    "explanation": "$x=5\\sin(10t)$、$y=5\\cos(10t+3.1)$ 为同频率的两个正弦分量，轨迹一般为椭圆。只有当 $3.1$ 恰为 $\\pi$（或 $\\pi/2$ 的特殊组合）时轨迹才退化为圆；$3.1\\ne\\pi$，严格轨迹是偏心率约 0.28 的椭圆而非圆。选项 D 把近似 $3.1\\approx\\pi$ 当成了严格相等，选项 A、B 与同频率正弦合成的轨迹类型不符。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q017",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 17,
+    "stem": "（原卷二、7）已知地球半径为 $R$，质量为 $M$，某地球轨道卫星质量为 $m$。由该卫星和地球构成的系统，若取卫星在地面时系统引力势能为零，则卫星距离地面高度为 $3.5R$ 时系统引力势能为（ ）。（万有引力常数为 $G$，地面重力加速度为 $g=GM/R^2$）",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3.5mgR$"
+      },
+      {
+        "key": "B",
+        "text": "$4.5mgR$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{7}{9}mgR$"
+      },
+      {
+        "key": "D",
+        "text": "$\\dfrac{5}{7}mgR$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\dfrac{7}{9}mgR$",
+    "translation": "",
+    "explanation": "卫星距地心 $r=R+3.5R=4.5R$。以地面为势能零点：$E_p=\\left(-\\dfrac{GMm}{4.5R}\\right)-\\left(-\\dfrac{GMm}{R}\\right)=GMm\\cdot\\dfrac{3.5}{4.5R}=\\dfrac{7}{9}mgR$（用 $GM=gR^2$）。选项 A、B 错把引力势能当成 $mgh$ 线性关系。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q018",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 18,
+    "stem": "（原卷二、8）一平面简谐波的频率为 $50\\mathrm{Hz}$，在均匀介质中以 $350\\mathrm{m/s}$ 的速度传播。介质中相位差为 $2\\pi/3$ 的两点间距离为（ ）m。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$7/3$"
+      },
+      {
+        "key": "B",
+        "text": "$14/3$"
+      },
+      {
+        "key": "C",
+        "text": "$1/3$"
+      },
+      {
+        "key": "D",
+        "text": "$2/3$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$7/3$",
+    "translation": "",
+    "explanation": "波长 $\\lambda=u/f=350/50=7\\mathrm{m}$。相位差 $\\Delta\\varphi=2\\pi\\Delta x/\\lambda$，故 $\\Delta x=\\lambda\\Delta\\varphi/(2\\pi)=7\\times(2\\pi/3)/(2\\pi)=7/3\\mathrm{m}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q019",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 19,
+    "stem": "（原卷二、9）强度分别为 $I_1$ 和 $I_2$ 的两列相干波发生干涉，$I_1=9I_2$，干涉波的最大强度与最小强度之比为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$5/4$"
+      },
+      {
+        "key": "B",
+        "text": "$5/2$"
+      },
+      {
+        "key": "C",
+        "text": "$2/1$"
+      },
+      {
+        "key": "D",
+        "text": "$4/1$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$4/1$",
+    "translation": "",
+    "explanation": "振幅比 $A_1/A_2=\\sqrt{I_1/I_2}=3$。最大强度 $I_{\\max}=(A_1+A_2)^2=16A_2^2$（以 $I_2=A_2^2$ 计为 $16I_2$），最小强度 $I_{\\min}=(A_1-A_2)^2=4I_2$，比值为 $16/4=4/1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q020",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 20,
+    "stem": "（原卷二、10）能引起人类产生听觉的声波的频率范围是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$20\\sim 20000\\mathrm{Hz}$"
+      },
+      {
+        "key": "B",
+        "text": "$20\\sim 2000\\mathrm{Hz}$"
+      },
+      {
+        "key": "C",
+        "text": "$200\\sim 200000\\mathrm{Hz}$"
+      },
+      {
+        "key": "D",
+        "text": "$200\\sim 20000\\mathrm{Hz}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$20\\sim 20000\\mathrm{Hz}$",
+    "translation": "",
+    "explanation": "人耳可听声波频率范围为 $20\\sim 20000\\mathrm{Hz}$，这是基本常识。低于 20Hz 为次声波，高于 20000Hz 为超声波。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q021",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 21,
+    "stem": "（原卷二、11）蝙蝠在飞行中能利用超声波“回声定位”确定昆虫位置。已知蝙蝠发出频率为 $4.00\\times 10^4\\mathrm{Hz}$ 的超声波，以 $20\\mathrm{m/s}$ 的速度朝着静止的昆虫飞行，空气中声速 $v=340\\mathrm{m/s}$，则蝙蝠接收到的反射波频率约为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3.56\\times 10^4\\mathrm{Hz}$"
+      },
+      {
+        "key": "B",
+        "text": "$3.76\\times 10^4\\mathrm{Hz}$"
+      },
+      {
+        "key": "C",
+        "text": "$4.24\\times 10^4\\mathrm{Hz}$"
+      },
+      {
+        "key": "D",
+        "text": "$4.50\\times 10^4\\mathrm{Hz}$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$4.50\\times 10^4\\mathrm{Hz}$",
+    "translation": "",
+    "explanation": "两次多普勒效应。蝙蝠（波源）接近静止昆虫：$f_1=f_0v/(v-v_s)=4.00\\times 10^4\\times 340/320=4.25\\times 10^4\\mathrm{Hz}$。昆虫反射（静止波源）传回接近的蝙蝠：$f_2=f_1(v+v_o)/v=4.25\\times 10^4\\times 360/340\\approx 4.50\\times 10^4\\mathrm{Hz}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q022",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 22,
+    "stem": "（原卷二、12）一质点同时参与两个 $x$ 方向的简谐振动，振动表达式分别为 $x_1=4\\cos(9\\pi t+\\pi/2)$（SI），$x_2=4\\cos(9\\pi t)$（SI），则质点合成振动的表达式为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x=4\\sqrt{2}\\cos(18\\pi t+\\pi/4)$"
+      },
+      {
+        "key": "B",
+        "text": "$x=4\\sqrt{2}\\cos(9\\pi t+\\pi/4)$"
+      },
+      {
+        "key": "C",
+        "text": "$x=8\\cos(18\\pi t+\\pi/2)$"
+      },
+      {
+        "key": "D",
+        "text": "$x=8\\cos(9\\pi t+\\pi/2)$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$x=4\\sqrt{2}\\cos(9\\pi t+\\pi/4)$",
+    "translation": "",
+    "explanation": "两分振动同方向、同频率（$\\omega=9\\pi$），相位差 $\\Delta\\varphi=\\pi/2$。合振幅 $A=\\sqrt{16+16+2\\times 16\\cos(\\pi/2)}=4\\sqrt{2}$，初相 $\\tan\\varphi=(4\\sin(\\pi/2))/(4\\cos(\\pi/2)+4)=1$ 得 $\\varphi=\\pi/4$。选项 A、C 错把频率加倍，选项 D 错把振幅直接相加（仅同相时成立）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q023",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 23,
+    "stem": "（原卷二、13）两相同的弹簧分别和 A、B 两物体组成弹簧振子，A 的质量是 B 的 2 倍，两振子的振幅相同，振动角频率分别为 $\\omega_A$、$\\omega_B$，能量分别为 $E_A$、$E_B$，那么下面关系式正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\omega_A=\\omega_B$，$E_A=E_B$"
+      },
+      {
+        "key": "B",
+        "text": "$\\omega_A=\\omega_B$，$E_A>E_B$"
+      },
+      {
+        "key": "C",
+        "text": "$\\omega_A<\\omega_B$，$E_A>E_B$"
+      },
+      {
+        "key": "D",
+        "text": "$\\omega_A<\\omega_B$，$E_A=E_B$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\omega_A<\\omega_B$，$E_A=E_B$",
+    "translation": "",
+    "explanation": "$\\omega=\\sqrt{k/m}$，$m_A=2m_B$ 故 $\\omega_A<\\omega_B$。能量 $E=\\dfrac{1}{2}kA^2$ 只与倔强系数和振幅有关，两弹簧相同、振幅相同，故 $E_A=E_B$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q024",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 24,
+    "stem": "（原卷二、14）如图所示，一电偶极子的电偶极矩 $\\vec{p}$ 与一均匀带电长直线平行，电偶极子的两电荷间距为 $l$，与长直线的距离为 $d$，且 $l\\ll d$。电偶极子由静止被释放，则电偶极子将（ ）。[原卷附图：2025年大物A1期末.pdf 第 6 页，竖直均匀带电长直线，右侧距离 $d$ 处电偶极矩 $\\vec{p}$ 竖直向上（与直线平行）]",
+    "options": [
+      {
+        "key": "A",
+        "text": "只沿直线方向平动，无转动"
+      },
+      {
+        "key": "B",
+        "text": "转动的同时向直线靠近"
+      },
+      {
+        "key": "C",
+        "text": "转动的同时远离直线"
+      },
+      {
+        "key": "D",
+        "text": "只有转动，无平动"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "转动的同时向直线靠近",
+    "translation": "",
+    "explanation": "均匀带电长直线的电场沿径向，电偶极矩 $\\vec{p}$ 与直线平行即与 $\\vec{E}$ 垂直，力矩 $\\vec{\\tau}=\\vec{p}\\times\\vec{E}\\ne 0$，偶极子会转动（趋向与 $\\vec{E}$ 平行）。电场非均匀（$E\\propto 1/r$），转动后正电荷端更靠近直线处场强更大，合力指向直线，故在转动的同时向直线靠近。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q025",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 25,
+    "stem": "（原卷二、15）空间某区域电势分布为 $U(x,y,z)=ax^2+by^2-cz$（SI），其中 $a$、$b$ 和 $c$ 为正的常量。在 $(x,y,z)=(1,0,2)$ 点的电场强度大小为（ ）（SI）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2a-c$"
+      },
+      {
+        "key": "B",
+        "text": "$-2a+c$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{4a^2+c^2}$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\sqrt{a^2+c^2}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\sqrt{4a^2+c^2}$",
+    "translation": "",
+    "explanation": "$\\vec{E}=-\\nabla U=(-2ax,-2by,c)$。在 $(1,0,2)$ 处 $\\vec{E}=(-2a,0,c)$，大小为 $\\sqrt{4a^2+c^2}$。选项 A、B 错把矢量分量直接相加减当作大小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q026",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 26,
+    "stem": "（原卷二、16）如图所示，半径为 $r_1$ 的带电导体球 1 与较远处的半径为 $r_2$（$r_2<r_1$）的不带电导体球 2 用导线相连，达到静电平衡后，两球的电势和球表面附近电场强度分别为 $U_1$、$E_1$ 和 $U_2$、$E_2$。正确的关系是（ ）。[原卷附图：2025年大物A1期末.pdf 第 7 页，大球 1 与远处小球 2 用导线相连，标注 $r_1>r_2$]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$U_1=U_2$，$E_1>E_2$"
+      },
+      {
+        "key": "B",
+        "text": "$U_1>U_2$，$E_1>E_2$"
+      },
+      {
+        "key": "C",
+        "text": "$U_1=U_2$，$E_1<E_2$"
+      },
+      {
+        "key": "D",
+        "text": "$U_1<U_2$，$E_1<E_2$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$U_1=U_2$，$E_1<E_2$",
+    "translation": "",
+    "explanation": "两球用导线相连为等势体，静电平衡后 $U_1=U_2$。球表面场强 $E=U/r$，因 $r_1>r_2$，故 $E_1=U/r_1<E_2=U/r_2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q027",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 27,
+    "stem": "（原卷二、17）载有电流 $I$ 的导线直径为 $D$，电流在导线截面均匀分布。若导线的电阻率为 $\\rho$，导线中的电场强度大小为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{4I\\rho}{\\pi D^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\dfrac{4I}{\\pi D^2\\rho}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{\\pi D^2I\\rho}{4}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\dfrac{\\pi D^2I}{4\\rho}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\dfrac{4I\\rho}{\\pi D^2}$",
+    "translation": "",
+    "explanation": "由欧姆定律微分形式 $E=\\rho J$，电流密度 $J=I/S=I/(\\pi D^2/4)=4I/(\\pi D^2)$，故 $E=4I\\rho/(\\pi D^2)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q028",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 28,
+    "stem": "（原卷二、18）在地面参考系测得比邻星距离地球 $4.2$ 光年，若宇航员乘坐的飞船相对地球的速度为 $0.8c$（$c$ 为真空中光速），则宇航员测得飞船从地球出发到比邻星所用时间为（ ）年。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3.15$"
+      },
+      {
+        "key": "B",
+        "text": "$3.36$"
+      },
+      {
+        "key": "C",
+        "text": "$4.2$"
+      },
+      {
+        "key": "D",
+        "text": "$5.25$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$3.15$",
+    "translation": "",
+    "explanation": "宇航员测得的距离发生长度收缩：$L=L_0\\sqrt{1-v^2/c^2}=4.2\\times 0.6=2.52$ 光年。所用时间 $\\tau=L/v=2.52/0.8=3.15$ 年。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q029",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 29,
+    "stem": "（原卷二、19）站台上有一根米尺固定在 $x$ 轴上，其两端各装一个脉冲激光器。列车相对站台沿 $x$ 轴以接近光速经过米尺时，两激光器同时发射光脉冲垂直射向列车，并在车厢外打出两记号。在列车中测量，两记号的间距（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "等于 $1\\mathrm{m}$"
+      },
+      {
+        "key": "B",
+        "text": "大于 $1\\mathrm{m}$"
+      },
+      {
+        "key": "C",
+        "text": "小于 $1\\mathrm{m}$"
+      },
+      {
+        "key": "D",
+        "text": "无法确定"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "大于 $1\\mathrm{m}$",
+    "translation": "",
+    "explanation": "两激光器在站台系中同时发射。由洛伦兹变换，在列车系中两发射事件的空间间隔 $\\Delta x'=\\gamma(\\Delta x-u\\Delta t)=\\gamma\\cdot 1>1\\mathrm{m}$。两记号打在列车上，列车系中测得间距为 $\\Delta x'>1\\mathrm{m}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q030",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 30,
+    "stem": "（原卷二、20）一粒子的静止质量为 $m_0$，其动能等于其静止能量的 2 倍，真空中光速用 $c$ 表示。粒子的动量大小等于（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{2}m_0c$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\sqrt{2}m_0c$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{3}m_0c$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\sqrt{3}m_0c$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$2\\sqrt{2}m_0c$",
+    "translation": "",
+    "explanation": "动能 $E_k=2m_0c^2$，总能量 $E=3m_0c^2$。由 $E^2=(pc)^2+(m_0c^2)^2$ 得 $(pc)^2=8m_0^2c^4$，故 $p=2\\sqrt{2}m_0c$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q031",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 31,
+    "stem": "（原卷三、1，10 分）充有电介质（相对介电常数为 $\\varepsilon_r$）的平行板电容器，极板面积为 $S$，间距为 $d$，忽略边缘效应。已知电容器充电后电介质中的电场强度为 $E$。（真空介电常数用 $\\varepsilon_0$ 表示。）(1) 求介质中的电位移矢量 $\\vec{D}$；(2) 两极板上的自由电荷是如何分布的？自由电荷面密度 $\\sigma$ 是多少？(3) 求介质中的电极化强度 $\\vec{P}$ 及介质表面上的极化电荷面密度 $\\sigma'$；(4) 在给电容器充电的过程中电源做了多少功？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) $D=\\varepsilon_0\\varepsilon_rE$，方向与 $\\vec{E}$ 相同（从正极板指向负极板）；(2) 自由电荷均匀分布在两极板内表面，$\\sigma=\\varepsilon_0\\varepsilon_rE$（正极板 $+\\sigma$，负极板 $-\\sigma$）；(3) $P=\\varepsilon_0(\\varepsilon_r-1)E$，介质表面 $\\sigma'=\\pm\\varepsilon_0(\\varepsilon_r-1)E$（近正极板处为负、近负极板处为正）；(4) $W=\\dfrac{1}{2}\\varepsilon_0\\varepsilon_rSdE^2$",
+    "translation": "",
+    "explanation": "(1) 由 $\\vec{D}=\\varepsilon_0\\varepsilon_r\\vec{E}$ 得 $D=\\varepsilon_0\\varepsilon_rE$，方向与电场相同。\n\n(2) 自由电荷均匀分布在两极板内表面。由高斯定理 $\\oint\\vec{D}\\cdot d\\vec{S}=q_{\\text{free}}$ 得 $DS=\\sigma S$，故 $\\sigma=D=\\varepsilon_0\\varepsilon_rE$。\n\n(3) 电极化强度 $\\vec{P}=\\vec{D}-\\varepsilon_0\\vec{E}$，大小 $P=\\varepsilon_0(\\varepsilon_r-1)E$。介质表面极化电荷面密度 $\\sigma'=P=\\varepsilon_0(\\varepsilon_r-1)E$（靠近正极板的介质表面为负电荷，靠近负极板的为正电荷）。\n\n(4) 电容 $C=\\varepsilon_0\\varepsilon_rS/d$，电压 $U=Ed$。充电过程中电源（外力）克服静电力做功全部转化为电容器储能：$W=\\dfrac{1}{2}CU^2=\\dfrac{1}{2}\\varepsilon_0\\varepsilon_rSdE^2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q032",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 32,
+    "stem": "（原卷三、2，10 分）如图所示，一质量为 $M$、半径为 $R$ 的匀质圆盘，放在一非光滑的水平面上，圆盘可绕通过其中心 $O$ 的竖直 $z$ 轴在水平面内转动，转轴是光滑的，如左图所示。开始时圆盘静止，一个质量为 $m$ 的子弹以水平速度 $v_0$ 射入圆盘边缘并嵌在盘边缘处，子弹速度方向与射入点切线的夹角为 $\\theta$，如右图所示。设作用时间极短，内力矩远大于外力矩。（圆盘转动惯量 $J=\\dfrac{1}{2}MR^2$。）求：(1) 子弹嵌入后瞬间盘的角速度、系统的角动量及动能；(2) 设圆盘转动时受到的摩擦力矩为 $M_z$，经多长时间圆盘停止转动；(3) 若圆盘与水平面的摩擦系数是 $\\mu$，用积分方法计算出圆盘转动时的摩擦力矩 $M_z$。[原卷附图：2025年大物A1期末.pdf 第 8 页，左图圆盘绕中心竖直轴转动，右图俯视子弹速度 $v_0$ 与射入点切线夹角为 $\\theta$]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) $\\omega=\\dfrac{2mv_0\\cos\\theta}{(M+2m)R}$，角动量 $L=mv_0R\\cos\\theta$，动能 $E_k=\\dfrac{m^2v_0^2\\cos^2\\theta}{M+2m}$；(2) $t=\\dfrac{mv_0R\\cos\\theta}{M_z}$；(3) $M_z=\\dfrac{2}{3}\\mu MgR$",
+    "translation": "",
+    "explanation": "(1) 子弹速度沿切线方向的分量为 $v_0\\cos\\theta$，对 $O$ 轴的角动量 $L_0=mv_0R\\cos\\theta$。系统总转动惯量 $J=\\dfrac{1}{2}MR^2+mR^2=(M+2m)R^2/2$。角动量守恒 $L=L_0$，角速度 $\\omega=L/J=2mv_0\\cos\\theta/[(M+2m)R]$，动能 $E_k=L^2/(2J)=m^2v_0^2\\cos^2\\theta/(M+2m)$。\n\n(2) 由角动量定理 $M_z\\cdot t=L$ 得 $t=L/M_z=mv_0R\\cos\\theta/M_z$。\n\n(3) 取距轴 $r$ 处宽 $dr$ 的圆环微元，质量 $dm=\\dfrac{M}{\\pi R^2}\\cdot 2\\pi rdr$，摩擦力 $df=\\mu g\\,dm$，力矩 $dM_z=r\\cdot df$。积分 $M_z=\\int_0^R\\mu gr\\cdot\\dfrac{2M}{R^2}rdr=\\dfrac{2}{3}\\mu MgR$（忽略嵌入子弹对正压力的贡献）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q033",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 33,
+    "stem": "（原卷三、3，10 分）如图所示，在某区域内有一呈球对称但不均匀分布的电荷云，并从球心 $O$ 向周围扩展至 $r=R$。电荷云的电荷体密度为 $\\rho(r)=-\\rho_0\\left(\\dfrac{r^2}{R^2}\\right)$，$\\rho_0$ 为正的常量。求：(1) 电荷云内的总电量；(2) 电荷云内、外的电场强度分布。[原卷附图：2025年大物A1期末.pdf 第 9 页，球心 $O$、半径 $R$ 的球对称电荷云]",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) $Q=-\\dfrac{4}{5}\\pi\\rho_0R^3$；(2) 云内（$r<R$）$E=-\\dfrac{\\rho_0r^3}{5\\varepsilon_0R^2}$（沿径向向内），云外（$r>R$）$E=-\\dfrac{\\rho_0R^3}{5\\varepsilon_0r^2}$（沿径向向内）",
+    "translation": "",
+    "explanation": "(1) $Q=\\int_V\\rho\\,dV=\\int_0^R-\\rho_0\\dfrac{r^2}{R^2}\\cdot 4\\pi r^2dr=-\\dfrac{4\\pi\\rho_0}{R^2}\\cdot\\dfrac{R^5}{5}=-\\dfrac{4}{5}\\pi\\rho_0R^3$。\n\n(2) 由高斯定理 $\\oint\\vec{E}\\cdot d\\vec{S}=Q_{\\text{enc}}/\\varepsilon_0$。云内 $Q_{\\text{enc}}(r)=-\\dfrac{4\\pi\\rho_0}{R^2}\\cdot\\dfrac{r^5}{5}$，$E\\cdot 4\\pi r^2=Q_{\\text{enc}}/\\varepsilon_0$ 得 $E=-\\rho_0r^3/(5\\varepsilon_0R^2)$，方向沿径向向内。云外 $Q_{\\text{enc}}=Q$，得 $E=-\\rho_0R^3/(5\\varepsilon_0r^2)$，方向沿径向向内。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q034",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 34,
+    "stem": "（原卷三、4，10 分）如图所示，一频率为 $10\\mathrm{Hz}$ 的平面简谐波沿 $x$ 轴正向传播，$t=0$ 时刻的波形及相关数据如图所示。(1) 写出平衡位置在 $x=4\\mathrm{m}$ 处的质元的振动表达式；(2) 写出该波的波函数；(3) 当波传播至 $x=12\\mathrm{m}$ 处时，遇到与传播方向垂直的固定反射面（相对为波密介质），波被全部反射，写出反射波的波函数；(4) 写出两波叠加形成的驻波波函数，并写出 $x$ 轴上在 $[0,12]\\mathrm{m}$ 区间内所有波节的位置。[原卷附图：2025年大物A1期末.pdf 第 10 页，$t=0$ 时刻波形图，振幅 $5\\mathrm{cm}$，过零点 $x=1,4,7,10\\mathrm{m}$（波长 $6\\mathrm{m}$），$x=12\\mathrm{m}$ 处为固定反射面]\n![原卷附图](./banks/freshman/img/freshman-physics-a1/final-2025-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "由图读得 $A=0.05\\mathrm{m}$，$\\lambda=6\\mathrm{m}$（同向过零点间距，如 $x=1$ 与 $x=7$ 均为下降过零），$u=\\lambda f=60\\mathrm{m/s}$，$\\omega=20\\pi\\mathrm{rad/s}$，$k=\\pi/3\\mathrm{rad/m}$。(1) $y(4,t)=-0.05\\sin(20\\pi t)(\\mathrm{m})$；(2) $y(x,t)=0.05\\cos(20\\pi t-\\pi x/3-\\pi/6)(\\mathrm{m})$；(3) $y_r(x,t)=0.05\\cos(20\\pi t+\\pi x/3+5\\pi/6)(\\mathrm{m})$；(4) $y=0.1\\cos(\\pi x/3+\\pi/2)\\cos(20\\pi t+\\pi/3)(\\mathrm{m})$，波节 $x=0,3,6,9,12\\mathrm{m}$",
+    "translation": "",
+    "explanation": "由图 $t=0$ 波形满足 $y(x,0)=0.05\\cos(\\pi x/3+\\pi/6)$（验证：$x=1$ 处 $\\cos(\\pi/2)=0$ 且斜率为负即下降过零，$x=4$ 处 $\\cos(3\\pi/2)=0$ 且斜率为正即上升过零，$x=0$ 处 $0.05\\cos(\\pi/6)\\approx 0.043$ 与图吻合）。\n\n(1) 波向右传播，波函数 $y(x,t)=0.05\\cos(20\\pi t-\\pi x/3-\\pi/6)$。$x=4$ 处 $y(4,t)=0.05\\cos(20\\pi t-3\\pi/2)=-0.05\\sin(20\\pi t)(\\mathrm{m})$。\n\n(2) $y(x,t)=0.05\\cos(20\\pi t-\\pi x/3-\\pi/6)(\\mathrm{m})$。\n\n(3) 入射波在 $x=12$ 处 $y_i(12,t)=0.05\\cos(20\\pi t-\\pi/6)$。固定端反射有相位突变 $\\pi$，反射波向左传播，设 $y_r(x,t)=0.05\\cos(20\\pi t+\\pi x/3+\\varphi)$，由 $x=12$ 处 $y_i+y_r=0$ 得 $\\varphi=5\\pi/6$，故 $y_r(x,t)=0.05\\cos(20\\pi t+\\pi x/3+5\\pi/6)(\\mathrm{m})$。\n\n(4) 驻波 $y=y_i+y_r=0.1\\cos(\\pi x/3+\\pi/2)\\cos(20\\pi t+\\pi/3)(\\mathrm{m})$（和差化积）。波节条件 $\\cos(\\pi x/3+\\pi/2)=0$ 得 $x=3n$，在 $[0,12]\\mathrm{m}$ 内为 $x=0,3,6,9,12\\mathrm{m}$（$x=12$ 为固定端波节，验证一致）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q035",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 35,
+    "stem": "（原卷四、1）一简谐机械波以振幅 $A$、角频率 $\\omega$、恒定的速度 $u$ 在介质中传播，波函数为 $y(x,t)=A\\cos\\left[\\omega\\left(t+\\dfrac{x}{u}\\right)\\right]$。(1) 给出平衡位置在 $x_0$ 处的质元的振动速度表达式；(2) 定性说明质元由最大位移处向平衡位置振动的过程中，其动能、势能和机械能如何变化？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) $v_y(x_0,t)=-A\\omega\\sin\\left[\\omega\\left(t+\\dfrac{x_0}{u}\\right)\\right]$；(2) 动能、势能、机械能都从零逐渐增大，到达平衡位置时最大",
+    "translation": "",
+    "explanation": "(1) 质元振动速度 $v_y(x_0,t)=\\left.\\dfrac{\\partial y}{\\partial t}\\right|_{x=x_0}=-A\\omega\\sin\\left[\\omega\\left(t+\\dfrac{x_0}{u}\\right)\\right]$。\n\n(2) 行波中质元的动能和势能同相变化：在最大位移处速度为零（动能为零）且波形平坦、形变为零（势能为零）；在平衡位置处速度最大（动能最大）且波形最陡、形变最大（势能最大）。因此质元由最大位移处向平衡位置运动时，动能、势能都增大，机械能（两者之和）也增大（行波中质元机械能不守恒，能量随波传播不断从前方质元传入、向后方质元传出）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-final-2025-q036",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-final-2025",
+    "groupTitle": "2025年大物A1期末",
+    "numberInGroup": 36,
+    "stem": "（原卷四、2）在惯性系 $S$ 中，考虑两个事件 $A(x_A,t_A)$ 和 $B(x_B,t_B)$，$A$ 先于 $B$ 发生。用相对论时空理论（洛伦兹变换）说明：(1) 在另一相对 $S$ 系以速度 $u$ 沿 $x$ 轴运动的惯性系 $S'$ 中，是否可能观测到事件 $B$ 先于 $A$ 发生？(2) 若事件 A 是“开枪发射子弹”，事件 B 是“子弹击中靶心”，这两个有因果关系的事件在 $S'$ 系能否出现时序颠倒？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 若两事件为类空间隔则可能，否则不可能；(2) 不能，有因果关系的事件在任何惯性系中时序不变",
+    "translation": "",
+    "explanation": "(1) 由洛伦兹变换，$S'$ 系中时间间隔 $\\Delta t'=\\gamma(\\Delta t-u\\Delta x/c^2)$，其中 $\\Delta t=t_B-t_A>0$。若 $u\\Delta x>c^2\\Delta t$ 则 $\\Delta t'<0$，即 $B$ 先于 $A$。这要求 $|\\Delta x|>c\\Delta t$（类空间隔）且存在 $|u|<c$ 使之成立。因此无因果关联的类空事件可能有时序颠倒。\n\n(2) 有因果关系的事件满足 $|\\Delta x|=v\\Delta t\\le c\\Delta t$（信号速度 $v\\le c$，类时或类光间隔）。此时对任意 $|u|<c$ 有 $|u\\Delta x/c^2|\\le|u||\\Delta t|/c<|\\Delta t|$，故 $\\Delta t'=\\gamma(\\Delta t-u\\Delta x/c^2)>0$ 恒成立，时序不会颠倒。因果律在所有惯性系中保持一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "final-2025.md",
+      "group": "2025年大物A1期末",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

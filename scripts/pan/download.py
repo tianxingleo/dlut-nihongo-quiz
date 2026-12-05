@@ -5,6 +5,8 @@
   python -I scripts/pan/download.py --course 数据结构 --dry-run  # 单课试算
   python -I scripts/pan/download.py --course 数据结构与算法（软国）
   python -I scripts/pan/download.py --all                        # 全量下载（约 2GB，按课断点续传）
+  python -I scripts/pan/download.py --tree data/raw/pan/file-tree-01.json \\
+      --dest data/downloads/freshman --raw data/raw/freshman --course 线性代数 --dry-run
 
 产物：
   data/downloads/sophomore/<网盘课程名>/...   # 原文件（不入库，已忽略）
@@ -33,7 +35,8 @@ DOWNLOAD_ROOT = REPO_ROOT / "data" / "downloads" / "sophomore"
 INCLUDE_RE = re.compile(
     r"exam|真题|试卷|学习通|test_|测试|exercise|练习|习题|作业|hw|上机|模拟|期中|期末"
     r"|往年|自测|mock|quiz|试题|演習|期中期末题|期末突击|作业及答案|习题集|课后"
-    r"|答案补全|单词测试答案|学习通答案|answer_2018|anser_2018|回忆版|答案详解",
+    r"|答案补全|单词测试答案|学习通答案|answer_2018|anser_2018|回忆版|答案详解"
+    r"|题库|刷题",
     re.IGNORECASE,
 )
 # 路径命中任一即排除（优先级高于纳入；答案类文件除外，见下方）
@@ -43,7 +46,7 @@ EXCLUDE_RE = re.compile(
     re.IGNORECASE,
 )
 # 文件名命中任一即排除
-EXCLUDE_FILE_RE = re.compile(r"^Thumbs\.db$|^\.~?\$|^\.DS_Store$", re.IGNORECASE)
+EXCLUDE_FILE_RE = re.compile(r"^Thumbs\.db$|^~\$|^\.~?\$|^\.DS_Store$", re.IGNORECASE)
 # 允许下载的后缀（zip 下载后需手工解包复查）
 ALLOWED_EXTS = {".pdf", ".doc", ".docx", ".md", ".txt", ".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tiff", ".tif", ".zip"}
 # 答案类文件即使在排除目录里也保留（如模电 ebook 下的习题解答）
@@ -104,15 +107,27 @@ def main() -> None:
     ap.add_argument("--course", default="", help="只处理网盘名包含该关键字的课程")
     ap.add_argument("--all", action="store_true", help="全量下载（默认只试算）")
     ap.add_argument("--dry-run", action="store_true", help="只列清单不下载")
+    ap.add_argument("--tree", default="", help="文件树（默认 data/raw/pan/file-tree.json）")
+    ap.add_argument("--status", default="", help="探测结论（默认 data/raw/pan/download-status.json）")
+    ap.add_argument("--dest", default="", help="下载根目录（默认 data/downloads/sophomore）")
+    ap.add_argument("--raw", default="", help="清单根目录（默认 data/raw/sophomore）")
     args = ap.parse_args()
 
-    tree = json.loads(TREE_JSON.read_text(encoding="utf-8"))
+    tree_json = Path(args.tree) if args.tree else TREE_JSON
+    status_json = Path(args.status) if args.status else STATUS_JSON
+    if args.tree and not tree_json.is_absolute():
+        tree_json = REPO_ROOT / tree_json
+    if args.status and not status_json.is_absolute():
+        status_json = REPO_ROOT / status_json
+    download_root = (REPO_ROOT / args.dest) if args.dest else DOWNLOAD_ROOT
+    raw_root = (REPO_ROOT / args.raw) if args.raw else REPO_ROOT / "data" / "raw" / "sophomore"
+    tree = json.loads(tree_json.read_text(encoding="utf-8"))
     mapping = json.loads(MAPPING_JSON.read_text(encoding="utf-8"))
     overrides = load_overrides()
     blocked_ids: set[str] = set()
-    if STATUS_JSON.exists():
+    if status_json.exists():
         try:
-            status = json.loads(STATUS_JSON.read_text(encoding="utf-8"))
+            status = json.loads(status_json.read_text(encoding="utf-8"))
             blocked_ids = {f["id"] for f in status.get("blocked", [])}
             print(f"已载入探测结论：{len(blocked_ids)} 个被拦文件将跳过", flush=True)
         except (json.JSONDecodeError, KeyError):
@@ -120,7 +135,8 @@ def main() -> None:
 
     courses = tree["courses"]
     if args.course:
-        courses = [c for c in courses if args.course in c["name"]]
+        keys = [k.strip() for k in args.course.split(",") if k.strip()]
+        courses = [c for c in courses if any(k in c["name"] for k in keys)]
         if not courses:
             raise SystemExit(f"没有匹配 --course={args.course} 的课程")
     print(f"待处理 {len(courses)} 门课程", flush=True)
@@ -146,7 +162,7 @@ def main() -> None:
             print("  暂缓课，跳过下载", flush=True)
             continue
         token = load_token()
-        dest_root = DOWNLOAD_ROOT / name
+        dest_root = download_root / name
         ok_count = fail_count = skip_count = blocked_count = 0
         manifest = []
         for f in sorted(picked, key=lambda x: x["path"]):
@@ -173,7 +189,7 @@ def main() -> None:
                 print(f"    ! 下载失败 {rel}：{exc}", flush=True)
             manifest.append(entry)
             time.sleep(0.1)
-        out_dir = REPO_ROOT / "data" / "raw" / "sophomore" / key
+        out_dir = raw_root / key
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "sources-manifest.json").write_text(
             json.dumps({"course": name, "key": key, "files": manifest}, ensure_ascii=False, indent=1),

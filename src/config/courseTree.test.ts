@@ -49,6 +49,8 @@ describe('COURSE_TREE config', () => {
     expect(outline(['general'])).toEqual([
       ['party', '中共党史'],
       ['creativity', '创造性思维与创新方法'],
+      ['general-video', '影视鉴赏'],
+      ['general-econ', '经济学原理'],
     ])
     expect(outline(['freshman'])).toEqual([
       ['freshman/major', '专业课'],
@@ -95,9 +97,31 @@ describe('COURSE_TREE config', () => {
     // 军事理论在云盘 00 与 01 下各有一份，归大一
     expect(courses('freshman/ideology')).toEqual(['military', 'history'])
     // 人工智能基础在云盘 03 大三下
-    expect(outline(['junior'])).toEqual([['junior/major', '专业课']])
-    expect(outline(['junior', 'major'])).toEqual([['junior/major/software', '软件']])
-    expect(courses('junior/major/software')).toEqual(['ai-basics'])
+    expect(outline(['junior'])).toEqual([
+      ['junior/major', '专业课'],
+      ['junior/ideology', '思政课'],
+    ])
+    expect(outline(['junior', 'major'])).toEqual([
+      ['junior/major/software', '软件'],
+      ['junior/major/hardware', '硬件'],
+    ])
+    expect(courses('junior/major/software')).toEqual([
+      'ai-basics',
+      'junior-se',
+      'junior-compiler',
+      'junior-adv-stats',
+    ])
+    expect(courses('junior/major/hardware')).toEqual(['junior-ic-packaging'])
+    expect(courses('junior/ideology')).toEqual(['junior-xi-thought'])
+    // 大一基础课：新入库的电路、离散1、线代排在原有三门之后
+    expect(courses('freshman/basic')).toEqual([
+      'math',
+      'calculus2',
+      'physics1',
+      'freshman-circuit',
+      'freshman-discrete-1',
+      'freshman-linear-algebra',
+    ])
   })
 
   it('every directory lists its sub-groups first, then courses in ENTRIES order', () => {

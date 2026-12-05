@@ -13,7 +13,7 @@ import { renderExplanation } from '../../utils/renderExplanation'
 import { renderMarkdown } from '../../utils/renderMarkdown'
 import { highlightUnderlines } from '../../utils/highlightUnderlines'
 import {
-  needsRichMarkdown,
+  questionNeedsRichMarkdown,
   renderQuestionMarkdown,
   renderQuestionMarkdownInline,
 } from '../../utils/renderQuestionMarkdown'
@@ -56,10 +56,10 @@ const fillAnswer = ref(props.selectedKey)
 const slotValues = computed(() => props.selectedKey.split(FILL_SLOT_SEPARATOR))
 /**
  * 题干/选项/答案/解析是否需要 KaTeX（公式）或代码块富渲染。
- * 模板里 5 处 `v-if="technicalQuestion"` 判的都是"要不要走 renderQuestionMarkdown"，
- * 放宽这个开关即可让高数卷（`math-*`）的公式不再显示成 LaTeX 源码。
+ * 模板里 5 处 `v-if="technicalQuestion"` 判的都是"要不要走 renderQuestionMarkdown"。
+ * 用题目级判断：分类命中放行，未知分类按内容兜底，避免整卷公式显示成 LaTeX 源码。
  */
-const technicalQuestion = computed(() => needsRichMarkdown(props.question.category))
+const technicalQuestion = computed(() => questionNeedsRichMarkdown(props.question))
 const renderContent = (text: string) =>
   technicalQuestion.value ? renderQuestionMarkdown(text) : renderMarkdown(text)
 const renderedAnswer = computed(() =>

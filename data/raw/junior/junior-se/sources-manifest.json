@@ -1,0 +1,806 @@
+{
+ "course": "软件工程",
+ "key": "junior-se",
+ "files": [
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/191_Learning_Group/2016+2017年大工软件工程期末考试原题.pdf",
+   "name": "2016+2017年大工软件工程期末考试原题.pdf",
+   "id": "x1aq1kpwm4pt",
+   "size": 7581467,
+   "local": "data\\downloads\\junior\\软件工程\\191_Learning_Group\\2016+2017年大工软件工程期末考试原题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/191_Learning_Group/【课后答案】《软件工程》朴勇 周勇.pdf",
+   "name": "【课后答案】《软件工程》朴勇 周勇.pdf",
+   "id": "x1syeepwmdxh",
+   "size": 10307497,
+   "local": "data\\downloads\\junior\\软件工程\\191_Learning_Group\\【课后答案】《软件工程》朴勇 周勇.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/191_Learning_Group/软件工程往年真题（2016-2017）v0.5.0_compressed.pdf",
+   "name": "软件工程往年真题（2016-2017）v0.5.0_compressed.pdf",
+   "id": "x6grdgpwjk14",
+   "size": 17578780,
+   "local": "data\\downloads\\junior\\软件工程\\191_Learning_Group\\软件工程往年真题（2016-2017）v0.5.0_compressed.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/191_Learning_Group/软件工程往年真题（2019）v0.4.0.pdf",
+   "name": "软件工程往年真题（2019）v0.4.0.pdf",
+   "id": "3uyapkpwicvq",
+   "size": 3255820,
+   "local": "data\\downloads\\junior\\软件工程\\191_Learning_Group\\软件工程往年真题（2019）v0.4.0.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/191_Learning_Group/软件工程往年真题（2020）v1.0_compressed.pdf",
+   "name": "软件工程往年真题（2020）v1.0_compressed.pdf",
+   "id": "3uh38kpwi3ki",
+   "size": 1569399,
+   "local": "data\\downloads\\junior\\软件工程\\191_Learning_Group\\软件工程往年真题（2020）v1.0_compressed.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/ebook/DLUT软件工程作业及答案2019.pdf",
+   "name": "DLUT软件工程作业及答案2019.pdf",
+   "id": "wxqmc8iicw5i",
+   "size": 6751894,
+   "local": "data\\downloads\\junior\\软件工程\\ebook\\DLUT软件工程作业及答案2019.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2007_样卷/_07年期末试卷（仅作为思考题补充，不作为样卷）.doc",
+   "name": "_07年期末试卷（仅作为思考题补充，不作为样卷）.doc",
+   "id": "wm2vy5ii5cxq",
+   "size": 1950720,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2007_样卷\\_07年期末试卷（仅作为思考题补充，不作为样卷）.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2009_真题/_09届软件工程部分题目一.jpg",
+   "name": "_09届软件工程部分题目一.jpg",
+   "id": "wqwshfii6dwg",
+   "size": 1048576,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2009_真题\\_09届软件工程部分题目一.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2009_真题/_09届软件工程部分题目二.jpg",
+   "name": "_09届软件工程部分题目二.jpg",
+   "id": "wnu1cjii7erh",
+   "size": 944031,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2009_真题\\_09届软件工程部分题目二.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2015_拍摄真题/1.jpg",
+   "name": "1.jpg",
+   "id": "w9hzgyii1ps4",
+   "size": 117991,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2015_拍摄真题\\1.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2015_拍摄真题/2.jpg",
+   "name": "2.jpg",
+   "id": "wdnueiii13nx",
+   "size": 127752,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2015_拍摄真题\\2.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2015_拍摄真题/3.jpg",
+   "name": "3.jpg",
+   "id": "wg4g62ii2vf4",
+   "size": 134356,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2015_拍摄真题\\3.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2015_拍摄真题/4.jpg",
+   "name": "4.jpg",
+   "id": "wa3y8gii2dvf",
+   "size": 117688,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2015_拍摄真题\\4.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2015_拍摄真题/5.jpg",
+   "name": "5.jpg",
+   "id": "wezcwgii3eih",
+   "size": 129747,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2015_拍摄真题\\5.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2015_拍摄真题/6.jpg",
+   "name": "6.jpg",
+   "id": "wmw1stii4x2v",
+   "size": 120210,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2015_拍摄真题\\6.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2016+17_真题/2016+2017年大工软件工程期末考试原题.pdf",
+   "name": "2016+2017年大工软件工程期末考试原题.pdf",
+   "id": "s8yg57ijwyff",
+   "size": 7581467,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2016+17_真题\\2016+2017年大工软件工程期末考试原题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2016+17_真题/软件工程往年真题（2016-2017）v0.5.0_compressed.pdf",
+   "name": "软件工程往年真题（2016-2017）v0.5.0_compressed.pdf",
+   "id": "2jyix6sf9mdr",
+   "size": 17578780,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2016+17_真题\\软件工程往年真题（2016-2017）v0.5.0_compressed.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2019_补考/软件工程补考原题.docx",
+   "name": "软件工程补考原题.docx",
+   "id": "s543wpijxv94",
+   "size": 479401,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2019_补考\\软件工程补考原题.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2020_真题/2020软工.pdf",
+   "name": "2020软工.pdf",
+   "id": "sc9d4kijysdz",
+   "size": 250875,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2020_真题\\2020软工.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2021_真题/软件工程2021年真题-带答案.pdf",
+   "name": "软件工程2021年真题-带答案.pdf",
+   "id": "ae1m51d9fi49",
+   "size": 3624622,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2021_真题\\软件工程2021年真题-带答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2021_真题/软件工程2021年真题-无答案.pdf",
+   "name": "软件工程2021年真题-无答案.pdf",
+   "id": "aeenzed9fpzn",
+   "size": 303659,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2021_真题\\软件工程2021年真题-无答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2022_真题/软工期末2022.12.pdf",
+   "name": "软工期末2022.12.pdf",
+   "id": "saxmitijzxek",
+   "size": 448620,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2022_真题\\软工期末2022.12.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2023_真题/2023年真题（题目版）.pdf",
+   "name": "2023年真题（题目版）.pdf",
+   "id": "gu5u1rccqaim",
+   "size": 501770,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2023_真题\\2023年真题（题目版）.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2023_真题/2023年答案.pdf",
+   "name": "2023年答案.pdf",
+   "id": "gvw77kccq6nn",
+   "size": 1193554,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2023_真题\\2023年答案.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程考试各种图.pdf",
+   "name": "软件工程考试各种图.pdf",
+   "id": "dv98kddswehh",
+   "size": 3190729,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程考试各种图.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/09.pdf",
+   "name": "09.pdf",
+   "id": "pka3qmdtzahr",
+   "size": 1323895,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\09.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/15.pdf",
+   "name": "15.pdf",
+   "id": "pkutptdtz28j",
+   "size": 856859,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\15.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/16 17.pdf",
+   "name": "16 17.pdf",
+   "id": "pm6gzndtzyy9",
+   "size": 90916463,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\16 17.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/18.pdf",
+   "name": "18.pdf",
+   "id": "pmq643dtzqq7",
+   "size": 2322535,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\18.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/18带答案.pdf",
+   "name": "18带答案.pdf",
+   "id": "pi1w7sdtyggw",
+   "size": 5563132,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\18带答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/19.pdf",
+   "name": "19.pdf",
+   "id": "pijvxzdty77c",
+   "size": 1094404,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\19.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/19带答案.pdf",
+   "name": "19带答案.pdf",
+   "id": "pj664vdtyzji",
+   "size": 47411833,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\19带答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/20.pdf",
+   "name": "20.pdf",
+   "id": "pjqxfvdtyraz",
+   "size": 3221052,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\20.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/20带答案.pdf",
+   "name": "20带答案.pdf",
+   "id": "c7e48cdtth26",
+   "size": 71546327,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\20带答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/21.pdf",
+   "name": "21.pdf",
+   "id": "c7tywydtt5t4",
+   "size": 5274072,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\21.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/21带答案.pdf",
+   "name": "21带答案.pdf",
+   "id": "c89fnrdttwky",
+   "size": 3963791,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\21带答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/22.pdf",
+   "name": "22.pdf",
+   "id": "c8td4idttnci",
+   "size": 824483,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\22.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/22带答案.pdf",
+   "name": "22带答案.pdf",
+   "id": "c5d2z3dtse3d",
+   "size": 2562877,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\22带答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/【课后答案】《软件工程》朴勇 周勇(1).pdf",
+   "name": "【课后答案】《软件工程》朴勇 周勇(1).pdf",
+   "id": "psfufddtug4z",
+   "size": 10309476,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\【课后答案】《软件工程》朴勇 周勇(1).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/图/ERDExercise_Watermark.pdf",
+   "name": "ERDExercise_Watermark.pdf",
+   "id": "ptasx7dtuvxh",
+   "size": 659074,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\图\\ERDExercise_Watermark.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/图/LSDesign_Exercise.pdf",
+   "name": "LSDesign_Exercise.pdf",
+   "id": "ptu9fadtumcp",
+   "size": 308536,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\图\\LSDesign_Exercise.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/图/实体联系图（ER图）.pdf",
+   "name": "实体联系图（ER图）.pdf",
+   "id": "ae4mswds6d35",
+   "size": 2806991,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\图\\实体联系图（ER图）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/图/工程网络图.pdf",
+   "name": "工程网络图.pdf",
+   "id": "aezfrrds61ug",
+   "size": 3396044,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\图\\工程网络图.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/图/数据流图（DFD）.pdf",
+   "name": "数据流图（DFD）.pdf",
+   "id": "afh23dds6sms",
+   "size": 14407684,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\图\\数据流图（DFD）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/图/活动图.pdf",
+   "name": "活动图.pdf",
+   "id": "afsuz3ds6idk",
+   "size": 1990321,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\图\\活动图.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/图/状态转换图.pdf",
+   "name": "状态转换图.pdf",
+   "id": "accpepds594e",
+   "size": 11962798,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\图\\状态转换图.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/图/用例图.pdf",
+   "name": "用例图.pdf",
+   "id": "acye5fds52v8",
+   "size": 6753954,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\图\\用例图.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/图/类图.pdf",
+   "name": "类图.pdf",
+   "id": "adgsfgds5tj2",
+   "size": 22583797,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\图\\类图.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/图/软件结构图（SC）.pdf",
+   "name": "软件结构图（SC）.pdf",
+   "id": "adz1a5ds5jad",
+   "size": 12764348,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\图\\软件结构图（SC）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/期末真题/19_软件工程2019补考原题(1).pdf",
+   "name": "19_软件工程2019补考原题(1).pdf",
+   "id": "a1ju2yds83vm",
+   "size": 1546415,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\期末真题\\19_软件工程2019补考原题(1).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/期末真题/2015真题试卷.pdf",
+   "name": "2015真题试卷.pdf",
+   "id": "a224wfds8ums",
+   "size": 968003,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\期末真题\\2015真题试卷.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/期末真题/2016-2017年大工软件工程期末考试原题.pdf",
+   "name": "2016-2017年大工软件工程期末考试原题.pdf",
+   "id": "a2k9ufds8kcg",
+   "size": 7579791,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\期末真题\\2016-2017年大工软件工程期末考试原题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/期末真题/2020年系统分析设计考试原题解析(1).pdf",
+   "name": "2020年系统分析设计考试原题解析(1).pdf",
+   "id": "agefsxds7c35",
+   "size": 53422921,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\期末真题\\2020年系统分析设计考试原题解析(1).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/期末真题/2021期末.pdf",
+   "name": "2021期末.pdf",
+   "id": "agismsds74uu",
+   "size": 1768199,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\期末真题\\2021期末.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/期末真题/20_2020软工补考(1).pdf",
+   "name": "20_2020软工补考(1).pdf",
+   "id": "ah11h4ds7vki",
+   "size": 5639702,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\期末真题\\20_2020软工补考(1).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/期末真题/《系统分析设计总攻（Marry·New）》-v1.0.pdf",
+   "name": "《系统分析设计总攻（Marry·New）》-v1.0.pdf",
+   "id": "ahj8cqds7maq",
+   "size": 8026946,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\期末真题\\《系统分析设计总攻（Marry·New）》-v1.0.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/期末真题/【10号书裁】软件工程练习册.pdf",
+   "name": "【10号书裁】软件工程练习册.pdf",
+   "id": "anh6zids2d24",
+   "size": 8882680,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\期末真题\\【10号书裁】软件工程练习册.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/期末真题/期末复习题库（104道选择题）.pdf",
+   "name": "期末复习题库（104道选择题）.pdf",
+   "id": "am5dzeds21tf",
+   "size": 456094,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\期末真题\\期末复习题库（104道选择题）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/期末真题/软工期末2022.12.pdf",
+   "name": "软工期末2022.12.pdf",
+   "id": "akuk5pds12y8",
+   "size": 448620,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\期末真题\\软工期末2022.12.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/考研真题/2020年真题（解析版）.pdf",
+   "name": "2020年真题（解析版）.pdf",
+   "id": "9jiz3gdshgzj",
+   "size": 331616,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\考研真题\\2020年真题（解析版）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/考研真题/2021年真题（解析版）.pdf",
+   "name": "2021年真题（解析版）.pdf",
+   "id": "9i287edsh7rz",
+   "size": 368423,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\考研真题\\2021年真题（解析版）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/考研真题/2022年真题（解析版）.pdf",
+   "name": "2022年真题（解析版）.pdf",
+   "id": "9kje31dshyg3",
+   "size": 758475,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\考研真题\\2022年真题（解析版）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/考研真题/2023年真题（题目版）.pdf",
+   "name": "2023年真题（题目版）.pdf",
+   "id": "9j3daqdshq75",
+   "size": 501770,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\考研真题\\2023年真题（题目版）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/887软件工程资料/考研真题/2023年答案.pdf",
+   "name": "2023年答案.pdf",
+   "id": "9zrxs3dsghyy",
+   "size": 1193554,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\887软件工程资料\\考研真题\\2023年答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/压缩包.zip",
+   "name": "压缩包.zip",
+   "id": "c5st9xdts6tx",
+   "size": 1323349,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\压缩包.zip",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/压缩包/压缩包/软工2018.6/39.jpg",
+   "name": "39.jpg",
+   "id": "a8pu1wdscm35",
+   "size": 98994,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\压缩包\\压缩包\\软工2018.6\\39.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/压缩包/压缩包/软工2018.6/40.jpg",
+   "name": "40.jpg",
+   "id": "9fyps9dsp9u3",
+   "size": 400070,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\压缩包\\压缩包\\软工2018.6\\40.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/压缩包/压缩包/软工2018.6/41.jpg",
+   "name": "41.jpg",
+   "id": "9ehxncdsp1k9",
+   "size": 369163,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\压缩包\\压缩包\\软工2018.6\\41.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/压缩包/压缩包/软工2018.6/42.jpg",
+   "name": "42.jpg",
+   "id": "9gz27kdspsdq",
+   "size": 207738,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\压缩包\\压缩包\\软工2018.6\\42.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/压缩包/压缩包/软工2018.6/43.jpg",
+   "name": "43.jpg",
+   "id": "9f9ad1dspi4w",
+   "size": 370124,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\压缩包\\压缩包\\软工2018.6\\43.jpg",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/类图.pdf",
+   "name": "类图.pdf",
+   "id": "c6h9hqdtsxq8",
+   "size": 6246594,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\类图.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题.zip",
+   "name": "练习题.zip",
+   "id": "c6s4v8dtspga",
+   "size": 7078907,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题.zip",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/#1选择简答名词解释#大连理工大学软件工程复习题.doc",
+   "name": "#1选择简答名词解释#大连理工大学软件工程复习题.doc",
+   "id": "9eqvuudsnx5u",
+   "size": 82944,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\#1选择简答名词解释#大连理工大学软件工程复习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/#选择填空#软件工程.doc",
+   "name": "#选择填空#软件工程.doc",
+   "id": "92inx6dsrcwi",
+   "size": 46592,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\#选择填空#软件工程.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/~软件工程练习题及参考答案-19608913.pdf",
+   "name": "~软件工程练习题及参考答案-19608913.pdf",
+   "id": "912cxidsr3mt",
+   "size": 4407157,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\~软件工程练习题及参考答案-19608913.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/《软件工程导论》期末考试试题和答案.doc",
+   "name": "《软件工程导论》期末考试试题和答案.doc",
+   "id": "93j13gdsruc3",
+   "size": 79872,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\《软件工程导论》期末考试试题和答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/《软件工程导论》期末考试试题和答案2.doc",
+   "name": "《软件工程导论》期末考试试题和答案2.doc",
+   "id": "922saidsrk3e",
+   "size": 79872,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\《软件工程导论》期末考试试题和答案2.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/练习题.zip",
+   "name": "练习题.zip",
+   "id": "9hrididsqduq",
+   "size": 2419488,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\练习题.zip",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/练习题/1大连理工大学软件工程复习题.doc",
+   "name": "1大连理工大学软件工程复习题.doc",
+   "id": "919cnndsqz6a",
+   "size": 82944,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\练习题\\1大连理工大学软件工程复习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/练习题/1软件工程导论复习题.pdf",
+   "name": "1软件工程导论复习题.pdf",
+   "id": "9h6hypdsqnx1",
+   "size": 1540640,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\练习题\\1软件工程导论复习题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/练习题/软件工程复习题.pdf",
+   "name": "软件工程复习题.pdf",
+   "id": "9pmg66dsjep7",
+   "size": 385633,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\练习题\\软件工程复习题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/练习题/软件工程导论期末复习题_答案.doc",
+   "name": "软件工程导论期末复习题_答案.doc",
+   "id": "9ne8jddsj5fe",
+   "size": 288768,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\练习题\\软件工程导论期末复习题_答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/练习题/软件工程期末复习题 2.doc",
+   "name": "软件工程期末复习题 2.doc",
+   "id": "9qmze1dsjw5k",
+   "size": 425643,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\练习题\\软件工程期末复习题 2.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/练习题/软件工程期末考试复习题.doc",
+   "name": "软件工程期末考试复习题.doc",
+   "id": "9p1kdhdsjput",
+   "size": 377856,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\练习题\\软件工程期末考试复习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/练习题/软件工程期末考试复习题及答案.pdf",
+   "name": "软件工程期末考试复习题及答案.pdf",
+   "id": "9mkaqcdsifk1",
+   "size": 446403,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\练习题\\软件工程期末考试复习题及答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/练习题/练习题/雨课堂习题.pdf",
+   "name": "雨课堂习题.pdf",
+   "id": "9g1rhrdsq4ki",
+   "size": 314318,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\练习题\\练习题\\雨课堂习题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/软件工程(2)/做题总结.docx",
+   "name": "做题总结.docx",
+   "id": "9nuxw6dsit6z",
+   "size": 2192742,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\软件工程(2)\\做题总结.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/软件工程(2)/复习重点.docx",
+   "name": "复习重点.docx",
+   "id": "9ap7mxdsmgpd",
+   "size": 631273,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\软件工程(2)\\复习重点.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/软件工程(2)/概念错题.docx",
+   "name": "概念错题.docx",
+   "id": "9avc38dsm8kw",
+   "size": 26502328,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\软件工程(2)\\概念错题.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/软件工程(2)/真题/软件工程2019原题.docx",
+   "name": "软件工程2019原题.docx",
+   "id": "9qgs72dsk3hj",
+   "size": 479401,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\软件工程(2)\\真题\\软件工程2019原题.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/软件工程(2)/真题/软件工程A.pdf",
+   "name": "软件工程A.pdf",
+   "id": "99xretdskusd",
+   "size": 301346,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\软件工程(2)\\真题\\软件工程A.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/软件工程(2)/真题/软件工程试题（选择题200题）.pdf",
+   "name": "软件工程试题（选择题200题）.pdf",
+   "id": "dydskedsxtvj",
+   "size": 2704624,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\软件工程(2)\\真题\\软件工程试题（选择题200题）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/软件工程(2)/课后习题.docx",
+   "name": "课后习题.docx",
+   "id": "9cc1fudsmzv7",
+   "size": 1987979,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\软件工程(2)\\课后习题.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/软件工程(2)/雨课堂.docx",
+   "name": "雨课堂.docx",
+   "id": "9a6uekdsmq49",
+   "size": 5592943,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\软件工程(2)\\雨课堂.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软件工程资料乱/软件工程雨课堂习题.pdf",
+   "name": "软件工程雨课堂习题.pdf",
+   "id": "pvcqigdtvuyp",
+   "size": 327308,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软件工程资料乱\\软件工程雨课堂习题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_其他资料/软工各种复习资料/指定课本/大连理工大学软件学院软件工程作业及答案2019.pdf",
+   "name": "大连理工大学软件学院软件工程作业及答案2019.pdf",
+   "id": "v2tpshtarxz7",
+   "size": 1556019,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_其他资料\\软工各种复习资料\\指定课本\\大连理工大学软件学院软件工程作业及答案2019.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_真题/24真题.pdf",
+   "name": "24真题.pdf",
+   "id": "gnudzeccrs18",
+   "size": 4546375,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_真题\\24真题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exam_2024_真题/24真题答案.pdf",
+   "name": "24真题答案.pdf",
+   "id": "grfh6mccrwec",
+   "size": 1665066,
+   "local": "data\\downloads\\junior\\软件工程\\exam_2024_真题\\24真题答案.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/exercise_2022_朴勇雨课堂/软件工程雨课堂习题（朴勇2022年秋）.pdf",
+   "name": "软件工程雨课堂习题（朴勇2022年秋）.pdf",
+   "id": "wy333viiaqxf",
+   "size": 314318,
+   "local": "data\\downloads\\junior\\软件工程\\exercise_2022_朴勇雨课堂\\软件工程雨课堂习题（朴勇2022年秋）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/软件工程/hw_2019_课后作业答案/DLUT软件工程作业及答案2019.pdf",
+   "name": "DLUT软件工程作业及答案2019.pdf",
+   "id": "xa5ryky6v746",
+   "size": 6751894,
+   "local": "data\\downloads\\junior\\软件工程\\hw_2019_课后作业答案\\DLUT软件工程作业及答案2019.pdf",
+   "status": "blocked-skipped"
+  }
+ ]
+}

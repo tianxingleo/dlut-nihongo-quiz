@@ -1,5 +1,5 @@
 /**
- * 大二题库合并：`data/raw/sophomore/<课程键>/papers/*.md` → `public/banks/sophomore/<课程键>-question-bank.json`
+ * 云盘课程题库合并：`data/raw/<阶段>/<课程键>/papers/*.md` → 映射表指定的运行时 JSON。
  *
  * 一份试卷源 = 一个题单（组），组标识 `<课程键>-<试卷标识>`，题目标识 `<课程键>-<试卷标识>-qNNN`。
  * 试卷人读名来自 `papers.json`（见 docs/sophomore-conversion-guide.md §5）。
@@ -37,18 +37,29 @@ interface PaperEntry {
 interface CourseMapping {
   category: string
   bank: string
+  data_dir?: string
+}
+
+function loadCourseMapping(key: string): CourseMapping | undefined {
+  const mappingFile = path.join(root, 'data', 'raw', 'pan', 'course-mapping.json')
+  if (!fs.existsSync(mappingFile)) return undefined
+  const mapping = JSON.parse(fs.readFileSync(mappingFile, 'utf-8')) as {
+    courses: CourseMapping[]
+  }
+  return mapping.courses.find((c) => c.category === key)
+}
+
+/** 源目录以映射表为准（大一/大三/通识课在各自子目录），缺了才回落到大二目录。 */
+function resolveRawDir(key: string): string {
+  const hit = loadCourseMapping(key)
+  if (hit?.data_dir) return path.join(root, hit.data_dir)
+  return path.join(SOPHOMORE, key)
 }
 
 /** 运行时输出路径以映射表为准（大二课在 banks/sophomore/，其他按映射走）。 */
 function resolveBankPath(key: string): string {
-  const mappingFile = path.join(root, 'data', 'raw', 'pan', 'course-mapping.json')
-  if (fs.existsSync(mappingFile)) {
-    const mapping = JSON.parse(fs.readFileSync(mappingFile, 'utf-8')) as {
-      courses: CourseMapping[]
-    }
-    const hit = mapping.courses.find((c) => c.category === key)
-    if (hit?.bank) return path.join(root, hit.bank)
-  }
+  const hit = loadCourseMapping(key)
+  if (hit?.bank) return path.join(root, hit.bank)
   return path.join(BANK_DIR, `${key}-question-bank.json`)
 }
 
@@ -74,7 +85,7 @@ function generatedExplanationNumbers(content: string): Set<number> {
 }
 
 function buildCourse(key: string, checkOnly: boolean) {
-  const dir = path.join(SOPHOMORE, key)
+  const dir = resolveRawDir(key)
   const papersFile = path.join(dir, 'papers.json')
   if (!fs.existsSync(papersFile)) throw new Error(`缺少 ${path.relative(root, papersFile)}`)
   const papers: PaperEntry[] = JSON.parse(fs.readFileSync(papersFile, 'utf-8'))
@@ -169,12 +180,16 @@ function main() {
   const keyIndex = args.indexOf('--course')
   const key = keyIndex >= 0 ? args[keyIndex + 1] : null
   const keys = all
-    ? fs
-        .readdirSync(SOPHOMORE, { withFileTypes: true })
-        .filter(
-          (d) => d.isDirectory() && fs.existsSync(path.join(SOPHOMORE, d.name, 'papers.json')),
-        )
-        .map((d) => d.name)
+    ? ['sophomore', 'freshman', 'junior', 'general'].flatMap((stage) => {
+        const stageDir = path.join(root, 'data', 'raw', stage)
+        if (!fs.existsSync(stageDir)) return []
+        return fs
+          .readdirSync(stageDir, { withFileTypes: true })
+          .filter(
+            (d) => d.isDirectory() && fs.existsSync(path.join(stageDir, d.name, 'papers.json')),
+          )
+          .map((d) => d.name)
+      })
     : key
       ? [key]
       : []

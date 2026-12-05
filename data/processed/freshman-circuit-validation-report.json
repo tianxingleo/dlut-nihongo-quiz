@@ -1,0 +1,25 @@
+{
+  "category": "freshman-circuit",
+  "papers": [
+    "final-2021-autumn",
+    "final-2023-spring",
+    "final-2024",
+    "mock-2020-summer"
+  ],
+  "questions": 80,
+  "groups": [
+    "2021年秋季学期期末试题A卷",
+    "2023年春季学期期末A卷（删减版）",
+    "2024年6月期末试题（删减版）",
+    "2019-2020春期末模拟测试"
+  ],
+  "questionTypes": {
+    "single": 23,
+    "multi": 0,
+    "judgement": 10,
+    "fill": 47
+  },
+  "aiAnswers": 0,
+  "needsReview": 7,
+  "builtAt": "2026-12-05T12:08:18.131Z"
+}

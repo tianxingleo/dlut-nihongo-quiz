@@ -1,0 +1,51 @@
+{
+  "category": "freshman-linear-algebra",
+  "papers": [
+    "qimo-zhenti",
+    "final-2021",
+    "final-2022",
+    "final-2023",
+    "guocheng-kaohe-2",
+    "lianxi-ch1",
+    "lianxi-ch2",
+    "lianxi-ch3",
+    "lianxi-ch5-1",
+    "lianxi-ch5-2",
+    "lianxi-ch6",
+    "lianxi-ch7",
+    "lianxi-ch8",
+    "lianxi-ch8-2",
+    "lianxi-ch89",
+    "lianxi-ch9",
+    "english-linear-algebra"
+  ],
+  "questions": 920,
+  "groups": [
+    "期末真题",
+    "2021线性代数期末",
+    "2022线性代数期末",
+    "2023线性代数期末",
+    "线代第二次过程考核题库",
+    "第1章练习题",
+    "第2章练习题",
+    "第3章练习题",
+    "第5章练习题1",
+    "第5章练习题2",
+    "第6章练习题",
+    "第7章练习题",
+    "第8章练习题",
+    "第8章练习2",
+    "第八九章练习题",
+    "第9章二次型练习题",
+    "线性代数（英文）"
+  ],
+  "questionTypes": {
+    "single": 424,
+    "multi": 19,
+    "judgement": 154,
+    "fill": 323
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T14:02:20.879Z"
+}

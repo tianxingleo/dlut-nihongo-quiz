@@ -1,0 +1,2157 @@
+[
+  {
+    "id": "junior-compiler-exam-2017-q001",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 1,
+    "stem": "设有文法 G[S]：\nS→aaSaaa | B\nB→bB | ε\n则该文法产生的语言正规式是________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\{a^{2k}b^na^{3k} \\mid k \\ge 0, n \\ge 0\\}$",
+    "translation": "",
+    "explanation": "由 $S \\Rightarrow a^{2k}Sa^{3k} \\Rightarrow a^{2k}Ba^{3k}$，而 $B$ 产生 $b^n$（$n \\ge 0$），故语言为 $\\{a^{2k}b^na^{3k}\\}$。注意前后 $a$ 的个数须按 $2k$ 与 $3k$ 对应，该语言不是正则语言，严格说不存在与之等价的正规式，这里按原卷要求写出语言集合。答案与解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q002",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 2,
+    "stem": "设有文法 G[S]：\nS→S and S | S or S | T | a\nT→a\n则该文法的句子 a and a or a 总共有________棵不同的语法分析树。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "16",
+    "translation": "",
+    "explanation": "每个 $a$ 都可由 $S \\to a$ 或 $S \\to T \\to a$ 得到，各 $2$ 种，共 $2^3=8$ 种；顶层结构有 $(a\\ and\\ a)\\ or\\ a$ 与 $a\\ and\\ (a\\ or\\ a)$ 两种。故 $2 \\times 8=16$ 棵。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q003",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 3,
+    "stem": "设有文法 G[S]：\nS→S ; P | P\nP→id | id (E)\n则该文法消除左递归后变成 S→________\nS'→________\nP→id | id (E)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "S→PS'；S'→;PS' | ε",
+    "translation": "",
+    "explanation": "直接左递归 $S \\to S;P \\mid P$ 按标准方法改写为 $S \\to PS'$，$S' \\to ;PS' \\mid \\varepsilon$。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q004",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 4,
+    "stem": "S 属性定义的计算中，若产生式 S→PXYZ 的语义规则是 A.a := f(P.a, X.x, Y.y, Z.z)，那么在 PXYZ 归约成 S 之前，stack[top-2].val 中存放________的属性值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "X",
+    "translation": "",
+    "explanation": "归约前分析栈顶依次为 $P, X, Y, Z$（栈顶为 $Z$），故 $\\mathrm{stack}[top]$ 对应 $Z$，$\\mathrm{stack}[top-1]$ 对应 $Y$，$\\mathrm{stack}[top-2]$ 对应 $X$，其中存放 $X$ 的综合属性值。注：原卷语义规则左部误印为 $A.a$，应为 $S.a$。答案与解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q005",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 5,
+    "stem": "文法 Q→x | (P)⇔(P) | P⇒P | P⇐P | P ; P，则该文法提取左因子后变成\nQ→________\nQ'→________",
+    "options": [],
+    "answerKey": "",
+    "answerText": "Q→x | (P)⇔(P) | PQ'；Q'→⇒P | ⇐P | ;P",
+    "translation": "",
+    "explanation": "后三个产生式有左公共因子 $P$，提取后得 $Q \\to PQ'$，$Q' \\to \\Rightarrow P \\mid \\Leftarrow P \\mid ;P$，其余产生式不变。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q006",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 6,
+    "stem": "如下程序的错误原因是________。\nmain(){\nint *q;\nq=heart();\n}\nint *heart(){\nint hope=2017;\nreturn &hope;\n}",
+    "options": [],
+    "answerKey": "",
+    "answerText": "悬空引用",
+    "translation": "",
+    "explanation": "函数返回了局部变量 hope 的地址，函数返回后该活动记录释放，指针 $q$ 指向已不存在的对象，即悬空引用（也称悬挂引用、空悬指针）。答案与解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q007",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 7,
+    "stem": "已知文法 G[S]：\nS→stmt | { B\nB→} | S } | S ; B\n则句型 { S ; stmt } 的句柄为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "stmt",
+    "translation": "",
+    "explanation": "句型 $\\{S;stmt\\}$ 的最左推导为 $S \\Rightarrow_{lm} \\{B \\Rightarrow_{lm} \\{S;B \\Rightarrow_{lm} \\{S;S\\} \\Rightarrow_{lm} \\{S;stmt\\}$，最后一步用 $S \\to stmt$ 改写得到，故句柄为 $stmt$。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q008",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 8,
+    "stem": "设有文法：\nS→a b Q C       C.i=Q.s\nC→c             C.s=g(C.i)\n则 C→c 对应的栈操作代码为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "stack[top].val = g(stack[top-1].val)",
+    "translation": "",
+    "explanation": "归约 $C \\to c$ 之前栈顶为 $c$，其下为 $Q$；$C$ 的继承属性 $C.i$ 取自 $Q.s$，即 $\\mathrm{stack}[top-1]$，计算结果作为 $C.s$ 存入归约后 $C$ 所占的栈顶位置。答案与解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q009",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 9,
+    "stem": "词法分析器用于识别（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "句子"
+      },
+      {
+        "key": "B",
+        "text": "句型"
+      },
+      {
+        "key": "C",
+        "text": "单词"
+      },
+      {
+        "key": "D",
+        "text": "产生式"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "单词",
+    "translation": "",
+    "explanation": "词法分析器的任务是把源程序字符流切分为单词符号序列，供语法分析使用；识别句子、句型是语法分析器的任务。注：原手写答卷误填 A，已按解析纠正为 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2017-q010",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 10,
+    "stem": "如下说法错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "NFA 有唯一的开始状态"
+      },
+      {
+        "key": "B",
+        "text": "NFA 可能有多个的接收状态"
+      },
+      {
+        "key": "C",
+        "text": "DFA 有唯一的开始状态"
+      },
+      {
+        "key": "D",
+        "text": "DFA 一定有唯一的接收状态"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "DFA 一定有唯一的接收状态。",
+    "translation": "",
+    "explanation": "DFA 的接收状态可以有多个，D 错误。NFA 和 DFA 都有唯一的开始状态，都可以有多个接收状态，故 A、B、C 正确。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2017-q011",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 11,
+    "stem": "对“else 没有匹配的 if”这样的错误信息，可能是编译的（ ）阶段报告的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "词法分析"
+      },
+      {
+        "key": "B",
+        "text": "语法分析"
+      },
+      {
+        "key": "C",
+        "text": "语义分析"
+      },
+      {
+        "key": "D",
+        "text": "代码生成"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "语法分析",
+    "translation": "",
+    "explanation": "if 与 else 的配对属于程序的语法结构问题，在语法分析构造分析树时发现。词法分析只认单词，语义分析检查类型等静态语义。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2017-q012",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 12,
+    "stem": "文法 G[P]：\nP→b | bB\nB→bP\n该文法所描述的语言是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "L(G[N])={b^i | i≥0}"
+      },
+      {
+        "key": "B",
+        "text": "L(G[N])={b^2i | i≥0}"
+      },
+      {
+        "key": "C",
+        "text": "L(G[N])={b^2i+1 | i≥1}"
+      },
+      {
+        "key": "D",
+        "text": "L(G[N])={b^2i+1 | i≥0}"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "L(G[N])={b^2i+1 | i≥0}",
+    "translation": "",
+    "explanation": "$P \\Rightarrow b$，$P \\Rightarrow bB \\Rightarrow bbP \\Rightarrow \\cdots$，每次经 $B$ 循环增加两个 $b$，故语言为奇数个 $b$ 的集合 $\\{b^{2i+1} \\mid i \\ge 0\\}$（$i=0$ 时为 $b$）。A 含空串且含偶数个 $b$，B 为偶数个 $b$，C 漏掉了 $b$。注：原卷选项误印为 $L(G[N])$，应为 $L(G[P])$。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2017-q013",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 13,
+    "stem": "下列文法中，（ ）是 LL(1) 文法。",
+    "options": [
+      {
+        "key": "A",
+        "text": "S→aSc | ac"
+      },
+      {
+        "key": "B",
+        "text": "S→ac | Sac"
+      },
+      {
+        "key": "C",
+        "text": "S→aS | c"
+      },
+      {
+        "key": "D",
+        "text": "S→aS | a"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "S→aS | c",
+    "translation": "",
+    "explanation": "C 中两个产生式的首符集 $\\{a\\}$ 与 $\\{c\\}$ 不交，无左递归，是 LL(1) 文法。A 两个产生式首符集都是 $\\{a\\}$，提取左因子后仍冲突；B 含左递归；D 两个产生式首符集都是 $\\{a\\}$，均不是 LL(1) 文法。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2017-q014",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 14,
+    "stem": "对于产生式 A→XYU 的继承属性 Y.y，可能正确的语义规则是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "A.a = g(X.x, Y.y)"
+      },
+      {
+        "key": "B",
+        "text": "Y.y = g(A.a, Y.y)"
+      },
+      {
+        "key": "C",
+        "text": "Y.y = g(X.x)"
+      },
+      {
+        "key": "D",
+        "text": "A.a = g(Y.y)"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Y.y = g(X.x)",
+    "translation": "",
+    "explanation": "继承属性的值只能由父结点或左兄弟的属性计算，且不能依赖自身。C 用左兄弟 $X$ 的属性计算 $Y.y$，合法。B 依赖 $Y.y$ 自身，非法；A、D 是综合属性 $A.a$ 的规则，不是 $Y.y$ 的规则。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2017-q015",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 15,
+    "stem": "一个上下文无关文法 G 包括四个组成部分，它们是：一组非终结符号，一组终结符号，一个（ ），以及一组产生式。",
+    "options": [
+      {
+        "key": "A",
+        "text": "开始符号"
+      },
+      {
+        "key": "B",
+        "text": "句型"
+      },
+      {
+        "key": "C",
+        "text": "单词"
+      },
+      {
+        "key": "D",
+        "text": "句子"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "开始符号",
+    "translation": "",
+    "explanation": "文法四元组为非终结符号集、终结符号集、开始符号和产生式集合。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2017-q016",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 16,
+    "stem": "采用 LALR 方法为输入串构造分析树是从（ ）开始的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "根结点"
+      },
+      {
+        "key": "B",
+        "text": "叶结点"
+      },
+      {
+        "key": "C",
+        "text": "中间结点"
+      },
+      {
+        "key": "D",
+        "text": "任一结点"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "叶结点",
+    "translation": "",
+    "explanation": "LALR 是自下而上的分析方法，从输入串（叶结点）开始归约，逐步构造到根结点。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2017-q017",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 17,
+    "stem": "对于如下翻译方案，可以引入（ ），让每个嵌入动作放在产生式 M→ε 的右端执行。\nE→XY {print(E.val)}\nX→* {print('*')} Y\nY→id {print(id.val)}",
+    "options": [
+      {
+        "key": "A",
+        "text": "综合属性"
+      },
+      {
+        "key": "B",
+        "text": "继承属性"
+      },
+      {
+        "key": "C",
+        "text": "标记终结符"
+      },
+      {
+        "key": "D",
+        "text": "标记非终结符"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "标记非终结符",
+    "translation": "",
+    "explanation": "把产生式中间的嵌入动作替换为一个推空的标记非终结符 $M$（$M \\to \\varepsilon$ 附带该动作），即可在自下而上归约到 $M$ 时执行动作。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2017-q018",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 18,
+    "stem": "指令 ADD 50(R0), *500(R1) 的代价为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "3",
+    "translation": "",
+    "explanation": "按本课代价约定：指令本身代价 $1$，寻址方式 $50(R0)$ 代价 $1$，$*500(R1)$ 代价 $1$，共 $1+1+1=3$。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2017-q019",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 19,
+    "stem": "在字母表 Σ={a, b} 上：\n（1）（1分）写出“以 aab 结尾的所有字符串”的正则表达式。\n（2）（4分）画出该正则表达式的 NFA。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$(a \\mid b)^*aab$；（2）NFA 状态为 0（初态）、1、2、3（终态），转移为：0 经 a、b 自环，0 经 a 到 1，1 经 a 到 2，2 经 b 到 3。",
+    "translation": "",
+    "explanation": "（1）任意前缀 $(a \\mid b)^*$ 后接 $aab$。（2）0 状态用 $a$、$b$ 自环识别任意前缀，读到结尾的 $aab$ 时依次经 $0 \\xrightarrow{a} 1 \\xrightarrow{a} 2 \\xrightarrow{b} 3$ 到达终态 3。答案与手写（满分）及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q020",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 20,
+    "stem": "从 NFA 转为 DFA，Σ={a, b, c}：\n[原卷附图：NFA状态转换图，状态0为初态兼终态]\n![原卷附图](./banks/junior/img/junior-compiler/exam-2017-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "用子集构造法得 DFA 状态 A={0}（初态、终态）、B={0,1}（终态）、C={2}；转移表为 A 经 a 到 B；B 经 a 到 B，经 b 到 C；C 经 b 到 C，经 c 到 A。",
+    "translation": "",
+    "explanation": "NFA 转移为：$0 \\xrightarrow{a} 0$、$0 \\xrightarrow{a} 1$、$1 \\xrightarrow{b} 2$、$2 \\xrightarrow{b} 2$、$2 \\xrightarrow{c} 0$，0 为初态兼终态。子集构造：$A=\\{0\\}$ 经 $a$ 到 $\\{0,1\\}=B$；$B$ 经 $a$ 到 $B$，经 $b$ 到 $\\{2\\}=C$；$C$ 经 $b$ 到 $C$，经 $c$ 到 $\\{0\\}=A$。含 0 的子集 A、B 为终态。答案与手写（满分）及解析对照一致。题干图从原卷裁剪，答案 DFA 图可用上述转移表代替。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q021",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 21,
+    "stem": "为赋值语句 x= (y*z)+(a+b)*50 写出三地址代码。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "t1 = y * z；t2 = a + b；t3 = t2 * 50；x = t1 + t3（最后一步也可经 t4 = t1 + t3，再 x = t4）。",
+    "translation": "",
+    "explanation": "先算括号内的 $y*z$ 与 $a+b$，再算 $(a+b)*50$，最后相加赋给 $x$。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q022",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 22,
+    "stem": "考虑如下的上下文无关文法 G[L]：\nL→E ; L | E\nE→E + T | T\nT→id | id ( ) | id ( L )\n针对表达式 id + id ; id ( id ( ) ) 给出一个最左推导。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$L \\Rightarrow_{lm} E;L \\Rightarrow_{lm} E+T;L \\Rightarrow_{lm} T+T;L \\Rightarrow_{lm} id+T;L \\Rightarrow_{lm} id+id;L \\Rightarrow_{lm} id+id;E \\Rightarrow_{lm} id+id;T \\Rightarrow_{lm} id+id;id(L) \\Rightarrow_{lm} id+id;id(E) \\Rightarrow_{lm} id+id;id(T) \\Rightarrow_{lm} id+id;id(id())$。",
+    "translation": "",
+    "explanation": "每步改写最左边的非终结符：先由 $L \\to E;L$、$E \\to E+T$ 展开出 $id+id$，再由 $L \\to E$、$T \\to id(L)$ 展开出 $id(id())$。答案与手写（满分）及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q023",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 23,
+    "stem": "考虑如下的文法，（S 是文法的开始符号）：\nS→If ( E ) Then ( E ) X | E\nX→ε | Else ( E )\nE→True Y | False Y\nY→ε | And ( E )\n（1）（4分）写出其中非终结符 S、X、E、Y 的 First 集合和 Follow 集合。\n（2）（4分）构造该文法的 LL(1) 预测分析表。\n（3）（2分）请问该文法是 LL 文法吗？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）FIRST(S)={If,True,False}，FIRST(X)={ε,Else}，FIRST(E)={True,False}，FIRST(Y)={ε,And}；FOLLOW(S)=FOLLOW(X)={$}，FOLLOW(E)=FOLLOW(Y)={),$}。（2）预测表无冲突：S 行 If 列填 S→If(E)Then(E)X，True/False 列填 S→E；X 行 Else 列填 X→Else(E)，$ 列填 X→ε；E 行 True 列填 E→TrueY，False 列填 E→FalseY；Y 行 ) 和 $ 列填 Y→ε，And 列填 Y→And(E)。（3）是 LL(1) 文法，因为表中无冲突。",
+    "translation": "",
+    "explanation": "S 的两个候选首符集 $\\{If\\}$ 与 $\\{True,False\\}$ 不交；$X$ 的候选首符 $\\{Else\\}$ 与其后随符 $\\{\\$\\}$ 不交；$Y$ 的候选首符 $\\{And\\}$ 与其后随符 $\\{), \\$\\}$ 不交，故每个表项至多一个产生式，是 LL(1) 文法。答案与手写（满分）及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q024",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 24,
+    "stem": "下面的文法产生代表正二进制数的 0 和 1 的串集。\nB→B 0 | B 1 | 1 | 0\n（1）（4分）请完成如下的语法制导定义，计算这种正二进制数对应的十进制数。\n（2）（4分）将该语法制导定义改写为栈操作代码。\n设 val 是综合属性，代表符号的属性值。\n| 产生式 | 语义规则 |\n|---|---|\n| B→B1 0 | |\n| B→B1 1 | |\n| B→1 | |\n| B→0 | |\n| 产生式 | 栈操作代码 |\n|---|---|\n| B→B1 0 | |\n| B→B1 1 | |\n| B→1 | |\n| B→0 | |",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）B→B1 0：{ B.val = B1.val × 2 }；B→B1 1：{ B.val = B1.val × 2 + 1 }；B→1：{ B.val = 1 }；B→0：{ B.val = 0 }。（2）B→B1 0：{ stack[top-1].val = stack[top-1].val × 2 }；B→B1 1：{ stack[top-1].val = stack[top-1].val × 2 + 1 }；B→1：{ stack[top].val = 1 }；B→0：{ stack[top].val = 0 }。",
+    "translation": "",
+    "explanation": "（1）左部 $B_1$ 的值左移一位（乘 2）再加末位。（2）动作在归约前执行：归约 $B \\to B_1 0$ 时栈顶为 $0$，$B_1$ 在 $top-1$，结果写入归约后 $B$ 所占的 $top-1$ 位置；归约 $B \\to 1$ 时结果写入栈顶。答案与手写及解析对照一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2017-q025",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2017",
+    "groupTitle": "2017年真题",
+    "numberInGroup": 25,
+    "stem": "考虑如下使用某种特定语言写成的类和方法定义，这程序从 main 开始运行，请为以下的程序构造一个可能的运行时的组织结构。\n（1）（2分）画出进入函数 apple 之后活动记录的控制栈。\n（2）（2分）请在该控制栈左侧标明控制链。\n（3）（2分）假设该语言采用静态作用域，请在该控制栈右侧标明访问链。\n1. program fruit {\n2. apple(a: Int, b: Int, c: Bool): Int {\n3. if c then\n4. if a - b = 0 then\n5. 0\n6. else\n7. a + b\n8. end if\n9. else {\n10. a <- a * b;\n11. a + b;\n12. }\n13. end if\n14. };\n15. banana(x: Int, y: Int): String {\n16. if x < cherry(y) then\n17. \"Peel\"\n18. else\n19. \"Split\"\n20. end if\n21. };\n22. cherry(z: Int): Int {\n23. apple(z, p, false);\n24. };\n25. main( ): Object {\n26. banana(q, r);\n27. };\n28. };",
+    "options": [],
+    "answerKey": "",
+    "answerText": "进入 apple 后控制栈自底向上为 fruit、main()、banana(q,r)、cherry(r)、apple(r,p,false)；控制链自顶向下逐级指向调用者（apple→cherry→banana→main→fruit）；静态作用域下 apple、cherry、banana 都是 fruit 的直接内嵌过程，访问链均指向 fruit 的活动记录。",
+    "translation": "",
+    "explanation": "调用链为 main 调用 banana，banana 求值 cherry(y)，cherry 调用 apple，故栈中有 5 个活动记录。控制链按调用关系连接；三个函数都直接定义在 fruit 中，静态父作用域都是 fruit，故访问链都指向栈底 fruit。答案与手写（满分）及解析对照一致；原手绘图可用上述文字描述代替。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年真题",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2022-q001",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 1,
+    "stem": "如下程序片段存在的错误是________。\nmain(){\nfloat *s = test();\n......\n}\nfloat *test(){\nfloat return_val = 2022.12;\nreturn &return_val;\n}",
+    "options": [],
+    "answerKey": "",
+    "answerText": "悬空引用",
+    "translation": "",
+    "explanation": "函数返回了局部变量 return_val 的地址，函数返回后该活动记录释放，指针 $s$ 指向已不存在的对象，即悬空引用（也称悬挂引用）。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2022-q002",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 2,
+    "stem": "假设有如下文法 G(P)：\nP→(Q) | abP | a\nQ→QcP | P\n则针对该文法提取左因子后获取的文法为：\nP→________\nP'→________\n则针对该文法消除左递归后获取的文法为：\nP→(Q) | abP | a\nQ→________\nQ'→________",
+    "options": [],
+    "answerKey": "",
+    "answerText": "提取左因子：P→(Q) | aP'，P'→bP | ε；消除左递归：Q→PQ'，Q'→cPQ' | ε。",
+    "translation": "",
+    "explanation": "$P$ 的候选 $abP$ 与 $a$ 有左公共因子 $a$，提取得 $P \\to (Q) \\mid aP'$，$P' \\to bP \\mid \\varepsilon$。$Q \\to QcP \\mid P$ 为直接左递归，改写为 $Q \\to PQ'$，$Q' \\to cPQ' \\mid \\varepsilon$。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2022-q003",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 3,
+    "stem": "词法分析器的输入是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "单词符号串"
+      },
+      {
+        "key": "B",
+        "text": "源程序"
+      },
+      {
+        "key": "C",
+        "text": "语法单位"
+      },
+      {
+        "key": "D",
+        "text": "目标程序"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "源程序",
+    "translation": "",
+    "explanation": "词法分析是编译的第一个阶段，输入为源程序字符流，输出单词符号串。A 是词法分析器的输出，C 是语法分析处理的对象。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2022-q004",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 4,
+    "stem": "对于任一给定的 NFA M，（ ）一个 DFA M'，使得它们识别的语言集合一样。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一定不存在"
+      },
+      {
+        "key": "B",
+        "text": "一定存在"
+      },
+      {
+        "key": "C",
+        "text": "可能存在"
+      },
+      {
+        "key": "D",
+        "text": "可能不存在"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "一定存在",
+    "translation": "",
+    "explanation": "NFA 与 DFA 描述能力等价，任一 NFA 都可用子集构造法转为等价的 DFA。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2022-q005",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 5,
+    "stem": "与正规式 (cld)*(cld) 等价的正规式是：（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "(cld)(cld)*"
+      },
+      {
+        "key": "B",
+        "text": "c*ld*"
+      },
+      {
+        "key": "C",
+        "text": "(cd)*(cld)*"
+      },
+      {
+        "key": "D",
+        "text": "(cld)*"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "(cld)(cld)\\",
+    "translation": "",
+    "explanation": "$(cld)^*(cld)$ 表示一个或多个 $cld$，与 $(cld)(cld)^*$ 等价。B 表示 $c$、$l$、$d$ 的其他组合，C 中 $(cd)^*$ 可产生不含 $l$ 的串，D 含空串，均不等价。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2022-q006",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 6,
+    "stem": "文法 G[S]：S→xSx | y 所识别的语言是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "xyx"
+      },
+      {
+        "key": "B",
+        "text": "(xyx)*"
+      },
+      {
+        "key": "C",
+        "text": "x^n y x^n (n≥0)"
+      },
+      {
+        "key": "D",
+        "text": "x* y x*"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "x^n y x^n (n≥0)",
+    "translation": "",
+    "explanation": "$S \\Rightarrow x^nSx^n \\Rightarrow x^nyx^n$，前后 $x$ 个数相等。A 只有一个句子，B 是 $xyx$ 的重复，D 前后 $x$ 个数可不等。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2022-q007",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 7,
+    "stem": "递归下降分析器由一组递归函数组成，并且每一个函数对应文法的（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一个终结符"
+      },
+      {
+        "key": "B",
+        "text": "一个非终结符"
+      },
+      {
+        "key": "C",
+        "text": "多个终结符"
+      },
+      {
+        "key": "D",
+        "text": "多个非终结符"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "一个非终结符",
+    "translation": "",
+    "explanation": "递归下降为每个非终结符编写一个递归分析函数。终结符直接与输入匹配，不设函数。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2022-q008",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 8,
+    "stem": "设有一个合并后的同心项目集 I={[X→α•bβ, x], [A→α•, y], [B→α•, y]}，该项目集含有冲突项目，这种冲突是（ ）冲突。",
+    "options": [
+      {
+        "key": "A",
+        "text": "归约-接受"
+      },
+      {
+        "key": "B",
+        "text": "移进-移进"
+      },
+      {
+        "key": "C",
+        "text": "移进-归约"
+      },
+      {
+        "key": "D",
+        "text": "归约-归约"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "归约-归约",
+    "translation": "",
+    "explanation": "$A \\to \\alpha\\cdot$ 与 $B \\to \\alpha\\cdot$ 是两个不同的归约项目且展望符同为 $y$，向前看 $y$ 时无法决定按哪个产生式归约，是确定的归约-归约冲突。合并同心集后若有冲突，只可能是归约-归约冲突。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2022-q009",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 9,
+    "stem": "下述 follow 集构造方法中，错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "对文法的开始符号 S，有 $∈follow(S)"
+      },
+      {
+        "key": "B",
+        "text": "若有 A→αBβ，则有 first(β)-ε⊆follow(B)"
+      },
+      {
+        "key": "C",
+        "text": "若有 A→αB，则有 follow(B)⊂follow(A)"
+      },
+      {
+        "key": "D",
+        "text": "若有 A→αB，则有 follow(A)⊆follow(B)"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "若有 A→αB，则有 follow(B)⊂follow(A)",
+    "translation": "",
+    "explanation": "$B$ 在产生式右端末尾时，应把 $FOLLOW(A)$ 加入 $FOLLOW(B)$（即 D），C 把包含方向写反了。A、B、D 都是正确的构造规则。注：原卷 A 选项印刷模糊，按常规表述转写为 $\\$ \\in FOLLOW(S)$。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2022-q010",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 10,
+    "stem": "中间代码生成时，所依据的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "语法规则"
+      },
+      {
+        "key": "B",
+        "text": "词法规则"
+      },
+      {
+        "key": "C",
+        "text": "语义规则"
+      },
+      {
+        "key": "D",
+        "text": "等价变换规则"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "语义规则",
+    "translation": "",
+    "explanation": "中间代码生成由语法制导的语义规则驱动，在识别出语法结构的同时执行语义动作。词法规则用于分词，语法规则用于分析结构，等价变换用于优化。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2022-q011",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 11,
+    "stem": "指令 SUB 9(R1), *10(R0) 的代价为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "3",
+    "translation": "",
+    "explanation": "按本课代价约定：指令本身代价 $1$，寻址方式 $9(R1)$ 代价 $1$，$*10(R0)$ 代价 $1$，共 $1+1+1=3$。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2022-q012",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 12,
+    "stem": "评价一个代码生成器最重要的指标是代码的（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确性"
+      },
+      {
+        "key": "B",
+        "text": "高效性"
+      },
+      {
+        "key": "C",
+        "text": "简洁性"
+      },
+      {
+        "key": "D",
+        "text": "可维护性"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确性",
+    "translation": "",
+    "explanation": "代码生成器首先必须保证生成的目标代码语义正确，高效、简洁都是次要指标。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exam-2022-q013",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 13,
+    "stem": "（1）（5分）针对如下的 NFA，请问该 NFA 识别什么样的串？\n（2）（10分）请将上面的 NFA 转换为对应的状态数最少的 DFA。\n[原卷附图：NFA状态转换图，状态0经空串到状态1，状态1经空串到终态3]\n![原卷附图](./banks/junior/img/junior-compiler/exam-2022-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）该 NFA 识别 $(a \\mid b)^*$，即字母表 {a,b} 上的所有串（含空串）。（2）状态数最少的 DFA 只有一个状态，该状态既是初态又是终态，a、b 都自环。",
+    "translation": "",
+    "explanation": "（1）0 经 $\\varepsilon$ 进入 1，1 经 $\\varepsilon$ 到终态 3；1、2 之间经 $a$ 互达且各有 $b$ 自环，故在 {1,2} 上 $a$、$b$ 都是全转移，识别 $(a \\mid b)^*$。（2）子集构造只得到一个可达子集 $\\{0,1,2,3\\}$（初态的空闭包已含终态 3），它经 $a$、$b$ 都转移到自身且为终态，故最小 DFA 为单状态。本题独立求解；题干图从原卷裁剪，答案 DFA 可用上述文字描述代替。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2022-q014",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 14,
+    "stem": "给定文法 G[S]：\nS→aTP\nP→*aTP | ε\nT→+aT | ε\n（1）（6分）分别给出 S、P、T 的 First、Follow 集合。\n（2）（6分）构造该文法的 LL(1) 分析表。\n（3）（2分）请问该文法是 LL(1) 文法吗？请说明理由。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）FIRST(S)={a}，FIRST(P)={*,ε}，FIRST(T)={+,ε}；FOLLOW(S)=FOLLOW(P)={$}，FOLLOW(T)={*,$}。（2）M[S,a]=S→aTP；M[P,*]=P→*aTP，M[P,$]=P→ε；M[T,+]=T→+aT，M[T,*]=M[T,$]=T→ε。（3）是 LL(1) 文法，因为表中无冲突。",
+    "translation": "",
+    "explanation": "（1）$S$ 首符恒为 $a$；$P$ 以 $*$ 开头或为空；$T$ 以 $+$ 开头或为空。$P$ 在两个产生式中都处右端末尾，故 $FOLLOW(P)=FOLLOW(S)=\\{\\$\\}$；$T$ 后跟 $P$，故 $FOLLOW(T)$ 含 $FIRST(P)$ 的 $*$，又因 $P$ 可空而含 $\\$$。（2）按候选首符集与后随符填表，每个表项至多一个产生式，故（3）是 LL(1) 文法。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2022-q015",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 15,
+    "stem": "考虑如下使用类 PASCAL 语言写成的函数定义：\n（1）（5分）当该程序采用静态作用域时，给出上述代码的活动树。\n（2）（5分）给出代码运行时，运行栈中的控制链和访问链。请在以上运行栈左侧标明控制链；请在以上运行栈右侧标明访问链。\nprogram main\nprocedure P1;\nvar a: integer;\nprocedure P2(b: integer);\nbegin (* P2 *)\nif (b = 1) then\nwriteln(b);\nelse\nP2(b-1);\nend; (* P2 *)\nbegin (* P1 *)\na := 2;\nP2(a);\nend; (* P1 *)\nbegin (* main *)\nP1\nend. (* main *)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）活动树为 main → P1(a=2) → P2(b=2) → P2(b=1)。（2）运行栈自底向上为 main、P1、P2(b=2)、P2(b=1)；控制链自顶向下逐级指向调用者；静态作用域下 P2 嵌套在 P1 内、P1 嵌套在 main 内，故 P1 的访问链指向 main，两个 P2 活动记录的访问链都指向 P1。",
+    "translation": "",
+    "explanation": "main 调用 P1，P1 置 $a=2$ 后调用 $P2(2)$，$P2$ 递归调用 $P2(1)$ 后输出并逐层返回。控制链按动态调用关系连接；访问链按静态嵌套关系连接，递归产生的两个 $P2$ 实例访问链都指向同一个 $P1$ 实例。本题独立求解；答案树与栈图可用上述文字描述代替。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2022-q016",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 16,
+    "stem": "给定 LL(1) 文法 G[S]：\nS→AbB\nA→aA | ε\nB→cB | bB | ε\n请设计以 G[S] 作为基础文法设计的翻译模式，实现这样的效果：第一个 b 前的 a 的个数是否同 b 之后的 c 的个数相同。\n例如，针对串 abc，输出\"Accepted!\"。针对串 abcc，输出\"Refused!\"。\n（1）（4分）请补全翻译模式中空白的语义动作\nS→Ab {________} B { if B.num=0 then print(\"Accepted!\") else print(\"Refused!\") }\nA→aA1 { A.num := A1.num+1 }\nA→ε {________}\nB→c {B1.in_num:=B.in_num}\nB1 {________}\nB→b {B1.in_num:=B.in_num}\nB1 {B.num:=B1.num}\nB→ε {________}\n（2）（2分）针对产生式 S→AbB，请通过添加标记非终结符的方法，给出修改后的 S 产生式、辅助符号的产生式、以及对应的翻译方案，使得翻译方案可以通过自下而上的方式边分析边计算。\n（3）（4分）请针对修改后的 S 产生式、辅助符号的产生式、A 的产生式，给出翻译方案的栈代码形式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）四处空白依次为：{ B.in_num := A.num }、{ A.num := 0 }、{ B.num := B1.num - 1 }、{ B.num := B.in_num }。（2）S → A b M B { if B.num=0 then print(\"Accepted!\") else print(\"Refused!\") }，M → ε { M.num := A.num }（归约 M→ε 时栈中已有 A，把 A.num 存入 M，供 B 的继承属性 in_num 使用）。（3）S→AbMB：{ if stack[top].num = 0 then print(\"Accepted!\") else print(\"Refused!\") }；M→ε：{ stack[top].num = stack[top-2].num }（M 压栈后执行，A 在次次顶）；A→aA1：{ stack[top-1].num = stack[top].num + 1 }；A→ε：{ stack[top].num = 0 }（A 压栈后执行）。",
+    "translation": "",
+    "explanation": "（1）$A.num$ 自下而上数出 $a$ 的个数，经 $B.in\\_num$ 传入 $B$；$B$ 每归约一个 $c$ 就把计数减 $1$，$b$ 不影响计数，空尾部取初值 $B.in\\_num$，最终 $B.num=0$ 当且仅当 $c$ 的个数等于 $a$ 的个数。如 $abc$：$A.num=1$，$B.num=1-1=0$，输出 Accepted；$abcc$：$B.num=1-2=-1$，输出 Refused。（2）嵌入动作搬到标记 $M \\to \\varepsilon$ 右端后，所有动作都在产生式右端，可自下而上执行。（3）非空产生式的动作在归约前执行，用归约前栈顶位置引用：$S \\to AbMB$ 归约前栈顶为 $B$；$A \\to aA_1$ 归约前栈顶为 $A_1$，结果写入 $A$ 将占据的 $top-1$；空产生式先将左部压栈再执行动作。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exam-2022-q017",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 17,
+    "stem": "给定文法\nA→aC | C\nB→bB | a\nC→c | B\n（1）（10分）给出识别该文法活前缀的 SLR 项目集规范族。\n（2）（10分）给出该文法的 SLR 分析表。\n（3）（1分）请问该文法是 SLR 文法吗？请说明理由。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）拓广文法 A'→A，规范族共 10 个项目集：I0={A'→•A, A→•aC, A→•C, C→•c, C→•B, B→•bB, B→•a}；I1={A'→A•}；I2={A→a•C, B→a•, C→•c, C→•B, B→•bB, B→•a}；I3={A→C•}；I4={C→c•}；I5={C→B•}；I6={B→b•B, B→•bB, B→•a}；I7={A→aC•}；I8={B→a•}；I9={B→bB•}。转移：I0 经 A/a/C/c/B/b 到 I1/I2/I3/I4/I5/I6；I2 经 C/c/B/b/a 到 I7/I4/I5/I6/I8；I6 经 B/b/a 到 I9/I6/I8。（2）FOLLOW 集均为 {$}，SLR 表为：0 行 a/c/b 分别移进 2/4/6，A/C/B 分别转到 1/3/5；1 行 $ 接受；2 行 a/b/c 移进 8/6/4，$ 按 B→a 归约，C/B 转到 7/5；3 行 $ 按 A→C 归约；4 行 $ 按 C→c 归约；5 行 $ 按 C→B 归约；6 行 a/b 移进 8/6，B 转到 9；7 行 $ 按 A→aC 归约；8 行 $ 按 B→a 归约；9 行 $ 按 B→bB 归约。（3）是 SLR 文法，因为表中无冲突。",
+    "translation": "",
+    "explanation": "（1）从 $closure(\\{A' \\to \\cdot A\\})$ 出发求 GOTO 闭包，注意 $GOTO(I2,a)=\\{B \\to a\\cdot\\}=I8$ 与 $I2$ 不同。（2）$A$ 为开始符，$C$、$B$ 都只出现在产生式右端末尾，故 $FOLLOW(A)=FOLLOW(C)=FOLLOW(B)=\\{\\$\\}$，所有归约都只填 $\\$$ 列，无移进-归约或归约-归约冲突，故（3）是 SLR 文法。本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exercises-q001",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 1,
+    "stem": "编译的各阶段工作都涉及（A）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "符号表管理"
+      },
+      {
+        "key": "B",
+        "text": "词法分析"
+      },
+      {
+        "key": "C",
+        "text": "语法分析"
+      },
+      {
+        "key": "D",
+        "text": "语义分析"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "符号表管理",
+    "translation": "",
+    "explanation": "符号表管理贯穿编译各阶段，供词法、语法、语义分析及代码生成登记和查询信息；B、C、D 都是编译的某一阶段。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exercises-q002",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 2,
+    "stem": "一个上下文无关文法消除了左递归，提取了左公共因子后是该文法满足LL（1）文法的（ B ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "充分条件"
+      },
+      {
+        "key": "B",
+        "text": "必要条件"
+      },
+      {
+        "key": "C",
+        "text": "充要条件"
+      },
+      {
+        "key": "D",
+        "text": "没有关系"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "必要条件",
+    "translation": "",
+    "explanation": "LL(1) 文法必然无左递归、无左公共因子，但消除两者后仍可能因后随符冲突而不是 LL(1) 文法，故只是必要条件。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exercises-q003",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 3,
+    "stem": "一个LR（1）文法合并同心集后若不是LALR（1）文法（ B ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "则只可能存在移进/归约冲突"
+      },
+      {
+        "key": "B",
+        "text": "则只可能存在归约/归约冲突"
+      },
+      {
+        "key": "C",
+        "text": "则可能同时存在移进/规约冲突和归约/归约冲突"
+      },
+      {
+        "key": "D",
+        "text": "则没有冲突存在"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "则只可能存在归约/归约冲突",
+    "translation": "",
+    "explanation": "合并同心集不改变移进项目，只合并归约项目的展望符，因此新引入的冲突只可能是归约-归约冲突。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exercises-q004",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 4,
+    "stem": "设有文法G[S]：S→S1|S0|Sa|Sc|a|b|c，下列符号串中哪个不是该文法的句子？（ D ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "bc10"
+      },
+      {
+        "key": "B",
+        "text": "a0c01"
+      },
+      {
+        "key": "C",
+        "text": "aaa"
+      },
+      {
+        "key": "D",
+        "text": "ab0"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "ab0",
+    "translation": "",
+    "explanation": "该文法先由 $a$、$b$、$c$ 任选其一开头，后面只能接 $1$、$0$、$a$、$c$。$ab0$ 中 $b$ 出现在非首位，无法产生；A、B、C 都可由 $b$、$a$、$a$ 开头后接允许符号得到。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exercises-q005",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 5,
+    "stem": "下列哪一项不是活动记录的组成部分（ C ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "返回值"
+      },
+      {
+        "key": "B",
+        "text": "控制链"
+      },
+      {
+        "key": "C",
+        "text": "代码段"
+      },
+      {
+        "key": "D",
+        "text": "访问链"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "代码段",
+    "translation": "",
+    "explanation": "活动记录存放一次过程调用的数据：返回值、参数、控制链、访问链、局部变量等；代码段属于目标代码区，不是活动记录内容。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exercises-q006",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 6,
+    "stem": "词法分析器加工的对象是（ A ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "源程序"
+      },
+      {
+        "key": "B",
+        "text": "中间代码"
+      },
+      {
+        "key": "C",
+        "text": "目标代码"
+      },
+      {
+        "key": "D",
+        "text": "记号流"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "源程序",
+    "translation": "",
+    "explanation": "词法分析是编译第一阶段，加工对象为源程序字符流，输出记号流；中间代码和目标代码是后续阶段的产物。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exercises-q007",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 7,
+    "stem": "正规式是（ D ）型文法。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "3"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "3",
+    "translation": "",
+    "explanation": "正规式与正规文法（3型文法）、有限自动机描述能力等价。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exercises-q008",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 8,
+    "stem": "文法 S→aaS|abc 定义的语言是（ C ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "{a2kbc|k>0}"
+      },
+      {
+        "key": "B",
+        "text": "{akbc|k>0}"
+      },
+      {
+        "key": "C",
+        "text": "{a2k-1bc|k>0}"
+      },
+      {
+        "key": "D",
+        "text": "{akakbc|k>0}"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "{a2k-1bc|k>0}",
+    "translation": "",
+    "explanation": "$S \\Rightarrow (aa)^nabc = a^{2n+1}bc$（$n \\ge 0$），即 $a$ 的个数为奇数 $2k-1$（$k \\ge 1$）后接 $bc$。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exercises-q009",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 9,
+    "stem": "若B为非终结符，则 A→α•Bβ 为（ D ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "移进项目"
+      },
+      {
+        "key": "B",
+        "text": "归约项目"
+      },
+      {
+        "key": "C",
+        "text": "接受项目"
+      },
+      {
+        "key": "D",
+        "text": "待约项目"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "待约项目",
+    "translation": "",
+    "explanation": "圆点后是非终结符 $B$，表示期待归约出 $B$，为待约项目。圆点后是终结符才为移进项目，圆点在最右端为归约项目。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exercises-q010",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 10,
+    "stem": "（ B ）和代码优化部分不是每个编译程序都必需的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "语法分析"
+      },
+      {
+        "key": "B",
+        "text": "中间代码生成"
+      },
+      {
+        "key": "C",
+        "text": "词法分析"
+      },
+      {
+        "key": "D",
+        "text": "目标代码生成"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "中间代码生成",
+    "translation": "",
+    "explanation": "简单的编译程序可直接生成目标代码而不经过中间代码和优化；词法、语法分析与目标代码生成是必需的。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-compiler-exercises-q011",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 11,
+    "stem": "语法分析最常用的两类方法是________和________分析法。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "自上而下；自下而上",
+    "translation": "",
+    "explanation": "语法分析分为自上而下（从开始符推导输入串，如 LL 分析）与自下而上（从输入串归约到开始符，如 LR 分析）两大类。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exercises-q012",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 12,
+    "stem": "文法符号的属性有两种，一种称为________，另一种称为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "继承属性；综合属性",
+    "translation": "",
+    "explanation": "综合属性由子结点计算，继承属性由父结点或兄弟结点继承。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exercises-q013",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 13,
+    "stem": "三种常用的存储分配办法是________分配、________分配和________分配。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "静态存储；栈式存储；堆式存储",
+    "translation": "",
+    "explanation": "分别对应编译时确定地址、按过程调用后进先出分配、按需动态分配三种运行时存储管理方式。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exercises-q014",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 14,
+    "stem": "像Pascal这样的语言，允许过程嵌套，并使用静态作用域，运行时访问非局部名字的时候，可以利用________来确定该非局部名字被绑定到的活动记录。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "访问链",
+    "translation": "",
+    "explanation": "静态作用域下，访问链指向静态父过程的最新活动记录，沿链可找到非局部名字绑定的记录。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exercises-q015",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 15,
+    "stem": "指令SUB *R0, *12(R1)的代价为________，*R0所代表的地址为________。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "2；contents(R0)",
+    "translation": "",
+    "explanation": "按本课代价约定，两个操作数寻址代价各为 $1$，共 $2$；$*R0$ 为寄存器间接寻址，代表 $R0$ 内容所指的地址，即 $\\mathrm{contents}(R0)$。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exercises-q016",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 16,
+    "stem": "画出能被3整除的二进制串的DFA。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "DFA有三个状态 0、1、2，分别表示已读二进制数模 3 的余数；0 为初态兼终态；转移为：0 经 0 到 0、经 1 到 1；1 经 0 到 2、经 1 到 0；2 经 0 到 1、经 1 到 2。",
+    "translation": "",
+    "explanation": "读入新位后数值变为 $2r+b$，新余数为 $(2r+b) \\bmod 3$，即得上表；余数为 0 接受。原卷答案图缺失，本题独立求解，答案图可用上述转移表代替。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exercises-q017",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 17,
+    "stem": "已知文法G[S]：S→SaA|bB  A→aB|c  B→Bb|d\n（1）（5分）消除G[S]中的左递归为等价的文法G'[S]。\n（2）（10分）构造消除左递归后的G'[S]的FIRST集和FOLLOW集，并判断G'[S]是否是LL(1)文法。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）S→bBS'，S'→aAS' | ε，A→aB | c，B→dB'，B'→bB' | ε。（2）FIRST(S)={b}，FIRST(S')={a,ε}，FIRST(A)={a,c}，FIRST(B)={d}，FIRST(B')={b,ε}；FOLLOW(S)=FOLLOW(S')={$}，FOLLOW(A)=FOLLOW(B)=FOLLOW(B')={a,$}。是 LL(1) 文法。",
+    "translation": "",
+    "explanation": "（1）$S$ 与 $B$ 的直接左递归按标准方法改写。（2）$B$ 后跟 $S'$ 得 $FOLLOW(B)=\\{a,\\$\\}$；$A$ 后跟 $S'$ 得 $FOLLOW(A)=\\{a,\\$\\}$；$B'$ 在 $B \\to dB'$ 末尾得 $FOLLOW(B')=FOLLOW(B)$。$S' \\to aAS' \\mid \\varepsilon$ 中 $\\{a\\} \\cap \\{\\$\\}=\\varnothing$，$B' \\to bB' \\mid \\varepsilon$ 中 $\\{b\\} \\cap \\{a,\\$\\}=\\varnothing$，$A$ 的两个候选首符 $\\{a\\}$、$\\{c\\}$ 不交，故是 LL(1) 文法。注：原卷 FIRST(S) 误印为 $\\{d\\}$，已纠正为 $\\{b\\}$。本题答案来自卷面并已核对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exercises-q018",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 18,
+    "stem": "对于以下类C语言程序：void exchange(x,y) { t = x; x=y; y=t; }\nint x, A[10];\nmain()\n{ x=2; A[2]=3; A[3]=5;\nexchange(x, A[x]);\nprintf(\"%d %d\", x, A[x]);}\n分别采用值调用，引用调用两种调用方式，请写出打印的结果。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）值调用：2, 3；（2）引用调用：3, 5。",
+    "translation": "",
+    "explanation": "值调用时形参是拷贝，交换不影响实参，打印 $x=2$，$A[2]=3$。引用调用时形参绑定 $x$ 与 $A[2]$（调用时 $x=2$ 确定地址），交换后 $x=3$，$A[2]=2$，打印 $x=3$，$A[x]=A[3]=5$。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exercises-q019",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 19,
+    "stem": "对文法G[S]：S→AB  A→+|-|ε  B→BD|D  D→0|1\n请写出对应的翻译方案，使文法输出二进制串所对应的十进制整数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "D→0 { D.val = 0 }；D→1 { D.val = 1 }；B→D { B.val = D.val }；B→B1D { B.val = B1.val × 2 + D.val }；A→+ { A.sign = 1 }；A→- { A.sign = -1 }；A→ε { A.sign = 1 }；S→AB { S.val = A.sign × B.val；print(S.val) }。",
+    "translation": "",
+    "explanation": "$B$ 自左而右累积二进制值（左移加新位），$A$ 给出符号位，最后相乘输出。原卷答案图缺失，本题独立求解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exercises-q020",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 20,
+    "stem": "下面是求阶乘的Pascal程序。画出程序第3次进入函数factor时，栈中都包括哪些过程的活动记录，并画出每个活动记录的控制链和访问链（用箭头标出，其他记录的内容可省略）。\nprogram fact (input, output);\nvar f,n: integer;\nfunction factor(n:integer):integer;\nbegin\nif n=0 then factor:=1\nelse factor:=n*factor(n-1)\nend;\nbegin n:=5;f:=factor(n);write(f);\nend.\n注：program fact为主程序；function factor为在主程序中定义的函数；最后的第8行到第9行为主程序中的可执行语句。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "第 3 次进入 factor 时栈自底向上为 fact(n=5)、factor(n=5)、factor(n=4)、factor(n=3)；控制链自顶向下逐级指向调用者；factor 直接定义在 fact 中，静态作用域下三个 factor 活动记录的访问链都指向 fact 的活动记录。",
+    "translation": "",
+    "explanation": "主程序置 $n=5$ 后调用 $factor(5)$，递归调用 $factor(4)$、$factor(3)$；控制链按调用关系连接，访问链按静态嵌套关系都指向 $fact$。原卷答案图缺失，本题独立求解，答案图可用上述文字描述代替。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-exercises-q021",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-exercises",
+    "groupTitle": "练习题及答案",
+    "numberInGroup": 21,
+    "stem": "文法G[S]：S→Aa | bAc | dc | bda  A→d\n请构造该文法的SLR(1)分析表，并说明该文法是不是SLR(1)文法。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "SLR(1) 分析表如下（r1=S→Aa，r2=S→bAc，r3=S→dc，r4=S→bda，r5=A→d）。状态 4 在 c 列有移进-归约冲突（s8 与 r5），状态 7 在 a 列有移进-归约冲突（s10 与 r5），所以该文法不是 SLR(1) 文法。",
+    "translation": "",
+    "explanation": "| 状态 | a | b | c | d | $ | S | A |\n|---|---|---|---|---|---|---|---|\n| 0 | | s3 | | s4 | | 1 | 2 |\n| 1 | | | | | acc | | |\n| 2 | s5 | | | | | | |\n| 3 | | | | s7 | | | 6 |\n| 4 | r5 | | s8,r5 | | | | |\n| 5 | | | | | r1 | | |\n| 6 | | | s9 | | | | |\n| 7 | s10,r5 | | | | | | |\n| 8 | | | | | r3 | | |\n| 9 | | | | | r2 | | |\n| 10 | | | | | r4 | | |\n\n$FOLLOW(A)=\\{a,c\\}$，故 $A \\to d\\cdot$ 在 $a$、$c$ 列归约，与状态 4 中 $S \\to d\\cdot c$ 的移进、状态 7 中 $S \\to bd\\cdot a$ 的移进冲突。本题答案来自卷面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exercises.md",
+      "group": "练习题及答案",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-hw-2024-lab4-q001",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-hw-2024-lab4",
+    "groupTitle": "2024上机 第四次语法分析",
+    "numberInGroup": 1,
+    "stem": "目的：熟练掌握自上而下的语法分析方法，并能用程序实现。\n要求：\n1. 使用的文法如下：\nE→TE'\nE'→+TE' | ε\nT→FT'\nT'→*FT' | ε\nF→(E) | id\n2. 对于任意给定的输入串（词法记号流）进行语法分析，递归下降方法和非递归预测分析方法可以任选其一来实现（非递归作业要求用非递归预测分析方法实现）。\n3. 要有一定的错误处理功能。即对错误能提示，并且能在一定程度上忽略尽量少的记号来进行接下来的分析。可以参考书上介绍的同步记号集合来处理。可能的出错情况：idid*id, id**id, (id+id, +id*+id ……\n4. 输入串以#结尾，输出推导过程中使用到的产生式。例如：\n输入：id+id*id#\n输出：E→TE'\nT→FT'\nF→id\nE'→+TE'\nT→FT'\n……\n如果输入串有错误，则在输出中要体现是跳过输入串的某些记号了，还是弹栈，弹出某个非终结符或者是终结符了，同时给出相应的出错提示信息。比如：\nidid*id对应的出错信息是：“输入串跳过记号id，用户多输入了一个id”；\nid\\**id对应的出错信息是：“弹栈，弹出非终结符F，用户少输入了一个id”；\n(id+id对应的出错信息是：“弹栈，弹出终结符)，用户少输入了一个右括号（或者说，括号不匹配）”。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "示例输入 id+id*id# 的完整产生式序列为 E→TE'、T→FT'、F→id、T'→ε、E'→+TE'、T→FT'、F→id、T'→*FT'、F→id、T'→ε、E'→ε；三个错误示例的出错信息与题干一致；评分要点为分析结果正确、错误处理能提示并继续分析。",
+    "translation": "",
+    "explanation": "产生式序列按最左推导展开：$E \\Rightarrow TE' \\Rightarrow FT'E' \\Rightarrow idT'E' \\Rightarrow idE' \\Rightarrow id+TE' \\Rightarrow id+FT'E' \\Rightarrow id+idT'E' \\Rightarrow id+id*FT'E' \\Rightarrow id+id*idT'E' \\Rightarrow id+id*idE' \\Rightarrow id+id*id$。错误处理按同步记号集：多输入记号则跳过，缺记号则弹栈并提示。注：原老式文档中箭头与空串符号显示不清，已按标准文法还原。本题答案为可核对的预期输出与评分要点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2024-lab4.md",
+      "group": "2024上机 第四次语法分析",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-hw-2024-lab5-q001",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-hw-2024-lab5",
+    "groupTitle": "2024上机 第五次语法分析",
+    "numberInGroup": 1,
+    "stem": "目的：熟练掌握自下而上的语法分析方法，并能用程序实现。\n要求：\n1. 使用如下文法：\nE→E+T | T\nT→T*F | F\nF→(E) | id\n2. 对于任意给定的输入串（词法记号流）进行语法分析，要求采用LR分析器来完成。手工构造LR分析表，利用移进-归约分析算法输出对应的动作部分。如：\n输入：id*+id/(id+id)#\n输出：移进\n按 F→id归约\n移进\nerror\n……\n3. 要有一定的错误处理功能。即对错误能提示，并且能在一定程度上忽略尽量少的记号来进行接下来的分析。例如：从状态0开始的记号流为 bm，将 b 移进之后，栈里的情况应该为 0 b 2，此时查表发现 action[2,m]=error，输出打印 error，把 A 和状态 1 相继压入栈，用户指针后移到 FOLLOW(A) 对应的元素继续分析。\n扩展：\n1. 将错误进行分类提示，即给出具体的出错信息。\n2. 在已有文法的基础上再加上减法“-”和除法“/”对应的产生式构成最终的文法，从而使得记号流可以处理带括号的加、减、乘、除四则运算。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "示例输入 id*+id/(id+id)# 的动作序列开头为移进、按 F→id 归约、移进（\\*）、在 + 处报告 error（\\* 后缺右操作数，且文法无除法，/ 处亦错）；评分要点为手工 LR 分析表正确、移进-归约动作输出正确、有错误提示与恢复（跳过尽量少的记号继续分析）、扩展的减除法产生式正确。",
+    "translation": "",
+    "explanation": "示例中 $id$ 移进后按 $F \\to id$ 归约，$*$ 移进后遇到 $+$ 无合法动作故报 error；错误恢复可把出错处归约为某个非终结符压栈，并把输入指针移到其后随符继续分析。注：原文档中的两处示例图无法提取，不影响题目完成。本题答案为可核对的预期输出与评分要点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2024-lab5.md",
+      "group": "2024上机 第五次语法分析",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-hw-2024-lab6-q001",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-hw-2024-lab6",
+    "groupTitle": "2024上机 第六次语义分析",
+    "numberInGroup": 1,
+    "stem": "实验目的：充分理解语义分析的方法及相关语义计算的执行时机，掌握LR分析表的设计方法和语义加工程序的扩充。\n实验内容：假设有以下文法：\nL→En\nE→E+T\nE→E-T\nE→T\nT→T*F\nT→T/F\nT→F\nF→(E)\nF→id\n设该文法进行自下而上计算时，打印出四则运算的计算结果。E、T、F这些非终结符需要综合属性。以L属性的翻译方案为基础，将下表的语义规则嵌套在语法分析的过程中，即实现语法制导的翻译过程。\n| 产生式 | 语义规则 |\n|---|---|\n| L→En | { print(E.val) } |\n| E→E1+T | { E.val = E1.val + T.val } |\n| E→E1-T | { E.val = E1.val - T.val } |\n| E→T | { E.val = T.val } |\n| T→T1*F | { T.val = T1.val * F.val } |\n| T→T1/F | { T.val = T1.val / F.val } |\n| T→F | { T.val = F.val } |\n| F→(E) | { F.val = E.val } |\n| F→id | { F.val = id.lexval } |\n以词法分析和语法分析部分的上机结果为基础，添加语义分析部分。即以LR文法为基础，当进行产生式归约时执行对应的语义动作。\n输入输出要求：\n输入 5+3+8*2，输出 24；输入 10-6/2，输出 7。\n若输入有误，如 3++2，则应提示：重新输入！\n由于输入串是具体的数值，因此应调用相应的词法分析的功能。\n扩展：对浮点数和科学计数法也能完成上述操作；增加减法和除法对应的产生式并计算语义结果。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "三组可核对的预期结果为 5+3+8\\*2 → 24，10-6/2 → 7，3++2 → 重新输入！；评分要点为扩充后的 LR 分析表正确、归约时语义动作执行正确（加减乘除与括号，乘除优先）、错误输入能提示重新输入、数值词法分析正确。",
+    "translation": "",
+    "explanation": "$5+3+8*2=8+16=24$，$10-6/2=10-3=7$（先乘除后加减）；$3++2$ 中 $+$ 后缺操作数，查 LR 表得 error，提示重新输入。压缩包中 Main.java 给出了该文法的完整 LR 分析表与求值实现，可对照核对。本题答案为可核对的预期输出与评分要点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2024-lab6.md",
+      "group": "2024上机 第六次语义分析",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "junior-compiler-hw-2024-lex-q001",
+    "category": "junior-compiler",
+    "groupId": "junior-compiler-hw-2024-lex",
+    "groupTitle": "2024上机 flex词法实验",
+    "numberInGroup": 1,
+    "stem": "编写一个词法分析器，它针对输入文件，实现以下功能：\n1. 每遇到你的学号，就输出你的名字，对于其他的串原样输出。\n2. 统计输入文件中字母的数目。\n3. 统计输入文件中数字的数目。\n例如（以上机题示例为例）：\n输入文件如下所示：\n200213001 hello world\nwo ai tian an men\nhello world i love\n200213001\n输出应该如下所示：\n王爱国 hello world\nwo ai tian an men\nhello world i love\n王爱国\n\\# of ids = 11, # of chars = 66\n上机要求：请将输入文件中的名字和学号修改为你自己的学号和姓名，并测试输出结果是否正确。输入文件：\n202193001 hello world\nwo ai tian an men\nwo ai dalian university of technology\nhello world i love\n202193001",
+    "options": [],
+    "answerKey": "",
+    "answerText": "示例输入的预期输出为学号处替换为名字、其余原样输出，并在末尾输出计数行；实现要点：flex 规则中用学号模式匹配输出名字，用字母类统计字母数、用数字类统计数字数。",
+    "translation": "",
+    "explanation": "评分要点：一是学号到名字的替换正确、其他串原样输出；二是字母计数与数字计数逻辑正确，计数行格式与示例一致。注：示例计数行中 11 为标识符（单词）数，66 的统计口径原题未说明，以规则与计数逻辑正确为准；202193001 组输入的对应姓名原题未给出，按自己信息替换验证。本题答案为可核对的预期输出与评分要点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2024-lex.md",
+      "group": "2024上机 flex词法实验",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]
