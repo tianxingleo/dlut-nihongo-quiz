@@ -1,0 +1,21 @@
+{
+  "category": "freshman-c-programming",
+  "papers": [
+    "exam-types-2025",
+    "lab-test-2025"
+  ],
+  "questions": 11,
+  "groups": [
+    "2025 考试题型及例题讲解",
+    "2025 上机测试真题（宋斌洋老师）"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 11
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:42.143Z"
+}

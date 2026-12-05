@@ -1,0 +1,148 @@
+[
+  {
+    "id": "calculus1-midterm-supp-2019-q001",
+    "category": "calculus1-midterm-supp",
+    "groupId": "calculus1-midterm-supp-2019",
+    "groupTitle": "2019年期中（工数差异）",
+    "numberInGroup": 2,
+    "stem": "设 $f(x)$，$g(x)$ 都在 $\\mathbf R$ 上一致连续，则 $f(g(x))$ 在 $\\mathbf R$ 上（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "连续且一致连续。"
+      },
+      {
+        "key": "B",
+        "text": "连续但不一致连续。"
+      },
+      {
+        "key": "C",
+        "text": "一致连续但不连续。"
+      },
+      {
+        "key": "D",
+        "text": "无法判别。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "连续且一致连续。",
+    "translation": "",
+    "explanation": "连续函数复合仍连续；一致连续性在复合下保持（$\\varepsilon$-$\\delta$ 传递），故 $f(g(x))$ 在 $\\mathbf R$ 上连续且一致连续。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2019年期中（工数差异）",
+      "position": 2,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "与已收录2019年高数、微积分A卷逐题比对，仅收录不同的题目。"
+    ],
+    "sourceNotes": [
+      "试题 c1m19g-q 第2页；参考解答 c1m19g-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-midterm-supp-2019-q002",
+    "category": "calculus1-midterm-supp",
+    "groupId": "calculus1-midterm-supp-2019",
+    "groupTitle": "2019年期中（工数差异）",
+    "numberInGroup": 12,
+    "stem": "设 $f(x)$ 在 $[0,+\\infty)$ 上连续，$\\lim_{x\\to+\\infty}f(x)$ 存在，则 $f(x)$ 在 $[0,+\\infty)$ 上（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "存在最大值。"
+      },
+      {
+        "key": "B",
+        "text": "存在最小值。"
+      },
+      {
+        "key": "C",
+        "text": "最大值和最小值至少存在一个。"
+      },
+      {
+        "key": "D",
+        "text": "可能最大值和最小值均不存在。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "最大值和最小值至少存在一个。",
+    "translation": "",
+    "explanation": "若有 $f(x_0)$ 大于极限值，则在充分大的紧区间上取到全局最大值；若 $f$ 恒不超过极限值而某点严格小，对称地得到全局最小值；极限为无穷时同样至少一端成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2019年期中（工数差异）",
+      "position": 12,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "与已收录2019年高数、微积分A卷逐题比对，仅收录不同的题目。"
+    ],
+    "sourceNotes": [
+      "试题 c1m19g-q 第4页；参考解答 c1m19g-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-midterm-supp-2019-q003",
+    "category": "calculus1-midterm-supp",
+    "groupId": "calculus1-midterm-supp-2019",
+    "groupTitle": "2019年期中（工数差异）",
+    "numberInGroup": 21,
+    "stem": "设 $f(x)$ 在 $[a,b]$ 上连续，$f(a)<0<f(b)$。证明：存在 $\\xi\\in(a,b)$，使得 $f(\\xi)=0$，且 $f(x)>0$，当 $x\\in(\\xi,b]$ 时。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "这样的 $\\xi$ 存在（见解析）。",
+    "translation": "",
+    "explanation": "记 $E=\\{x\\in[a,b]:f(x)\\le0\\}$，$\\xi=\\sup E$。连续性得 $f(\\xi)\\le0$；若 $f(\\xi)<0$，零点定理在右侧给出新零点，矛盾，故 $f(\\xi)=0$；$(\\xi,b]$ 上若有 $f\\le0$ 同理矛盾。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2019年期中（工数差异）",
+      "position": 21,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "21"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "与已收录2019年高数、微积分A卷逐题比对，仅收录不同的题目。"
+    ],
+    "sourceNotes": [
+      "试题 c1m19g-q 第5页；参考解答 c1m19g-a 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

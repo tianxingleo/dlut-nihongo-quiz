@@ -1,0 +1,1224 @@
+[
+  {
+    "id": "calculus2-mooc-2025-q001",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 1,
+    "stem": "设 $f(x)=x^2$（$0\\le x<1$），而正弦级数 $S(x)=\\sum_{n=1}^{\\infty}b_n\\sin n\\pi x$，其中 $b_n=2\\int_0^1f(x)\\sin n\\pi x\\,\\mathrm dx$（$n=1,2,\\cdots$），则 $S(-\\frac12)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac14$。"
+      },
+      {
+        "key": "B",
+        "text": "$-\\frac14$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac12$。"
+      },
+      {
+        "key": "D",
+        "text": "$-\\frac12$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$-\\frac14$。",
+    "translation": "",
+    "explanation": "正弦级数对应奇延拓，$S(-\\frac12)=-S(\\frac12)=-\\frac14$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc5 第1页；参考解答 mooc5 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q002",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 2,
+    "stem": "函数项级数 $\\sum_{n=1}^{\\infty}\\frac{\\sqrt n}{(x-2)^n}$ 的收敛区间是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1<x<3$。"
+      },
+      {
+        "key": "B",
+        "text": "$x<1$ 或 $x>3$。"
+      },
+      {
+        "key": "C",
+        "text": "$x>1$。"
+      },
+      {
+        "key": "D",
+        "text": "$x<1$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$x<1$ 或 $x>3$。",
+    "translation": "",
+    "explanation": "根值判别：$|x-2|>1$ 时收敛；端点处通项不趋于零，发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc5 第1页；参考解答 mooc5 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q003",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 3,
+    "stem": "设 $p_n=\\frac{a_n+|a_n|}{2}$，$q_n=\\frac{a_n-|a_n|}{2}$，$n=1,2,\\cdots$，则下列命题中正确的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "若 $\\sum_{n=1}^{\\infty}a_n$ 条件收敛，则 $\\sum_{n=1}^{\\infty}p_n$ 与 $\\sum_{n=1}^{\\infty}q_n$ 的敛散性都不定。"
+      },
+      {
+        "key": "B",
+        "text": "若 $\\sum_{n=1}^{\\infty}a_n$ 绝对收敛，则 $\\sum_{n=1}^{\\infty}p_n$ 与 $\\sum_{n=1}^{\\infty}q_n$ 的敛散性都不定。"
+      },
+      {
+        "key": "C",
+        "text": "若 $\\sum_{n=1}^{\\infty}a_n$ 条件收敛，则 $\\sum_{n=1}^{\\infty}p_n$ 与 $\\sum_{n=1}^{\\infty}q_n$ 都收敛。"
+      },
+      {
+        "key": "D",
+        "text": "若 $\\sum_{n=1}^{\\infty}a_n$ 绝对收敛，则 $\\sum_{n=1}^{\\infty}p_n$ 与 $\\sum_{n=1}^{\\infty}q_n$ 都收敛。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "若 $\\sum_{n=1}^{\\infty}a_n$ 绝对收敛，则 $\\sum_{n=1}^{\\infty}p_n$ 与 $\\sum_{n=1}^{\\infty}q_n$ 都收敛。",
+    "translation": "",
+    "explanation": "$0\\le p_n\\le|a_n|$，$0\\le-q_n\\le|a_n|$，绝对收敛时比较得两者皆收敛；条件收敛时两者皆发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc5 第1页；参考解答 mooc5 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q004",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 4,
+    "stem": "已知 $2+|x|=\\frac52-\\frac{4}{\\pi^2}\\sum_{n=1}^{\\infty}\\frac{1}{(2n-1)^2}\\cos(2n-1)\\pi x$（$-1\\le x\\le1$），则数项级数 $\\sum_{n=1}^{\\infty}\\frac{1}{n^2}$ 的和等于（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi^2}{2}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\pi^2}{6}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi^2}{3}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\pi^2}{4}$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\frac{\\pi^2}{6}$。",
+    "translation": "",
+    "explanation": "令 $x=1$ 得奇数项和 $\\frac{\\pi^2}{8}$；偶数项和为总和的 $\\frac14$，解得 $\\sum\\frac{1}{n^2}=\\frac{\\pi^2}{6}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc5 第1页；参考解答 mooc5 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q005",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 5,
+    "stem": "函数 $z=\\arcsin\\frac{1}{x^2+y^2}+\\sqrt{1-x^2-y^2}$ 的定义域为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "圆周。"
+      },
+      {
+        "key": "B",
+        "text": "圆域。"
+      },
+      {
+        "key": "C",
+        "text": "一个点。"
+      },
+      {
+        "key": "D",
+        "text": "空集。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "圆周。",
+    "translation": "",
+    "explanation": "反正弦要求 $x^2+y^2\\ge1$，根式要求 $x^2+y^2\\le1$，故定义域为圆周 $x^2+y^2=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc7 第1页；参考解答 mooc7 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q006",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 6,
+    "stem": "设函数 $f(x,y)$ 在点 $(0,0)$ 附近有定义，且 $f_x'(0,0)=2$，$f_y'(0,0)=1$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "曲线 $\\begin{cases}z=f(x,y)\\\\y=0\\end{cases}$ 在点 $(0,0,f(0,0))$ 的切向量为 $(1,0,2)$。"
+      },
+      {
+        "key": "B",
+        "text": "曲线 $\\begin{cases}z=f(x,y)\\\\y=0\\end{cases}$ 在点 $(0,0,f(0,0))$ 的切向量为 $(2,0,1)$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\mathrm df(0,0)=2\\mathrm dx+\\mathrm dy$。"
+      },
+      {
+        "key": "D",
+        "text": "曲面 $z=f(x,y)$ 在点 $(0,0,f(0,0))$ 的法向量为 $(2,1,1)$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "曲线 $\\begin{cases}z=f(x,y)\\\\y=0\\end{cases}$ 在点 $(0,0,f(0,0))$ 的切向量为 $(1,0,2)$。",
+    "translation": "",
+    "explanation": "曲线以 $x$ 为参数，切向量为 $(1,0,f_x'(0,0))=(1,0,2)$。仅偏导存在不能断言可微，C 错；D 法向量应为 $(2,1,-1)$ 方向，错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 6,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc7 第1页；参考解答 mooc7 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q007",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 7,
+    "stem": "设 $\\lim_{(x,y)\\to(0,0)}\\frac{f(x,y)-f(0,0)+2x-y}{\\sqrt{x^2+y^2}}=0$，则 $f(x,y)$ 在点 $(0,0)$ 处（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "可微。"
+      },
+      {
+        "key": "B",
+        "text": "不连续。"
+      },
+      {
+        "key": "C",
+        "text": "两个偏导数存在但不可微。"
+      },
+      {
+        "key": "D",
+        "text": "连续但两个偏导数不存在。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "可微。",
+    "translation": "",
+    "explanation": "$\\Delta f=-2x+y+o(\\rho)$，符合可微定义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 7,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc7 第1页；参考解答 mooc7 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q008",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 8,
+    "stem": "设 $f(x,y,z)$ 是 $k$ 次齐次函数，即 $f(tx,ty,tz)=t^kf(x,y,z)$，$t$ 为某一常数，则结论正确的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x\\cdot\\frac{\\partial f}{\\partial x}+y\\cdot\\frac{\\partial f}{\\partial y}+z\\cdot\\frac{\\partial f}{\\partial z}=kf(x,y,z)$。"
+      },
+      {
+        "key": "B",
+        "text": "$x\\cdot\\frac{\\partial f}{\\partial x}+y\\cdot\\frac{\\partial f}{\\partial y}+z\\cdot\\frac{\\partial f}{\\partial z}=k^\\lambda f(x,y,z)$。"
+      },
+      {
+        "key": "C",
+        "text": "$x\\cdot\\frac{\\partial f}{\\partial x}+y\\cdot\\frac{\\partial f}{\\partial y}+z\\cdot\\frac{\\partial f}{\\partial z}=f(x,y,z)$。"
+      },
+      {
+        "key": "D",
+        "text": "$x\\cdot\\frac{\\partial f}{\\partial x}+y\\cdot\\frac{\\partial f}{\\partial y}+z\\cdot\\frac{\\partial f}{\\partial z}=\\lambda^kf(x,y,z)$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$x\\cdot\\frac{\\partial f}{\\partial x}+y\\cdot\\frac{\\partial f}{\\partial y}+z\\cdot\\frac{\\partial f}{\\partial z}=kf(x,y,z)$。",
+    "translation": "",
+    "explanation": "齐次函数欧拉定理：对 $f(tx,ty,tz)=t^kf(x,y,z)$ 两边对 $t$ 求导并令 $t=1$ 即得。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 8,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc7 第1页；参考解答 mooc7 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q009",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 9,
+    "stem": "设 $D$ 是由 $x+y=\\frac12$，$x+y=1$ 及 $x=0$，$y=0$ 围成的平面区域，$I_1=\\iint_D\\ln^3(x+y)\\,\\mathrm dx\\mathrm dy$，$I_2=\\iint_D(x+y)^3\\,\\mathrm dx\\mathrm dy$，$I_3=\\iint_D\\sin^3(x+y)\\,\\mathrm dx\\mathrm dy$，则 $I_1$、$I_2$、$I_3$ 的大小顺序是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$I_3<I_1<I_2$。"
+      },
+      {
+        "key": "B",
+        "text": "$I_1<I_3<I_2$。"
+      },
+      {
+        "key": "C",
+        "text": "$I_3<I_2<I_1$。"
+      },
+      {
+        "key": "D",
+        "text": "$I_1<I_2<I_3$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$I_1<I_3<I_2$。",
+    "translation": "",
+    "explanation": "在 $D$ 上 $t=x+y\\in[\\frac12,1]$，$\\ln^3t<0<\\sin^3t<t^3$，积分保序得 $I_1<I_3<I_2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 9,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc81 第1页；参考解答 mooc81 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q010",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 10,
+    "stem": "设区域 $\\Omega_1=\\{(x,y,z)|x^2+y^2+z^2\\le a^2,z\\ge0\\}$，$\\Omega_2=\\{(x,y,z)|x^2+y^2+z^2\\le a^2,x\\ge0,y\\ge0,z\\ge0\\}$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\iiint_{\\Omega_1}x\\,\\mathrm dV=4\\iiint_{\\Omega_2}x\\,\\mathrm dV$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\iiint_{\\Omega_1}y\\,\\mathrm dV=4\\iiint_{\\Omega_2}y\\,\\mathrm dV$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\iiint_{\\Omega_1}z\\,\\mathrm dV=4\\iiint_{\\Omega_2}z\\,\\mathrm dV$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\iiint_{\\Omega_1}xyz\\,\\mathrm dV=4\\iiint_{\\Omega_2}xyz\\,\\mathrm dV$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\iiint_{\\Omega_1}z\\,\\mathrm dV=4\\iiint_{\\Omega_2}z\\,\\mathrm dV$。",
+    "translation": "",
+    "explanation": "$z$ 关于 $x,y$ 为偶函数，$\\Omega_1$ 为 $\\Omega_2$ 的 $4$ 倍，故 C 成立；A、B、D 左端均为零而右端非零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 10,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc81 第1页；参考解答 mooc81 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q011",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 11,
+    "stem": "设 $f(x)=\\int_1^{x^2}\\frac{\\sin y}{y}\\,\\mathrm dy$，则 $\\int_0^1x^3f(x)\\,\\mathrm dx$ 的值是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(\\sin1+\\cos1)/4$。"
+      },
+      {
+        "key": "B",
+        "text": "$(\\cos1)/4$。"
+      },
+      {
+        "key": "C",
+        "text": "$(\\cos1-\\sin1)/4$。"
+      },
+      {
+        "key": "D",
+        "text": "$(\\sin1)/4$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$(\\cos1-\\sin1)/4$。",
+    "translation": "",
+    "explanation": "分部积分：$[\\frac{x^4}{4}f]_0^1=0$，余项 $-\\frac12\\int_0^1x^3\\sin x^2\\,\\mathrm dx=-\\frac14\\int_0^1t\\sin t\\,\\mathrm dt=\\frac{\\cos1-\\sin1}{4}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 11,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc81 第1页；参考解答 mooc81 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q012",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 12,
+    "stem": "设 $f(x)$ 为连续函数，则累次积分 $\\int_0^a\\mathrm dx\\int_0^xf(x)f(y)\\,\\mathrm dy$ 可化为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(\\int_0^af(x)\\,\\mathrm dx)^2$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac12\\int_0^af^2(x)\\,\\mathrm dx$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac12(\\int_0^af(x)\\,\\mathrm dx)^2$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\int_0^af^2(x)\\,\\mathrm dx$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\frac12(\\int_0^af(x)\\,\\mathrm dx)^2$。",
+    "translation": "",
+    "explanation": "积分区域为正方形一半，由对称性得正方形上积分的一半。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 12,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc82 第1页；参考解答 mooc82 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q013",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 13,
+    "stem": "设 $f(x)$ 是连续奇函数，$g(x)$ 是连续偶函数，区域 $D=\\{(x,y)|0\\le x\\le1,-\\sqrt x\\le y\\le\\sqrt x\\}$，则正确的（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\iint_Df(x)g(y)\\,\\mathrm dx\\mathrm dy=0$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\iint_D[f(x)+g(y)]\\,\\mathrm dx\\mathrm dy=0$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\iint_Df(y)g(x)\\,\\mathrm dx\\mathrm dy=0$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\iint_D[f(y)+g(x)]\\,\\mathrm dx\\mathrm dy=0$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\iint_Df(y)g(x)\\,\\mathrm dx\\mathrm dy=0$。",
+    "translation": "",
+    "explanation": "$D$ 关于 $x$ 轴对称，$f(y)$ 关于 $y$ 为奇函数，$g(x)$ 关于 $y$ 为偶函数，故乘积积分为零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 13,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "原题选项前有多余的字母前缀（录入错误），转写时已去掉。"
+    ],
+    "sourceNotes": [
+      "试题 mooc82 第1页；参考解答 mooc82 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q014",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 14,
+    "stem": "设有向曲线 $L:y=1-x^3$ 以 $(-1,2)$ 为起点，以 $(2,-7)$ 为终点，求曲线积分 $\\int_L2y\\,\\mathrm dx+(1-x)\\,\\mathrm dy=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1/2$。"
+      },
+      {
+        "key": "B",
+        "text": "$1/4$。"
+      },
+      {
+        "key": "C",
+        "text": "$3/4$。"
+      },
+      {
+        "key": "D",
+        "text": "$1/3$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$3/4$。",
+    "translation": "",
+    "explanation": "代入 $y=1-x^3$，$\\mathrm dy=-3x^2\\,\\mathrm dx$，化为 $\\int_{-1}^2(2-3x^2+x^3)\\,\\mathrm dx=\\frac34$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 14,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc91 第1页；参考解答 mooc91 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q015",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 15,
+    "stem": "设圆周 $L$ 以 $(0,4,0)$ 为圆心，半径为 $2$，平行于 $xOz$ 平面，求第一型曲线积分 $\\int_Lx^2y^2\\,\\mathrm ds=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$48\\pi$。"
+      },
+      {
+        "key": "B",
+        "text": "$108\\pi$。"
+      },
+      {
+        "key": "C",
+        "text": "$8\\pi$。"
+      },
+      {
+        "key": "D",
+        "text": "$128\\pi$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$128\\pi$。",
+    "translation": "",
+    "explanation": "在 $L$ 上 $y=4$，$x=2\\cos t$，$\\int_L16x^2\\,\\mathrm ds=16\\int_0^{2\\pi}4\\cos^2t\\cdot2\\,\\mathrm dt=128\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 15,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "原题含有方向描述，出题注记说明第一型积分应去掉方向，按注记转写。"
+    ],
+    "sourceNotes": [
+      "试题 mooc91 第1页；参考解答 mooc91 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q016",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 16,
+    "stem": "计算曲线积分 $\\int_L(x^3+\\sin y)\\,\\mathrm dx+(x\\cos y+y^2)\\,\\mathrm dy$，其中有向曲线 $L$ 从原点沿曲线 $y=x^{3/2}$ 到点 $(1,1)$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-\\sin1-\\frac{7}{12}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\sin1-\\frac{7}{12}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\sin1+\\frac{7}{12}$。"
+      },
+      {
+        "key": "D",
+        "text": "$-\\sin1+\\frac{7}{12}$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\sin1+\\frac{7}{12}$。",
+    "translation": "",
+    "explanation": "全微分式，原函数 $u=\\frac{x^4}{4}+x\\sin y+\\frac{y^3}{3}$，代入端点得 $\\sin1+\\frac{7}{12}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 16,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc91 第1页；参考解答 mooc91 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q017",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 17,
+    "stem": "求如下微分方程的通解 $(5x^4+3xy^2-y^3)\\,\\mathrm dx+(3x^2y-3xy^2+y^2)\\,\\mathrm dy=0$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x^5+\\frac32x^2y^2+xy^3+\\frac13y^3=c$。"
+      },
+      {
+        "key": "B",
+        "text": "$x^5+\\frac32x^2y^2-xy^3-\\frac13y^3=c$。"
+      },
+      {
+        "key": "C",
+        "text": "$x^5-\\frac32x^2y^2-xy^3+\\frac13y^3=c$。"
+      },
+      {
+        "key": "D",
+        "text": "$x^5+\\frac32x^2y^2-xy^3+\\frac13y^3=c$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$x^5+\\frac32x^2y^2-xy^3+\\frac13y^3=c$。",
+    "translation": "",
+    "explanation": "全微分方程，原函数 $u=x^5+\\frac32x^2y^2-xy^3+\\frac13y^3$，验证 $u_x$、$u_y$ 与方程一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 17,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc91 第1页；参考解答 mooc91 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q018",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 18,
+    "stem": "计算曲线积分 $\\int_L(x^2-y)\\,\\mathrm dx-(x+\\sin^2y)\\,\\mathrm dy$，其中有向曲线 $L$ 从原点沿曲线 $y=\\sqrt{2x-x^2}$ 到点 $(1,1)$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-\\frac{\\sin2}{4}-\\frac76$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\sin2}{4}+\\frac76$。"
+      },
+      {
+        "key": "C",
+        "text": "$-\\frac{\\sin2}{4}+\\frac76$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\sin2}{4}-\\frac76$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\frac{\\sin2}{4}-\\frac76$。",
+    "translation": "",
+    "explanation": "$Q_x-P_y=0$ 为全微分式，原函数 $u=\\frac{x^3}{3}-xy-\\frac{y}{2}+\\frac{\\sin2y}{4}$，代入端点得 $\\frac{\\sin2}{4}-\\frac76$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 18,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "原题中间为加号，出题注记订正为减号，按订正版转写。"
+    ],
+    "sourceNotes": [
+      "试题 mooc91 第1页；参考解答 mooc91 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q019",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 19,
+    "stem": "计算曲面积分 $\\iint_\\Sigma(x^2+2xy)\\,\\mathrm dydz+yz\\,\\mathrm dzdx+(x^2+\\sin y)\\,\\mathrm dxdy$，其中 $\\Sigma$ 是 $x^2+y^2+\\frac{z^2}{4}=1$（$z\\ge0$）的上侧。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\pi/4$。"
+      },
+      {
+        "key": "B",
+        "text": "$5\\pi/4$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\pi/5$。"
+      },
+      {
+        "key": "D",
+        "text": "$-4\\pi/5$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$5\\pi/4$。",
+    "translation": "",
+    "explanation": "散度 $2x+2y+z$，半椭球体积 $\\frac{4\\pi}{3}$，$\\iiint z=\\pi$；补底盘（下侧）贡献 $-\\frac{\\pi}{4}$，故结果为 $\\frac{5\\pi}{4}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 19,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc91 第1页；参考解答 mooc91 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q020",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 20,
+    "stem": "计算曲面积分 $\\iint_\\Sigma xy\\,\\mathrm dydz-z\\,\\mathrm dzdx+y\\,\\mathrm dxdy$，其中 $\\Sigma$ 是球面 $x^2+y^2+z^2=4$ 在第一卦限部分的内侧。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-16\\pi/3$。"
+      },
+      {
+        "key": "B",
+        "text": "$4\\pi/3$。"
+      },
+      {
+        "key": "C",
+        "text": "$16\\pi/3$。"
+      },
+      {
+        "key": "D",
+        "text": "$-4\\pi/3$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$-4\\pi/3$。",
+    "translation": "",
+    "explanation": "散度 $y-z+1$，第一卦限 $\\iiint y=\\iiint z$ 相消，体积分为 $\\frac{4\\pi}{3}$；三坐标平面贡献相消为零；内侧取负得 $-\\frac{4\\pi}{3}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 20,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc91 第1页；参考解答 mooc91 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q021",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 21,
+    "stem": "求曲面 $\\mathbf r(u,v)=u\\,\\mathbf i+2v^2\\,\\mathbf j+(u^2+v)\\,\\mathbf k$ 在点 $(2,2,3)$ 处的切平面。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$16x+y+4z=18$。"
+      },
+      {
+        "key": "B",
+        "text": "$16x+y-4z=18$。"
+      },
+      {
+        "key": "C",
+        "text": "$16x-y-4z=18$。"
+      },
+      {
+        "key": "D",
+        "text": "$16x-y+4z=18$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$16x-y-4z=18$。",
+    "translation": "",
+    "explanation": "点 $(2,2,3)$ 对应 $(u,v)=(2,-1)$，$\\mathbf r_u=(1,0,4)$，$\\mathbf r_v=(0,-4,1)$，法向量 $(16,-1,-4)$，即得切平面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 21,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc91 第1页；参考解答 mooc91 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q022",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 22,
+    "stem": "设向量场 $\\mathbf F(x,y,z)=8x^2yz\\,\\mathbf i+5z\\,\\mathbf j-4xy\\,\\mathbf k$，有向曲线 $L$ 为 $\\mathbf r(t)=t\\,\\mathbf i+t^2\\,\\mathbf j+t^3\\,\\mathbf k$，其中 $0\\le t\\le1$，求曲线积分 $\\int_L\\mathbf F\\cdot\\mathrm d\\mathbf r=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$。"
+      },
+      {
+        "key": "B",
+        "text": "$3$。"
+      },
+      {
+        "key": "C",
+        "text": "$4$。"
+      },
+      {
+        "key": "D",
+        "text": "$2$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$1$。",
+    "translation": "",
+    "explanation": "代入参数得 $\\int_0^1(8t^7+10t^4-12t^5)\\,\\mathrm dt=1+2-2=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 22,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc92 第1页；参考解答 mooc92 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-mooc-2025-q023",
+    "category": "calculus2-mooc",
+    "groupId": "calculus2-mooc-2025",
+    "groupTitle": "慕课单元测验",
+    "numberInGroup": 23,
+    "stem": "设向量场 $\\mathbf F(x,y,z)=xz\\,\\mathbf i-yz\\,\\mathbf k$，线段 $L$ 以 $(-1,2,0)$ 为起点，以 $(3,0,1)$ 为终点，求曲线积分 $\\int_L\\mathbf F\\cdot\\mathrm d\\mathbf r=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4$。"
+      },
+      {
+        "key": "B",
+        "text": "$2$。"
+      },
+      {
+        "key": "C",
+        "text": "$1$。"
+      },
+      {
+        "key": "D",
+        "text": "$3$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$3$。",
+    "translation": "",
+    "explanation": "线段参数 $x=-1+4t$，$y=2-2t$，$z=t$，积分 $\\int_0^1(18t^2-6t)\\,\\mathrm dt=3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "慕课单元测验",
+      "position": 23,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 mooc92 第1页；参考解答 mooc92 第1页。"
+    ],
+    "questionType": "single"
+  }
+]

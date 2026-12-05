@@ -1,0 +1,763 @@
+[
+  {
+    "id": "general-lingshui-ds-exam-2022-q001",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 1,
+    "stem": "下列算法的时间复杂度是（ ）。\n```c\nint function(int n) {\nint i = 1, t = 1;\nwhile (t < n) t += ++i;\nreturn i;\n}\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "$O(n)$"
+      },
+      {
+        "key": "B",
+        "text": "$O(2^n)$"
+      },
+      {
+        "key": "C",
+        "text": "$O(\\log_2 n)$"
+      },
+      {
+        "key": "D",
+        "text": "$O(\\sqrt{n})$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$O(\\sqrt{n})$",
+    "translation": "",
+    "explanation": "循环中每次先执行 `++i` 再累加到 `t`，设循环执行 $k$ 次后 $i=1+k$，$t=1+2+3+\\cdots+(1+k)=(k+1)(k+2)/2\\approx k^2/2$。循环结束条件为 $t\\ge n$，即 $k^2/2\\approx n$，得 $k\\approx\\sqrt{2n}$，故时间复杂度为 $O(\\sqrt{n})$。线性、对数和指数量级均不符合平方型增长规律，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q002",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 2,
+    "stem": "当利用大小为 $n$ 的数组顺序存储一个栈时，元素存储在 $[0..n-1]$ 位置上，假定用 $top==n$ 表示栈空，则向这个栈压入一个元素时，首先应执行（ ）语句修改 $top$ 指针。",
+    "options": [
+      {
+        "key": "A",
+        "text": "top++"
+      },
+      {
+        "key": "B",
+        "text": "top--"
+      },
+      {
+        "key": "C",
+        "text": "top=0"
+      },
+      {
+        "key": "D",
+        "text": "top=n"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "top--",
+    "translation": "",
+    "explanation": "$top$ 指向栈顶元素，栈空时 $top=n$ 落在数组上界之外，说明栈向低地址方向生长。压入一个元素应先把 $top$ 减一使其指向空位再存入。执行加一会越界到 $n+1$；置零或置 $n$ 都会破坏栈顶位置，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q003",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 3,
+    "stem": "设森林 F 有 $m$ 个结点，F 对应的二叉树为 B，B 的根为 $p$，$p$ 的右子树中结点个数为 $n$，则森林 F 中第一棵树的结点个数是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$m-n$"
+      },
+      {
+        "key": "B",
+        "text": "$m-n-1$"
+      },
+      {
+        "key": "C",
+        "text": "$n+1$"
+      },
+      {
+        "key": "D",
+        "text": "不能确定"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$m-n$",
+    "translation": "",
+    "explanation": "森林转二叉树规则是第一棵树的根作为二叉树的根，第一棵树的其余结点进入根的左子树，其余各棵树进入根的右子树。因此右子树的 $n$ 个结点恰为除第一棵树之外的全部结点，第一棵树结点数为 $m-n$，故选A。选项B多减了根结点，选项C把右子树当成了第一棵树，均不对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q004",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 4,
+    "stem": "已知一棵完全二叉树中共有 266 个结点，叶子结点的个数应为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "132"
+      },
+      {
+        "key": "B",
+        "text": "133"
+      },
+      {
+        "key": "C",
+        "text": "248"
+      },
+      {
+        "key": "D",
+        "text": "256"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "133",
+    "translation": "",
+    "explanation": "设度为 0、1、2 的结点数分别为 $n_0$、$n_1$、$n_2$，则 $n_0+n_1+n_2=266$ 且 $n_0=n_2+1$。完全二叉树中度为 1 的结点至多一个，总结点为偶数时 $n_1=1$，代入得 $2n_0=266$，即叶子结点 $n_0=133$，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q005",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 5,
+    "stem": "设二叉树中没有重复的结点，那么先序遍历和中序遍历结果相同的二叉树为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一般二叉树"
+      },
+      {
+        "key": "B",
+        "text": "只有根结点的二叉树"
+      },
+      {
+        "key": "C",
+        "text": "根结点无左孩子的二叉树"
+      },
+      {
+        "key": "D",
+        "text": "根结点无右孩子的二叉树"
+      },
+      {
+        "key": "E",
+        "text": "所有结点只有左孩子的二叉树"
+      },
+      {
+        "key": "F",
+        "text": "所有结点只有右孩子的二叉树"
+      }
+    ],
+    "answerKey": "F",
+    "answerText": "所有结点只有右孩子的二叉树",
+    "translation": "",
+    "explanation": "先序是根在左子树之前，中序是根在左子树之后。若任一结点有左孩子，该结点与其左子树结点的相对顺序在两种遍历中必然相反，序列不可能相同。因此每个结点都不能有左孩子，即整棵树是一条向右的链（含单个结点情形）。选项B只是该形态的特例而不全面；选项C只约束根结点不够；选项D和E含左链时两种顺序相反，故选F。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q006",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 6,
+    "stem": "以下序列不是堆的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "(100,85,98,77,80,60,82,40,20,10,66)"
+      },
+      {
+        "key": "B",
+        "text": "(100,98,85,82,80,77,66,60,40,20,10)"
+      },
+      {
+        "key": "C",
+        "text": "(10,20,40,60,66,77,80,82,85,98,100)"
+      },
+      {
+        "key": "D",
+        "text": "(100,85,40,77,80,60,66,98,82,10,20)"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "(100,85,40,77,80,60,66,98,82,10,20)",
+    "translation": "",
+    "explanation": "按完全二叉树编号逐个检验双亲与孩子的大小关系。选项A中 $100\\ge 85,98$、$85\\ge 77,80$、$98\\ge 60,82$、$77\\ge 40,20$、$80\\ge 10,66$，是大顶堆；选项B逐层递减，是大顶堆；选项C逐层递增，是小顶堆。选项D中第三个元素 $40$ 的孩子为 $60$ 和 $66$，既违反大顶堆的双亲不小于孩子，又因根为 $100$ 不可能为小顶堆，故不是堆，选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q007",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 7,
+    "stem": "已知 $a_1<a_2<a_3$，按照不同的顺序输入 $a_1$，$a_2$ 和 $a_3$，能建立（ ）棵不同的二叉排序树。",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "5"
+      },
+      {
+        "key": "D",
+        "text": "6"
+      },
+      {
+        "key": "E",
+        "text": "不确定"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "5",
+    "translation": "",
+    "explanation": "三个关键字共 $3!=6$ 种输入顺序，其中以 $a_2$ 为根的两种顺序（$a_2,a_1,a_3$ 与 $a_2,a_3,a_1$）都生成根为 $a_2$、左右孩子为 $a_1$ 和 $a_3$ 的平衡树，其余四种顺序各生成一棵不同形态的树：右斜链、根 $a_1$ 右接 $a_3$ 再左接 $a_2$、根 $a_3$ 左接 $a_1$ 再右接 $a_2$、左斜链。去重后共 $5$ 种，即卡特兰数 $C_3=5$，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q008",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 8,
+    "stem": "下列关于查找算法描述正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "分块查找的过程中不能使用二分查找"
+      },
+      {
+        "key": "B",
+        "text": "动态查找可以在被查集合中插入新的元素"
+      },
+      {
+        "key": "C",
+        "text": "m 阶 B-树中，具有 k 个关键字的非叶子结点包含 k 个子结点"
+      },
+      {
+        "key": "D",
+        "text": "m 阶 B+树中，具有 k 个关键字的非叶子结点包含 k+1 个子结点"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "动态查找可以在被查集合中插入新的元素",
+    "translation": "",
+    "explanation": "选项A错误，分块查找的索引部分可以用二分查找，块内有序时也可二分，“不能”过于绝对；选项B正确，动态查找表的特点就是支持插入和删除；选项C错误，B-树中 $k$ 个关键字对应 $k+1$ 棵子树；选项D错误，按教材口径 B+树非叶子结点的关键字个数等于子树个数，而不是 $k+1$。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q009",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 9,
+    "stem": "在线索二叉树中，结点（*p）没有右子树的充要条件是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "p->rchild==NULL"
+      },
+      {
+        "key": "B",
+        "text": "p->RTag==1 && p->rchild==NULL"
+      },
+      {
+        "key": "C",
+        "text": "p->RTag==1"
+      },
+      {
+        "key": "D",
+        "text": "以上都不对"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "p->RTag==1",
+    "translation": "",
+    "explanation": "线索二叉树用标志区分指针性质：右标志为 $1$ 表示右指针是后继线索，此时必无右子树；为 $0$ 表示指向右孩子。选项A在有非空后继线索时失效；选项B多加了指针为空的条件，只覆盖线索为空的尾结点情形；故充要条件就是右标志为 $1$，选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q010",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 10,
+    "stem": "下列选项中，不可能是快速排序第 2 趟排序结果的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1, 3, 5, 4, 6, 7, 8"
+      },
+      {
+        "key": "B",
+        "text": "1, 7, 5, 6, 4, 3, 8"
+      },
+      {
+        "key": "C",
+        "text": "3, 1, 5, 4, 7, 6, 8"
+      },
+      {
+        "key": "D",
+        "text": "4, 1, 3, 5, 7, 6, 8"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "3,1,5,4,7,6,8",
+    "translation": "",
+    "explanation": "快速排序每趟确定的枢轴必落在最终有序位置，且左侧元素都更小、右侧元素都更大。全体从小到大应为 1,3,4,5,6,7,8。选项C中只有末尾的 $8$ 满足左侧全小、位置即最终位置，其余每个元素都不满足枢轴划分条件（例如 $3$ 右侧含更小的 $1$，$5$ 右侧含更小的 $4$，$7$ 右侧含更小的 $6$）。两趟至少应固定两个枢轴，只固定一个不可能，故选C。其余三项各有两个合法枢轴：选项A如 $1$ 和 $3$，选项B如 $1$ 和 $8$，选项D如 $5$ 和 $8$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q011",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 11,
+    "stem": "关于图的存储结构，以下说法（ ）是正确的。\n（1）使用邻接矩阵存储一个图时，在不考虑压缩存储的情况下，所占用的存储空间大小只与图中的顶点数有关，与边数无关\n（2）邻接表只用于有向图的存储，邻接矩阵适用于有向图和无向图\n（3）若一个有向图的邻接矩阵，对角线以下元素都为 0，则该图的拓扑序列一定存在\n（4）若存储无向图的邻接矩阵是对称的，只需存储邻接矩阵的下（或上）三角部分即可",
+    "options": [
+      {
+        "key": "A",
+        "text": "（1）（2）（4）"
+      },
+      {
+        "key": "B",
+        "text": "（1）（3）（4）"
+      },
+      {
+        "key": "C",
+        "text": "（1）（4）"
+      },
+      {
+        "key": "D",
+        "text": "（1）（2）（3）（4）"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "（1）（3）（4）",
+    "translation": "",
+    "explanation": "命题（1）对，不压缩时邻接矩阵恒占 $n^2$ 个单元，只与顶点数有关；命题（2）错，邻接表同样适用于无向图；命题（3）对，对角线以下全为 $0$ 说明所有边都由小编号顶点指向大编号顶点，不存在回路，按编号即可得到拓扑序列；命题（4）对，无向图矩阵对称，存一半即可。成立的是（1）（3）（4），故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q012",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 12,
+    "stem": "在含有 $n$ 个顶点和 $e$ 条边的无向图的邻接矩阵中，零元素的个数为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$e$"
+      },
+      {
+        "key": "B",
+        "text": "$2e$"
+      },
+      {
+        "key": "C",
+        "text": "$n^2-e$"
+      },
+      {
+        "key": "D",
+        "text": "$n^2-2e$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$n^2-2e$",
+    "translation": "",
+    "explanation": "邻接矩阵共有 $n^2$ 个元素，无向图的每条边在矩阵中对称出现两个 $1$，共 $2e$ 个 $1$，其余全为 $0$，故零元素为 $n^2-2e$，选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q013",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 13,
+    "stem": "若将 $n$ 个顶点 $e$ 条边的有向图采用邻接表存储，则拓扑排序算法的时间复杂度是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$O(n)$"
+      },
+      {
+        "key": "B",
+        "text": "$O(n^2)$"
+      },
+      {
+        "key": "C",
+        "text": "$O(n+e)$"
+      },
+      {
+        "key": "D",
+        "text": "$O(n*e)$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$O(n+e)$",
+    "translation": "",
+    "explanation": "邻接表下每个顶点恰入队出队一次，代价为 $O(n)$；每条边在删除其起点时恰被扫描一次，代价为 $O(e)$。合计 $O(n+e)$，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q014",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 14,
+    "stem": "以下叙述正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "线性表的顺序存储结构可以随机访问任一数据元素"
+      },
+      {
+        "key": "B",
+        "text": "线性表的链式存储结构可以随机访问任一数据元素"
+      },
+      {
+        "key": "C",
+        "text": "线性表的顺序存储结构插入、删除操作不需要移动数据元素"
+      },
+      {
+        "key": "D",
+        "text": "线性表的链式存储结构数据元素的物理顺序与逻辑顺序相同"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "线性表的顺序存储结构可以随机访问任一数据元素",
+    "translation": "",
+    "explanation": "顺序表用连续地址加下标可直接定位，故选项A对；链表必须从头指针顺链查找，不支持随机访问，故选项B错；顺序表插入删除需移动后继元素，故选项C错；链表结点靠指针链接，物理上不必连续，故选项D错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q015",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 15,
+    "stem": "（10 分）已知树的先根遍历序列为：EAFGBHDC，后根遍历序列为：FABDHGCE，（1）画出相应的树，并简要说明原理。（2）给出该树的双亲表示法。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "树根为 E，E 的孩子依次为 A、G、C；A 的孩子为 F；G 的孩子依次为 B、H；H 的孩子为 D；C、B、F、D 为叶子。双亲表为 E(-1)、A(E)、F(A)、G(E)、B(G)、H(G)、D(H)、C(E)。",
+    "translation": "",
+    "explanation": "先根序列首元素与后根序列尾元素都是根 E。把先根去掉 E 后、后根去掉 E 前的序列按“同一子树结点集合相同”切分：先根子段 AF 与后根子段 FA 集合同为第一棵子树；先根子段 GBHD 与后根子段 BDHG 集合同为第二棵子树；剩余 C 自成第三棵子树，故 E 有三个孩子 A、G、C。递归切分：A 的子树含 F 且 F 为叶子；G 的子树先根为 BHD、后根为 BDH，可再切为 B 与 HD，即 G 的孩子为 B 和 H，H 的孩子为 D。验证先根为 E-A-F-G-B-H-D-C，后根为 F-A-B-D-H-G-C-E，与题面一致。\n\n双亲表示法（下标从 0 起，-1 表示无双亲）：\n\n| 下标 | 结点 | 双亲下标 | 双亲 |\n| --- | --- | --- | --- |\n| 0 | E | -1 | 无 |\n| 1 | A | 0 | E |\n| 2 | F | 1 | A |\n| 3 | G | 0 | E |\n| 4 | B | 3 | G |\n| 5 | H | 3 | G |\n| 6 | D | 5 | H |\n| 7 | C | 0 | E |",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q016",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 16,
+    "stem": "（10 分）设字符 a，b，c，d，e，f 权值依次为 34，5，12，23，8，18，（1）画出哈夫曼算法构造的哈夫曼树。（2）给出各个字符的哈夫曼编码。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "一种哈夫曼编码为 a:11，b:1010，c:100，d:01，e:1011，f:00（左右子树可互换，满足前缀性且加权路径长最短即对）。",
+    "translation": "",
+    "explanation": "每次取两个最小权合并。小权放左孩子记 0，大权放右孩子记 1，过程为：5(b)与 8(e)合并得 13；12(c)与 13 合并得 25；18(f)与 23(d)合并得 41；25 与 34(a)合并得 59；41 与 59 合并得根 100。树形如下（括号内为权值）：\n\n```text\n            100\n           /   \\\n        41      59\n       / \\     / \\\n     18  23  25  34\n     f   d  / \\   a\n          12  13\n          c  / \\\n             5  8\n             b  e\n```\n\n从根到叶子记录 0/1 即得上式编码。加权路径长为 $34\\times2+5\\times4+12\\times3+23\\times2+8\\times4+18\\times2=238$，各编码互不为前缀，合并顺序与左右标注不同时编码形式可变但长度分布相同。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q017",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 17,
+    "stem": "（10 分）设一组记录的关键字为 {127, 46, 514, 38, 277, 111, 488, 425, 370}，按不减序排序。（1）分别给出基数排序（低位优先）和直接插入排序的第一趟和第二趟排序结果。（2）给出希尔排序（$d_1=3$）的第一趟排序结果。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "基数第一趟为 370,111,514,425,46,127,277,38,488，第二趟为 111,514,425,127,38,46,370,277,488；直接插入第一趟为 46,127,514,38,277,111,488,425,370，第二趟为 46,127,514,38,277,111,488,425,370；希尔 $d_1=3$ 第一趟为 38,46,111,127,277,370,488,425,514。",
+    "translation": "",
+    "explanation": "基数排序低位优先先按个位稳定分配：个位 0 到 8 依次为 370、111、514、425、46、127 与 277、38 与 488，得第一趟。再对该结果按十位稳定分配：十位 1 为 111 与 514，十位 2 为 425 与 127，十位 3 为 38，十位 4 为 46，十位 7 为 370 与 277，十位 8 为 488，得第二趟。\n\n直接插入排序第一趟把第二个关键字 46 插入有序段 [127] 之前，得 46,127 开头；第二趟把 514 与 46,127 比较后留在原位，前三个有序而全序列形式不变。\n\n希尔排序取增量 3 分三组：位置 1,4,7 为 127,38,488，组内排序得 38,127,488；位置 2,5,8 为 46,277,425，已有序；位置 3,6,9 为 514,111,370，组内排序得 111,370,514。按原位置回填即得第一趟结果。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q018",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 18,
+    "stem": "（10 分）设散列表为 HT[13]，散列函数为 $H(key)=key\\%13$。用线性探查再散列法解决冲突，对下列关键码序列 14，15，27，40，18，13，31，39 构造散列表。（1）请画出相应的散列表，（2）计算等概率下查找成功的平均查找长度。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "散列表为 0:13，1:14，2:15，3:27，4:40，5:18，6:31，7:39，8~12 为空；等概率查找成功平均查找长度为 $21/8=2.625$。",
+    "translation": "",
+    "explanation": "逐个散列并线性探查：14 余 1 入 1；15 余 2 入 2；27 余 1 碰 1、2 后入 3，比较 3 次；40 余 1 碰 1、2、3 后入 4，比较 4 次；18 余 5 入 5；13 余 0 入 0；31 余 5 碰 5 后入 6，比较 2 次；39 余 0 碰 0 至 6 后入 7，比较 8 次。各关键字比较次数依次为 1,1,3,4,1,1,2,8，总和 21，除以 8 得 $2.625$。\n\n| 下标 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 关键字 | 13 | 14 | 15 | 27 | 40 | 18 | 31 | 39 | 空 | 空 | 空 | 空 | 空 |",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q019",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 19,
+    "stem": "（12 分）设有一个 AOE 网如下图所示，图中顶点代表事件，边上的权代表活动的持续时间，请回答下列问题。（1）求每个活动的最早开始时间 $e$ 和最迟开始时间 $l$。（2）求此工程的关键路径。[原卷附图：AOE 网，顶点 A~F，边为 a1=5(A→B)、a2=4(A→C)、a3=4(B→D)、a4=5(B→E)、a5=6(C→D)、a6=5(C→F)、a7=4(D→F)、a8=3(E→F)]\n![原卷附图](./banks/general/img/general-lingshui-ds/exam-2022-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最早与最迟开始时间为 a1(0,1)、a2(0,0)、a3(5,6)、a4(5,6)、a5(4,4)、a6(4,9)、a7(10,10)、a8(10,11)；关键路径为 A→C→D→F（a2、a5、a7），工期 14。",
+    "translation": "",
+    "explanation": "先求事件最早发生时间：$ve(A)=0$，$ve(B)=5$，$ve(C)=4$，$ve(D)=\\max(5+4,4+6)=10$，$ve(E)=5+5=10$，$ve(F)=\\max(10+4,10+3,4+5)=14$。再逆向求最迟发生时间：$vl(F)=14$，$vl(E)=11$，$vl(D)=10$，$vl(C)=\\min(10-6,14-5)=4$，$vl(B)=\\min(10-4,11-5)=6$，$vl(A)=\\min(6-5,4-4)=0$。活动 $e$ 取尾事件最早时间，$l$ 取头事件最迟时间减持续时间，计算得上表。其中 $e=l$ 的活动 a2、a5、a7 组成从 A 到 F 的最长路径 $4+6+4=14$，其余路径长均为 13 或 9，故关键路径唯一为 A→C→D→F。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q020",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 20,
+    "stem": "（10 分）对于下面所示的连通图，用克鲁斯卡尔算法求最小生成树，（1）画出克鲁斯卡尔算法求出的最小生成树；（2）给出克鲁斯卡尔算法求最小生成树时的加边顺序；（3）简述克鲁斯卡尔算法求最小生成树的过程。（3:3:4）[原卷附图：7 顶点连通图，边权为 V4-V6=2、V2-V4=3、V1-V3=4、V2-V3=4、V1-V2=5、V3-V4=5、V2-V5=6、V4-V5=7、V5-V6=8、V6-V7=8、V5-V7=9、V3-V6=11]\n![原卷附图](./banks/general/img/general-lingshui-ds/exam-2022-02.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "加边顺序为 (V4,V6)=2、(V2,V4)=3、(V1,V3)=4、(V2,V3)=4、(V2,V5)=6、(V6,V7)=8；最小生成树由这 6 条边组成，总权 27。",
+    "translation": "",
+    "explanation": "克鲁斯卡尔算法先把边按权递增排序，再依次检查：若边两端分属不同连通分量则加入，否则舍去，直到选出 $n-1$ 条边。本题排序后依次选中权 2 和权 3 的边；两条权 4 的边分别连接新分量而先后入选（顺序可互换）；权 5 的 (V1,V2) 与 (V3,V4) 因两端已连通舍去；权 6 的 (V2,V5) 把 V5 并入；权 7 的 (V4,V5) 与权 8 的 (V5,V6) 已连通舍去；权 8 的 (V6,V7) 把 V7 并入，此时 6 条边连通 7 个顶点，算法结束，总权为 $2+3+4+4+6+8=27$。最小生成树即上述 6 条边构成的无环连通子图。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-ds-exam-2022-q021",
+    "category": "general-lingshui-ds",
+    "groupId": "general-lingshui-ds-exam-2022",
+    "groupTitle": "2022 年期末真题",
+    "numberInGroup": 21,
+    "stem": "三、算法设计题（共 1 题，共 10 分）设有两个单链表，其中一个单链表的结点数据递增有序且无重复数据，另一个单链表的结点数据递减有序且无重复数据。请设计一个空间复杂度为 $O(1)$ 的算法，将两个单链表合并为一个递增有序的单链表，并要求合并后的链表中无重复数据。链表结点及链表的类定义如下所示。\n```cpp\nclass Node{\npublic:\nint data;\nNode* next;\n};\nclass List{\npublic:\nNode* head;\n.......\n};\n```\n（1）描述算法基本思想。（2）通过 C 或 C++实现该算法，并给出必要的注释。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "先就地逆置递减表使其递增，再二路归并两个递增表并在值相等时删去一个重复结点，全程只用常数个指针，空间 $O(1)$，时间 $O(m+n)$。",
+    "translation": "",
+    "explanation": "基本思想分两步。第一步把递减表的指针逐个反转，得到递增表，只用三个指针完成逆置。第二步同时扫描两个递增表的剩余结点，每次把较小者接到结果尾部；若两者相等则接一个、释放另一个，保证去重；一表取空后把另一表剩余部分直接接上。所有操作都复用原结点，不开新数组。\n\n```cpp\n// 就地逆置单链表，返回新表头；只用常数个指针\nNode* reverseList(Node* head) {\n    Node* prev = nullptr;   // 已反转部分头\n    Node* cur = head;       // 待反转结点\n    while (cur != nullptr) {\n        Node* nxt = cur->next; // 暂存后继\n        cur->next = prev;      // 反转一个指针\n        prev = cur;\n        cur = nxt;\n    }\n    return prev;\n}\n\n// 合并两个递增无重复链表并去重，复用原结点，返回合并表头\nNode* mergeAscDedup(Node* h1, Node* h2) {\n    Node dummy;             // 哑头，简化首结点处理\n    dummy.next = nullptr;\n    Node* tail = &dummy;    // 结果表尾\n    while (h1 != nullptr && h2 != nullptr) {\n        if (h1->data < h2->data) {\n            tail->next = h1; // 取较小者\n            h1 = h1->next;\n            tail = tail->next;\n        } else if (h1->data > h2->data) {\n            tail->next = h2;\n            h2 = h2->next;\n            tail = tail->next;\n        } else {\n            // 值相等：保留 h1，释放 h2 的重复结点\n            tail->next = h1;\n            h1 = h1->next;\n            Node* dup = h2;\n            h2 = h2->next;\n            delete dup;\n            tail = tail->next;\n        }\n    }\n    // 接上剩余部分（至多一表非空）\n    tail->next = (h1 != nullptr) ? h1 : h2;\n    return dummy.next;\n}\n\n// L1 递增，L2 递减：合并后存入 L1，L2 置空\nvoid mergeLists(List& L1, List& L2) {\n    L2.head = reverseList(L2.head);              // 递减转递增\n    L1.head = mergeAscDedup(L1.head, L2.head);   // 归并去重\n    L2.head = nullptr;                           // 避免悬挂\n}\n```\n\n逆置与归并各扫描一次链表，时间与结点总数成正比，额外空间只有若干指针，满足 $O(1)$ 要求；相等分支删一留一，保证结果递增且无重复。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022 年期末真题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

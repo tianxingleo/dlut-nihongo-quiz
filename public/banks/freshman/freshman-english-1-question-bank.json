@@ -1,0 +1,3106 @@
+[
+  {
+    "id": "freshman-english-1-selftest-unit-1-q001",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 1,
+    "stem": "What can we infer about the future role of voice assistants from Unit 1's reading?",
+    "options": [
+      {
+        "key": "A",
+        "text": "They will become more deeply integrated into daily life, especially for accessibility."
+      },
+      {
+        "key": "B",
+        "text": "They will only work in English."
+      },
+      {
+        "key": "C",
+        "text": "They will disappear soon."
+      },
+      {
+        "key": "D",
+        "text": "They will replace schools."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "They will become more deeply integrated into daily life, especially for accessibility.",
+    "translation": "",
+    "explanation": "课文指出语音助手将更深入地融入日常生活，特别是在无障碍方面。B项错在只支持英文，C项与发展趋势相反，D项错在取代学校。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q002",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 2,
+    "stem": "In the book 《管子·霸言》(Unit 1), \"霸王之所始也，以人为本\" most closely means that the foundation of hegemons is ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "people"
+      },
+      {
+        "key": "B",
+        "text": "military power"
+      },
+      {
+        "key": "C",
+        "text": "wealth"
+      },
+      {
+        "key": "D",
+        "text": "geography"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "people",
+    "translation": "",
+    "explanation": "“以人为本”意为以人作为根本，所以霸业的基础是人。军事、财富、地利都不是该句强调的根本。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q003",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 3,
+    "stem": "Which detail in Unit 1's reading most strongly supports the claim that voice assistants help users gain independence?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Voice assistants can read messages aloud."
+      },
+      {
+        "key": "B",
+        "text": "Voice assistants are produced by tech companies."
+      },
+      {
+        "key": "C",
+        "text": "Voice assistants are available 24/7."
+      },
+      {
+        "key": "D",
+        "text": "Users can control lights and doors by themselves without a caregiver."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Users can control lights and doors by themselves without a caregiver.",
+    "translation": "",
+    "explanation": "D项“无需看护、自己控制灯和门”最直接体现独立性。A项只是朗读功能，B项讲生产方，C项讲全天候可用，都不如D项有力。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q004",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 4,
+    "stem": "What is the author's main idea in the conclusion of Unit 1's reading?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Voice assistants are too expensive for most families."
+      },
+      {
+        "key": "B",
+        "text": "Developers must consider real-life user experiences and everyone shares responsibility for digital accessibility."
+      },
+      {
+        "key": "C",
+        "text": "Voice assistants will soon replace all caregivers."
+      },
+      {
+        "key": "D",
+        "text": "Only people with hearing impairments benefit from voice assistants."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Developers must consider real-life user experiences and everyone shares responsibility for digital accessibility.",
+    "translation": "",
+    "explanation": "结论强调开发者须考虑真实用户体验，数字无障碍是共同责任。A项谈价格，C项说取代全部看护，D项把受益者限定为听障人士，都与结论不符。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q005",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 5,
+    "stem": "According to Unit 1's reading, voice assistants can help people with disabilities in three main areas: safety, household skills, and ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "social networking"
+      },
+      {
+        "key": "B",
+        "text": "medication management"
+      },
+      {
+        "key": "C",
+        "text": "travel booking"
+      },
+      {
+        "key": "D",
+        "text": "entertainment"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "medication management",
+    "translation": "",
+    "explanation": "课文列出的三大帮助领域是安全、家务技能和用药管理。社交、旅行预订、娱乐均不在此列。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q006",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 6,
+    "stem": "Which of the following is a noun form related to the verb \"empower\" in Unit 1?",
+    "options": [
+      {
+        "key": "A",
+        "text": "empowering"
+      },
+      {
+        "key": "B",
+        "text": "empowers"
+      },
+      {
+        "key": "C",
+        "text": "empowerment"
+      },
+      {
+        "key": "D",
+        "text": "empowerful"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "empowerment",
+    "translation": "",
+    "explanation": "empowerment 是动词 empower 的名词形式，意为“赋权”。A项是动名词/现在分词，B项是三单形式，D项是不存在的拼写。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q007",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 7,
+    "stem": "Unit 1's reading mentions that voice assistants may sometimes misunderstand the user's intent. The author's tone toward this limitation is ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "completely pessimistic"
+      },
+      {
+        "key": "B",
+        "text": "balanced and cautiously optimistic"
+      },
+      {
+        "key": "C",
+        "text": "humorous"
+      },
+      {
+        "key": "D",
+        "text": "dismissive"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "balanced and cautiously optimistic",
+    "translation": "",
+    "explanation": "作者承认局限但整体肯定其价值，语气平衡且谨慎乐观。A项完全悲观、D项轻视都不符合，C项幽默也非本文语气。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q008",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 8,
+    "stem": "In Unit 1, the word \"empower\" in \"How Voice Assistants Are Empowering Independent Living for Individuals with Disabilities\" most nearly means ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "prevent"
+      },
+      {
+        "key": "B",
+        "text": "replace"
+      },
+      {
+        "key": "C",
+        "text": "question"
+      },
+      {
+        "key": "D",
+        "text": "give power or ability to"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "give power or ability to",
+    "translation": "",
+    "explanation": "empower 意为“赋予能力”，与D项一致。A项阻止、B项取代、C项质疑都与原意相反或无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q009",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 9,
+    "stem": "Which of the following is the FIRST step in identifying the main idea of a paragraph in Unit 1?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Translate the paragraph word by word."
+      },
+      {
+        "key": "B",
+        "text": "Look at the title of the textbook only."
+      },
+      {
+        "key": "C",
+        "text": "Count the number of words."
+      },
+      {
+        "key": "D",
+        "text": "Identify the topic (subject) of the paragraph."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Identify the topic (subject) of the paragraph.",
+    "translation": "",
+    "explanation": "找主旨的第一步是确定段落的话题（主题）。逐词翻译、只看书名、数字数都不是正确步骤。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q010",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 10,
+    "stem": "In Unit 1, a topic sentence is most often located ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "in the bibliography"
+      },
+      {
+        "key": "B",
+        "text": "randomly in the middle"
+      },
+      {
+        "key": "C",
+        "text": "at the beginning or the end of a paragraph"
+      },
+      {
+        "key": "D",
+        "text": "only in the very last word"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "at the beginning or the end of a paragraph",
+    "translation": "",
+    "explanation": "主题句最常出现在段首或段尾。参考文献、随机中间、只在最后一个词都不符合常规。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q011",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 11,
+    "stem": "The ancient Chinese ruler Guan Zhong lived during which historical period?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tang Dynasty"
+      },
+      {
+        "key": "B",
+        "text": "Qing Dynasty"
+      },
+      {
+        "key": "C",
+        "text": "Spring and Autumn period"
+      },
+      {
+        "key": "D",
+        "text": "Ming Dynasty"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Spring and Autumn period",
+    "translation": "",
+    "explanation": "管仲是春秋时期齐国名相。唐、清、明三代与史实不符。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q012",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 12,
+    "stem": "Which of the following best describes the technique of \"identifying the main idea\" taught in Unit 1?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Looking for a general statement that covers all specific supporting details."
+      },
+      {
+        "key": "B",
+        "text": "Looking for the longest sentence in the paragraph."
+      },
+      {
+        "key": "C",
+        "text": "Reading only the first word of each paragraph."
+      },
+      {
+        "key": "D",
+        "text": "Counting the number of examples."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Looking for a general statement that covers all specific supporting details.",
+    "translation": "",
+    "explanation": "主旨是能涵盖所有具体支撑细节的概括性陈述。找最长句、只读首词、数例子数量都不是找主旨的方法。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q013",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 13,
+    "stem": "In Unit 1's Chinese Culture passage, Guan Zhong told Qi Huan Gong that the cause of overlordship depends mainly on ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "military strength"
+      },
+      {
+        "key": "B",
+        "text": "geographical advantage"
+      },
+      {
+        "key": "C",
+        "text": "the management of people and talents"
+      },
+      {
+        "key": "D",
+        "text": "wealth from trade"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "the management of people and talents",
+    "translation": "",
+    "explanation": "管仲告诉齐桓公，霸业主要依靠对人与人才的管理。军事、地利、贸易财富都不是文中强调的要点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q014",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 14,
+    "stem": "Which of the following modern concepts echoes the spirit of \"以人为本\" in Unit 1?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Talent-first strategy"
+      },
+      {
+        "key": "B",
+        "text": "Profit-first management"
+      },
+      {
+        "key": "C",
+        "text": "Eco-first growth only"
+      },
+      {
+        "key": "D",
+        "text": "People-centered development"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "People-centered development",
+    "translation": "",
+    "explanation": "“以人为本”对应现代的“以人民为中心的发展”理念。人才优先只是其一面，利润优先和唯生态增长都偏离原意。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q015",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 15,
+    "stem": "In Unit 1, \"voice-activated\" and \"voice-driven\" are best described as ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "antonyms"
+      },
+      {
+        "key": "B",
+        "text": "synonyms"
+      },
+      {
+        "key": "C",
+        "text": "always negative"
+      },
+      {
+        "key": "D",
+        "text": "unrelated"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "synonyms",
+    "translation": "",
+    "explanation": "两词都表示“由语音控制/驱动”，互为近义词。A项反义词、D项无关都不对，C项“总是贬义”也不成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q016",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 16,
+    "stem": "When using the \"Listening for General Information\" strategy in Unit 1, which question should you try to answer while listening?",
+    "options": [
+      {
+        "key": "A",
+        "text": "How many syllables are in each sentence?"
+      },
+      {
+        "key": "B",
+        "text": "What is the subject of the passage and what does the speaker think about it?"
+      },
+      {
+        "key": "C",
+        "text": "What is every word in the passage?"
+      },
+      {
+        "key": "D",
+        "text": "What is the exact grammatical structure of each sentence?"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "What is the subject of the passage and what does the speaker think about it?",
+    "translation": "",
+    "explanation": "听大意时应抓住主题和说话人观点。数音节、听清每个词、分析每个句子语法结构都违背抓大意的原则。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q017",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 17,
+    "stem": "When practicing \"Listening for General Information\" in Unit 1, it is most helpful to focus on ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "background music"
+      },
+      {
+        "key": "B",
+        "text": "key nouns and verbs that carry meaning"
+      },
+      {
+        "key": "C",
+        "text": "every filler word (\"um,\" \"uh\")"
+      },
+      {
+        "key": "D",
+        "text": "the speaker's accent only"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "key nouns and verbs that carry meaning",
+    "translation": "",
+    "explanation": "抓大意应关注承载意义的关键名词和动词。背景音乐、填充词、只听口音都无助于理解大意。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q018",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 18,
+    "stem": "Which of the following is the correct meaning of the phrase \"pave the way for\" as it appears in Unit 1's reading?",
+    "options": [
+      {
+        "key": "A",
+        "text": "create conditions that make something possible"
+      },
+      {
+        "key": "B",
+        "text": "force someone to move"
+      },
+      {
+        "key": "C",
+        "text": "block the path of"
+      },
+      {
+        "key": "D",
+        "text": "walk along the road"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "create conditions that make something possible",
+    "translation": "",
+    "explanation": "pave the way for 意为“为……铺平道路、创造条件”。B项强迫移动、C项挡路、D项沿路走都是按字面误解。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q019",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 19,
+    "stem": "The phrase \"以人为本\" (People-Oriented) discussed in Unit 1 is originally recorded in which classical Chinese book?",
+    "options": [
+      {
+        "key": "A",
+        "text": "《史记》(Records of the Grand Historian)"
+      },
+      {
+        "key": "B",
+        "text": "《管子·霸言》(Guan Zi · Ba Yan)"
+      },
+      {
+        "key": "C",
+        "text": "《道德经》(Dao De Jing)"
+      },
+      {
+        "key": "D",
+        "text": "《论语》(Analects of Confucius)"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "《管子·霸言》(Guan Zi · Ba Yan)",
+    "translation": "",
+    "explanation": "“霸王之所始也，以人为本”出自《管子·霸言》。史记、道德经、论语都不是该语的出处。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q020",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 20,
+    "stem": "The word \"accessibility\" in the context of Unit 1 most nearly means ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "a legal document"
+      },
+      {
+        "key": "B",
+        "text": "an emergency call"
+      },
+      {
+        "key": "C",
+        "text": "the quality of being easy to approach or use"
+      },
+      {
+        "key": "D",
+        "text": "something that is hard to reach"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "the quality of being easy to approach or use",
+    "translation": "",
+    "explanation": "accessibility 指“易接近、易使用的特性”，即无障碍性。法律文件、紧急呼叫、难以到达之物都不符合。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q021",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 21,
+    "stem": "Which of the following statements about voice assistants for the disabled are TRUE according to Unit 1's reading?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "They can provide visual cues such as flashing lights for medication reminders."
+      },
+      {
+        "key": "B",
+        "text": "They can directly dial 911 in an emergency."
+      },
+      {
+        "key": "C",
+        "text": "They can read messages aloud and convert talk to text."
+      },
+      {
+        "key": "D",
+        "text": "They can relay an emergency message to a programmed contact via Wi-Fi calling."
+      }
+    ],
+    "answerKey": "ACD",
+    "answerText": "They can provide visual cues such as flashing lights for medication reminders. / They can read messages aloud and convert talk to text. / They can relay an emergency message to a programmed contact via Wi-Fi calling.",
+    "translation": "",
+    "explanation": "课文提到闪灯服药提醒、朗读与语音转文字、经无线网络呼叫向预设联系人转发求救信息。B项直接拨打911不符合课文说法，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q022",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 22,
+    "stem": "According to Unit 1's Chinese Culture section, in modern society \"People-Oriented\" emphasizes which of the following?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "Enterprises focus on talent training and employee welfare."
+      },
+      {
+        "key": "B",
+        "text": "Cultural creation serves the spiritual needs of the people."
+      },
+      {
+        "key": "C",
+        "text": "Government respects citizens' rights and freedom."
+      },
+      {
+        "key": "D",
+        "text": "Economic growth is the only goal."
+      }
+    ],
+    "answerKey": "ABC",
+    "answerText": "Enterprises focus on talent training and employee welfare. / Cultural creation serves the spiritual needs of the people. / Government respects citizens' rights and freedom.",
+    "translation": "",
+    "explanation": "现代“以人为本”体现在企业重人才与员工福利、文化创作服务人民精神需求、政府尊重公民权利自由。D项把经济增长当成唯一目标，与该理念相悖。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q023",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 23,
+    "stem": "Which of the following pairs of words from Unit 1 are near-synonyms?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "emergency / crisis"
+      },
+      {
+        "key": "B",
+        "text": "speech / silence"
+      },
+      {
+        "key": "C",
+        "text": "barrier / obstacle"
+      },
+      {
+        "key": "D",
+        "text": "independence / autonomy"
+      }
+    ],
+    "answerKey": "ACD",
+    "answerText": "emergency / crisis / barrier / obstacle / independence / autonomy",
+    "translation": "",
+    "explanation": "紧急—危机、障碍—阻碍、独立—自主都是近义关系。B项言语与沉默是反义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q024",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 24,
+    "stem": "Which of the following are good clue words that often signal a main idea in an English paragraph?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "for example"
+      },
+      {
+        "key": "B",
+        "text": "first, second, third"
+      },
+      {
+        "key": "C",
+        "text": "certain kinds of behavior can quickly..."
+      },
+      {
+        "key": "D",
+        "text": "in general / in fact / the most important"
+      }
+    ],
+    "answerKey": "CD",
+    "answerText": "certain kinds of behavior can quickly... / in general / in fact / the most important",
+    "translation": "",
+    "explanation": "C项概括性陈述和D项总括类提示语常引出主旨。A项举例和B项列举顺序通常引出细节而非主旨，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q025",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 25,
+    "stem": "Which of the following are examples of \"household tasks\" that voice assistants can help with, according to Unit 1?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "Setting timers and alarms"
+      },
+      {
+        "key": "B",
+        "text": "Creating shopping lists"
+      },
+      {
+        "key": "C",
+        "text": "Controlling smart lights and thermostats"
+      },
+      {
+        "key": "D",
+        "text": "Writing a novel"
+      }
+    ],
+    "answerKey": "ABC",
+    "answerText": "Setting timers and alarms / Creating shopping lists / Controlling smart lights and thermostats",
+    "translation": "",
+    "explanation": "定闹钟、列购物单、控制智能灯和恒温器都属于课文中的家务任务。写小说不属于此类，故排除D项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q026",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 26,
+    "stem": "Which of the following are effective pre-listening strategies for \"Listening for General Information\" (Unit 1)?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "Activate relevant background knowledge."
+      },
+      {
+        "key": "B",
+        "text": "Memorize the entire script in advance."
+      },
+      {
+        "key": "C",
+        "text": "Read the questions before listening."
+      },
+      {
+        "key": "D",
+        "text": "Predict the topic from the title."
+      }
+    ],
+    "answerKey": "ACD",
+    "answerText": "Activate relevant background knowledge. / Read the questions before listening. / Predict the topic from the title.",
+    "translation": "",
+    "explanation": "激活背景知识、听前读题、由标题预测话题都是有效策略。提前背下全文既不现实也不必要，故排除B项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q027",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 27,
+    "stem": "Which of the following words from Unit 1 are matched correctly with their Chinese meanings?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "prescription — 处方"
+      },
+      {
+        "key": "B",
+        "text": "emergency — 紧急情况"
+      },
+      {
+        "key": "C",
+        "text": "mobility — 机动性"
+      },
+      {
+        "key": "D",
+        "text": "barrier — 障碍"
+      }
+    ],
+    "answerKey": "ABD",
+    "answerText": "prescription — 处方 / emergency — 紧急情况 / barrier — 障碍",
+    "translation": "",
+    "explanation": "处方、紧急情况、障碍三组搭配正确。mobility 在课文中指行动能力，“机动性”不是其准确对应，故排除C项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q028",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 28,
+    "stem": "Which of the following are mentioned in Unit 1's Chinese Culture section as modern expressions of \"People-Oriented\"?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cultural works serving the people's spiritual needs"
+      },
+      {
+        "key": "B",
+        "text": "Government respecting citizens' rights"
+      },
+      {
+        "key": "C",
+        "text": "Treating citizens as mere numbers"
+      },
+      {
+        "key": "D",
+        "text": "Companies caring for employees' well-being"
+      }
+    ],
+    "answerKey": "ABD",
+    "answerText": "Cultural works serving the people's spiritual needs / Government respecting citizens' rights / Companies caring for employees' well-being.",
+    "translation": "",
+    "explanation": "文化作品服务人民精神需求、政府尊重公民权利、企业关怀员工福祉都是文中现代“以人为本”的体现。把公民当数字与该理念相悖，故排除C项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q029",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 29,
+    "stem": "According to Unit 1's reading, voice assistants can never help with grocery delivery tasks.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "课文并未说语音助手绝不能协助食品杂货配送，never一词过于绝对，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q030",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 30,
+    "stem": "According to Unit 1, voice assistants are useful only for people with permanent disabilities.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "课文强调语音助手帮助各类残障人士及更广泛人群，only一词把范围限得过窄，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q031",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 31,
+    "stem": "When listening for general information, getting stuck on an unfamiliar word means you have failed to grasp the gist.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "听大意允许遇到生词时继续往下听，卡在一个词上不等于抓大意失败，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q032",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 32,
+    "stem": "In Unit 1's Chinese Culture section, \"People-Oriented\" is presented as identical to ancient Chinese slavery.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "“以人为本”强调以人为根本，与古代奴隶制完全对立，说两者等同是错误的。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q033",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 33,
+    "stem": "The Report to the 20th National Congress of the CPC quotes the idea of \"people-oriented\" development philosophy.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "二十大报告引用了以人民为中心的发展思想，该陈述符合课文内容。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q034",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 34,
+    "stem": "The Report to the 20th CPC National Congress explicitly mentions the people-centered development philosophy.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "二十大报告明确提到以人民为中心的发展思想，该陈述符合课文内容。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q035",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 35,
+    "stem": "Identifying the main idea of a paragraph usually means finding a sentence broad enough to cover all the supporting details.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "找主旨就是找能涵盖全部支撑细节的概括句，该陈述符合课文讲授的方法。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q036",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 36,
+    "stem": "In Unit 1, \"side effect\" refers to an additional, usually unwanted, effect of a medication.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "side effect 指药物的附加作用、通常是不良反应，该释义准确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q037",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 37,
+    "stem": "In Unit 1, the noun \"disability\" is used only in a medical sense.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "课文中 disability 还涉及独立生活和社会参与等含义，并非只用医学意义，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q038",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 38,
+    "stem": "When listening for general information, you should stop the audio at every unknown word.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "听大意应把握整体内容，不必每逢生词就停；频繁暂停会打断理解，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q039",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 39,
+    "stem": "The phrase \"on demand\" in Unit 1 means \"whenever it is needed or requested\".",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "on demand 意为“按需、一经要求”，该释义准确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-1-q040",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-1",
+    "groupTitle": "2026单元自测题 Unit 1",
+    "numberInGroup": 40,
+    "stem": "Unit 1 emphasizes that digital accessibility is a shared responsibility of developers, companies and society.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "课文强调数字无障碍是开发者、企业和社会的共同责任，该陈述正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-1.md",
+      "group": "2026单元自测题 Unit 1",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q001",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 1,
+    "stem": "What is the main function of a vision-guided system on an assembly line in Unit 2?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To print money"
+      },
+      {
+        "key": "B",
+        "text": "To cook food"
+      },
+      {
+        "key": "C",
+        "text": "To detect positions and orientations of parts and guide the robot's actions"
+      },
+      {
+        "key": "D",
+        "text": "To sing songs to workers"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "To detect positions and orientations of parts and guide the robot's actions",
+    "translation": "",
+    "explanation": "视觉引导系统的主要功能是检测零部件位置与方向并引导机器人动作。印钞、做饭、给工人唱歌都与课文无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q002",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 2,
+    "stem": "According to Unit 2, foreign 3D vision suppliers in China are mainly used for which function?",
+    "options": [
+      {
+        "key": "A",
+        "text": "detection (检测)"
+      },
+      {
+        "key": "B",
+        "text": "cooking"
+      },
+      {
+        "key": "C",
+        "text": "babysitting"
+      },
+      {
+        "key": "D",
+        "text": "weather forecasting"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "detection (检测)",
+    "translation": "",
+    "explanation": "课文指出国外三维视觉供应商在中国主要用于检测环节。做饭、照看小孩、天气预报均为干扰项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q003",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 3,
+    "stem": "According to Unit 2's Chinese Culture passage \"Localization Process Spirals Upward\", which segment of the machine vision industry chain is being substituted by domestic products first?",
+    "options": [
+      {
+        "key": "A",
+        "text": "from vision applications to cameras, light sources, lenses, industrial computers and chips (bottom-up)"
+      },
+      {
+        "key": "B",
+        "text": "only end-user products"
+      },
+      {
+        "key": "C",
+        "text": "only cameras"
+      },
+      {
+        "key": "D",
+        "text": "only software"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "from vision applications to cameras, light sources, lenses, industrial computers and chips (bottom-up)",
+    "translation": "",
+    "explanation": "国产替代从应用层自下而上推进，逐步覆盖相机、光源、镜头、工控机和芯片。B、C、D三项都把替代范围说得过窄。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q004",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 4,
+    "stem": "The word \"precision\" in Unit 2 most nearly means ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "being cheap"
+      },
+      {
+        "key": "B",
+        "text": "being noisy"
+      },
+      {
+        "key": "C",
+        "text": "being colorful"
+      },
+      {
+        "key": "D",
+        "text": "the quality of being exact and accurate"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "the quality of being exact and accurate",
+    "translation": "",
+    "explanation": "precision 意为精确、准确。便宜、吵闹、多彩都与词义无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q005",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 5,
+    "stem": "According to Unit 2's reading, vision-guided systems are favored over traditional robots mainly because they are ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "cheaper to manufacture"
+      },
+      {
+        "key": "B",
+        "text": "more versatile and able to handle variations"
+      },
+      {
+        "key": "C",
+        "text": "smaller in size"
+      },
+      {
+        "key": "D",
+        "text": "louder in operation"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "more versatile and able to handle variations",
+    "translation": "",
+    "explanation": "视觉引导系统更通用，能应对产品变化，这是其优于传统机器人的主要原因。便宜、体积小、声音大都不是课文给出的理由。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q006",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 6,
+    "stem": "In Unit 2's \"Listening for General Information\", before listening you should first ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "turn off the device"
+      },
+      {
+        "key": "B",
+        "text": "memorize the dictionary"
+      },
+      {
+        "key": "C",
+        "text": "read the questions and predict the topic"
+      },
+      {
+        "key": "D",
+        "text": "take a nap"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "read the questions and predict the topic",
+    "translation": "",
+    "explanation": "听前应先读题并预测话题。关设备、背词典、睡觉都不是听前策略。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q007",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 7,
+    "stem": "The vocabulary word \"versatile\" from Unit 2 means ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "extremely fast"
+      },
+      {
+        "key": "B",
+        "text": "related to vision only"
+      },
+      {
+        "key": "C",
+        "text": "able to do many different things well"
+      },
+      {
+        "key": "D",
+        "text": "very heavy"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "able to do many different things well",
+    "translation": "",
+    "explanation": "versatile 意为多才多艺、用途广泛的。极快、只与视觉有关、很重都不是其词义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q008",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 8,
+    "stem": "According to Unit 2's reading, machine-learning-based vision systems are valuable mainly because they can ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "avoid electricity"
+      },
+      {
+        "key": "B",
+        "text": "only be used once"
+      },
+      {
+        "key": "C",
+        "text": "learn from data and adapt to new situations"
+      },
+      {
+        "key": "D",
+        "text": "replace all human engineers today"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "learn from data and adapt to new situations",
+    "translation": "",
+    "explanation": "基于机器学习的视觉系统能从数据中学习并适应新情况，这是其核心价值。不用电、只用一次、取代全部工程师都不符合课文。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q009",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 9,
+    "stem": "What is the main idea of Unit 2's reading?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Machine vision is only useful for detecting defects."
+      },
+      {
+        "key": "B",
+        "text": "Manual assembly is the most efficient method."
+      },
+      {
+        "key": "C",
+        "text": "Robots should replace all human workers."
+      },
+      {
+        "key": "D",
+        "text": "Vision-guided systems driven by machine learning significantly improve assembly-line precision and flexibility."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Vision-guided systems driven by machine learning significantly improve assembly-line precision and flexibility.",
+    "translation": "",
+    "explanation": "课文主旨是机器学习驱动的视觉引导系统显著提升装配线的精度与灵活性。A项把机器视觉局限于缺陷检测，B项推崇手工装配，C项主张全面取代工人，都与主旨不符。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q010",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 10,
+    "stem": "The opposite of \"versatile\" in Unit 2 is most likely ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "limited / single-purpose"
+      },
+      {
+        "key": "B",
+        "text": "bright"
+      },
+      {
+        "key": "C",
+        "text": "multi-purpose"
+      },
+      {
+        "key": "D",
+        "text": "flexible"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "limited / single-purpose",
+    "translation": "",
+    "explanation": "versatile 表多功能，其反义是功能受限、单一用途。明亮的、多用途的、灵活的都不是反义，其中C、D两项反而是近义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q011",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 11,
+    "stem": "In Unit 2's reading \"Why Vision-Guided Systems Elevate Assembly Line Precision?\", the word \"elevate\" most nearly means ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "measure"
+      },
+      {
+        "key": "B",
+        "text": "raise or improve"
+      },
+      {
+        "key": "C",
+        "text": "lower"
+      },
+      {
+        "key": "D",
+        "text": "translate"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "raise or improve",
+    "translation": "",
+    "explanation": "elevate 在此意为提升、提高装配线精度。测量、降低、翻译都不符合文意。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q012",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 12,
+    "stem": "In Unit 2, \"automation\" is a noun related to the verb ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "automate"
+      },
+      {
+        "key": "B",
+        "text": "automatic"
+      },
+      {
+        "key": "C",
+        "text": "automatical"
+      },
+      {
+        "key": "D",
+        "text": "autocracy"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "automate",
+    "translation": "",
+    "explanation": "automation 是动词 automate（使自动化）的名词形式。B项是形容词，C项是副词形式，D项是“独裁”，均不符合。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q013",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 13,
+    "stem": "In Unit 2's \"Listening for General Information\", which of the following should you focus on first?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The overall subject and the speaker's main point."
+      },
+      {
+        "key": "B",
+        "text": "Background music in the recording."
+      },
+      {
+        "key": "C",
+        "text": "Every word and number in the audio."
+      },
+      {
+        "key": "D",
+        "text": "The pronunciation of every speaker."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "The overall subject and the speaker's main point.",
+    "translation": "",
+    "explanation": "听大意应首先抓住整体主题和说话人主要观点。背景音乐、每个词和数字、每位说话人的发音都不是首要关注点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q014",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 14,
+    "stem": "In Unit 2, a common signal word that introduces a supporting detail is ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "ISBN"
+      },
+      {
+        "key": "B",
+        "text": "table"
+      },
+      {
+        "key": "C",
+        "text": "for example"
+      },
+      {
+        "key": "D",
+        "text": "page number"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "for example",
+    "translation": "",
+    "explanation": "for example 是引出例证类支撑细节的常见提示语。书号、表格、页码都不具备这种功能。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q015",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 15,
+    "stem": "The reading technique of \"looking for supporting details\" in Unit 2 teaches students to ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "identify examples, facts and reasons that explain a main idea"
+      },
+      {
+        "key": "B",
+        "text": "translate the paragraph word by word"
+      },
+      {
+        "key": "C",
+        "text": "read only the topic sentence"
+      },
+      {
+        "key": "D",
+        "text": "memorize the whole paragraph"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "identify examples, facts and reasons that explain a main idea",
+    "translation": "",
+    "explanation": "找支撑细节就是找解释主旨的例子、事实和理由。逐词翻译、只读主题句、背诵全段都不是该技巧的内容。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q016",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 16,
+    "stem": "Which of the following is mentioned as a sector where domestic vision products are replacing foreign ones in Unit 2?",
+    "options": [
+      {
+        "key": "A",
+        "text": "only entertainment"
+      },
+      {
+        "key": "B",
+        "text": "industrial inspection and assembly guidance"
+      },
+      {
+        "key": "C",
+        "text": "only sports"
+      },
+      {
+        "key": "D",
+        "text": "only education"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "industrial inspection and assembly guidance",
+    "translation": "",
+    "explanation": "课文提到国产视觉产品正在工业检测与装配引导领域替代国外产品。娱乐、体育、教育均不在文中所列。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q017",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 17,
+    "stem": "When looking for \"supporting details\" in Unit 2, the reader should pay attention to ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "only the date of publication"
+      },
+      {
+        "key": "B",
+        "text": "only the cover of the book"
+      },
+      {
+        "key": "C",
+        "text": "examples, statistics, reasons and quotations"
+      },
+      {
+        "key": "D",
+        "text": "only punctuation marks"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "examples, statistics, reasons and quotations",
+    "translation": "",
+    "explanation": "支撑细节包括例子、数据、理由和引文。出版日期、封面、标点符号都不属于支撑细节。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q018",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 18,
+    "stem": "Unit 2's reading concludes that vision-guided systems are most useful in scenarios that require ___.",
+    "options": [
+      {
+        "key": "A",
+        "text": "only static parts"
+      },
+      {
+        "key": "B",
+        "text": "only loud noises"
+      },
+      {
+        "key": "C",
+        "text": "high precision and adaptability"
+      },
+      {
+        "key": "D",
+        "text": "no electricity"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "high precision and adaptability",
+    "translation": "",
+    "explanation": "课文结论指出视觉引导系统在要求高精度和强适应性的场景中最有用。静态零件、噪音、不用电都不是结论强调的条件。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q019",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 19,
+    "stem": "In the same passage, foreign 3D vision manufacturers are mainly used in which field?",
+    "options": [
+      {
+        "key": "A",
+        "text": "detection (检测)"
+      },
+      {
+        "key": "B",
+        "text": "agriculture"
+      },
+      {
+        "key": "C",
+        "text": "positioning and guidance"
+      },
+      {
+        "key": "D",
+        "text": "retail"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "detection (检测)",
+    "translation": "",
+    "explanation": "与本卷第2题呼应，国外三维视觉厂商主要用于检测领域。农业、定位引导、零售都不是课文给出的答案。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q020",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 20,
+    "stem": "According to Unit 2's Chinese Culture passage, China's machine vision industry chain has started from ___ and is moving up.",
+    "options": [
+      {
+        "key": "A",
+        "text": "the bottom (light sources, cameras, lenses)"
+      },
+      {
+        "key": "B",
+        "text": "only software"
+      },
+      {
+        "key": "C",
+        "text": "random directions"
+      },
+      {
+        "key": "D",
+        "text": "the top (high-end chips)"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "the bottom (light sources, cameras, lenses)",
+    "translation": "",
+    "explanation": "中国机器视觉产业链国产化从光源、相机、镜头等底部环节起步并向上攀升。从高端芯片起步或随机推进都与“螺旋式上升”的论述不符。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q021",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 21,
+    "stem": "Which of the following word-meaning pairs from Unit 2 are correctly matched?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "sensor — 反对者"
+      },
+      {
+        "key": "B",
+        "text": "accuracy — 准确度"
+      },
+      {
+        "key": "C",
+        "text": "assembly — 装配"
+      },
+      {
+        "key": "D",
+        "text": "defect — 缺陷"
+      }
+    ],
+    "answerKey": "BCD",
+    "answerText": "accuracy — 准确度 / assembly — 装配 / defect — 缺陷",
+    "translation": "",
+    "explanation": "准确度、装配、缺陷三组搭配正确。sensor 意为传感器，“反对者”是对 dissenter 之类词的误配，故排除A项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q022",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 22,
+    "stem": "Which of the following statements about China's machine vision industry are TRUE according to Unit 2's Chinese Culture section?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "Localization has moved from low-end to high-end segments."
+      },
+      {
+        "key": "B",
+        "text": "Localization has been fully completed in all segments."
+      },
+      {
+        "key": "C",
+        "text": "Some high-end components still depend on imports."
+      },
+      {
+        "key": "D",
+        "text": "Domestic firms are catching up in 2D and 3D vision."
+      }
+    ],
+    "answerKey": "ACD",
+    "answerText": "Localization has moved from low-end to high-end segments. / Some high-end components still depend on imports. / Domestic firms are catching up in 2D and 3D vision.",
+    "translation": "",
+    "explanation": "国产化正从低端走向高端，部分高端部件仍依赖进口，国产厂商在二维和三维视觉领域迎头赶上。B项“各环节已全面完成”与课文矛盾，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q023",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 23,
+    "stem": "Which of the following are mentioned in Unit 2 as benefits of vision-guided systems?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "Greater flexibility for product changes"
+      },
+      {
+        "key": "B",
+        "text": "Reduced error rate"
+      },
+      {
+        "key": "C",
+        "text": "Improved product quality"
+      },
+      {
+        "key": "D",
+        "text": "No need for any data"
+      }
+    ],
+    "answerKey": "ABC",
+    "answerText": "Greater flexibility for product changes / Reduced error rate / Improved product quality",
+    "translation": "",
+    "explanation": "应对产品变化更灵活、出错率降低、产品质量提高都是课文提到的好处。D项“完全不需要数据”与机器学习依赖数据的事实相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q024",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 24,
+    "stem": "According to Unit 2's reading, which of the following are TRUE about vision-guided systems?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "They require large amounts of data to train their ML models."
+      },
+      {
+        "key": "B",
+        "text": "They can be used to automate quality checks."
+      },
+      {
+        "key": "C",
+        "text": "They can detect changes in the assembly line and adapt."
+      },
+      {
+        "key": "D",
+        "text": "They can completely eliminate the need for any human workers."
+      }
+    ],
+    "answerKey": "ABC",
+    "answerText": "They require large amounts of data to train their ML models. / They can be used to automate quality checks. / They can detect changes in the assembly line and adapt.",
+    "translation": "",
+    "explanation": "视觉引导系统需大量数据训练模型，可自动质检，能感知产线变化并适应。D项“彻底不需要任何工人”过于绝对，与课文不符。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q025",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 25,
+    "stem": "Which of the following can serve as supporting details for a main idea?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "expert quotations"
+      },
+      {
+        "key": "B",
+        "text": "personal opinions with no evidence"
+      },
+      {
+        "key": "C",
+        "text": "examples"
+      },
+      {
+        "key": "D",
+        "text": "facts and statistics"
+      }
+    ],
+    "answerKey": "ACD",
+    "answerText": "expert quotations / examples / facts and statistics",
+    "translation": "",
+    "explanation": "专家引文、例子、事实与数据都能支撑主旨。无证据的个人观点不能作为有效支撑细节，故排除B项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q026",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 26,
+    "stem": "Which of the following statements about China's machine vision industry are TRUE according to Unit 2's Chinese Culture section?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "Foreign firms have a first-mover advantage in 2D vision."
+      },
+      {
+        "key": "B",
+        "text": "All high-end components in China are 100% domestically produced today."
+      },
+      {
+        "key": "C",
+        "text": "China's 3D vision technical routes and applications differ from foreign ones."
+      },
+      {
+        "key": "D",
+        "text": "Domestic substitution is accelerating from bottom to top of the industry chain."
+      }
+    ],
+    "answerKey": "ACD",
+    "answerText": "Foreign firms have a first-mover advantage in 2D vision. / China's 3D vision technical routes and applications differ from foreign ones. / Domestic substitution is accelerating from bottom to top of the industry chain.",
+    "translation": "",
+    "explanation": "外企在二维视觉有先发优势，中国三维视觉技术路线与应用不同于国外，国产替代正自下而上加速。B项“高端部件已百分之百国产”与课文矛盾，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q027",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 27,
+    "stem": "Which of the following word-meaning pairs from Unit 2 are correctly matched?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "precision — 精确度"
+      },
+      {
+        "key": "B",
+        "text": "resilient — 能迅速恢复的"
+      },
+      {
+        "key": "C",
+        "text": "attainable — 可达到的"
+      },
+      {
+        "key": "D",
+        "text": "substantial — 可替代的"
+      }
+    ],
+    "answerKey": "ABC",
+    "answerText": "precision — 精确度 / resilient — 能迅速恢复的 / attainable — 可达到的",
+    "translation": "",
+    "explanation": "精确度、能迅速恢复的、可达到的三组搭配正确。substantial 意为可观的、重大的，“可替代的”应为 substitutable，故排除D项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q028",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 28,
+    "stem": "Which of the following are useful \"Listening for General Information\" subskills in Unit 2?（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "Catching the speaker's main point"
+      },
+      {
+        "key": "B",
+        "text": "Ignoring irrelevant numbers and details"
+      },
+      {
+        "key": "C",
+        "text": "Translating every word"
+      },
+      {
+        "key": "D",
+        "text": "Identifying the topic"
+      }
+    ],
+    "answerKey": "ABD",
+    "answerText": "Catching the speaker's main point / Ignoring irrelevant numbers and details / Identifying the topic",
+    "translation": "",
+    "explanation": "抓住说话人要点、忽略无关数字细节、识别话题都是听大意的有效子技能。逐词翻译违背抓大意原则，故排除C项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q029",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 29,
+    "stem": "When listening for general information, you must understand 100% of every word to get the gist.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "听大意不要求听懂每一个词，抓住要点即可，must understand 100%过于绝对，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q030",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 30,
+    "stem": "In Unit 2, \"assembly line\" refers to a production line where parts are put together step by step.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "assembly line 即装配流水线，零部件按步骤组装，该释义准确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q031",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 31,
+    "stem": "Unit 2's Chinese Culture section views localization as a continuous spiral upward rather than a one-time replacement.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "课文标题即为“国产化进程螺旋式上升”，强调持续渐进而非一次性替代，该陈述正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q032",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 32,
+    "stem": "According to Unit 2, China's machine vision industry has fully replaced all foreign products.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "课文明确指出部分高端环节仍依赖进口，全面替代尚未完成，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q033",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 33,
+    "stem": "In Unit 2, \"vision-guided\" literally means 视觉导向的 (guided by vision).",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "vision-guided 字面即“由视觉引导的”，该释义准确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q034",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 34,
+    "stem": "When listening for general information, it is acceptable to miss some details as long as you understand the main point.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "听大意允许遗漏部分细节，只要抓住要点即可，该陈述符合课文策略。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q035",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 35,
+    "stem": "According to Unit 2, vision-guided systems are completely free from any limitations.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "课文提到视觉引导系统仍有局限，completely free过于绝对，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q036",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 36,
+    "stem": "The localization of high-end lenses, CCD/CMOS and smart cameras in China is already fully completed.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "高端镜头、CCD/CMOS和智能相机的国产化尚未全面完成，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q037",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 37,
+    "stem": "Unit 2 states that vision-guided robots are less flexible than traditional robots.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "课文强调视觉引导机器人比传统机器人更灵活，该说法正好说反，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q038",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 38,
+    "stem": "Supporting details always directly contradict the main idea.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "支撑细节的作用是解释、论证主旨，而不是与之矛盾，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q039",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 39,
+    "stem": "The word \"vision\" in Unit 2 can refer only to a person's eyesight, not to machines.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "本单元 vision 大量指机器视觉，并非只指人的视力，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-english-1-selftest-unit-2-q040",
+    "category": "freshman-english-1",
+    "groupId": "freshman-english-1-selftest-unit-2",
+    "groupTitle": "2026单元自测题 Unit 2",
+    "numberInGroup": 40,
+    "stem": "Unit 2 states that vision-guided systems can adapt to product variations, which traditional robots often struggle to do.",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "课文指出视觉引导系统能适应产品变化，而这正是传统机器人难以做到的，该陈述正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "selftest-unit-2.md",
+      "group": "2026单元自测题 Unit 2",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  }
+]

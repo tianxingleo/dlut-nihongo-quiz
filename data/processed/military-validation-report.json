@@ -1,6 +1,6 @@
 {
   "report": [
-    "总题数: 753",
+    "总题数: 2905",
     "  military-ch1: 31题",
     "  military-ch12: 1题",
     "  military-ch14: 1题",
@@ -16,20 +16,20 @@
     "  military-ch7: 5题",
     "  military-ch8: 8题",
     "  military-ch9: 3题",
-    "  military-fill: 70题",
-    "  military-new-multi: 50题",
-    "  military-new-single: 71题",
+    "  military-fill: 306题",
+    "  military-new-multi: 438题",
+    "  military-new-single: 805题",
     "  military-p1: 43题",
     "  military-p2: 23题",
     "  military-p3: 74题",
     "  military-p4: 148题",
-    "  military-pdf-judge: 38题",
+    "  military-pdf-judge: 832题",
     "  military-pdf-multi: 46题",
     "  military-pdf-single: 27题",
-    "题型分布: fill=224, judgement=96, multi=116, single=317",
+    "题型分布: fill=460, judgement=890, multi=504, single=1051",
     "✅ 校验完成"
   ],
-  "count": 753,
+  "count": 2905,
   "byGroup": {
     "military-ch1": 31,
     "military-ch2": 24,
@@ -52,15 +52,15 @@
     "military-p4": 148,
     "military-pdf-single": 27,
     "military-pdf-multi": 46,
-    "military-pdf-judge": 38,
-    "military-new-single": 71,
-    "military-new-multi": 50,
-    "military-fill": 70
+    "military-pdf-judge": 832,
+    "military-new-single": 805,
+    "military-new-multi": 438,
+    "military-fill": 306
   },
   "byType": {
-    "fill": 224,
-    "judgement": 96,
-    "multi": 116,
-    "single": 317
+    "fill": 460,
+    "judgement": 890,
+    "multi": 504,
+    "single": 1051
   }
 }

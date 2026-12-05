@@ -1,0 +1,21 @@
+{
+  "category": "general-cosmos",
+  "papers": [
+    "tiku-xuanze",
+    "tiku-panduan"
+  ],
+  "questions": 268,
+  "groups": [
+    "宇宙题库·选择题",
+    "宇宙题库·判断题"
+  ],
+  "questionTypes": {
+    "single": 123,
+    "multi": 54,
+    "judgement": 91,
+    "fill": 0
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:47.634Z"
+}

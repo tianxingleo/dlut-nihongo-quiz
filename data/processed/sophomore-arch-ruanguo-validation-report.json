@@ -6,24 +6,26 @@
     "exam-2021b",
     "exam-2024",
     "midterm-2026",
-    "exercises"
+    "exercises",
+    "review-lectures-1-8"
   ],
-  "questions": 366,
+  "questions": 443,
   "groups": [
     "2019年期中试题（含卷面答案）",
     "2021年期末A卷",
     "2021年期末B卷",
     "2024年期末试题（第六大题含手写答案）",
     "2026年期中试题",
-    "课堂确认习题集（含手写答案）"
+    "课堂确认习题集（含手写答案）",
+    "前八讲复习讲义原题"
   ],
   "questionTypes": {
-    "single": 140,
+    "single": 175,
     "multi": 0,
-    "judgement": 29,
-    "fill": 197
+    "judgement": 32,
+    "fill": 236
   },
   "aiAnswers": 0,
   "needsReview": 0,
-  "builtAt": "2026-12-04T09:57:28.876Z"
+  "builtAt": "2026-12-05T22:32:32.278Z"
 }

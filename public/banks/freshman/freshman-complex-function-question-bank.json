@@ -1,0 +1,5311 @@
+[
+  {
+    "id": "freshman-complex-function-exam-2013-a-q001",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 1,
+    "stem": "$i^i=$ ______；$\\mathrm{Ln}(-2+2i)=$ ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$i^i=e^{-(4k+1)\\pi/2}$（$k\\in\\mathbb{Z}$，主值为 $e^{-\\pi/2}$）；$\\mathrm{Ln}(-2+2i)=\\ln(2\\sqrt2)+i\\left(\\dfrac{3\\pi}{4}+2k\\pi\\right)$（$k\\in\\mathbb{Z}$）",
+    "translation": "",
+    "explanation": "$i^i=e^{i\\mathrm{Log}\\,i}=e^{i(i\\pi/2+2k\\pi i)}=e^{-\\pi/2-2k\\pi}$。$-2+2i=2\\sqrt2\\,e^{i3\\pi/4}$，故多值对数为 $\\ln(2\\sqrt2)+i(3\\pi/4+2k\\pi)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q002",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 2,
+    "stem": "$z=0$ 是 $e^z-\\sin z-1$ 的 ______ 级零点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2$ 级零点",
+    "translation": "",
+    "explanation": "$e^z-\\sin z-1=(1+z+z^2/2+z^3/6+\\cdots)-(z-z^3/6+\\cdots)-1=z^2/2+z^3/3+\\cdots$，最低次项为 $z^2/2$，故为 $2$ 级零点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q003",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 3,
+    "stem": "$\\sqrt{-7-24i}=$ ______，化简 $\\dfrac{5-5i}{3+4i}=$ ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sqrt{-7-24i}=\\pm(3-4i)$；$\\dfrac{5-5i}{3+4i}=-\\dfrac15-\\dfrac75i$",
+    "translation": "",
+    "explanation": "设 $(a+bi)^2=-7-24i$，则 $a^2-b^2=-7$、$2ab=-24$，解得 $a=\\pm 3$、$b=\\mp 4$，故平方根为 $\\pm(3-4i)$。$(5-5i)/(3+4i)=5(1-i)(3-4i)/25=(-1-7i)/5$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q004",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 4,
+    "stem": "幂级数 $\\displaystyle\\sum_{n=0}^{\\infty}(3+4i)^n z^n$ 的收敛半径为 ______，其在收敛圆内的和函数为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "收敛半径为 $\\dfrac15$，和函数为 $\\dfrac{1}{1-(3+4i)z}$",
+    "translation": "",
+    "explanation": "$R=1/\\lim|a_n|^{1/n}=1/|3+4i|=1/5$。收敛圆内为等比级数，和 $=1/[1-(3+4i)z]$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q005",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 5,
+    "stem": "设函数 $f(z)=\\dfrac{1}{(1-2z)(1-z)}$，则 $\\mathrm{Res}[f(z),1]=$ ______，$\\mathrm{Res}[f(z),\\infty]=$ ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\mathrm{Res}[f(z),1]=1$；$\\mathrm{Res}[f(z),\\infty]=0$",
+    "translation": "",
+    "explanation": "部分分式：$f(z)=2/(1-2z)+1/(z-1)$，故 $\\mathrm{Res}(1)=1$，$\\mathrm{Res}(1/2)=-1$。$(1/w^2)f(1/w)=1/[(w-2)(w-1)]$ 在 $w=0$ 处解析，留数为 $0$，故 $\\mathrm{Res}[f,\\infty]=0$（与全部留数之和为零一致）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q006",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 6,
+    "stem": "求 $\\displaystyle\\oint_C e^z\\,dz=$ ______，$\\displaystyle\\oint_C\\frac{e^z}{z^2}\\,dz=$ ______，其中 $C:|z|=1$，正向。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "第一空为 $0$；第二空为 $2\\pi i$",
+    "translation": "",
+    "explanation": "$e^z$ 整函数，闭路积分为 $0$。$e^z/z^2$ 在圆内仅有二阶极点 $z=0$，留数为 $1$，故积分 $=2\\pi i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q007",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 7,
+    "stem": "解方程 $z^2-(4+i)z+i+3=0$ 的解为 ______；$e^z+e^{-z}=0$ 的解为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$z=1$ 或 $z=3+i$；$z=\\left(k+\\dfrac12\\right)\\pi i$（$k\\in\\mathbb{Z}$）",
+    "translation": "",
+    "explanation": "判别式 $(4+i)^2-4(i+3)=3+4i=(2+i)^2$，故 $z=[(4+i)\\pm(2+i)]/2$，即 $z=1$ 或 $3+i$。$e^z+e^{-z}=0$ 即 $e^{2z}=-1$，得 $z=(k+1/2)\\pi i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q008",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 8,
+    "stem": "求 $\\displaystyle\\int_C \\mathrm{Re}(z)\\bar z\\,dz$，其中 $C$ 为直线 $y=x$ 上自点 $0$ 至点 $1+i$ 的一段。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac23$",
+    "translation": "",
+    "explanation": "参数化 $z=(1+i)t$（$t:0\\to 1$）：$\\mathrm{Re}(z)=t$，$\\bar z=(1-i)t$，$dz=(1+i)dt$，被积式 $=2t^2dt$，积分 $=\\int_0^1 2t^2dt=2/3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q009",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 9,
+    "stem": "求 $\\displaystyle\\int_0^{3i}(ze^z+e^z)\\,dz$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-3\\sin 3+3i\\cos 3$（即 $3ie^{3i}$）",
+    "translation": "",
+    "explanation": "$ze^z+e^z$ 的原函数为 $ze^z$（因 $(ze^z)'=ze^z+e^z$），故积分 $=[ze^z]_0^{3i}=3ie^{3i}=3i(\\cos 3+i\\sin 3)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q010",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 10,
+    "stem": "写出 $f(z)=e^{z^2}+\\cos z$ 在 $z=0$ 的幂级数展式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\displaystyle f(z)=\\sum_{n=0}^{\\infty}\\left(\\frac{1}{n!}+\\frac{(-1)^n}{(2n)!}\\right)z^{2n}=2+\\frac{z^2}{2}+\\frac{13z^4}{24}+\\cdots$（$|z|<\\infty$）",
+    "translation": "",
+    "explanation": "$e^{z^2}=\\sum_{n\\ge 0}z^{2n}/n!$，$\\cos z=\\sum_{n\\ge 0}(-1)^nz^{2n}/(2n)!$，逐项相加即得上式，收敛半径为无穷。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q011",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 11,
+    "stem": "问函数 $f(z)=x-y^2+i(xy)$ 在何处可导，在何处解析？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "仅在 $z=1$ 处可导，处处不解析",
+    "translation": "",
+    "explanation": "$u=x-y^2$，$v=xy$。柯西-黎曼方程 $u_x=1=v_y=x$ 与 $u_y=-2y=-v_x=-y$ 联立得 $x=1$、$y=0$。偏导数连续，故仅在 $z=1$ 可导；单点集无内点，故处处不解析。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q012",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 12,
+    "stem": "求 $\\displaystyle\\oint_C\\left[\\frac{z^2}{(z-3)(z^6-1)}+\\frac{z}{(3z+1)^2(z^2-3)}\\right]dz$，$C:|z|=2$，正向。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-\\dfrac{9\\pi i}{364}$",
+    "translation": "",
+    "explanation": "第一项在圆内的极点为 $z^6=1$ 的六个根。$g_1(z)=z^2/[(z-3)(z^6-1)]$ 在 $z=3$ 处留数为 $9/728$，在 $\\infty$ 处留数为 $0$（$(1/w^2)g_1(1/w)=w^3/[(1-3w)(1-w^6)]$ 在 $0$ 处解析），故六个根留数之和 $=-9/728$，积分 $=-9\\pi i/364$。第二项 $g_2(z)$ 在圆内极点为 $-1/3$、$\\pm\\sqrt3$，在 $\\infty$ 处留数为 $0$，圆内留数之和 $=0$，积分 $=0$。两项相加即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q013",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 13,
+    "stem": "把函数 $f(z)=\\dfrac{1}{z(z+1)^2}$ 在圆环域 $0<|z+1|<1$ 内展开成洛朗级数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "记 $w=z+1$，则",
+    "translation": "",
+    "explanation": "$$f(z)=-\\frac{1}{w^2}-\\frac{1}{w}-\\sum_{n=0}^{\\infty}w^n,\\quad 0<|w|<1$$\n\n$z=w-1$，$f=1/[(w-1)w^2]=(1/w^2)\\cdot(-1/(1-w))=-(1/w^2)\\sum_{n\\ge 0}w^n=-\\sum_{n\\ge 0}w^{n-2}$，即上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q014",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 14,
+    "stem": "推导函数 $\\cos z$ 的反函数 $\\mathrm{Arc}\\cos z$ 的表达式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\mathrm{Arc}\\cos z=-i\\,\\mathrm{Log}\\,(z+\\sqrt{z^2-1})$",
+    "translation": "",
+    "explanation": "设 $w=\\mathrm{Arc}\\cos z$，则 $z=\\cos w=(e^{iw}+e^{-iw})/2$。令 $t=e^{iw}$，得 $t^2-2zt+1=0$，$t=z\\pm\\sqrt{z^2-1}$。$iw=\\mathrm{Log}\\,t$，故 $w=-i\\,\\mathrm{Log}\\,(z\\pm\\sqrt{z^2-1})$。因 $(z+\\sqrt{z^2-1})(z-\\sqrt{z^2-1})=1$，取对数后两支仅差一常数，可统一写成 $-i\\,\\mathrm{Log}\\,(z+\\sqrt{z^2-1})$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q015",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 15,
+    "stem": "已知解析函数 $f(z)=e^x\\cos y+x^2-y^2+iv(x,y)$，求 $v(x,y)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$v(x,y)=e^x\\sin y+2xy+C$（$C$ 为实常数）",
+    "translation": "",
+    "explanation": "$u=e^x\\cos y+x^2-y^2$。由 $v_x=-u_y=e^x\\sin y+2y$，$v_y=u_x=e^x\\cos y+2x$，积分得 $v=e^x\\sin y+2xy+C$（对应 $f(z)=e^z+z^2+iC$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q016",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 16,
+    "stem": "证明级数 $\\displaystyle\\sum_{n=2}^{\\infty}\\frac{i^n}{n+2}$ 条件收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "非绝对收敛但收敛，故为条件收敛",
+    "translation": "",
+    "explanation": "$\\sum|i^n/(n+2)|=\\sum 1/(n+2)$ 发散，故非绝对收敛。实部 $\\sum\\cos(n\\pi/2)/(n+2)$ 与虚部 $\\sum\\sin(n\\pi/2)/(n+2)$ 均为系数单调趋于零的三角级数（部分和有界），由狄利克雷判别法收敛，故原级数收敛。合在一起为条件收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q017",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 17,
+    "stem": "函数 $f(z)=\\dfrac{e^{iz}-1-iz}{(z+3)(z+2)^3\\sin z^2}$ 在复平面有哪些有限奇点？若存在可去奇点 $z_0$，补充定义 $f(z_0)$，使 $f(z)$ 在 $z_0$ 解析；若存在极点，确定它的级。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$z=0$ 为可去奇点（补充 $f(0)=-1/48$）；$z=-3$ 为一阶极点；$z=-2$ 为三阶极点；$z=\\pm\\sqrt{k\\pi}$（$k=\\pm 1,\\pm 2,\\dots$）均为一阶极点",
+    "translation": "",
+    "explanation": "分子 $e^{iz}-1-iz=-z^2/2+\\cdots$ 在 $0$ 处为 $2$ 阶零点。分母零点：$-3$（$1$ 阶）、$-2$（$3$ 阶）、$\\sin z^2=0$ 即 $z=\\pm\\sqrt{k\\pi}$（$k=0$ 给出 $z=0$，$2$ 阶；$k\\ne 0$ 时 $(\\sin z^2)'=2z\\cos z^2\\ne 0$，均为 $1$ 阶）。在 $z=0$ 处分子分母同为 $2$ 阶零点，极限 $=(-1/2)/(3\\cdot 8)=-1/48$，故可去。在 $-3$、$-2$ 及 $\\pm\\sqrt{k\\pi}$（$k\\ne 0$，分子在实数 $x\\ne 0$ 处 $\\cos x-1$ 与 $\\sin x-x$ 不同时为零，在纯虚数 $iy\\ne 0$ 处 $e^{-y}-1+y\\ne 0$）处分子非零，故分别为 $1$ 阶、$3$ 阶、$1$ 阶极点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2013-a-q018",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2013-a",
+    "groupTitle": "2013年期末A卷",
+    "numberInGroup": 18,
+    "stem": "设 $f(z)=\\dfrac{e^{iz}}{z^2-4z+5}$，$C_R$ 为圆心在原点、$R$ 为半径的在上半平面的半圆周，其中 $R>20$。(1) 计算 $\\mathrm{Res}(f,2+i)$；(2) 利用不等式 $\\sin\\theta\\ge\\dfrac{2\\theta}{\\pi}$（当 $0\\le\\theta\\le\\dfrac{\\pi}{2}$ 时），证明：$\\lim_{R\\to\\infty}\\int_{C_R}f(z)\\,dz=0$；(3) 求积分 $\\displaystyle\\int_{-\\infty}^{+\\infty}\\frac{\\cos x}{x^2-4x+5}\\,dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) $\\mathrm{Res}(f,2+i)=\\dfrac{e^{-1}(\\sin 2-i\\cos 2)}{2}$；(2) 估计得 $\\left|\\int_{C_R}f\\right|\\le\\dfrac{\\pi}{R^2-4R-5}\\to 0$；(3) 积分值为 $\\dfrac{\\pi\\cos 2}{e}$",
+    "translation": "",
+    "explanation": "(1) 分母零点为 $2\\pm i$，$2+i$ 为单极点，留数 $=e^{i(2+i)}/(2i)=e^{-1+2i}/(2i)$。(2) 在 $C_R$ 上 $|f|\\le e^{-R\\sin\\theta}/(R^2-4R-5)$，$|\\int_{C_R}f|\\le R\\int_0^{\\pi}e^{-R\\sin\\theta}d\\theta/(R^2-4R-5)$；由对称性与 $\\sin\\theta\\ge 2\\theta/\\pi$ 得 $\\int_0^{\\pi}e^{-R\\sin\\theta}d\\theta\\le\\pi/R$，故上界为 $\\pi/(R^2-4R-5)\\to 0$。(3) 令 $R\\to\\infty$，$\\int_{-\\infty}^{+\\infty}e^{ix}/(x^2-4x+5)\\,dx=2\\pi i\\cdot\\mathrm{Res}(f,2+i)$，取实部得 $\\pi\\cos 2/e$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2013-a.md",
+      "group": "2013年期末A卷",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q001",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 1,
+    "stem": "方程 $z^3-64=0$ 的解为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$4$，$-2\\pm 2\\sqrt{3}\\,i$",
+    "translation": "",
+    "explanation": "$z^3=64=64e^{2k\\pi i}$，$z=4e^{2k\\pi i/3}$（$k=0,1,2$），即 $4$、$4(-\\frac12\\pm i\\frac{\\sqrt3}{2})=-2\\pm 2\\sqrt3\\,i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q002",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 2,
+    "stem": "当 $x=$ ______ 时，等式 $\\dfrac{x+1+8i}{5+3i}=1+i$ 成立。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$x=1$",
+    "translation": "",
+    "explanation": "$(x+1+8i)=(1+i)(5+3i)=2+8i$，比较实部得 $x+1=2$，即 $x=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q003",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 3,
+    "stem": "$(1+i)^{1-i}=$ ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "主值为 $\\sqrt2\\,e^{\\pi/4}\\left[\\cos\\left(\\dfrac{\\pi}{4}-\\dfrac12\\ln 2\\right)+i\\sin\\left(\\dfrac{\\pi}{4}-\\dfrac12\\ln 2\\right)\\right]$",
+    "translation": "",
+    "explanation": "$(1+i)^{1-i}=e^{(1-i)\\mathrm{Log}(1+i)}$。取主值 $\\mathrm{Log}(1+i)=\\frac12\\ln 2+i\\pi/4$，指数 $(1-i)(\\frac12\\ln 2+i\\pi/4)=(\\frac12\\ln 2+\\pi/4)+i(\\pi/4-\\frac12\\ln 2)$，即得上式（一般值再乘 $e^{2k\\pi(1-i)}$，$k\\in\\mathbb{Z}$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q004",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 4,
+    "stem": "$\\mathrm{Ln}(1+i)=$ ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac12\\ln 2+i\\left(\\dfrac{\\pi}{4}+2k\\pi\\right)$（$k\\in\\mathbb{Z}$）",
+    "translation": "",
+    "explanation": "$1+i=\\sqrt2\\,e^{i\\pi/4}$，多值对数为 $\\ln\\sqrt2+i(\\pi/4+2k\\pi)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q005",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 5,
+    "stem": "若 $z_n=\\sin\\dfrac{n}{1+n}+i\\left(1-\\dfrac{2}{n}\\right)^n$，则 $\\lim_{n\\to+\\infty}z_n=$ ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sin 1+\\dfrac{i}{e^2}$",
+    "translation": "",
+    "explanation": "$n/(1+n)\\to 1$，故实部 $\\to\\sin 1$；$(1-2/n)^n\\to e^{-2}$，故虚部 $\\to 1/e^2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q006",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 6,
+    "stem": "幂级数 $\\displaystyle\\sum_{n=0}^{+\\infty}(n-2)z^n$ 的和函数为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{3z-2}{(1-z)^2}$（$|z|<1$）",
+    "translation": "",
+    "explanation": "$\\sum_{n\\ge 0}nz^n=z/(1-z)^2$，$\\sum_{n\\ge 0}2z^n=2/(1-z)$，相减得 $[z-2(1-z)]/(1-z)^2=(3z-2)/(1-z)^2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q007",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 7,
+    "stem": "$\\mathrm{Res}\\left(\\dfrac{e^z}{z^n},0\\right)=$ ______，其中 $n\\ge 1$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{1}{(n-1)!}$",
+    "translation": "",
+    "explanation": "$e^z/z^n=\\sum_{k\\ge 0}z^{k-n}/k!$，$z^{-1}$ 系数（$k=n-1$）为 $1/(n-1)!$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q008",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 8,
+    "stem": "函数 $f(z)=6\\sin z^3+z^3(z^6-6)$ 的零点 $z=0$ 的级数为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$15$ 级",
+    "translation": "",
+    "explanation": "$6\\sin z^3=6z^3-z^9+z^{15}/20+\\cdots$，$z^3(z^6-6)=z^9-6z^3$，相加得 $z^{15}/20+\\cdots$，最低次项为 $15$ 次，故为 $15$ 级零点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q009",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 9,
+    "stem": "设 $f(z)=\\dfrac{1}{1+z^2}$，则 $f(z)$ 在 $z=0$ 的邻域内的泰勒展式为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\displaystyle\\sum_{n=0}^{\\infty}(-1)^nz^{2n}$（$|z|<1$）",
+    "translation": "",
+    "explanation": "$1/(1+z^2)=1/(1-(-z^2))=\\sum_{n\\ge 0}(-z^2)^n$，收敛域 $|z|<1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q010",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 10,
+    "stem": "幂级数 $\\displaystyle\\sum_{n=1}^{\\infty}nz^{n-1}$ 的收敛半径为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$1$",
+    "translation": "",
+    "explanation": "$|a_{n+1}/a_n|=(n+1)/n\\to 1$，故收敛半径 $R=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q011",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 11,
+    "stem": "若函数 $f(z)$ 是单连通区域 $D$ 内的解析函数，则它在 $D$ 内有任意阶导数。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析函数无穷次可微（柯西公式可逐项求导任意次），在任何区域内都成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q012",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 12,
+    "stem": "若 $f(z)$ 在 $z_0$ 处满足柯西-黎曼条件，则 $f(z)$ 在 $z_0$ 解析。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "单点满足方程不够，还需在邻域内成立且偏导数连续。反例：$f(z)=|z|^2$ 在原点满足方程、可导，但 nowhere 解析。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q013",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 13,
+    "stem": "若函数 $f(z)$ 在 $z_0$ 解析，则 $f(z)$ 在 $z_0$ 的某个邻域内可导。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "解析的定义即在某邻域内处处可导。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q014",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 14,
+    "stem": "若 $f(z)$ 在区域 $D$ 内解析，则 $|f(z)|$ 也在 $D$ 内解析。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "反例：$f(z)=z$ 解析，但 $|f(z)|=\\sqrt{x^2+y^2}$ 为实值非常值函数，不满足柯西-黎曼方程，不解析。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q015",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 15,
+    "stem": "若 $\\{z_n\\}$ 收敛，则 $\\{\\mathrm{Re}\\,z_n\\}$ 与 $\\{\\mathrm{Im}\\,z_n\\}$ 都收敛。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "$|\\mathrm{Re}\\,z_n-\\mathrm{Re}\\,z_0|\\le|z_n-z_0|\\to 0$，虚部同理，故实部虚部数列都收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q016",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 16,
+    "stem": "设 $u(x,y)=\\dfrac12\\ln(x^2+y^2)$。求 $v(x,y)$，使得 $f(z)=u(x,y)+iv(x,y)$ 为解析函数，且满足 $f(1+i)=\\dfrac12\\ln 2$。其中 $z\\in D$（$D$ 为复平面内的区域）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$v(x,y)=\\arg(x+iy)-\\dfrac{\\pi}{4}$（取主值辐角），$f(z)=\\mathrm{Log}\\,z-\\dfrac{i\\pi}{4}$",
+    "translation": "",
+    "explanation": "$u_x=x/(x^2+y^2)=v_y$，$u_y=y/(x^2+y^2)=-v_x$，得 $v=\\arctan(y/x)+C$（在不含负实轴的区域上即 $\\arg z+C$）。$f=\\mathrm{Log}\\,z+iC$，由 $f(1+i)=\\frac12\\ln 2+i\\pi/4+iC=\\frac12\\ln 2$ 得 $C=-\\pi/4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q017",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 17,
+    "stem": "求极限 $\\displaystyle\\lim_{n\\to\\infty}\\left(\\frac{2-i}{6}\\right)^n$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "$|(2-i)/6|=\\sqrt5/6<1$，模小于 $1$ 的复数的 $n$ 次幂趋于 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q018",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 18,
+    "stem": "求函数 $\\dfrac{1}{e^z-1}-\\dfrac{1}{z}$ 的奇点，并确定其类型（对于极点要指出它们的级数）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$z=0$ 为可去奇点；$z=2k\\pi i$（$k=\\pm 1,\\pm 2,\\dots$）均为一阶极点（另 $\\infty$ 为非孤立奇点）",
+    "translation": "",
+    "explanation": "$e^z-1$ 的零点为 $z=2k\\pi i$。在 $z=0$ 处：$1/(e^z-1)-1/z=[z-(e^z-1)]/[z(e^z-1)]\\to -1/2$，极限存在，故可去。在 $z=2k\\pi i$（$k\\ne 0$）处：$1/(e^z-1)$ 有一阶极点，$-1/z$ 解析，故为一阶极点。极点列趋于无穷，故 $\\infty$ 为非孤立奇点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q019",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 19,
+    "stem": "计算积分 $\\displaystyle\\int_{|z|=4}\\frac{1}{(z^2+1)(z^2-1)^2}\\,dz$（正向）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "圆内极点为 $\\pm i$（单极点）与 $\\pm 1$（二阶极点）。$\\mathrm{Res}(i)=1/[(2i)(-2)^2]=-i/8$，$\\mathrm{Res}(-i)=i/8$；$\\mathrm{Res}(1)=\\left.[1/((z^2+1)(z+1)^2)]'\\right|_{z=1}=-1/4$，$\\mathrm{Res}(-1)=\\left.[1/((z^2+1)(z-1)^2)]'\\right|_{z=-1}=1/4$。四者之和为 $0$，故积分 $=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q020",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 20,
+    "stem": "把函数 $\\dfrac{1}{z^2(z-i)}$ 在圆环域 $1<|z-i|<\\infty$ 内展开成洛朗级数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "记 $w=z-i$，则",
+    "translation": "",
+    "explanation": "$$\\frac{1}{z^2(z-i)}=\\sum_{n=0}^{\\infty}\\frac{(-1)^n(n+1)i^n}{w^{\\,n+3}},\\quad 1<|w|<\\infty$$\n\n$z=w+i$，函数 $=(1/w)\\cdot 1/(w+i)^2$。当 $|w|>1$ 时，$1/(w+i)^2=(1/w^2)\\cdot 1/(1+i/w)^2=(1/w^2)\\sum_{n\\ge 0}(-1)^n(n+1)(i/w)^n$，乘以 $1/w$ 即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q021",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 21,
+    "stem": "设函数 $f(z)$ 在区域 $D$ 内解析，$|f(z)|$ 为常数，证明 $f(z)$ 必为常数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "由 $u^2+v^2\\equiv C$ 求偏导，结合柯西-黎曼方程得所有一阶偏导为零",
+    "translation": "",
+    "explanation": "$|f|^2=u^2+v^2\\equiv C$。若 $C=0$ 则 $f\\equiv 0$。若 $C>0$，对 $x$、$y$ 求偏导得 $uu_x+vv_x=0$、$uu_y+vv_y=0$；用柯西-黎曼方程消去 $v_x$、$v_y$ 得 $(u^2+v^2)u_x=0$、$(u^2+v^2)u_y=0$，故 $u_x=u_y=0$，进而 $v_x=v_y=0$，$f$ 为常数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2015-a-q022",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2015-a",
+    "groupTitle": "2015年期末A卷",
+    "numberInGroup": 22,
+    "stem": "证明：设函数 $f(z)$ 在复平面处处解析，且 $|f(z)|<M$，$a$、$b$ 为任两个不同的复数，$C$ 为 $|z|=R$（$R>|a|$，$R>|b|$）。证明 $\\displaystyle\\oint_C\\frac{f(z)}{(z-a)(z-b)}\\,dz=0$，$f(a)=f(b)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "积分与 $R$ 无关，令 $R\\to\\infty$ 由估计得积分为 $0$，再由留数定理得 $f(a)=f(b)$",
+    "translation": "",
+    "explanation": "被积函数在 $a$、$b$ 之外解析，故积分值与 $R$（只要 $R>|a|,|b|$）无关。$|\\oint_C|\\le 2\\pi R\\cdot M/[(R-|a|)(R-|b|)]\\to 0$（$R\\to\\infty$），故积分恒为 $0$。另一方面由留数定理积分 $=2\\pi i[f(a)-f(b)]/(a-b)$，故 $f(a)=f(b)$（即刘维尔定理）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015-a.md",
+      "group": "2015年期末A卷",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q001",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 1,
+    "stem": "$i^{1+i}=$ ______；$\\ln(-1+i\\sqrt{3})=$ ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$i^{1+i}=e^{-(\\pi/2+2k\\pi)}[\\cos(\\pi/2+2k\\pi)+i\\sin(\\pi/2+2k\\pi)]$（$k\\in\\mathbb{Z}$，主值为 $ie^{-\\pi/2}$）；$\\ln(-1+i\\sqrt{3})=\\ln 2+\\dfrac{2\\pi i}{3}$",
+    "translation": "",
+    "explanation": "$i^{1+i}=e^{(1+i)\\mathrm{Log}\\,i}=e^{(1+i)(i\\pi/2+2k\\pi i)}$，主值（$k=0$）为 $e^{-\\pi/2+i\\pi/2}=ie^{-\\pi/2}$。$-1+i\\sqrt3=2e^{i2\\pi/3}$，主值对数为 $\\ln 2+2\\pi i/3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q002",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 2,
+    "stem": "由 $|z-1|>4$ 确定的集合是否是单连通区域：______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不是",
+    "translation": "",
+    "explanation": "该集合是圆盘 $|z-1|\\le 4$ 的外部，中间有\"洞\"（例如圆周 $|z-1|=5$ 在集合内但其内部不完全属于集合），为复连通区域，不是单连通区域。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q003",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 3,
+    "stem": "$\\mathrm{Re}((1+i)^4)=$ ______，化简 $\\dfrac{(\\cos 5\\theta+i\\sin 5\\theta)^2}{(\\cos 2\\theta-i\\sin 2\\theta)^4}=$ ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\mathrm{Re}((1+i)^4)=-4$；化简结果为 $\\cos 18\\theta+i\\sin 18\\theta$",
+    "translation": "",
+    "explanation": "$(1+i)^2=2i$，$(1+i)^4=(2i)^2=-4$。分子 $=e^{i10\\theta}$，分母 $=(e^{-i2\\theta})^4=e^{-i8\\theta}$，商 $=e^{i18\\theta}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q004",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 4,
+    "stem": "幂级数 $\\displaystyle\\sum_{n=0}^{\\infty}\\frac{1}{(1+2i)^n}z^n$ 的收敛半径为 ______，其在收敛圆内的和函数为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "收敛半径为 $\\sqrt5$，和函数为 $\\dfrac{1+2i}{1+2i-z}$",
+    "translation": "",
+    "explanation": "$R=1/\\lim|1/(1+2i)|=|1+2i|=\\sqrt5$。收敛圆内为等比级数，和 $=1/[1-z/(1+2i)]=(1+2i)/(1+2i-z)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q005",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 5,
+    "stem": "设函数 $f(z)=\\dfrac{1}{(2+3z)(3-z)}$，则 $\\mathrm{Res}[f(z),3]=$ ______，$\\mathrm{Res}[f(z),\\infty]=$ ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\mathrm{Res}[f(z),3]=-\\dfrac{1}{11}$；$\\mathrm{Res}[f(z),\\infty]=0$",
+    "translation": "",
+    "explanation": "$\\mathrm{Res}(3)=\\lim_{z\\to 3}(z-3)f(z)=1/[(11)(-1)]=-1/11$。$(1/w^2)f(1/w)=1/[(2w+3)(3w-1)]$ 在 $w=0$ 处解析，留数为 $0$，故 $\\mathrm{Res}[f,\\infty]=0$（另 $\\mathrm{Res}(-2/3)=1/11$，全部留数之和为零）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q006",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 6,
+    "stem": "求 $\\displaystyle\\oint_C z^2\\,dz=$ ______，$\\displaystyle\\oint_C\\frac{\\cos z}{z^3}\\,dz=$ ______，其中 $C:|z|=1$，正向。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "第一空为 $0$；第二空为 $-\\pi i$",
+    "translation": "",
+    "explanation": "$z^2$ 整函数，闭路积分为 $0$。$\\cos z/z^3=z^{-3}-\\frac12z^{-1}+\\cdots$，留数为 $-1/2$，故积分 $=-\\pi i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q007",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 7,
+    "stem": "计算积分 $\\displaystyle\\int_1^{1+\\frac{\\pi}{2}i}\\sin z\\,dz=$ ______；解方程 $1+e^{-z}=0$ 的解为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "积分 $=\\cos 1\\cdot\\left(1-\\cosh\\dfrac{\\pi}{2}\\right)+i\\sin 1\\sinh\\dfrac{\\pi}{2}$；方程解为 $z=(2k+1)\\pi i$（$k\\in\\mathbb{Z}$）",
+    "translation": "",
+    "explanation": "$\\int\\sin z\\,dz=-\\cos z$，积分 $=-\\cos(1+\\pi i/2)+\\cos 1$；$\\cos(1+\\pi i/2)=\\cos 1\\cosh(\\pi/2)-i\\sin 1\\sinh(\\pi/2)$，整理即得上式。$e^{-z}=-1$ 得 $-z=(2k+1)\\pi i$，即 $z=(2k+1)\\pi i$（重编号）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q008",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 8,
+    "stem": "求 $\\displaystyle\\int_C \\mathrm{Re}(z)\\,dz$，其中 $C$ 为抛物线 $y=2x^2$ 上自点 $0$ 至点 $1+2i$ 的一段。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac12+\\dfrac{4i}{3}$",
+    "translation": "",
+    "explanation": "参数化 $x=t$、$y=2t^2$（$t:0\\to 1$）：$z=t+2it^2$，$dz=(1+4it)dt$，$\\mathrm{Re}(z)=t$，积分 $=\\int_0^1t(1+4it)\\,dt=1/2+4i/3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q009",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 9,
+    "stem": "设 $f(z)=u+iv$ 是解析函数，且 $u=v^2$，证明：$f(z)$ 是常函数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "由 $u=v^2$ 求偏导，结合柯西-黎曼方程得 $v_x=v_y=0$",
+    "translation": "",
+    "explanation": "$u_x=2vv_x$，$u_y=2vv_y$。由柯西-黎曼方程 $v_y=u_x=2vv_x=-2v\\cdot 2vv_y=-4v^2v_y$，即 $(1+4v^2)v_y=0$，故 $v_y=0$，进而 $u_x=0$、$v_x=-u_y=-2vv_y=0$。所有一阶偏导为零，故 $f$ 为常数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q010",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 10,
+    "stem": "写出 $f(z)=\\dfrac{z}{(z+1)(z+2)}$ 在 $z_0=2$ 处的泰勒级数展式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "记 $w=z-2$，则",
+    "translation": "",
+    "explanation": "$$f(z)=\\sum_{n=0}^{\\infty}(-1)^n\\left(\\frac{1}{2\\cdot 4^n}-\\frac{1}{3^{n+1}}\\right)w^n,\\quad |w|<3$$\n\n部分分式：$f(z)=-1/(z+1)+2/(z+2)$。$-1/(w+3)=-\\sum_{n\\ge 0}(-1)^nw^n/3^{n+1}$，$2/(w+4)=\\sum_{n\\ge 0}(-1)^nw^n/(2\\cdot 4^n)$（$|w|<3$），相加即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q011",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 11,
+    "stem": "问函数 $f(z)=x^3-y^2+i(3x^2y)$ 在何处可导，在何处解析？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "在实轴（$y=0$）与直线 $x=\\dfrac13$ 上可导，处处不解析",
+    "translation": "",
+    "explanation": "$u=x^3-y^2$，$v=3x^2y$。$u_x=3x^2\\equiv v_y$ 恒成立；$u_y=-2y=-v_x=-6xy$ 当且仅当 $2y(3x-1)=0$，即 $y=0$ 或 $x=1/3$。偏导数连续，故恰在实轴与直线 $x=1/3$ 上可导；该集合无内点，故处处不解析。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q012",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 12,
+    "stem": "求 $\\displaystyle\\oint_C\\left[\\frac{z^5}{(z-6)(z^{16}-1)}+\\frac{z^2}{(z-1)^2(z^2-8)}\\right]dz$，$C:|z|=2$，正向。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-\\dfrac{2\\cdot 6^5\\pi i}{6^{16}-1}-\\dfrac{32\\pi i}{49}$",
+    "translation": "",
+    "explanation": "第一项在圆内的极点为 $16$ 次单位根。$g_1$ 在 $z=6$ 处留数为 $6^5/(6^{16}-1)$，在 $\\infty$ 处留数为 $0$（$(1/w^2)g_1(1/w)=w^{10}/[(1-6w)(1-w^{16})]$ 在 $0$ 处解析），故 $16$ 个根留数之和 $=-6^5/(6^{16}-1)$。第二项在圆内仅有二阶极点 $z=1$（$\\pm 2\\sqrt2$ 在圆外），留数 $=[z^2/(z^2-8)]'|_{z=1}=-16/49$。积分 $=2\\pi i(-6^5/(6^{16}-1)-16/49)$，即上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q013",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 13,
+    "stem": "把函数 $f(z)=\\dfrac{3z}{(2-z)(2z-1)}$ 在圆环域 $\\dfrac12<|z|<2$ 内展开成洛朗级数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$f(z)=\\sum_{n=0}^{\\infty}z^n/2^n+\\sum_{n=0}^{\\infty}z^{-n-1}/2^{n+1}$，即",
+    "translation": "",
+    "explanation": "$$f(z)=\\sum_{n=0}^{\\infty}\\frac{z^n}{2^n}+\\sum_{n=0}^{\\infty}\\frac{z^{-n-1}}{2^{n+1}},\\quad \\frac12<|z|<2$$\n\n部分分式：$f(z)=2/(2-z)+1/(2z-1)$。当 $1/2<|z|<2$ 时：$2/(2-z)=1/(1-z/2)=\\sum_{n\\ge 0}z^n/2^n$；$1/(2z-1)=(1/2z)\\cdot 1/(1-1/2z)=\\sum_{n\\ge 0}z^{-n-1}/2^{n+1}$。相加即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q014",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 14,
+    "stem": "设 $E=\\{z:|z|=4\\}$，$f(z)$ 在 $E$ 上连续，且有 $|f(z)|\\le 1$。试估计积分 $\\displaystyle\\int_E\\frac{f(z)}{z-1}\\,dz$ 的一个上界。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\left|\\int_E\\dfrac{f(z)}{z-1}\\,dz\\right|\\le\\dfrac{8\\pi}{3}$",
+    "translation": "",
+    "explanation": "在 $E$ 上 $|z-1|\\ge 4-1=3$，故 $|f(z)/(z-1)|\\le 1/3$；$E$ 的长度为 $8\\pi$。由积分估计得 $|\\int_E|\\le(1/3)\\cdot 8\\pi=8\\pi/3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q015",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 15,
+    "stem": "已知解析函数 $f(z)=e^y\\cos x+iv(x,y)$，求 $v(x,y)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$v(x,y)=-e^y\\sin x+C$（$C$ 为实常数）",
+    "translation": "",
+    "explanation": "$u=e^y\\cos x$。由 $v_x=-u_y=-e^y\\cos x$，$v_y=u_x=-e^y\\sin x$，积分得 $v=-e^y\\sin x+C$（对应 $f(z)=e^{-iz}+iC$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q016",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 16,
+    "stem": "判断级数 $\\displaystyle\\sum_{n=2}^{\\infty}\\frac{i^n}{1+\\ln n}$ 收敛还是发散，是条件收敛还是绝对收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "条件收敛",
+    "translation": "",
+    "explanation": "$\\sum|i^n/(1+\\ln n)|=\\sum 1/(1+\\ln n)$ 发散（与 $\\sum 1/\\ln n$ 比较，后者由 $\\lim(n/\\ln n)=\\infty$ 及调和级数发散知其发散），故非绝对收敛。$i^n$ 的部分和有界，$1/(1+\\ln n)$ 单调趋于零，由狄利克雷判别法级数收敛。故为条件收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q017",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 17,
+    "stem": "函数 $f(z)=\\dfrac{z-\\sin z}{z(z+2)^3\\sin z}$ 在复平面有哪些有限奇点？若存在可去奇点 $z_0$，补充定义 $f(z_0)$，使 $f(z)$ 在 $z_0$ 解析；若存在极点，确定它的级。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$z=0$ 为可去奇点（补充 $f(0)=0$）；$z=-2$ 为三阶极点；$z=k\\pi$（$k=\\pm 1,\\pm 2,\\dots$）均为一阶极点",
+    "translation": "",
+    "explanation": "分子 $z-\\sin z=z^3/6+\\cdots$ 在 $0$ 处为 $3$ 阶零点。在 $z=0$ 处分母 $z\\cdot 8\\cdot z=8z^2$ 为 $2$ 阶零点，$f\\sim z/48\\to 0$，故可去，补充 $f(0)=0$。在 $z=-2$ 处分子 $-2+\\sin 2\\ne 0$，故为 $3$ 阶极点。在 $z=k\\pi$（$k\\ne 0$）处 $\\sin z$ 为 $1$ 阶零点、分子 $k\\pi\\ne 0$，故为一阶极点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2016-a-q018",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2016-a",
+    "groupTitle": "2016年期末A卷",
+    "numberInGroup": 18,
+    "stem": "设 $f(z)$ 在 $C\\setminus\\{0\\}$ 上解析。记 $D_r:0<|z|\\le r$，$\\theta_1\\le\\arg z\\le\\theta_2$，以及 $\\gamma_r:z=re^{i\\theta}$，$\\theta_1\\le\\theta\\le\\theta_2$。(1) 若 $\\lim_{z\\to 0}zf(z)=A$，证明：$\\lim_{r\\to 0}\\int_{\\gamma_r}f(z)\\,dz=Ai(\\theta_2-\\theta_1)$。(2) 取 $f(z)=\\dfrac{e^{iz}}{z}$，$\\theta_1=0$，$\\theta_2=\\pi$。利用不等式 $\\sin\\theta\\ge\\dfrac{2\\theta}{\\pi}$（当 $0\\le\\theta\\le\\dfrac{\\pi}{2}$ 时），证明：$\\lim_{R\\to\\infty}\\int_{\\gamma_R}f(z)\\,dz=0$。(3) 利用上述结果求积分 $\\displaystyle\\int_{-\\infty}^{+\\infty}\\frac{\\sin x}{x}\\,dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 拆分 $\\int_{\\gamma_r}(f-A/z)$ 估计趋于 $0$，主部给出 $Ai(\\theta_2-\\theta_1)$；(2) 估计得 $\\left|\\int_{\\gamma_R}f\\right|\\le\\dfrac{\\pi}{R}\\to 0$；(3) 积分值为 $\\pi$",
+    "translation": "",
+    "explanation": "(1) $\\int_{\\gamma_r}f\\,dz=\\int_{\\theta_1}^{\\theta_2}(A/z)\\,ire^{i\\theta}d\\theta+\\int_{\\gamma_r}(f-A/z)\\,dz=Ai(\\theta_2-\\theta_1)+\\int_{\\gamma_r}(zf(z)-A)/z\\,dz$；$r$ 充分小时 $|zf(z)-A|<\\varepsilon$，余项模 $\\le\\varepsilon(\\theta_2-\\theta_1)$，得证。(2) $|\\int_{\\gamma_R}f|\\le\\int_0^{\\pi}e^{-R\\sin\\theta}d\\theta\\le 2\\int_0^{\\pi/2}e^{-2R\\theta/\\pi}d\\theta=(\\pi/R)(1-e^{-R})\\to 0$。(3) 取上半平面挖去小半圆的围道：$e^{iz}/z$ 在围道内解析（$R$ 大半圆顺... 按正向，大半圆贡献 $\\to 0$，小半圆顺时针贡献 $\\to -\\pi i$），得 $\\int_{-\\infty}^{+\\infty}e^{ix}/x\\,dx=\\pi i$，取虚部得 $\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2016-a.md",
+      "group": "2016年期末A卷",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q001",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 1,
+    "stem": "求 $3^{3-i}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$3^{3-i}=27[\\cos(\\ln 3)-i\\sin(\\ln 3)]$（取主值）",
+    "translation": "",
+    "explanation": "$3^{3-i}=e^{(3-i)\\ln 3}=e^{3\\ln 3}e^{-i\\ln 3}=27[\\cos(\\ln 3)-i\\sin(\\ln 3)]$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q002",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 2,
+    "stem": "求幂级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\left(1+\\frac1n\\right)^{n^2}z^n$ 的收敛半径。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "收敛半径为 $\\dfrac1e$",
+    "translation": "",
+    "explanation": "$a_n=(1+1/n)^{n^2}$，$|a_n|^{1/n}=(1+1/n)^n\\to e$，故收敛半径 $R=1/e$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q003",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 3,
+    "stem": "函数 $f(z)=2x^3+3iy^3$ 在复平面上何处可导？何处解析？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "在两条直线 $y=\\pm\\sqrt{\\dfrac23}\\,x$ 上可导，处处不解析",
+    "translation": "",
+    "explanation": "$u=2x^3$，$v=3y^3$。$u_y\\equiv 0\\equiv -v_x$ 恒成立；$u_x=6x^2=v_y=9y^2$ 当且仅当 $2x^2=3y^2$，即 $y=\\pm\\sqrt{2/3}\\,x$。偏导数连续，故恰在上可导。但直线上每一点的任何邻域都含方程不成立的点，故处处不解析。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q004",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 4,
+    "stem": "设 $u(x,y)=xy$，证明 $u(x,y)$ 是调和函数，并求解析函数 $f(z)=u+iv$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$u_{xx}+u_{yy}=0$，故为调和函数；$f(z)=-\\dfrac{i}{2}z^2+C_1$（$C_1$ 为复常数）",
+    "translation": "",
+    "explanation": "$u_{xx}=u_{yy}=0$，满足拉普拉斯方程。由 $v_x=-u_y=-x$，$v_y=u_x=y$，积分得 $v=(y^2-x^2)/2+C$，故 $f(z)=xy+i[(y^2-x^2)/2+C]=-(i/2)z^2+C_1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q005",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 5,
+    "stem": "将函数 $f(z)=\\dfrac{2}{z^2-3z+2}$ 在 $z=1$ 处展成洛朗级数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "在 $0<|z-1|<1$ 内",
+    "translation": "",
+    "explanation": "$$f(z)=-\\frac{2}{z-1}-2\\sum_{n=0}^{\\infty}(z-1)^n$$\n\n部分分式：$f(z)=-2/(z-1)+2/(z-2)$。记 $w=z-1$，在 $|w|<1$ 内 $2/(w-1)=-2\\sum_{n\\ge 0}w^n$，$-2/w$ 保留，合并即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q006",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 6,
+    "stem": "利用留数定理计算积分 $\\displaystyle\\int_{-\\infty}^{+\\infty}\\frac{2(\\cos 3x)^2}{x^2+4x+5}\\,dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\pi\\left(1+e^{-6}\\cos 12\\right)$",
+    "translation": "",
+    "explanation": "$2\\cos^23x=1+\\cos 6x$，分母 $=(x+2)^2+1$。$\\int_{-\\infty}^{+\\infty}dx/[(x+2)^2+1]=\\pi$。$\\int_{-\\infty}^{+\\infty}e^{6ix}/[(x+2)^2+1]\\,dx=2\\pi i\\cdot e^{6i(-2+i)}/(2i)=\\pi e^{-6}(\\cos 12-i\\sin 12)$（上半平面内仅有单极点 $z=-2+i$），取实部得 $\\pi e^{-6}\\cos 12$。两项相加即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q007",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 7,
+    "stem": "求一个把 $z$ 平面上的角形区域 $-\\dfrac{\\pi}{14}<\\arg z<\\dfrac{\\pi}{14}$ 映射为 $w$ 平面上的单位圆盘 $\\{w:|w|<1\\}$ 的保形映射。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "例如 $w=\\dfrac{z^7-1}{z^7+1}$",
+    "translation": "",
+    "explanation": "$\\zeta=z^7$ 把张角为 $\\pi/7$ 的角形区域映为右半平面 $\\mathrm{Re}\\,\\zeta>0$，再经 $w=(\\zeta-1)/(\\zeta+1)$ 映为单位圆盘。复合得 $w=(z^7-1)/(z^7+1)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q008",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 8,
+    "stem": "函数 $f(z)=\\dfrac{3}{e^z-1}-\\dfrac{3}{z}$ 有哪些奇点？各属何类型（包括 $\\infty$；若是极点，指明它的级数）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$z=0$ 为可去奇点；$z=2k\\pi i$（$k=\\pm 1,\\pm 2,\\dots$）为一阶极点；$z=\\infty$ 为非孤立奇点",
+    "translation": "",
+    "explanation": "$e^z-1$ 的零点为 $z=2k\\pi i$。在 $z=0$ 处：$3/(e^z-1)-3/z=3[z-(e^z-1)]/[z(e^z-1)]\\to 3\\cdot(-1/2)=-3/2$，极限存在，故为可去奇点。在 $z=2k\\pi i$（$k\\ne 0$）处：$3/(e^z-1)$ 有一阶极点，$-3/z$ 解析，故为一阶极点。极点列 $2k\\pi i\\to\\infty$，故 $\\infty$ 为非孤立奇点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q009",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 9,
+    "stem": "计算积分 $\\displaystyle\\int_{|z|=2}\\frac{2z^3}{1+z}e^{\\frac1z}\\,dz$（正向）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-\\dfrac{4\\pi i}{3}$",
+    "translation": "",
+    "explanation": "圆内奇点为 $z=-1$（单极点）与 $z=0$（本性奇点）。$\\mathrm{Res}(-1)=2(-1)^3e^{-1}=-2/e$。在 $z=0$ 处：$\\frac{2z^3}{1+z}e^{1/z}=2z^3\\sum_{k\\ge 0}(-1)^kz^k\\sum_{m\\ge 0}z^{-m}/m!$，$1/z$ 系数为 $2\\sum_{k\\ge 0}(-1)^k/(k+4)!=2(1/e-1/3)=2/e-2/3$。留数之和 $=-2/3$，积分 $=2\\pi i\\cdot(-2/3)=-4\\pi i/3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q010",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 10,
+    "stem": "设 $f(z)=\\displaystyle\\oint_{|\\eta|=3}\\frac{3\\eta^2+5\\eta+1}{\\eta-z}\\,d\\eta$，求 $f'(1+i)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(-12+22i)\\pi$",
+    "translation": "",
+    "explanation": "$|1+i|=\\sqrt2<3$，点在圆内。由柯西公式 $f(z)=2\\pi i(3z^2+5z+1)$（$|z|<3$），求导得 $f'(z)=2\\pi i(6z+5)$，故 $f'(1+i)=2\\pi i(11+6i)=(-12+22i)\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q011",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 11,
+    "stem": "证明：两个分式线性映射复合而成的映射必然是分式线性映射。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "直接代入化简，系数矩阵为两矩阵之积，行列式非零",
+    "translation": "",
+    "explanation": "设 $w_1=(a_1z+b_1)/(c_1z+d_1)$（$a_1d_1-b_1c_1\\ne 0$），$w_2=(a_2w_1+b_2)/(c_2w_1+d_2)$（$a_2d_2-b_2c_2\\ne 0$）。代入得 $w_2=[(a_2a_1+b_2c_1)z+(a_2b_1+b_2d_1)]/[(c_2a_1+d_2c_1)z+(c_2b_1+d_2d_1)]$，仍为一次分式；系数矩阵为两系数矩阵之积，行列式 $=(a_2d_2-b_2c_2)(a_1d_1-b_1c_1)\\ne 0$，故复合映射仍是分式线性映射。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q012",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 12,
+    "stem": "设 $f(z)$ 为非常数的整函数，$R$ 和 $M$ 为任意正数，证明：满足 $|z|>R$ 且 $|f(z)|>M$ 的 $z$ 必存在。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "反证法结合刘维尔定理",
+    "translation": "",
+    "explanation": "反证：若 $|z|>R$ 时恒有 $|f(z)|\\le M$，则 $f$ 在 $|z|>R$ 上有界；又 $f$ 在紧集 $|z|\\le R$ 上连续故有界。于是 $f$ 在全平面有界，由刘维尔定理 $f$ 为常数，矛盾。故满足条件的 $z$ 必存在。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2017-a-math-q013",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2017-a-math",
+    "groupTitle": "2017年期末A卷（数学学院）",
+    "numberInGroup": 13,
+    "stem": "设函数 $f(z)$ 在 $|z|<1$ 内解析且 $|f(z)|\\le\\dfrac{1}{1-|z|}$，证明：$|f^{(n)}(0)|<e(n+1)!$（$n=1,2,\\dots$）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "柯西估计取 $r=\\dfrac{n}{n+1}$",
+    "translation": "",
+    "explanation": "在 $|z|=r$（$0<r<1$）上由柯西估计得 $|f^{(n)}(0)|\\le n!\\cdot\\frac{1}{1-r}\\cdot\\frac{1}{r^n}$。取 $r=n/(n+1)$：$|f^{(n)}(0)|\\le n!(n+1)(1+1/n)^n=(n+1)!(1+1/n)^n<(n+1)!\\cdot e$（因 $(1+1/n)^n<e$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017-a-math.md",
+      "group": "2017年期末A卷（数学学院）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q001",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 1,
+    "stem": "$(-1)^{1+i}=$ ______；$\\ln(-2+2i)=$ ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(-1)^{1+i}=e^{-(2k+1)\\pi}[\\cos(2k+1)\\pi+i\\sin(2k+1)\\pi]$（$k\\in\\mathbb{Z}$，主值为 $-e^{-\\pi}$）；$\\ln(-2+2i)=\\ln(2\\sqrt2)+\\dfrac{3\\pi i}{4}$",
+    "translation": "",
+    "explanation": "$(-1)^{1+i}=e^{(1+i)\\mathrm{Log}(-1)}=e^{(1+i)(\\pi i+2k\\pi i)}$，主值（$k=0$）为 $e^{-\\pi+i\\pi}=-e^{-\\pi}$。$-2+2i=2\\sqrt2\\,e^{i3\\pi/4}$，主值对数为 $\\ln(2\\sqrt2)+3\\pi i/4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q002",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 2,
+    "stem": "由 $|z-3|>1$ 确定的集合是否是单连通区域：______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不是",
+    "translation": "",
+    "explanation": "该集合是圆盘 $|z-3|\\le 1$ 的外部，中间有\"洞\"，为复连通区域，不是单连通区域。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q003",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 3,
+    "stem": "写出函数 $f(z)=e^z\\sin z$ 在 $z=0$ 的幂级数展式的非零前三项 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$z+z^2+\\dfrac{z^3}{3}$",
+    "translation": "",
+    "explanation": "$e^z\\sin z=(1+z+z^2/2+z^3/6+\\cdots)(z-z^3/6+\\cdots)=z+z^2+(1/2-1/6)z^3+\\cdots=z+z^2+z^3/3+\\cdots$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q004",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 4,
+    "stem": "幂级数 $\\displaystyle\\sum_{n=0}^{\\infty}\\frac{1}{(3-2i)^n}z^n$ 的收敛半径为 ______，其在收敛圆内的和函数为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "收敛半径为 $\\sqrt{13}$，和函数为 $\\dfrac{3-2i}{3-2i-z}$",
+    "translation": "",
+    "explanation": "$R=|3-2i|=\\sqrt{13}$。收敛圆内为等比级数，和 $=1/[1-z/(3-2i)]=(3-2i)/(3-2i-z)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q005",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 5,
+    "stem": "设函数 $f(z)=\\dfrac{1}{(5-6z)(3-z)}$，则 $\\mathrm{Res}[f(z),3]=$ ______，$\\mathrm{Res}[f(z),\\infty]=$ ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\mathrm{Res}[f(z),3]=\\dfrac{1}{13}$；$\\mathrm{Res}[f(z),\\infty]=0$",
+    "translation": "",
+    "explanation": "$\\mathrm{Res}(3)=\\lim_{z\\to 3}(z-3)f(z)=1/[(5-18)(-1)]=1/13$。$(1/w^2)f(1/w)=1/[(5w-6)(3w-1)]$ 在 $w=0$ 处解析，留数为 $0$，故 $\\mathrm{Res}[f,\\infty]=0$（另 $\\mathrm{Res}(5/6)=-1/13$，全部留数之和为零）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q006",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 6,
+    "stem": "计算积分 $\\displaystyle\\oint_C(z+i)^2\\,dz=$ ______，$\\displaystyle\\oint_C\\frac{\\cos z}{z^3}\\,dz=$ ______，$\\displaystyle\\oint_C\\frac{z+2}{z(z-3)^3}\\,dz=$ ______，其中 $C:|z|=1$，正向。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "依次为 $0$，$-\\pi i$，$-\\dfrac{4\\pi i}{27}$",
+    "translation": "",
+    "explanation": "$(z+i)^2$ 整函数，积分为 $0$。$\\cos z/z^3=z^{-3}-\\frac12z^{-1}+\\cdots$，留数 $-1/2$，积分 $=-\\pi i$。第三个被积函数在圆内仅有单极点 $z=0$（$z=3$ 在圆外），留数 $=2/(-3)^3=-2/27$，积分 $=-4\\pi i/27$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q007",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 7,
+    "stem": "解方程 $z^2-(3-4i)z-4+4i=0$ 的解为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$z=-1$ 或 $z=4-4i$",
+    "translation": "",
+    "explanation": "判别式 $(3-4i)^2+4(4-4i)=9-40i=(5-4i)^2$，故 $z=[(3-4i)\\pm(5-4i)]/2$，即 $z=-1$ 或 $4-4i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q008",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 8,
+    "stem": "求 $\\displaystyle\\int_C\\bar z\\,dz$，其中 $C$ 为直线 $y=2x$ 上自点 $0$ 至点 $1+2i$ 的一段。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac52$",
+    "translation": "",
+    "explanation": "参数化 $z=t+2it$（$t:0\\to 1$）：$\\bar z=t-2it$，$dz=(1+2i)dt$，被积式 $=(t-2it)(1+2i)=5t$，积分 $=\\int_0^1 5t\\,dt=5/2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q009",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 9,
+    "stem": "设 $|a|<1$，证明：若 $|z|<1$，则有 $\\dfrac{|z-a|}{|1-\\bar a z|}<1$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "作差 $|z-a|^2-|1-\\bar a z|^2=(|z|^2-1)(1-|a|^2)<0$",
+    "translation": "",
+    "explanation": "$|z-a|^2-|1-\\bar a z|^2=(z-a)(\\bar z-\\bar a)-(1-\\bar a z)(1-az\\bar)=|z|^2+|a|^2-1-|a|^2|z|^2=(|z|^2-1)(1-|a|^2)$。$|z|<1$、$|a|<1$ 时右端为负，故 $|z-a|<|1-\\bar a z|$，即得结论。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q010",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 10,
+    "stem": "写出 $f(z)=\\dfrac{z}{(z-1)(z+2)}$ 在 $z_0=3$ 处的泰勒级数展式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "记 $w=z-3$，则",
+    "translation": "",
+    "explanation": "$$f(z)=\\sum_{n=0}^{\\infty}(-1)^n\\left(\\frac{1}{3\\cdot 2^{n+1}}+\\frac{2}{3\\cdot 5^{n+1}}\\right)w^n,\\quad |w|<2$$\n\n部分分式：$f(z)=\\frac{1/3}{z-1}+\\frac{2/3}{z+2}$。$\\frac{1/3}{w+2}=\\sum_{n\\ge 0}(-1)^nw^n/(3\\cdot 2^{n+1})$，$\\frac{2/3}{w+5}=\\sum_{n\\ge 0}(-1)^n2w^n/(3\\cdot 5^{n+1})$（$|w|<2$），相加即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q011",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 11,
+    "stem": "问函数 $f(z)=x^2+y+i(y^2-x)$ 在何处可导，在何处解析？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "在直线 $y=x$ 上可导，处处不解析",
+    "translation": "",
+    "explanation": "$u=x^2+y$，$v=y^2-x$。$u_x=2x=v_y=2y$ 当且仅当 $x=y$；$u_y=1\\equiv -v_x$ 恒成立。偏导数连续，故恰在直线 $y=x$ 上可导；直线无内点，故处处不解析。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q012",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 12,
+    "stem": "求 $\\displaystyle\\oint_C\\left[\\frac{z^5}{(z-3)(z^9-1)}+\\frac{z^2}{(z-1)^2(z^2+8)}\\right]dz$，$C:|z|=2$，正向。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-\\dfrac{243\\pi i}{9841}+\\dfrac{32\\pi i}{81}$",
+    "translation": "",
+    "explanation": "第一项在圆内的极点为 $9$ 次单位根。$g_1$ 在 $z=3$ 处留数为 $3^5/(3^9-1)=243/19682$，在 $\\infty$ 处留数为 $0$（$(1/w^2)g_1(1/w)=w^3/[(1-3w)(1-w^9)]$ 在 $0$ 处解析），故 $9$ 个根留数之和 $=-243/19682$，积分 $=-243\\pi i/9841$。第二项在圆内仅有二阶极点 $z=1$（$\\pm 2\\sqrt2\\,i$ 在圆外），留数 $=[z^2/(z^2+8)]'|_{z=1}=16/81$，积分 $=32\\pi i/81$。两项相加即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q013",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 13,
+    "stem": "把函数 $f(z)=\\dfrac{2z+1}{(2+z)(2z-1)}$ 在圆环域 $\\dfrac12<|z|<2$ 内展开成洛朗级数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$f(z)=\\sum_{n=0}^{\\infty}(-1)^n3z^n/(5\\cdot 2^{n+1})+\\sum_{n=0}^{\\infty}z^{-n-1}/(5\\cdot 2^n)$，即",
+    "translation": "",
+    "explanation": "$$f(z)=\\sum_{n=0}^{\\infty}\\frac{(-1)^n3z^n}{5\\cdot 2^{n+1}}+\\sum_{n=0}^{\\infty}\\frac{z^{-n-1}}{5\\cdot 2^n},\\quad \\frac12<|z|<2$$\n\n部分分式：$f(z)=\\frac{3/5}{z+2}+\\frac{4/5}{2z-1}$。当 $1/2<|z|<2$ 时：$\\frac{3/5}{z+2}=\\frac{3}{10}\\cdot\\frac{1}{1+z/2}=\\sum_{n\\ge 0}(-1)^n3z^n/(5\\cdot 2^{n+1})$；$\\frac{4/5}{2z-1}=\\frac{2}{5z}\\cdot\\frac{1}{1-1/2z}=\\sum_{n\\ge 0}z^{-n-1}/(5\\cdot 2^n)$。相加即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q014",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 14,
+    "stem": "利用留数定理计算积分 $\\displaystyle\\int_0^{2\\pi}\\frac{d\\theta}{2+\\cos\\theta}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{2\\pi}{\\sqrt3}$",
+    "translation": "",
+    "explanation": "令 $z=e^{i\\theta}$，积分化为 $\\oint_{|z|=1}\\frac{2}{i(z^2+4z+1)}\\,dz$。分母零点为 $-2\\pm\\sqrt3$，圆内仅有 $z=-2+\\sqrt3$（单极点），留数 $=1/(2\\sqrt3)$，故积分 $=(2/i)\\cdot 2\\pi i/(2\\sqrt3)=2\\pi/\\sqrt3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q015",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 15,
+    "stem": "已知解析函数 $f(z)=x^3-3xy^2+y+iv(x,y)$，求 $v(x,y)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$v(x,y)=3x^2y-y^3-x+C$（$C$ 为实常数）",
+    "translation": "",
+    "explanation": "$u=x^3-3xy^2+y$。由 $v_x=-u_y=6xy-1$，$v_y=u_x=3x^2-3y^2$，积分得 $v=3x^2y-y^3-x+C$（对应 $f(z)=z^3-iz+C'$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q016",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 16,
+    "stem": "判断级数 $\\displaystyle\\sum_{n=2}^{\\infty}\\frac{i^n}{\\sqrt{1+n}}$ 收敛还是发散，是条件收敛还是绝对收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "条件收敛",
+    "translation": "",
+    "explanation": "$\\sum|i^n/\\sqrt{1+n}|=\\sum 1/\\sqrt{1+n}$ 发散（$p=1/2\\le 1$），故非绝对收敛。实部 $\\sum\\cos(n\\pi/2)/\\sqrt{1+n}$ 与虚部 $\\sum\\sin(n\\pi/2)/\\sqrt{1+n}$ 均为系数单调趋于零的三角级数，由狄利克雷判别法收敛。故为条件收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q017",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 17,
+    "stem": "函数 $f(z)=\\dfrac{1-\\cos z}{z(z+2\\pi)^2}$ 在复平面有哪些有限奇点？若存在可去奇点 $z_0$，补充定义 $f(z_0)$，使 $f(z)$ 在 $z_0$ 解析；若存在极点，确定它的级。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$z=0$ 与 $z=-2\\pi$ 均为可去奇点（补充 $f(0)=0$，$f(-2\\pi)=-\\dfrac{1}{4\\pi}$）；无极点",
+    "translation": "",
+    "explanation": "分子 $1-\\cos z$ 在 $0$ 与 $-2\\pi$ 处均为 $2$ 阶零点。在 $z=0$ 处分母为 $1$ 阶零点（$z\\cdot(2\\pi)^2$），$f\\sim z/(8\\pi^2)\\to 0$，故可去，$f(0)=0$。在 $z=-2\\pi$ 处分母 $(z+2\\pi)^2$ 为 $2$ 阶零点，$f\\to(1/2)/(-2\\pi)=-1/(4\\pi)$，故可去。分母其余处非零，故无极点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2018-a-q018",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2018-a",
+    "groupTitle": "2018年期末A卷",
+    "numberInGroup": 18,
+    "stem": "(1) 设 $D:|z-z_0|\\le R$，$C_R$ 是 $D$ 的边界，在 $D$ 上 $f(z)$ 解析。若对所有的 $z\\in C_R$，有 $|f(z)|\\le M$。证明：$|f'(z_0)|\\le\\dfrac{M}{R}$。(2) 利用 (1) 证明：若 $f(z)$ 在复平面 $C$ 上解析、有界，则 $f(z)$ 为常函数。(3) 设 $P(z)$ 是非常数的复系数多项式，证明：$\\lim_{z\\to\\infty}\\dfrac{1}{P(z)}=0$。(4) 利用前面的结果证明：非常数的复系数多项式至少有一个零点。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 柯西公式求导后估计；(2) 令 $R\\to\\infty$ 得 $f'\\equiv 0$（刘维尔定理）；(3) 首项控制得 $|P(z)|\\to\\infty$；(4) 反证：无零点则 $1/P$ 为有界整函数，必为常数，矛盾（代数基本定理）",
+    "translation": "",
+    "explanation": "(1) $f'(z_0)=(1/2\\pi i)\\oint_{C_R}f(z)/(z-z_0)^2\\,dz$，估计得 $|f'(z_0)|\\le(1/2\\pi)\\cdot(M/R^2)\\cdot 2\\pi R=M/R$。(2) $f$ 有界（设 $|f|\\le M$），对任意 $z_0$ 及任意 $R$ 由 (1) 得 $|f'(z_0)|\\le M/R$，令 $R\\to\\infty$ 得 $f'(z_0)=0$，故 $f$ 为常数。(3) $P(z)=a_nz^n+\\cdots$（$a_n\\ne 0$，$n\\ge 1$），$|P(z)|\\ge|z|^n(|a_n|-|a_{n-1}|/|z|-\\cdots)\\to\\infty$，故 $1/P(z)\\to 0$。(4) 若 $P$ 无零点，则 $1/P$ 整函数；由 (3)，$|1/P|$ 在 $|z|$ 充分大时有界，在紧集上连续有界，故 $1/P$ 有界，由 (2) 为常数，与 $P$ 非常数矛盾。故 $P$ 至少有一个零点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2018-a.md",
+      "group": "2018年期末A卷",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q001",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 1,
+    "stem": "复数 $1-\\cos\\dfrac{4\\pi}{3}+i\\sin\\dfrac{4\\pi}{3}$ 的辐角主值为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{2\\pi}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\dfrac{\\pi}{6}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{\\pi}{6}$"
+      },
+      {
+        "key": "D",
+        "text": "$-\\dfrac{2\\pi}{3}$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$-\\dfrac{\\pi}{6}$",
+    "translation": "",
+    "explanation": "$1-\\cos\\frac{4\\pi}{3}=3/2$，$\\sin\\frac{4\\pi}{3}=-\\sqrt3/2$，故该复数 $=3/2-i\\sqrt3/2=\\sqrt3\\,e^{-i\\pi/6}$，辐角主值为 $-\\pi/6$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q002",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 2,
+    "stem": "设点集 $C$ 在映射 $w=e^{\\frac{\\pi}{2}i}z+i$ 下的像为 $|w-1-i|+|w+1-i|\\le 3$，则点集 $C$ 为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$|z-i|+|z+i|\\le 3$"
+      },
+      {
+        "key": "B",
+        "text": "$|z|+|z+2i|\\le 3$"
+      },
+      {
+        "key": "C",
+        "text": "$|z-1|+|z+1|\\le 3$"
+      },
+      {
+        "key": "D",
+        "text": "$|z|+|z+2|\\le 3$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$|z-i|+|z+i|\\le 3$",
+    "translation": "",
+    "explanation": "$w=iz+i$。$|w-1-i|=|iz-1|=|z+i|$，$|w+1-i|=|iz+1|=|z-i|$，故原像满足 $|z+i|+|z-i|\\le 3$，即 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q003",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 3,
+    "stem": "下列哪个函数当 $z\\to 0$ 时极限是存在的？（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{z}{\\bar z}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\dfrac{\\mathrm{Re}(z)}{|z|}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{\\mathrm{Im}(z)}{|z|}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\dfrac{z\\mathrm{Re}(z)}{|z|}$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\dfrac{z\\mathrm{Re}(z)}{|z|}$",
+    "translation": "",
+    "explanation": "A 化为 $(x+iy)/(x-iy)=e^{2i\\theta}$，随方向变化，极限不存在；B 化为 $x/\\sqrt{x^2+y^2}=\\cos\\theta$，不存在；C 化为 $\\sin\\theta$，不存在；D 满足 $|z\\mathrm{Re}(z)/|z||=|x|\\to 0$，极限为 $0$，存在。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q004",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 4,
+    "stem": "若 $z_0,z_1,z_2$ 是方程 $z^3=\\dfrac{\\sqrt{2}}{2}(1+i)$ 的三个互异根，则 $z_0+z_1+z_2=(\\quad)$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{\\sqrt{2}}{2}(1-i)$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\dfrac{\\sqrt{2}}{2}(1+i)$"
+      },
+      {
+        "key": "C",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "text": "$\\dfrac{\\sqrt{2}}{2}(-1+i)$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "由韦达定理，$z^3-c=(z-z_0)(z-z_1)(z-z_2)$ 展开后 $z^2$ 系数为 $-(z_0+z_1+z_2)=0$，故三根之和为 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q005",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 5,
+    "stem": "设函数 $f(z)=my^3+nx^2y+i(x^3+lxy^2)$ 在复平面上解析，则 $f'(z)$ 等于（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-6xy+i(3x^2-3y^2)$"
+      },
+      {
+        "key": "B",
+        "text": "$3x^2-3y^2-i(6xy)$"
+      },
+      {
+        "key": "C",
+        "text": "$6xy-i(3x^2-3y^2)$"
+      },
+      {
+        "key": "D",
+        "text": "$3y^2-3x^2+i(6xy)$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$-6xy+i(3x^2-3y^2)$",
+    "translation": "",
+    "explanation": "由柯西-黎曼方程：$u_x=2nxy=v_y=2lxy$ 得 $n=l$；$u_y=3my^2+nx^2=-v_x=-3x^2-ly^2$ 得 $n=-3$、$3m=-l$。故 $n=l=-3$、$m=1$，$f'(z)=u_x+iv_x=-6xy+i(3x^2-3y^2)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q006",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 6,
+    "stem": "设 $C$ 为单位圆周从 $-1$ 到 $1$ 的上半部分，则积分 $\\displaystyle\\int_C\\frac{z}{\\bar z}\\,dz$ 的值为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{2}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$-2\\pi i$"
+      },
+      {
+        "key": "C",
+        "text": "$\\pi i$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\pi i$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\dfrac{2}{3}$",
+    "translation": "",
+    "explanation": "参数化 $z=e^{i\\theta}$（$\\theta$ 从 $\\pi$ 到 $0$）：$\\int_C(z/\\bar z)\\,dz=\\int_{\\pi}^{0}e^{2i\\theta}\\cdot ie^{i\\theta}d\\theta=i\\int_{\\pi}^{0}e^{3i\\theta}d\\theta=(1-e^{3i\\pi})/3=2/3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q007",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 7,
+    "stem": "设函数 $f(z)$ 在单连通区域 $D$ 内处处解析且满足 $|f(z)-1|<1$，$C$ 为 $D$ 内任意一条简单闭曲线，则积分 $\\displaystyle\\oint_C\\frac{3f''(z)+f'(z)}{f(z)}\\,dz$ 的值为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\pi i$"
+      },
+      {
+        "key": "C",
+        "text": "$-2\\pi i$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "$f$ 解析则 $f'$、$f''$ 皆解析；$|f(z)-1|<1$ 蕴含 $f(z)\\ne 0$，故被积函数在 $D$ 内解析，闭路积分为 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q008",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 8,
+    "stem": "设 $C$ 是正向圆周 $|z|=a>0$，则积分 $\\displaystyle\\oint_C(z^4|z|-e^z\\sin z)\\,dz$ 的值为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2\\pi a$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\pi i$"
+      },
+      {
+        "key": "C",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "text": "$a\\pi i$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "在 $C$ 上 $|z|=a$，被积函数化为 $az^4-e^z\\sin z$，在全平面解析，故闭路积分为 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q009",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 9,
+    "stem": "已知 $f(z)=\\dfrac{1}{2\\pi}\\int_0^{2\\pi}\\dfrac{e^{it}}{e^{it}-z}\\,dt$，则 $f\\left(\\dfrac12\\right)$ 和 $f(2)$ 的值分别为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$ 和 $0$"
+      },
+      {
+        "key": "B",
+        "text": "$i$ 和 $0$"
+      },
+      {
+        "key": "C",
+        "text": "$0$ 和 $1$"
+      },
+      {
+        "key": "D",
+        "text": "$0$ 和 $i$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$1$ 和 $0$",
+    "translation": "",
+    "explanation": "令 $\\zeta=e^{it}$，$f(z)=(1/2\\pi i)\\oint_{|\\zeta|=1}d\\zeta/(\\zeta-z)$。由柯西积分公式，$|z|<1$ 时 $f(z)=1$，$|z|>1$ 时 $f(z)=0$。故 $f(1/2)=1$，$f(2)=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q010",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 10,
+    "stem": "下列说法中错误的是（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "函数 $f(z)=\\arg z$ 在原点和负实轴上不连续"
+      },
+      {
+        "key": "B",
+        "text": "若函数 $f(z)$ 和 $\\overline{f(z)}$ 都在区域 $D$ 上解析，则 $f(z)$ 在 $D$ 内为常数"
+      },
+      {
+        "key": "C",
+        "text": "若 $z_0$ 为函数 $f(z)$ 和 $g(z)$ 的奇点，则 $z_0$ 也是 $f(z)+g(z)$ 和 $\\dfrac{f(z)}{g(z)}$ 的奇点"
+      },
+      {
+        "key": "D",
+        "text": "若函数 $f(z)$ 在点 $z_0$ 处解析，则 $f(z)$ 在 $z_0$ 处的任意阶导数存在"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "若 $z_0$ 为函数 $f(z)$ 和 $g(z)$ 的奇点，则 $z_0$ 也是 $f(z)+g(z)$ 和 $\\dfrac{f(z)}{g(z)}$ 的奇点",
+    "translation": "",
+    "explanation": "反例：$f(z)=-g(z)=1/(z-z_0)$，则 $f+g\\equiv 0$、$f/g\\equiv-1$ 都在 $z_0$ 处解析，故 C 错误。A 正确（主值辐角在原点和负实轴上不连续）；B 正确（两组柯西-黎曼方程联立得所有一阶偏导为零）；D 正确（解析函数无穷次可微）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q011",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 11,
+    "stem": "复数项级数 $\\displaystyle\\sum_{n=0}^{\\infty}\\frac{i^n}{\\sqrt{n+1}}$ 的敛散性为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "发散"
+      },
+      {
+        "key": "B",
+        "text": "绝对收敛"
+      },
+      {
+        "key": "C",
+        "text": "条件收敛"
+      },
+      {
+        "key": "D",
+        "text": "可能收敛，也可能发散"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "条件收敛",
+    "translation": "",
+    "explanation": "$\\sum|i^n/\\sqrt{n+1}|=\\sum 1/\\sqrt{n+1}$ 发散，故非绝对收敛。实部级数 $\\sum\\cos(n\\pi/2)/\\sqrt{n+1}$ 与虚部级数 $\\sum\\sin(n\\pi/2)/\\sqrt{n+1}$ 均为通项单调趋于零的交错型级数，由狄利克雷判别法收敛，故为条件收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q012",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 12,
+    "stem": "设级数 $\\displaystyle\\sum_{n=0}^{\\infty}a_nz^n$ 的收敛半径是 $1$，则级数 $\\displaystyle\\sum_{n=0}^{\\infty}e^{ni}a_nz^n$ 在 $z=i$ 处（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "发散"
+      },
+      {
+        "key": "B",
+        "text": "绝对收敛"
+      },
+      {
+        "key": "C",
+        "text": "条件收敛"
+      },
+      {
+        "key": "D",
+        "text": "可能收敛，也可能发散"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "可能收敛，也可能发散",
+    "translation": "",
+    "explanation": "在 $z=i$ 处级数化为 $\\sum a_n(ie^i)^n$，而 $|ie^i|=1$，即收敛圆周上的点，敛散性不能由收敛半径判定，可能收敛也可能发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q013",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 13,
+    "stem": "$z_0=0$ 为函数 $\\dfrac{e^{z^3}-1}{\\sin z^2(\\cos z^2-1)}$ 的（  ）级极点。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$2$"
+      },
+      {
+        "key": "C",
+        "text": "$3$"
+      },
+      {
+        "key": "D",
+        "text": "$4$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$3$",
+    "translation": "",
+    "explanation": "分子 $e^{z^3}-1=z^3+o(z^3)$ 为 $3$ 阶零点；分母 $\\sin z^2\\sim z^2$，$\\cos z^2-1\\sim -z^4/2$，共 $6$ 阶零点。故 $z=0$ 为 $6-3=3$ 级极点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q014",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 14,
+    "stem": "下列哪个函数在指定点的去心邻域内不能展成洛朗级数？（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{z^2}{\\sin\\frac1z}$，$z=0$"
+      },
+      {
+        "key": "B",
+        "text": "$e^{\\frac{1}{1-z}}$，$z=\\infty$"
+      },
+      {
+        "key": "C",
+        "text": "$\\cot z-\\dfrac{1}{z}$，$z=0$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sin\\dfrac{1}{1-z}$，$z=1$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\dfrac{z^2}{\\sin\\frac1z}$，$z=0$",
+    "translation": "",
+    "explanation": "A 中 $z=0$ 不是孤立奇点（奇点 $z=1/(k\\pi)$ 以 $0$ 为聚点），故在去心邻域内不能展成洛朗级数。B 中 $\\infty$ 为可去奇点（$e^{w/(w-1)}$ 在 $w=0$ 处解析），C 中 $0$ 为可去奇点，D 中 $1$ 为孤立本性奇点，均可展开。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q015",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 15,
+    "stem": "设 $C$ 为包含 $-1,\\pm i$ 但不包含 $1$ 的简单正向闭曲线，则积分 $\\displaystyle\\oint_C\\frac{1}{1-z^4}\\,dz$ 等于（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2\\pi i$"
+      },
+      {
+        "key": "B",
+        "text": "$\\dfrac{\\pi i}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$-\\dfrac{\\pi i}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$-2\\pi i$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\dfrac{\\pi i}{2}$",
+    "translation": "",
+    "explanation": "$f(z)=1/(1-z^4)$ 在 $z=\\pm 1,\\pm i$ 处有一阶极点，留数为 $1/(-4z^3)$。$C$ 内三点留数：$\\mathrm{Res}(-1)=1/4$，$\\mathrm{Res}(i)=1/(4i)$，$\\mathrm{Res}(-i)=-1/(4i)$，之和 $=1/4$，积分 $=2\\pi i/4=\\pi i/2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q016",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 16,
+    "stem": "函数 $\\cot(2\\pi z)$ 在 $z=10$ 处的留数为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{1}{\\pi}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\dfrac{1}{2\\pi}$"
+      },
+      {
+        "key": "C",
+        "text": "$5\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\pi$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\dfrac{1}{2\\pi}$",
+    "translation": "",
+    "explanation": "$\\cot(2\\pi z)=\\cos(2\\pi z)/\\sin(2\\pi z)$ 在 $z=k/2$（$k$ 为整数）处有一阶极点。由 $P/Q'$ 法则，留数 $=\\cos(2\\pi z)/[2\\pi\\cos(2\\pi z)]=1/(2\\pi)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q017",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 17,
+    "stem": "若 $f(z)$ 是解析函数，则 $\\overline{f(z)}=f(\\bar z)$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "反例：$f(z)=iz$ 解析，但 $\\overline{f(z)}=-i\\bar z\\ne i\\bar z=f(\\bar z)$。该等式仅对泰勒系数全为实数的解析函数成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q018",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 18,
+    "stem": "若 $v(x,y)$ 是 $u(x,y)$ 的共轭调和函数，则 $u(x,y)$ 是 $v(x,y)$ 的共轭调和函数。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "$v$ 是 $u$ 的共轭调和函数即 $u+iv$ 解析，此时 $v+iu$ 一般不解析（$v_x=u_y$ 即 $v_x=-v_x$ 一般不成立）；真正以 $v$ 为实部的解析函数是 $v-iu$，即 $-u$ 才是 $v$ 的共轭调和函数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q019",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 19,
+    "stem": "若 $f(z)=u(x,y)+iv(x,y)$ 是解析函数，则 $u_x-iu_y$ 是 $f(z)$ 的导函数。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "$f'(z)=u_x+iv_x$，由柯西-黎曼方程 $v_x=-u_y$，得 $f'(z)=u_x-iu_y$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q020",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 20,
+    "stem": "设函数 $f(z)$ 和 $g(z)$ 在区域 $D$ 内解析，$C$ 为 $D$ 内任意一条简单闭曲线且内部含于 $D$。若等式 $f(z)=g(z)$ 在 $C$ 上成立，则在 $C$ 内部也成立。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "对 $C$ 内任一点 $z_0$，由柯西积分公式 $f(z_0)=(1/2\\pi i)\\oint_C f(z)/(z-z_0)\\,dz=(1/2\\pi i)\\oint_C g(z)/(z-z_0)\\,dz=g(z_0)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q021",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 21,
+    "stem": "函数 $\\dfrac{e^{z^2}}{\\cos z}$ 在点 $z_0=0$ 处的泰勒级数展开式在点 $z=\\pi$ 处收敛。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "$\\cos z$ 的零点为 $z=\\pi/2+k\\pi$，距原点最近的是 $\\pm\\pi/2$，故泰勒展式的收敛半径 $R=\\pi/2$，$z=\\pi$ 在收敛圆外，级数发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q022",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 22,
+    "stem": "设 $f(z)$ 是不恒为零的解析函数，则函数 $\\dfrac{1}{f(z)}$ 在 $f(z)$ 任意零点处的去心邻域内都可以展成洛朗级数。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "不恒为零的解析函数的零点是孤立的，故在零点的去心邻域内 $1/f(z)$ 解析，可以展成洛朗级数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q023",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 23,
+    "stem": "在正向圆周 $C_1:|z|=\\dfrac12$ 上计算函数 $\\dfrac{\\sin z}{z(1-z)^3}$ 的积分。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "被积函数的奇点为 $z=0$（$\\sin z/z\\to 1$，可去奇点，留数为 $0$）与 $z=1$（三阶极点）。$C_1$ 内只有 $z=0$，积分 $=2\\pi i\\cdot 0=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q024",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 24,
+    "stem": "在正向圆周 $C_2:|z-1|=\\dfrac12$ 上计算函数 $\\dfrac{\\sin z}{z(1-z)^3}$ 的积分。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(2\\cos 1-\\sin 1)\\pi i$",
+    "translation": "",
+    "explanation": "$C_2$ 内只有三阶极点 $z=1$。留数 $=\\frac{1}{2!}\\lim_{z\\to 1}[(z-1)^3f(z)]''=-\\frac12\\left.\\left(\\frac{\\sin z}{z}\\right)''\\right|_{z=1}$。$\\left(\\frac{\\sin z}{z}\\right)''=\\frac{2\\sin z-2z\\cos z-z^2\\sin z}{z^3}$，在 $z=1$ 处为 $\\sin 1-2\\cos 1$，故留数 $=\\cos 1-\\frac12\\sin 1$，积分 $=(2\\cos 1-\\sin 1)\\pi i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q025",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 25,
+    "stem": "在正向圆周 $C_3:|z|=2$ 上计算函数 $\\dfrac{\\sin z}{z(1-z)^3}$ 的积分。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(2\\cos 1-\\sin 1)\\pi i$",
+    "translation": "",
+    "explanation": "$C_3$ 内含 $z=0$（留数 $0$）与 $z=1$（留数 $\\cos 1-\\frac12\\sin 1$），积分 $=2\\pi i(\\cos 1-\\frac12\\sin 1)=(2\\cos 1-\\sin 1)\\pi i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q026",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 26,
+    "stem": "求函数 $f(z)=\\dfrac{1}{(z^2+iz+2)(z-i)}$ 在圆环域 $3<|z-i|<\\infty$ 内的洛朗级数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\displaystyle f(z)=\\sum_{n=0}^{\\infty}\\frac{(-3i)^n}{(z-i)^{n+3}}\\quad(3<|z-i|<\\infty)$",
+    "translation": "",
+    "explanation": "$z^2+iz+2=(z-i)(z+2i)$，故 $f(z)=1/[(z-i)^2(z+2i)]$。当 $|z-i|>3$ 时，$1/(z+2i)=1/[(z-i)+3i]=(1/(z-i))\\cdot 1/[1+3i/(z-i)]=\\sum_{n=0}^{\\infty}(-3i)^n/(z-i)^{n+1}$，乘以 $1/(z-i)^2$ 即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q027",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 27,
+    "stem": "已知 $u(x,y)=ax^2+by^2-4x+1$，求常数 $a$、$b$ 及二元函数 $v(x,y)$，使得 $f(z)=u+iv$ 是解析函数，且满足条件 $f(i)=-4i-2$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a=3$，$b=-3$，$v(x,y)=6xy-4y$，$f(z)=3z^2-4z+1$",
+    "translation": "",
+    "explanation": "$u$ 调和：$u_{xx}+u_{yy}=2a+2b=0$，得 $a+b=0$。$f(i)=-4i-2$ 蕴含 $u(0,1)=b+1=-2$，得 $b=-3$、$a=3$。$f'(z)=u_x-iu_y=6x-4+6yi=6z-4$，积分得 $f(z)=3z^2-4z+C$，由 $f(i)=-3-4i+C=-4i-2$ 得 $C=1$，故 $v(x,y)=6xy-4y$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2023-2024-q028",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2023-2024",
+    "groupTitle": "2023-2024学年期末（附解答）",
+    "numberInGroup": 28,
+    "stem": "利用留数定理计算定积分 $\\displaystyle\\int_0^{+\\infty}\\frac{\\cos 2x}{(x^2+1)^2}\\,dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{3\\pi}{4e^2}$",
+    "translation": "",
+    "explanation": "被积函数为偶函数，积分 $=\\frac12\\int_{-\\infty}^{+\\infty}\\cos 2x/(x^2+1)^2\\,dx=\\frac12\\mathrm{Re}\\int_{-\\infty}^{+\\infty}e^{2ix}/(x^2+1)^2\\,dx$。上半平面内仅有二阶极点 $z=i$，留数 $=\\left.\\left(\\frac{e^{2iz}}{(z+i)^2}\\right)'\\right|_{z=i}=\\frac{2ie^{-2}}{-4}-\\frac{2e^{-2}}{-8i}=-\\frac{3i}{4e^2}$。故全直线积分 $=2\\pi i\\cdot(-3i/4e^2)=3\\pi/(2e^2)$，取一半得 $3\\pi/(4e^2)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2023-2024.md",
+      "group": "2023-2024学年期末（附解答）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q001",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 1,
+    "stem": "复数 $e^{3+4i}$ 的模和辐角主值分别为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$e^3, 4$"
+      },
+      {
+        "key": "B",
+        "text": "$e^5, \\arctan\\dfrac{4}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$e^3, 4-2\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$e^5, 4$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$e^3, 4-2\\pi$",
+    "translation": "",
+    "explanation": "$|e^{3+4i}|=e^3$，辐角为 $4+2k\\pi$，主值须落在 $(-\\pi,\\pi]$ 内，故为 $4-2\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q002",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 2,
+    "stem": "设复数 $z$ 满足 $\\arg(z+2)=\\dfrac{\\pi}{3}$，$\\arg(z-2)=\\dfrac{5\\pi}{6}$，则复数 $z$ 为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\dfrac{\\sqrt{3}}{2}+\\dfrac{1}{2}i$"
+      },
+      {
+        "key": "C",
+        "text": "$-\\sqrt{3}+i$"
+      },
+      {
+        "key": "D",
+        "text": "$-1+\\sqrt{3}i$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$-1+\\sqrt{3}i$",
+    "translation": "",
+    "explanation": "两条射线的交点：$z=-2+t(\\frac12+i\\frac{\\sqrt3}{2})=2+s(-\\frac{\\sqrt3}{2}+i\\frac12)$（$t,s>0$），解得 $t=2$，$z=-1+\\sqrt{3}i$。检验：$z+2=1+\\sqrt3\\,i$（辐角 $\\pi/3$），$z-2=-3+\\sqrt3\\,i$（辐角 $5\\pi/6$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q003",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 3,
+    "stem": "在变换 $w=\\dfrac{1-i}{z}$ 下，圆周 $|z|=2$ 的像为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$u^2+v^2=1$"
+      },
+      {
+        "key": "B",
+        "text": "$u^2+v^2=\\dfrac{1}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$u=v$"
+      },
+      {
+        "key": "D",
+        "text": "$u=-v$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$u^2+v^2=\\dfrac{1}{2}$",
+    "translation": "",
+    "explanation": "$|w|=|1-i|/|z|=\\sqrt{2}/2$，即 $u^2+v^2=1/2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q004",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 4,
+    "stem": "下列命题中正确的是（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "对任意复数 $z(\\ne\\infty)$，有 $\\overline{e^z}=e^{\\bar z}$"
+      },
+      {
+        "key": "B",
+        "text": "$f(z)=e^{z/2}$ 的周期是 $\\pi i$"
+      },
+      {
+        "key": "C",
+        "text": "对任意复数 $z(\\ne\\infty)$，有 $e^z>0$"
+      },
+      {
+        "key": "D",
+        "text": "$f(z)=e^{\\bar z}$ 是 $z$ 的解析函数"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "对任意复数 $z(\\ne\\infty)$，有 $\\overline{e^z}=e^{\\bar z}$",
+    "translation": "",
+    "explanation": "A 正确：$\\overline{e^{x+iy}}=e^x(\\cos y-i\\sin y)=e^{x-iy}=e^{\\bar z}$。B 错误（$e^{z/2}$ 的周期是 $4k\\pi i$）；C 错误（复数不能比较大小，且 $e^z$ 可取负实数值）；D 错误（$e^{\\bar z}$ 不满足柯西-黎曼方程）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q005",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 5,
+    "stem": "函数 $f(z)=u+iv$ 解析，则下列命题中错误的是（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$u,v$ 均为调和函数"
+      },
+      {
+        "key": "B",
+        "text": "$v$ 是 $u$ 的共轭调和函数"
+      },
+      {
+        "key": "C",
+        "text": "$u$ 是 $v$ 的共轭调和函数"
+      },
+      {
+        "key": "D",
+        "text": "$-u$ 是 $v$ 的共轭调和函数"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$u$ 是 $v$ 的共轭调和函数",
+    "translation": "",
+    "explanation": "$u$ 是 $v$ 的共轭调和函数当且仅当 $v+iu$ 解析，即 $v_x=u_y=-v_x$，一般不成立，故 C 错误。A、B、D 均成立（$v-iu$ 解析，故 $-u$ 是 $v$ 的共轭调和函数）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q006",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 6,
+    "stem": "函数 $f(z)=|z|^2$ 在点 $z=0$ 处（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "解析"
+      },
+      {
+        "key": "B",
+        "text": "可导但不解析"
+      },
+      {
+        "key": "C",
+        "text": "连续但不可导"
+      },
+      {
+        "key": "D",
+        "text": "不连续"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "可导但不解析",
+    "translation": "",
+    "explanation": "$u=x^2+y^2$，$v=0$，柯西-黎曼方程仅在原点成立且偏导数连续，故在 $z=0$ 可导；原点的任何邻域内方程都不成立，故不解析。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q007",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 7,
+    "stem": "设 $C$ 为正向圆周 $|z|=1$，则积分 $\\displaystyle\\oint_C\\frac{z\\sin z}{(1-e^z)^3}\\,dz$ 的值为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\pi i$"
+      },
+      {
+        "key": "C",
+        "text": "$4\\pi i$"
+      },
+      {
+        "key": "D",
+        "text": "$-2\\pi i$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$-2\\pi i$",
+    "translation": "",
+    "explanation": "圆内唯一的奇点是 $z=0$（$1-e^z$ 的其余零点 $2k\\pi i$ 都在圆外；分子 $2$ 阶零点、分母 $3$ 阶零点，故为单极点）。留数 $=\\lim_{z\\to 0}z^2\\sin z/(1-e^z)^3=(-1)^3\\cdot 1=-1$，积分 $=-2\\pi i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q008",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 8,
+    "stem": "设 $C$ 为正向圆周 $|z|=a>0$，则积分 $\\displaystyle\\oint_C(z\\bar z-e^z\\sin z)\\,dz$ 的值为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\pi a^3$"
+      },
+      {
+        "key": "C",
+        "text": "$2\\pi i$"
+      },
+      {
+        "key": "D",
+        "text": "$e^a\\sin a$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "在 $C$ 上 $z\\bar z=|z|^2=a^2$，被积函数化为常数 $a^2$ 与解析函数 $-e^z\\sin z$ 之和，闭路积分为 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q009",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 9,
+    "stem": "设 $C$ 为正向圆周 $|z|=2$，$f(z)=\\displaystyle\\oint_C\\frac{\\sin\\zeta}{(\\zeta-z)^2}\\,d\\zeta$，则 $f'(1)$ 的值为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$-2\\pi i\\sin 1$"
+      },
+      {
+        "key": "C",
+        "text": "$2\\pi i\\cos 1$"
+      },
+      {
+        "key": "D",
+        "text": "$-\\pi i\\sin 1$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$-2\\pi i\\sin 1$",
+    "translation": "",
+    "explanation": "$|z|<2$ 时由柯西公式 $f(z)=2\\pi i\\cos z$，求导得 $f'(z)=-2\\pi i\\sin z$，故 $f'(1)=-2\\pi i\\sin 1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q010",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 10,
+    "stem": "设 $C$ 为单位圆周从 $-1$ 到 $1$ 的上半部分，则积分 $\\displaystyle\\int_C\\bar z\\,\\mathrm{Im}\\,z\\,dz$ 的值为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$2$"
+      },
+      {
+        "key": "C",
+        "text": "$2i$"
+      },
+      {
+        "key": "D",
+        "text": "$-2i$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$-2i$",
+    "translation": "",
+    "explanation": "参数化 $z=e^{i\\theta}$（$\\theta$ 从 $\\pi$ 到 $0$）：被积式 $=i\\sin\\theta\\,d\\theta$，积分 $=i\\int_{\\pi}^{0}\\sin\\theta\\,d\\theta=-2i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q011",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 11,
+    "stem": "复数项级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{i^n}{n+i}$ 的敛散性为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "发散"
+      },
+      {
+        "key": "B",
+        "text": "绝对收敛"
+      },
+      {
+        "key": "C",
+        "text": "条件收敛"
+      },
+      {
+        "key": "D",
+        "text": "可能收敛，也可能发散"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "条件收敛",
+    "translation": "",
+    "explanation": "$\\sum|i^n/(n+i)|=\\sum 1/\\sqrt{n^2+1}$ 发散，故非绝对收敛。通项 $=(n-i)/(n^2+1)\\cdot(\\cos\\frac{n\\pi}{2}+i\\sin\\frac{n\\pi}{2})$，其实部级数与虚部级数均为系数单调趋于零的正弦/余弦型级数，由狄利克雷判别法收敛，故为条件收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q012",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 12,
+    "stem": "幂级数 $\\displaystyle\\sum_{n=0}^{\\infty}\\frac{z^n}{2^n+i3^n}$ 的收敛半径为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3$"
+      },
+      {
+        "key": "B",
+        "text": "$2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{2}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$3$",
+    "translation": "",
+    "explanation": "$|a_{n+1}/a_n|=|2^n+i3^n|/|2^{n+1}+i3^{n+1}|\\to 1/3$，故收敛半径 $R=3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q013",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 13,
+    "stem": "$z=0$ 为函数 $f(z)=\\cot z-\\dfrac{1}{z}$ 的奇点的类型为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "可去奇点"
+      },
+      {
+        "key": "B",
+        "text": "极点"
+      },
+      {
+        "key": "C",
+        "text": "本性奇点"
+      },
+      {
+        "key": "D",
+        "text": "非孤立奇点"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "可去奇点",
+    "translation": "",
+    "explanation": "$\\cot z-1/z=(z\\cos z-\\sin z)/(z\\sin z)$，分子为 $3$ 阶零点（$-z^3/3+\\cdots$），分母为 $2$ 阶零点，极限为 $0$，故为可去奇点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q014",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 14,
+    "stem": "$z=\\infty$ 为函数 $f(z)=\\dfrac{e^z-1}{z^2}$ 的奇点的类型为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "可去奇点"
+      },
+      {
+        "key": "B",
+        "text": "极点"
+      },
+      {
+        "key": "C",
+        "text": "本性奇点"
+      },
+      {
+        "key": "D",
+        "text": "非孤立奇点"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "本性奇点",
+    "translation": "",
+    "explanation": "$f(1/\\zeta)=\\zeta^2(e^{1/\\zeta}-1)=\\zeta^2(1/\\zeta+1/(2!\\zeta^2)+\\cdots)$ 含无穷多个负幂项，故 $\\zeta=0$ 为本性奇点，即 $f$ 在 $\\infty$ 处为本性奇点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q015",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 15,
+    "stem": "设 $f(z)=\\dfrac{1}{z}\\cos\\dfrac{z}{z-1}$，则 $f(z)$ 在 $z=\\infty$ 处的留数为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$\\cos 1$"
+      },
+      {
+        "key": "C",
+        "text": "$-\\cos 1$"
+      },
+      {
+        "key": "D",
+        "text": "$1$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$-\\cos 1$",
+    "translation": "",
+    "explanation": "$\\mathrm{Res}[f,\\infty]=-\\mathrm{Res}[f(1/z)/z^2,0]$。$f(1/z)/z^2=(1/z)\\cos(1/(1-z))$ 在 $z=0$ 处为单极点，留数 $=\\lim_{z\\to 0}\\cos(1/(1-z))=\\cos 1$，故所求留数 $=-\\cos 1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q016",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 16,
+    "stem": "设 $C$ 为 $|z|=2$ 的正向圆周，则积分 $\\displaystyle\\oint_C\\frac{z}{z-1}\\sin\\frac1z\\,dz$ 的值为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\pi i\\cos 1$"
+      },
+      {
+        "key": "C",
+        "text": "$2\\pi i\\sin 1$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\pi i$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$2\\pi i$",
+    "translation": "",
+    "explanation": "圆内奇点为 $z=1$（留数 $\\sin 1$）与 $z=0$（本性奇点）。用无穷远点留数：$\\mathrm{Res}[f,\\infty]=-\\mathrm{Res}[\\sin z/(z^2(1-z)),0]=-1$（$g(z)=\\sin z/(z^2(1-z))$ 在 $0$ 处为单极点，留数为 $1$），全部留数之和为零，故圆内留数之和 $=1$，积分 $=2\\pi i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q017",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 17,
+    "stem": "在除去原点和负实轴的复平面内，有 $\\ln z^2=2\\ln z$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "反例：$z=-i$ 在该区域内，$\\ln z^2=\\ln(-1)=\\pi i$，而 $2\\ln z=2\\ln(-i)=-\\pi i$，两者不等。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q018",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 18,
+    "stem": "若对区域 $D$ 内任一闭曲线 $C$，均有 $\\displaystyle\\oint_C f(z)\\,dz=0$，则 $f(z)$ 在 $D$ 内解析。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "莫雷拉定理要求 $f$ 在 $D$ 内连续，本命题缺少该条件。反例：$f(z)$ 仅在一点取值为 $1$、其余为 $0$，则所有闭路积分皆为 $0$，但 $f$ 不连续、更不解析。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q019",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 19,
+    "stem": "若级数 $\\displaystyle\\sum_{n=0}^{\\infty}a_nz^n$ 在点 $z_0$ 处绝对收敛，则级数 $\\displaystyle\\sum_{n=0}^{\\infty}\\mathrm{Re}(a_n)z^n$ 在点 $z_0$ 处也绝对收敛。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "$|\\mathrm{Re}(a_n)z_0^n|=|\\mathrm{Re}(a_n)|\\cdot|z_0|^n\\le|a_n|\\cdot|z_0|^n$，由比较判别法得绝对收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q020",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 20,
+    "stem": "若 $z=z_0$ 为函数 $f(z)$ 的一阶极点，则 $z=z_0$ 也为函数 $\\dfrac{f'(z)}{f(z)}$ 的一阶极点。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "$f(z)=\\varphi(z)/(z-z_0)$（$\\varphi$ 解析且 $\\varphi(z_0)\\ne 0$），则 $f'/f=\\varphi'/\\varphi-1/(z-z_0)$，在 $z_0$ 处为一阶极点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q021",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 21,
+    "stem": "若 $z=0$ 是偶函数 $f(z)$ 的孤立奇点，则有 $\\mathrm{Res}[f(z),0]=0$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "偶函数在去心邻域内的洛朗展式只含偶次幂：$f(z)=\\sum_{n=-\\infty}^{\\infty}a_{2n}z^{2n}$，故 $z^{-1}$ 系数 $a_{-1}=0$，即留数为 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q022",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 22,
+    "stem": "若 $z=\\infty$ 为函数 $f(z)$ 的一阶极点，则 $z=0$ 为函数 $f\\left(\\dfrac1z\\right)$ 的一阶极点，且 $\\mathrm{Res}[f(z),\\infty]=\\lim_{z\\to 0}zf\\left(\\dfrac1z\\right)$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "前半句正确，但留数公式错误。反例 $f(z)=z$：$\\infty$ 为一阶极点，$\\mathrm{Res}[f,\\infty]=-\\mathrm{Res}[1/z^3,0]=0$，而 $\\lim_{z\\to 0}z\\cdot(1/z)=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q023",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 23,
+    "stem": "设 $C$ 为复平面上任意一条不经过 $0$ 和 $1$ 的简单闭曲线，计算积分 $\\displaystyle\\oint_C\\frac{\\cos z}{z^3(1-z)}\\,dz$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "按 $C$ 包围奇点的情况：都不包围时为 $0$；只包围 $0$ 时为 $\\pi i$；只包围 $1$ 时为 $-2\\pi i\\cos 1$；都包围时为 $(1-2\\cos 1)\\pi i$",
+    "translation": "",
+    "explanation": "奇点为 $z=1$（单极点，留数 $=-\\cos 1$）与 $z=0$（三阶极点）。$f(z)=(1/z^3)(1+z+z^2+\\cdots)(1-z^2/2+\\cdots)$，$1/z$ 系数为 $1-1/2=1/2$，即 $\\mathrm{Res}(0)=1/2$。积分 $=2\\pi i\\times(C$ 内留数之和），分四种情况即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q024",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 24,
+    "stem": "将函数 $f(z)=\\dfrac{1}{z(z^2-1)}$ 在圆环域 $0<|z-1|<1$ 内展成洛朗级数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "记 $w=z-1$，则",
+    "translation": "",
+    "explanation": "$$f(z)=\\sum_{n=0}^{\\infty}(-1)^n\\left(1-\\frac{1}{2^{n+1}}\\right)w^{\\,n-1},\\quad 0<|w|<1$$\n\n$f(z)=\\frac{1}{z-1}\\left(\\frac1z-\\frac{1}{z+1}\\right)$。在 $0<|w|<1$ 内：$1/z=1/(1+w)=\\sum_{n\\ge 0}(-1)^nw^n$，$1/(z+1)=1/(2+w)=\\sum_{n\\ge 0}(-1)^nw^n/2^{n+1}$，相减后乘以 $1/w$ 即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q025",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 25,
+    "stem": "已知 $v(x,y)=ax^2y+by^3+x$，求常数 $a$、$b$ 及二元函数 $u(x,y)$，使得 $f(z)=u+iv$ 为解析函数，且满足 $f(i)=-i$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a=3$，$b=-1$，$u(x,y)=x^3-3xy^2-y+1$，$f(z)=z^3+iz+1$",
+    "translation": "",
+    "explanation": "$v$ 调和：$v_{xx}+v_{yy}=(2a+6b)y=0$，得 $a+3b=0$。$f(i)=-i$ 蕴含 $v(0,1)=b=-1$，故 $b=-1$、$a=3$。$f'(z)=v_y+iv_x=3x^2-3y^2+i(6xy+1)=3z^2+i$，积分得 $f(z)=z^3+iz+C$，由 $f(i)=-i$ 得 $C=1$，故 $u(x,y)=x^3-3xy^2-y+1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-2025-q026",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-2025",
+    "groupTitle": "2024-2025学年期末（附解答）",
+    "numberInGroup": 26,
+    "stem": "利用留数定理计算定积分 $\\displaystyle\\int_0^{+\\infty}\\frac{x\\sin 2x}{(x^2+1)^2}\\,dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{\\pi}{2e^2}$",
+    "translation": "",
+    "explanation": "被积函数为偶函数，积分 $=\\frac12\\mathrm{Im}\\int_{-\\infty}^{+\\infty}xe^{2ix}/(x^2+1)^2\\,dx$。上半平面内仅有二阶极点 $z=i$，留数 $=\\left.\\left(\\frac{ze^{2iz}}{(z+i)^2}\\right)'\\right|_{z=i}=\\frac{(1-2)e^{-2}}{-4}-\\frac{2ie^{-2}}{-8i}=\\frac{1}{2e^2}$。全直线积分 $=2\\pi i/(2e^2)=\\pi i/e^2$，取虚部一半得 $\\pi/(2e^2)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-2025.md",
+      "group": "2024-2025学年期末（附解答）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q001",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 1,
+    "stem": "复数 $e^{3+4i}$ 的模和辐角主值分别是 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "模为 $e^3$，辐角主值为 $4-2\\pi$",
+    "translation": "",
+    "explanation": "$e^{3+4i}=e^3(\\cos 4+i\\sin 4)$，模为 $e^3$。辐角 $4$ 弧度超出主值区间 $(-\\pi,\\pi]$，减去 $2\\pi$ 得主值 $4-2\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q002",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 2,
+    "stem": "设复数 $z$ 满足 $\\arg(z+2)=\\dfrac{\\pi}{3}$，$\\arg(z-2)=\\dfrac{5\\pi}{6}$，则复数 $z$ 为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$z=-1+\\sqrt{3}\\,i$",
+    "translation": "",
+    "explanation": "$z$ 在从 $-2$ 出发沿方向角 $\\pi/3$ 的射线上，也在从 $2$ 出发沿方向角 $5\\pi/6$ 的射线上。设 $z=-2+t(\\frac12+i\\frac{\\sqrt3}{2})=2+s(-\\frac{\\sqrt3}{2}+i\\frac12)$（$t,s>0$），由虚部得 $s=\\sqrt{3}\\,t$，代入实部得 $t=2$，故 $z=-1+\\sqrt{3}\\,i$。检验：$z+2=1+\\sqrt3\\,i$（辐角 $\\pi/3$），$z-2=-3+\\sqrt3\\,i$（辐角 $5\\pi/6$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q003",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 3,
+    "stem": "在变换 $w=\\dfrac{1}{z}$ 下，圆周 $|z|=2$ 的像为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "圆周 $|w|=\\dfrac12$（即 $u^2+v^2=\\dfrac14$）",
+    "translation": "",
+    "explanation": "$|w|=1/|z|=1/2$。分式线性映射把圆周仍映为圆周，故像为以原点为中心、半径 $1/2$ 的圆周。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q004",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 4,
+    "stem": "函数 $f(z)=u+iv$ 解析，则下列命题中错误的是（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$u$、$v$ 均为调和函数"
+      },
+      {
+        "key": "B",
+        "text": "$u$ 是 $v$ 的共轭调和函数"
+      },
+      {
+        "key": "C",
+        "text": "$v$ 是 $u$ 的共轭调和函数"
+      },
+      {
+        "key": "D",
+        "text": "$-u$ 是 $v$ 的共轭调和函数"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$u$ 是 $v$ 的共轭调和函数",
+    "translation": "",
+    "explanation": "$g$ 是 $v$ 的共轭调和函数当且仅当 $v+ig$ 解析。$v+iu$ 解析要求 $v_x=u_y$，即 $v_x=-v_x$（由 $u_y=-v_x$），一般不成立，故 B 错误。A 成立（解析函数的实虚部皆调和）；C 成立（$u+iv$ 解析）；D 成立（$v+i(-u)$ 满足柯西-黎曼方程：$v_x=(-u)_y$，$v_y=-(-u)_x$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q005",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 5,
+    "stem": "函数 $f(z)=|z|^2$ 在点 $z=0$ 处（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "解析"
+      },
+      {
+        "key": "B",
+        "text": "可导但不解析"
+      },
+      {
+        "key": "C",
+        "text": "连续但不可导"
+      },
+      {
+        "key": "D",
+        "text": "不连续"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "可导但不解析",
+    "translation": "",
+    "explanation": "$u=x^2+y^2$，$v=0$。柯西-黎曼方程 $u_x=2x=0=v_y$，$u_y=2y=0=-v_x$ 仅在原点成立，且偏导数连续，故 $f$ 在 $z=0$ 可导；但在原点的任何邻域内方程都不成立，故不解析。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q006",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 6,
+    "stem": "设 $C$ 为正向圆周 $|z|=1$，则积分 $\\displaystyle\\oint_C\\frac{z\\sin z}{1-e^{z^3}}\\,dz$ 的值为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-2\\pi i$",
+    "translation": "",
+    "explanation": "$1-e^{z^3}=0$ 得 $z^3=2k\\pi i$。$k=0$ 给出 $z=0$（分母 $3$ 阶零点，分子 $z\\sin z$ 为 $2$ 阶零点，故为单极点）；$k\\ne 0$ 时 $|z|=(2|k|\\pi)^{1/3}>1$，在圆外。$\\mathrm{Res}=\\lim_{z\\to 0}z\\cdot z\\sin z/(1-e^{z^3})=\\lim_{u\\to 0}u/(1-e^u)\\cdot\\lim_{z\\to 0}(\\sin z/z)=-1$，故积分 $=2\\pi i\\cdot(-1)=-2\\pi i$。注：回忆版分母为 $1-e^{z^3}$（若原卷为 $(1-e^z)^3$，同样得单极点、留数 $-1$，结论不变）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q007",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 7,
+    "stem": "设 $C$ 为正向圆周 $|z|=a>0$，则积分 $\\displaystyle\\oint_C(z\\bar z-e^z\\sin z)\\,dz$ 值为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "在 $C$ 上 $\\bar z=a^2/z$，$\\oint_C z\\bar z\\,dz=\\oint_C a^2\\,dz=0$；$e^z\\sin z$ 在全平面解析，闭路积分为 $0$。两项皆为 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q008",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 8,
+    "stem": "设 $C$ 为正向圆周 $|z|=2$，$f(z)=\\displaystyle\\oint_C\\frac{\\sin\\zeta}{(\\zeta-z)^2}\\,d\\zeta$，则 $f(1)$ 值为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2\\pi i\\cos 1$",
+    "translation": "",
+    "explanation": "由柯西积分公式的导数形式（$|z|<2$），$f(z)=2\\pi i\\cdot(\\sin z)'=2\\pi i\\cos z$，故 $f(1)=2\\pi i\\cos 1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q009",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 9,
+    "stem": "设 $C$ 为单位圆周从 $-1$ 到 $1$ 的上半部分，则积分 $\\displaystyle\\int_C\\bar z\\,\\mathrm{Im}\\,z\\,dz$ 值为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-2i$",
+    "translation": "",
+    "explanation": "参数化 $z=e^{i\\theta}$（$\\theta$ 从 $\\pi$ 到 $0$）：$\\bar z\\,\\mathrm{Im}\\,z\\,dz=e^{-i\\theta}\\sin\\theta\\cdot ie^{i\\theta}d\\theta=i\\sin\\theta\\,d\\theta$，积分 $=i[-\\cos\\theta]_{\\pi}^{0}=-2i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q010",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 10,
+    "stem": "复数项级数 $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{i^n}{n+1}$ 的敛散性为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "条件收敛",
+    "translation": "",
+    "explanation": "实部级数与虚部级数都是交错级数（形如 $\\sum(-1)^k/(2k)$、$\\sum(-1)^k/(2k+1)$），由莱布尼茨判别法收敛；但 $\\sum|i^n/(n+1)|=\\sum 1/(n+1)$ 发散，故为条件收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q011",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 11,
+    "stem": "幂级数 $\\displaystyle\\sum_{n=0}^{\\infty}\\frac{z^n}{2^n+i3^n}$ 的收敛半径为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$3$",
+    "translation": "",
+    "explanation": "$|2^n+i3^n|=\\sqrt{4^n+9^n}\\sim 3^n$，故 $|a_n|^{1/n}\\to 1/3$，收敛半径 $R=1/\\limsup|a_n|^{1/n}=3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q012",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 12,
+    "stem": "$z=0$ 为函数 $f(z)=\\cot z-\\dfrac{1}{z}$ 的奇点的类型为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "可去奇点",
+    "translation": "",
+    "explanation": "$\\cot z-1/z=(z\\cos z-\\sin z)/(z\\sin z)$，分子 $=-z^3/3+o(z^3)$，分母 $\\sim z^2$，比值 $\\to 0$。极限存在有限，故 $z=0$ 为可去奇点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q013",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 13,
+    "stem": "$z=\\infty$ 为函数 $f(z)=\\dfrac{e^z-1}{z^2}$ 的奇点类型为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "本性奇点",
+    "translation": "",
+    "explanation": "$f(1/w)=(e^{1/w}-1)w^2$，$e^{1/w}$ 在 $w=0$ 处为本性奇点，乘以 $w^2$ 后仍为本性奇点，故 $f$ 在 $\\infty$ 处为本性奇点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q014",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 14,
+    "stem": "设 $f(z)=\\dfrac{1}{z}\\cos\\dfrac{z}{z-1}$，则 $f(z)$ 在 $z=\\infty$ 处留数为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-\\cos 1$",
+    "translation": "",
+    "explanation": "$\\mathrm{Res}[f,\\infty]=-\\mathrm{Res}[(1/w^2)f(1/w),0]$。$(1/w^2)f(1/w)=(1/w)\\cos(1/(1-w))=(1/w)[\\cos 1-\\sin 1\\cdot w+o(w)]$，$1/w$ 系数为 $\\cos 1$，故所求留数 $=-\\cos 1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q015",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 15,
+    "stem": "设 $C$ 为 $|z|=2$ 的正向圆周，则积分 $\\displaystyle\\oint_C\\frac{z}{z-1}\\sin\\frac1z\\,dz$ 值为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2\\pi i$",
+    "translation": "",
+    "explanation": "圆内奇点为 $z=1$（单极点）与 $z=0$（本性奇点）。$\\mathrm{Res}(1)=\\sin 1$。在 $z=0$ 处：$\\frac{z}{z-1}\\sin\\frac1z=-(z+z^2+\\cdots)\\sum_{m\\ge 0}\\frac{(-1)^m}{(2m+1)!}z^{-(2m+1)}$，$1/z$ 系数为 $-\\sum_{m\\ge 1}\\frac{(-1)^m}{(2m+1)!}=-(\\sin 1-1)=1-\\sin 1$。留数之和 $=1$，积分 $=2\\pi i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q016",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 16,
+    "stem": "在除去原点和负实轴的复平面内，有 $\\ln z^2=2\\ln z$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "取主值对数。反例：$z=e^{i3\\pi/4}$ 在该区域内，$\\ln z^2=\\ln e^{-i\\pi/2}=-i\\pi/2$，而 $2\\ln z=i3\\pi/2$，两者相差 $2\\pi i$。等式仅当 $|\\arg z|<\\pi/2$ 等情形下成立，一般不成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q017",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 17,
+    "stem": "若对区域 $D$ 内任一闭曲线 $C$，均有 $\\oint_C f(z)\\,dz=0$，则 $f(z)$ 在 $D$ 内解析。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "莫雷拉定理要求 $f$ 在 $D$ 内连续。本命题缺少连续性条件，故结论不成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q018",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 18,
+    "stem": "若级数 $\\sum_{n=0}^{\\infty}c_nz^n$ 在 $z_0$ 处绝对收敛，则级数 $\\sum\\mathrm{Re}(c_n)z_0^n$ 在 $z_0$ 处也绝对收敛。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "$|\\mathrm{Re}(c_n)z_0^n|\\le |c_nz_0^n|$，由比较判别法，$\\sum|\\mathrm{Re}(c_n)z_0^n|$ 收敛，即绝对收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q019",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 19,
+    "stem": "若 $z=z_0$ 为函数 $f(z)$ 的一阶极点，则 $z=z_0$ 也为函数 $\\dfrac{f'(z)}{f(z)}$ 的一阶极点。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "$f(z)=g(z)/(z-z_0)$（$g$ 在 $z_0$ 处解析且 $g(z_0)\\ne 0$），则 $f'/f=g'/g-1/(z-z_0)$，在 $z_0$ 处为一阶极点（留数为 $-1$）。注：回忆版原文\"一阶函数\"系笔误，不影响判断。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q020",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 20,
+    "stem": "若 $z=\\infty$ 为函数 $f(z)$ 的一阶极点，则 $z=0$ 为函数 $f\\left(\\dfrac1z\\right)$ 的一阶极点，且 $\\mathrm{Res}[f(z),\\infty]=\\lim_{z\\to 0}zf\\left(\\dfrac1z\\right)$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "前半句正确，但留数公式错误：$\\mathrm{Res}[f,\\infty]=-\\mathrm{Res}[(1/z^2)f(1/z),0]$，一般不等于 $\\lim zf(1/z)$。反例 $f(z)=z$：$\\infty$ 为一阶极点，$\\mathrm{Res}[f,\\infty]=0$（因 $1/z^3$ 在 $0$ 处留数为 $0$），而 $\\lim_{z\\to 0}z\\cdot(1/z)=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q021",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 21,
+    "stem": "设 $C$ 为复平面上任意一条不经过 $0$ 和 $1$ 的简单闭曲线，计算积分 $\\displaystyle\\oint_C\\frac{\\cos z}{z^2(1-z)}\\,dz$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "按 $C$ 包围奇点的情况：都不包围时为 $0$；只包围 $0$ 时为 $2\\pi i$；只包围 $1$ 时为 $-2\\pi i\\cos 1$；都包围时为 $2\\pi i(1-\\cos 1)$",
+    "translation": "",
+    "explanation": "被积函数奇点为 $z=0$（二阶极点）与 $z=1$（单极点）。$\\mathrm{Res}(0)=\\left.\\frac{d}{dz}\\frac{\\cos z}{1-z}\\right|_{z=0}=\\left.\\frac{-\\sin z(1-z)+\\cos z}{(1-z)^2}\\right|_{z=0}=1$；$\\mathrm{Res}(1)=\\lim_{z\\to 1}(z-1)\\cos z/[z^2(1-z)]=-\\cos 1$。积分 $=2\\pi i\\times(C$ 内留数之和），分四种情况即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q022",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 22,
+    "stem": "将函数 $f(z)=\\dfrac{1}{z(z^2-1)}$ 在圆环域 $0<|z-1|<1$ 内展成洛朗级数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "记 $w=z-1$，则",
+    "translation": "",
+    "explanation": "$$f(z)=\\frac{1}{2w}+\\sum_{n=0}^{\\infty}\\left[(-1)^{n+1}+\\frac{(-1)^n}{2^{n+2}}\\right]w^n,\\quad 0<|w|<1$$\n\n部分分式：$f(z)=-1/z+(1/2)/(z-1)+(1/2)/(z+1)$。在 $0<|w|<1$ 内：$-1/(1+w)=\\sum_{n\\ge 0}(-1)^{n+1}w^n$，$(1/2)/(w+2)=\\sum_{n\\ge 0}(-1)^nw^n/2^{n+2}$，$(1/2)/w$ 保留，合并即得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q023",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 23,
+    "stem": "已知 $v(x,y)=ax^2y+by^3+x$，求常数 $a$、$b$ 及二元函数 $u(x,y)$，使得 $f(z)=u+iv$ 为解析函数，且满足 $f(i)=-i$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a=3$，$b=-1$，$u(x,y)=x^3-3xy^2-y+1$，$f(z)=z^3+iz+1$",
+    "translation": "",
+    "explanation": "$v$ 调和：$v_{xx}+v_{yy}=(2a+6b)y=0$，得 $a=-3b$。由 $u_x=v_y=ax^2+3by^2$，$u_y=-v_x=-2axy-1$，积分得 $u=-bx^3+3bxy^2-y+C$（已用 $a=-3b$），对应 $f(z)=-bz^3+iz+C$。$f(i)=bi-1+C=-i$，比较实虚部得 $C=1$、$b=-1$，故 $a=3$，$u=x^3-3xy^2-y+1$，$f(z)=z^3+iz+1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2024-lingshui-a-q024",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2024-lingshui-a",
+    "groupTitle": "2024级凌水期末A卷（回忆版）",
+    "numberInGroup": 24,
+    "stem": "利用留数定理计算定积分 $\\displaystyle\\int_0^{\\infty}\\frac{x\\sin 2x}{(x^2+1)^2}\\,dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{\\pi}{2e^2}$",
+    "translation": "",
+    "explanation": "考虑 $\\oint_C ze^{2iz}/(z^2+1)^2\\,dz$（$C$ 为上半平面大半圆周）。上半平面内仅有二阶极点 $z=i$，留数 $=\\left.\\frac{d}{dz}\\frac{ze^{2iz}}{(z+i)^2}\\right|_{z=i}=\\left.e^{2iz}\\frac{(1+2iz)(z+i)-2z}{(z+i)^3}\\right|_{z=i}=e^{-2}/2$。故 $\\int_{-\\infty}^{+\\infty}x\\sin 2x/(x^2+1)^2\\,dx=\\mathrm{Im}(2\\pi i\\cdot e^{-2}/2)=\\pi e^{-2}$，被积函数为偶函数，半区间积分取一半，即 $\\pi/(2e^2)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024-lingshui-a.md",
+      "group": "2024级凌水期末A卷（回忆版）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q001",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 1,
+    "stem": "$e^{3-4i}$ 的实部为 ______，辐角主值为 ______。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "实部为 $e^3\\cos 4$，辐角主值为 $2\\pi-4$",
+    "translation": "",
+    "explanation": "$e^{3-4i}=e^3(\\cos(-4)+i\\sin(-4))=e^3\\cos 4-ie^3\\sin 4$，故实部为 $e^3\\cos 4$。辐角为 $-4$ 弧度，不在主值区间 $(-\\pi,\\pi]$ 内，加上 $2\\pi$ 得主值 $2\\pi-4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q002",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 2,
+    "stem": "$$\\lim_{z\\to i}\\frac{|z|^2-2i\\mathrm{Re}\\,z-1}{z^2+1}=\\text{______}$$\n设 $f(z)=u+i(x^2-y^2)$ 解析，则 $f'(z)=\\text{______}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "极限为 $-1$；$f'(z)=2iz$",
+    "translation": "",
+    "explanation": "极限：记 $z=i+w$，则 $|z|^2=1+2\\mathrm{Im}\\,w+|w|^2$，$\\mathrm{Re}\\,z=\\mathrm{Re}\\,w$，分子 $=|w|^2-2iw=w(\\bar w-2i)$，分母 $=2iw+w^2=w(2i+w)$，比值为 $(\\bar w-2i)/(w+2i)\\to-1$。\n\n求导：$v=x^2-y^2$，由柯西-黎曼方程 $u_x=v_y=-2y$，$u_y=-v_x=-2x$，故 $f'(z)=u_x+iv_x=-2y+2ix=2iz$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q003",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 3,
+    "stem": "$f(z)=\\dfrac{\\tan z}{e^z+1}$ 的泰勒展开收敛半径为 ______；$f(z)=\\dfrac{1-\\cos z}{z\\sin z}$ 的奇点类型为 ______（指 $z=0$ 处）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "收敛半径为 $\\dfrac{\\pi}{2}$；$z=0$ 为可去奇点",
+    "translation": "",
+    "explanation": "泰勒展开（在 $z=0$ 处）的收敛半径等于展开中心到最近奇点的距离。$\\tan z$ 的奇点为 $\\pm\\pi/2,\\pm 3\\pi/2,\\dots$，$1/(e^z+1)$ 的奇点为 $\\pm\\pi i,\\pm 3\\pi i,\\dots$，距原点最近的是 $\\pm\\pi/2$，故收敛半径为 $\\pi/2$。\n\n$\\lim_{z\\to 0}(1-\\cos z)/(z\\sin z)=\\lim_{z\\to 0}(z^2/2)/z^2=1/2$，极限存在有限，故 $z=0$ 为可去奇点（补充定义 $f(0)=1/2$ 后解析）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q004",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 4,
+    "stem": "$$\\int_L \\bar z\\,\\mathrm{Re}\\,z\\,dz=\\text{______}$$\n其中 $L$ 为 $|z|=1$ 上从 $i$ 到 $-i$ 的右半圆周。$$\\oint_{|z|=1}\\frac{1-\\cos z}{z\\sin z}\\,dz=\\text{______}$$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "第一空为 $-2i$；第二空为 $0$",
+    "translation": "",
+    "explanation": "第一空：参数化 $z=e^{i\\theta}$（$\\theta$ 从 $\\pi/2$ 到 $-\\pi/2$），$\\bar z=e^{-i\\theta}$，$\\mathrm{Re}\\,z=\\cos\\theta$，$dz=ie^{i\\theta}d\\theta$，被积式 $=i\\cos\\theta\\,d\\theta$，积分 $=i[\\sin\\theta]_{\\pi/2}^{-\\pi/2}=-2i$。\n\n第二空：在 $|z|<1$ 内被积函数唯一的奇点是 $z=0$（$\\sin z$ 的下一个零点 $\\pm\\pi$ 在圆外），而 $z=0$ 是可去奇点，故函数在圆内解析，闭路积分为 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q005",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 5,
+    "stem": "$f(z)=\\dfrac{z^5}{1+z^4}$ 在 $\\infty$ 处奇点类型为 ______，$\\mathrm{Res}[f(z),\\infty]=\\text{______}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\infty$ 为 $3$ 级极点；$\\mathrm{Res}[f(z),\\infty]=0$",
+    "translation": "",
+    "explanation": "$f(1/w)=w^{-5}/(1+w^{-4})=1/[w(w^4+1)]$，在 $w=0$ 处为 $3$ 级极点，故 $f$ 在 $\\infty$ 处为 $3$ 级极点。$(1/w^2)f(1/w)=1/[w^3(1+w^4)]=w^{-3}-w+w^5-\\cdots$，$w^{-1}$ 系数为 $0$，故 $\\mathrm{Res}[f(z),\\infty]=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q006",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 6,
+    "stem": "$f(z)=\\dfrac{1-i}{z}$ 把圆 $x^2+y^2=4$ 映射为（  ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$u^2+v^2=\\dfrac{1}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$u^2+v^2=4$"
+      },
+      {
+        "key": "C",
+        "text": "$u^2-v^2=\\dfrac{1}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$u^2-v^2=4$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$u^2+v^2=\\dfrac{1}{2}$",
+    "translation": "",
+    "explanation": "$|z|=2$，$|w|=|1-i|/|z|=\\sqrt{2}/2$，即 $u^2+v^2=1/2$。映射后仍是圆（分式线性映射保圆性），故排除含 $u^2-v^2$ 的 C、D；模长计算排除 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q007",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 7,
+    "stem": "$$\\oint_{|z|=1}(|z|+e^z\\sin z)\\,dz=(\\quad)$$",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\pi i\\sin 1$"
+      },
+      {
+        "key": "C",
+        "text": "$\\pi i\\cos 1$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\pi\\sin 1$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "在 $|z|=1$ 上 $|z|=1$，$\\oint_{|z|=1}1\\,dz=0$；$e^z\\sin z$ 在全平面解析，闭路积分为 $0$。两项皆为 $0$，故选 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q008",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 8,
+    "stem": "$f(t)=\\begin{cases}e^{-at},&t\\ge 0\\\\0,&t<0\\end{cases}$，则 $F(\\omega)=(\\quad)$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\dfrac{1}{\\alpha+j\\omega}$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\dfrac{1}{\\alpha+j\\omega}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\dfrac{1}{\\alpha-j\\omega}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\dfrac{1}{-\\alpha+j\\omega}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\dfrac{1}{\\alpha+j\\omega}$",
+    "translation": "",
+    "explanation": "傅里叶变换 $F(\\omega)=\\int_0^{+\\infty}e^{-at}e^{-j\\omega t}dt=\\int_0^{+\\infty}e^{-(a+j\\omega)t}dt=1/(a+j\\omega)$（$a>0$）。注意指数上 $a$ 与 $j\\omega$ 同号，排除 B、C、D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q009",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 9,
+    "stem": "$F(s)=\\dfrac{1}{s^3-2s^2+s}$ 的拉普拉斯逆变换 $f(t)=\\mathcal{L}^{-1}[F(s)]=(\\quad)$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1-e^t$"
+      },
+      {
+        "key": "B",
+        "text": "$1+te^t$"
+      },
+      {
+        "key": "C",
+        "text": "$1-e^t+te^t$"
+      },
+      {
+        "key": "D",
+        "text": "$te^t+t-1$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$1-e^t+te^t$",
+    "translation": "",
+    "explanation": "$F(s)=1/[s(s-1)^2]=1/s-1/(s-1)+1/(s-1)^2$（通分验证：$[(s-1)^2-s(s-1)+s]/[s(s-1)^2]=1/[s(s-1)^2]$），逐项逆变换得 $1-e^t+te^t$，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q010",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 10,
+    "stem": "已知 $V(x,y)=x-y^3+ax^2y$，$f(z)=u+iV$ 解析，且 $f(i)=1+i$，求 $f(z)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a=3$，$f(z)=z^3+iz+2+2i$",
+    "translation": "",
+    "explanation": "$V$ 调和：$V_{xx}+V_{yy}=2ay-6y=0$ 得 $a=3$。此时 $V_y=3x^2-3y^2$，$V_x=1+6xy$。由柯西-黎曼方程 $u_x=V_y=3x^2-3y^2$，$u_y=-V_x=-1-6xy$，积分得 $u=x^3-3xy^2-y+C$。$f(z)=x^3-3xy^2-y+i(x-y^3+3x^2y)+C=z^3+iz+C$。由 $f(i)=-i-1+C=1+i$ 得 $C=2+2i$，故 $f(z)=z^3+iz+2+2i$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q011",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 11,
+    "stem": "把 $f(z)=\\dfrac{1}{z(z^2-1)}$ 在 $1<|z-1|<2$ 上展成洛朗级数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "记 $w=z-1$，则",
+    "translation": "",
+    "explanation": "$$f(z)=\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{2^{n+2}}w^n-\\frac{1}{2w}+\\sum_{n=1}^{\\infty}\\frac{(-1)^{n+1}}{w^{n+1}},\\quad 1<|w|<2$$\n\n部分分式：$f(z)=-1/z+(1/2)/(z-1)+(1/2)/(z+1)$。记 $w=z-1$（$1<|w|<2$）：$-1/(1+w)=-\\sum_{n=0}^{\\infty}(-1)^nw^{-n-1}$（$|w|>1$），$(1/2)/(w+2)=(1/4)\\sum_{n=0}^{\\infty}(-w/2)^n$（$|w|<2$），$(1/2)/w$ 保留。将 $-w^{-1}$ 与 $(1/2)w^{-1}$ 合并得 $-w^{-1}/2$，其余负幂项为 $\\sum_{n=1}^{\\infty}(-1)^{n+1}w^{-n-1}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q012",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 12,
+    "stem": "用留数法求 $\\displaystyle\\int_0^{+\\infty}\\frac{x\\sin 2x}{x^2+1}\\,dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\dfrac{\\pi}{2e^2}$",
+    "translation": "",
+    "explanation": "考虑 $\\oint_C ze^{2iz}/(z^2+1)\\,dz$（$C$ 为上半平面大半圆周）。被积函数在上半平面仅有单极点 $z=i$，留数为 $ie^{-2}/(2i)=e^{-2}/2$，故 $\\int_{-\\infty}^{+\\infty}x(\\cos 2x+i\\sin 2x)/(x^2+1)\\,dx=2\\pi i\\cdot e^{-2}/2=\\pi ie^{-2}$。取虚部得 $\\int_{-\\infty}^{+\\infty}x\\sin 2x/(x^2+1)\\,dx=\\pi e^{-2}$，被积函数为偶函数，半区间积分取一半，即 $\\pi/(2e^2)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q013",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 13,
+    "stem": "$f(t)=\\begin{cases}\\sin t,&|t|\\le\\pi\\\\0,&|t|>\\pi\\end{cases}$，求 $f(t)$ 的傅里叶变换，并计算 $\\displaystyle\\int_0^{\\infty}\\frac{\\sin w\\pi\\sin\\frac{w\\pi}{2}}{1-w^2}\\,dw=\\text{______}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$F(\\omega)=-\\dfrac{2j\\sin\\omega\\pi}{1-\\omega^2}$（$\\omega\\ne\\pm 1$，$\\omega=\\pm 1$ 处按连续延拓取值）；积分值为 $\\dfrac{\\pi}{2}$",
+    "translation": "",
+    "explanation": "$F(\\omega)=\\int_{-\\pi}^{\\pi}\\sin t\\,e^{-j\\omega t}dt=-j\\int_{-\\pi}^{\\pi}\\sin t\\sin\\omega t\\,dt$（奇部积分为零）$=-2j\\int_0^{\\pi}\\sin t\\sin\\omega t\\,dt=-2j\\sin(\\omega\\pi)/(1-\\omega^2)$。\n\n由傅里叶积分定理 $f(t)=(1/2\\pi)\\int_{-\\infty}^{\\infty}F(\\omega)e^{j\\omega t}d\\omega$，取实部（$F$ 的偶部贡献）得 $f(t)=(2/\\pi)\\int_0^{\\infty}\\sin(\\omega\\pi)\\sin(\\omega t)/(1-\\omega^2)\\,d\\omega$。令 $t=\\pi/2$，$f(\\pi/2)=\\sin(\\pi/2)=1$，故所求积分 $=\\pi/2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-complex-function-exam-2025-q014",
+    "category": "freshman-complex-function",
+    "groupId": "freshman-complex-function-exam-2025",
+    "groupTitle": "2025年期末（回忆版）",
+    "numberInGroup": 14,
+    "stem": "$X''(t)-2X'(t)+2X(t)=e^t\\cos t$，且 $X(0)=X'(0)=0$，用拉普拉斯变换求 $X(t)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$X(t)=\\dfrac{1}{2}te^t\\sin t$",
+    "translation": "",
+    "explanation": "零初值下作拉普拉斯变换：$(s^2-2s+2)X(s)=(s-1)/[(s-1)^2+1]=(s-1)/(s^2-2s+2)$，得 $X(s)=(s-1)/(s^2-2s+2)^2$。由 $\\mathcal{L}[t\\sin t]=2s/(s^2+1)^2$ 及频移性质，$s/(s^2+1)^2$ 对应 $(1/2)t\\sin t$，右移 $1$ 得 $X(t)=(1/2)te^t\\sin t$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末（回忆版）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

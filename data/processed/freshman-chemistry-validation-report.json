@@ -1,0 +1,21 @@
+{
+  "category": "freshman-chemistry",
+  "papers": [
+    "mock-1",
+    "mock-2"
+  ],
+  "questions": 81,
+  "groups": [
+    "期末考试模拟题1",
+    "期末考试模拟题2"
+  ],
+  "questionTypes": {
+    "single": 25,
+    "multi": 3,
+    "judgement": 20,
+    "fill": 33
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:32.803Z"
+}

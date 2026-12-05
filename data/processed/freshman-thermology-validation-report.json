@@ -1,0 +1,21 @@
+{
+  "category": "freshman-thermology",
+  "papers": [
+    "exam-2018-07",
+    "exam-undated"
+  ],
+  "questions": 28,
+  "groups": [
+    "2018年7月期末试卷（A卷）",
+    "期末试卷（PDF版）"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 28
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:38.302Z"
+}

@@ -1,0 +1,19 @@
+{
+  "category": "general-lingshui-ds",
+  "papers": [
+    "exam-2022"
+  ],
+  "questions": 21,
+  "groups": [
+    "2022 年期末真题"
+  ],
+  "questionTypes": {
+    "single": 14,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 7
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:32:11.445Z"
+}

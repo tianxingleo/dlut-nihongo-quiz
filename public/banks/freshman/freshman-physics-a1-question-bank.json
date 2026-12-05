@@ -4263,5 +4263,2414 @@
     "explanationSource": "printed",
     "questionType": "fill",
     "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch1-q001",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch1",
+    "groupTitle": "第一章单元检测",
+    "numberInGroup": 1,
+    "stem": "（原卷第 1 题）一质点的运动函数为 $x=at^2$，$y=bt^2$（SI），其中 $a$、$b$ 为常数，则该质点做",
+    "options": [
+      {
+        "key": "A",
+        "text": "匀速直线运动"
+      },
+      {
+        "key": "B",
+        "text": "圆周运动"
+      },
+      {
+        "key": "C",
+        "text": "抛物线运动"
+      },
+      {
+        "key": "D",
+        "text": "变速直线运动"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "变速直线运动。",
+    "translation": "",
+    "explanation": "消去 $t$ 得轨迹方程 $y=(b/a)x$（$a\\ne 0$），轨迹为直线；速度 $\\vec{v}=(2at)\\vec{i}+(2bt)\\vec{j}$，速率 $|\\vec{v}|=2|t|\\sqrt{a^2+b^2}$ 随时间变化，加速度为恒矢量且非零，故为变速直线运动。A 错在速率是变化的；B 错在轨迹是直线而非圆；C 错在 $x$、$y$ 均为 $t^2$ 的线性函数，不构成抛物线关系。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch1.md",
+      "group": "第一章单元检测",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch1-q002",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch1",
+    "groupTitle": "第一章单元检测",
+    "numberInGroup": 2,
+    "stem": "（原卷第 2 题）在地面的坐标系测量，A、B 两船都以 $2\\mathrm{m/s}$ 的速率匀速行驶，A 船沿 $x$ 轴正向，B 船沿 $y$ 轴正向。则在 A 船的坐标系中测得的 B 船的速度 $\\vec{v}_{BA}$ 等于",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-2\\vec{i}-2\\vec{j}$"
+      },
+      {
+        "key": "B",
+        "text": "$-2\\vec{i}+2\\vec{j}$"
+      },
+      {
+        "key": "C",
+        "text": "$2\\vec{i}+2\\vec{j}$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\vec{i}-2\\vec{j}$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$-2\\vec{i}+2\\vec{j}$",
+    "translation": "",
+    "explanation": "由相对运动公式 $\\vec{v}_{BA}=\\vec{v}_B-\\vec{v}_A=2\\vec{j}-2\\vec{i}=-2\\vec{i}+2\\vec{j}$。A 漏了 $\\vec{v}_B$ 的正号；C 是两速度相加；D 把相对速度的方向弄反了。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch1.md",
+      "group": "第一章单元检测",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch1-q003",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch1",
+    "groupTitle": "第一章单元检测",
+    "numberInGroup": 3,
+    "stem": "（原卷第 3 题）一质点做平面运动，其运动函数为 $\\vec{r}=3t\\vec{i}-2t^2\\vec{j}$（SI），则 $t=1.0\\mathrm{s}$ 时，质点运动的速率为",
+    "options": [
+      {
+        "key": "A",
+        "text": "$5\\mathrm{m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$3\\mathrm{m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$7\\mathrm{m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$4\\mathrm{m/s}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$5\\mathrm{m/s}$",
+    "translation": "",
+    "explanation": "速度 $\\vec{v}=d\\vec{r}/dt=3\\vec{i}-4t\\vec{j}$，$t=1.0\\mathrm{s}$ 时 $\\vec{v}=3\\vec{i}-4\\vec{j}$，速率 $|\\vec{v}|=\\sqrt{3^2+4^2}=5\\mathrm{m/s}$。B 只取了 $x$ 分量；C、D 计算错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch1.md",
+      "group": "第一章单元检测",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch1-q004",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch1",
+    "groupTitle": "第一章单元检测",
+    "numberInGroup": 4,
+    "stem": "（原卷第 4 题）物体沿光滑曲线运动，以下几种说法哪一种是正确的？",
+    "options": [
+      {
+        "key": "A",
+        "text": "法向加速度必不为零（拐点处除外）"
+      },
+      {
+        "key": "B",
+        "text": "若物体的加速度为恒矢量，一定作匀变速率运动"
+      },
+      {
+        "key": "C",
+        "text": "若物体作匀速率运动，其总加速度必为零"
+      },
+      {
+        "key": "D",
+        "text": "切向加速度必不为零"
+      },
+      {
+        "key": "E",
+        "text": "由于速度沿切线方向，因此法向加速度必为零"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "法向加速度必不为零（拐点处除外）。",
+    "translation": "",
+    "explanation": "曲线运动中法向加速度 $a_n=v^2/\\rho$，曲率半径 $\\rho$ 有限且速率非零时必不为零（拐点处曲率为零除外）。B 错，如平抛运动加速度恒定，但速率 $\\sqrt{v_0^2+g^2t^2}$ 的变化率不恒定，不是匀变速率运动；C 错，如匀速圆周运动速率不变但法向加速度非零；D 错，匀速率运动时切向加速度为零；E 错，正是因为速度方向不断变化才存在法向加速度。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch1.md",
+      "group": "第一章单元检测",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch1-q005",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch1",
+    "groupTitle": "第一章单元检测",
+    "numberInGroup": 5,
+    "stem": "（原卷第 5 题）请确定 $\\vec{c}$ 的方向。$\\vec{a}\\times\\vec{b}=\\vec{c}$\n![原卷附图](./banks/freshman/img/freshman-physics-a1/quiz-ch1-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "向纸面里"
+      },
+      {
+        "key": "B",
+        "text": "向左"
+      },
+      {
+        "key": "C",
+        "text": "向纸面外"
+      },
+      {
+        "key": "D",
+        "text": "向上"
+      },
+      {
+        "key": "E",
+        "text": "向右"
+      },
+      {
+        "key": "F",
+        "text": "向下"
+      }
+    ],
+    "answerKey": "E",
+    "answerText": "向右",
+    "translation": "",
+    "explanation": "图中 $\\vec{a}$ 竖直向下，$\\vec{b}$ 垂直纸面向里（$\\otimes$）。按右手定则，四指由 $\\vec{a}$ 经小于 $180^\\circ$ 的夹角转向 $\\vec{b}$，拇指指向即 $\\vec{c}$ 方向为向右。或取坐标向下为 $-y$、向里为 $-z$，则 $\\vec{a}\\times\\vec{b}=(-\\vec{j})\\times(-\\vec{k})=\\vec{i}$，即向右。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch1.md",
+      "group": "第一章单元检测",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch1-q006",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch1",
+    "groupTitle": "第一章单元检测",
+    "numberInGroup": 6,
+    "stem": "（原卷第 6 题）下列说法中正确的有",
+    "options": [
+      {
+        "key": "A",
+        "text": "当物体的速度为 0 时，加速度未必为 0；"
+      },
+      {
+        "key": "B",
+        "text": "加速度恒定不变时，物体的运动方向也不变；"
+      },
+      {
+        "key": "C",
+        "text": "如果质点作一维运动，加速度为 $a(t)=3t$（SI），初速度为 $v_0$，则任一时刻质点速度为 $v(t)=v_0+3t^2$."
+      },
+      {
+        "key": "D",
+        "text": "平均速率等于平均速度的大小；"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "当物体的速度为 0 时，加速度未必为 0；",
+    "translation": "",
+    "explanation": "A 对，如竖直上抛最高点、简谐振动端点处速度为零但加速度非零。B 错，如平抛运动加速度恒定但运动方向不断变化。C 错，积分应为 $v(t)=v_0+\\int_0^t 3t\\,dt=v_0+3t^2/2$，漏了 $1/2$ 系数。D 错，往返运动中路程大于位移大小，平均速率大于平均速度的大小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch1.md",
+      "group": "第一章单元检测",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch1-q007",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch1",
+    "groupTitle": "第一章单元检测",
+    "numberInGroup": 7,
+    "stem": "（原卷第 7 题）原点处一个粒子由静止开始加速运动，其加速度为 $\\vec{a}=\\alpha\\vec{i}-\\beta t\\vec{j}$（SI）（$\\alpha$、$\\beta$ 均为正常数），则粒子在 $t$ 时刻的位矢 $\\vec{r}$ 为",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\vec{r}=\\sqrt{\\frac{1}{4}\\alpha^2t^4+\\frac{1}{36}\\beta^2t^6}(\\vec{i}-\\vec{j})$"
+      },
+      {
+        "key": "B",
+        "text": "$\\vec{r}=\\sqrt{\\frac{1}{4}\\alpha^2t^4+\\frac{1}{4}\\beta^2t^6}(\\vec{i}-\\vec{j})$"
+      },
+      {
+        "key": "C",
+        "text": "$\\vec{r}=\\frac{1}{2}\\alpha t^2\\vec{i}-\\frac{1}{6}\\beta t^3\\vec{j}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\vec{r}=\\frac{1}{2}\\alpha t^2\\vec{i}-\\frac{1}{2}\\beta t^3\\vec{j}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\vec{r}=\\frac{1}{2}\\alpha t^2\\vec{i}-\\frac{1}{6}\\beta t^3\\vec{j}$",
+    "translation": "",
+    "explanation": "由静止出发逐次积分：$\\vec{v}=\\int_0^t\\vec{a}\\,dt=\\alpha t\\vec{i}-\\frac{1}{2}\\beta t^2\\vec{j}$，再积分得 $\\vec{r}=\\frac{1}{2}\\alpha t^2\\vec{i}-\\frac{1}{6}\\beta t^3\\vec{j}$。A、B 把矢量错误地写成\"大小乘以 $(\\vec{i}-\\vec{j})$\"的形式，方向不对；D 的 $y$ 分量少积一次，漏了 $1/3$ 系数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch1.md",
+      "group": "第一章单元检测",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch1-q008",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch1",
+    "groupTitle": "第一章单元检测",
+    "numberInGroup": 8,
+    "stem": "（原卷第 8 题）下列说法中正确的有（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "加速度恒定不变时，物体的运动方向也不变；"
+      },
+      {
+        "key": "B",
+        "text": "平均速率等于平均速度的大小；"
+      },
+      {
+        "key": "C",
+        "text": "质点作匀速率曲线运动时，合力一定只沿法线方向；"
+      },
+      {
+        "key": "D",
+        "text": "如果质点在运动中不受任何力作用或合力为零，则它的速度不变；"
+      },
+      {
+        "key": "E",
+        "text": "如果质点作一维运动，加速度为 $a(t)=3t$（SI），初速度为 $v_0$，则任一时刻质点速度为 $v(t)=v_0+3t^2$."
+      },
+      {
+        "key": "F",
+        "text": "当物体的速度为 0 时，加速度必定为 0；"
+      }
+    ],
+    "answerKey": "CD",
+    "answerText": "匀速率曲线运动合力只沿法线方向；合力为零则速度不变",
+    "translation": "",
+    "explanation": "C 对，匀速率运动切向加速度为零，加速度只有法向分量，故合力只沿法线方向。D 对，这是牛顿第一定律。A 错，如平抛运动加速度恒定但方向变化；B 错，往返运动中平均速率大于平均速度的大小；E 错，正确积分结果为 $v(t)=v_0+3t^2/2$；F 错，如上抛最高点速度为零但加速度为 $g$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch1.md",
+      "group": "第一章单元检测",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch1-q009",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch1",
+    "groupTitle": "第一章单元检测",
+    "numberInGroup": 9,
+    "stem": "（原卷第 9 题）一质点某时刻位矢 $\\vec{r}(x,y)$，其速度大小为（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{\\left(\\frac{dx}{dt}\\right)^2+\\left(\\frac{dy}{dt}\\right)^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{|d\\vec{r}|}{dt}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{d\\vec{r}}{dt}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{d|\\vec{r}|}{dt}$"
+      }
+    ],
+    "answerKey": "AB",
+    "answerText": "$\\sqrt{(dx/dt)^2+(dy/dt)^2}$；$|d\\vec{r}|/dt$",
+    "translation": "",
+    "explanation": "速度 $\\vec{v}=d\\vec{r}/dt$，其大小 $|\\vec{v}|=|d\\vec{r}/dt|=|d\\vec{r}|/dt$（B 对），分量式即为 $\\sqrt{(dx/dt)^2+(dy/dt)^2}$（A 对）。C 是速度矢量本身而非其大小；D 是位矢大小的变化率（径向速率），一般不等于速率。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch1.md",
+      "group": "第一章单元检测",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch1-q010",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch1",
+    "groupTitle": "第一章单元检测",
+    "numberInGroup": 10,
+    "stem": "（原卷第 10 题）质点沿半径为 $R$ 的圆周运动，其速率与时间的关系为 $v=\\alpha t^2$（$\\alpha$ 为常数）。$t$ 时刻质点的加速度大小为 $2\\alpha t$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "$2\\alpha t=dv/dt$ 只是切向加速度；圆周运动还有法向加速度 $a_n=v^2/R=\\alpha^2t^4/R$，总加速度大小 $a=\\sqrt{a_t^2+a_n^2}\\ne 2\\alpha t$，故原说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch1.md",
+      "group": "第一章单元检测",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch2-q001",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch2",
+    "groupTitle": "第二章单元检测",
+    "numberInGroup": 1,
+    "stem": "（原卷一、1）关于守恒定律，下列表示正确的是",
+    "options": [
+      {
+        "key": "A",
+        "text": "不受外力作用的系统必定同时满足动量守恒和机械能守恒"
+      },
+      {
+        "key": "B",
+        "text": "外力对一个系统做功为零，则该系统的机械能和动量必然同时守恒"
+      },
+      {
+        "key": "C",
+        "text": "合外力为零，内力只有保守力的系统，机械能必然守恒"
+      },
+      {
+        "key": "D",
+        "text": "仅受保守内力作用的系统必定同时满足动量守恒和机械能守恒"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "仅受保守内力作用的系统必定同时满足动量守恒和机械能守恒",
+    "translation": "",
+    "explanation": "D 对：仅受保守内力意味着合外力为零，动量守恒；同时外力与非保守内力都不做功，机械能守恒。A 错，不受外力只能保证动量守恒，非保守内力做功时机械能不守恒（如子弹射入木块）。B 错，外力做功为零既不能保证合外力为零（动量未必守恒），也不能保证非保守内力不做功（机械能未必守恒）。C 错，合外力为零不等于外力做功为零（如一对等大反向的外力分别作用在不同质点上可以做功），机械能未必守恒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch2.md",
+      "group": "第二章单元检测",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch2-q002",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch2",
+    "groupTitle": "第二章单元检测",
+    "numberInGroup": 2,
+    "stem": "（原卷一、2）已知地球半径为 $R$，质量为 $M$，一物体质量为 $m$，取物体在地面时，物体和地球构成的系统引力势能为零，万有引力常数为 $G$。那么物体离地面高度为 $2R$ 时，系统的引力势能为",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-GMm/3R$"
+      },
+      {
+        "key": "B",
+        "text": "$2GMm/(3R)$"
+      },
+      {
+        "key": "C",
+        "text": "$2GMm/R$"
+      },
+      {
+        "key": "D",
+        "text": "$-GMm/2R$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$2GMm/(3R)$",
+    "translation": "",
+    "explanation": "引力势能 $E_p(r)=-GMm/r+C$。取地面（$r=R$）处为零，得 $C=GMm/R$；高度 $2R$ 处 $r=3R$，故 $E_p=-GMm/3R+GMm/R=2GMm/3R$。A 是取无穷远为零时的结果，零点选错了；C 把 $r$ 误取为 $R/2$；D 计算错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch2.md",
+      "group": "第二章单元检测",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch2-q003",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch2",
+    "groupTitle": "第二章单元检测",
+    "numberInGroup": 3,
+    "stem": "（原卷一、3）在水平面上一匀加速运动的车厢内，有一个质量为 $m$ 的物体，设车厢加速度大小为 $a$，方向向右，若以车厢为参照系，用牛顿定律来研究小球的运动情况，分析小球受力时，需附加一个惯性力的作用，该惯性力的大小和方向分别为",
+    "options": [
+      {
+        "key": "A",
+        "text": "$ma$，向右"
+      },
+      {
+        "key": "B",
+        "text": "$2ma$，向左"
+      },
+      {
+        "key": "C",
+        "text": "$ma$，向左"
+      },
+      {
+        "key": "D",
+        "text": "$2ma$，向右"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$ma$，向左",
+    "translation": "",
+    "explanation": "惯性力 $\\vec{F}=-m\\vec{a}_0$，大小为 $ma$，方向与车厢加速度方向相反，即向左。A 方向反了；B、D 的大小多了一个系数 2，没有依据。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch2.md",
+      "group": "第二章单元检测",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch2-q004",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch2",
+    "groupTitle": "第二章单元检测",
+    "numberInGroup": 4,
+    "stem": "（原卷一、4）两物体发生完全非弹性碰撞，正确的分析是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "系统动量不守恒，能量损失最大"
+      },
+      {
+        "key": "B",
+        "text": "系统动量不守恒，能量守恒"
+      },
+      {
+        "key": "C",
+        "text": "系统动量守恒，能量守恒"
+      },
+      {
+        "key": "D",
+        "text": "系统动量守恒，能量损失最大"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "系统动量守恒，能量损失最大",
+    "translation": "",
+    "explanation": "碰撞过程内力远大于外力，系统动量守恒；完全非弹性碰撞中两物体粘连为一体，动能损失最大（机械能不守恒）。A、B 错在动量是守恒的；C 错在机械能不守恒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch2.md",
+      "group": "第二章单元检测",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch2-q005",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch2",
+    "groupTitle": "第二章单元检测",
+    "numberInGroup": 5,
+    "stem": "（原卷一、5）如图所示，质量为 $m$ 的质点在竖直平面内以速率 $v$ 作半径为 $R$ 的匀速圆周运动。在质点由 A 点运动到 B 点的过程中，其所受到的冲量 $\\vec{I}$ 可表示为\n![原卷附图](./banks/freshman/img/freshman-physics-a1/quiz-ch2-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-mv(\\vec{i}+\\vec{j})$"
+      },
+      {
+        "key": "B",
+        "text": "$mv(-\\vec{i}+\\vec{j})$"
+      },
+      {
+        "key": "C",
+        "text": "$-mv(-\\vec{i}+\\vec{j})$"
+      },
+      {
+        "key": "D",
+        "text": "$mv(\\vec{i}+\\vec{j})$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$-mv(\\vec{i}+\\vec{j})$",
+    "translation": "",
+    "explanation": "图中 A 点速度沿 $+y$ 方向，B 点速度沿 $-x$ 方向。由动量定理 $\\vec{I}=\\Delta\\vec{p}=\\vec{p}_B-\\vec{p}_A=m(-v\\vec{i})-m(v\\vec{j})=-mv(\\vec{i}+\\vec{j})$。B 把末、初动量相加且符号错；C、D 的分量符号不对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch2.md",
+      "group": "第二章单元检测",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch2-q006",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch2",
+    "groupTitle": "第二章单元检测",
+    "numberInGroup": 6,
+    "stem": "（原卷一、6）一质量为 $m=2\\mathrm{kg}$ 的质点在 $xy$ 平面运动，其运动学方程为 $\\vec{r}=5t\\vec{i}-2t^2\\vec{j}$（m），则质点所受合力 $\\vec{F}$ 等于",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-8\\vec{j}$（N）"
+      },
+      {
+        "key": "B",
+        "text": "$10\\vec{i}-4\\vec{j}$（N）"
+      },
+      {
+        "key": "C",
+        "text": "$10\\vec{i}-8\\vec{j}$（N）"
+      },
+      {
+        "key": "D",
+        "text": "$-4\\vec{j}$（N）"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$-8\\vec{j}$（N）",
+    "translation": "",
+    "explanation": "加速度 $\\vec{a}=d^2\\vec{r}/dt^2=-4\\vec{j}$，合力 $\\vec{F}=m\\vec{a}=2\\times(-4\\vec{j})=-8\\vec{j}$（N）。B 把速度 $(5\\vec{i}-4t\\vec{j})$ 当成了加速度；C 同理且系数错；D 漏乘了质量 $m=2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch2.md",
+      "group": "第二章单元检测",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch2-q007",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch2",
+    "groupTitle": "第二章单元检测",
+    "numberInGroup": 7,
+    "stem": "（原卷二、7）变力 $F$ 作用在质量为 $1.0$ 千克的质点上，使之沿 $x$ 轴运动。已知力随时间的变化规律为 $F=2t+3t^2$（SI），那么在 $t=0\\mathrm{s}$ 到 $t=3\\mathrm{s}$ 的时间间隔内，力 $F$ 的冲量大小为___Ns.（请填写阿拉伯伯数字）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "36",
+    "translation": "",
+    "explanation": "冲量 $I=\\int_0^3(2t+3t^2)dt=[t^2+t^3]_0^3=9+27=36\\mathrm{Ns}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch2.md",
+      "group": "第二章单元检测",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch2-q008",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch2",
+    "groupTitle": "第二章单元检测",
+    "numberInGroup": 8,
+    "stem": "（原卷三、8）内力做功不会改变系统的总动能。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "质点系动能定理表明，外力功与内力功之和等于系统动能的增量，内力做功同样改变总动能。反例：冰面上两人互推，内力做正功，系统总动能增加。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch2.md",
+      "group": "第二章单元检测",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch2-q009",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch2",
+    "groupTitle": "第二章单元检测",
+    "numberInGroup": 9,
+    "stem": "（原卷三、9）所有外力对质点系做的总功等于质点系动能的增量。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "质点系动能的增量等于外力功与内力功之和，原说法遗漏了内力功，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch2.md",
+      "group": "第二章单元检测",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch2-q010",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch2",
+    "groupTitle": "第二章单元检测",
+    "numberInGroup": 10,
+    "stem": "（原卷三、10）某系统受外力作用，但外力的矢量和为零，而内力都是保守力，则系统机械能一定守恒。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "机械能守恒要求外力做功为零，而合外力为零并不等于外力做功为零（如一对等大反向的外力分别作用在运动的不同质点上可以做功），所以机械能不一定守恒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch2.md",
+      "group": "第二章单元检测",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch3-q001",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch3",
+    "groupTitle": "第三章单元检测",
+    "numberInGroup": 1,
+    "stem": "（原卷一、1）半径为 $R$（m）的飞轮，从静止开始以 $\\alpha$（rad/s$^2$）的匀角加速度转动，则飞轮转过 2 圈时，飞轮边缘上一点的法向加速度大小为",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4\\alpha R$（m/s 2）"
+      },
+      {
+        "key": "B",
+        "text": "$8\\pi\\alpha R$（m/s 2）"
+      },
+      {
+        "key": "C",
+        "text": "$1440\\alpha R$（m/s 2）"
+      },
+      {
+        "key": "D",
+        "text": "$720\\pi\\alpha R$（m/s 2）"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$8\\pi\\alpha R$（m/s 2）",
+    "translation": "",
+    "explanation": "转过 2 圈即角位移 $\\theta=4\\pi$。由 $\\omega^2=2\\alpha\\theta=8\\pi\\alpha$，得法向加速度 $a_n=\\omega^2R=8\\pi\\alpha R$。A 把 2 圈当作 2 弧度且漏了系数；C 把角度误按 $2\\times 360=720$ 代入；D 混淆了角度与弧度，均错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch3.md",
+      "group": "第三章单元检测",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch3-q002",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch3",
+    "groupTitle": "第三章单元检测",
+    "numberInGroup": 2,
+    "stem": "（原卷一、2）做匀角速转动的两个刚体 A 和 B，若角速度 $\\omega_A>\\omega_B$，则作用在它们上面的合外力矩关系是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$M_A=M_B\\ne 0$"
+      },
+      {
+        "key": "B",
+        "text": "$M_A<M_B$"
+      },
+      {
+        "key": "C",
+        "text": "$M_A>M_B$"
+      },
+      {
+        "key": "D",
+        "text": "$M_A=M_B=0$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$M_A=M_B=0$",
+    "translation": "",
+    "explanation": "匀角速转动即角加速度为零，由转动定律 $M=J\\beta$ 得合外力矩为零，与角速度大小无关。A 错在合外力矩非零；B、C 错把角速度大小与力矩大小挂钩。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch3.md",
+      "group": "第三章单元检测",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch3-q003",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch3",
+    "groupTitle": "第三章单元检测",
+    "numberInGroup": 3,
+    "stem": "（原卷一、3）一砂轮由静止开始作匀变速转动，角加速度 $\\alpha=2.5\\mathrm{rad/s^2}$，$10\\mathrm{s}$ 时的角速度和 $10\\mathrm{s}$ 内转过的角度分别为",
+    "options": [
+      {
+        "key": "A",
+        "text": "$25\\mathrm{rad/s}$，$125\\mathrm{rad}$"
+      },
+      {
+        "key": "B",
+        "text": "$12.5\\mathrm{rad/s}$，$250\\mathrm{rad}$"
+      },
+      {
+        "key": "C",
+        "text": "$25\\mathrm{rad/s}$，$250\\mathrm{rad}$"
+      },
+      {
+        "key": "D",
+        "text": "$12.5\\mathrm{rad/s}$，$125\\mathrm{rad}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$25\\mathrm{rad/s}$，$125\\mathrm{rad}$",
+    "translation": "",
+    "explanation": "$\\omega=\\alpha t=2.5\\times 10=25\\mathrm{rad/s}$，$\\theta=\\alpha t^2/2=2.5\\times 100/2=125\\mathrm{rad}$。B 把两个公式的结果颠倒了；C 的角度漏除以 2；D 的角速度多除以 2。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch3.md",
+      "group": "第三章单元检测",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch3-q004",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch3",
+    "groupTitle": "第三章单元检测",
+    "numberInGroup": 4,
+    "stem": "（原卷一、4）对绕固定水平轴 $O$ 匀速转动的转盘，沿同一水平线从相反方向射入两颗质量同、速率等的子弹，并留在盘内，子弹射入后盘的角速度应如何变化？\n![原卷附图](./banks/freshman/img/freshman-physics-a1/quiz-ch3-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "减小"
+      },
+      {
+        "key": "B",
+        "text": "不变"
+      },
+      {
+        "key": "C",
+        "text": "增大"
+      },
+      {
+        "key": "D",
+        "text": "无法确定"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "减小",
+    "translation": "",
+    "explanation": "子弹沿通过转轴 $O$ 的水平直径线射入，速度线通过转轴，故子弹对 $O$ 轴的角动量为零。系统对 $O$ 轴角动量守恒：$J\\omega=(J+2mr^2)\\omega'$，子弹留在盘内使转动惯量增大，故角速度减小。B 忽略了转动惯量的变化；C 方向反了；D 无需不确定，结论明确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch3.md",
+      "group": "第三章单元检测",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch3-q005",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch3",
+    "groupTitle": "第三章单元检测",
+    "numberInGroup": 5,
+    "stem": "（原卷一、5）花样滑冰运动员绕通过自身的竖直轴转动，开始时两臂伸开，转动惯量为 $J_0$，角速度为 $\\omega_0$，然后将两手臂合收到胸前，转动惯量变为 $\\frac{2}{3}J_0$，则转动的角速度变为",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{3}{2}\\omega_0$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\sqrt{3}}{2}\\omega_0$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2}{\\sqrt{3}}\\omega_0$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{2}{3}\\omega_0$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\frac{3}{2}\\omega_0$",
+    "translation": "",
+    "explanation": "收臂过程对竖直轴合外力矩为零，角动量守恒：$J_0\\omega_0=\\frac{2}{3}J_0\\cdot\\omega$，解得 $\\omega=\\frac{3}{2}\\omega_0$。B、C 误用了开方关系；D 把转动惯量的比值直接当成了角速度的比值，方向反了。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch3.md",
+      "group": "第三章单元检测",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch3-q006",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch3",
+    "groupTitle": "第三章单元检测",
+    "numberInGroup": 6,
+    "stem": "（原卷一、6）一匀质圆环和一个匀质圆盘，二者质量相同、半径相同，并都绕各自的对称轴（垂直于圆环或圆盘面）以相同的角速度旋转。若同时给二者施加相同的阻力矩，则",
+    "options": [
+      {
+        "key": "A",
+        "text": "二者同时停止"
+      },
+      {
+        "key": "B",
+        "text": "圆环先停止"
+      },
+      {
+        "key": "C",
+        "text": "无法判断"
+      },
+      {
+        "key": "D",
+        "text": "圆盘先停止"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "圆盘先停止。",
+    "translation": "",
+    "explanation": "$J_{\\text{环}}=mR^2>J_{\\text{盘}}=mR^2/2$。由角动量定理 $M\\Delta t=J\\omega$，阻力矩 $M$ 与初角速度 $\\omega$ 相同，转动惯量小的减速更快，故圆盘先停止。A 忽略了转动惯量不同；B 方向反了；C 无需不确定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch3.md",
+      "group": "第三章单元检测",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch3-q007",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch3",
+    "groupTitle": "第三章单元检测",
+    "numberInGroup": 7,
+    "stem": "（原卷二、7）下面关于力矩的说法，正确的是（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "作用力和反作用力对同一轴的力矩之和必为零"
+      },
+      {
+        "key": "B",
+        "text": "刚体角速度的方向一定与外力矩的方向相同"
+      },
+      {
+        "key": "C",
+        "text": "刚体绕定轴转动时，若转速发生了变化，说明刚体一定受到了外力矩的作用"
+      },
+      {
+        "key": "D",
+        "text": "内力矩会改变刚体对同一定轴的角动量（动量矩）"
+      },
+      {
+        "key": "E",
+        "text": "几个力同时作用在一个具有固定转轴的刚体上，如果这几个力的矢量和为零，则该刚体的角加速度必为零"
+      },
+      {
+        "key": "F",
+        "text": "质量相等、形状不同的两个刚体，在相同力矩作用下，角加速度一定相等"
+      }
+    ],
+    "answerKey": "AC",
+    "answerText": "作用力与反作用力对同一轴力矩和为零；转速变化说明受外力矩作用",
+    "translation": "",
+    "explanation": "A 对，相互作用的内力对同一轴的力矩成对抵消。C 对，转速变化即角加速度非零，由 $M=J\\beta$ 知合外力矩必非零。B 错，减速转动时外力矩与角速度反向；D 错，内力矩不改变系统的总角动量；E 错，合力为零时合力矩未必为零（如力偶）；F 错，形状不同则转动惯量不同，$\\beta=M/J$ 不同。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch3.md",
+      "group": "第三章单元检测",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch3-q008",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch3",
+    "groupTitle": "第三章单元检测",
+    "numberInGroup": 8,
+    "stem": "（原卷二、8）有两个力作用在一个有固定转轴的刚体上，以下说法正确的是（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "这两个力对轴的合力矩为零时，它们的合力一定是零"
+      },
+      {
+        "key": "B",
+        "text": "这两个力合力为零时，它们对轴的合力矩一定是零"
+      },
+      {
+        "key": "C",
+        "text": "这两个力都平行于轴作用时，它们对轴的合力矩一定是零"
+      },
+      {
+        "key": "D",
+        "text": "这两个力都垂直于轴作用时，它们对轴的合力矩可能是零"
+      }
+    ],
+    "answerKey": "CD",
+    "answerText": "平行于轴的力对轴力矩为零；都垂直于轴时合力矩可能是零",
+    "translation": "",
+    "explanation": "C 对，平行于轴的力对该轴的力矩恒为零。D 对，两力都垂直于轴时各自对轴力矩可以等大反向，使合力矩为零，\"可能\"成立。A 错，合力矩为零时合力可以非零（如两力矩抵消但合力不为零）；B 错，合力为零的力偶对轴力矩可以非零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch3.md",
+      "group": "第三章单元检测",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch3-q009",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch3",
+    "groupTitle": "第三章单元检测",
+    "numberInGroup": 9,
+    "stem": "（原卷二、9）判断哪种情况角动量守恒（多选）\n（1）质量相等的两个人向上爬的过程中，以人和绳为系统（绳的质量忽略）对轮轴的角动量\n（2）圆锥摆运动中，做水平圆周运动的小球 $m$，对竖直轴 $OO'$ 的角动量\n（3）绕光滑水平轴自由摆动的直棍\n![原卷附图](./banks/freshman/img/freshman-physics-a1/quiz-ch3-02.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "（1）"
+      },
+      {
+        "key": "B",
+        "text": "（2）"
+      },
+      {
+        "key": "C",
+        "text": "（3）"
+      }
+    ],
+    "answerKey": "AB",
+    "answerText": "（1）对轮轴角动量守恒；（2）对竖直轴角动量守恒",
+    "translation": "",
+    "explanation": "（1）对：两人质量相等，重力对轮轴的力矩等大反向，合外力矩为零，角动量守恒。（2）对：重力平行于竖直轴 $OO'$，摆线拉力与 $OO'$ 相交，二者对 $OO'$ 轴的力矩均为零，故小球对 $OO'$ 轴的角动量 $mvr$ 守恒。（3）错：摆动过程中重力对水平轴有力矩（除最低点外），角动量不守恒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch3.md",
+      "group": "第三章单元检测",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch3-q010",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch3",
+    "groupTitle": "第三章单元检测",
+    "numberInGroup": 10,
+    "stem": "（原卷三、10）A、B 是两个质量相同、直径相同的轮子。A 的质量在轮缘上均匀分布，B 的质量在轮缘上不均匀分布。二者对各自轮轴的转动惯量相同。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "转动惯量 $J=\\int r^2dm$，两轮所有质量元都在轮缘上（到轴距离均为 $R$），故 $J=mR^2$ 相同，与质量沿轮缘的角向分布是否均匀无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch3.md",
+      "group": "第三章单元检测",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch4-q001",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch4",
+    "groupTitle": "第四章单元检测",
+    "numberInGroup": 1,
+    "stem": "（原卷一、1）把单摆从平衡位置 $b$ 拉开一小角度 $\\theta_0$ 至 $a$ 点，然后从静止释放，从放手时开始计时。摆动函数用余弦函数表示，下列说法正确的是（ ）。\n![原卷附图](./banks/freshman/img/freshman-physics-a1/quiz-ch4-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "在 $b$ 处，动能最大，相位为 $\\frac{\\pi}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$a$、$b$、$c$ 三位置能量相等，初相位不同"
+      },
+      {
+        "key": "C",
+        "text": "在 $a$ 处，动能最小，相位为 $\\theta_0$"
+      },
+      {
+        "key": "D",
+        "text": "在 $c$ 处，动能为零，相位为 $-\\theta_0$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "在 $b$ 处，动能最大，相位为 $\\frac{\\pi}{2}$",
+    "translation": "",
+    "explanation": "取 $\\theta=\\theta_0\\cos(\\omega t)$，放手时（$a$ 处）初相位为 0；第一次到达平衡位置 $b$ 时 $\\omega t=\\pi/2$，相位为 $\\pi/2$，速率最大故动能最大。B 错，初相位是振动整体的属性，不随位置改变。C、D 错，$\\theta_0$ 是角振幅（角位移的最大值）而非相位：$a$ 处相位为 0，$c$ 处相位为 $\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch4.md",
+      "group": "第四章单元检测",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch4-q002",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch4",
+    "groupTitle": "第四章单元检测",
+    "numberInGroup": 2,
+    "stem": "（原卷一、2）当物体在做简谐运动并达到最大位移时，以下哪个量达到最大值？",
+    "options": [
+      {
+        "key": "A",
+        "text": "频率"
+      },
+      {
+        "key": "B",
+        "text": "加速度"
+      },
+      {
+        "key": "C",
+        "text": "动能"
+      },
+      {
+        "key": "D",
+        "text": "速度"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "加速度",
+    "translation": "",
+    "explanation": "最大位移处速度为零（D 错），动能也为零（C 错）；加速度 $a=-\\omega^2x$ 的大小与位移成正比，达到最大值。频率是振动的固有属性，与位移无关，始终不变（A 错）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch4.md",
+      "group": "第四章单元检测",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch4-q003",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch4",
+    "groupTitle": "第四章单元检测",
+    "numberInGroup": 3,
+    "stem": "（原卷一、3）若两个同方向同频率的简谐振动的相位差为 $\\pi/2$，即 $\\varphi_1-\\varphi_2=\\pi/2$，那么这两个振动合成后的振动是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "一个频率减半的简谐振动"
+      },
+      {
+        "key": "B",
+        "text": "一个振幅不随时间变化的简谐振动"
+      },
+      {
+        "key": "C",
+        "text": "一个振幅随时间变化的非简谐振动"
+      },
+      {
+        "key": "D",
+        "text": "一个频率加倍的简谐振动"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "一个振幅不随时间变化的简谐振动",
+    "translation": "",
+    "explanation": "同方向同频率合成仍为同频率的简谐振动，合振幅 $A=\\sqrt{A_1^2+A_2^2+2A_1A_2\\cos\\Delta\\varphi}$ 中相位差恒定，故振幅为常量。A、D 错，合成后频率不变；C 错，振幅恒定，仍是简谐振动。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch4.md",
+      "group": "第四章单元检测",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch4-q004",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch4",
+    "groupTitle": "第四章单元检测",
+    "numberInGroup": 4,
+    "stem": "（原卷一、4）一质点作谐振动，周期为 $T$，它由平衡位置运动到离最大负位移 $1/2$ 处所需要的最短时间为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$T/6$"
+      },
+      {
+        "key": "B",
+        "text": "$T/4$"
+      },
+      {
+        "key": "C",
+        "text": "$T/8$"
+      },
+      {
+        "key": "D",
+        "text": "$T/12$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$T/12$",
+    "translation": "",
+    "explanation": "用旋转矢量看：由平衡位置向负方向运动到 $x=-A/2$，相位变化 $\\Delta\\varphi=\\pi/6$，对应最短时间 $\\Delta t=\\Delta\\varphi/\\omega=T/12$。A 是由端点运动到 $A/2$ 处的时间；B 是由平衡位置到端点的时间；C 没有对应。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch4.md",
+      "group": "第四章单元检测",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch4-q005",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch4",
+    "groupTitle": "第四章单元检测",
+    "numberInGroup": 5,
+    "stem": "（原卷一、5）一质点做简谐振动，振动曲线如图所示，该简谐振子的初相位是（ ）？\n![原卷附图](./banks/freshman/img/freshman-physics-a1/quiz-ch4-02.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$-\\frac{\\pi}{2}$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$-\\frac{\\pi}{2}$",
+    "translation": "",
+    "explanation": "用余弦 $y=A\\cos(\\omega t+\\varphi)$ 表示：$t=0$ 时 $y=0$ 且曲线上升（速度为正），得 $\\cos\\varphi=0$ 且 $-\\sin\\varphi>0$，故初相位 $\\varphi=-\\pi/2$（主值）。A 对应从平衡位置向负向运动；B 对应在正端点；C 对应在负端点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch4.md",
+      "group": "第四章单元检测",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch4-q006",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch4",
+    "groupTitle": "第四章单元检测",
+    "numberInGroup": 6,
+    "stem": "（原卷一、6）一质点做简谐振动，振动曲线如图所示。则该质点振动的初相为（ ）。（注：原卷选项编号为 A、B、D，无 C 选项，此处原样保留）\n![原卷附图](./banks/freshman/img/freshman-physics-a1/quiz-ch4-03.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\frac{\\pi}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$-\\frac{\\pi}{2}$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$-\\frac{\\pi}{3}$",
+    "translation": "",
+    "explanation": "$x=A\\cos(\\omega t+\\varphi)$，振幅 $A=4$，$t=0$ 时 $x_0=2$ 且曲线上升（$v_0>0$），得 $\\cos\\varphi=1/2$ 且 $\\sin\\varphi<0$，故 $\\varphi=-\\pi/3$。A 符号反了（对应向负向运动）；D 对应 $t=0$ 在平衡位置向正向运动，与 $x_0=2$ 不符。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch4.md",
+      "group": "第四章单元检测",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch4-q007",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch4",
+    "groupTitle": "第四章单元检测",
+    "numberInGroup": 7,
+    "stem": "（原卷二、7）振子做稳态受迫振动时（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "策动力的频率与系统的固有频率相同时，其速度的振幅最大"
+      },
+      {
+        "key": "B",
+        "text": "振幅及位移与策动力之间的相位差，由初始条件决定"
+      },
+      {
+        "key": "C",
+        "text": "策动力的频率与系统的固有频率相同时，其位移振幅最大"
+      },
+      {
+        "key": "D",
+        "text": "振动的频率与策动力的频率一致"
+      }
+    ],
+    "answerKey": "AD",
+    "answerText": "速度共振发生在固有频率处；振动频率与策动力频率一致",
+    "translation": "",
+    "explanation": "A 对，速度共振即发生在策动力频率等于固有频率时。D 对，稳态受迫振动的频率等于策动力的频率。B 错，稳态的振幅与相位差由系统参数和策动力决定，与初始条件无关（初始条件只影响已衰减掉的暂态）。C 错，有阻尼时位移共振频率 $\\omega_r=\\sqrt{\\omega_0^2-2\\delta^2}$ 略小于固有频率，不在固有频率处取最大。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch4.md",
+      "group": "第四章单元检测",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch4-q008",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch4",
+    "groupTitle": "第四章单元检测",
+    "numberInGroup": 8,
+    "stem": "（原卷二、8）形成李萨如图形的条件，包括以下哪些选项？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "其他选项都不是"
+      },
+      {
+        "key": "B",
+        "text": "振动方向平行的两个同频率简谐振动的叠加"
+      },
+      {
+        "key": "C",
+        "text": "振动方向垂直的两个简谐振动的叠加"
+      },
+      {
+        "key": "D",
+        "text": "频率比较大，并且有简单的整数比"
+      },
+      {
+        "key": "E",
+        "text": "振动方向平行的两个不同频率简谐振动的叠加"
+      }
+    ],
+    "answerKey": "CD",
+    "answerText": "振动方向垂直的两简谐振动叠加；频率成简单整数比",
+    "translation": "",
+    "explanation": "李萨如图形是互相垂直的两振动合成的轨迹（C 对），两分振动频率成简单整数比时图形稳定封闭（D 对）。A 错，C、D 正确。B 是一维同方向合成，合运动仍在一条直线上；E 是同方向不同频率合成（拍），都不形成李萨如图形。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch4.md",
+      "group": "第四章单元检测",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch4-q009",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch4",
+    "groupTitle": "第四章单元检测",
+    "numberInGroup": 9,
+    "stem": "（原卷三、9）判断：在策动力驱动下作受迫振动的振子达到稳态后，其振幅与振动的初始条件无关。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "达到稳态后，与初始条件有关的暂态分量已衰减殆尽，振幅只由策动力和系统参数决定，与初始条件无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch4.md",
+      "group": "第四章单元检测",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch4-q010",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch4",
+    "groupTitle": "第四章单元检测",
+    "numberInGroup": 10,
+    "stem": "（原卷三、10）判断：两个互相垂直的频率相同的简谐振动合成之后仍然是简谐振动，其频率不变。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "互相垂直合成的合运动一般是椭圆（或圆、直线等）轨迹的周期运动，不再是沿一直线的简谐振动（仅当轨迹退化为直线时才是），故原说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch4.md",
+      "group": "第四章单元检测",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch5-q001",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch5",
+    "groupTitle": "第五章单元检测",
+    "numberInGroup": 1,
+    "stem": "（原卷一、1）下图是 $t=0$ 时刻一平面简谐波的波形图，则 $O$ 点处质元的初相位是______。\n![原卷附图](./banks/freshman/img/freshman-physics-a1/quiz-ch5-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\pi/2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\pi/2$"
+      },
+      {
+        "key": "D",
+        "text": "$\\pi$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\pi/2$",
+    "translation": "",
+    "explanation": "波沿 $+x$ 方向传播，$O$ 点位于上坡处（$\\partial y/\\partial x>0$），由 $v=-u\\cdot\\partial y/\\partial x$ 知其下一刻将向下运动。振动表为 $y=A\\cos(\\omega t+\\varphi)$：$t=0$ 时 $y=0$ 且速度为负，得 $\\cos\\varphi=0$、$\\sin\\varphi>0$，故初相位 $\\varphi=\\pi/2$。B 对应从平衡位置向正向运动；A、D 对应在正、负端点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch5.md",
+      "group": "第五章单元检测",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch5-q002",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch5",
+    "groupTitle": "第五章单元检测",
+    "numberInGroup": 2,
+    "stem": "（原卷一、2）某处噪声的声强级从 $60\\mathrm{dB}$ 增加到 $80\\mathrm{dB}$，则其声强是原来的______倍。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$10$"
+      },
+      {
+        "key": "B",
+        "text": "$\\ln 20$"
+      },
+      {
+        "key": "C",
+        "text": "$2$"
+      },
+      {
+        "key": "D",
+        "text": "$100$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$100$",
+    "translation": "",
+    "explanation": "声强级差 $\\Delta L=20=10\\lg(I_2/I_1)$，得 $I_2/I_1=10^2=100$。A 对应级差 $10\\mathrm{dB}$；B 把对数关系误写成自然对数；C 错。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch5.md",
+      "group": "第五章单元检测",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch5-q003",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch5",
+    "groupTitle": "第五章单元检测",
+    "numberInGroup": 3,
+    "stem": "（原卷一、3）驻波的平均能流等于______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "text": "形成驻波的两个行波的平均能流的 2 倍"
+      },
+      {
+        "key": "C",
+        "text": "形成驻波的两个行波的平均能流"
+      },
+      {
+        "key": "D",
+        "text": "形成驻波的两个行波的平均能流的 4 倍"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$0$",
+    "translation": "",
+    "explanation": "驻波不传播能量，能量只在波腹与波节之间往复转移，平均能流密度为零。B、C、D 都错误地认为驻波仍有能量传输。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch5.md",
+      "group": "第五章单元检测",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch5-q004",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch5",
+    "groupTitle": "第五章单元检测",
+    "numberInGroup": 4,
+    "stem": "（原卷一、4）声波在媒质 A 中的波长为 $\\lambda_0$，频率为 $\\nu_0$。当该声波射入媒质 B 中时，波速变为原来的 2 倍，则声波在媒质 B 中的波长和频率分别为______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lambda=\\lambda_0/2$，$\\nu=\\nu_0$"
+      },
+      {
+        "key": "B",
+        "text": "$\\lambda=2\\lambda_0$，$\\nu=\\nu_0$"
+      },
+      {
+        "key": "C",
+        "text": "$\\lambda=2\\lambda_0$，$\\nu=2\\nu_0$"
+      },
+      {
+        "key": "D",
+        "text": "$\\lambda=\\lambda_0$，$\\nu=\\nu_0$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\lambda=2\\lambda_0$，$\\nu=\\nu_0$",
+    "translation": "",
+    "explanation": "频率由波源决定，跨媒质传播时不变（$\\nu=\\nu_0$，排除 C）；由 $\\lambda=u/\\nu$，波速加倍则波长加倍，$\\lambda=2\\lambda_0$。A 波长方向反了；C 错认为频率加倍；D 错认为波长不变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch5.md",
+      "group": "第五章单元检测",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch5-q005",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch5",
+    "groupTitle": "第五章单元检测",
+    "numberInGroup": 5,
+    "stem": "（原卷一、5）一平面简谐波，波长为 $1\\mathrm{m}$，沿 $x$ 轴正方向传播，平衡位置位于 $x=0$ 处质点的振动曲线如图所示，则此波的波函数为______。\n![原卷附图](./banks/freshman/img/freshman-physics-a1/quiz-ch5-02.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y=\\cos\\left(2\\pi t-2\\pi x-\\frac{\\pi}{2}\\right)$（mm）"
+      },
+      {
+        "key": "B",
+        "text": "$y=\\cos\\left(2\\pi t+2\\pi x\\right)$（mm）"
+      },
+      {
+        "key": "C",
+        "text": "$y=\\cos\\left(2\\pi t-2\\pi x+\\frac{\\pi}{2}\\right)$（mm）"
+      },
+      {
+        "key": "D",
+        "text": "$y=\\cos\\left(2\\pi t-2\\pi x\\right)$（mm）"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$y=\\cos\\left(2\\pi t-2\\pi x-\\frac{\\pi}{2}\\right)$（mm）",
+    "translation": "",
+    "explanation": "由振动曲线：振幅 $A=1\\mathrm{mm}$，周期 $T=1\\mathrm{s}$（$\\omega=2\\pi$），$t=0$ 时 $y=0$ 且上升，得初相位 $\\varphi=-\\pi/2$。波沿 $+x$ 传播、$\\lambda=1\\mathrm{m}$，波函数为 $y=\\cos(2\\pi t-2\\pi x-\\pi/2)$（mm）。B 是沿 $-x$ 传播且初相位错；C 初相位符号反了；D 漏了初相位。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch5.md",
+      "group": "第五章单元检测",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch5-q006",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch5",
+    "groupTitle": "第五章单元检测",
+    "numberInGroup": 6,
+    "stem": "（原卷一、6）一客车沿平直公路行驶，其速度大小为 $v_1$，一警车以速度大小 $v_2$ 追赶该客车，警车上的警笛频率为 $\\nu_s$，空气声速为 $u$，则客车上的人听到的警笛频率为______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{u+(v_2-v_1)}{u}\\nu_s$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{u}{u-(v_2-v_1)}\\nu_s$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{u+v_1}{u+v_2}\\nu_s$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{u-v_1}{u-v_2}\\nu_s$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\frac{u-v_1}{u-v_2}\\nu_s$",
+    "translation": "",
+    "explanation": "警车在后追赶客车：观察者（客车）背离波源运动，取 $-v_1$；波源（警车）朝向观察者运动，取 $-v_2$。由多普勒公式 $\\nu'=\\frac{u-v_1}{u-v_2}\\nu_s$。A 只修正了分子且用相对速度代替；B 只修正了分母；C 把两者运动方向都取反了。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch5.md",
+      "group": "第五章单元检测",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch5-q007",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch5",
+    "groupTitle": "第五章单元检测",
+    "numberInGroup": 7,
+    "stem": "（原卷一、7）一平面简谐波以速度 $u=20\\mathrm{m/s}$ 沿 $x$ 轴正向传播，已知 O 点（原点）的振动表达式为 $y=0.03\\cos(4\\pi t)$（m），则波函数为______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y=0.03\\cos\\left[4\\pi\\left(t+\\frac{x}{20}\\right)\\right]$（m）"
+      },
+      {
+        "key": "B",
+        "text": "$y=0.03\\cos\\left(4\\pi t-\\frac{x}{20}\\right)$（m）"
+      },
+      {
+        "key": "C",
+        "text": "$y=0.03\\cos\\left(4\\pi t+\\frac{x}{20}\\right)$（m）"
+      },
+      {
+        "key": "D",
+        "text": "$y=0.03\\cos\\left[4\\pi\\left(t-\\frac{x}{20}\\right)\\right]$（m）"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$y=0.03\\cos\\left[4\\pi\\left(t-\\frac{x}{20}\\right)\\right]$（m）",
+    "translation": "",
+    "explanation": "沿 $+x$ 传播的波函数由原点振动作 $t\\to t-x/u$ 替换得到：$y=0.03\\cos[4\\pi(t-x/20)]$。A 是沿 $-x$ 传播的波；B、C 把 $x/20$ 直接塞进相位里，量纲都不对（$4\\pi t$ 无量纲而 $x/20$ 有量纲，且系数也错）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch5.md",
+      "group": "第五章单元检测",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch5-q008",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch5",
+    "groupTitle": "第五章单元检测",
+    "numberInGroup": 8,
+    "stem": "（原卷一、8）一脉冲波沿着拉紧的弦传播，当增大弦的张力时，波的传播速度将会______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "不能确定"
+      },
+      {
+        "key": "B",
+        "text": "增加"
+      },
+      {
+        "key": "C",
+        "text": "不变"
+      },
+      {
+        "key": "D",
+        "text": "减小"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "增加",
+    "translation": "",
+    "explanation": "弦上波速 $u=\\sqrt{T/\\mu}$，张力 $T$ 增大则波速增加。A、C、D 与该关系矛盾。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch5.md",
+      "group": "第五章单元检测",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch5-q009",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch5",
+    "groupTitle": "第五章单元检测",
+    "numberInGroup": 9,
+    "stem": "（原卷二、9）一平面简谐波沿 $x$ 轴正方向传播，已知 $x$ 轴上相位相差 $2\\pi$ 的两点间距离为 $16\\mathrm{m}$，该波的振幅为 $0.1\\mathrm{m}$，周期 $T=8\\mathrm{s}$. 下列说法正确的是______。（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "该波的频率等于 $0.125\\mathrm{Hz}$"
+      },
+      {
+        "key": "B",
+        "text": "该波的角频率等于 $\\pi/4\\mathrm{rad/s}$"
+      },
+      {
+        "key": "C",
+        "text": "该波的波速等于 $2\\mathrm{m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "该波的波长等于 $8\\mathrm{m}$"
+      },
+      {
+        "key": "E",
+        "text": "该波的频率等于 $\\pi/4\\mathrm{Hz}$"
+      },
+      {
+        "key": "F",
+        "text": "该波的波速等于 $0.1\\mathrm{m/s}$"
+      },
+      {
+        "key": "G",
+        "text": "该波的波长等于 $16\\mathrm{m}$"
+      }
+    ],
+    "answerKey": "ABCG",
+    "answerText": "频率 $0.125\\mathrm{Hz}$；角频率 $\\pi/4\\mathrm{rad/s}$；波速 $2\\mathrm{m/s}$；波长 $16\\mathrm{m}$",
+    "translation": "",
+    "explanation": "相位差 $2\\pi$ 对应一个波长，故 $\\lambda=16\\mathrm{m}$（G 对，D 错）。$\\nu=1/T=0.125\\mathrm{Hz}$（A 对，E 错）；$\\omega=2\\pi/T=\\pi/4\\mathrm{rad/s}$（B 对）；$u=\\lambda/T=2\\mathrm{m/s}$（C 对，F 错，F 把振幅当成了波速）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch5.md",
+      "group": "第五章单元检测",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch5-q010",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch5",
+    "groupTitle": "第五章单元检测",
+    "numberInGroup": 10,
+    "stem": "（原卷二、10）关于行波中媒质质元的能量，下列说法正确的选项有哪些？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "质元在平衡位置时势能最大"
+      },
+      {
+        "key": "B",
+        "text": "质元在平衡位置时势能为零"
+      },
+      {
+        "key": "C",
+        "text": "质元的动能和势能总是同时最大，同时为零"
+      },
+      {
+        "key": "D",
+        "text": "波传播过程中质元机械能守恒"
+      },
+      {
+        "key": "E",
+        "text": "质元在平衡位置时动能最大"
+      },
+      {
+        "key": "F",
+        "text": "质元在平衡位置时动能为零"
+      }
+    ],
+    "answerKey": "ACE",
+    "answerText": "平衡位置势能最大；动能势能同步变化；平衡位置动能最大",
+    "translation": "",
+    "explanation": "行波中质元的动能与势能同相位，同时达到最大、同时为零（C 对）；平衡位置处质元速率最大、形变最大，故动能、势能都最大（A、E 对，B、F 错）。D 错，质元不断与相邻质元交换能量，其机械能不守恒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch5.md",
+      "group": "第五章单元检测",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch6-q001",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch6",
+    "groupTitle": "第六章单元检测",
+    "numberInGroup": 1,
+    "stem": "（原卷一、1）一光脉冲从 O 点发出到 P 点被吸收。在 S 系中 $OP=l$ 且与 $x$ 轴的夹角为 $\\theta$。S'系相对 S 系以 $v$ 的速度沿 $x$ 轴运动，如图所示。设光脉冲发出时刻 O 与 O'重合，$t=t'=0$。则 S'系中测量，光脉冲中发出点与被接收点间的距离为\n![原卷附图](./banks/freshman/img/freshman-physics-a1/quiz-ch6-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "$l\\sqrt{1-v^2/c^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$l$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{l(1+\\frac{v}{c}\\cos\\theta)}{\\sqrt{1-v^2/c^2}}$"
+      },
+      {
+        "key": "D",
+        "text": "$l\\sqrt{1-\\cos^2\\theta(v^2/c^2)}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\frac{l(1+\\frac{v}{c}\\cos\\theta)}{\\sqrt{1-v^2/c^2}}$",
+    "translation": "",
+    "explanation": "S 系中发出事件为 $(0,0,0)$，吸收事件为 $(t=l/c,\\ x=l\\cos\\theta,\\ y=l\\sin\\theta)$。S'系以 $-v$ 沿 $x$ 方向运动（见图），洛伦兹变换给出吸收时刻 $t'=\\gamma(t+vx/c^2)=\\gamma l(1+\\beta\\cos\\theta)/c$。在 S'系中光速仍为 $c$，发出点与接收点间的距离即光在 $\\Delta t'=t'$ 内走过的路程：$c\\Delta t'=\\gamma l(1+(v/c)\\cos\\theta)$，即选项 C。A 把长度收缩公式误用于两事件的空间间隔；B 忽略了同时性的相对性；D 计算错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch6.md",
+      "group": "第六章单元检测",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch6-q002",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch6",
+    "groupTitle": "第六章单元检测",
+    "numberInGroup": 2,
+    "stem": "（原卷一、2）实验室测得一粒子的总能量是 $5m_0c^2$（$m_0$ 为其静止质量，$c$ 为真空中的光速），则实验室测得该粒子的质量和动能分别为",
+    "options": [
+      {
+        "key": "A",
+        "text": "$5m_0$，$\\frac{5}{2}m_0c^2$"
+      },
+      {
+        "key": "B",
+        "text": "$5m_0$，$4m_0c^2$"
+      },
+      {
+        "key": "C",
+        "text": "$4m_0$，$4m_0c^2$"
+      },
+      {
+        "key": "D",
+        "text": "$4m_0$，$2m_0c^2$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$5m_0$，$4m_0c^2$",
+    "translation": "",
+    "explanation": "总能量 $E=mc^2=5m_0c^2$ 得相对论质量 $m=5m_0$；动能 $E_k=E-m_0c^2=4m_0c^2$。A 的动能误用了牛顿力学的 $\\frac{1}{2}mv^2$ 类比；C、D 的质量不对（把动能对应的质量增量当成了总质量）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch6.md",
+      "group": "第六章单元检测",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch6-q003",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch6",
+    "groupTitle": "第六章单元检测",
+    "numberInGroup": 3,
+    "stem": "（原卷一、3）两个静止质量都是 $m_0$ 的粒子，一个静止，另一个以 $u=0.8c$ 的速度运动。它们经过对心碰撞后合成为了一个新粒子，则新粒子的动量的大小为",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{8}{5}m_0c$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{4}{3}m_0c$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{8}{3}m_0c$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{4}{5}m_0c$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\frac{4}{3}m_0c$",
+    "translation": "",
+    "explanation": "动量守恒：新粒子动量等于碰撞前运动粒子的动量。$\\gamma=1/\\sqrt{1-0.8^2}=5/3$，$p=\\gamma m_0u=\\frac{5}{3}m_0\\times 0.8c=\\frac{4}{3}m_0c$。A、C 系数算错；D 是非相对论结果 $m_0u=0.8m_0c$，漏了洛伦兹因子。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch6.md",
+      "group": "第六章单元检测",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch6-q004",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch6",
+    "groupTitle": "第六章单元检测",
+    "numberInGroup": 4,
+    "stem": "（原卷一、4）在地面测量，火箭 A 和 B 分别以 $0.8c$ 和 $0.6c$ 的速度相向飞行。在火箭 A 上测量，火箭 B 的速度为。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1.4c$"
+      },
+      {
+        "key": "B",
+        "text": "$0.6c$"
+      },
+      {
+        "key": "C",
+        "text": "$0.385c$"
+      },
+      {
+        "key": "D",
+        "text": "$0.946c$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$0.946c$",
+    "translation": "",
+    "explanation": "由相对论速度变换，$u'=\\frac{0.8c+0.6c}{1+0.8\\times 0.6}=\\frac{1.4}{1.48}c\\approx 0.946c$。A 是伽利略变换的直接相加，超光速，不对；B 未作变换；C 把分母误写成相减（同向追及的公式）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch6.md",
+      "group": "第六章单元检测",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch6-q005",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch6",
+    "groupTitle": "第六章单元检测",
+    "numberInGroup": 5,
+    "stem": "（原卷一、5）假设你是一赛车手，并随身携带一精准的计时器，测量你匀速通过一标志性直赛道的时间。你的两个朋友在地面上用同样精准的计时器对这段时间进行测量。考虑相对论效应，判断谁测得的时间是原时并比较你测量的时间和地面测量的时间长短。",
+    "options": [
+      {
+        "key": "A",
+        "text": "你测得的时间是原时，时间较短"
+      },
+      {
+        "key": "B",
+        "text": "地面上测得的时间是原时，时间较短"
+      },
+      {
+        "key": "C",
+        "text": "你测得的时间是原时，时间较长"
+      },
+      {
+        "key": "D",
+        "text": "地面上测得的时间是原时，时间较长"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "你测得的时间是原时，时间较短。",
+    "translation": "",
+    "explanation": "\"经过起点\"与\"经过终点\"两事件在车手（随身计时器）系中发生在同一地点，故车手测得的是原时；原时最短，地面系测得的是膨胀后的时间。B、D 错在地面系两事件异地，测的不是原时；C 前半对但长短反了。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch6.md",
+      "group": "第六章单元检测",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch6-q006",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch6",
+    "groupTitle": "第六章单元检测",
+    "numberInGroup": 6,
+    "stem": "（原卷一、6）地面观察者测得地面上事件 A 和 B 同时发生，并处于 $x$ 轴上 $x_A$ 和 $x_B$ 两点（$x_A<x_B$），则沿 $x$ 轴负向高速运动的飞船上的观察者认为",
+    "options": [
+      {
+        "key": "A",
+        "text": "事件 B 先发生"
+      },
+      {
+        "key": "B",
+        "text": "事件 A 和 B 谁先发生，是不确定的事件，无法判断"
+      },
+      {
+        "key": "C",
+        "text": "事件 A 先发生"
+      },
+      {
+        "key": "D",
+        "text": "事件 A 与 B 也同时发生"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "事件 A 先发生",
+    "translation": "",
+    "explanation": "飞船以 $u=-|u|$ 运动，洛伦兹变换 $\\Delta t'=\\gamma(\\Delta t-u\\Delta x/c^2)=\\gamma|u|(x_B-x_A)/c^2>0$，即 $t'_B>t'_A$，事件 A 先发生。A 方向反了；B 错，同时性的相对性给出确定结论；D 忽略了同时性的相对性。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch6.md",
+      "group": "第六章单元检测",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch6-q007",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch6",
+    "groupTitle": "第六章单元检测",
+    "numberInGroup": 7,
+    "stem": "（原卷二、7）由广义相对论等效原理可知：加速度与引力场等效。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "这正是等效原理的内容：在局部范围内，均匀引力场与匀加速参考系等效，无法用任何实验区分。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch6.md",
+      "group": "第六章单元检测",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch6-q008",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch6",
+    "groupTitle": "第六章单元检测",
+    "numberInGroup": 8,
+    "stem": "（原卷二、8）由狭义相对论的相对性原理可知，力学、电磁学等物理规律在彼此做匀速直线运动的惯性系中的表述是不同的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "相对性原理恰恰指出：物理规律在所有惯性系中的表述都相同（数学形式协变），原说法把\"相同\"说成\"不同\"，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch6.md",
+      "group": "第六章单元检测",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch6-q009",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch6",
+    "groupTitle": "第六章单元检测",
+    "numberInGroup": 9,
+    "stem": "（原卷二、9）在一个惯性系中，不同地、同时发生的两个事件，在另一个相对运动的惯性系中一定是不同时发生。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "洛伦兹变换的 $\\Delta t'$ 只与两事件沿相对运动方向的空间间隔有关：若两事件连线垂直于相对运动方向，则在另一惯性系中仍同时发生。\"一定\"二字太绝对，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch6.md",
+      "group": "第六章单元检测",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-physics-a1-quiz-ch6-q010",
+    "category": "freshman-physics-a1",
+    "groupId": "freshman-physics-a1-quiz-ch6",
+    "groupTitle": "第六章单元检测",
+    "numberInGroup": 10,
+    "stem": "（原卷二、10）由狭义相对论基本原理可知，真空中的光速测量与所在的惯性系无关，与光源的运动状态无关。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "这正是光速不变原理：真空中的光速在所有惯性系中都相同，与光源和观察者的运动状态无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-ch6.md",
+      "group": "第六章单元检测",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
   }
 ]

@@ -1,0 +1,29 @@
+{
+  "category": "freshman-smart-hardware",
+  "papers": [
+    "final-2025",
+    "hw-p01",
+    "hw-p02",
+    "hw-p03",
+    "hw-p04",
+    "hw-p05"
+  ],
+  "questions": 75,
+  "groups": [
+    "2025年期末试题A卷",
+    "P01课后作业",
+    "P02课后作业",
+    "P03课后作业",
+    "P04课后作业",
+    "P05课后作业"
+  ],
+  "questionTypes": {
+    "single": 18,
+    "multi": 7,
+    "judgement": 0,
+    "fill": 50
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:28.937Z"
+}

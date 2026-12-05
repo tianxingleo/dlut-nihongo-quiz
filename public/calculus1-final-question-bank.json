@@ -1,0 +1,6652 @@
+[
+  {
+    "id": "calculus1-final-2020-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 1,
+    "stem": "点 $x=0$ 是函数 $f(x)=\\frac{1}{1+e^{1/x}}$ 的（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "可去间断点。"
+      },
+      {
+        "key": "B",
+        "text": "跳跃间断点。"
+      },
+      {
+        "key": "C",
+        "text": "无穷间断点。"
+      },
+      {
+        "key": "D",
+        "text": "振荡间断点。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "跳跃间断点。",
+    "translation": "",
+    "explanation": "$x\\to0^+$ 时 $f\\to0$，$x\\to0^-$ 时 $f\\to1$，左右极限存在但不等，故为跳跃间断点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 1,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第2页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q002",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 2,
+    "stem": "设 $f(x)$ 为不恒等于零的奇函数，且 $f'(0)$ 存在，则函数 $g(x)=\\frac{f(x)}{x}$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "在点 $x=0$ 处左极限不存在。"
+      },
+      {
+        "key": "B",
+        "text": "有跳跃间断点 $x=0$。"
+      },
+      {
+        "key": "C",
+        "text": "在点 $x=0$ 处右极限不存在。"
+      },
+      {
+        "key": "D",
+        "text": "有可去间断点 $x=0$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "有可去间断点 $x=0$。",
+    "translation": "",
+    "explanation": "$\\lim_{x\\to0}g(x)=f'(0)$ 存在，而 $g(0)$ 无定义，故 $x=0$ 为可去间断点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 2,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第2页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q003",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 3,
+    "stem": "设 $f(x)=\\lim_{t\\to\\infty}x(1+\\frac1t)^{2tx}$，则 $f'(x)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(1+2x)e^{2x}$。"
+      },
+      {
+        "key": "B",
+        "text": "$(1+x)e^x$。"
+      },
+      {
+        "key": "C",
+        "text": "$xe^{2x}$。"
+      },
+      {
+        "key": "D",
+        "text": "$1$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$(1+2x)e^{2x}$。",
+    "translation": "",
+    "explanation": "$f(x)=\\lim_{t\\to\\infty}x(1+1/t)^{2tx}=xe^{2x}$，故 $f'(x)=(1+2x)e^{2x}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 3,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第2页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q004",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 4,
+    "stem": "函数 $f(x)=\\cos\\frac1x$ 在以下哪个区间不一致连续？（    ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(0,1)$。"
+      },
+      {
+        "key": "B",
+        "text": "$(1,2)$。"
+      },
+      {
+        "key": "C",
+        "text": "$[2,3]$。"
+      },
+      {
+        "key": "D",
+        "text": "$(3,+\\infty)$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$(0,1)$。",
+    "translation": "",
+    "explanation": "$\\cos\\frac1x$ 在 $0$ 附近振荡越来越快，在 $(0,1)$ 上不一致连续；在后三个远离原点的区间上导数有界，故一致连续。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 4,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第2页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q005",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 5,
+    "stem": "设函数 $y=y(x)$ 由方程 $2^{xy}=x+y$ 所确定，则 $\\left.\\frac{\\mathrm dy}{\\mathrm dx}\\right|_{x=0}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ln2-1$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\ln2+1$。"
+      },
+      {
+        "key": "C",
+        "text": "$-1$。"
+      },
+      {
+        "key": "D",
+        "text": "$0$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\ln2-1$。",
+    "translation": "",
+    "explanation": "$x=0$ 时 $y=1$。两边求导得 $2^{xy}\\ln2\\cdot(y+xy')=1+y'$，代入 $(0,1)$ 得 $y'=\\ln2-1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 5,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第2页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q006",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 6,
+    "stem": "设 $\\begin{cases}x=f'(t)\\\\y=tf'(t)-f(t)\\end{cases}$，其中 $f(t)$ 有二阶连续导数，且 $f''(t)\\ne0$，则 $\\frac{\\mathrm d^2y}{\\mathrm dx^2}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f''(t)+tf'''(t)$。"
+      },
+      {
+        "key": "B",
+        "text": "$1$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{t}{f''(t)}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{f''(t)}$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\frac{1}{f''(t)}$。",
+    "translation": "",
+    "explanation": "$\\frac{\\mathrm dy}{\\mathrm dx}=\\frac{f'(t)+tf''(t)-f'(t)}{f''(t)}=t$，故 $\\frac{\\mathrm d^2y}{\\mathrm dx^2}=\\frac{\\mathrm dt}{\\mathrm dx}=\\frac{1}{f''(t)}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 6,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第2页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q007",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 7,
+    "stem": "设函数 $f(x)=xe^x$，则 $f^{(2020)}(0)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2019$。"
+      },
+      {
+        "key": "B",
+        "text": "$2020$。"
+      },
+      {
+        "key": "C",
+        "text": "$2021$。"
+      },
+      {
+        "key": "D",
+        "text": "$0$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$2020$。",
+    "translation": "",
+    "explanation": "$f^{(n)}(x)=(x+n)e^x$，故 $f^{(2020)}(0)=2020$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第2页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q008",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 8,
+    "stem": "设周期为 $4$ 的函数 $f(x)$ 在 $(-\\infty,+\\infty)$ 内可导，且 $\\lim_{x\\to0}\\frac{f(1)-f(1-x)}{2x}=-1$，则曲线 $y=f(x)$ 在点 $(5,f(5))$ 处的斜率为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$。"
+      },
+      {
+        "key": "B",
+        "text": "$-1$。"
+      },
+      {
+        "key": "C",
+        "text": "$2$。"
+      },
+      {
+        "key": "D",
+        "text": "$-2$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$-2$。",
+    "translation": "",
+    "explanation": "已知极限等于 $\\frac12f'(1)=-1$，得 $f'(1)=-2$；周期为 $4$，故 $f'(5)=f'(1)=-2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第2页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q009",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 9,
+    "stem": "函数 $f(x)=\\int_0^x\\frac{2t-1}{t^2-t+1}\\,\\mathrm dt$ 在 $[-1,1]$ 上的最大值为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ln\\frac34$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\ln\\frac32$。"
+      },
+      {
+        "key": "C",
+        "text": "$0$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\ln3$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\ln3$。",
+    "translation": "",
+    "explanation": "$f'(x)=0$ 得驻点 $x=\\frac12$。$f(1)=0$，$f(-1)=\\ln3$，$f(\\frac12)=\\ln\\frac34<0$，故最大值为 $\\ln3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 9,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第2页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q010",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 10,
+    "stem": "定积分 $\\int_0^{\\pi}2e^x\\sin x\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-e^{\\pi}+1$。"
+      },
+      {
+        "key": "B",
+        "text": "$-e^{\\pi}-1$。"
+      },
+      {
+        "key": "C",
+        "text": "$e^{\\pi}+1$。"
+      },
+      {
+        "key": "D",
+        "text": "$e^{\\pi}-1$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$e^{\\pi}+1$。",
+    "translation": "",
+    "explanation": "$\\int e^x\\sin x\\,\\mathrm dx=\\frac{e^x(\\sin x-\\cos x)}{2}$，代入上下限得 $e^{\\pi}+1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 10,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第3页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q011",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 11,
+    "stem": "定积分 $\\int_{\\pi}^{2\\pi}\\sin^4x\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi}{2}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3\\pi}{8}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi}{4}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\pi}{8}$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\frac{3\\pi}{8}$。",
+    "translation": "",
+    "explanation": "被积函数以 $\\pi$ 为周期，原式 $=\\int_0^{\\pi}\\sin^4x\\,\\mathrm dx=2\\cdot\\frac{3\\pi}{16}=\\frac{3\\pi}{8}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 11,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第3页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q012",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 12,
+    "stem": "定积分 $\\int_0^4\\frac{x}{\\sqrt{2x+1}}\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac53$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{10}{3}$。"
+      },
+      {
+        "key": "C",
+        "text": "$5$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{20}{3}$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\frac{10}{3}$。",
+    "translation": "",
+    "explanation": "令 $u=\\sqrt{2x+1}$，原式 $=\\frac12\\int_1^3(u^2-1)\\,\\mathrm du=\\frac{10}{3}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 12,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第3页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q013",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 13,
+    "stem": "心形线 $r=1+\\cos\\theta$（极坐标系下的方程）所围平面图形的面积为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{3\\pi}{8}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3\\pi}{4}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{3\\pi}{2}$。"
+      },
+      {
+        "key": "D",
+        "text": "$3\\pi$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\frac{3\\pi}{2}$。",
+    "translation": "",
+    "explanation": "面积 $=\\frac12\\int_0^{2\\pi}(1+\\cos\\theta)^2\\,\\mathrm d\\theta=\\frac12(2\\pi+\\pi)=\\frac{3\\pi}{2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 13,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第3页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q014",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 14,
+    "stem": "函数 $f(x)=\\ln x-\\frac{x}{e}+1$ 在 $(0,+\\infty)$ 内的零点个数为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$。"
+      },
+      {
+        "key": "B",
+        "text": "$1$。"
+      },
+      {
+        "key": "C",
+        "text": "$2$。"
+      },
+      {
+        "key": "D",
+        "text": "$3$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$2$。",
+    "translation": "",
+    "explanation": "$f'=1/x-1/e$，$f$ 在 $x=e$ 处取得极大值 $f(e)=1>0$，两端均趋于 $-\\infty$，故有 $2$ 个零点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 14,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第3页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q015",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 15,
+    "stem": "微分方程 $\\frac{\\mathrm dy}{\\mathrm dx}=\\cos x\\cdot\\csc y$ 的通解为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sin x+\\cos y=c$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\sin x-\\cos y=c$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\cos x-\\sin y=c$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\cos x+\\sin y=c$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\sin x+\\cos y=c$。",
+    "translation": "",
+    "explanation": "分离变量得 $\\sin y\\,\\mathrm dy=\\cos x\\,\\mathrm dx$，积分得 $-\\cos y=\\sin x+C'$，即 $\\sin x+\\cos y=c$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 15,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第3页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020-q016",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 16,
+    "stem": "求解微分方程初值问题 $\\begin{cases}\\frac{\\mathrm dy}{\\mathrm dx}=\\frac{2xy}{2x^2+y^2}\\\\y(0)=1\\end{cases}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y=e^{x^2/y^2}$。",
+    "translation": "",
+    "explanation": "令 $u=y/x$，得 $x\\frac{\\mathrm du}{\\mathrm dx}=\\frac{-u^3}{2+u^2}$。分离变量积分得 $-\\frac{x^2}{y^2}+\\ln|y|=C_1$，通解 $y=C e^{x^2/y^2}$；由 $y(0)=1$ 得 $C=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 16,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号16"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第3页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2020-q017",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 17,
+    "stem": "求极限 $\\lim_{x\\to0}\\frac{\\ln(1+x^2)-\\ln(1+\\sin^2x)}{(e^x-1)\\sin^3x}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac13$。",
+    "translation": "",
+    "explanation": "分母 $\\sim x^4$，分子 $\\ln\\frac{1+x^2}{1+\\sin^2x}\\sim\\frac{x^2-\\sin^2x}{1+\\sin^2x}$。原式 $=\\lim_{x\\to0}\\frac{x+\\sin x}{x}\\cdot\\frac{x-\\sin x}{x^3}=2\\cdot\\frac16=\\frac13$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 17,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号17"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第3页；参考解答 c1f20dev-a 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2020-q018",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 18,
+    "stem": "设函数 $f(x)$ 在 $[-\\pi,\\pi]$ 上连续。（1）证明：$\\int_0^{\\pi}xf(\\sin x)\\,\\mathrm dx=\\frac{\\pi}{2}\\int_0^{\\pi}f(\\sin x)\\,\\mathrm dx$。（2）当 $f(x)=\\frac{x}{1+\\cos^2x}+\\int_{-\\pi}^{\\pi}f(x)\\sin x\\,\\mathrm dx$ 时，利用（1）的结论求 $f(x)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）得证；（2）$f(x)=\\frac{x}{1+\\cos^2x}+\\frac{\\pi^2}{2}$。",
+    "translation": "",
+    "explanation": "（1）令 $x=\\pi-t$，得 $\\int_0^{\\pi}xf(\\sin x)\\mathrm dx=\\pi\\int_0^{\\pi}f(\\sin x)\\mathrm dx-\\int_0^{\\pi}xf(\\sin x)\\mathrm dx$，移项即得。（2）记 $A=\\int_{-\\pi}^{\\pi}f\\sin x\\,\\mathrm dx$，则 $A=2\\int_0^{\\pi}\\frac{x\\sin x}{1+\\cos^2x}\\mathrm dx$；由（1），$A=\\pi\\int_0^{\\pi}\\frac{\\sin x}{1+\\cos^2x}\\mathrm dx=\\pi\\int_{-1}^{1}\\frac{\\mathrm du}{1+u^2}=\\frac{\\pi^2}{2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 18,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号18"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "参考答案在第（2）问中段截断，后半独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第3页；参考解答 c1f20dev-a 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2020-q019",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020",
+    "groupTitle": "2020年期末（开发区卷）",
+    "numberInGroup": 19,
+    "stem": "设函数 $f(x)$ 在 $[0,1]$ 上二阶可导，且 $|f''(x)|\\le1$。已知 $f(x)$ 在 $(0,1)$ 内取到最大值 $\\frac14$。证明：$|f(0)|+|f(1)|\\le1$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不等式成立（见解析）。",
+    "translation": "",
+    "explanation": "设最大值在 $c\\in(0,1)$ 处取得，则 $f(c)=\\frac14$，$f'(c)=0$。泰勒展开：$f(0)=\\frac14+\\frac{f''(\\xi_1)}{2}c^2$，$f(1)=\\frac14+\\frac{f''(\\xi_2)}{2}(1-c)^2$。故 $|f(0)|+|f(1)|\\le\\frac12+\\frac{c^2+(1-c)^2}{2}\\le\\frac12+\\frac12=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（开发区卷）",
+      "position": 19,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号19"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "参考答案缺失，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20dev-q 第3页；参考解答 c1f20dev-q 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2020b-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 1,
+    "stem": "设 $f(x)=\\frac{\\tan x}{|x|}\\arctan\\frac1x$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x=0$ 是振荡间断点。"
+      },
+      {
+        "key": "B",
+        "text": "$x=0$ 是无穷间断点。"
+      },
+      {
+        "key": "C",
+        "text": "$x=0$ 是可去间断点。"
+      },
+      {
+        "key": "D",
+        "text": "$x=0$ 是跳跃间断点。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$x=0$ 是可去间断点。",
+    "translation": "",
+    "explanation": "$x\\to0^+$ 与 $x\\to0^-$ 时极限均为 $\\pi/2$，极限存在但 $f(0)$ 无定义，故为可去间断点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第1页；参考解答 c1f20 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q002",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 2,
+    "stem": "$\\lim_{x\\to0}\\left(\\frac{1}{\\sin x}-\\frac{1}{e^x-1}\\right)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac12$。"
+      },
+      {
+        "key": "B",
+        "text": "$-\\frac12$。"
+      },
+      {
+        "key": "C",
+        "text": "$0$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\infty$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\frac12$。",
+    "translation": "",
+    "explanation": "通分得 $\\frac{e^x-1-\\sin x}{(e^x-1)\\sin x}\\sim\\frac{x^2/2}{x^2}$，极限为 $\\frac12$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第1页；参考解答 c1f20 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q003",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 3,
+    "stem": "设 $\\lim_{x\\to+\\infty}(\\sqrt{x^2+2x+2}-ax-b)=0$，则常数（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$a=1$，$b=1$。"
+      },
+      {
+        "key": "B",
+        "text": "$a=1$，$b=-1$。"
+      },
+      {
+        "key": "C",
+        "text": "$a=-1$，$b=1$。"
+      },
+      {
+        "key": "D",
+        "text": "$a=-1$，$b=-1$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$a=1$，$b=1$。",
+    "translation": "",
+    "explanation": "$\\sqrt{x^2+2x+2}=x\\sqrt{1+2/x+2/x^2}=x+1+o(1)$（$x\\to+\\infty$），故 $a=1$，$b=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第1页；参考解答 c1f20 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q004",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 4,
+    "stem": "设函数 $y=y(x)$ 由参数方程 $\\begin{cases}x=t-\\ln(1+t)\\\\y=t^3+t^2\\end{cases}$ 所确定，则 $\\frac{\\mathrm d^2y}{\\mathrm dx^2}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$6t+5$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{(6t+5)(1+t)}{t}$。"
+      },
+      {
+        "key": "C",
+        "text": "$(6t+2)(1+t)^2$。"
+      },
+      {
+        "key": "D",
+        "text": "$-(6t+2)(1+t)^2$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\frac{(6t+5)(1+t)}{t}$。",
+    "translation": "",
+    "explanation": "$\\frac{\\mathrm dy}{\\mathrm dx}=\\frac{3t^2+2t}{t/(1+t)}=(3t+2)(1+t)$，故 $\\frac{\\mathrm d^2y}{\\mathrm dx^2}=\\frac{(6t+5)(1+t)}{t}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第1页；参考解答 c1f20 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q005",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 5,
+    "stem": "设函数 $y=y(x)$ 由方程 $x^3-ax^2y^2+by^3=0$ 所确定，$y(1)=1$，$x=1$ 是 $y=y(x)$ 的驻点，则常数（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$a=3$，$b=2$。"
+      },
+      {
+        "key": "B",
+        "text": "$a=\\frac52$，$b=\\frac32$。"
+      },
+      {
+        "key": "C",
+        "text": "$a=\\frac32$，$b=\\frac12$。"
+      },
+      {
+        "key": "D",
+        "text": "$a=-2$，$b=-3$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$a=\\frac32$，$b=\\frac12$。",
+    "translation": "",
+    "explanation": "代入 $(1,1)$ 得 $1-a+b=0$；隐函数求导并代入 $y'(1)=0$ 得 $3-2a=0$，故 $a=\\frac32$，$b=\\frac12$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第1页；参考解答 c1f20 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q006",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 6,
+    "stem": "设 $f(x)=\\begin{cases}x^2,&x为有理数\\\\0,&x为无理数\\end{cases}$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f(x)$ 在点 $x=0$ 处不连续。"
+      },
+      {
+        "key": "B",
+        "text": "$f(x)$ 在点 $x=0$ 处连续，但不可导。"
+      },
+      {
+        "key": "C",
+        "text": "$f(x)$ 仅在点 $x=0$ 处可导。"
+      },
+      {
+        "key": "D",
+        "text": "$f(x)$ 处处可导，且 $f'(x)=\\begin{cases}2x,&x为有理数\\\\0,&x为无理数\\end{cases}$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$f(x)$ 仅在点 $x=0$ 处可导。",
+    "translation": "",
+    "explanation": "$x\\ne0$ 处 $f$ 不连续故不可导；在 $x=0$ 处按定义得 $f'(0)=0$，故仅在 $0$ 处可导。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 6,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第1页；参考解答 c1f20 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q007",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 7,
+    "stem": "设 $f(x)$ 在点 $x_0$ 的某邻域内有三阶连续导数，且 $f'(x_0)=0$，$f''(x_0)=0$，$f'''(x_0)>0$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f(x_0)$ 是 $f(x)$ 的一个极大值。"
+      },
+      {
+        "key": "B",
+        "text": "$f(x_0)$ 是 $f(x)$ 的一个极小值。"
+      },
+      {
+        "key": "C",
+        "text": "$f'(x_0)$ 是 $f'(x)$ 的一个极大值。"
+      },
+      {
+        "key": "D",
+        "text": "$(x_0,f(x_0))$ 是曲线 $y=f(x)$ 的一个拐点。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$(x_0,f(x_0))$ 是曲线 $y=f(x)$ 的一个拐点。",
+    "translation": "",
+    "explanation": "$f'''(x_0)>0$ 蕴含 $f''$ 在 $x_0$ 两侧变号，故为拐点；一、二阶导数皆为零且三阶非零，故非极值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第2页；参考解答 c1f20 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q008",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 8,
+    "stem": "设 $f(x)=\\cos^4x+\\sin^4x$，则 $f^{(2020)}(0)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4^{2018}$。"
+      },
+      {
+        "key": "B",
+        "text": "$4^{2019}$。"
+      },
+      {
+        "key": "C",
+        "text": "$4^{2020}$。"
+      },
+      {
+        "key": "D",
+        "text": "$4^{2021}$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$4^{2019}$。",
+    "translation": "",
+    "explanation": "$f=\\cos^4x+\\sin^4x=\\frac34+\\frac14\\cos4x$，故 $f^{(2020)}(0)=\\frac14\\cdot4^{2020}=4^{2019}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第2页；参考解答 c1f20 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q009",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 9,
+    "stem": "定积分 $\\int_0^1\\frac{1-x}{(1+x)(1+x^2)}\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ln2+\\frac{\\pi}{4}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\ln2-\\frac{\\pi}{4}$。"
+      },
+      {
+        "key": "C",
+        "text": "$0$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac12\\ln2$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\frac12\\ln2$。",
+    "translation": "",
+    "explanation": "部分分式：被积函数 $=\\frac{1}{1+x}-\\frac{x}{1+x^2}$，积分得 $\\ln2-\\frac12\\ln2=\\frac12\\ln2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 9,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第2页；参考解答 c1f20 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q010",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 10,
+    "stem": "定积分 $\\int_0^{\\pi/4}\\frac{1}{\\cos^4x}\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac13$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\pi}{3}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2\\sqrt2}{3}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac43$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\frac43$。",
+    "translation": "",
+    "explanation": "令 $u=\\tan x$，原式 $=\\int_0^1(1+u^2)\\,\\mathrm du=\\frac43$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 10,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第2页；参考解答 c1f20 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q011",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 11,
+    "stem": "定积分 $\\int_0^1\\arcsin x\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi}{3}-1$。"
+      },
+      {
+        "key": "B",
+        "text": "$1-\\frac{\\pi}{4}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi}{2}-\\frac12$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\pi}{2}-1$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\frac{\\pi}{2}-1$。",
+    "translation": "",
+    "explanation": "分部积分：$[x\\arcsin x]_0^1-\\int_0^1\\frac{x}{\\sqrt{1-x^2}}\\,\\mathrm dx=\\frac{\\pi}{2}-1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 11,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第2页；参考解答 c1f20 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q012",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 12,
+    "stem": "定积分 $\\int_0^{6\\pi}(\\sin x+\\sin^2x)\\cos^4x\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac32$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3\\pi}{4}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac34$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{3\\pi}{8}$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\frac{3\\pi}{8}$。",
+    "translation": "",
+    "explanation": "$\\sin x\\cos^4x$ 在整周期上积分为零；$\\sin^2x\\cos^4x$ 的周期平均值为 $\\frac{1}{16}$，故原式 $=6\\pi\\cdot\\frac{1}{16}=\\frac{3\\pi}{8}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 12,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第2页；参考解答 c1f20 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q013",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 13,
+    "stem": "设 $D$ 是由抛物线 $y=x(1-x)$（$0\\le x\\le1$）与 $x$ 轴围成的平面图形，则 $D$ 绕 $y$ 轴旋转一周所形成的旋转体的体积 $V=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi}{6}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\pi}{4}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi}{3}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\pi}{2}$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\frac{\\pi}{6}$。",
+    "translation": "",
+    "explanation": "柱壳法：$V=2\\pi\\int_0^1x^2(1-x)\\,\\mathrm dx=2\\pi(\\frac13-\\frac14)=\\frac{\\pi}{6}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 13,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第2页；参考解答 c1f20 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q014",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 14,
+    "stem": "设曲线 $y=y(x)$ 在其上任一点 $(x,y)$ 处的切线斜率是 $-\\frac{2x}{y}$（$y\\ne0$ 时），则此曲线是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "摆线。"
+      },
+      {
+        "key": "B",
+        "text": "抛物线。"
+      },
+      {
+        "key": "C",
+        "text": "椭圆。"
+      },
+      {
+        "key": "D",
+        "text": "双曲线。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "椭圆。",
+    "translation": "",
+    "explanation": "由 $yy'=-2x$ 得 $2x^2+y^2=C$，为椭圆。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 14,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第2页；参考解答 c1f20 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q015",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 15,
+    "stem": "（高数、微积分）设 $f(x)$ 连续、单调增加，$f(0)=0$，$F(x)=\\int_0^xxf(x-t)\\,\\mathrm dt$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$F(x)$ 在 $[0,+\\infty)$ 上单调减少。"
+      },
+      {
+        "key": "B",
+        "text": "$F(x)$ 在 $[0,+\\infty)$ 上单调增加。"
+      },
+      {
+        "key": "C",
+        "text": "$F'(x)\\equiv0$。"
+      },
+      {
+        "key": "D",
+        "text": "$F'(x)$ 在 $[0,+\\infty)$ 上变号。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$F(x)$ 在 $[0,+\\infty)$ 上单调增加。",
+    "translation": "",
+    "explanation": "$F(x)=x\\int_0^xf(u)\\,\\mathrm du$，$F'(x)=\\int_0^xf(u)\\,\\mathrm du+xf(x)\\ge0$（$x\\ge0$ 时 $f\\ge0$），故单调增加。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 15,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第3页；参考解答 c1f20 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020b-q016",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 16,
+    "stem": "（高数、微积分）求二阶常系数非齐次线性微分方程 $y''+y'-2y=3e^x$ 的通解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y=c_1e^x+c_2e^{-2x}+xe^x$。",
+    "translation": "",
+    "explanation": "特征方程 $r^2+r-2=0$，特征根 $1,-2$，齐次通解 $c_1e^x+c_2e^{-2x}$。设特解 $y^*=Axe^x$，代入得 $A=1$，故通解为 $y=c_1e^x+c_2e^{-2x}+xe^x$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 16,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号16"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第3页；参考解答 c1f20 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2020b-q017",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 17,
+    "stem": "求 $\\lim_{x\\to0}\\left(\\frac{1+x}{1+\\sin x}\\right)^{\\frac{1}{x^2\\ln(1+2x)}}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$e^{1/12}$。",
+    "translation": "",
+    "explanation": "取对数：指数部分 $=\\frac{1}{x^2\\ln(1+2x)}\\ln\\frac{1+x}{1+\\sin x}\\sim\\frac{1}{2x^3}\\cdot\\frac{x-\\sin x}{1+\\sin x}\\to\\frac{1}{2}\\cdot\\frac16=\\frac{1}{12}$，故原极限为 $e^{1/12}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 17,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号17"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第4页；参考解答 c1f20 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2020b-q018",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 18,
+    "stem": "设 $f(x)$ 在 $[a,b]$ 上连续，证明 $\\int_a^bf(x)\\,\\mathrm dx=\\int_a^bf(a+b-x)\\,\\mathrm dx$，并由此计算 $\\int_0^{\\pi}\\frac{x}{2+\\sin x}\\,\\mathrm dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "等式得证；$\\int_0^{\\pi}\\frac{x}{2+\\sin x}\\,\\mathrm dx=\\frac{\\pi^2}{3\\sqrt3}$。",
+    "translation": "",
+    "explanation": "令 $x=a+b-t$ 即得对称等式。于是 $\\int_0^{\\pi}\\frac{x}{2+\\sin x}=\\frac{\\pi}{2}\\int_0^{\\pi}\\frac{\\mathrm dx}{2+\\sin x}$；万能代换 $u=\\tan\\frac{x}{2}$ 得 $\\frac{\\pi}{2}\\int_0^{+\\infty}\\frac{\\mathrm du}{1+u+u^2}=\\frac{\\pi^2}{3\\sqrt3}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 18,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号18"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第4页；参考解答 c1f20 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2020b-q019",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020b",
+    "groupTitle": "2020年期末（2020级）",
+    "numberInGroup": 19,
+    "stem": "设函数 $f(x)$ 在 $[0,1]$ 上连续，在 $(0,1)$ 内二阶可导，且 $\\lim_{x\\to0^+}\\frac{f(x)}{x}=1$，$\\lim_{x\\to1^-}\\frac{f(x)}{x-1}=2$。证明：（1）存在 $\\xi\\in(0,1)$，使得 $f(\\xi)=0$。（2）存在 $\\xi_1,\\xi_2\\in(0,1)$，$\\xi_1\\ne\\xi_2$，使得 $f'(\\xi_1)-f(\\xi_1)=f'(\\xi_2)-f(\\xi_2)=0$。（3）存在 $\\eta\\in(0,1)$，使得 $f''(\\eta)-3f'(\\eta)+2f(\\eta)=0$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "三项存在性命题均成立（见解析）。",
+    "translation": "",
+    "explanation": "由极限得 $f(0)=f(1)=0$，$f'(0)=1$，$f'(1)=2$。（1）保号性得 $f(a)>0>f(b)$，零点定理得 $f(\\xi)=0$。（2）$g=e^{-x}f$ 在 $0,\\xi,1$ 处为零，两次罗尔定理得 $f'-f$ 的两个零点。（3）$h=e^{-2x}(f'-f)$ 在 $\\xi_1,\\xi_2$ 处为零，罗尔定理得 $f''(\\eta)-3f'(\\eta)+2f(\\eta)=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（2020级）",
+      "position": 19,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号19"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第5页；参考解答 c1f20 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2020c-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020c",
+    "groupTitle": "2020年期末（工数差异）",
+    "numberInGroup": 15,
+    "stem": "（工数）以下命题中错误的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "若 $f(x)$ 在 $[a,b]$ 上连续，则 $f(x)$ 在 $[a,b]$ 上一致连续。"
+      },
+      {
+        "key": "B",
+        "text": "若 $f(x)$ 在 $(a,b)$ 内连续且有界，则 $f(x)$ 在 $(a,b)$ 内一致连续。"
+      },
+      {
+        "key": "C",
+        "text": "若 $f(x)$ 在 $(a,b)$ 内连续，且 $\\lim_{x\\to a^+}f(x)$ 和 $\\lim_{x\\to b^-}f(x)$ 都存在，则 $f(x)$ 在 $(a,b)$ 内一致连续。"
+      },
+      {
+        "key": "D",
+        "text": "若 $f(x)$ 在 $(a,b)$ 内可导，且 $f'(x)$ 有界，则 $f(x)$ 在 $(a,b)$ 内一致连续。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "若 $f(x)$ 在 $(a,b)$ 内连续且有界，则 $f(x)$ 在 $(a,b)$ 内一致连续。",
+    "translation": "",
+    "explanation": "B 错误，反例：$\\sin\\frac1x$ 在 $(0,1)$ 上连续有界，但不一致连续。A、C、D 均为真命题。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（工数差异）",
+      "position": 15,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "工数版与高数、微积分版不同的题目，单独收录。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第3页；参考解答 c1f20 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2020c-q002",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2020c",
+    "groupTitle": "2020年期末（工数差异）",
+    "numberInGroup": 16,
+    "stem": "（工数）求伯努利方程 $y'=\\frac{y^2+x^3}{2xy}$（$x>0$）的通解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y^2=\\frac{x^3}{2}+cx$。",
+    "translation": "",
+    "explanation": "方程化为 $y'-\\frac{1}{2x}y=\\frac{x^2}{2}y^{-1}$。令 $z=y^2$，得线性方程 $z'-\\frac1xz=x^2$，解得 $z=\\frac{x^3}{2}+cx$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2020年期末（工数差异）",
+      "position": 16,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号16"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "工数版与高数、微积分版不同的题目，单独收录。"
+    ],
+    "sourceNotes": [
+      "试题 c1f20 第3页；参考解答 c1f20 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2021-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 1,
+    "stem": "设函数 $f(x)$ 在区间 $[-1,1]$ 上连续，则 $x=0$ 是函数 $g(x)=\\frac{\\int_0^xf(t)\\,\\mathrm dt}{x}$ 的（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "跳跃间断点。"
+      },
+      {
+        "key": "B",
+        "text": "可去间断点。"
+      },
+      {
+        "key": "C",
+        "text": "无穷间断点。"
+      },
+      {
+        "key": "D",
+        "text": "振荡间断点。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "可去间断点。",
+    "translation": "",
+    "explanation": "$\\lim_{x\\to0}g(x)=f(0)$ 存在，而 $g(0)$ 无定义，故为可去间断点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第1页；参考解答 c1f21 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2021-q002",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 2,
+    "stem": "设函数 $f(x)=x\\cos x$，则 $f^{(2021)}(0)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2021$。"
+      },
+      {
+        "key": "B",
+        "text": "$-2021$。"
+      },
+      {
+        "key": "C",
+        "text": "$2021!$。"
+      },
+      {
+        "key": "D",
+        "text": "$-(2021!)$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$2021$。",
+    "translation": "",
+    "explanation": "莱布尼茨公式：$(x\\cos x)^{(n)}=x(\\cos x)^{(n)}+n(\\cos x)^{(n-1)}$，在 $0$ 处得 $2021\\cdot(\\cos x)^{(2020)}(0)=2021$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第1页；参考解答 c1f21 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2021-q003",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 3,
+    "stem": "微分方程 $\\frac{\\mathrm dy}{\\mathrm dx}=\\frac{y}{x}-\\cot\\frac{y}{x}$ 的通解是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\cos\\frac{y}{x}=Cx$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\cos\\frac{x}{y}=Cx$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\cos\\frac{y}{x}=\\frac{C}{x}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\cos\\frac{x}{y}=\\frac{C}{x}$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\cos\\frac{y}{x}=Cx$。",
+    "translation": "",
+    "explanation": "令 $u=y/x$，得 $x\\frac{\\mathrm du}{\\mathrm dx}=-\\cot u$，即 $\\tan u\\,\\mathrm du=-\\frac{\\mathrm dx}{x}$，积分得 $\\cos u=Cx$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第1页；参考解答 c1f21 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2021-q004",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 4,
+    "stem": "当 $x\\to0$ 时，$\\sqrt{1+x^2}-1-\\frac{x^2}{2}$ 的等价无穷小是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$。"
+      },
+      {
+        "key": "B",
+        "text": "$-\\frac{x^2}{4}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{x^3}{6}$。"
+      },
+      {
+        "key": "D",
+        "text": "$-\\frac{x^4}{8}$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$-\\frac{x^4}{8}$。",
+    "translation": "",
+    "explanation": "$\\sqrt{1+x^2}=1+\\frac{x^2}{2}-\\frac{x^4}{8}+o(x^4)$，故等价无穷小为 $-\\frac{x^4}{8}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第1页；参考解答 c1f21 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2021-q005",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 5,
+    "stem": "设函数 $f(x)$ 连续，且 $f(x)=\\frac{x}{\\sqrt{1+x^2}}+x\\int_0^1f(t)\\,\\mathrm dt$，则 $\\int_0^1f(t)\\,\\mathrm dt=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ln(1+\\sqrt2)$。"
+      },
+      {
+        "key": "B",
+        "text": "$2\\ln(1+\\sqrt2)$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt2-1$。"
+      },
+      {
+        "key": "D",
+        "text": "$2\\sqrt2-2$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$2\\sqrt2-2$。",
+    "translation": "",
+    "explanation": "记 $A=\\int_0^1f(t)\\,\\mathrm dt$，两边积分得 $A=\\int_0^1\\frac{x}{\\sqrt{1+x^2}}\\,\\mathrm dx+A\\int_0^1x\\,\\mathrm dx=(\\sqrt2-1)+\\frac{A}{2}$，故 $A=2\\sqrt2-2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第1页；参考解答 c1f21 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2021-q006",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 6,
+    "stem": "设函数 $f(x)=\\begin{cases}\\frac{1-\\cos x}{x},&x<0\\\\e^x-1,&x\\ge0\\end{cases}$，则 $f(x)$ 在点 $x=0$ 处（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "不连续。"
+      },
+      {
+        "key": "B",
+        "text": "连续，不可导。"
+      },
+      {
+        "key": "C",
+        "text": "可导，且 $f'(0)=\\frac12$。"
+      },
+      {
+        "key": "D",
+        "text": "可导，且 $f'(0)=1$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "连续，不可导。",
+    "translation": "",
+    "explanation": "左右极限均为 $0$，连续；左导数为 $\\frac12$，右导数为 $1$，不相等，故不可导。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 6,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第1页；参考解答 c1f21 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2021-q007",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 7,
+    "stem": "设函数 $y=y(x)$ 由方程 $e^y+6xy+x^2-1=0$ 所确定，则 $y''(0)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-2$。"
+      },
+      {
+        "key": "B",
+        "text": "$2$。"
+      },
+      {
+        "key": "C",
+        "text": "$-3$。"
+      },
+      {
+        "key": "D",
+        "text": "$3$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$-2$。",
+    "translation": "",
+    "explanation": "$x=0$ 时 $y=0$。求导得 $e^yy'+6y+6xy'+2x=0$，故 $y'(0)=0$；再求导得 $e^y(y')^2+e^yy''+12y'+6xy''+2=0$，代入得 $y''(0)=-2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第2页；参考解答 c1f21 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2021-q008",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 8,
+    "stem": "$\\lim_{x\\to0}(1+\\ln(1+x))^{\\frac{2}{x}}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\infty$。"
+      },
+      {
+        "key": "B",
+        "text": "$1$。"
+      },
+      {
+        "key": "C",
+        "text": "$e^2$。"
+      },
+      {
+        "key": "D",
+        "text": "$e^{-2}$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$e^2$。",
+    "translation": "",
+    "explanation": "$\\frac{2}{x}\\ln(1+\\ln(1+x))\\sim\\frac{2}{x}\\cdot x=2$，故极限为 $e^2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第2页；参考解答 c1f21 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2021-q009",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 9,
+    "stem": "设函数 $f(x)=x^{\\frac53}$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "函数 $f(x)$ 有极值点 $x=0$，曲线 $y=f(x)$ 有拐点 $(0,0)$。"
+      },
+      {
+        "key": "B",
+        "text": "函数 $f(x)$ 有极值点 $x=0$，曲线 $y=f(x)$ 没有拐点。"
+      },
+      {
+        "key": "C",
+        "text": "函数 $f(x)$ 没有极值点，曲线 $y=f(x)$ 有拐点 $(0,0)$。"
+      },
+      {
+        "key": "D",
+        "text": "函数 $f(x)$ 没有极值点，曲线 $y=f(x)$ 没有拐点。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "函数 $f(x)$ 没有极值点，曲线 $y=f(x)$ 有拐点 $(0,0)$。",
+    "translation": "",
+    "explanation": "$f'=\\frac53x^{2/3}\\ge0$，无极值点；$f''=\\frac{10}{9}x^{-1/3}$ 在 $0$ 两侧变号，故 $(0,0)$ 为拐点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 9,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第2页；参考解答 c1f21 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2021-q010",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 10,
+    "stem": "下列各定积分不等于零的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\int_{-1}^1\\cos x\\ln\\frac{2-x}{2+x}\\,\\mathrm dx$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\int_{-1}^1\\frac{x\\cos^3x}{x^4+3x^2+2}\\,\\mathrm dx$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\int_0^{9\\pi/2}\\sin^9x\\,\\mathrm dx$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\int_{-1}^1\\frac{e^x-e^{-x}}{e^x+e^{-x}}\\,\\mathrm dx$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\int_0^{9\\pi/2}\\sin^9x\\,\\mathrm dx$。",
+    "translation": "",
+    "explanation": "A、B、D 的被积函数均为奇函数，在对称区间上积分为零；C 的被积函数非负且不恒为零，积分大于零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 10,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第2页；参考解答 c1f21 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2021-q011",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 11,
+    "stem": "计算 $\\lim_{x\\to0}\\frac{\\int_0^{\\sin x}\\sin t^2\\,\\mathrm dt}{(\\sqrt[3]{1+\\sin^3x}-1)(3+\\sin x)}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac13$。",
+    "translation": "",
+    "explanation": "分母 $\\sim\\frac{\\sin^3x}{3}\\cdot3=x^3$，故原式 $=\\lim_{x\\to0}\\frac{\\int_0^{\\sin x}\\sin t^2\\,\\mathrm dt}{x^3}=\\lim_{x\\to0}\\frac{\\sin(\\sin x)^2\\cdot\\cos x}{3x^2}=\\frac13$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 11,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "整理序号11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第2页；参考解答 c1f21 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2021-q012",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 12,
+    "stem": "（高数，微积分）求微分方程 $y''+y'-6y=(x+1)e^{2x}$ 的通解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y=\\left(\\frac{1}{10}x^2+\\frac{4}{25}x\\right)e^{2x}+c_1e^{2x}+c_2e^{-3x}$。",
+    "translation": "",
+    "explanation": "特征方程 $\\lambda^2+\\lambda-6=0$，特征根 $2,-3$。设特解 $y^*=x(ax+b)e^{2x}$，代入得 $10ax+(2a+5b)=x+1$，故 $a=\\frac{1}{10}$，$b=\\frac{4}{25}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 12,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第3页；参考解答 c1f21 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2021-q013",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 13,
+    "stem": "设由曲线 $y=x^2-2x$（$1\\le x\\le2$），直线 $y=0$ 及 $x=1$ 所围成的平面图形为 $D_1$；由曲线 $y=x^2-2x$（$2\\le x\\le3$），直线 $y=0$ 及 $x=3$ 所围成的平面图形为 $D_2$。（1）求 $D_1$ 的面积 $A$。（2）求 $D_2$ 绕 $y$ 轴旋转一周所形成的旋转体的体积 $V$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$A=\\frac23$，$V=\\frac{43\\pi}{6}$。",
+    "translation": "",
+    "explanation": "（1）$A=\\int_1^2(2x-x^2)\\,\\mathrm dx=\\frac23$。（2）柱壳法：$V=\\int_2^32\\pi x(x^2-2x)\\,\\mathrm dx=2\\pi\\left[\\frac14x^4-\\frac23x^3\\right]_2^3=\\frac{43\\pi}{6}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 13,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第4页；参考解答 c1f21 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2021-q014",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 14,
+    "stem": "设 $a$ 为实数，讨论方程 $\\ln^4x-4\\ln x+4x-a=0$ 的实根个数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a>4$ 时有两个实根；$a=4$ 时有唯一实根；$a<4$ 时没有实根。",
+    "translation": "",
+    "explanation": "$f'=4\\cdot\\frac{\\ln^3x-1+x}{x}$。记 $h=\\ln^3x-1+x$，$h(1)=0$ 且 $h'>0$，故 $f$ 在 $(0,1)$ 递减、$(1,+\\infty)$ 递增，极小值 $f(1)=4-a$；两端极限均为 $+\\infty$，故按 $4-a$ 的符号得结论。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 14,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第4页；参考解答 c1f21 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2021-q015",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021",
+    "groupTitle": "2021年期末（2021级）",
+    "numberInGroup": 15,
+    "stem": "设函数 $f(x)$ 可导，且 $f'(x)=\\arcsin(x-1)^2$，$f(0)=0$，求 $I=\\int_0^1f(x)\\,\\mathrm dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac{\\pi}{4}-\\frac12$。",
+    "translation": "",
+    "explanation": "分部积分得 $I=f(1)-\\int_0^1x\\arcsin(x-1)^2\\,\\mathrm dx=\\int_0^1(1-x)\\arcsin(x-1)^2\\,\\mathrm dx$。依次代换 $t=1-x$、$u=t^2$ 得 $I=\\frac12\\int_0^1\\arcsin u\\,\\mathrm du=\\frac12(\\frac{\\pi}{2}-1)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（2021级）",
+      "position": 15,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第5页；参考解答 c1f21 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2021b-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2021b",
+    "groupTitle": "2021年期末（工数差异）",
+    "numberInGroup": 12,
+    "stem": "（工数）求微分方程 $\\frac{\\mathrm dy}{\\mathrm dx}+\\frac{2x}{1+x^2}y=\\frac{e^x\\cos x}{1+x^2}$ 的通解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y=\\frac{1}{1+x^2}\\left(\\frac12e^x(\\cos x+\\sin x)+C\\right)$。",
+    "translation": "",
+    "explanation": "一阶线性方程，积分因子 $e^{\\int\\frac{2x}{1+x^2}\\,\\mathrm dx}=1+x^2$，得 $y=\\frac{1}{1+x^2}\\left(\\int e^x\\cos x\\,\\mathrm dx+C\\right)$，积出即得。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2021年期末（工数差异）",
+      "position": 12,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "工数版与高数、微积分版不同的题目，单独收录。"
+    ],
+    "sourceNotes": [
+      "试题 c1f21 第3页；参考解答 c1f21 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2022-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 1,
+    "stem": "$\\lim_{x\\to0}\\left((\\cos x)^{\\frac{1}{x^2}}+\\frac{\\tan x-x}{x^3}\\right)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$e^{-\\frac12}+\\frac13$。"
+      },
+      {
+        "key": "B",
+        "text": "$e^{-\\frac12}-\\frac13$。"
+      },
+      {
+        "key": "C",
+        "text": "$e^{\\frac12}+\\frac13$。"
+      },
+      {
+        "key": "D",
+        "text": "$e^{\\frac12}-\\frac13$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$e^{-\\frac12}+\\frac13$。",
+    "translation": "",
+    "explanation": "$(\\cos x)^{1/x^2}\\to e^{-1/2}$，$\\frac{\\tan x-x}{x^3}\\to\\frac13$，相加即得。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第1页；参考解答 c1f22 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022-q002",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 2,
+    "stem": "设 $f(x)=\\begin{cases}\\frac{\\sin x}{x},&x\\ne0\\\\1,&x=0\\end{cases}$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f'(0)=0$，$f''(0)=-\\frac13$。"
+      },
+      {
+        "key": "B",
+        "text": "$f'(0)=0$，$f''(0)=-\\frac16$。"
+      },
+      {
+        "key": "C",
+        "text": "$f'(0)=1$，$f''(0)=\\frac13$。"
+      },
+      {
+        "key": "D",
+        "text": "$f'(0)=1$，$f''(0)=\\frac16$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$f'(0)=0$，$f''(0)=-\\frac13$。",
+    "translation": "",
+    "explanation": "$f$ 为偶函数，故 $f'(0)=0$；展开 $\\frac{\\sin x}{x}=1-\\frac{x^2}{6}+o(x^2)$ 得 $f''(0)=-\\frac13$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第1页；参考解答 c1f22 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022-q003",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 3,
+    "stem": "$\\lim_{x\\to+\\infty}\\frac{x^3+x^5\\sin\\frac1x}{e^x+\\ln(1+x^3)}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$。"
+      },
+      {
+        "key": "B",
+        "text": "$1$。"
+      },
+      {
+        "key": "C",
+        "text": "$4$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\infty$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$0$。",
+    "translation": "",
+    "explanation": "分子为多项式级（含振荡因子但有界），分母含指数项 $e^x$，故极限为 $0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第1页；参考解答 c1f22 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022-q004",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 4,
+    "stem": "$\\lim_{x\\to0}\\frac{\\ln(1+x)-ax-bx^2}{x^3}=\\frac13$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$a=1$，$b=-\\frac12$。"
+      },
+      {
+        "key": "B",
+        "text": "$a=1$，$b=\\frac12$。"
+      },
+      {
+        "key": "C",
+        "text": "$a=-1$，$b=\\frac12$。"
+      },
+      {
+        "key": "D",
+        "text": "$a=-1$，$b=-\\frac12$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$a=1$，$b=-\\frac12$。",
+    "translation": "",
+    "explanation": "$\\ln(1+x)=x-\\frac{x^2}{2}+\\frac{x^3}{3}+o(x^3)$，取 $a=1$，$b=-\\frac12$ 恰使极限为 $\\frac13$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第1页；参考解答 c1f22 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022-q005",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 5,
+    "stem": "设 $f(x)=(x^2-1)\\arctan\\frac{1+2x^2}{1+x+x^2}$，则 $f'(1)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi}{2}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\pi}{3}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi}{4}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\pi}{6}$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\frac{\\pi}{2}$。",
+    "translation": "",
+    "explanation": "$x^2-1$ 在 $x=1$ 处为零，故 $f'(1)=2\\arctan\\frac{1+2}{1+1+1}=2\\cdot\\frac{\\pi}{4}=\\frac{\\pi}{2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第1页；参考解答 c1f22 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022-q007",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 7,
+    "stem": "设 $\\begin{cases}x=t-\\ln(1+t)\\\\y=t^3+t^2\\end{cases}$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\mathrm d^2y}{\\mathrm dx^2}=\\frac{(6t+5)(1+t)}{t}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\mathrm d^2y}{\\mathrm dx^2}=6t+5$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\mathrm d^2y}{\\mathrm dx^2}=(6t+2)(1+t)^2$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\mathrm d^2y}{\\mathrm dx^2}=-(6t+2)(1+t)^2$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\frac{\\mathrm d^2y}{\\mathrm dx^2}=\\frac{(6t+5)(1+t)}{t}$。",
+    "translation": "",
+    "explanation": "$\\frac{\\mathrm dy}{\\mathrm dx}=(3t+2)(1+t)$，故 $\\frac{\\mathrm d^2y}{\\mathrm dx^2}=\\frac{(6t+5)(1+t)}{t}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第2页；参考解答 c1f22 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022-q008",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 8,
+    "stem": "设 $D$ 是由曲线 $y=x^2$ 和直线 $y=1$ 所围成的平面图形，则 $D$ 绕直线 $y=1$ 旋转一周所成的旋转体的体积 $V=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{16\\pi}{15}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{4\\pi}{3}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2\\pi}{5}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{8\\pi}{15}$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\frac{16\\pi}{15}$。",
+    "translation": "",
+    "explanation": "垫圈法：$V=\\int_{-1}^1\\pi(1-x^2)^2\\,\\mathrm dx=\\pi(2-\\frac43+\\frac25)=\\frac{16\\pi}{15}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第2页；参考解答 c1f22 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022-q009",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 9,
+    "stem": "在以下命题中，错误的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "函数 $\\sin^{2022}x$ 的所有原函数都是周期函数，并且也以 $\\pi$ 为周期。"
+      },
+      {
+        "key": "B",
+        "text": "函数 $\\frac{\\cos x}{1+x^2}$ 有且仅有一个原函数是奇函数。"
+      },
+      {
+        "key": "C",
+        "text": "函数 $\\ln(x+\\sqrt{1+x^2})$ 的所有原函数都是偶函数。"
+      },
+      {
+        "key": "D",
+        "text": "函数 $f(x)=\\begin{cases}1,&x\\ne0\\\\0,&x=0\\end{cases}$ 在区间 $[-1,1]$ 上可积，但是在 $[-1,1]$ 上没有原函数。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "函数 $\\sin^{2022}x$ 的所有原函数都是周期函数，并且也以 $\\pi$ 为周期。",
+    "translation": "",
+    "explanation": "A 错误：$\\sin^{2022}x$ 的平均值非零，原函数含一次项，不可能是周期函数。B、C、D 均为真。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 9,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第2页；参考解答 c1f22 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022-q010",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 10,
+    "stem": "$\\lim_{n\\to\\infty}\\left(\\frac{\\sqrt{n^2-1^2}}{n^2}+\\frac{\\sqrt{n^2-2^2}}{n^2}+\\cdots+\\frac{\\sqrt{n^2-n^2}}{n^2}\\right)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi}{4}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac12\\ln2$。"
+      },
+      {
+        "key": "C",
+        "text": "$0$。"
+      },
+      {
+        "key": "D",
+        "text": "$1$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\frac{\\pi}{4}$。",
+    "translation": "",
+    "explanation": "原式 $=\\frac1n\\sum_{k=1}^n\\sqrt{1-(k/n)^2}\\to\\int_0^1\\sqrt{1-x^2}\\,\\mathrm dx=\\frac{\\pi}{4}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 10,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第2页；参考解答 c1f22 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022-q012",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 12,
+    "stem": "曲线 $y=\\frac{x^3e^{\\frac{1}{x^2}}}{(x-1)^2}$ 的渐近线的条数为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3$。"
+      },
+      {
+        "key": "B",
+        "text": "$2$。"
+      },
+      {
+        "key": "C",
+        "text": "$1$。"
+      },
+      {
+        "key": "D",
+        "text": "$4$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$3$。",
+    "translation": "",
+    "explanation": "$x=0$ 与 $x=1$ 均为垂直渐近线；$x\\to\\pm\\infty$ 时 $y=x+2+o(1)$，斜渐近线 $y=x+2$；无水平渐近线。共 $3$ 条。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 12,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第3页；参考解答 c1f22 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022-q013",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 13,
+    "stem": "在以下反常积分中，发散的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\int_0^{+\\infty}\\frac{1}{x^2}\\,\\mathrm dx$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\int_0^1\\frac{1}{\\sqrt{1-x^2}}\\,\\mathrm dx$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\int_0^{+\\infty}xe^{-x}\\,\\mathrm dx$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\int_{-\\infty}^{+\\infty}\\frac{1}{1+x^2}\\,\\mathrm dx$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\int_0^{+\\infty}\\frac{1}{x^2}\\,\\mathrm dx$。",
+    "translation": "",
+    "explanation": "A 在 $0$ 处 $p=2>1$ 发散；B、C、D 均收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 13,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第3页；参考解答 c1f22 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022-q014",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 14,
+    "stem": "设函数 $g(x)$ 连续，且 $g(x)>0$，$f(x)=\\int_1^{x^2}(x^2-t)g(t^2)\\,\\mathrm dt$。（1）求 $f(x)$ 的单调区间；（2）求 $f(x)$ 的极小值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "单调减区间 $(-\\infty,-1)$、$(0,1)$；单调增区间 $[-1,0]$、$[1,+\\infty)$；极小值 $f(-1)=f(1)=0$。",
+    "translation": "",
+    "explanation": "$f'=2x\\int_1^{x^2}g(t^2)\\,\\mathrm dt$，驻点 $-1,0,1$。由 $g>0$，$\\int_1^{x^2}g$ 与 $x^2-1$ 同号，列表得单调性；$f(\\pm1)=0$ 为极小值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 14,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第3页；参考解答 c1f22 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2022-q015",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 15,
+    "stem": "设函数 $g(x)$ 有一阶连续导数，$g(0)=1$，$g'(0)=2$，$g''(0)=3$，令 $f(x)=\\begin{cases}\\frac{g(x)-\\cos x}{x},&x\\ne0\\\\2,&x=0\\end{cases}$。（1）求 $f'(x)$；（2）讨论 $f'(x)$ 在 $x=0$ 的连续性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$x\\ne0$ 时 $f'(x)=\\frac{x(g'(x)+\\sin x)-(g(x)-\\cos x)}{x^2}$，$f'(0)=2$；$f'(x)$ 在 $x=0$ 处连续。",
+    "translation": "",
+    "explanation": "$x\\ne0$ 直接求导。$f'(0)=\\lim_{x\\to0}\\frac{g-\\cos x-2x}{x^2}=\\frac12(g''(0)+1)=2$。$\\lim_{x\\to0}f'(x)=g''(0)-\\frac12g''(0)+1-\\frac12=2=f'(0)$，故连续。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 15,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第4页；参考解答 c1f22 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2022-q016",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 16,
+    "stem": "设 $a_1=\\sqrt6$，$a_{n+1}=\\sqrt{6+a_n}$（$n=1,2,\\cdots$）。证明：数列 $\\{a_n\\}$ 收敛，并求其极限。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "数列收敛，$\\lim_{n\\to\\infty}a_n=3$。",
+    "translation": "",
+    "explanation": "归纳法：$a_2>a_1$ 且 $a_k>a_{k-1}\\Rightarrow a_{k+1}>a_k$，故单调增；$a_1<3$ 且 $a_k<3\\Rightarrow a_{k+1}<3$，故有上界。设极限为 $A$，则 $A=\\sqrt{6+A}$，得 $A=3$（舍 $-2$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 16,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号16"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第4页；参考解答 c1f22 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2022-q017",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 17,
+    "stem": "设函数 $f(x)$ 在 $[a,b]$ 上具有二阶连续导数，证明：存在 $\\xi\\in[a,b]$，使得 $\\int_a^bf(x)\\,\\mathrm dx=(b-a)f\\left(\\frac{a+b}{2}\\right)+\\frac{(b-a)^3}{24}f''(\\xi)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "等式成立（见解析）。",
+    "translation": "",
+    "explanation": "在中点处泰勒展开：$f(x)=f(m)+f'(m)(x-m)+\\frac{f''(\\xi_x)}{2}(x-m)^2$。积分后一次项为零；余项夹在 $\\frac{(b-a)^3}{24}m$ 与 $\\frac{(b-a)^3}{24}M$ 之间，由介值定理得结论。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 17,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号17"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第5页；参考解答 c1f22 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2022-q018",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022",
+    "groupTitle": "2022年期末（2022级）",
+    "numberInGroup": 18,
+    "stem": "设函数 $f(x)$ 在 $[0,2\\pi]$ 上具有二阶连续导数，且 $f''(x)\\ge0$。证明：$\\int_0^{2\\pi}f(x)\\cdot\\cos x\\,\\mathrm dx\\ge0$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不等式成立（见解析）。",
+    "translation": "",
+    "explanation": "两次分部积分：原式 $=(f'(2\\pi)-f'(0))-\\int_0^{2\\pi}\\cos x\\cdot f''(x)\\,\\mathrm dx=\\int_0^{2\\pi}(1-\\cos x)f''(x)\\,\\mathrm dx\\ge0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（2022级）",
+      "position": 18,
+      "pages": [
+        7
+      ],
+      "originalNumbers": [
+        "整理序号18"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22 第7页；参考解答 c1f22 第7页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2022b-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 1,
+    "stem": "$\\lim_{x\\to0}\\frac{(e^x-1-x)(\\sqrt{1+x}-1)}{x^2\\ln(1-x)}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-\\frac14$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac14$。"
+      },
+      {
+        "key": "C",
+        "text": "$-\\frac12$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac12$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$-\\frac14$。",
+    "translation": "",
+    "explanation": "分子 $\\sim\\frac{x^2}{2}\\cdot\\frac{x}{2}=\\frac{x^3}{4}$，分母 $\\sim x^2\\cdot(-x)=-x^3$，故极限为 $-\\frac14$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第1页；参考解答 c1f22m 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q002",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 2,
+    "stem": "若 $\\lim_{x\\to+\\infty}(x-\\sqrt{ax^2-bx})=-1$，则两个常数（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$a=1$，$b=2$。"
+      },
+      {
+        "key": "B",
+        "text": "$a=1$，$b=-2$。"
+      },
+      {
+        "key": "C",
+        "text": "$a=4$，$b=2$。"
+      },
+      {
+        "key": "D",
+        "text": "$a=4$，$b=-2$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$a=1$，$b=-2$。",
+    "translation": "",
+    "explanation": "极限有限须 $a=1$；此时原式 $=\\frac{bx}{x+\\sqrt{x^2-bx}}\\to\\frac{b}{2}=-1$，得 $b=-2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第1页；参考解答 c1f22m 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q003",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 3,
+    "stem": "$\\lim_{n\\to\\infty}\\left(\\frac{n}{n^2+1}+\\frac{n}{n^2+2}+\\cdots+\\frac{n}{n^2+n}\\right)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi}{4}$。"
+      },
+      {
+        "key": "B",
+        "text": "$0$。"
+      },
+      {
+        "key": "C",
+        "text": "$1$。"
+      },
+      {
+        "key": "D",
+        "text": "$+\\infty$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$1$。",
+    "translation": "",
+    "explanation": "夹逼：$\\frac{n^2}{n^2+n}\\le S_n\\le\\frac{n^2}{n^2+1}$，两端均趋于 $1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第1页；参考解答 c1f22m 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q004",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 4,
+    "stem": "$\\lim_{x\\to0}\\frac{\\tan(\\tan x)-x}{x^3}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-\\frac23$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac13$。"
+      },
+      {
+        "key": "C",
+        "text": "$-\\frac13$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac23$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\frac23$。",
+    "translation": "",
+    "explanation": "$\\tan(\\tan x)=\\tan x+\\frac{\\tan^3x}{3}+o(x^3)=x+\\frac{2}{3}x^3+o(x^3)$，故极限为 $\\frac23$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第1页；参考解答 c1f22m 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q005",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 5,
+    "stem": "设 $f(x)=\\begin{cases}e^{-\\frac{1}{x^2}},&x\\ne0\\\\0,&x=0\\end{cases}$，则点 $x=0$ 是 $f(x)$ 的（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "无穷间断点。"
+      },
+      {
+        "key": "B",
+        "text": "连续但不可导的点。"
+      },
+      {
+        "key": "C",
+        "text": "可去间断点。"
+      },
+      {
+        "key": "D",
+        "text": "可导点。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "可导点。",
+    "translation": "",
+    "explanation": "$\\lim_{x\\to0}e^{-1/x^2}=0=f(0)$，连续；且 $f'(0)=\\lim_{x\\to0}\\frac{e^{-1/x^2}}{x}=0$，故为可导点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第1页；参考解答 c1f22m 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q006",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 6,
+    "stem": "设 $y=y(x)$ 是由方程 $x+y=\\ln\\sqrt{x^2+y^2}$ 所确定的隐函数，则 $\\frac{\\mathrm dy}{\\mathrm dx}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{x^2+y^2-x}{x^2+y^2-y}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\sqrt{x^2+y^2}-x}{\\sqrt{x^2+y^2}-y}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{x-x^2-y^2}{x^2+y^2-y}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{x-\\sqrt{x^2+y^2}}{\\sqrt{x^2+y^2}-y}$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\frac{x-x^2-y^2}{x^2+y^2-y}$。",
+    "translation": "",
+    "explanation": "两边求导：$1+y'=\\frac{x+yy'}{x^2+y^2}$，解得 $y'=\\frac{x-x^2-y^2}{x^2+y^2-y}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 6,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第1页；参考解答 c1f22m 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q007",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 7,
+    "stem": "设 $f(x)=\\cos^2x$，则当 $n\\ge1$ 时，$f^{(n)}(x)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2^n\\cos\\left(2x+n\\cdot\\frac{\\pi}{2}\\right)$。"
+      },
+      {
+        "key": "B",
+        "text": "$2^{n-1}\\cos\\left(2x+n\\cdot\\frac{\\pi}{2}\\right)$。"
+      },
+      {
+        "key": "C",
+        "text": "$2^n\\cos(2x+n\\cdot\\pi)$。"
+      },
+      {
+        "key": "D",
+        "text": "$2^{n-1}\\cos(2x+n\\cdot\\pi)$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$2^{n-1}\\cos\\left(2x+n\\cdot\\frac{\\pi}{2}\\right)$。",
+    "translation": "",
+    "explanation": "$\\cos^2x=\\frac{1+\\cos2x}{2}$，$n$ 阶导数为 $\\frac12\\cdot2^n\\cos\\left(2x+\\frac{n\\pi}{2}\\right)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第2页；参考解答 c1f22m 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q008",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 8,
+    "stem": "以下四个反常积分之中，发散的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\int_{-\\infty}^{+\\infty}\\sin^3x\\,\\mathrm dx$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\int_{-\\infty}^{+\\infty}x^3e^{-x^4}\\,\\mathrm dx$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\int_0^{+\\infty}x^2e^{-x}\\,\\mathrm dx$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\int_0^{+\\infty}\\frac{x}{1+x^3}\\,\\mathrm dx$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\int_{-\\infty}^{+\\infty}\\sin^3x\\,\\mathrm dx$。",
+    "translation": "",
+    "explanation": "A 的两尾摆动无极限，发散；B 绝对收敛，C、D 均收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第2页；参考解答 c1f22m 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q009",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 9,
+    "stem": "设 $a_n=\\frac32\\int_0^{\\frac{n}{n+1}}x^{n-1}\\sqrt{1+x^n}\\,\\mathrm dx$（$n\\in\\mathbf N^+$），则 $\\lim_{n\\to\\infty}(na_n)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(1+e^{-1})^{3/2}-1$。"
+      },
+      {
+        "key": "B",
+        "text": "$(1+e^{-1})^{3/2}+1$。"
+      },
+      {
+        "key": "C",
+        "text": "$(1+e)^{3/2}-1$。"
+      },
+      {
+        "key": "D",
+        "text": "$(1+e)^{3/2}+1$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$(1+e^{-1})^{3/2}-1$。",
+    "translation": "",
+    "explanation": "令 $u=x^n$，得 $na_n=\\frac32\\int_0^{(n/(n+1))^n}\\sqrt{1+u}\\,\\mathrm du$；上限趋于 $e^{-1}$，故极限为 $(1+e^{-1})^{3/2}-1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 9,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第2页；参考解答 c1f22m 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q010",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 10,
+    "stem": "设 $f(x)$ 在 $(-\\infty,+\\infty)$ 上连续，$F(x)=\\int_0^xf(x-t)\\,\\mathrm dt$，则 $F'(x)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-f(x)$。"
+      },
+      {
+        "key": "B",
+        "text": "$f(x)$。"
+      },
+      {
+        "key": "C",
+        "text": "$-f(0)$。"
+      },
+      {
+        "key": "D",
+        "text": "$f(0)$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$f(x)$。",
+    "translation": "",
+    "explanation": "换元 $u=x-t$ 得 $F(x)=\\int_0^xf(u)\\,\\mathrm du$，故 $F'(x)=f(x)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 10,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第2页；参考解答 c1f22m 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q011",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 11,
+    "stem": "$\\int_0^1x^4\\sqrt{1-x^2}\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{16}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\pi}{16}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi}{32}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{32}$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\frac{\\pi}{32}$。",
+    "translation": "",
+    "explanation": "令 $x=\\sin\\theta$，原式 $=\\int_0^{\\pi/2}\\sin^4\\theta\\cos^2\\theta\\,\\mathrm d\\theta=\\frac{\\pi}{2}\\cdot\\frac{1}{16}=\\frac{\\pi}{32}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 11,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第2页；参考解答 c1f22m 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q012",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 12,
+    "stem": "设 $\\frac{\\ln x}{x}$ 是 $f(x)$ 的一个原函数，则 $\\int xf(x)\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ln x-\\ln(\\ln x)+C$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac14(x^2\\ln^2x-x^2\\ln x+2x)+C$。"
+      },
+      {
+        "key": "C",
+        "text": "$x\\ln x-x+C$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\ln x-\\frac12\\ln^2x+C$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\ln x-\\frac12\\ln^2x+C$。",
+    "translation": "",
+    "explanation": "$f(x)=\\left(\\frac{\\ln x}{x}\\right)'=\\frac{1-\\ln x}{x^2}$，故 $\\int xf(x)\\,\\mathrm dx=\\int\\frac{1-\\ln x}{x}\\,\\mathrm dx=\\ln x-\\frac12\\ln^2x+C$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 12,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第2页；参考解答 c1f22m 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q013",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 13,
+    "stem": "设 $D$ 是由曲线 $y=x^2$（$0\\le x\\le1$）和直线 $x=1$ 及 $y=0$ 围成的平面图形，则 $D$ 绕直线 $x=-1$ 旋转一周所成的旋转体的体积 $V=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{7\\pi}{2}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{5\\pi}{3}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{7\\pi}{6}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{5\\pi}{6}$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\frac{7\\pi}{6}$。",
+    "translation": "",
+    "explanation": "柱壳法：$V=2\\pi\\int_0^1(x+1)x^2\\,\\mathrm dx=2\\pi(\\frac14+\\frac13)=\\frac{7\\pi}{6}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 13,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第3页；参考解答 c1f22m 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2022b-q014",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 14,
+    "stem": "（高数，微积分）求微分方程 $\\frac{\\mathrm dy}{\\mathrm dx}=\\frac{x-y}{x+y}$ 满足 $y|_{x=2}=1$ 的特解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$x^2-2xy-y^2=-1$。",
+    "translation": "",
+    "explanation": "令 $u=y/x$，得 $x\\frac{\\mathrm du}{\\mathrm dx}=\\frac{1-2u-u^2}{1+u}$。分离变量积分得 $x^2(1-2u-u^2)=c$，即通解 $x^2-2xy-y^2=c$；由 $y(2)=1$ 得 $c=-1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 14,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第3页；参考解答 c1f22m 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2022b-q015",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 15,
+    "stem": "求 $\\lim_{x\\to0}\\frac{1}{(e^{\\sin x}-1)\\sin x}\\cdot\\ln\\frac{\\sin x}{x}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-\\frac16$。",
+    "translation": "",
+    "explanation": "$(e^{\\sin x}-1)\\sin x\\sim x^2$，$\\ln\\frac{\\sin x}{x}=\\ln\\left(1+\\frac{\\sin x-x}{x}\\right)\\sim\\frac{\\sin x-x}{x}$，故原式 $=\\lim_{x\\to0}\\frac{\\sin x-x}{x^3}=-\\frac16$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 15,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第4页；参考解答 c1f22m 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2022b-q016",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 16,
+    "stem": "证明：当 $x>0$ 时有 $x^2>(1+x)\\ln^2(1+x)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不等式成立（见解析）。",
+    "translation": "",
+    "explanation": "令 $f(x)=x^2-(1+x)\\ln^2(1+x)$，则 $f''=\\frac{2(x-\\ln(1+x))}{1+x}>0$（$x>0$）。故 $f'$ 单调增，$f'>f'(0)=0$；$f$ 单调增，$f>f(0)=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 16,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号16"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第4页；参考解答 c1f22m 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2022b-q017",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 17,
+    "stem": "设函数 $f(x)$ 在 $[-a,a]$ 上具有二阶连续导数，其中常数 $a>0$，证明：（1）若 $f(0)=0$，则存在 $\\xi\\in(-a,a)$，使得 $f''(\\xi)=\\frac{1}{a^2}(f(a)+f(-a))$；（2）若 $f(x)$ 在 $(-a,a)$ 内取得极值，则存在 $\\eta\\in(-a,a)$，使得 $|f''(\\eta)|\\ge\\frac{1}{2a^2}|f(a)-f(-a)|$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两项结论均成立（见解析）。",
+    "translation": "",
+    "explanation": "（1）在 $0$ 处泰勒展开到二阶后相加，由介值定理得 $f''(\\xi)=\\frac{f(a)+f(-a)}{a^2}$。（2）在极值点 $c$ 处展开后相减，$|f(a)-f(-a)|\\le\\frac{|f''(\\eta)|}{2}((a-c)^2+(a+c)^2)\\le2a^2|f''(\\eta)|$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 17,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号17"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第5页；参考解答 c1f22m 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2022b-q018",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022b",
+    "groupTitle": "2022年期末（缓补考）",
+    "numberInGroup": 18,
+    "stem": "（1）设函数 $f(x)$ 在 $[-a,a]$ 上连续，其中常数 $a>0$，证明：$\\int_{-a}^af(x)\\,\\mathrm dx=\\int_0^a(f(x)+f(-x))\\,\\mathrm dx$；（2）计算 $\\int_{-\\pi/2}^{\\pi/2}\\frac{\\cos^2x}{e^x+1}\\,\\mathrm dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）等式成立；（2）$\\frac{\\pi}{4}$。",
+    "translation": "",
+    "explanation": "（1）$\\int_{-a}^0f(x)\\,\\mathrm dx$ 换元 $x=-t$ 即得。（2）配对得 $\\int_{-\\pi/2}^{\\pi/2}\\frac{\\cos^2x}{e^x+1}\\,\\mathrm dx=\\int_0^{\\pi/2}\\cos^2x\\,\\mathrm dx=\\frac{\\pi}{4}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（缓补考）",
+      "position": 18,
+      "pages": [
+        6
+      ],
+      "originalNumbers": [
+        "整理序号18"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第6页；参考解答 c1f22m 第6页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2022c-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2022c",
+    "groupTitle": "2022年期末（工数差异）",
+    "numberInGroup": 14,
+    "stem": "（工数）设函数 $f(x)$ 和 $g(x)$ 在 $[a,b]$ 上连续，在 $(a,b)$ 内可导，证明：存在 $\\xi\\in(a,b)$，使 $(f(b)-f(a))g'(\\xi)=(g(b)-g(a))f'(\\xi)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "等式成立（见解析）。",
+    "translation": "",
+    "explanation": "令 $F(x)=(f(b)-f(a))g(x)-(g(b)-g(a))f(x)$，则 $F(a)=F(b)$，罗尔定理得 $F'(\\xi)=0$，即结论。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2022年期末（工数差异）",
+      "position": 14,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "工数版与高数、微积分版不同的题目，单独收录。"
+    ],
+    "sourceNotes": [
+      "试题 c1f22m 第3页；参考解答 c1f22m 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2023-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 1,
+    "stem": "设 $f(x)=\\log_3(5^x+1)$，则 $f'(0)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\ln5}{\\ln9}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\ln3}{\\ln25}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{\\ln9\\cdot\\ln5}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\ln5\\cdot\\ln\\sqrt3$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\frac{\\ln5}{\\ln9}$。",
+    "translation": "",
+    "explanation": "$f'(x)=\\frac{5^x\\ln5}{(5^x+1)\\ln3}$，代入 $x=0$ 得 $\\frac{\\ln5}{2\\ln3}=\\frac{\\ln5}{\\ln9}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第1页；参考解答 c1f23 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2023-q002",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 2,
+    "stem": "设曲线 $L:y=(x+1)e^{\\frac1x}$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "当 $x\\to-\\infty$ 时，曲线 $L$ 没有斜渐近线。"
+      },
+      {
+        "key": "B",
+        "text": "当 $x\\to+\\infty$ 时，曲线 $L$ 没有斜渐近线。"
+      },
+      {
+        "key": "C",
+        "text": "当 $x\\to-\\infty$ 时，曲线 $L$ 有斜渐近线 $y=x+1$。"
+      },
+      {
+        "key": "D",
+        "text": "当 $x\\to+\\infty$ 时，曲线 $L$ 有斜渐近线 $y=x+2$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "当 $x\\to+\\infty$ 时，曲线 $L$ 有斜渐近线 $y=x+2$。",
+    "translation": "",
+    "explanation": "$x\\to+\\infty$ 时 $y=(x+1)(1+1/x+o(1/x))=x+2+o(1)$，故斜渐近线为 $y=x+2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第1页；参考解答 c1f23 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2023-q003",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 3,
+    "stem": "设 $f(x)$ 连续，$F(x)=\\int_0^{2x}f(x-t)\\,\\mathrm dt$，则 $F'(x)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f(-x)-f(x)$。"
+      },
+      {
+        "key": "B",
+        "text": "$f(x)-f(-x)$。"
+      },
+      {
+        "key": "C",
+        "text": "$f(-x)+f(x)$。"
+      },
+      {
+        "key": "D",
+        "text": "$2f(-x)-f(x)$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$f(-x)+f(x)$。",
+    "translation": "",
+    "explanation": "换元 $u=x-t$ 得 $F(x)=\\int_{-x}^xf(u)\\,\\mathrm du$，求导得 $F'(x)=f(x)+f(-x)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第1页；参考解答 c1f23 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2023-q004",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 4,
+    "stem": "设 $f(x)=\\begin{cases}a+bx,&x<0\\\\\\frac{1}{1+x},&x\\ge0\\end{cases}$ 在点 $x=0$ 处可导，则两个常数（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$a=1$，$b=1$。"
+      },
+      {
+        "key": "B",
+        "text": "$a=1$，$b=-1$。"
+      },
+      {
+        "key": "C",
+        "text": "$a=-1$，$b=1$。"
+      },
+      {
+        "key": "D",
+        "text": "$a=-1$，$b=-1$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$a=1$，$b=-1$。",
+    "translation": "",
+    "explanation": "连续得 $a=1$；左右导数相等得 $b=-1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第1页；参考解答 c1f23 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2023-q005",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 5,
+    "stem": "设 $f(x)=\\lim_{n\\to\\infty}\\sqrt[n]{x^n+\\sin^nx+\\tan^nx}$（$0\\le x<\\frac{\\pi}{2}$），则 $\\int_0^{\\pi/4}f(x)\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ln\\sqrt2$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\ln\\frac{1}{\\sqrt2}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi^2}{32}$。"
+      },
+      {
+        "key": "D",
+        "text": "$1-\\frac{1}{\\sqrt2}$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\ln\\sqrt2$。",
+    "translation": "",
+    "explanation": "$f(x)=\\max(x,\\sin x,\\tan x)$，在 $[0,\\pi/4]$ 上 $f\\equiv\\tan x$，故积分 $=\\int_0^{\\pi/4}\\tan x\\,\\mathrm dx=\\ln\\sqrt2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第1页；参考解答 c1f23 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2023-q006",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 6,
+    "stem": "方程 $x^3+x+\\cos x=0$ 的实根个数为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$。"
+      },
+      {
+        "key": "B",
+        "text": "$1$。"
+      },
+      {
+        "key": "C",
+        "text": "$2$。"
+      },
+      {
+        "key": "D",
+        "text": "$3$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$1$。",
+    "translation": "",
+    "explanation": "$f'=3x^2+1-\\sin x>0$ 恒成立，函数严格单调增，故恰有 $1$ 个实根。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 6,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第2页；参考解答 c1f23 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2023-q007",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 7,
+    "stem": "$\\int_{\\pi/2}^{9\\pi/2}\\sin^4x\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{3\\pi}{4}$。"
+      },
+      {
+        "key": "B",
+        "text": "$3\\pi$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{3\\pi}{2}$。"
+      },
+      {
+        "key": "D",
+        "text": "$3$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\frac{3\\pi}{2}$。",
+    "translation": "",
+    "explanation": "区间长度为 $4\\pi$，被积函数以 $\\pi$ 为周期，原式 $=4\\cdot\\frac{3\\pi}{8}=\\frac{3\\pi}{2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第2页；参考解答 c1f23 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2023-q008",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 8,
+    "stem": "（微、高）设 $y=y(x)$ 是微分方程初值问题 $\\begin{cases}\\frac{\\mathrm dy}{\\mathrm dx}=\\frac{y}{1+x^2}\\\\y(0)=\\pi\\end{cases}$ 的解，则 $y(1)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\pi$。"
+      },
+      {
+        "key": "B",
+        "text": "$2\\pi$。"
+      },
+      {
+        "key": "C",
+        "text": "$e^{\\pi/4}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\pi e^{\\pi/4}$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\pi e^{\\pi/4}$。",
+    "translation": "",
+    "explanation": "分离变量得 $\\ln|y|=\\arctan x+C$，由初值得 $y=\\pi e^{\\arctan x}$，故 $y(1)=\\pi e^{\\pi/4}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第2页；参考解答 c1f23 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2023-q009",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 9,
+    "stem": "设 $f(x)=x^2\\sin x$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f^{(5)}(0)=-20$，$f^{(6)}(0)=0$。"
+      },
+      {
+        "key": "B",
+        "text": "$f^{(5)}(0)=20$，$f^{(6)}(0)=0$。"
+      },
+      {
+        "key": "C",
+        "text": "$f^{(5)}(0)=0$，$f^{(6)}(0)=-30$。"
+      },
+      {
+        "key": "D",
+        "text": "$f^{(5)}(0)=0$，$f^{(6)}(0)=30$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$f^{(5)}(0)=-20$，$f^{(6)}(0)=0$。",
+    "translation": "",
+    "explanation": "莱布尼茨公式：$f^{(5)}=x^2\\cos x+10x\\sin x-20\\cos x$，在 $0$ 处为 $-20$；$f^{(6)}(0)=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 9,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第2页；参考解答 c1f23 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2023-q010",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 10,
+    "stem": "$\\lim_{n\\to\\infty}\\left(\\frac{n^2+n-1}{n^2+1}\\right)^n=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$+\\infty$。"
+      },
+      {
+        "key": "B",
+        "text": "$e$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac1e$。"
+      },
+      {
+        "key": "D",
+        "text": "$1$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$e$。",
+    "translation": "",
+    "explanation": "$n\\ln\\frac{n^2+n-1}{n^2+1}=n\\ln\\left(1+\\frac{n-2}{n^2+1}\\right)\\to1$，故极限为 $e$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 10,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第2页；参考解答 c1f23 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2023-q011",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 11,
+    "stem": "求极限 $\\lim_{x\\to0}\\frac{\\ln\\frac{1+\\tan x}{1+\\sin x}}{\\ln(1+x)\\ln(1+\\sin x)\\ln(1+\\tan x)}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac12$。",
+    "translation": "",
+    "explanation": "分母 $\\sim x^3$，分子 $\\ln\\frac{1+\\tan x}{1+\\sin x}\\sim\\tan x-\\sin x$，故原式 $=\\lim_{x\\to0}\\frac{\\tan x}{x}\\cdot\\frac{1-\\cos x}{x^2}=\\frac12$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 11,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第3页；参考解答 c1f23 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2023-q012",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 12,
+    "stem": "（高数、微积分）求微分方程 $y''-y'-2y=xe^x$ 的通解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y=\\left(-\\frac12x-\\frac14\\right)e^x+c_1e^{-x}+c_2e^{2x}$。",
+    "translation": "",
+    "explanation": "特征方程 $r^2-r-2=0$，特征根 $-1,2$。设特解 $y^*=(ax+b)e^x$，代入得 $-2ax+(a-2b)=x$，故 $a=-\\frac12$，$b=-\\frac14$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 12,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第4页；参考解答 c1f23 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2023-q013",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 13,
+    "stem": "设函数 $f(x)$ 在 $[0,1]$ 上连续。（1）证明 $\\int_0^{\\pi/2}f(\\sin x)\\,\\mathrm dx=\\int_0^{\\pi/2}f(\\cos x)\\,\\mathrm dx$；（2）求 $\\int_0^1\\frac{1-x^2}{x+\\sqrt{1-x^2}}\\,\\mathrm dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）得证；（2）$\\frac{\\pi-1}{4}$。",
+    "translation": "",
+    "explanation": "（1）令 $x=\\frac{\\pi}{2}-t$ 即得。（2）令 $x=\\sin t$，原式 $=\\int_0^{\\pi/2}\\frac{\\cos^3t}{\\sin t+\\cos t}\\,\\mathrm dt$；由对称性亦等于正弦形式，两者平均得 $\\frac12\\int_0^{\\pi/2}(1-\\sin t\\cos t)\\,\\mathrm dt=\\frac{\\pi-1}{4}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 13,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第5页；参考解答 c1f23 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2023-q014",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 14,
+    "stem": "设函数 $f(x)=\\begin{cases}xe^x+1,&x\\le0\\\\x^{2x},&x>0\\end{cases}$。（1）讨论 $f(x)$ 在点 $x=0$ 处的连续性；（2）求导函数 $f'(x)$；（3）求 $f(x)$ 的极值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）连续；（2）$x<0$ 时 $f'=(x+1)e^x$，$x>0$ 时 $f'=2x^{2x}(\\ln x+1)$，$x=0$ 处不可导；（3）极小值 $f(-1)=1-e^{-1}$、$f(e^{-1})=e^{-2/e}$，极大值 $f(0)=1$。",
+    "translation": "",
+    "explanation": "（1）左右极限均为 $1$，连续。（2）分段求导；右差商 $\\lim_{x\\to0^+}\\frac{e^{2x\\ln x}-1}{x}=\\infty$，故 $0$ 处不可导。（3）驻点 $-1$、$e^{-1}$ 及不可导点 $0$，列表得两个极小值与一个极大值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 14,
+      "pages": [
+        6
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第6页；参考解答 c1f23 第6页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2023-q015",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023",
+    "groupTitle": "2023年期末（2023级）",
+    "numberInGroup": 15,
+    "stem": "设函数 $f(x)$ 在 $[1,2]$ 上连续，在 $(1,2)$ 内可导，$f(1)>0$，$f(2)>0$，且 $\\int_1^2f(x)\\,\\mathrm dx=0$。证明：（1）在 $(1,2)$ 内至少存在两个互异点 $\\xi_1$ 和 $\\xi_2$，使得 $f(\\xi_1)=f(\\xi_2)=0$；（2）在 $(1,2)$ 内至少存在一个点 $\\xi$，使得 $\\xi f'(\\xi)+2f(\\xi)=0$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两项结论均成立（见解析）。",
+    "translation": "",
+    "explanation": "（1）若 $(1,2)$ 内 $f\\ge0$，则积分大于零，矛盾；故存在 $f(c)<0$，在 $(1,c)$ 与 $(c,2)$ 内各得一零点。（2）$g=x^2f$ 在两零点处为零，罗尔定理得 $g'=0$，即 $\\xi f'+2f=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（2023级）",
+      "position": 15,
+      "pages": [
+        7
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第7页；参考解答 c1f23 第7页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2023b-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023b",
+    "groupTitle": "2023年期末（工数差异）",
+    "numberInGroup": 8,
+    "stem": "（工）设 $y=y(x)$ 是由方程 $xe^y+y=1$ 确定的隐函数，则曲线 $y=y(x)$ 在点 $(0,y(0))$ 处的切线方程为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y-\\frac{x}{e}=1$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{x}{e}+y=1$。"
+      },
+      {
+        "key": "C",
+        "text": "$y-ex=1$。"
+      },
+      {
+        "key": "D",
+        "text": "$ex+y=1$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$ex+y=1$。",
+    "translation": "",
+    "explanation": "$x=0$ 时 $y=1$。求导得 $e^y+xe^yy'+y'=0$，代入得 $y'(0)=-e$，切线为 $y-1=-ex$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（工数差异）",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "工数版与高数、微积分版不同的题目，单独收录。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第2页；参考解答 c1f23 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2023b-q002",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2023b",
+    "groupTitle": "2023年期末（工数差异）",
+    "numberInGroup": 12,
+    "stem": "（工数）求由曲线 $y=\\frac{\\sqrt{\\arctan x}}{x}$（$1\\le x<+\\infty$）、直线 $x=1$ 和 $x$ 轴所围平面图形绕 $x$ 轴旋转一周所得旋转体的体积。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac{\\pi^2}{4}+\\frac{\\pi\\ln2}{2}$。",
+    "translation": "",
+    "explanation": "$V=\\int_1^{+\\infty}\\pi\\frac{\\arctan x}{x^2}\\,\\mathrm dx$，分部积分得 $\\frac{\\pi^2}{4}+\\pi\\int_1^{+\\infty}\\frac{\\mathrm dx}{x(1+x^2)}=\\frac{\\pi^2}{4}+\\frac{\\pi\\ln2}{2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2023年期末（工数差异）",
+      "position": 12,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "工数版与高数、微积分版不同的题目，单独收录。"
+    ],
+    "sourceNotes": [
+      "试题 c1f23 第4页；参考解答 c1f23 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2024-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 1,
+    "stem": "设 $\\lim_{x\\to0}\\frac{xf(x)+\\ln(1+x)}{x^2}=\\frac12$，则 $\\lim_{x\\to0}\\frac{f(x)+1}{x}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac32$。"
+      },
+      {
+        "key": "B",
+        "text": "$0$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac12$。"
+      },
+      {
+        "key": "D",
+        "text": "$1$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$1$。",
+    "translation": "",
+    "explanation": "$\\frac{xf(x)+\\ln(1+x)}{x^2}=\\frac{f(x)+1}{x}+\\frac{\\ln(1+x)-x}{x^2}$，第二项趋于 $-\\frac12$，故 $\\lim\\frac{f(x)+1}{x}=\\frac12+\\frac12=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第1页；参考解答 c1f24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2024-q002",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 2,
+    "stem": "设函数 $f(x)=\\begin{cases}e^{-x},&x\\le0\\\\a+bx,&x>0\\end{cases}$ 在点 $x=0$ 处可导，则常数（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$a=1$，$b=-1$。"
+      },
+      {
+        "key": "B",
+        "text": "$a=-1$，$b=-1$。"
+      },
+      {
+        "key": "C",
+        "text": "$a=-1$，$b=1$。"
+      },
+      {
+        "key": "D",
+        "text": "$a=1$，$b=1$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$a=1$，$b=-1$。",
+    "translation": "",
+    "explanation": "连续得 $a=1$；左导数 $-1$ 等于右导数 $b$，得 $b=-1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第1页；参考解答 c1f24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2024-q003",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 3,
+    "stem": "设 $y=y(x)$ 是由方程 $x^3+y^3-\\sin3x+6y=0$ 确定的隐函数，则 $\\left.\\mathrm dy\\right|_{x=0}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-\\frac12\\mathrm dx$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac12\\mathrm dx$。"
+      },
+      {
+        "key": "C",
+        "text": "$-\\frac18\\mathrm dx$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac18\\mathrm dx$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\frac12\\mathrm dx$。",
+    "translation": "",
+    "explanation": "$x=0$ 时 $y=0$。求导得 $3x^2+3y^2y'-3\\cos3x+6y'=0$，代入得 $y'(0)=\\frac12$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第1页；参考解答 c1f24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2024-q004",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 4,
+    "stem": "设有一个球体，其半径以 $0.01\\,\\mathrm{m/s}$ 的速率增加，则当其半径为 $2\\,\\mathrm m$ 时，体积的增加速率为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.04\\pi\\,(\\mathrm m^3/\\mathrm s)$。"
+      },
+      {
+        "key": "B",
+        "text": "$0.01\\,(\\mathrm m^3/\\mathrm s)$。"
+      },
+      {
+        "key": "C",
+        "text": "$0.16\\pi\\,(\\mathrm m^3/\\mathrm s)$。"
+      },
+      {
+        "key": "D",
+        "text": "$10^{-6}\\,(\\mathrm m^3/\\mathrm s)$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$0.16\\pi\\,(\\mathrm m^3/\\mathrm s)$。",
+    "translation": "",
+    "explanation": "$\\frac{\\mathrm dV}{\\mathrm dt}=4\\pi r^2\\frac{\\mathrm dr}{\\mathrm dt}=4\\pi\\cdot4\\cdot0.01=0.16\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第1页；参考解答 c1f24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2024-q005",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 5,
+    "stem": "$\\lim_{x\\to0}\\frac{\\arcsin x-\\arctan x}{x^3}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac12$。"
+      },
+      {
+        "key": "B",
+        "text": "$-\\frac12$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac16$。"
+      },
+      {
+        "key": "D",
+        "text": "$-\\frac16$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\frac12$。",
+    "translation": "",
+    "explanation": "$\\arcsin x-\\arctan x=(x+\\frac{x^3}{6})-(x-\\frac{x^3}{3})+o(x^3)=\\frac{x^3}{2}+o(x^3)$，故极限为 $\\frac12$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第1页；参考解答 c1f24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2024-q006",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 6,
+    "stem": "设函数 $f(x)$ 具有三阶连续导数，且 $\\lim_{x\\to0}\\frac{f(x)}{x^3}=1$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f(0)$ 是 $f(x)$ 的极值，点 $(0,f(0))$ 是曲线 $y=f(x)$ 的拐点。"
+      },
+      {
+        "key": "B",
+        "text": "$f(0)$ 是 $f(x)$ 的极值，点 $(0,f(0))$ 不是曲线 $y=f(x)$ 的拐点。"
+      },
+      {
+        "key": "C",
+        "text": "$f(0)$ 不是 $f(x)$ 的极值，点 $(0,f(0))$ 是曲线 $y=f(x)$ 的拐点。"
+      },
+      {
+        "key": "D",
+        "text": "$f(0)$ 不是 $f(x)$ 的极值，点 $(0,f(0))$ 不是曲线 $y=f(x)$ 的拐点。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$f(0)$ 不是 $f(x)$ 的极值，点 $(0,f(0))$ 是曲线 $y=f(x)$ 的拐点。",
+    "translation": "",
+    "explanation": "由极限得 $f(0)=f'(0)=f''(0)=0$，$f'''(0)=6\\ne0$，故非极值、为拐点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 6,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第2页；参考解答 c1f24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2024-q007",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 7,
+    "stem": "$\\lim_{n\\to\\infty}\\frac1n\\left(\\cos\\frac1n+\\cos\\frac2n+\\cdots+\\cos\\frac{n}{n}\\right)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\cos\\frac12$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\cos1$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\sin\\frac12$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\sin1$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\sin1$。",
+    "translation": "",
+    "explanation": "原式 $=\\frac1n\\sum_{k=1}^n\\cos\\frac{k}{n}\\to\\int_0^1\\cos x\\,\\mathrm dx=\\sin1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第2页；参考解答 c1f24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2024-q008",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 8,
+    "stem": "反常积分 $\\int_3^{+\\infty}\\frac{\\mathrm dx}{(x-1)\\sqrt{x-2}}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\pi$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\pi}{2}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi}{3}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{2\\pi}{3}$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\frac{\\pi}{2}$。",
+    "translation": "",
+    "explanation": "令 $t=\\sqrt{x-2}$，原式 $=2\\int_1^{+\\infty}\\frac{\\mathrm dt}{t^2+1}=2(\\frac{\\pi}{2}-\\frac{\\pi}{4})=\\frac{\\pi}{2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第2页；参考解答 c1f24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2024-q009",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 9,
+    "stem": "设 $f(x)$ 连续，且 $\\int_x^{2x}f(2x-t)\\,\\mathrm dt=\\lim_{n\\to\\infty}\\left(1+\\frac{x}{n}\\right)^n$，则 $\\int_1^2f(x)\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$e^2-e$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt e-e$。"
+      },
+      {
+        "key": "C",
+        "text": "$e-e^2$。"
+      },
+      {
+        "key": "D",
+        "text": "$e-\\sqrt e$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$e^2-e$。",
+    "translation": "",
+    "explanation": "左边 $=\\int_0^xf(u)\\,\\mathrm du$，右边 $=e^x$，故 $f(x)=e^x$，$\\int_1^2f=e^2-e$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 9,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第2页；参考解答 c1f24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2024-q010",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 10,
+    "stem": "设 $y=y(x)$ 是微分方程初值问题 $\\begin{cases}y'+\\frac{y}{x}=\\frac{y^2}{x^2}\\\\y(1)=1\\end{cases}$ 的解，则 $\\int_1^3y(x)\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\ln2$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\ln3$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\ln5$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\ln7$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\ln5$。",
+    "translation": "",
+    "explanation": "令 $z=1/y$ 得线性方程 $z'-z/x=-1/x^2$，解得 $z=(1+x^2)/(2x)$，即 $y=2x/(1+x^2)$；积分得 $\\ln10-\\ln2=\\ln5$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 10,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第2页；参考解答 c1f24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2024-q011",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 11,
+    "stem": "求微分方程 $y''+y'-2y=(4x+9)e^{2x}$ 的通解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y=(x+1)e^{2x}+c_1e^x+c_2e^{-2x}$。",
+    "translation": "",
+    "explanation": "特征方程 $\\lambda^2+\\lambda-2=0$，特征根 $1,-2$。设特解 $y^*=(ax+b)e^{2x}$，代入得 $4ax+(5a+4b)=4x+9$，故 $a=b=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 11,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第3页；参考解答 c1f24 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2024-q012",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 12,
+    "stem": "计算 $\\lim_{x\\to0}\\frac{(1+x)^{\\frac1x}-e}{\\tan x+x^2\\sin\\frac1x}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-\\frac{e}{2}$。",
+    "translation": "",
+    "explanation": "分母 $\\sim x$（$x^2\\sin\\frac1x=o(x)$），分子 $=(1+x)^{1/x}-e\\sim e\\cdot\\frac{\\ln(1+x)-x}{x}\\sim-\\frac{ex}{2}$，故极限为 $-\\frac{e}{2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 12,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第3页；参考解答 c1f24 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2024-q013",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 13,
+    "stem": "在曲线 $L:y=\\ln x$（$2\\le x\\le4$）上求一条切线，使得该切线与 $L$，直线 $x=2$ 和 $x=4$ 所围的平面图形的面积最小，并求此最小面积。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "切点 $(3,\\ln3)$，切线 $y=\\frac13x+\\ln3-1$，最小面积 $2+\\ln\\frac{9}{64}$。",
+    "translation": "",
+    "explanation": "设切点 $(t,\\ln t)$，面积 $S(t)=\\frac{6}{t}+2\\ln t-6\\ln2$。$S'(t)=-\\frac{6}{t^2}+\\frac2t=0$ 得 $t=3$，即最小值点；代入得切线与最小面积。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 13,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第4页；参考解答 c1f24 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2024-q014",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 14,
+    "stem": "解答以下两个问题：（1）设 $f(x)$ 在 $[a,b]$ 上连续，证明：存在 $\\xi\\in(a,b)$，使得 $\\int_a^bf(x)\\,\\mathrm dx=f(\\xi)(b-a)$。（2）设 $f(x)$ 为 $[0,+\\infty)$ 上单调减少的连续函数，证明：当 $x>0$ 时，$\\int_0^x(x^2-3t^2)f(t)\\,\\mathrm dt>0$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两项结论均成立（见解析）。",
+    "translation": "",
+    "explanation": "（1）$\\phi(t)=\\int_a^tf$，拉格朗日中值定理即得。（2）$F'=2x\\int_0^xf-2x^2f(x)=2x^2(f(\\xi)-f(x))>0$（$f$ 单调减，$\\xi<x$），故 $F$ 单调增，$F(x)>F(0)=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 14,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第5页；参考解答 c1f24 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2024-q015",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2024",
+    "groupTitle": "2024年期末（2024级）",
+    "numberInGroup": 15,
+    "stem": "解答以下两个问题：（1）设 $f(x)$ 连续，证明 $\\int_0^{\\pi}xf(\\sin x)\\,\\mathrm dx=\\frac{\\pi}{2}\\int_0^{\\pi}f(\\sin x)\\,\\mathrm dx$。（2）计算定积分 $I=\\int_{-\\pi}^{\\pi}\\frac{x\\sin x}{(1+e^x)(1+\\cos^2x)}\\,\\mathrm dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）得证；（2）$\\frac{\\pi^2}{4}$。",
+    "translation": "",
+    "explanation": "（1）令 $x=\\pi-t$ 对称即得。（2）$x\\to-x$ 配对得 $I=\\int_0^{\\pi}\\frac{x\\sin x}{1+\\cos^2x}\\,\\mathrm dx$；再对称得 $I=\\frac{\\pi}{2}\\int_0^{\\pi}\\frac{\\sin x}{1+\\cos^2x}\\,\\mathrm dx=\\frac{\\pi}{2}[-\\arctan(\\cos x)]_0^{\\pi}=\\frac{\\pi^2}{4}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末（2024级）",
+      "position": 15,
+      "pages": [
+        6
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f24 第6页；参考解答 c1f24 第6页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2025-q001",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 1,
+    "stem": "当 $x\\to0$ 时，以下四个无穷小之中，最高阶无穷小是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x^2\\cos x$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt[3]{1+x^2\\tan x}-1$。"
+      },
+      {
+        "key": "C",
+        "text": "$x^3+x^5\\sin\\frac1x$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\ln(1+x^2)-x^2$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\ln(1+x^2)-x^2$。",
+    "translation": "",
+    "explanation": "A 为 $2$ 阶，B、C 为 $3$ 阶，D $\\sim-\\frac{x^4}{2}$ 为 $4$ 阶，阶数最高。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 1,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第2页；参考解答 c1f25 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2025-q002",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 2,
+    "stem": "设 $n$ 为正整数，由曲线 $y=\\frac{x^n}{1+x^2}$（$x\\ge0$）、直线 $x=1$ 与直线 $y=0$ 所围平面图形的面积为 $A_n$，则 $\\lim_{n\\to\\infty}A_n=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac12$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac13$。"
+      },
+      {
+        "key": "C",
+        "text": "$0$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt e$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$0$。",
+    "translation": "",
+    "explanation": "$0\\le A_n=\\int_0^1\\frac{x^n}{1+x^2}\\,\\mathrm dx\\le\\int_0^1x^n\\,\\mathrm dx=\\frac{1}{n+1}\\to0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 2,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第2页；参考解答 c1f25 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2025-q003",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 3,
+    "stem": "$\\int_0^{4\\pi}(\\sin^3x+\\cos^4x)\\,\\mathrm dx=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{3\\pi}{2}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3\\pi}{4}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2\\pi}{3}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\pi}{16}$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\frac{3\\pi}{2}$。",
+    "translation": "",
+    "explanation": "$\\sin^3x$ 在整周期上积分为零；$\\cos^4x$ 的周期平均值为 $\\frac38$，故原式 $=4\\pi\\cdot\\frac38=\\frac{3\\pi}{2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 3,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第2页；参考解答 c1f25 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2025-q004",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 4,
+    "stem": "设函数 $y=f(x)=\\int_1^{x^3}e^{-t^2}\\,\\mathrm dt$，其反函数记为 $x=g(y)$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$g'(0)$ 不存在。"
+      },
+      {
+        "key": "B",
+        "text": "$g'(0)=\\frac{e}{3}$。"
+      },
+      {
+        "key": "C",
+        "text": "$g'(0)=\\frac1e$。"
+      },
+      {
+        "key": "D",
+        "text": "$g'(0)=e$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$g'(0)=\\frac{e}{3}$。",
+    "translation": "",
+    "explanation": "$y=0$ 对应 $x=1$，$g'(0)=\\frac{1}{f'(1)}=\\frac{1}{3\\cdot e^{-1}}=\\frac{e}{3}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 4,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第2页；参考解答 c1f25 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2025-q005",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 5,
+    "stem": "$\\int_0^{\\pi/3}\\frac{\\mathrm dx}{\\cos^4x}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\sqrt3}{4}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\sqrt3}{2}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt3$。"
+      },
+      {
+        "key": "D",
+        "text": "$2\\sqrt3$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$2\\sqrt3$。",
+    "translation": "",
+    "explanation": "$\\int\\sec^4x\\,\\mathrm dx=\\tan x+\\frac{\\tan^3x}{3}$，代入得 $\\sqrt3+\\sqrt3=2\\sqrt3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 5,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第2页；参考解答 c1f25 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2025-q006",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 6,
+    "stem": "已知函数 $y=f(x)$ 满足 $y''-xy'-y=0$，若 $f(c)>0$，$f'(c)=0$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f(c)$ 为 $f(x)$ 的一个极大值。"
+      },
+      {
+        "key": "B",
+        "text": "$f(c)$ 为 $f(x)$ 的一个极小值。"
+      },
+      {
+        "key": "C",
+        "text": "$f(x)$ 在 $c$ 的某邻域内单增。"
+      },
+      {
+        "key": "D",
+        "text": "$f(x)$ 在 $c$ 的某邻域内单减。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$f(c)$ 为 $f(x)$ 的一个极小值。",
+    "translation": "",
+    "explanation": "代入得 $f''(c)=cf'(c)+f(c)=f(c)>0$，且 $f'(c)=0$，故为极小值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 6,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第3页；参考解答 c1f25 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2025-q007",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 7,
+    "stem": "曲线 $y=\\frac{x^2+\\sin x}{x+1}$ 的斜渐近线方程是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y=x+1$。"
+      },
+      {
+        "key": "B",
+        "text": "$y=1-x$。"
+      },
+      {
+        "key": "C",
+        "text": "$y=x-2$。"
+      },
+      {
+        "key": "D",
+        "text": "$y=x-1$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$y=x-1$。",
+    "translation": "",
+    "explanation": "$y=\\frac{x^2+\\sin x}{x+1}=x-1+\\frac{1+\\sin x}{x+1}$，余项趋于零，故斜渐近线为 $y=x-1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 7,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第3页；参考解答 c1f25 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2025-q008",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 8,
+    "stem": "设 $y=y(x)$ 是由方程 $xy+\\ln y=0$ 确定的隐函数，则 $y''(0)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$。"
+      },
+      {
+        "key": "B",
+        "text": "$2$。"
+      },
+      {
+        "key": "C",
+        "text": "$3$。"
+      },
+      {
+        "key": "D",
+        "text": "$0$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$3$。",
+    "translation": "",
+    "explanation": "$x=0$ 时 $y=1$。求导得 $y+xy'+y'/y=0$，故 $y'(0)=-1$；再求导得 $2y'+xy''+y''/y-(y')^2/y^2=0$，代入得 $y''(0)=3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 8,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第3页；参考解答 c1f25 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2025-q009",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 9,
+    "stem": "反常积分 $\\int_2^{+\\infty}\\frac{\\mathrm dx}{x\\sqrt{x^2-1}}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\pi}{3}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\pi}{4}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\pi}{6}$。"
+      },
+      {
+        "key": "D",
+        "text": "$+\\infty$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\frac{\\pi}{6}$。",
+    "translation": "",
+    "explanation": "令 $x=\\sec t$，原式 $=\\int_{\\pi/3}^{\\pi/2}\\mathrm dt=\\frac{\\pi}{6}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 9,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第3页；参考解答 c1f25 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2025-q010",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 10,
+    "stem": "设 $y=y(x)$ 是微分方程初值问题 $\\begin{cases}x\\frac{\\mathrm dy}{\\mathrm dx}+y=x^2\\\\y(1)=1\\end{cases}$ 的解，则 $y(2)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac53$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac43$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac23$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac13$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\frac53$。",
+    "translation": "",
+    "explanation": "$(xy)'=x^2$，故 $xy=\\frac{x^3}{3}+C$；由 $y(1)=1$ 得 $C=\\frac23$，$y(2)=\\frac{8/3+2/3}{2}=\\frac53$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 10,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第3页；参考解答 c1f25 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus1-final-2025-q011",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 11,
+    "stem": "计算极限 $\\lim_{x\\to0}\\frac{\\sin x+x\\arctan\\frac{1}{x^2}}{e^2-(1+x)^{\\frac{2}{x}}}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac{2+\\pi}{2e^2}$。",
+    "translation": "",
+    "explanation": "分子 $=x(\\frac{\\sin x}{x}+\\arctan\\frac{1}{x^2})\\sim(1+\\frac{\\pi}{2})x$；分母 $=e^2(1-e^{2(\\ln(1+x)-x)/x})\\sim e^2x$，故极限为 $\\frac{2+\\pi}{2e^2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 11,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第4页；参考解答 c1f25 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2025-q012",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 12,
+    "stem": "求微分方程 $\\frac{\\mathrm d^2y}{\\mathrm dx^2}-2\\frac{\\mathrm dy}{\\mathrm dx}+y=2e^x$ 的通解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y=c_1e^x+c_2xe^x+x^2e^x$。",
+    "translation": "",
+    "explanation": "特征方程 $\\lambda^2-2\\lambda+1=0$，二重根 $1$。设特解 $y^*=Ax^2e^x$，代入得 $2A=2$，故 $A=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 12,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第5页；参考解答 c1f25 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2025-q013",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 13,
+    "stem": "设函数 $f(x)=\\int_0^x(t-t^2)\\sin^{2n}t\\,\\mathrm dt$（$x\\ge0$），其中 $n$ 为正整数。证明：$f(x)\\le\\frac{1}{(2n+2)(2n+3)}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不等式成立（见解析）。",
+    "translation": "",
+    "explanation": "$f'(x)=(x-x^2)\\sin^{2n}x$，在 $[0,1]$ 上非负、$x>1$ 后非正，故 $f(1)$ 为最大值；$f(1)\\le\\int_0^1(t-t^2)t^{2n}\\,\\mathrm dt=\\frac{1}{(2n+2)(2n+3)}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 13,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第5页；参考解答 c1f25 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2025-q014",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 14,
+    "stem": "解答下列两个问题：（1）设 $f(x)$ 在 $[-a,a]$ 上连续，证明 $\\int_{-a}^af(x)\\,\\mathrm dx=\\int_0^a(f(x)+f(-x))\\,\\mathrm dx$；（2）计算定积分 $\\int_{-1}^1x^2\\arctan e^x\\,\\mathrm dx$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）得证；（2）$\\frac{\\pi}{6}$。",
+    "translation": "",
+    "explanation": "（1）$\\int_{-a}^0f$ 换元 $x=-t$ 即得。（2）配对得原式 $=\\int_0^1x^2(\\arctan e^x+\\arctan e^{-x})\\,\\mathrm dx$；括号内恒为 $\\pi/2$，故 $=\\frac{\\pi}{2}\\cdot\\frac13=\\frac{\\pi}{6}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 14,
+      "pages": [
+        6
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第6页；参考解答 c1f25 第6页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus1-final-2025-q015",
+    "category": "calculus1-final",
+    "groupId": "calculus1-final-2025",
+    "groupTitle": "2025年期末（2025级）",
+    "numberInGroup": 15,
+    "stem": "证明方程 $2^x-x^2-1=0$ 有且仅有三个实根。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "方程恰有三个实根（见解析）。",
+    "translation": "",
+    "explanation": "$f(0)=f(1)=0$，$f(4)<0<f(5)$ 给出第三个零点；若有四个零点，罗尔定理将给出 $f'''$ 的零点，与 $f'''=2^x(\\ln2)^3\\ne0$ 矛盾。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期末（2025级）",
+      "position": 15,
+      "pages": [
+        6
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c1f25 第6页；参考解答 c1f25 第6页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

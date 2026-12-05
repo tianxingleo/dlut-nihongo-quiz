@@ -1,14 +1,26 @@
 {
   "humanVerified": false,
   "reviewMethod": "AI 对照试题、参考答案和页图逐题复核；不等同于教师审核",
-  "total": 187,
-  "published": 186,
+  "total": 465,
+  "published": 462,
   "withheld": [
     {
       "id": "2019-a-7-2019-q011",
       "year": 2019,
       "number": 11,
       "reason": "原 PDF 的 A 项为 x^(3/2)sin(1/x)，在负实数处无定义，与原点两侧导数的常规题意不符。保留原文归档，暂不进入计分题库，待确认原题是否漏印绝对值。"
+    },
+    {
+      "id": "calculus1-final-2022-q006",
+      "year": 2022,
+      "number": 6,
+      "reason": "按印出题干（系数 x/π）计算得 35π/(32(8−π))，不在选项中；标注答案 A 5π/32 仅在系数为 x/π² 时成立。疑为原卷印误，保留原文归档，暂不进入计分题库。"
+    },
+    {
+      "id": "calculus1-final-2022-q011",
+      "year": 2022,
+      "number": 11,
+      "reason": "两条件互斥：由第一式得 f(1)=f'(1)=0 且 f''(1)=2，由第二式得 f''(1)=0，不存在满足题设的函数。保留原文归档，暂不进入计分题库。"
     }
   ],
   "papers": [
@@ -71,6 +83,116 @@
       "year": 2025,
       "total": 15,
       "published": 15
+    },
+    {
+      "year": 2025,
+      "total": 15,
+      "published": 15
+    },
+    {
+      "year": 2020,
+      "total": 19,
+      "published": 19
+    },
+    {
+      "year": 2020,
+      "total": 19,
+      "published": 19
+    },
+    {
+      "year": 2020,
+      "total": 2,
+      "published": 2
+    },
+    {
+      "year": 2021,
+      "total": 15,
+      "published": 15
+    },
+    {
+      "year": 2021,
+      "total": 1,
+      "published": 1
+    },
+    {
+      "year": 2022,
+      "total": 18,
+      "published": 16
+    },
+    {
+      "year": 2022,
+      "total": 18,
+      "published": 18
+    },
+    {
+      "year": 2022,
+      "total": 1,
+      "published": 1
+    },
+    {
+      "year": 2023,
+      "total": 15,
+      "published": 15
+    },
+    {
+      "year": 2023,
+      "total": 2,
+      "published": 2
+    },
+    {
+      "year": 2024,
+      "total": 15,
+      "published": 15
+    },
+    {
+      "year": 2025,
+      "total": 15,
+      "published": 15
+    },
+    {
+      "year": 2019,
+      "total": 3,
+      "published": 3
+    },
+    {
+      "year": 2018,
+      "total": 15,
+      "published": 15
+    },
+    {
+      "year": 2018,
+      "total": 2,
+      "published": 2
+    },
+    {
+      "year": 2018,
+      "total": 2,
+      "published": 2
+    },
+    {
+      "year": 2024,
+      "total": 15,
+      "published": 15
+    },
+    {
+      "year": 2015,
+      "total": 15,
+      "published": 15
+    },
+    {
+      "year": 2024,
+      "total": 15,
+      "published": 15
+    },
+    {
+      "year": 2025,
+      "total": 33,
+      "published": 33
+    },
+    {
+      "year": 2025,
+      "total": 23,
+      "published": 23
     }
   ]
 }

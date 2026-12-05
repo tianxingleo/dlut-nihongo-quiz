@@ -2,20 +2,22 @@
   "category": "ai-basics",
   "papers": [
     "exam-2022",
-    "mooc-2022"
+    "mooc-2022",
+    "exam-2026-01"
   ],
-  "questions": 159,
+  "questions": 189,
   "groups": [
     "2022年期末真题",
-    "2022年秋慕课章节测试"
+    "2022年秋慕课章节测试",
+    "2026年1月真题"
   ],
   "questionTypes": {
-    "single": 127,
+    "single": 152,
     "multi": 13,
     "judgement": 13,
-    "fill": 6
+    "fill": 11
   },
   "aiAnswers": 0,
   "needsReview": 0,
-  "builtAt": "2026-12-04T20:04:23.217Z"
+  "builtAt": "2026-12-05T22:32:30.440Z"
 }

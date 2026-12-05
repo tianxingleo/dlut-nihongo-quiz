@@ -1,0 +1,2638 @@
+[
+  {
+    "id": "freshman-chemistry-mock-1-q001",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 1,
+    "stem": "含有奇数电子的分子是顺磁性分子。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "含有奇数个电子的分子必有未成对电子，有未成对电子的分子在磁场中被吸引，表现为顺磁性，故该说法正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q002",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 2,
+    "stem": "因为$\\Delta_{\\mathrm r}G_{\\mathrm m}^{\\theta}(T)=-RT\\ln K^{\\theta}$，所以温度升高时，标准平衡常数$K^{\\theta}$减小。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "平衡常数随温度的变化由范托夫方程决定，取决于反应焓变的符号：放热反应升温时$K^{\\theta}$减小，吸热反应升温时$K^{\\theta}$增大。仅凭$\\Delta_{\\mathrm r}G_{\\mathrm m}^{\\theta}=-RT\\ln K^{\\theta}$不能断定升温时$K^{\\theta}$一定减小，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q003",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 3,
+    "stem": "乙醇和水的混合液是单相系统。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "乙醇与水以任意比例互溶，形成均匀的溶液，不分层、无界面，属于单相系统，故该说法正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q004",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 4,
+    "stem": "反应$\\mathrm{A_2+B_2 \\rightarrow 2AB}$的速率方程$r=kc(\\mathrm{A_2})c(\\mathrm{B_2})$，则该反应一定是元反应。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "速率方程由实验测定，反应级数与计量系数一致只是元反应的必要条件而非充分条件，复合反应的实验速率方程也可能恰好与计量方程形式一致，因此不能断定该反应一定是元反应。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q005",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 5,
+    "stem": "若系统的状态发生变化，则至少有一个状态函数发生变化。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "系统的状态由一组状态函数来描述，状态发生变化必然表现为至少一个状态函数取值的变化，故该说法正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q006",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 6,
+    "stem": "在标准状态下，所有单质的$\\Delta_{\\mathrm f}H_{\\mathrm m}^{\\theta}$都为零。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "只有最稳定单质的标准摩尔生成焓才规定为零，如石墨的$\\Delta_{\\mathrm f}H_{\\mathrm m}^{\\theta}$为零，而金刚石的$\\Delta_{\\mathrm f}H_{\\mathrm m}^{\\theta}$不为零，并非所有单质都为零，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q007",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 7,
+    "stem": "在水溶液中，$\\mathrm{ClO_3^-}$的氧化性随溶液的pH值减小而增强。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "$\\mathrm{ClO_3^-}$的还原半反应有$\\mathrm{H^+}$参加（如$\\mathrm{ClO_3^-+6H^++6e^- \\rightarrow Cl^-+3H_2O}$），由能斯特方程可知，pH减小即$c(\\mathrm{H^+})$增大时电极电势升高，氧化性增强，故该说法正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q008",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 8,
+    "stem": "在298K时，往AgBr的沉淀溶解平衡体系中加一定量的水，但沉淀没有完全溶解，则AgBr的溶解度和溶度积均增加。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "溶度积$K_{\\mathrm{sp}}^{\\theta}$只与温度有关，加水稀释不改变温度，故溶度积不变；沉淀没有完全溶解说明溶液仍为饱和溶液，溶解度也不变，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q009",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 9,
+    "stem": "反应(1)：$\\frac{1}{2}\\mathrm{N_2(g)}+\\frac{3}{2}\\mathrm{H_2(g) \\rightleftharpoons NH_3(g)}$；反应(2)：$2\\mathrm{NH_3(g) \\rightleftharpoons 3H_2(g)+N_2(g)}$，则其标准平衡常数$K_2^{\\theta}=(K_1^{\\theta})^2$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "反应(2)相当于$-2$倍的反应(1)，故$K_2^{\\theta}=(K_1^{\\theta})^{-2}$，而不是$(K_1^{\\theta})^2$，原说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q010",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 10,
+    "stem": "25℃时，$K_{\\mathrm f}^{\\theta}([\\mathrm{AgBr_2}]^-)=K_{\\mathrm f}^{\\theta}([\\mathrm{BiCl_6}]^{3-})$，则相同浓度的两种配离子溶液中，$c(\\mathrm{Br^-})=c(\\mathrm{Cl^-})$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "两种配离子的配位数不同（$[\\mathrm{AgBr_2}]^-$为2，$[\\mathrm{BiCl_6}]^{3-}$为6），即使稳定常数相等、配离子总浓度相同，由解离平衡解出的游离配体浓度也不相等（一个按$[\\mathrm{Br^-}]^2$关系，一个按$[\\mathrm{Cl^-}]^6$关系），故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q011",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 11,
+    "stem": "某一多电子原子的下列各组量子数组合$(n,l,m,m_s)$中能量最低的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(5,1,0,\\frac{1}{2})$"
+      },
+      {
+        "key": "B",
+        "text": "$(5,0,0,\\frac{1}{2})$"
+      },
+      {
+        "key": "C",
+        "text": "$(5,1,-1,-\\frac{1}{2})$"
+      },
+      {
+        "key": "D",
+        "text": "$(5,1,1,-\\frac{1}{2})$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$(5,0,0,\\frac{1}{2})$",
+    "translation": "",
+    "explanation": "多电子原子中轨道能量可用$n+l$规则近似判断：B组为5s轨道，$n+l=5$；其余三组均为5p轨道，$n+l=6$。5s能量低于5p，故B组能量最低。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q012",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 12,
+    "stem": "下列物质中极化率最大的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\mathrm{Cl_2}$（$-34.1^{\\circ}\\mathrm C$）"
+      },
+      {
+        "key": "B",
+        "text": "$\\mathrm{N_2}$（$-198^{\\circ}\\mathrm C$）"
+      },
+      {
+        "key": "C",
+        "text": "$\\mathrm{H_2}$（$-252.8^{\\circ}\\mathrm C$）"
+      },
+      {
+        "key": "D",
+        "text": "$\\mathrm{O_2}$（$-183^{\\circ}\\mathrm C$）"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\mathrm{Cl_2}$（$-34.1^{\\circ}\\mathrm C$）",
+    "translation": "",
+    "explanation": "括号内为各物质的沸点。分子越大、电子云越容易变形，则极化率越大，色散力越强，沸点越高。$\\mathrm{Cl_2}$沸点最高，说明其极化率最大，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q013",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 13,
+    "stem": "在298K下，反应(1)：$\\mathrm{MnO(s)}+\\frac{1}{2}\\mathrm{O_2(g) \\rightarrow MnO_2(s)}$，$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}=-134.8\\ \\mathrm{kJ\\cdot mol^{-1}}$；反应(2)：$2\\mathrm{MnO(s) \\rightarrow MnO_2(s)+Mn(s)}$，$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}=250.1\\ \\mathrm{kJ\\cdot mol^{-1}}$。则$\\mathrm{MnO_2}$的标准摩尔生成焓$\\Delta_{\\mathrm f}H_{\\mathrm m}^{\\theta}(\\mathrm{MnO_2,s,298K})$是多少$\\mathrm{kJ\\cdot mol^{-1}}$？",
+    "options": [
+      {
+        "key": "A",
+        "text": "317.4"
+      },
+      {
+        "key": "B",
+        "text": "$-317.4$"
+      },
+      {
+        "key": "C",
+        "text": "519.7"
+      },
+      {
+        "key": "D",
+        "text": "$-519.7$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$-519.7$",
+    "translation": "",
+    "explanation": "设$x=\\Delta_{\\mathrm f}H_{\\mathrm m}^{\\theta}(\\mathrm{MnO_2})$，$y=\\Delta_{\\mathrm f}H_{\\mathrm m}^{\\theta}(\\mathrm{MnO})$。由反应(1)得$x-y=-134.8$，由反应(2)得$x-2y=250.1$。两式联立解得$y=-384.9$，$x=-519.7$，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q014",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 14,
+    "stem": "$_{38}\\mathrm{Sr}$原子的基态中，在所有量子数$l=0$的轨道上填充的电子数一共是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "10"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "14"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "10",
+    "translation": "",
+    "explanation": "Sr的基态电子排布为$[\\mathrm{Kr}]5\\mathrm s^2$，$l=0$即s轨道，包括1s、2s、3s、4s、5s共5个轨道，每个轨道填2个电子，一共10个电子，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q015",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 15,
+    "stem": "金属镍可以通过CO生成$\\mathrm{Ni(CO)_4}$：$\\mathrm{Ni(s)+4CO(g) \\rightleftharpoons Ni(CO)_4(l)}$。利用该反应可提纯Ni，即在较低温度下生成$\\mathrm{Ni(CO)_4}$，然后在较高温度下使$\\mathrm{Ni(CO)_4}$分解生成纯Ni，则$\\mathrm{Ni(CO)_4}$的合成反应的（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}>0$，$\\Delta_{\\mathrm r}S_{\\mathrm m}^{\\theta}<0$"
+      },
+      {
+        "key": "B",
+        "text": "$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}>0$，$\\Delta_{\\mathrm r}S_{\\mathrm m}^{\\theta}>0$"
+      },
+      {
+        "key": "C",
+        "text": "$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}<0$，$\\Delta_{\\mathrm r}S_{\\mathrm m}^{\\theta}<0$"
+      },
+      {
+        "key": "D",
+        "text": "$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}<0$，$\\Delta_{\\mathrm r}S_{\\mathrm m}^{\\theta}>0$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}<0$，$\\Delta_{\\mathrm r}S_{\\mathrm m}^{\\theta}<0$",
+    "translation": "",
+    "explanation": "低温有利于合成反应正向进行，说明该反应放热，$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}<0$；反应中4mol气体变为液态产物，气体分子数减少，混乱度减小，$\\Delta_{\\mathrm r}S_{\\mathrm m}^{\\theta}<0$，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q016",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 16,
+    "stem": "下列各电子亚层中不可能存在的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "7s"
+      },
+      {
+        "key": "B",
+        "text": "4f"
+      },
+      {
+        "key": "C",
+        "text": "6p"
+      },
+      {
+        "key": "D",
+        "text": "2d"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "2d",
+    "translation": "",
+    "explanation": "角量子数须满足$l\\le n-1$。$n=2$时只存在s（$l=0$）和p（$l=1$）亚层，不存在d亚层，故2d不可能存在，选D。其余7s、4f、6p均满足$l\\le n-1$，可以存在。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q017",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 17,
+    "stem": "下列各对分子中，分子间存在的作用力类型最多的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\mathrm{H_2}$和HI"
+      },
+      {
+        "key": "B",
+        "text": "HI与HBr"
+      },
+      {
+        "key": "C",
+        "text": "$\\mathrm{H_2O}$与HF"
+      },
+      {
+        "key": "D",
+        "text": "$\\mathrm{H_2}$与Ar"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\mathrm{H_2O}$与HF",
+    "translation": "",
+    "explanation": "$\\mathrm{H_2O}$与HF之间除取向力、诱导力、色散力外还存在氢键，作用力类型最多。A中$\\mathrm{H_2}$非极性，只有诱导力和色散力；B中两种极性分子之间有取向力、诱导力和色散力，但无氢键；D中两种非极性粒子之间只有色散力，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q018",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 18,
+    "stem": "下列各种原子的核外电子排布中，属于基态的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1\\mathrm s^22\\mathrm s^22\\mathrm p^63\\mathrm s^23\\mathrm p^64\\mathrm s^1$"
+      },
+      {
+        "key": "B",
+        "text": "$1\\mathrm s^22\\mathrm s^22\\mathrm p^33\\mathrm s^1$"
+      },
+      {
+        "key": "C",
+        "text": "$1\\mathrm s^22\\mathrm s^22\\mathrm p^63\\mathrm s^14\\mathrm s^1$"
+      },
+      {
+        "key": "D",
+        "text": "$1\\mathrm s^22\\mathrm s^12\\mathrm p^1$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$1\\mathrm s^22\\mathrm s^22\\mathrm p^63\\mathrm s^23\\mathrm p^64\\mathrm s^1$",
+    "translation": "",
+    "explanation": "A为K原子的基态排布。B中2p未填满就填充3s，C中3s未填满就填充4s，D中2s未填满就填充2p，均违反能量最低原理，属于激发态，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q019",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 19,
+    "stem": "在恒温下，在某一刚性密闭容器内混合气体的总压力为120kPa，其中充有0.1mol $\\mathrm{O_2}$，0.3mol $\\mathrm{N_2}$和0.2mol He（彼此不发生反应），则$\\mathrm{N_2}$的分压为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "20kPa"
+      },
+      {
+        "key": "B",
+        "text": "40kPa"
+      },
+      {
+        "key": "C",
+        "text": "60kPa"
+      },
+      {
+        "key": "D",
+        "text": "80kPa"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "60kPa",
+    "translation": "",
+    "explanation": "混合气体总物质的量为$0.1+0.3+0.2=0.6\\ \\mathrm{mol}$，$\\mathrm{N_2}$的摩尔分数为$0.3/0.6=0.5$，分压为$120\\times 0.5=60\\ \\mathrm{kPa}$，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q020",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 20,
+    "stem": "下列图形中哪一个是$d_{x^2-y^2}$原子轨道的角度分布图？（$x$和$y$在纸平面内，而$z$轴垂直于纸平面）[原卷附图：四个选项的角度分布示意图]\n四个选项均为$x$、$y$轴在纸面内的四瓣图形：(A)四瓣位于两轴之间（对角线方向），符号依次为左上$-$、右上$+$、左下$+$、右下$-$；(B)四瓣分别沿$x$、$y$轴方向，左$-$、右$+$、上$+$、下$+$；(C)四瓣位于两轴之间，上两瓣为$+$、下两瓣为$-$；(D)四瓣分别沿$x$、$y$轴方向，$x$轴上两瓣为$+$、$y$轴上两瓣为$-$。\n![原卷附图](./banks/freshman/img/freshman-chemistry/mock-1-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "选项A图形"
+      },
+      {
+        "key": "B",
+        "text": "选项B图形"
+      },
+      {
+        "key": "C",
+        "text": "选项C图形"
+      },
+      {
+        "key": "D",
+        "text": "选项D图形"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "选项D图形",
+    "translation": "",
+    "explanation": "$d_{x^2-y^2}$轨道的波函数正比于$x^2-y^2$，电子云瓣沿$x$、$y$轴方向分布，且$x$轴方向为正、$y$轴方向为负，只有选项D符合。A、C的瓣位于对角线方向（属于$d_{xy}$型），B的瓣虽在轴上但符号分布不对，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q021",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 21,
+    "stem": "下列元素的第一电离能的顺序正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "第一电离能$\\mathrm{F>He>C>Li}$"
+      },
+      {
+        "key": "B",
+        "text": "第一电离能$\\mathrm{He>C>F>Li}$"
+      },
+      {
+        "key": "C",
+        "text": "第一电离能$\\mathrm{He>F>Li>C}$"
+      },
+      {
+        "key": "D",
+        "text": "第一电离能$\\mathrm{He>F>C>Li}$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "第一电离能$\\mathrm{He>F>C>Li}$",
+    "translation": "",
+    "explanation": "同周期从左到右第一电离能总体增大（$\\mathrm{Li<C<F}$），稀有气体He的第一电离能最大，故$\\mathrm{He>F>C>Li}$，选D。注：原卷将第三个选项误标为(B)，此处按顺序纠正为(C)，选项内容照录。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q022",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 22,
+    "stem": "下列分子中，具有直线型空间构型的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\mathrm{CO_2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\mathrm{H_2S}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\mathrm{SnCl_2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\mathrm{SO_2}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\mathrm{CO_2}$",
+    "translation": "",
+    "explanation": "$\\mathrm{CO_2}$中C原子为sp杂化，无孤对电子，空间构型为直线形。$\\mathrm{H_2S}$、$\\mathrm{SnCl_2}$、$\\mathrm{SO_2}$的中心原子都有孤对电子，空间构型均为V形（角形），故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q023",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 23,
+    "stem": "反应(1)：$\\frac{1}{2}\\mathrm{Zn+Ag^+ \\rightleftharpoons \\frac{1}{2}Zn^{2+}+Ag}$，反应(2)：$\\mathrm{Zn^{2+}+2Ag \\rightleftharpoons Zn+2Ag^+}$。如果反应1和2的电动势分别为EMF1和EMF2，则其关系为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "EMF2=EMF1"
+      },
+      {
+        "key": "B",
+        "text": "EMF2$=-$EMF1"
+      },
+      {
+        "key": "C",
+        "text": "EMF2=2EMF1"
+      },
+      {
+        "key": "D",
+        "text": "EMF2$=-$2EMF1"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "EMF2$=-$EMF1",
+    "translation": "",
+    "explanation": "反应(2)相当于$-2$倍的反应(1)。电动势是强度性质，与反应计量系数无关，只与反应方向有关，逆反应的电动势为原电动势的负值，故EMF2$=-$EMF1，选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q024",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 24,
+    "stem": "$\\mathrm{O_2^+}$，$\\mathrm{O_2}$，$\\mathrm{O_2^-}$及$\\mathrm{O_2^{2-}}$的键级顺序正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\mathrm{O_2>O_2^+>O_2^->O_2^{2-}}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\mathrm{O_2^+>O_2>O_2^->O_2^{2-}}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\mathrm{O_2<O_2^+<O_2^-<O_2^{2-}}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\mathrm{O_2^+<O_2<O_2^-<O_2^{2-}}$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\mathrm{O_2^+>O_2>O_2^->O_2^{2-}}$",
+    "translation": "",
+    "explanation": "按分子轨道理论，$\\mathrm{O_2^+}$、$\\mathrm{O_2}$、$\\mathrm{O_2^-}$、$\\mathrm{O_2^{2-}}$的键级分别为2.5、2.0、1.5、1.0，由大到小为$\\mathrm{O_2^+>O_2>O_2^->O_2^{2-}}$，故选B。注：原卷(D)选项写在题干行末尾，内容照录。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q025",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 25,
+    "stem": "下列哪个轨道上的电子在$xoy$平面上出现的概率密度为零（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3p_z$"
+      },
+      {
+        "key": "B",
+        "text": "$3d_{x^2-y^2}$"
+      },
+      {
+        "key": "C",
+        "text": "$3s$"
+      },
+      {
+        "key": "D",
+        "text": "$3d_{z^2}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$3p_z$",
+    "translation": "",
+    "explanation": "$p_z$轨道以$xoy$平面（$z=0$处波函数为零）为节面，电子在该平面上出现的概率密度为零，故选A。$3d_{x^2-y^2}$的电子云就在$xoy$平面内；$3s$球形对称，在$xoy$平面上概率密度不为零；$3d_{z^2}$除$z$轴两瓣外在$xoy$平面上还有环，概率密度也不为零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q026",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 26,
+    "stem": "某元素+2价离子的$n=3$，$l=2$的原子轨道有8个电子，该原子的基态核外电子排布式为＿＿＿，属第＿＿周期＿＿族，位于周期表的＿＿区。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\mathrm{[Ar]3d^84s^2}$；第四周期；第VIII族；d区",
+    "translation": "",
+    "explanation": "+2价离子$n=3$、$l=2$（即3d）轨道有8个电子，该离子为$3d^8$，失去的是4s电子，故原子为Ni，基态排布为$[\\mathrm{Ar}]3d^84s^2$，属第四周期第VIII族，位于d区。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q027",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 27,
+    "stem": "配合物$[\\mathrm{FeCl_2(NH_3)_4]Cl}$的名称为＿＿＿，中心离子为＿＿，配体为＿＿，配位数为＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "氯化二氯·四氨合铁(III)；$\\mathrm{Fe^{3+}}$；$\\mathrm{Cl^-}$和$\\mathrm{NH_3}$；6",
+    "translation": "",
+    "explanation": "外界为$\\mathrm{Cl^-}$，内界由2个$\\mathrm{Cl^-}$和4个$\\mathrm{NH_3}$组成，内界整体为+1价，故Fe的氧化数为+3，名称为氯化二氯·四氨合铁(III)；中心离子为$\\mathrm{Fe^{3+}}$，配体为$\\mathrm{Cl^-}$和$\\mathrm{NH_3}$，配位数为$2+4=6$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q028",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 28,
+    "stem": "$\\mathrm{CS_2}$分子的偶极矩$\\mu=0$ B.M. 分子的空间构型为＿＿，中心原子的杂化类型为＿＿，分子中有＿＿个$\\sigma$键，有＿＿个$\\pi$键。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "直线形；sp；2；2",
+    "translation": "",
+    "explanation": "$\\mathrm{CS_2}$与$\\mathrm{CO_2}$互为等电子体，结构为S=C=S，空间构型为直线形，C原子采取sp杂化；两个双键共含2个$\\sigma$键和2个$\\pi$键；直线对称结构偶极矩为零，与题给$\\mu=0$一致。注：B.M.为原卷写法（偶极矩单位通常用德拜），此处照录。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q029",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 29,
+    "stem": "在恒温条件下，将20kPa，100mL Ar和40kPa，100mL $\\mathrm{N_2}$充入200mL真空瓶中，则$p(\\mathrm{Ar})=$＿＿kPa，$p(\\mathrm{N_2})=$＿＿kPa。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "10；20",
+    "translation": "",
+    "explanation": "恒温下各组分的分压按$p_i=p_{i,初}V_{初}/V_{总}$计算：$p(\\mathrm{Ar})=20\\times 100/200=10\\ \\mathrm{kPa}$，$p(\\mathrm{N_2})=40\\times 100/200=20\\ \\mathrm{kPa}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q030",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 30,
+    "stem": "某反应的$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}=-205\\ \\mathrm{kJ\\cdot mol^{-1}}$，对在一定条件下达到平衡的反应体系，当温度升高而其他条件不变时，则$v_{正}$变＿＿，$v_{逆}$变＿＿，$k_{正}$变＿＿，$K^{\\theta}$变＿＿（用大、小或不变回答以上问题）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "大；大；大；小",
+    "translation": "",
+    "explanation": "温度升高时正、逆反应速率常数都增大，升温瞬间正、逆反应速率都变大；该反应放热，升温使平衡逆向移动，标准平衡常数$K^{\\theta}$变小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q031",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 31,
+    "stem": "欲配制pH=9.20的缓冲溶液，在HAc及其盐（$K_a^{\\theta}=1.75\\times 10^{-5}$），HCOOH及其盐（$K_a^{\\theta}=1.77\\times 10^{-4}$），$\\mathrm{NH_2OH}$及其盐（$K_b^{\\theta}=9.1\\times 10^{-9}$）及氨水及其盐（$K_b^{\\theta}=1.8\\times 10^{-5}$）中，应选择＿＿＿共轭酸碱对。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "氨水及其盐",
+    "translation": "",
+    "explanation": "pH=9.20即pOH=4.80。氨水的$pK_b=4.75$，缓冲范围（pOH 3.75～5.75）覆盖4.80；HAc（$pK_a=4.76$）、HCOOH（$pK_a=3.75$）的缓冲范围在酸性区，$\\mathrm{NH_2OH}$（$pK_b=8.04$）的缓冲范围在pOH 7～9左右，均不覆盖目标pH，故选氨水及其盐。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q032",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 32,
+    "stem": "$\\mathrm{SrCO_3}$在0.10mol·L$^{-1}$ $\\mathrm{SrCl_2}$、$\\mathrm{Na_2CO_3}$溶液及纯水中溶解度最大的是＿＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "纯水",
+    "translation": "",
+    "explanation": "$\\mathrm{SrCl_2}$提供同离子$\\mathrm{Sr^{2+}}$，$\\mathrm{Na_2CO_3}$提供同离子$\\mathrm{CO_3^{2-}}$，同离子效应使$\\mathrm{SrCO_3}$的溶解平衡逆向移动，溶解度降低，故在纯水中溶解度最大。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q033",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 33,
+    "stem": "在浓度均为0.5mol·L$^{-1}$的KCl，$\\mathrm{BaCl_2}$，果糖，HAc及$\\mathrm{Fe_2(SO_4)_3}$水溶液中蒸汽压和渗透压最高的分别是＿＿＿和＿＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "果糖；$\\mathrm{Fe_2(SO_4)_3}$",
+    "translation": "",
+    "explanation": "蒸汽压下降和渗透压都与溶质粒子数目成正比。果糖为非电解质，粒子数最少（HAc部分电离，粒子数多于果糖），蒸汽压最高；$\\mathrm{Fe_2(SO_4)_3}$可电离出5个离子，粒子数最多，渗透压最高。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q034",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 34,
+    "stem": "生产硝酸的反应$3\\mathrm{NO_2(g)+H_2O(l) \\rightleftharpoons 2HNO_3(aq)+NO(g)}$的$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}<0$，为增加硝酸的产率可采取的方法是＿＿＿（回答降温或升温）和＿＿＿（回答加压或减压）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "降温；加压",
+    "translation": "",
+    "explanation": "该反应放热，降温使平衡正向移动；正向气体分子数减少（由3变为1），加压使平衡正向移动，两者都有利于提高硝酸产率。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q035",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 35,
+    "stem": "当用AgCl/Ag和$\\mathrm{Cl_2/Cl^-}$两电极组装成原电池时，其电动势与$\\mathrm{Cl^-}$浓度＿＿＿（回答有关或无关）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "无关",
+    "translation": "",
+    "explanation": "该原电池的电池反应为$\\frac{1}{2}\\mathrm{Cl_2+Ag \\rightarrow AgCl}$，反应式中不含$\\mathrm{Cl^-}$，由能斯特方程可知电动势与$c(\\mathrm{Cl^-})$无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q036",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 36,
+    "stem": "请用价层电子对互斥理论推定$\\mathrm{SnCl_2}$的空间构型，并指出中心原子杂化轨道类型。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "中心原子价层电子对数为3，孤对电子数为1，Sn为$sp^2$不等性杂化，空间构型为V形。",
+    "translation": "",
+    "explanation": "Sn的价电子数为4，与2个Cl成键，价层电子对数$=(4+2\\times 1)/2=3$，其中成键电子对2对、孤对电子1对。电子对几何构型为平面三角形，分子空间构型为V形（角形），中心原子Sn采取$sp^2$不等性杂化。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q037",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 37,
+    "stem": "某温度下，测得反应$2\\mathrm{A}+2\\mathrm{B}+\\mathrm{C \\rightarrow 2D}$的初始浓度和初始反应速率如下：\n| $c(\\mathrm A)/\\mathrm{mol\\cdot L^{-1}}$ | 0.10 | 0.20 | 0.20 | 0.20 |\n|---|---|---|---|---|\n| $c(\\mathrm B)/\\mathrm{mol\\cdot L^{-1}}$ | 0.20 | 0.20 | 0.40 | 0.40 |\n| $c(\\mathrm C)/\\mathrm{mol\\cdot L^{-1}}$ | 0.20 | 0.20 | 0.20 | 0.40 |\n| $r/\\mathrm{mol\\cdot L^{-1}\\cdot s^{-1}}$ | $1.0\\times 10^{-4}$ | $2.0\\times 10^{-4}$ | $8.0\\times 10^{-4}$ | $8.0\\times 10^{-4}$ |\n(1)写出反应速率方程，并确定该反应的总级数。(2)求出该温度下的反应速率系数$k$，并写出$k$的单位。(3)试判断该反应是元反应还是复合反应？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$r=kc(\\mathrm A)c^2(\\mathrm B)$，总级数为3；$k=2.5\\times 10^{-2}\\ \\mathrm{mol^{-2}\\cdot L^2\\cdot s^{-1}}$；该反应是复合反应。",
+    "translation": "",
+    "explanation": "比较实验1、2（$c(\\mathrm B)$、$c(\\mathrm C)$不变，$c(\\mathrm A)$加倍，$r$加倍），$r_1/r_2=1/2=(1/2)^{\\alpha}$，得对A为1级；比较实验2、3（$c(\\mathrm A)$、$c(\\mathrm C)$不变，$c(\\mathrm B)$加倍，$r$变为4倍），得对B为2级；比较实验3、4（$c(\\mathrm A)$、$c(\\mathrm B)$不变，$c(\\mathrm C)$加倍，$r$不变），得对C为0级。故$r=kc(\\mathrm A)c^2(\\mathrm B)$，总级数为$1+2+0=3$。代入实验1数据：$1.0\\times 10^{-4}=k\\times 0.10\\times (0.20)^2$，得$k=2.5\\times 10^{-2}\\ \\mathrm{mol^{-2}\\cdot L^2\\cdot s^{-1}}$。速率方程与化学计量方程不一致（C出现在计量方程中但级数为0），故该反应是复合反应。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q038",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 38,
+    "stem": "在标准状态下，现有下列反应及其有关热力学数据如下：\n$$\\mathrm{MnO(s)+C(s) \\rightarrow Mn(s)+CO(g)}$$\n|  | $\\mathrm{MnO(s)}$ | $\\mathrm{C(s)}$ | $\\mathrm{Mn(s)}$ | $\\mathrm{CO(g)}$ |\n|---|---|---|---|---|\n| $\\Delta_{\\mathrm f}H_{\\mathrm m}^{\\theta}(298\\mathrm K)/\\mathrm{kJ\\cdot mol^{-1}}$ | $-385.2$ | 0 | 0 | $-110.5$ |\n| $\\Delta_{\\mathrm f}G_{\\mathrm m}^{\\theta}(298\\mathrm K)/\\mathrm{kJ\\cdot mol^{-1}}$ | $-362.9$ | 0 | 0 | $-137.3$ |\n试通过计算回答下列问题：(1)在标准状态下，反应能够进行的温度范围是什么？(2)在1700K时，此反应的$K^{\\theta}$为多少？(3)1700K时，CO的分压是多少？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$T\\ge 1667\\mathrm K$；(2)$K^{\\theta}=1.472$；(3)$p(\\mathrm{CO})=147.2\\ \\mathrm{kPa}$。",
+    "translation": "",
+    "explanation": "$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}=-110.5+385.2=274.7\\ \\mathrm{kJ\\cdot mol^{-1}}$，$\\Delta_{\\mathrm r}G_{\\mathrm m}^{\\theta}(298\\mathrm K)=-137.3+362.9=225.6\\ \\mathrm{kJ\\cdot mol^{-1}}$，$\\Delta_{\\mathrm r}S_{\\mathrm m}^{\\theta}=(\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}-\\Delta_{\\mathrm r}G_{\\mathrm m}^{\\theta})/T=(274.7-225.6)\\times 10^3/298=160.8\\ \\mathrm{J\\cdot mol^{-1}\\cdot K^{-1}}$。(1)令$\\Delta_{\\mathrm r}G_{\\mathrm m}^{\\theta}=\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}-T\\Delta_{\\mathrm r}S_{\\mathrm m}^{\\theta}\\le 0$，得$T\\ge 274.7\\times 10^3/160.8=1667\\mathrm K$。(2)$\\Delta_{\\mathrm r}G_{\\mathrm m}^{\\theta}(1700\\mathrm K)=274.7-1700\\times 160.8\\times 10^{-3}=-5.46\\ \\mathrm{kJ\\cdot mol^{-1}}$，由$\\Delta_{\\mathrm r}G_{\\mathrm m}^{\\theta}=-RT\\ln K^{\\theta}$得$K^{\\theta}=1.472$。(3)$K^{\\theta}=p(\\mathrm{CO})/p^{\\theta}$，故$p(\\mathrm{CO})=1.472\\times 100=147.2\\ \\mathrm{kPa}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q039",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 39,
+    "stem": "在50mL浓度为0.200mol/L的$\\mathrm{MgCl_2}$溶液与等体积1.80mol/L的氨水溶液混合。试问在所得到的溶液中加入多少克固体$\\mathrm{NH_4Cl}$才可防止$\\mathrm{Mg(OH)_2}$沉淀生成？（已知：$K_{\\mathrm{sp}}^{\\theta}(\\mathrm{Mg(OH)_2})=5.1\\times 10^{-12}$，$K_b^{\\theta}(\\mathrm{NH_3})=1.80\\times 10^{-5}$，$\\mathrm{NH_4Cl}$的摩尔质量为$53.5\\ \\mathrm{g\\cdot mol^{-1}}$）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "12.37克。",
+    "translation": "",
+    "explanation": "等体积混合后$[\\mathrm{Mg^{2+}}]=0.200/2=0.100\\ \\mathrm{mol/L}$，$[\\mathrm{NH_3}]=1.80/2=0.90\\ \\mathrm{mol/L}$。不生成沉淀要求$[\\mathrm{Mg^{2+}}][\\mathrm{OH^-}]^2\\le K_{\\mathrm{sp}}^{\\theta}$，即$[\\mathrm{OH^-}]\\le (5.1\\times 10^{-12}/0.100)^{1/2}=7.14\\times 10^{-6}\\ \\mathrm{mol/L}$，pOH$=5.146$，pH$=8.85$。按氨缓冲溶液$pH=14+\\lg K_b^{\\theta}-\\lg[c(\\mathrm{NH_4Cl})/0.90]$，即$8.85=(14+\\lg(1.80\\times 10^{-5}))-\\lg[c(\\mathrm{NH_4Cl})/0.90]$，解得$c(\\mathrm{NH_4Cl})=2.313\\ \\mathrm{mol/L}$。溶液总体积0.100L，故$m=2.313\\times 53.5\\times 0.100=12.37\\ \\mathrm g$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-1-q040",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-1",
+    "groupTitle": "期末考试模拟题1",
+    "numberInGroup": 40,
+    "stem": "已知$E^{\\theta}(\\mathrm{MnO_4^-/Mn^{2+}})=1.512\\mathrm V$，$E^{\\theta}(\\mathrm{Fe^{3+}/Fe^{2+}})=0.7690\\mathrm V$，pH=5，$F=96500\\ \\mathrm{C\\cdot mol^{-1}}$，其它均为标准态。用这两个电极组装原电池，试回答：(1)利用能斯特方程计算电极电势。(2)写出原电池的电极反应方程式和电池反应方程式。(3)反应进度为0.100mol时，原电池所做的最大电功是多少？(4)$K^{\\theta}$的值为多少？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$E(\\mathrm{MnO_4^-/Mn^{2+}})=1.0384\\mathrm V$，$E(\\mathrm{Fe^{3+}/Fe^{2+}})=0.7690\\mathrm V$；(2)负极$\\mathrm{Fe^{2+}-e^- \\rightarrow Fe^{3+}}$，正极$\\mathrm{MnO_4^-+8H^++5e^- \\rightarrow Mn^{2+}+4H_2O}$，电池反应$\\mathrm{MnO_4^-+8H^++5Fe^{2+} \\rightarrow Mn^{2+}+5Fe^{3+}+4H_2O}$；(3)$-12.999\\ \\mathrm{kJ}$；(4)$K^{\\theta}=5.67\\times 10^{62}$。",
+    "translation": "",
+    "explanation": "(1)$E(\\mathrm{MnO_4^-/Mn^{2+}})=1.512+\\frac{0.0592}{5}\\lg\\frac{(10^{-5})^8}{1}=1.0384\\mathrm V$，$E(\\mathrm{Fe^{3+}/Fe^{2+}})=E^{\\theta}(\\mathrm{Fe^{3+}/Fe^{2+}})=0.7690\\mathrm V$。(2)$E(\\mathrm{MnO_4^-/Mn^{2+}})>E(\\mathrm{Fe^{3+}/Fe^{2+}})$，故$\\mathrm{MnO_4^-/Mn^{2+}}$为正极，$\\mathrm{Fe^{3+}/Fe^{2+}}$为负极，电极反应与电池反应如答案所示。(3)$W_{\\mathrm{电}}=-z\\cdot\\mathrm{EMF}\\cdot F\\cdot\\Delta\\xi=-5\\times(1.0384-0.7690)\\times 96500\\times 0.100=-12.999\\ \\mathrm{kJ}$。(4)$\\lg K^{\\theta}=zE^{\\theta}/0.0592=5\\times(1.512-0.7690)/0.0592=62.75$，故$K^{\\theta}=5.67\\times 10^{62}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-1.md",
+      "group": "期末考试模拟题1",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q001",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 1,
+    "stem": "凡是中心原子采取$sp^3$杂化轨道成键的分子，其几何构型都是正四面体。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "中心原子采取$sp^3$杂化时，若有孤对电子占据杂化轨道，分子构型就不是正四面体，如$\\mathrm{NH_3}$为三角锥形、$\\mathrm{H_2O}$为V形，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q002",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 2,
+    "stem": "同一周期的元素从左到右半径逐渐减小，第一电离能逐渐增大，因此$I_1(\\mathrm N)<I_1(\\mathrm O)$。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "N的2p轨道为半充满稳定结构，第一电离能反常偏高，实际$I_1(\\mathrm N)>I_1(\\mathrm O)$，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q003",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 3,
+    "stem": "根据稀释定律，在一定温度下，弱酸水溶液加水稀释后，弱酸解离度变大，因此$\\mathrm{H^+}$增大，溶液pH变小。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "加水稀释后弱酸解离度虽增大，但$c(\\mathrm{H^+})$总体减小，溶液pH变大而非变小，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q004",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 4,
+    "stem": "与难挥发非电解质稀溶液相同，电解质稀溶液的沸点上升值与溶液中所含溶质粒子的数目相关。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "沸点上升是依数性，只与溶质粒子的数目有关而与粒子本性无关，电解质稀溶液按解离后的粒子总数计算，同样适用，故该说法正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q005",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 5,
+    "stem": "已知反应$\\mathrm{N_2(g)+2CO_2(g) \\rightarrow 2NO(g)+2CO(g)}$，$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}<0$。则当温度升高时，反应速率常数$k_{正}$增大，$k_{逆}$也增大。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "温度升高时，正、逆反应的速率常数都增大（逆反应速率常数增大得更多），这一结论与反应焓变的符号无关，故该说法正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q006",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 6,
+    "stem": "298K时，已知$E^{\\theta}(\\mathrm{Fe^{3+}/Fe^{2+}})=0.77\\mathrm V$，$E^{\\theta}(\\mathrm{Sn^{4+}/Sn^{2+}})=0.15\\mathrm V$，在标准状态下，反应$2\\mathrm{Fe^{3+}(aq)+Sn^{2+}(aq) \\rightleftharpoons 2Fe^{2+}(aq)+Sn^{4+}(aq)}$可以正向进行。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "$E^{\\theta}(\\mathrm{Fe^{3+}/Fe^{2+}})>E^{\\theta}(\\mathrm{Sn^{4+}/Sn^{2+}})$，$\\mathrm{Fe^{3+}}$可以氧化$\\mathrm{Sn^{2+}}$，该反应的标准电动势$E^{\\theta}=0.77-0.15>0$，正向自发，故该说法正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q007",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 7,
+    "stem": "基态时，某一多电子原子的3p亚层上只有两个电子，根据Pauli不相容原理，这两个电子的自旋相反。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "3p亚层有3个轨道，两个电子应分占不同轨道且自旋平行（洪特规则），自旋相反的说法错误；泡利不相容原理只要求同一轨道内的两个电子自旋相反，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q008",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 8,
+    "stem": "共价键的键矩越大，分子的偶极矩越大。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "分子的偶极矩是各键矩的矢量和，还与分子空间构型有关，如$\\mathrm{CO_2}$键矩大但分子偶极矩为零，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q009",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 9,
+    "stem": "理想情况下，原子晶体中，原子之间以共价键相结合。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "原子晶体（如金刚石、$\\mathrm{SiO_2}$）中原子之间以共价键相结合，故该说法正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q010",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 10,
+    "stem": "在硫酸水溶液中，$\\mathrm{OH^-}$的浓度为零。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "水自身会电离产生$\\mathrm{OH^-}$，任何水溶液中都有$K_{\\mathrm w}=[\\mathrm{H^+}][\\mathrm{OH^-}]$，$[\\mathrm{OH^-}]$不可能为零，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q011",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 11,
+    "stem": "已知$K_a^{\\theta}(\\mathrm{HAc})=1.8\\times 10^{-5}$，在0.10mol·L$^{-1}$的HAc溶液中，加入NaAc(s)，使NaAc的浓度为0.10mol·L$^{-1}$，则溶液的pH值为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "2.89"
+      },
+      {
+        "key": "B",
+        "text": "5.74"
+      },
+      {
+        "key": "C",
+        "text": "4.74"
+      },
+      {
+        "key": "D",
+        "text": "2.72"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "4.74",
+    "translation": "",
+    "explanation": "$c(\\mathrm{HAc})=c(\\mathrm{Ac^-})=0.10\\ \\mathrm{mol\\cdot L^{-1}}$，$pH=pK_a=-\\lg(1.8\\times 10^{-5})=4.74$，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q012",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 12,
+    "stem": "下列量子数组合不合理的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$n=3$，$l=2$，$m=0$，$m_s=\\frac{1}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$n=2$，$l=1$，$m=0$，$m_s=-\\frac{1}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$n=3$，$l=1$，$m=1$，$m_s=\\frac{1}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$n=3$，$l=0$，$m=-1$，$m_s=\\frac{1}{2}$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$n=3$，$l=0$，$m=-1$，$m_s=\\frac{1}{2}$",
+    "translation": "",
+    "explanation": "磁量子数须满足$|m|\\le l$。D中$l=0$时$m$只能为0，$m=-1$违反该规则，故D不合理。A、B、C均满足$n$、$l$、$m$、$m_s$的取值规则，选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q013",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 13,
+    "stem": "已知25℃时，$K_{\\mathrm{sp}}^{\\theta}(\\mathrm{Ag_2CrO_4})=1.1\\times 10^{-12}$，其饱和溶液中$c(\\mathrm{Ag^+})$为（ ）（单位：mol/L）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$6.5\\times 10^{-5}$"
+      },
+      {
+        "key": "B",
+        "text": "$1.05\\times 10^{-6}$"
+      },
+      {
+        "key": "C",
+        "text": "$1.3\\times 10^{-4}$"
+      },
+      {
+        "key": "D",
+        "text": "$7.4\\times 10^{-5}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$1.3\\times 10^{-4}$",
+    "translation": "",
+    "explanation": "设$\\mathrm{Ag_2CrO_4}$的溶解度为$s\\ \\mathrm{mol/L}$，则$K_{\\mathrm{sp}}^{\\theta}=(2s)^2\\cdot s=4s^3=1.1\\times 10^{-12}$，解得$s=6.5\\times 10^{-5}$，$c(\\mathrm{Ag^+})=2s=1.3\\times 10^{-4}\\ \\mathrm{mol/L}$，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q014",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 14,
+    "stem": "根据分子轨道理论，下列分子或离子稳定性排序正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\mathrm{O_2<O_2^+<O_2^-}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\mathrm{O_2^-<O_2<O_2^+}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\mathrm{O_2<O_2^-<O_2^+}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\mathrm{O_2^-<O_2^+<O_2}$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\mathrm{O_2^-<O_2<O_2^+}$",
+    "translation": "",
+    "explanation": "$\\mathrm{O_2^-}$、$\\mathrm{O_2}$、$\\mathrm{O_2^+}$的键级分别为1.5、2.0、2.5，键级越大越稳定，故稳定性$\\mathrm{O_2^-<O_2<O_2^+}$，选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q015",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 15,
+    "stem": "下列电子构型中，不属于基态电子构型的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1\\mathrm s^22\\mathrm s^22\\mathrm p^4$"
+      },
+      {
+        "key": "B",
+        "text": "$1\\mathrm s^22\\mathrm s^22\\mathrm p^63\\mathrm s^14\\mathrm s^1$"
+      },
+      {
+        "key": "C",
+        "text": "$1\\mathrm s^22\\mathrm s^22\\mathrm p^63\\mathrm s^23\\mathrm p^64\\mathrm s^1$"
+      },
+      {
+        "key": "D",
+        "text": "$1\\mathrm s^22\\mathrm s^2$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$1\\mathrm s^22\\mathrm s^22\\mathrm p^63\\mathrm s^14\\mathrm s^1$",
+    "translation": "",
+    "explanation": "B中3s只填1个电子就填充能量更高的4s，违反能量最低原理，属于激发态。A为O的基态，C为K的基态，D为Be的基态，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q016",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 16,
+    "stem": "已知$K_a^{\\theta}(\\mathrm{HAc})=1.8\\times 10^{-5}$，$K_b^{\\theta}(\\mathrm{NH_3\\cdot H_2O})=1.8\\times 10^{-5}$，$K_{a1}^{\\theta}(\\mathrm{H_3PO_4})=6.9\\times 10^{-3}$，$K_{a2}^{\\theta}(\\mathrm{H_3PO_4})=6.2\\times 10^{-8}$，$K_{a3}^{\\theta}(\\mathrm{H_3PO_4})=4.8\\times 10^{-13}$，欲配制pH=7.0的缓冲溶液，下列缓冲对合适的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "HAc—NaAc"
+      },
+      {
+        "key": "B",
+        "text": "$\\mathrm{NH_3\\cdot H_2O}$—$\\mathrm{NH_4Cl}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\mathrm{H_3PO_4}$—$\\mathrm{NaH_2PO_4}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\mathrm{NaH_2PO_4}$—$\\mathrm{Na_2HPO_4}$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\mathrm{NaH_2PO_4}$—$\\mathrm{Na_2HPO_4}$",
+    "translation": "",
+    "explanation": "$pK_{a2}(\\mathrm{H_3PO_4})=-\\lg(6.2\\times 10^{-8})=7.21$，其缓冲范围（6.21～8.21）覆盖pH=7.0。A的$pK_a=4.74$，B对应$\\mathrm{NH_4^+}$的$pK_a=9.25$，C的$pK_{a1}=2.16$，缓冲范围都不覆盖7.0，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q017",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 17,
+    "stem": "已知在相同温度下，下列反应的标准平衡常数：$4\\mathrm{HCl(g)+O_2(g) \\rightleftharpoons 2Cl_2(g)+2H_2O(g)}$…$K_1^{\\theta}$；$2\\mathrm{HCl(g)+\\frac{1}{2}O_2(g) \\rightleftharpoons Cl_2(g)+H_2O(g)}$…$K_2^{\\theta}$；$\\frac{1}{2}\\mathrm{Cl_2(g)+\\frac{1}{2}H_2O(g) \\rightleftharpoons HCl(g)+\\frac{1}{4}O_2(g)}$…$K_3^{\\theta}$，则$K_1^{\\theta}$，$K_2^{\\theta}$和$K_3^{\\theta}$之间关系正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$K_1^{\\theta}=(K_2^{\\theta})^2$，$K_1^{\\theta}=1/(K_3^{\\theta})^4$"
+      },
+      {
+        "key": "B",
+        "text": "$K_1^{\\theta}=(K_2^{\\theta})^2$，$K_3^{\\theta}=\\frac{1}{2}K_2^{\\theta}$"
+      },
+      {
+        "key": "C",
+        "text": "$K_1^{\\theta}=2K_2^{\\theta}$，$K_1^{\\theta}=1/(K_3^{\\theta})^4$"
+      },
+      {
+        "key": "D",
+        "text": "$K_1^{\\theta}=2K_2^{\\theta}$，$K_3^{\\theta}=\\frac{1}{2}K_2^{\\theta}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$K_1^{\\theta}=(K_2^{\\theta})^2$，$K_1^{\\theta}=1/(K_3^{\\theta})^4$",
+    "translation": "",
+    "explanation": "反应1相当于2倍的反应2，故$K_1^{\\theta}=(K_2^{\\theta})^2$；反应3相当于$-\\frac{1}{4}$倍的反应1，故$K_3^{\\theta}=(K_1^{\\theta})^{-1/4}$，即$K_1^{\\theta}=1/(K_3^{\\theta})^4$，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q018",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 18,
+    "stem": "等体积混合下列溶液得到的溶液最适合做缓冲溶液的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.1mol·L$^{-1}$ NaOH溶液+0.1mol·L$^{-1}$ $\\mathrm{NH_4Cl}$溶液混合"
+      },
+      {
+        "key": "B",
+        "text": "0.1mol·L$^{-1}$ HCl溶液+0.1mol·L$^{-1}$ NaAc溶液混合"
+      },
+      {
+        "key": "C",
+        "text": "0.1mol·L$^{-1}$ NaOH溶液+0.1mol·L$^{-1}$ HAc溶液混合"
+      },
+      {
+        "key": "D",
+        "text": "0.1mol·L$^{-1}$ HCl溶液+0.2mol·L$^{-1}$ NaAc溶液混合"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "0.1mol·L$^{-1}$ HCl溶液+0.2mol·L$^{-1}$ NaAc溶液混合",
+    "translation": "",
+    "explanation": "D中HCl与一半的NaAc反应生成HAc，混合后HAc与NaAc等量共存，构成缓冲溶液。A等量反应后只剩$\\mathrm{NH_3\\cdot H_2O}$（无共轭酸），B等量反应后只剩HAc（无共轭碱），C等量反应后只剩NaAc（无共轭酸），都不能构成缓冲溶液，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q019",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 19,
+    "stem": "下列关于金属晶体的描述不正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "金属晶体中，金属键具有方向性"
+      },
+      {
+        "key": "B",
+        "text": "具有体心立方结构的金属晶体，每个原子的配位数为8"
+      },
+      {
+        "key": "C",
+        "text": "对六方最密堆积的金属晶体来说，每个原子的配位数为12"
+      },
+      {
+        "key": "D",
+        "text": "金属晶体中自由电子的存在导致金属的导热性良好"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "金属晶体中，金属键具有方向性。",
+    "translation": "",
+    "explanation": "金属键没有方向性和饱和性，故A不正确。体心立方配位数为8、六方最密堆积配位数为12正确；自由电子是金属导热、导电的原因，D正确。题干问不正确的是，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q020",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 20,
+    "stem": "下列关于催化反应和催化剂的描述正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "①③④"
+      },
+      {
+        "key": "B",
+        "text": "①②③④"
+      },
+      {
+        "key": "C",
+        "text": "②③④"
+      },
+      {
+        "key": "D",
+        "text": "②④⑤"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "①③④",
+    "translation": "",
+    "explanation": "①正确，催化剂改变反应途径、降低活化能、增大活化分子分数；②错误，催化剂参与反应但不被消耗；③正确，催化剂需要适宜的温度等条件才能表现活性；④正确，催化剂不改变反应的始末态和平衡；⑤错误，催化剂提高速率的原因是降低活化能，而非使反应级数增大。故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q021",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 21,
+    "stem": "下列现象中，与溶液的依数性相关的有（ ）（多选）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "花苗施肥过多，出现了“浓肥烧死苗”的现象"
+      },
+      {
+        "key": "B",
+        "text": "利用冰盐混合物来获得更低的温度"
+      },
+      {
+        "key": "C",
+        "text": "冬季海水不易结冰"
+      },
+      {
+        "key": "D",
+        "text": "在海拔高的高原地区，水的沸点低于100℃"
+      }
+    ],
+    "answerKey": "ABC",
+    "answerText": "花苗施肥过多烧苗；冰盐混合物获得低温；冬季海水不易结冰",
+    "translation": "",
+    "explanation": "A与渗透压有关：外界溶液浓度过高，植物细胞失水而烧苗；B、C与凝固点降低有关：冰盐混合物凝固点低于0℃，海水因含盐凝固点降低而不易结冰。D是外界大气压降低所致，与溶液的依数性无关，故选ABC。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q022",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 22,
+    "stem": "下列分子或离子中，具有顺磁性的是（ ）（多选）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\mathrm{H_2^+}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\mathrm{N_2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\mathrm{O_2^{2-}}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\mathrm{N_2^+}$"
+      }
+    ],
+    "answerKey": "AD",
+    "answerText": "$\\mathrm{H_2^+}$；$\\mathrm{N_2^+}$",
+    "translation": "",
+    "explanation": "$\\mathrm{H_2^+}$只有1个电子、$\\mathrm{N_2^+}$有未成对电子，两者都被磁场吸引，具顺磁性；$\\mathrm{N_2}$和$\\mathrm{O_2^{2-}}$的电子全部成对，具反磁性，故选AD。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q023",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 23,
+    "stem": "下列关于共价键性质的叙述正确的是（ ）（多选）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "相同原子间双键的键能等于单键键能的二倍"
+      },
+      {
+        "key": "B",
+        "text": "对于双原子分子来说，键能等于键解离能"
+      },
+      {
+        "key": "C",
+        "text": "键长越短的共价键，其键能也一定越大"
+      },
+      {
+        "key": "D",
+        "text": "$\\mathrm{CH_4}$分子中，C—H键的键能等于所有键解离能的平均值"
+      }
+    ],
+    "answerKey": "BD",
+    "answerText": "对于双原子分子键能等于键解离能；甲烷中C—H键能等于各键解离能的平均值",
+    "translation": "",
+    "explanation": "A错误，双键键能小于单键键能的二倍（如C=C键能615kJ/mol，小于C—C键能347kJ/mol的二倍）；B正确，双原子分子只有一根键，键能即键解离能；C错误，键长与键能没有严格对应关系（如F—F键长短但键能小）；D正确，多原子分子中键能定义为各键解离能的平均值，故选BD。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q024",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 24,
+    "stem": "$\\mathrm{K[PtCl_3NH_3]}$的名称是（ ），中心离子为（ ），配位数为（ ），配体为（ ）和（ ）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "三氯·氨合铂(II)酸钾；$\\mathrm{Pt^{2+}}$；4；$\\mathrm{Cl^-}$和$\\mathrm{NH_3}$",
+    "translation": "",
+    "explanation": "内界$[\\mathrm{PtCl_3(NH_3)}]^-$为配阴离子，Pt的氧化数为+2，命名为三氯·氨合铂(II)酸钾；中心离子为$\\mathrm{Pt^{2+}}$；配体为3个$\\mathrm{Cl^-}$和1个$\\mathrm{NH_3}$，配位数为4。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q025",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 25,
+    "stem": "按能量升高顺序排列下列原子轨道（用“=”或“<”排列）：1s，2s，2p，3s，3p，3d，4d。(1)核外只有一个电子的氢原子（ ）。(2)多电子原子（ ）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$1\\mathrm s<2\\mathrm s=2\\mathrm p<3\\mathrm s=3\\mathrm p=3\\mathrm d<4\\mathrm d$；(2)$1\\mathrm s<2\\mathrm s<2\\mathrm p<3\\mathrm s<3\\mathrm p<3\\mathrm d<4\\mathrm d$",
+    "translation": "",
+    "explanation": "单电子体系的轨道能量只与$n$有关，相同$n$的不同$l$轨道能量相等；多电子原子中$l$不同能量也不同，按能级交错顺序为$1\\mathrm s<2\\mathrm s<2\\mathrm p<3\\mathrm s<3\\mathrm p<3\\mathrm d<4\\mathrm d$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q026",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 26,
+    "stem": "基态电子构型为$3d^{10}4s^2$的元素位于元素周期表的（ ）周期（ ）族（ ）区。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "四；IIB；ds",
+    "translation": "",
+    "explanation": "电子构型$3d^{10}4s^2$对应Zn，最高能级组数为4，属第四周期；价电子数为12（$3d^{10}4s^2$），属第IIB族；最后一个电子填入d轨道，位于ds区。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q027",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 27,
+    "stem": "已知298K时，$E^{\\theta}(\\mathrm{MnO_4^-/Mn^{2+}})=1.512\\mathrm V$，溶液pH=2，溶液中的其它离子处于标准态，则$E(\\mathrm{MnO_4^-/Mn^{2+}})$为（ ）V。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "1.323V",
+    "translation": "",
+    "explanation": "电极反应$\\mathrm{MnO_4^-+8H^++5e^- \\rightarrow Mn^{2+}+4H_2O}$，由能斯特方程$E=1.512+\\frac{0.0592}{5}\\lg\\frac{(10^{-2})^8}{1}=1.512-0.189=1.323\\mathrm V$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q028",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 28,
+    "stem": "一个基态原子中，量子数为$n=3$，$l=2$，$m=0$时，所允许的电子数最多是（ ）个。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "2个",
+    "translation": "",
+    "explanation": "一组$n$、$l$、$m$量子数确定一个原子轨道，一个轨道最多容纳2个自旋相反的电子，故最多2个。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q029",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 29,
+    "stem": "已知：$E^{\\theta}(\\mathrm{PbO_2/Pb^{2+}})=1.458\\mathrm V$，$E^{\\theta}(\\mathrm{Cl_2/Cl^-})=1.36\\mathrm V$，$E^{\\theta}(\\mathrm{Fe^{3+}/Fe^{2+}})=0.769\\mathrm V$。在标准状态下，上述三种物质中，最强氧化剂是（ ），最强还原剂是（ ）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\mathrm{PbO_2}$；$\\mathrm{Fe^{2+}}$",
+    "translation": "",
+    "explanation": "标准电极电势越大，氧化型物质的氧化性越强，还原型物质的还原性越弱。$E^{\\theta}(\\mathrm{PbO_2/Pb^{2+}})$最大，故最强氧化剂是$\\mathrm{PbO_2}$；$E^{\\theta}(\\mathrm{Fe^{3+}/Fe^{2+}})$最小，故最强还原剂是$\\mathrm{Fe^{2+}}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q030",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 30,
+    "stem": "分子晶体的特征之一是分子间作用力很（ ）（填强或弱），所以其熔点、沸点相对较（ ）（填高或低）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "弱；低",
+    "translation": "",
+    "explanation": "分子晶体靠分子间作用力结合，分子间作用力很弱，破坏它所需能量少，故熔点、沸点相对较低。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q031",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 31,
+    "stem": "根据能带理论，绝缘体如金刚石的价带中能量最高轨道与能带中能量最低轨道之间的能量差即带隙非常（ ）（填写“大”或者“小”）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "大",
+    "translation": "",
+    "explanation": "绝缘体（如金刚石）价带顶与空带（导带）底之间的禁带宽度（带隙）非常大，电子难以跃迁到空带，故不导电。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q032",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 32,
+    "stem": "$\\mathrm{K^+}$，$\\mathrm{Sc^{3+}}$，$\\mathrm{Br^-}$和$\\mathrm{Ti^{4+}}$的离子半径由大到小的顺序为（ ）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\mathrm{Br^->K^+>Sc^{3+}>Ti^{4+}}$",
+    "translation": "",
+    "explanation": "$\\mathrm{Br^-}$为阴离子，半径最大；$\\mathrm{K^+}$、$\\mathrm{Sc^{3+}}$、$\\mathrm{Ti^{4+}}$核外电子层结构相似，核电荷越大半径越小，故$\\mathrm{K^+>Sc^{3+}>Ti^{4+}}$，合在一起为$\\mathrm{Br^->K^+>Sc^{3+}>Ti^{4+}}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q033",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 33,
+    "stem": "在$T=298\\mathrm K$，$p=101.325\\mathrm{kPa}$下，如下反应：$2\\mathrm{N_2O(g) \\rightarrow 2N_2(g)+O_2(g)}$，$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}=-164.1\\ \\mathrm{kJ/mol}$，$E_a(\\text{正})=240\\ \\mathrm{kJ/mol}$，(a)如果反应温度提高，该反应速率常数$k$（ ）（填变大变小，不变），该反应平衡常数$K^{\\theta}$（ ）。(b)该逆反应的活化能$E_a(\\text{逆})=$（ ）kJ/mol。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "变大；变小；404.1",
+    "translation": "",
+    "explanation": "(a)温度升高时反应速率常数变大；该反应放热，升温使平衡逆向移动，平衡常数$K^{\\theta}$变小。(b)$E_a(\\text{逆})=E_a(\\text{正})-\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}=240-(-164.1)=404.1\\ \\mathrm{kJ/mol}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q034",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 34,
+    "stem": "在一定温度下，假设反应$\\mathrm{A+B \\rightarrow C+D}$，经过以下两个元反应完成：①$\\mathrm{A+A \\rightarrow C+E}$（慢）；②$\\mathrm{E+B \\rightarrow D+A}$（快）。则该反应的速率方程为（ ），反应的反应总级数为（ ），若A的浓度增加到原来的2倍，B的浓度减少到原来的$\\frac{1}{2}$，则其反应速率将是原来的（ ）倍。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$r=kc^2(\\mathrm A)$；2；4",
+    "translation": "",
+    "explanation": "慢步骤①决定总反应速率，故$r=kc^2(\\mathrm A)$，反应总级数为2；A浓度加倍则速率变为$2^2=4$倍，B不出现在速率方程中，其浓度变化不影响速率。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q035",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 35,
+    "stem": "按沸点由低到高的顺序依次排列下列各物质CO，Ne，HF，并说明理由。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "沸点由低到高为Ne<CO<HF。",
+    "translation": "",
+    "explanation": "三者都是分子晶体，沸点高低取决于分子间作用力。HF分子间除范德华力外还存在氢键，沸点最高；CO是极性分子且相对分子质量大于Ne，分子间作用力（色散力）比Ne大，沸点高于Ne。故沸点由低到高为Ne<CO<HF。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q036",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 36,
+    "stem": "已知$\\mathrm{Cu^+}$与$\\mathrm{Na^+}$半径相近，试判断CuCl，NaCl的熔点高低，并解释其熔点差别原因。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "熔点CuCl<NaCl。",
+    "translation": "",
+    "explanation": "$\\mathrm{Cu^+}$的电子构型为$3d^{10}$（18电子构型），$\\mathrm{Na^+}$为$2s^22p^6$（8电子构型），两者都是+1价且半径相近；18电子离子的极化能力更强，导致CuCl中含有较多共价成分，熔点比NaCl低。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q037",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 37,
+    "stem": "实验测得配合物$[\\mathrm{NiCl_4}]^{2-}$的磁矩$\\mu=2.83\\ \\mathrm{B.M.}$，根据价键理论推测此配合物中心原子的杂化轨道类型，配合物的自旋状态及空间构型。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "中心原子sp³杂化，高自旋（外轨型），空间构型为正四面体。",
+    "translation": "",
+    "explanation": "由$\\mu=\\sqrt{n(n+2)}=2.83\\ \\mathrm{B.M.}$得未成对电子数$n=2$。$\\mathrm{Ni^{2+}}$为$3d^8$，2个未成对电子说明3d电子未重排，以4s和4p轨道进行sp³杂化成键，为高自旋外轨型配合物，空间构型为正四面体。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q038",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 38,
+    "stem": "试用价层电子对互斥理论判断$\\mathrm{PCl_4^+}$和$\\mathrm{NF_3}$的空间构型，并根据杂化轨道理论指出它们的杂化类型。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\mathrm{PCl_4^+}$为正四面体形，sp³等性杂化；$\\mathrm{NF_3}$为三角锥形，sp³不等性杂化。",
+    "translation": "",
+    "explanation": "$\\mathrm{PCl_4^+}$中心电子对数$=(5+4-1)/2=4$，等于配体数，无孤对电子，空间构型为正四面体，sp³等性杂化。$\\mathrm{NF_3}$中心电子对数$=(5+3)/2=4$，配体数为3，有1对孤对电子，空间构型为三角锥形，sp³不等性杂化。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q039",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 39,
+    "stem": "在1.0L含有0.20mol·L$^{-1}$ $\\mathrm{Ag^+}$和0.20mol·L$^{-1}$ $\\mathrm{Pb^{2+}}$的混合溶液中，逐滴加入$\\mathrm{Na_2SO_4}$溶液（忽略体积变化），通过计算说明：(1)哪一种沉淀先生成？(2)$\\mathrm{Ag^+}$和$\\mathrm{Pb^{2+}}$能否通过分步沉淀得到完全分离？$K_{\\mathrm{sp}}^{\\theta}(\\mathrm{Ag_2SO_4})=1.2\\times 10^{-5}$，$K_{\\mathrm{sp}}^{\\theta}(\\mathrm{PbSO_4})=1.8\\times 10^{-8}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$\\mathrm{PbSO_4}$先沉淀；(2)不能通过分步沉淀得到完全分离。",
+    "translation": "",
+    "explanation": "(1)$\\mathrm{Ag_2SO_4}$开始沉淀所需$c(\\mathrm{SO_4^{2-}})=K_{\\mathrm{sp}}^{\\theta}/c^2(\\mathrm{Ag^+})=1.2\\times 10^{-5}/0.04=3.0\\times 10^{-4}\\ \\mathrm{mol/L}$；$\\mathrm{PbSO_4}$开始沉淀所需$c(\\mathrm{SO_4^{2-}})=K_{\\mathrm{sp}}^{\\theta}/c(\\mathrm{Pb^{2+}})=1.8\\times 10^{-8}/0.2=9\\times 10^{-8}\\ \\mathrm{mol/L}$。后者小得多，故$\\mathrm{PbSO_4}$先沉淀。(2)当$\\mathrm{Ag_2SO_4}$开始沉淀时，$c(\\mathrm{Pb^{2+}})=1.8\\times 10^{-8}/(3.0\\times 10^{-4})=6.0\\times 10^{-5}\\ \\mathrm{mol/L}>1.0\\times 10^{-5}\\ \\mathrm{mol/L}$，$\\mathrm{Pb^{2+}}$沉淀不完全，故两者不能通过分步沉淀得到完全分离。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q040",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 40,
+    "stem": "在标准状态下，已知反应及热力学数据如下（$R=8.314\\ \\mathrm{J\\cdot mol^{-1}\\cdot K^{-1}}$）：\n$$\\mathrm{ZnCO_3(s) \\rightarrow ZnO(s)+CO_2(g)}$$\n|  | $\\mathrm{ZnCO_3(s)}$ | $\\mathrm{ZnO(s)}$ | $\\mathrm{CO_2(g)}$ |\n|---|---|---|---|\n| $\\Delta_{\\mathrm f}H_{\\mathrm m}^{\\theta}(298\\mathrm K)/\\mathrm{kJ\\cdot mol^{-1}}$ | $-812.78$ | $-348.28$ | $-393.51$ |\n| $S_{\\mathrm m}^{\\theta}(298\\mathrm K)/\\mathrm{J\\cdot K^{-1}\\cdot mol^{-1}}$ | 82.4 | 43.64 | 213.74 |\n试通过计算回答问题：(1)在标准状态下，298K时，反应能否正向进行？(2)在标准状态下，反应能够进行的最低温度是多少？(3)在600K时，反应的$K^{\\theta}$是多少？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)不能正向进行；(2)最低温度为405.7K；(3)$K^{\\theta}=911.79$。",
+    "translation": "",
+    "explanation": "$\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}=-(348.28+393.51)+812.78=70.99\\ \\mathrm{kJ\\cdot mol^{-1}}$，$\\Delta_{\\mathrm r}S_{\\mathrm m}^{\\theta}=213.74+43.64-82.4=174.98\\ \\mathrm{J\\cdot mol^{-1}\\cdot K^{-1}}$。(1)$\\Delta_{\\mathrm r}G_{\\mathrm m}^{\\theta}(298\\mathrm K)=70.99-174.98\\times 298\\times 10^{-3}=18.85\\ \\mathrm{kJ\\cdot mol^{-1}}>0$，故298K时反应不能正向自发进行。(2)令$\\Delta_{\\mathrm r}G_{\\mathrm m}^{\\theta}=\\Delta_{\\mathrm r}H_{\\mathrm m}^{\\theta}-T\\Delta_{\\mathrm r}S_{\\mathrm m}^{\\theta}\\le 0$，得$T\\ge 70.99\\times 10^3/174.98=405.7\\mathrm K$。(3)$\\Delta_{\\mathrm r}G_{\\mathrm m}^{\\theta}(600\\mathrm K)=70.99-174.98\\times 600\\times 10^{-3}=-33.998\\ \\mathrm{kJ\\cdot mol^{-1}}$，由$\\Delta_{\\mathrm r}G_{\\mathrm m}^{\\theta}=-RT\\ln K^{\\theta}$得$\\ln K^{\\theta}=33998/(8.314\\times 600)=6.815$，故$K^{\\theta}=911.79$。注：原卷表格第二行表头误写作$\\Delta_{\\mathrm r}S_{\\mathrm m}^{\\theta}$，表中数据实为各物质的标准摩尔熵$S_{\\mathrm m}^{\\theta}$，此处按正确含义转写。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-chemistry-mock-2-q041",
+    "category": "freshman-chemistry",
+    "groupId": "freshman-chemistry-mock-2",
+    "groupTitle": "期末考试模拟题2",
+    "numberInGroup": 41,
+    "stem": "在298K时，由电对($\\mathrm{Cu^{2+}/Cu}$)与电对($\\mathrm{Ag^+/Ag}$)组成原电池，电池反应为：$\\mathrm{Cu(s)+2Ag^+(aq) \\rightleftharpoons Cu^{2+}(aq)+2Ag}$。已知：$c(\\mathrm{Ag^+})=0.01\\ \\mathrm{mol\\cdot L^{-1}}$，$c(\\mathrm{Cu^{2+}})=0.01\\ \\mathrm{mol/L}$，$E^{\\theta}(\\mathrm{Ag^+/Ag})=0.7996\\mathrm V$，$E^{\\theta}(\\mathrm{Cu^{2+}/Cu})=0.3419\\mathrm V$，$F=96500\\ \\mathrm{C\\cdot mol^{-1}}$。试回答以下问题：(1)分别计算上述原电池两极电极电势，并写出该电池符号。(2)上述原电池的电动势是多少？(3)当反应进度为1mol时，上述原电池所能做的最大电功是多少？(4)计算上述电池反应的标准平衡常数$K^{\\theta}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$E_+=0.6812\\mathrm V$，$E_-=0.2827\\mathrm V$，电池符号为(-)$\\mathrm{Cu(s)|Cu^{2+}}(0.01\\mathrm{mol/L})\\Vert\\mathrm{Ag^+}(0.01\\mathrm{mol/L})\\mathrm{|Ag(s)}$(+)；(2)电动势为0.3985V；(3)最大电功为$-76.9105\\ \\mathrm{kJ}$；(4)$K^{\\theta}=3.05\\times 10^{15}$。",
+    "translation": "",
+    "explanation": "(1)正极（银电极）：$E_+=0.7996-0.0592\\lg\\frac{1}{0.01}=0.6812\\mathrm V$；负极（铜电极）：$E_-=0.3419-\\frac{0.0592}{2}\\lg\\frac{1}{0.01}=0.2827\\mathrm V$；电池符号为(-)$\\mathrm{Cu(s)|Cu^{2+}}(0.01\\mathrm{mol/L})\\Vert\\mathrm{Ag^+}(0.01\\mathrm{mol/L})\\mathrm{|Ag(s)}$(+)。(2)电动势$\\mathrm{EMF}=E_+-E_-=0.6812-0.2827=0.3985\\mathrm V$。(3)$W=-z\\cdot\\mathrm{EMF}\\cdot F\\cdot\\Delta\\xi=-2\\times 0.3985\\times 96500\\times 1=-76.9105\\ \\mathrm{kJ}$。(4)$\\ln K^{\\theta}=\\frac{zF}{RT}E^{\\theta}=\\frac{2\\times 96500\\times(0.7996-0.3419)}{8.314\\times 298}=35.654$，故$K^{\\theta}=3.05\\times 10^{15}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "mock-2.md",
+      "group": "期末考试模拟题2",
+      "position": 41
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

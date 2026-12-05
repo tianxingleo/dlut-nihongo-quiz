@@ -1,0 +1,27 @@
+{
+  "category": "general-lingshui-compiler",
+  "papers": [
+    "exam-2009",
+    "exam-2015",
+    "exam-2019",
+    "exam-2022",
+    "exam-2025"
+  ],
+  "questions": 170,
+  "groups": [
+    "2009年期末真题（A卷）",
+    "2015年期末真题（A卷）",
+    "2019年期末真题（B卷）",
+    "2022年期末真题（手写还原版）",
+    "2025年编译技术真题（A卷）"
+  ],
+  "questionTypes": {
+    "single": 69,
+    "multi": 7,
+    "judgement": 0,
+    "fill": 94
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:32:15.395Z"
+}

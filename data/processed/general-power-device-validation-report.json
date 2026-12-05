@@ -1,0 +1,19 @@
+{
+  "category": "general-power-device",
+  "papers": [
+    "hw-2025"
+  ],
+  "questions": 3,
+  "groups": [
+    "2025 年平时作业"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 3
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:58.380Z"
+}

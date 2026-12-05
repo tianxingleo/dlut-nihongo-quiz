@@ -1,0 +1,23 @@
+{
+  "category": "freshman-english-2",
+  "papers": [
+    "vocab-test-1",
+    "vocab-test-2",
+    "vocab-test-3"
+  ],
+  "questions": 90,
+  "groups": [
+    "第一次单词检测",
+    "第二次单词检测",
+    "第三次单词检测"
+  ],
+  "questionTypes": {
+    "single": 90,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 0
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:36.450Z"
+}

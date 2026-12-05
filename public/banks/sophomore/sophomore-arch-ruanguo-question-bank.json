@@ -11604,5 +11604,2498 @@
     "status": "ready",
     "explanationSource": "printed",
     "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q001",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 1,
+    "stem": "（E21M 二11）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(11) 計算機を構成するもののうち、回路や装置などのように物理的な実体を持つもの。",
+    "options": [
+      {
+        "key": "A",
+        "text": "アプリケーション"
+      },
+      {
+        "key": "B",
+        "text": "プログラム"
+      },
+      {
+        "key": "C",
+        "text": "ソフトウェア"
+      },
+      {
+        "key": "D",
+        "text": "ハードウェア"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "ハードウェア",
+    "translation": "",
+    "explanation": "有物理实体的电路装置部分属于硬件。アプリケーション是应用软件，プログラム是程序，ソフトウェア是软件总称，都是无实体的软件侧概念。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q002",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 2,
+    "stem": "（E21M 二13）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(13) 計算機の五大装置のうち、演算と制御を担当するもの。",
+    "options": [
+      {
+        "key": "A",
+        "text": "CPU"
+      },
+      {
+        "key": "B",
+        "text": "キーボード"
+      },
+      {
+        "key": "C",
+        "text": "ディスプレイ"
+      },
+      {
+        "key": "D",
+        "text": "メモリ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "CPU",
+    "translation": "",
+    "explanation": "五大装置中兼管运算与控制的是中央处理器。キーボード是输入装置，ディスプレイ是输出装置，メモリ是记忆装置。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q003",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 3,
+    "stem": "（E21M 二14）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(14) CPU が一定時間内に行った作業量。",
+    "options": [
+      {
+        "key": "A",
+        "text": "応答時間"
+      },
+      {
+        "key": "B",
+        "text": "スループット"
+      },
+      {
+        "key": "C",
+        "text": "クロック周波数"
+      },
+      {
+        "key": "D",
+        "text": "CPI"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "スループット",
+    "translation": "",
+    "explanation": "单位时间内完成的工作量称为吞吐量。応答時間表示任务时长，クロック周波数是每秒周期数，CPI是每条指令的周期数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q004",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 4,
+    "stem": "（E26 四1）以下の各問に答えよ。\nクロックサイクル時間が0.5n(nano, ナノ)秒のときのクロック周波数は(1)Hz である。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$2\\times 10^9$ Hz",
+    "translation": "",
+    "explanation": "频率是周期的倒数：$f=1/T=1/(0.5\\times 10^{-9})=2\\times 10^9$ Hz。计算前先把0.5纳秒统一为秒。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q005",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 5,
+    "stem": "（E21M 二15）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(15) CPU における1 秒あたりのクロック数。",
+    "options": [
+      {
+        "key": "A",
+        "text": "CPU 時間"
+      },
+      {
+        "key": "B",
+        "text": "スループット"
+      },
+      {
+        "key": "C",
+        "text": "クロック周波数"
+      },
+      {
+        "key": "D",
+        "text": "CPI"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "クロック周波数",
+    "translation": "",
+    "explanation": "每秒时钟数即时钟频率。CPU 時間是处理器工作时间，スループット是吞吐量，CPI是每条指令的周期数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q006",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 6,
+    "stem": "（E26 四2）以下の各問に答えよ。同じ命令セットアーキテクチャを実現した計算機A と計算機B の2 種類の計算機があるとする。クロック・サイクル時間は、計算機A が(2)ps、計算機B が300ps である。また、プログラムX でのCPI は、計算機A が4、計算機B が(3)である。プログラムX を実行するとき、1 命令の時間は、計算機A が1200ps、計算機B が600ps である。計算機A は計算機B より(4)倍遅い。空欄(2)を回答せよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "300ps",
+    "translation": "",
+    "explanation": "一条指令的时间等于CPI乘周期。A 的CPI为4、每条指令1200ps，故周期为$1200/4=300$ps。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q007",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 7,
+    "stem": "（E26 四3）以下の各問に答えよ。同じ命令セットアーキテクチャを実現した計算機A と計算機B の2 種類の計算機があるとする。クロック・サイクル時間は、計算機A が(2)ps、計算機B が300ps である。また、プログラムX でのCPI は、計算機A が4、計算機B が(3)である。プログラムX を実行するとき、1 命令の時間は、計算機A が1200ps、計算機B が600ps である。計算機A は計算機B より(4)倍遅い。空欄(3)を回答せよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "2",
+    "translation": "",
+    "explanation": "计算机B的周期为300ps、每条指令600ps，故CPI为$600/300=2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q008",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 8,
+    "stem": "（E26 四4）以下の各問に答えよ。同じ命令セットアーキテクチャを実現した計算機A と計算機B の2 種類の計算機があるとする。クロック・サイクル時間は、計算機A が(2)ps、計算機B が300ps である。また、プログラムX でのCPI は、計算機A が4、計算機B が(3)である。プログラムX を実行するとき、1 命令の時間は、計算機A が1200ps、計算機B が600ps である。計算機A は計算機B より(4)倍遅い。空欄(4)を回答せよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "2",
+    "translation": "",
+    "explanation": "指令数相同时，A 每条指令1200ps，B 每条600ps，A 用时为B 的$1200/600=2$倍。“慢多少倍”用较长时间除以较短时间，不要忽略CPI差别只比较频率。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q009",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 9,
+    "stem": "（E21M 二16）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(16) 1 秒間に可能な浮動小数点数の演算の回数。",
+    "options": [
+      {
+        "key": "A",
+        "text": "DROPS"
+      },
+      {
+        "key": "B",
+        "text": "MIPS"
+      },
+      {
+        "key": "C",
+        "text": "FLOPS"
+      },
+      {
+        "key": "D",
+        "text": "BLOBS"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "FLOPS",
+    "translation": "",
+    "explanation": "每秒浮点运算次数即FLOPS。MIPS是每秒百万指令数，DROPS和BLOBS是干扰项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q010",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 10,
+    "stem": "（E21M 四26）それぞれの空欄にあてはまる数値や語句をA～D から選べ。\n(26) 1□ = 1000KB",
+    "options": [
+      {
+        "key": "A",
+        "text": "TB"
+      },
+      {
+        "key": "B",
+        "text": "MB"
+      },
+      {
+        "key": "C",
+        "text": "GB"
+      },
+      {
+        "key": "D",
+        "text": "PB"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "MB",
+    "translation": "",
+    "explanation": "$1000\\times 10^3=10^6$，对应兆字节。TB对应$10^{12}$，GB对应$10^9$，PB对应$10^{15}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q011",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 11,
+    "stem": "（E21M 四27）それぞれの空欄にあてはまる数値や語句をA～D から選べ。\n(27) 1□ = 1000TB",
+    "options": [
+      {
+        "key": "A",
+        "text": "EB"
+      },
+      {
+        "key": "B",
+        "text": "YB"
+      },
+      {
+        "key": "C",
+        "text": "GB"
+      },
+      {
+        "key": "D",
+        "text": "PB"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "PB",
+    "translation": "",
+    "explanation": "$1000\\times 10^{12}=10^{15}$，对应拍字节。EB对应$10^{18}$，YB对应$10^{24}$，GB对应$10^9$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q012",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 12,
+    "stem": "（E21M 四28）それぞれの空欄にあてはまる数値や語句をA～D から選べ。\n(28) 1KiB = □バイト",
+    "options": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "1000"
+      },
+      {
+        "key": "C",
+        "text": "1024"
+      },
+      {
+        "key": "D",
+        "text": "1000000"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "1024",
+    "translation": "",
+    "explanation": "二进制词头KiB按1024进位，$1\\text{KiB}=2^{10}=1024$字节。注意与十进制KB（1000）区分；若问比特还要再乘8。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q013",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 13,
+    "stem": "（E21M 四29）それぞれの空欄にあてはまる数値や語句をA～D から選べ。\n(29) 1000□秒 = 1 マイクロ秒",
+    "options": [
+      {
+        "key": "A",
+        "text": "ミリ"
+      },
+      {
+        "key": "B",
+        "text": "デカ"
+      },
+      {
+        "key": "C",
+        "text": "ナノ"
+      },
+      {
+        "key": "D",
+        "text": "ピコ"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "ナノ",
+    "translation": "",
+    "explanation": "$1000\\times 10^{-9}=10^{-6}$，故填纳。ミリ是$10^{-3}$，ピコ是$10^{-12}$，デカ是10的数量级，都不对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q014",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 14,
+    "stem": "（E21M 三23）以下の各文は正しいか。正しければA、誤りであればB で答えよ。\n(23) 揮発性メモリは電源を切ってもデータが消えない。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "易失性就是指断电后内容消失的性质，题干说“不断电消失”正好说反。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q015",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 15,
+    "stem": "（E21M 三24）以下の各文は正しいか。正しければA、誤りであればB で答えよ。\n(24) シーケンシャルアクセスメモリは先頭から順番にデータを読み書きする。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "顺序访问就是按次序读写（如磁带），题干正确。注意与可直接访问任意位置的RAM区分。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q016",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 16,
+    "stem": "（E26 五3）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(3) RAM（random access memory）のうち、リフレッシュが不要なもの。",
+    "options": [
+      {
+        "key": "A",
+        "text": "テープ"
+      },
+      {
+        "key": "B",
+        "text": "SRAM"
+      },
+      {
+        "key": "C",
+        "text": "CD-ROM"
+      },
+      {
+        "key": "D",
+        "text": "DRAM"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "SRAM",
+    "translation": "",
+    "explanation": "静态RAM用触发器保持数据，不需要刷新；需要定期刷新的是DRAM。テープ是顺序存取的磁带，CD-ROM是只读光盘。但注意SRAM仍属于易失性存储器，不要把“不需刷新”与“非易失性”混淆。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q017",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 17,
+    "stem": "（E21M 二17）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(17) ソースコードをアセンブリ言語に変換する処理。",
+    "options": [
+      {
+        "key": "A",
+        "text": "コンパイル"
+      },
+      {
+        "key": "B",
+        "text": "アセンブル"
+      },
+      {
+        "key": "C",
+        "text": "リンク"
+      },
+      {
+        "key": "D",
+        "text": "リント"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "コンパイル",
+    "translation": "",
+    "explanation": "源代码转汇编语言的处理是编译。アセンブル是汇编转机器语，リンク是链接，リント是静态检查工具。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q018",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 18,
+    "stem": "（E26 五8）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(8) 2 進数の最下位ビット。",
+    "options": [
+      {
+        "key": "A",
+        "text": "補数"
+      },
+      {
+        "key": "B",
+        "text": "MSB"
+      },
+      {
+        "key": "C",
+        "text": "USB"
+      },
+      {
+        "key": "D",
+        "text": "LSB"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "LSB",
+    "translation": "",
+    "explanation": "最低有效位是LSB，位于位串最右端。MSB是最高有效位，補数是补码，USB是通用串行总线。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q019",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 19,
+    "stem": "（E21M 一1）以下の各問の答えをA～D から選べ。\n(1) 8 ビットの2 進数01101100 を10 進数に直せ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "60"
+      },
+      {
+        "key": "B",
+        "text": "72"
+      },
+      {
+        "key": "C",
+        "text": "102"
+      },
+      {
+        "key": "D",
+        "text": "108"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "108",
+    "translation": "",
+    "explanation": "$64+32+8+4=108$。其余选项换算后都不等于该二进制值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q020",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 20,
+    "stem": "（E21M 一3）以下の各問の答えをA～D から選べ。\n(3) 10 進数34 を8 ビットの2 進数に直せ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "00110100"
+      },
+      {
+        "key": "B",
+        "text": "00100010"
+      },
+      {
+        "key": "C",
+        "text": "01000010"
+      },
+      {
+        "key": "D",
+        "text": "00110010"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "00100010",
+    "translation": "",
+    "explanation": "$34=32+2$，对应位为1，得00100010。其余选项换算后都不等于34。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q021",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 21,
+    "stem": "（E26 二1）以下の問の回答を数値で答えよ。\n(1) 16 進数DA を8 ビットの2 進数に直せ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "11011010",
+    "translation": "",
+    "explanation": "D对应1101，A对应1010，拼成11011010。十六进制一位对应四位二进制。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q022",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 22,
+    "stem": "（E26 二2）以下の問の回答を数値で答えよ。\n(2) 10 進数の-77 を2 の補数による負数表現を用いて8 ビットの2 進数に変換せよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "10110011",
+    "translation": "",
+    "explanation": "$77=01001101$，逐位取反得10110010，再加1得10110011。可用最高位负权重验算：$-128+32+16+2+1=-77$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q023",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 23,
+    "stem": "（E21M 一5）以下の各問の答えをA～D から選べ。\n(5) 10 進数-56 を2 の補数による負数表現で8 ビットの2 進数に直せ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "11001000"
+      },
+      {
+        "key": "B",
+        "text": "00110111"
+      },
+      {
+        "key": "C",
+        "text": "11000111"
+      },
+      {
+        "key": "D",
+        "text": "00111000"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "11001000",
+    "translation": "",
+    "explanation": "$56=00111000$，取反得11000111，加1得11001000。C是少加1的一补码，B、D是正数或换算错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q024",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 24,
+    "stem": "（E21M 一6）以下の各問の答えをA～D から選べ。\n(6) 4 ビットの符号付き2 進数0001 を8 ビットに符号拡張せよ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "00000001"
+      },
+      {
+        "key": "B",
+        "text": "11110001"
+      },
+      {
+        "key": "C",
+        "text": "00010000"
+      },
+      {
+        "key": "D",
+        "text": "00010001"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "00000001",
+    "translation": "",
+    "explanation": "最高位为0是正数，高4位全补0，得00000001。B按负数扩展，C、D改变了原值位置。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q025",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 25,
+    "stem": "（E21M 一7）以下の各問の答えをA～D から選べ。\n(7) 4 ビットの符号付き2 進数1010 を8 ビットに符号拡張せよ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "00001010"
+      },
+      {
+        "key": "B",
+        "text": "11111010"
+      },
+      {
+        "key": "C",
+        "text": "10101111"
+      },
+      {
+        "key": "D",
+        "text": "10101010"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "11111010",
+    "translation": "",
+    "explanation": "最高位为1是负数，高4位全补1，得11111010。扩展前后均为$-6$（取反加1得00000110）。A按正数扩展，C、D改变了原值。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q026",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 26,
+    "stem": "（E26 二5）以下の問の回答を数値で答えよ。\n(5) 2 進数00000101 を左に1 ビット論理シフトした値を答えよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "00001010",
+    "translation": "",
+    "explanation": "逻辑左移1位，左端移出0，右端补0，得00001010，即5变为10。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q027",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 27,
+    "stem": "（E21M 一8）以下の各問の答えをA～D から選べ。\n(8) 8 ビットの2 進数01010010 を左に1 ビット論理シフトせよ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "00101001"
+      },
+      {
+        "key": "B",
+        "text": "10100100"
+      },
+      {
+        "key": "C",
+        "text": "10101001"
+      },
+      {
+        "key": "D",
+        "text": "10100101"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "10100100",
+    "translation": "",
+    "explanation": "逻辑左移1位，左端移出0，右端补0，得10100100。其余选项移位方向或补位不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q028",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 28,
+    "stem": "（E21M 一9）以下の各問の答えをA～D から選べ。\n(9) 8 ビットの2 進数11010011 を右に2 ビット論理シフトせよ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "11101001"
+      },
+      {
+        "key": "B",
+        "text": "11110100"
+      },
+      {
+        "key": "C",
+        "text": "01101001"
+      },
+      {
+        "key": "D",
+        "text": "00110100"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "00110100",
+    "translation": "",
+    "explanation": "逻辑右移2位，左端补00，最低2位移出，得00110100。A、B按算术右移补1，C只移了1位。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q029",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 29,
+    "stem": "（E26 二6）以下の問の回答を数値で答えよ。\n(6) 符号あり8 ビット2 進数10001000 を右に2 ビット算術シフトした値を答えよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "11100010",
+    "translation": "",
+    "explanation": "算术右移保持符号位：第一次得11000100，第二次得11100010。原值为$-120$，结果$-30$恰为原值除以4。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q030",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 30,
+    "stem": "（E21M 一10）以下の各問の答えをA～D から選べ。\n(10) 8 ビットの2 進数11010001 を右に1 ビット算術シフトせよ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "01101000"
+      },
+      {
+        "key": "B",
+        "text": "11101000"
+      },
+      {
+        "key": "C",
+        "text": "10100010"
+      },
+      {
+        "key": "D",
+        "text": "10100011"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "11101000",
+    "translation": "",
+    "explanation": "算术右移保持符号位1，整体右移一位，最低位移出，得11101000。A是逻辑右移，C、D补位或移出错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q031",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 31,
+    "stem": "（第3讲确认p12）(1) 11101010₂を1 ビット左に算術シフトせよ。按本讲义图示方法（保留符号位，其余位左移，末尾补0）作答。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "11010100",
+    "translation": "",
+    "explanation": "保留符号位1，将低七位1101010左移为1010100，末尾补0，得11010100。原值$-22$变为$-44$；符号位后第一位为1，按讲义规则不溢出。注意同一输入逻辑左移为01010100，不要混淆。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q032",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 32,
+    "stem": "（E26 二3）以下の問の回答を数値で答えよ。\n(3) 10 進数の66−12 を8 ビット2 進数で答えよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "00110110",
+    "translation": "",
+    "explanation": "$66=01000010$，$12=00001100$取反加1得11110100，两者相加为1 00110110，舍去第9位进位得00110110。按$32+16+4+2=54$验算。超出最高位的进位舍弃，但舍弃进位本身不等于有符号溢出。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q033",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 33,
+    "stem": "（E26 二4）以下の問の回答を数値で答えよ。\n(4) 10 進数の111−44 を8 ビット2 進数で答えよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "01000011",
+    "translation": "",
+    "explanation": "$111=01101111$，$44$取反加1得11010100，两者相加为1 01000011，舍去进位得01000011，即$64+2+1=67$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q034",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 34,
+    "stem": "（E21M 二18）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(18) MIPS コンピューターシステムズ社が開発した命令セット。",
+    "options": [
+      {
+        "key": "A",
+        "text": "MILS"
+      },
+      {
+        "key": "B",
+        "text": "MIPS"
+      },
+      {
+        "key": "C",
+        "text": "CISC"
+      },
+      {
+        "key": "D",
+        "text": "RISC"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "MIPS",
+    "translation": "",
+    "explanation": "MIPS科技公司开发的指令集就称为MIPS。RISC和CISC是指令集设计方针，MILS是干扰项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q035",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 35,
+    "stem": "（E21M 三25）以下の各文は正しいか。正しければA、誤りであればB で答えよ。\n(25) レジスタを増やせば増やすほど計算機の性能が向上する。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "增加寄存器会扩大电路并延长布线，信号延迟增加可能迫使降低时钟频率，因此不能仅凭数量断言性能提高。讲义设计原则二是“越小越快”。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q036",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 36,
+    "stem": "（E26 二7）以下の問の回答を数値で答えよ。\n(7) 10111111 & 00110101 = □の空欄の値を答えよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "00110101",
+    "translation": "",
+    "explanation": "按位与只看相同位置的位：1与1得1，其余得0，结果为00110101。逻辑运算没有加法那样的进位，不要把AND中的1与1算成10。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q037",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 37,
+    "stem": "（E26 二8）以下の問の回答を数値で答えよ。\n(8) 10110010 | 11010110 = □の空欄の値を答えよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "11110110",
+    "translation": "",
+    "explanation": "按位或：任一位是1的位置1，结果为11110110。逐位独立处理，不发生进位。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q038",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 38,
+    "stem": "（E21M 六33）以下の問いの答えとして正しいものをA～D の記号で答えよ。\n(33) MIPS においてint 型の配列A[100]を宣言した。A[0]が格納されているメモリアドレスが1024 のとき、A[12]が格納されているメモリセルの先頭アドレスを答えよ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1012"
+      },
+      {
+        "key": "B",
+        "text": "1036"
+      },
+      {
+        "key": "C",
+        "text": "1048"
+      },
+      {
+        "key": "D",
+        "text": "1072"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "1072",
+    "translation": "",
+    "explanation": "int每元素4字节，下标12对应偏移$12\\times 4=48$字节，故$1024+48=1072$。下标单位是元素个数，不能直接加下标。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q039",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 39,
+    "stem": "（E21M 六34）以下の問いの答えとして正しいものをA～D の記号で答えよ。\n(34) MIPS はビッグエンディアンである。上記(33)の状況でA[0]=1234ABCD₁₆のとき、主記憶のアドレス1025 の内容を2 進数で答えよ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "00010010"
+      },
+      {
+        "key": "B",
+        "text": "10101011"
+      },
+      {
+        "key": "C",
+        "text": "00110100"
+      },
+      {
+        "key": "D",
+        "text": "00001100"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "00110100",
+    "translation": "",
+    "explanation": "大端序从高位字节开始存放：0x1234ABCD分为12、34、AB、CD四个字节，从1024依次存放，地址1025中为0x34，即00110100。字节内部位序不反转。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q040",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 40,
+    "stem": "（E26 五5）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(5) メモリへのワードの格納において上位バイトから順に格納する方式。",
+    "options": [
+      {
+        "key": "A",
+        "text": "CISC"
+      },
+      {
+        "key": "B",
+        "text": "RISC"
+      },
+      {
+        "key": "C",
+        "text": "ビッグエンディアン"
+      },
+      {
+        "key": "D",
+        "text": "リトルエンディアン"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "ビッグエンディアン",
+    "translation": "",
+    "explanation": "从高位字节开始依次存放的是大端序，本讲义的MIPS采用此方式。小端序存放顺序相反，RISC和CISC是指令集设计方针。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q041",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 41,
+    "stem": "（E21M 二22）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(22) 現在実行中の命令のメモリアドレスを示すレジスタ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "プログラムカウンタ"
+      },
+      {
+        "key": "B",
+        "text": "グローバルポインタ"
+      },
+      {
+        "key": "C",
+        "text": "スタックポインタ"
+      },
+      {
+        "key": "D",
+        "text": "フレームポインタ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "プログラムカウンタ",
+    "translation": "",
+    "explanation": "指示现行指令内存地址的是程序计数器，它不属于三十二个通用寄存器。グローバルポインタ指向静态数据，スタックポインタ指向栈顶，フレームポインタ指向帧基准。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 41
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q042",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 42,
+    "stem": "（E21M 七35）以下の命令はそれぞれ何形式か。A～C の記号で答えよ。\n(35) add",
+    "options": [
+      {
+        "key": "A",
+        "text": "R形式"
+      },
+      {
+        "key": "B",
+        "text": "I形式"
+      },
+      {
+        "key": "C",
+        "text": "J形式"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "R形式",
+    "translation": "",
+    "explanation": "寄存器间加法属于R型。I型带16位立即数，J型只有跳转指令。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 42
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q043",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 43,
+    "stem": "（E21M 七36）以下の命令はそれぞれ何形式か。A～C の記号で答えよ。\n(36) addi",
+    "options": [
+      {
+        "key": "A",
+        "text": "R形式"
+      },
+      {
+        "key": "B",
+        "text": "I形式"
+      },
+      {
+        "key": "C",
+        "text": "J形式"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "I形式",
+    "translation": "",
+    "explanation": "带立即数的加法属于I型。R型无立即数字段，J型只有跳转指令。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 43
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q044",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 44,
+    "stem": "（E21M 七37）以下の命令はそれぞれ何形式か。A～C の記号で答えよ。\n(37) lw",
+    "options": [
+      {
+        "key": "A",
+        "text": "R形式"
+      },
+      {
+        "key": "B",
+        "text": "I形式"
+      },
+      {
+        "key": "C",
+        "text": "J形式"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "I形式",
+    "translation": "",
+    "explanation": "读内存带偏移立即数，属于I型。R型无立即数，J型只有跳转指令。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 44
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q045",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 45,
+    "stem": "（E21M 七38）以下の命令はそれぞれ何形式か。A～C の記号で答えよ。\n(38) j",
+    "options": [
+      {
+        "key": "A",
+        "text": "R形式"
+      },
+      {
+        "key": "B",
+        "text": "I形式"
+      },
+      {
+        "key": "C",
+        "text": "J形式"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "J形式",
+    "translation": "",
+    "explanation": "无条件跳转带26位地址字段，属于J型。R型是寄存器运算，I型带16位立即数。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 45
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q046",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 46,
+    "stem": "（第5讲确认p22）a[50] = b - a[i]（a:$t1 b:$s1 i:$s2）。`(1) $t2, $s2, 2` …iの4 倍を計算。空欄(1)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "sll",
+    "translation": "",
+    "explanation": "下标乘4通过左移2位实现，故用sll。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 46
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q047",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 47,
+    "stem": "（第5讲确认p22）a[50] = b - a[i]（a:$t1 b:$s1 i:$s2）。`(2) $t2, $t2, $t1` …$t2にa[i]のアドレスを格納。空欄(2)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "add",
+    "translation": "",
+    "explanation": "偏移与基址相加得到a[i]的地址，故用add。此时得到的是地址而非值，随后再用lw读元素。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 47
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q048",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 48,
+    "stem": "（第5讲确认p22）a[50] = b - a[i]（a:$t1 b:$s1 i:$s2）。`(3) $t0, 0($t2)` …$t0にa[i]の値をロード。空欄(3)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "lw",
+    "translation": "",
+    "explanation": "从内存读出a[i]的值，故用lw。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 48
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q049",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 49,
+    "stem": "（第5讲确认p22）a[50] = b - a[i]（a:$t1 b:$s1 i:$s2）。`(4) $t0, $s1, $t0` …$t0 = $s1 - $t0。空欄(4)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "sub",
+    "translation": "",
+    "explanation": "计算b减a[i]，保持减法顺序，故用sub。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 49
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q050",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 50,
+    "stem": "（第5讲确认p22）a[50] = b - a[i]（a:$t1 b:$s1 i:$s2）。`sw $t0, (5)((6))` …a[50]に$t0の値を格納。空欄(5)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "200",
+    "translation": "",
+    "explanation": "a[50]相对首地址的字节偏移是$50\\times 4=200$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 50
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q051",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 51,
+    "stem": "（第5讲确认p22）a[50] = b - a[i]（a:$t1 b:$s1 i:$s2）。`sw $t0, (5)((6))` …a[50]に$t0の値を格納。空欄(6)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$t1",
+    "translation": "",
+    "explanation": "数组基址存放在$t1$中，故基址寄存器填$t1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 51
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q052",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 52,
+    "stem": "（E26 三1）ソースコード：`a[i] = b[4] + c;`（a:$s0 b:$s1 i:$s2 c:$s3，int型4バイト）。アセンブリコード：`lw $t0, (1)($s1)` / `(2) $t0, $t0, (3)` / `(4) $t1, $s2, 2` / `add $t1, $s0, (5)` / `sw $t0, (6)($t1)`。空欄(1)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "16",
+    "translation": "",
+    "explanation": "b[4]相对首地址的字节偏移为$4\\times 4=16$，用lw读到$t0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 52
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q053",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 53,
+    "stem": "（E26 三2）ソースコード：`a[i] = b[4] + c;`（a:$s0 b:$s1 i:$s2 c:$s3，int型4バイト）。アセンブリコード：`lw $t0, (1)($s1)` / `(2) $t0, $t0, (3)` / `(4) $t1, $s2, 2` / `add $t1, $s0, (5)` / `sw $t0, (6)($t1)`。空欄(2)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "add",
+    "translation": "",
+    "explanation": "该句把b[4]的值与c相加，故用add。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 53
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q054",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 54,
+    "stem": "（E26 三3）ソースコード：`a[i] = b[4] + c;`（a:$s0 b:$s1 i:$s2 c:$s3，int型4バイト）。アセンブリコード：`lw $t0, (1)($s1)` / `(2) $t0, $t0, (3)` / `(4) $t1, $s2, 2` / `add $t1, $s0, (5)` / `sw $t0, (6)($t1)`。空欄(3)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$s3",
+    "translation": "",
+    "explanation": "c存放在$s3$中，与$t0$相加，故填$s3$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 54
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q055",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 55,
+    "stem": "（E26 三4）ソースコード：`a[i] = b[4] + c;`（a:$s0 b:$s1 i:$s2 c:$s3，int型4バイト）。アセンブリコード：`lw $t0, (1)($s1)` / `(2) $t0, $t0, (3)` / `(4) $t1, $s2, 2` / `add $t1, $s0, (5)` / `sw $t0, (6)($t1)`。空欄(4)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "sll",
+    "translation": "",
+    "explanation": "下标i左移2位得到$4i$，故用sll。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 55
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q056",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 56,
+    "stem": "（E26 三5）ソースコード：`a[i] = b[4] + c;`（a:$s0 b:$s1 i:$s2 c:$s3，int型4バイト）。アセンブリコード：`lw $t0, (1)($s1)` / `(2) $t0, $t0, (3)` / `(4) $t1, $s2, 2` / `add $t1, $s0, (5)` / `sw $t0, (6)($t1)`。空欄(5)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$t1",
+    "translation": "",
+    "explanation": "$4i$偏移与数组a首地址$s0$相加得到a[i]地址，偏移已在$t1$中，故填$t1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 56
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q057",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 57,
+    "stem": "（E26 三6）ソースコード：`a[i] = b[4] + c;`（a:$s0 b:$s1 i:$s2 c:$s3，int型4バイト）。アセンブリコード：`lw $t0, (1)($s1)` / `(2) $t0, $t0, (3)` / `(4) $t1, $s2, 2` / `add $t1, $s0, (5)` / `sw $t0, (6)($t1)`。空欄(6)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "0",
+    "translation": "",
+    "explanation": "$t1$已是a[i]的目标地址本身，不能再加一次偏移，故sw偏移为0。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 57
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q058",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 58,
+    "stem": "（E21M 五30）ソースコード：`f[i] = g - f[3];`（f:$s0 g:$s1 i:$s2，int型4バイト）。アセンブリコード：`lw $t0, (30)($s0)` / `sub $t0, $s1, $t0` / `sll $t1, $s2, (31)` / `add $t1, $s0, $t1` / `sw $t0, (32)($t1)`。(30)の選択肢：",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "12"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "12",
+    "translation": "",
+    "explanation": "f[3]距首地址$3\\times 4=12$字节，故lw偏移为12。3是下标不是字节偏移，0和4读错位置。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 58
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q059",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 59,
+    "stem": "（E21M 五31）ソースコード：`f[i] = g - f[3];`（f:$s0 g:$s1 i:$s2，int型4バイト）。アセンブリコード：`lw $t0, (30)($s0)` / `sub $t0, $s1, $t0` / `sll $t1, $s2, (31)` / `add $t1, $s0, $t1` / `sw $t0, (32)($t1)`。(31)の選択肢：",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "2",
+    "translation": "",
+    "explanation": "sll需计算$i\\times 4$，移位量为2。移1位是乘2，移0或4位会算错地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 59
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q060",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 60,
+    "stem": "（E21M 五32）ソースコード：`f[i] = g - f[3];`（f:$s0 g:$s1 i:$s2，int型4バイト）。アセンブリコード：`lw $t0, (30)($s0)` / `sub $t0, $s1, $t0` / `sll $t1, $s2, (31)` / `add $t1, $s0, $t1` / `sw $t0, (32)($t1)`。(32)の選択肢：",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "12"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "0",
+    "translation": "",
+    "explanation": "加上首地址后的$t1$已指向f[i]，最后偏移为0。3、4、12都会写错位置。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 60
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q061",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 61,
+    "stem": "（E26 一1）ラベルLoop の付いた命令文のメモリアドレスは10 進数表記で800 であるとする。\n```\nLoop: add  $s1, $s1, $s2\naddi $s0, $s0, -1\nbne  $s0, $zero, Loop\nj    Exit\nExit:\n```\n(1)（bne $s0, $zero, Loop）の命令を2 進数に直したとき、Loop が対応する値を10 進数で表現したものは(1)である。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "-3",
+    "translation": "",
+    "explanation": "指令地址每次加4：add在800、addi在804、bne在808、j在812，Exit为816。bne以PC+4=812为基准，偏移为$(800-812)/4=-3$。向前低地址返回的分支立即数为负。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 61
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q062",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 62,
+    "stem": "（E26 一2）ラベルLoop の付いた命令文のメモリアドレスは10 進数表記で800 であるとする。\n```\nLoop: add  $s1, $s1, $s2\naddi $s0, $s0, -1\nbne  $s0, $zero, Loop\nj    Exit\nExit:\n```\n(2)（j Exit）の命令を2 進数に直したとき、Exit が対応する値を10 進数で表現したものは(2)である。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "204",
+    "translation": "",
+    "explanation": "Exit标号在816。j的地址字段为目标地址除以4，即$816/4=204$，不能直接写816，也不要像条件分支那样减PC+4。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 62
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q063",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 63,
+    "stem": "（第6讲确认p15）以下の命令を2 進数で表したとき、赤字で示したLoop に対応する値は何になるか。16 ビットの2 進数で答えよ。\n```\nLoop: add  $s0, $s1, $s2\naddi $s0, $s0, 1\nbne  $s0, $s1, Loop\nNext:\n```",
+    "options": [],
+    "answerKey": "",
+    "answerText": "1111111111111101",
+    "translation": "",
+    "explanation": "bne位于首地址后8字节，基准PC+4在首地址后12字节，偏移为$-12/4=-3$，十六位补码为1111111111111101。即使没有写首条指令绝对地址，只要知道相对距离也能计算。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 63
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q064",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 64,
+    "stem": "（E26 五2）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(2) CPU がデータを取得するためにメモリ上のアドレスを指定する方法。",
+    "options": [
+      {
+        "key": "A",
+        "text": "アドレシングモード"
+      },
+      {
+        "key": "B",
+        "text": "プログラムカウンタ"
+      },
+      {
+        "key": "C",
+        "text": "セル"
+      },
+      {
+        "key": "D",
+        "text": "エンディアン"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "アドレシングモード",
+    "translation": "",
+    "explanation": "CPU为获取数据指定内存地址的方法就是寻址方式。プログラムカウンタ指示指令地址，セル是存储单元，エンディアン是字节序。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 64
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q065",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 65,
+    "stem": "（第7讲确认p20）int leaf_example(int i, int j){ int f, g, h; g = i+j; h = i-j; f = g+h; return f; }（f:$s0 g:$s1 h:$s2 i:$a0 j:$a1）。`addi $sp, $sp, (1)` #3 語分確保。空欄(1)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "-12",
+    "translation": "",
+    "explanation": "3个字共12字节，分配栈空间要把$sp$减12，故填-12。讲义的栈以高地址为底向低地址增长。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 65
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q066",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 66,
+    "stem": "（第7讲确认p20）int leaf_example(int i, int j){ int f, g, h; g = i+j; h = i-j; f = g+h; return f; }（f:$s0 g:$s1 h:$s2 i:$a0 j:$a1）。`add $s1, (2), (3)` #g=i+j。空欄(2)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a0",
+    "translation": "",
+    "explanation": "i存放在$a0$中，作为第一个加数，故填$a0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 66
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q067",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 67,
+    "stem": "（第7讲确认p20）int leaf_example(int i, int j){ int f, g, h; g = i+j; h = i-j; f = g+h; return f; }（f:$s0 g:$s1 h:$s2 i:$a0 j:$a1）。`add $s1, (2), (3)` #g=i+j（`sub $s2, (2), (3)` #h=i-j 共用空欄）。空欄(3)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a1",
+    "translation": "",
+    "explanation": "j存放在$a1$中，作为第二个操作数，故填$a1$。接下来的sub同样用$a0$减$a1$得到h。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 67
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q068",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 68,
+    "stem": "（第7讲确认p20）int leaf_example(int i, int j){ int f, g, h; g = i+j; h = i-j; f = g+h; return f; }（f:$s0 g:$s1 h:$s2 i:$a0 j:$a1）。`add (4), $s0, $zero` #戻り値設定。空欄(4)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$v0",
+    "translation": "",
+    "explanation": "返回值按约定放入$v0$，通过加0把f复制过去，故目的寄存器填$v0$。随后恢复$s0$也不会丢失$v0$中的结果。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 68
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q069",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 69,
+    "stem": "（第7讲确认p20）int leaf_example(int i, int j){ int f, g, h; g = i+j; h = i-j; f = g+h; return f; }（f:$s0 g:$s1 h:$s2 i:$a0 j:$a1）。`(5) $s0, 0($sp)` #レジスタ復元。空欄(5)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "lw",
+    "translation": "",
+    "explanation": "从栈恢复寄存器用读内存指令lw，地址0($sp$)与保存时对应。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 69
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q070",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 70,
+    "stem": "（第7讲确认p20）int leaf_example(int i, int j){ int f, g, h; g = i+j; h = i-j; f = g+h; return f; }（f:$s0 g:$s1 h:$s2 i:$a0 j:$a1）。`(6) $s1, 4($sp)` #レジスタ復元。空欄(6)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "lw",
+    "translation": "",
+    "explanation": "从栈恢复寄存器用读内存指令lw，地址4($sp$)与保存时对应。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 70
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q071",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 71,
+    "stem": "（第7讲确认p20）int leaf_example(int i, int j){ int f, g, h; g = i+j; h = i-j; f = g+h; return f; }（f:$s0 g:$s1 h:$s2 i:$a0 j:$a1）。`(7) $s2, 8($sp)` #レジスタ復元。空欄(7)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "lw",
+    "translation": "",
+    "explanation": "从栈恢复寄存器用读内存指令lw，地址8($sp$)与保存时对应。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 71
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q072",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 72,
+    "stem": "（第7讲确认p20）int leaf_example(int i, int j){ int f, g, h; g = i+j; h = i-j; f = g+h; return f; }（f:$s0 g:$s1 h:$s2 i:$a0 j:$a1）。`(8) $sp, $sp, (9)` #3 語分取り除く。空欄(8)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "addi",
+    "translation": "",
+    "explanation": "回收栈空间用立即数加法调整$sp$，故用addi。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 72
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q073",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 73,
+    "stem": "（第7讲确认p20）int leaf_example(int i, int j){ int f, g, h; g = i+j; h = i-j; f = g+h; return f; }（f:$s0 g:$s1 h:$s2 i:$a0 j:$a1）。`(8) $sp, $sp, (9)` #3 語分取り除く。空欄(9)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "12",
+    "translation": "",
+    "explanation": "回收3个字共12字节，$sp$加12回到分配前数值，故填12。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 73
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q074",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 74,
+    "stem": "（第7讲确认p20）int leaf_example(int i, int j){ int f, g, h; g = i+j; h = i-j; f = g+h; return f; }（f:$s0 g:$s1 h:$s2 i:$a0 j:$a1）。`jr (10)` #呼び出し元へ戻る。空欄(10)を埋めよ。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$ra",
+    "translation": "",
+    "explanation": "返回调用方跳转到$ra$保存的返回地址，故填$ra$。从代数式看返回值为$2i$，可用来检查代码计算结果。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 74
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q075",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 75,
+    "stem": "（E19 一10）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(10) UNIX のオブジェクトファイルのうち、機械語のプログラムコードが格納される領域。",
+    "options": [
+      {
+        "key": "A",
+        "text": "ヘッダ"
+      },
+      {
+        "key": "B",
+        "text": "テキスト・セグメント"
+      },
+      {
+        "key": "C",
+        "text": "静的データ・セグメント"
+      },
+      {
+        "key": "D",
+        "text": "シンボル・テーブル"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "テキスト・セグメント",
+    "translation": "",
+    "explanation": "机器语程序代码本体保存在代码段。ヘッダ只保存各段大小等元信息，静的データ・セグメント保存运行时数据，シンボル・テーブル保存名字与地址对应。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 75
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q076",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 76,
+    "stem": "（E26 五7）それぞれの説明に最もあてはまる語句を選択肢から選び、A～D の記号で答えよ。\n(7) リンク後のオブジェクトファイルをメモリに読み込み、最初の命令を呼び出すソフトウェア。",
+    "options": [
+      {
+        "key": "A",
+        "text": "インタプリタ"
+      },
+      {
+        "key": "B",
+        "text": "リンカ"
+      },
+      {
+        "key": "C",
+        "text": "コンパイラ"
+      },
+      {
+        "key": "D",
+        "text": "ローダ"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "ローダ",
+    "translation": "",
+    "explanation": "把链接后的文件装入内存并启动第一条指令的是加载器。リンカ负责连接文件，コンパイラ负责翻译源代码，インタプリタ是边解释边执行。注意区分链接器与加载器的阶段。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 76
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "sophomore-arch-ruanguo-review-lectures-1-8-q077",
+    "category": "sophomore-arch-ruanguo",
+    "groupId": "sophomore-arch-ruanguo-review-lectures-1-8",
+    "groupTitle": "前八讲复习讲义原题",
+    "numberInGroup": 77,
+    "stem": "（第8讲例题p23）以下のC 言語のソースコードをアセンブリコードに直せ。\n```c\nvoid sort(int v[], int n){\nint i, j;\nfor(i=0; i<n; i++){\nfor(j=i-1; j>=0 && v[j]>v[j+1]; j--){\nswap(v,j);\n}}}\n```\n寄存器对应：i:$s0$、j:$s1$、v:$s2$、n:$s3$，初始参数在$a0$和$a1$。写出完整汇编代码（含寄存器保存与恢复）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "讲义完成代码如下（标签与流程保留原样）",
+    "translation": "",
+    "explanation": "```\nsort:\n    addi $sp, $sp, -20\n    sw   $ra, 16($sp)\n    sw   $s3, 12($sp)\n    sw   $s2, 8($sp)\n    sw   $s1, 4($sp)\n    sw   $s0, 0($sp)\n    move $s2, $a0\n    move $s3, $a1\n    move $s0, $zero\nfor1tst:\n    slt  $t0, $s0, $s3\n    beq  $t0, $zero, exit1\n    addi $s1, $s0, -1\nfor2tst:\n    slti $t0, $s1, 0\n    bne  $t0, $zero, exit2\n    sll  $t1, $s1, 2\n    add  $t2, $s2, $t1\n    lw   $t3, 0($t2)\n    lw   $t4, 4($t2)\n    slt  $t0, $t4, $t3\n    beq  $t0, $zero, exit2\n    move $a0, $s2\n    move $a1, $s1\n    jal  swap\n    addi $s1, $s1, -1\n    j    for2tst\nexit2:\n    addi $s0, $s0, 1\n    j    for1tst\nexit1:\n    lw   $s0, 0($sp)\n    lw   $s1, 4($sp)\n    lw   $s2, 8($sp)\n    lw   $s3, 12($sp)\n    lw   $ra, 16($sp)\n    addi $sp, $sp, 20\n    jr   $ra\n```\n\n先保存$ra$与$s0$～$s3$共五字二十字节。把v、n复制到$s2$、$s3$是因为调用swap时还要用$a0$、$a1$放参数（尤其$a1$随后会变成j，若仅把n留在$a1$就会丢失）。外层检查i<n，内层先检查j<0避免越界读v[j]，再读$t3$=v[j]、$t4$=v[j+1]，用slt检查v[j+1]<v[j]；需交换则置参数调用swap。内层退出条件为j<0或v[j]<=v[j+1]，与讲义C条件及完成代码一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-lectures-1-8.md",
+      "group": "前八讲复习讲义原题",
+      "position": 77
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
   }
 ]

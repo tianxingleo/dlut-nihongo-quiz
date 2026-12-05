@@ -1,0 +1,2251 @@
+[
+  {
+    "id": "calculus2-midterm-2025-q001",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 1,
+    "stem": "考虑级数 $\\sum_{n=1}^{\\infty}\\frac{n^{\\beta}+\\ln^{\\gamma}n+\\alpha^n}{n^{\\alpha}+\\beta^n}$，其中 $\\alpha,\\beta,\\gamma$ 均为大于 $1$ 的常数，则（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "当 $\\alpha>\\gamma$ 时，该级数收敛。"
+      },
+      {
+        "key": "B",
+        "text": "当 $\\alpha<\\gamma$ 时，该级数收敛。"
+      },
+      {
+        "key": "C",
+        "text": "当 $\\alpha>\\beta$ 时，该级数收敛。"
+      },
+      {
+        "key": "D",
+        "text": "当 $\\alpha<\\beta$ 时，该级数收敛。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "当 $\\alpha<\\beta$ 时，该级数收敛。",
+    "translation": "",
+    "explanation": "分子中指数项 $\\alpha^n$ 占优，分母中指数项 $\\beta^n$ 占优，通项渐近于 $(\\alpha/\\beta)^n$，故级数收敛当且仅当 $\\alpha<\\beta$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 1,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第2页；参考解答 c2m25 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2025-q002",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 2,
+    "stem": "设 $f(x)$ 是周期为 $2$ 的周期函数，且 $f(x)=1-x$，$x\\in[0,1]$。若 $f(x)=\\frac{a_0}{2}+\\sum_{n=1}^{\\infty}a_n\\cos n\\pi x$，则（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sum_{n=1}^{\\infty}a_{2n}=-\\frac12$，$\\sum_{n=1}^{\\infty}a_{2n-1}=0$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\sum_{n=1}^{\\infty}a_{2n}=\\frac12$，$\\sum_{n=1}^{\\infty}a_{2n-1}=0$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\sum_{n=1}^{\\infty}a_{2n}=0$，$\\sum_{n=1}^{\\infty}a_{2n-1}=\\frac12$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\sum_{n=1}^{\\infty}a_{2n}=0$，$\\sum_{n=1}^{\\infty}a_{2n-1}=-\\frac12$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\sum_{n=1}^{\\infty}a_{2n}=0$，$\\sum_{n=1}^{\\infty}a_{2n-1}=\\frac12$。",
+    "translation": "",
+    "explanation": "偶延拓后 $f(0)=1$，$f(1)=0$，$a_0=1$。由 $f(0)=\\frac{a_0}{2}+\\sum a_n$ 与 $f(1)=\\frac{a_0}{2}+\\sum(-1)^n a_n$ 相加减，得 $\\sum a_{2n}=0$，$\\sum a_{2n-1}=\\frac12$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 2,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第2页；参考解答 c2m25 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2025-q003",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 3,
+    "stem": "设级数 $\\sum_{n=0}^{\\infty}a_n(2x-2)^n$ 在 $x=-1$ 处条件收敛，则级数 $\\sum_{n=0}^{\\infty}a_n(2x-1)^n$ 在 $x=\\frac43$ 处（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "条件收敛。"
+      },
+      {
+        "key": "B",
+        "text": "绝对收敛。"
+      },
+      {
+        "key": "C",
+        "text": "发散。"
+      },
+      {
+        "key": "D",
+        "text": "敛散性不确定。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "绝对收敛。",
+    "translation": "",
+    "explanation": "记 $t=2x-2$，级数在 $t=-4$ 处条件收敛，故收敛半径 $R=4$。$x=\\frac43$ 对应 $t=\\frac23$，$|t|<R$，故绝对收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 3,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第2页；参考解答 c2m25 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2025-q004",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 4,
+    "stem": "幂级数 $\\sum_{n=0}^{\\infty}\\left(\\frac{1}{2^n}-\\sin\\frac{1}{2^n}\\right)x^n$ 的收敛域为（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(-2,2)$。"
+      },
+      {
+        "key": "B",
+        "text": "$(-2,2]$。"
+      },
+      {
+        "key": "C",
+        "text": "$(-8,8)$。"
+      },
+      {
+        "key": "D",
+        "text": "$[-8,8]$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$(-8,8)$。",
+    "translation": "",
+    "explanation": "系数 $a_n=\\frac{1}{2^n}-\\sin\\frac{1}{2^n}\\sim\\frac{1}{6\\cdot 8^n}$，收敛半径 $R=8$；两端点处通项不趋于零，均发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 4,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第2页；参考解答 c2m25 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2025-q005",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 5,
+    "stem": "将函数 $e^{-x^2}$ 展开为幂级数 $\\sum_{n=0}^{\\infty}a_nx^n$，则下面等式对所有 $x$ 都成立的是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sum_{n=0}^{\\infty}2a_nx^{n+1}+\\sum_{n=0}^{\\infty}(n+1)a_{n+1}x^n=0$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\sum_{n=0}^{\\infty}a_nx^{n+1}+\\sum_{n=0}^{\\infty}(n+1)a_{n+1}x^n=0$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\sum_{n=0}^{\\infty}2a_nx^{n+1}-\\sum_{n=0}^{\\infty}(n+1)a_{n+1}x^n=0$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\sum_{n=0}^{\\infty}a_nx^{n+1}-\\sum_{n=0}^{\\infty}(n+1)a_{n+1}x^n=0$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\sum_{n=0}^{\\infty}2a_nx^{n+1}+\\sum_{n=0}^{\\infty}(n+1)a_{n+1}x^n=0$。",
+    "translation": "",
+    "explanation": "$y=e^{-x^2}$ 满足 $y'+2xy=0$，将幂级数逐项求导后代入即得 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 5,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第2页；参考解答 c2m25 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2025-q006",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 6,
+    "stem": "设 $g(t)$ 为实轴上的连续函数，则函数 $f(x,y)=\\begin{cases}\\int_0^{xy}g(t)\\,\\mathrm dt,&x^2+y^2\\ne0\\\\0,&x^2+y^2=0\\end{cases}$ 在点 $(0,0)$ 处（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "不连续。"
+      },
+      {
+        "key": "B",
+        "text": "连续，但不可偏导。"
+      },
+      {
+        "key": "C",
+        "text": "可偏导，但不可微。"
+      },
+      {
+        "key": "D",
+        "text": "可微。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "可微。",
+    "translation": "",
+    "explanation": "$f_x=y\\,g(xy)$，$f_y=x\\,g(xy)$，两偏导数在原点连续，故 $f$ 在原点可微。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 6,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第3页；参考解答 c2m25 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2025-q007",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 7,
+    "stem": "设 $u=f(x,xy,xyz)$ 具有二阶连续偏导数，则 $\\frac{\\partial^2u}{\\partial z\\partial y}=$（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$yf_3'+x^2yf_{32}''+x^2yzf_{33}''$。"
+      },
+      {
+        "key": "B",
+        "text": "$xf_3'+x^2yf_{32}''+x^2yzf_{33}''$。"
+      },
+      {
+        "key": "C",
+        "text": "$xf_3'+x^2yzf_{33}''$。"
+      },
+      {
+        "key": "D",
+        "text": "$yf_3'+x^2yzf_{33}''$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$xf_3'+x^2yf_{32}''+x^2yzf_{33}''$。",
+    "translation": "",
+    "explanation": "$u_y=xf_2'+xzf_3'$，再对 $z$ 求偏导，并利用 $f_{23}''=f_{32}''$ 即得 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 7,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第3页；参考解答 c2m25 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2025-q008",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 8,
+    "stem": "设 $f(u)$ 存在连续的二阶导数，且 $f''(u)$ 在任何点 $u$ 处均不等于零。令 $z=f(x+ay)$，若 $2\\frac{\\partial^2z}{\\partial x\\partial y}=\\frac{\\partial^2z}{\\partial x^2}+\\frac{\\partial^2z}{\\partial y^2}$，则常数 $a=$（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-1$。"
+      },
+      {
+        "key": "B",
+        "text": "$1$。"
+      },
+      {
+        "key": "C",
+        "text": "$-2$。"
+      },
+      {
+        "key": "D",
+        "text": "$2$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$1$。",
+    "translation": "",
+    "explanation": "$z_{xx}=f''$，$z_{xy}=af''$，$z_{yy}=a^2f''$，代入得 $2a=1+a^2$，故 $a=1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 8,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第3页；参考解答 c2m25 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2025-q009",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 9,
+    "stem": "设函数 $y=f(x)$ 是由方程 $\\varphi(x,y)=C$（常数 $C>0$）确定的隐函数，且 $y'(x)=-\\frac{2x}{y}$，则 $\\varphi(x,y)=$（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x^2+\\frac12y^2$。"
+      },
+      {
+        "key": "B",
+        "text": "$x^2-\\frac12y^2$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac12x^2-y^2$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac12x^2+y^2$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$x^2+\\frac12y^2$。",
+    "translation": "",
+    "explanation": "隐函数求导得 $y'=-\\varphi_x/\\varphi_y$，只有 A 给出 $y'=-2x/y$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 9,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第3页；参考解答 c2m25 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2025-q010",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 10,
+    "stem": "设函数 $f(x,y)=\\begin{cases}\\frac{x^2y}{x^2+y^2},&(x,y)\\ne(0,0)\\\\0,&(x,y)=(0,0)\\end{cases}$，则函数 $f(x,y)$ 在点 $(0,0)$ 处沿方向 $l=(1,2)$ 的方向导数 $\\frac{\\partial f}{\\partial l}(0,0)=$（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac25$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2}{5\\sqrt5}$。"
+      },
+      {
+        "key": "D",
+        "text": "不存在。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\frac{2}{5\\sqrt5}$。",
+    "translation": "",
+    "explanation": "单位方向为 $(1,2)/\\sqrt5$，沿该射线 $f=\\frac{2s}{5\\sqrt5}$，故方向导数为 $\\frac{2}{5\\sqrt5}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 10,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第3页；参考解答 c2m25 第3页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2025-q011",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 11,
+    "stem": "设 $a_n=\\int_0^{\\pi/4}\\sin^nx\\cdot\\cos x\\,\\mathrm dx$（$n=0,1,2,\\cdots$），求级数 $\\sum_{n=1}^{\\infty}a_n$ 的值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\ln(2+\\sqrt2)-\\frac{\\sqrt2}{2}$。",
+    "translation": "",
+    "explanation": "$a_n=\\frac{1}{n+1}\\left(\\frac{\\sqrt2}{2}\\right)^{n+1}$。记 $S(x)=\\sum_{n=1}^{\\infty}\\frac{x^{n+1}}{n+1}$，逐项求导得 $S'(x)=\\frac{x}{1-x}$，积分并由 $S(0)=0$ 得 $S(x)=-x-\\ln(1-x)$，代入 $x=\\frac{\\sqrt2}{2}$ 即得。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 11,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第4页；参考解答 c2m25 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2025-q012",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 12,
+    "stem": "设 $a_n=\\int_0^{\\pi/4}\\tan^nx\\,\\mathrm dx$（$n=1,2,\\cdots$），求 $a_n+a_{n+2}$，并证明：对任意的常数 $\\lambda>0$，级数 $\\sum_{n=1}^{\\infty}\\frac{a_n}{n^{\\lambda}}$ 收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a_n+a_{n+2}=\\frac{1}{n+1}$，级数收敛（见解析）。",
+    "translation": "",
+    "explanation": "$a_n+a_{n+2}=\\int_0^{\\pi/4}\\tan^nx\\sec^2x\\,\\mathrm dx=\\frac{1}{n+1}$，故 $0\\le a_n\\le\\frac1n$。由 $0\\le\\frac{a_n}{n^{\\lambda}}\\le\\frac{1}{n^{1+\\lambda}}$ 及比较判别法得收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 12,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第4页；参考解答 c2m25 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2025-q013",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 13,
+    "stem": "设函数 $z=f(x,y)$ 在点 $(1,0)$ 处连续，且 $\\lim_{(x,y)\\to(1,0)}\\frac{f(x,y)-3x+2y+6}{\\sqrt{(x-1)^2+y^2}}=0$，求曲面 $z=f(x,y)$ 在点 $(1,0,f(1,0))$ 处的切平面。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$3x-2y-z=6$。",
+    "translation": "",
+    "explanation": "由连续性得 $f(1,0)=-3$。记 $\\rho=\\sqrt{(x-1)^2+y^2}$，已知极限等价于 $f(x,y)=3x-2y-6+o(\\rho)$，故 $f$ 在 $(1,0)$ 可微且 $f_x=3$，$f_y=-2$，切平面为 $z+3=3(x-1)-2y$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 13,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第5页；参考解答 c2m25 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2025-q014",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 14,
+    "stem": "设函数 $z=z(x,y)$ 在 $\\mathbb R^2$ 上具有二阶连续偏导数，且满足方程 $\\frac{\\partial^2z}{\\partial x^2}-\\frac{\\partial^2z}{\\partial y^2}+4\\left(\\frac{\\partial z}{\\partial x}+\\frac{\\partial z}{\\partial y}\\right)=0$，试确定实数 $a,b$，使得通过变换 $z(x,y)=w(x,y)e^{ax+by}$ 导出的关于 $w(x,y)$ 的新方程中不再含有 $w$ 的一阶偏导数项，并写出变换后的新方程。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a=-2$，$b=2$；新方程为 $w_{xx}-w_{yy}=0$。",
+    "translation": "",
+    "explanation": "代入得 $(w_{xx}+2aw_x+a^2w)-(w_{yy}+2bw_y+b^2w)+4(w_x+aw+w_y+bw)=0$。令一阶项系数为零：$2a+4=0$，$-2b+4=0$，得 $a=-2$，$b=2$；此时零阶项系数 $a^2-b^2+4a+4b=0$，新方程为 $w_{xx}-w_{yy}=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 14,
+      "pages": [
+        6
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第6页；参考解答 c2m25 第6页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2025-q015",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2025",
+    "groupTitle": "2025年期中",
+    "numberInGroup": 15,
+    "stem": "设 $z=z(x,y)$ 是由 $x^2-6xy+10y^2-2yz-z^2+18=0$ 确定的非负函数，判断 $(9,3)$ 是否为函数 $z=z(x,y)$ 的极值点？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(9,3)$ 是极小值点。",
+    "translation": "",
+    "explanation": "隐函数求导得 $z_x=\\frac{x-3y}{y+z}$，$z_y=\\frac{-3x+10y-z}{y+z}$（$y+z\\ne0$，否则推出 $(0,0,0)$，不满足原方程）。由 $z_x=z_y=0$ 及原方程得驻点 $(9,3)$（对应 $z=3$）。二阶偏导在驻点处给出黑塞矩阵 $\\begin{pmatrix}1/6&-1/2\\\\-1/2&5/3\\end{pmatrix}$，行列式 $\\frac{1}{36}>0$ 且正定，故 $(9,3)$ 为极小值点。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2025年期中",
+      "position": 15,
+      "pages": [
+        7
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m25 第7页；参考解答 c2m25 第7页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018-q001",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 1,
+    "stem": "设 $z=x^3f(xy,\\frac{y}{x})$，且 $f$ 具有二阶连续偏导数，则 $\\frac{\\partial z}{\\partial y}=$＿＿＿，$\\frac{\\partial^2z}{\\partial x\\partial y}=$＿＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac{\\partial z}{\\partial y}=x^4f_1'+x^2f_2'$；$\\frac{\\partial^2z}{\\partial x\\partial y}=4x^3f_1'+2xf_2'+x^4yf_{11}''-yf_{22}''$。",
+    "translation": "",
+    "explanation": "$\\frac{\\partial z}{\\partial y}=x^3(xf_1'+\\frac1xf_2')$；再对 $x$ 求导，混合偏导项相消即得。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第1页；参考解答 c2m18-a 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018-q002",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 2,
+    "stem": "极限 $\\lim_{x\\to\\infty,y\\to1}\\left(1+\\frac{1}{xy}\\right)^{\\frac{x^3y}{x^2+y^2}}=$＿＿＿，级数 $\\sum_{n=0}^{\\infty}\\frac{1}{2^n(n+1)}$ 的和为＿＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$e$；$2\\ln2$。",
+    "translation": "",
+    "explanation": "指数部分 $\\sim\\frac{x^3y}{x^2}\\cdot\\frac{1}{xy}=1$，故极限为 $e$。$\\sum_{n=0}^{\\infty}\\frac{(1/2)^{n+1}}{n+1}=-\\ln\\frac12=\\ln2$，乘 $2$ 得 $2\\ln2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第1页；参考解答 c2m18-a 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018-q003",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 3,
+    "stem": "曲线 $\\Gamma:\\begin{cases}x^2+y^2+z^2=6\\\\x+y+z=0\\end{cases}$ 在点 $M(1,-2,1)$ 处的切线方程为＿＿＿，法平面方程为＿＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "切线 $\\frac{x-1}{1}=\\frac{y+2}{0}=\\frac{z-1}{-1}$；法平面 $x-z=0$。",
+    "translation": "",
+    "explanation": "两曲面梯度为 $(2,-4,2)$ 与 $(1,1,1)$，切向量为其叉积，平行于 $(1,0,-1)$，即得切线与法平面。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第1页；参考解答 c2m18-a 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018-q004",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 4,
+    "stem": "函数 $u=\\ln(x+\\sqrt{y^2+z^2})$ 在 $A(1,0,1)$ 点处的梯度 $\\mathrm{grad}\\,u|_A=$＿＿＿，沿 $A$ 点指向 $B(3,-2,2)$ 点方向的方向导数为＿＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\mathrm{grad}\\,u|_A=(\\frac12,0,\\frac12)$；方向导数 $\\frac12$。",
+    "translation": "",
+    "explanation": "$u_x=\\frac{1}{x+\\sqrt{y^2+z^2}}$，$u_y,u_z$ 类似，在 $A$ 处得 $(\\frac12,0,\\frac12)$；与单位方向 $(\\frac23,-\\frac23,\\frac13)$ 点乘得 $\\frac12$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第1页；参考解答 c2m18-a 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018-q005",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 5,
+    "stem": "设函数 $f(x)=\\begin{cases}x,&0\\le x\\le\\frac12\\\\2(1-x),&\\frac12<x\\le1\\end{cases}$，而 $S(x)=\\frac{a_0}{2}+\\sum_{n=1}^{\\infty}a_n\\cos n\\pi x$，其中 $a_n=2\\int_0^1f(x)\\cos n\\pi x\\,\\mathrm dx$（$n=0,1,2,\\cdots$），则 $S(-\\frac52)=$＿＿＿，$S(9)=$＿＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$S(-\\frac52)=\\frac34$，$S(9)=0$。",
+    "translation": "",
+    "explanation": "余弦级数对应偶延拓、周期 $2$。$f$ 在 $\\frac12$ 处跳跃，级数收敛于中点值 $\\frac34$；$-\\frac52$ 与 $\\frac12$ 等价。$9$ 与 $1$ 等价，$f(1)=0$ 且连续，故 $S(9)=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第1页；参考解答 c2m18-a 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018-q006",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 6,
+    "stem": "级数 $\\sum_{n=1}^{\\infty}\\left(\\frac{1}{\\sqrt n}-\\frac{1}{\\sqrt{n+1}}\\right)\\sin(n+k)$（$k$ 为常数）的敛散性为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "发散。"
+      },
+      {
+        "key": "B",
+        "text": "敛散性与 $k$ 有关。"
+      },
+      {
+        "key": "C",
+        "text": "绝对收敛。"
+      },
+      {
+        "key": "D",
+        "text": "条件收敛。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "绝对收敛。",
+    "translation": "",
+    "explanation": "$\\frac{1}{\\sqrt n}-\\frac{1}{\\sqrt{n+1}}\\sim\\frac{1}{2n^{3/2}}$，通项绝对值可和，故绝对收敛，与 $k$ 无关。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 6,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第2页；参考解答 c2m18-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2018-q007",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 7,
+    "stem": "设 $z=\\begin{cases}xy\\sin\\frac{1}{\\sqrt{x^2+y^2}},&(x,y)\\ne(0,0)\\\\0,&(x,y)=(0,0)\\end{cases}$，则该函数在 $(0,0)$ 点（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "不连续。"
+      },
+      {
+        "key": "B",
+        "text": "连续但偏导数不存在。"
+      },
+      {
+        "key": "C",
+        "text": "连续且偏导数存在但不可微。"
+      },
+      {
+        "key": "D",
+        "text": "可微。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "可微。",
+    "translation": "",
+    "explanation": "$|z|\\le\\frac{\\rho^2}{2}$ 得连续；两偏导在原点为 $0$，且 $|z|/\\rho\\le\\rho/2\\to0$，故可微。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第2页；参考解答 c2m18-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2018-q008",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 8,
+    "stem": "二元函数 $f(x,y)$ 在点 $(0,0)$ 处可微的一个充分条件是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lim_{x\\to0,y\\to0}[f(x,y)-f(0,0)]=0$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\lim_{x\\to0}\\frac{f(x,0)-f(0,0)}{x}=0$，且 $\\lim_{y\\to0}\\frac{f(0,y)-f(0,0)}{y}=0$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\lim_{x\\to0,y\\to0}\\frac{f(x,y)-f(0,0)}{\\sqrt{x^2+y^2}}=0$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\lim_{x\\to0}[f'_x(x,0)-f'_x(0,0)]=0$，且 $\\lim_{y\\to0}[f'_y(0,y)-f'_y(0,0)]=0$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\lim_{x\\to0,y\\to0}\\frac{f(x,y)-f(0,0)}{\\sqrt{x^2+y^2}}=0$。",
+    "translation": "",
+    "explanation": "C 即 $f-f(0,0)=o(\\rho)$，是可微定义（零线性部分）的情形，充分。A、B 均不充分；D 仅沿坐标轴连续，不充分。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第2页；参考解答 c2m18-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2018-q009",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 9,
+    "stem": "设有命题（1）若 $\\sum_{n=1}^{\\infty}a_n$ 收敛，则 $\\sum_{n=1}^{\\infty}\\frac{(-1)^n}{\\sqrt n}a_n$ 收敛。（2）若正项级数 $\\sum_{n=1}^{\\infty}a_n$ 满足 $\\frac{a_{n+1}}{a_n}<1$（$n=1,2,\\cdots$），则 $\\sum_{n=1}^{\\infty}a_n$ 收敛。（3）若 $\\lim_{n\\to\\infty}\\frac{a_n}{b_n}=1$，则级数 $\\sum_{n=1}^{\\infty}a_n$ 与 $\\sum_{n=1}^{\\infty}b_n$ 同敛散。（4）若 $a_n\\le b_n\\le c_n$（$n=1,2,\\cdots$）且 $\\sum_{n=1}^{\\infty}a_n$ 与 $\\sum_{n=1}^{\\infty}c_n$ 都收敛，则 $\\sum_{n=1}^{\\infty}b_n$ 收敛。则上述命题中正确的个数为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$。"
+      },
+      {
+        "key": "B",
+        "text": "$1$。"
+      },
+      {
+        "key": "C",
+        "text": "$2$。"
+      },
+      {
+        "key": "D",
+        "text": "$3$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$1$。",
+    "translation": "",
+    "explanation": "仅（4）正确（夹逼：$0\\le b_n-a_n\\le c_n-a_n$）。（1）反例 $a_n=(-1)^n/\\sqrt n$；（2）调和级数；（3）反例 $a_n=(-1)^n/\\sqrt n$，$b_n=a_n+1/n$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 9,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第2页；参考解答 c2m18-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2018-q010",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 10,
+    "stem": "幂级数 $\\sum_{n=1}^{\\infty}\\frac{x^n}{n(3^n+(-2)^n)}$ 的收敛域为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$[-3,3)$。"
+      },
+      {
+        "key": "B",
+        "text": "$(-3,3]$。"
+      },
+      {
+        "key": "C",
+        "text": "$(-2,2)$。"
+      },
+      {
+        "key": "D",
+        "text": "$[-2,2]$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$[-3,3)$。",
+    "translation": "",
+    "explanation": "通项 $\\sim\\frac{x^n}{n3^n}$，收敛半径 $R=3$。$x=3$ 处通项 $\\sim1/n$ 发散；$x=-3$ 处为交错级数，收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 10,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第2页；参考解答 c2m18-a 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2018-q011",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 11,
+    "stem": "设 $z=f(x,y)=\\begin{cases}\\frac{xy}{(x^2+y^2)^k},&x^2+y^2\\ne0\\\\0,&x^2+y^2=0\\end{cases}$，其中 $k\\ge0$。$k$ 为何值时，$f(x,y)$ 在 $(0,0)$ 可微；$k$ 为何值时，$f(x,y)$ 在 $(0,0)$ 不可微？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0\\le k<\\frac12$ 时可微；$k\\ge\\frac12$ 时不可微。",
+    "translation": "",
+    "explanation": "偏导在原点均为 $0$。$0\\le k<\\frac12$ 时 $|\\Delta z|/\\rho\\le\\frac12\\rho^{1-2(k+1/2)+1}\\to0$，可微；$k\\ge\\frac12$ 时沿 $\\Delta y=\\Delta x$ 比值不趋于零，不可微。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 11,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第3页；参考解答 c2m18-a 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018-q012",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 12,
+    "stem": "求二元函数 $z=f(x,y)=x^2y(4-x-y)$ 在由直线 $x+y=6$，$x$ 轴和 $y$ 轴所围成的闭区域 $D$ 上的极值、最大值和最小值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "极大值 $f(2,1)=4$；最大值 $4$；最小值 $f(4,2)=-64$。",
+    "translation": "",
+    "explanation": "内部唯一可能极值点 $(2,1)$，$AC-B^2>0$ 且 $A<0$，为极大值点，$f=4$。边界 $x=0$、$y=0$ 上 $f=0$；$x+y=6$ 上拉格朗日乘子得 $(0,6)$、$(4,2)$，$f(4,2)=-64$ 最小。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 12,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第3页；参考解答 c2m18-a 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018-q013",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 13,
+    "stem": "设函数 $z=z(x,y)$ 具有二阶连续偏导数，变换 $\\begin{cases}u=x+ay\\\\v=x+by\\end{cases}$ 可把方程 $3\\frac{\\partial^2z}{\\partial x^2}-2\\frac{\\partial^2z}{\\partial x\\partial y}-\\frac{\\partial^2z}{\\partial y^2}=0$ 简化为 $\\frac{\\partial^2z}{\\partial u\\partial v}=0$，求常数 $a,b$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\{a,b\\}=\\{1,-3\\}$（即 $a=1$，$b=-3$ 或 $a=-3$，$b=1$）。",
+    "translation": "",
+    "explanation": "代入得 $(3-2a-a^2)z_{uu}+2(3-a-b-ab)z_{uv}+(3-2b-b^2)z_{vv}=0$。令 $z_{uu}$、$z_{vv}$ 系数为零得 $a,b\\in\\{1,-3\\}$，且 $a\\ne b$（否则 $z_{uv}$ 系数亦为零）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 13,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第4页；参考解答 c2m18-a 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018-q014",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 14,
+    "stem": "将函数 $F(x)=x^2$，$x\\in[-1,1]$ 展开为以 $2$ 为周期的傅里叶级数，并由此求级数 $\\sum_{n=1}^{\\infty}\\frac{(-1)^n}{n^2}$ 的和。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$x^2=\\frac13+\\sum_{n=1}^{\\infty}\\frac{4(-1)^n}{n^2\\pi^2}\\cos n\\pi x$；$\\sum_{n=1}^{\\infty}\\frac{(-1)^n}{n^2}=-\\frac{\\pi^2}{12}$。",
+    "translation": "",
+    "explanation": "偶函数，$b_n=0$，$a_0=\\frac23$，$a_n=\\frac{4(-1)^n}{n^2\\pi^2}$。令 $x=0$ 得 $\\frac13+\\sum\\frac{4(-1)^n}{n^2\\pi^2}=0$，即 $\\sum\\frac{(-1)^n}{n^2}=-\\frac{\\pi^2}{12}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 14,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第5页；参考解答 c2m18-a 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018-q015",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018",
+    "groupTitle": "2018年期中（微积分）",
+    "numberInGroup": 15,
+    "stem": "将函数 $f(x)=\\arctan\\frac{1-2x}{1+2x}$ 展开成 $x$ 的幂级数，并求级数 $\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{2n+1}$ 的和。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$f(x)=\\frac{\\pi}{4}-2\\sum_{n=0}^{\\infty}\\frac{(-1)^n4^n}{2n+1}x^{2n+1}$；$\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{2n+1}=\\frac{\\pi}{4}$。",
+    "translation": "",
+    "explanation": "$f'(x)=\\frac{-2}{1+4x^2}=-2\\sum(-1)^n4^nx^{2n}$，逐项积分并由 $f(0)=\\frac{\\pi}{4}$ 得展开式；由阿贝尔定理延拓到 $x=\\frac12$，$f(\\frac12)=0$ 给出级数和 $\\frac{\\pi}{4}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（微积分）",
+      "position": 15,
+      "pages": [
+        6
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18-q 第6页；参考解答 c2m18-a 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018b-q001",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018b",
+    "groupTitle": "2018年期中（工数差异）",
+    "numberInGroup": 6,
+    "stem": "（工数）设线性无关的函数 $y_1,y_2,y_3$ 都是方程 $y''+p(x)y'+q(x)y=f(x)$ 的解，$C_1,C_2$ 为任意常数，则该非齐次方程的通解是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$C_1y_1+C_2y_2+y_3$。"
+      },
+      {
+        "key": "B",
+        "text": "$C_1y_1+C_2y_2-(C_1+C_2)y_3$。"
+      },
+      {
+        "key": "C",
+        "text": "$C_1y_1+C_2y_2+(1-C_1-C_2)y_3$。"
+      },
+      {
+        "key": "D",
+        "text": "$C_1y_1+C_2y_2-(1-C_1-C_2)y_3$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$C_1y_1+C_2y_2+(1-C_1-C_2)y_3$。",
+    "translation": "",
+    "explanation": "参考答案未收录该题，独立求解：设 $Y=C_1y_1+C_2y_2+Ky_3$，代入得 $(C_1+C_2+K)f(x)=f(x)$，故 $K=1-C_1-C_2$；线性无关保证 $y_1-y_3$、$y_2-y_3$ 为齐次通解基。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（工数差异）",
+      "position": 6,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "工数版与微积分版不同的题目，单独收录；参考答案未收录该题，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18g-q 第2页；参考解答 c2m18g-q 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2018b-q002",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018b",
+    "groupTitle": "2018年期中（工数差异）",
+    "numberInGroup": 11,
+    "stem": "（工数）求微分方程 $y''-3y'+2y=2xe^x$ 的通解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y=C_1e^x+C_2e^{2x}-x(x+2)e^x$。",
+    "translation": "",
+    "explanation": "特征方程 $\\lambda^2-3\\lambda+2=0$，特征根 $1,2$。设特解 $y^*=x(ax+b)e^x$，代入得 $a=-1$，$b=-2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（工数差异）",
+      "position": 11,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "工数版与微积分版不同的题目，单独收录。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18g-q 第3页；参考解答 c2m18-a 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2018c-q001",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018c",
+    "groupTitle": "2018年期中（高数差异）",
+    "numberInGroup": 6,
+    "stem": "（高数）设 $\\mathbf a,\\mathbf b,\\mathbf c$ 均为非零向量，则肯定与 $\\mathbf a$ 不垂直的向量是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\mathbf a\\times\\mathbf b$。"
+      },
+      {
+        "key": "B",
+        "text": "$(\\mathbf a\\cdot\\mathbf c)\\mathbf b$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\mathbf a+(\\mathbf a\\times\\mathbf c)\\times\\mathbf a$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\mathbf b-\\frac{\\mathbf a\\cdot\\mathbf b}{\\|\\mathbf a\\|^2}\\mathbf a$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\mathbf a+(\\mathbf a\\times\\mathbf c)\\times\\mathbf a$。",
+    "translation": "",
+    "explanation": "参考答案未收录该题，独立求解：C 与 $\\mathbf a$ 的点积恒为 $|\\mathbf a|^2\\ne0$，故肯定不垂直；A、D 恒垂直，B 不确定。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（高数差异）",
+      "position": 6,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "高数版与微积分版不同的题目，单独收录；参考答案未收录该题，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18h-q 第2页；参考解答 c2m18h-q 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2018c-q002",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2018c",
+    "groupTitle": "2018年期中（高数差异）",
+    "numberInGroup": 11,
+    "stem": "（高数）在经过直线 $\\begin{cases}2x+y-3z+2=0\\\\5x+5y-4z+3=0\\end{cases}$ 的平面中，求两个互相垂直的平面，其中一个经过点 $(4,-3,1)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$3x+4y-z+1=0$ 与 $x-2y-5z+3=0$。",
+    "translation": "",
+    "explanation": "平面束 $(2+5\\lambda)x+(1+5\\lambda)y+(-3-4\\lambda)z+(2+3\\lambda)=0$。过 $(4,-3,1)$ 得 $\\lambda=-1$，即 $3x+4y-z+1=0$；与其垂直得 $\\lambda=-\\frac13$，即 $x-2y-5z+3=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2018年期中（高数差异）",
+      "position": 11,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "高数版与微积分版不同的题目，单独收录。"
+    ],
+    "sourceNotes": [
+      "试题 c2m18h-q 第3页；参考解答 c2m18-a 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2024-q001",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 1,
+    "stem": "若函数 $f(x,y)$ 满足 $\\lim_{t\\to0}\\frac{f(1,1-\\sin3t)-f(1,1)}{\\arcsin2t}=2$，则 $\\frac{\\partial f(1,1)}{\\partial y}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac43$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac23$。"
+      },
+      {
+        "key": "C",
+        "text": "$-\\frac23$。"
+      },
+      {
+        "key": "D",
+        "text": "$-\\frac43$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$-\\frac43$。",
+    "translation": "",
+    "explanation": "分子 $\\sim\\frac{\\partial f}{\\partial y}(1,1)\\cdot(-3t)$，分母 $\\sim2t$，故 $-\\frac32\\frac{\\partial f}{\\partial y}=2$，得 $-\\frac43$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第1页；参考解答 c2m24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2024-q002",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 2,
+    "stem": "求函数 $f(x,y,z)=x^2y+z^2$ 在点 $(1,2,3)$ 处沿方向 $\\mathbf n=(1,2,2)$ 的方向导数为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4$。"
+      },
+      {
+        "key": "B",
+        "text": "$6$。"
+      },
+      {
+        "key": "C",
+        "text": "$12$。"
+      },
+      {
+        "key": "D",
+        "text": "$18$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$6$。",
+    "translation": "",
+    "explanation": "梯度为 $(4,1,6)$，与单位方向 $(\\frac13,\\frac23,\\frac23)$ 点乘得 $6$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第1页；参考解答 c2m24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2024-q003",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 3,
+    "stem": "设 $f(x)$ 是最小正周期为 $2\\pi$ 的周期函数，且当 $x\\in[0,2\\pi)$ 时，$f(x)=x$，记 $f(x)$ 的傅里叶级数为 $\\frac{a_0}{2}+\\sum_{n=1}^{\\infty}(a_n\\cos nx+b_n\\sin nx)$，其和函数为 $S(x)$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$b_1=-2$，$S(0)=\\pi$。"
+      },
+      {
+        "key": "B",
+        "text": "$b_1=-2$，$S(0)=2\\pi$。"
+      },
+      {
+        "key": "C",
+        "text": "$b_1=2$，$S(0)=\\pi$。"
+      },
+      {
+        "key": "D",
+        "text": "$b_1=2$，$S(0)=2\\pi$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$b_1=-2$，$S(0)=\\pi$。",
+    "translation": "",
+    "explanation": "$b_1=\\frac1\\pi\\int_0^{2\\pi}x\\sin x\\,\\mathrm dx=-2$；$S(0)=\\frac{f(0^+)+f(0^-)}{2}=\\frac{0+2\\pi}{2}=\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第1页；参考解答 c2m24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2024-q004",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 4,
+    "stem": "已知函数 $f(x,y)$ 具有一阶偏导数，若任意点 $(x,y)$ 处，$\\frac{\\partial f(x,y)}{\\partial x}<0$，$\\frac{\\partial f(x,y)}{\\partial y}>0$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f(1,1)>f(0,0)$。"
+      },
+      {
+        "key": "B",
+        "text": "$f(1,1)<f(0,0)$。"
+      },
+      {
+        "key": "C",
+        "text": "$f(0,1)>f(1,0)$。"
+      },
+      {
+        "key": "D",
+        "text": "$f(0,1)<f(1,0)$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$f(0,1)>f(1,0)$。",
+    "translation": "",
+    "explanation": "$f(0,1)-f(1,0)=\\int_0^1f_y(0,y)\\,\\mathrm dy-\\int_0^1f_x(x,0)\\,\\mathrm dx>0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第1页；参考解答 c2m24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2024-q005",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 5,
+    "stem": "若级数 $\\sum_{n=0}^{\\infty}a_nx^n$ 在 $x=4$ 处发散，在 $x=-4$ 处收敛，则级数 $\\sum_{n=0}^{\\infty}a_nx^{2n+1}$ 的收敛域为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$[-4,4)$。"
+      },
+      {
+        "key": "B",
+        "text": "$(-4,4)$。"
+      },
+      {
+        "key": "C",
+        "text": "$[-2,2)$。"
+      },
+      {
+        "key": "D",
+        "text": "$(-2,2)$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$(-2,2)$。",
+    "translation": "",
+    "explanation": "$\\sum a_nx^n$ 的收敛半径 $R=4$。$\\sum a_nx^{2n+1}=x\\sum a_n(x^2)^n$，$|x^2|<4$ 时收敛；端点处通项不趋于零，发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第1页；参考解答 c2m24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2024-q006",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 6,
+    "stem": "已知曲线 $\\begin{cases}x^2+y^2-z^2=6\\\\x-y-z=0\\end{cases}$ 在点 $(3,1,2)$ 处的切向量为 $\\tau$，则下列向量中与 $\\tau$ 平行的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3\\mathbf i-\\mathbf j+4\\mathbf k$。"
+      },
+      {
+        "key": "B",
+        "text": "$3\\mathbf i+\\mathbf j+4\\mathbf k$。"
+      },
+      {
+        "key": "C",
+        "text": "$-9\\mathbf i-\\mathbf j-4\\mathbf k$。"
+      },
+      {
+        "key": "D",
+        "text": "$-9\\mathbf i+\\mathbf j-4\\mathbf k$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$3\\mathbf i-\\mathbf j+4\\mathbf k$。",
+    "translation": "",
+    "explanation": "两曲面梯度为 $(6,2,-4)$ 与 $(1,-1,-1)$，叉积 $(-6,2,-8)$ 平行于 $(3,-1,4)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 6,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第2页；参考解答 c2m24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2024-q007",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 7,
+    "stem": "已知级数 $\\sum_{n=1}^{\\infty}(e^{\\frac{k}{n}}-\\cos\\frac{1}{n^p})$ 收敛，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$k=-\\frac12$，$p=1$。"
+      },
+      {
+        "key": "B",
+        "text": "$k=-\\frac12$，$p=\\frac12$。"
+      },
+      {
+        "key": "C",
+        "text": "$k=\\frac12$，$p=1$。"
+      },
+      {
+        "key": "D",
+        "text": "$k=\\frac12$，$p=\\frac12$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$k=-\\frac12$，$p=\\frac12$。",
+    "translation": "",
+    "explanation": "$e^{k/n}-\\cos\\frac{1}{n^p}\\sim\\frac{k}{n}+\\frac{1}{2n^{2p}}$。仅当 $2p=1$ 且 $k+\\frac12=0$，即 $k=-\\frac12$、$p=\\frac12$ 时通项为 $O(1/n^2)$，级数收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第2页；参考解答 c2m24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2024-q008",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 8,
+    "stem": "已知函数 $f(x,y)$ 在点 $(0,0)$ 处连续，且 $\\lim_{(x,y)\\to(0,0)}\\frac{f(x,y)-1}{\\sqrt{x^2+y^2}}=0$，记 $l=(\\frac{\\sqrt2}{2},\\frac{\\sqrt2}{2})$，则下列结论错误的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f(0,0)=1$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\mathrm df(0,0)=0\\mathrm dx+0\\mathrm dy$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\partial f(0,0)}{\\partial l}=0$。"
+      },
+      {
+        "key": "D",
+        "text": "$f(x,y)$ 在点 $(0,0)$ 处不可微。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$f(x,y)$ 在点 $(0,0)$ 处不可微。",
+    "translation": "",
+    "explanation": "由连续及极限得 $f(0,0)=1$ 且 $f-1=o(\\rho)$，故可微、全微分与方向导数均为零；A、B、C 皆真，D 错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第2页；参考解答 c2m24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2024-q009",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 9,
+    "stem": "求极限 $\\lim_{(x,y)\\to(0,0)}(2^{x^2+y^2}+xy^2)^{\\frac{2}{x^2+y^2}}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$。"
+      },
+      {
+        "key": "B",
+        "text": "$2$。"
+      },
+      {
+        "key": "C",
+        "text": "$4$。"
+      },
+      {
+        "key": "D",
+        "text": "$8$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$4$。",
+    "translation": "",
+    "explanation": "记 $t=x^2+y^2$，底数 $=1+t\\ln2+o(t)$，取对数得 $\\frac{2}{t}(t\\ln2+o(t))\\to2\\ln2$，故极限为 $4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 9,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第2页；参考解答 c2m24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2024-q010",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 10,
+    "stem": "设 $\\{a_n\\}$，$\\{b_n\\}$ 为两个数列，且 $\\lim_{n\\to\\infty}\\frac{a_n}{b_n}=1$，下列命题中正确的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "若 $\\sum_{n=1}^{\\infty}a_n$ 收敛，则 $\\sum_{n=1}^{\\infty}b_n$ 收敛。"
+      },
+      {
+        "key": "B",
+        "text": "若 $\\sum_{n=1}^{\\infty}a_n$ 条件收敛，则 $\\sum_{n=1}^{\\infty}b_n$ 条件收敛。"
+      },
+      {
+        "key": "C",
+        "text": "若 $\\sum_{n=1}^{\\infty}a_n$ 发散，则 $\\sum_{n=1}^{\\infty}b_n$ 发散。"
+      },
+      {
+        "key": "D",
+        "text": "若 $\\sum_{n=1}^{\\infty}a_n$ 绝对收敛，则 $\\sum_{n=1}^{\\infty}b_n$ 绝对收敛。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "若 $\\sum_{n=1}^{\\infty}a_n$ 绝对收敛，则 $\\sum_{n=1}^{\\infty}b_n$ 绝对收敛。",
+    "translation": "",
+    "explanation": "$|b_n|/|a_n|\\to1$，比较判别法知绝对收敛可传递。A、B、C 皆错，反例：$a_n=(-1)^n/\\sqrt n$，$b_n=a_n+1/n$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 10,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第2页；参考解答 c2m24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-midterm-2024-q011",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 11,
+    "stem": "求函数 $f(x,y)=(y+\\frac{x^3}{3})e^{x+y}$ 的极值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "极小值 $f(1,-\\frac43)=-e^{-1/3}$；$(-1,-\\frac23)$ 不是极值点。",
+    "translation": "",
+    "explanation": "驻点 $(-1,-\\frac23)$、$(1,-\\frac43)$。前者 $AC-B^2<0$，为鞍点；后者 $A>0$ 且 $AC-B^2>0$，为极小值点，极小值 $-e^{-1/3}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 11,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第3页；参考解答 c2m24 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2024-q012",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 12,
+    "stem": "设函数 $f(u,v)$ 可微，且 $\\frac{\\partial f(u,v)}{\\partial u}-2\\frac{\\partial f(u,v)}{\\partial v}=\\cos(u+v)$，设函数 $g(x,y)=f(x,y-2x)$。（1）求 $\\frac{\\partial g(x,y)}{\\partial x}$；（2）若 $g(0,y)=y^2-\\sin y$，求 $g(x,y)$ 与 $f(u,v)$ 的表达式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$\\cos(x-y)$；（2）$g(x,y)=\\sin(x-y)+y^2$，$f(u,v)=(2u+v)^2-\\sin(u+v)$。",
+    "translation": "",
+    "explanation": "（1）链式法则得 $g_x=f_u-2f_v=\\cos(y-x)$。（2）积分得 $g=\\sin(x-y)+F(y)$，由初值得 $F(y)=y^2$；换回 $u,v$ 得 $f$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 12,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第4页；参考解答 c2m24 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2024-q013",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 13,
+    "stem": "设函数 $z=z(x,y)$ 由方程 $xe^z+yz=x^2y$ 所确定，求 $\\frac{\\partial^2z}{\\partial x\\partial y}(1,1)$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac38$。",
+    "translation": "",
+    "explanation": "$(1,1)$ 处 $z=0$，$z_x=z_y=\\frac12$。对 $x$ 方向方程再求 $y$ 偏导，代入得 $2\\frac{\\partial^2z}{\\partial x\\partial y}=\\frac34$，故为 $\\frac38$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 13,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第5页；参考解答 c2m24 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2024-q014",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 14,
+    "stem": "求幂级数 $\\sum_{n=0}^{\\infty}\\frac{n^2+2n+2}{n+1}x^n$ 的收敛域和函数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "收敛域 $(-1,1)$；和函数 $\\frac{1}{(1-x)^2}-\\frac{1}{x}\\ln(1-x)$（$0<|x|<1$），$x=0$ 处为 $2$。",
+    "translation": "",
+    "explanation": "系数 $\\sim n$，收敛半径 $1$，端点发散。拆分 $(n+1)+\\frac{1}{n+1}$：前者求和 $\\frac{1}{(1-x)^2}$，后者积分得 $-\\frac{1}{x}\\ln(1-x)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 14,
+      "pages": [
+        6
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第6页；参考解答 c2m24 第6页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-midterm-2024-q015",
+    "category": "calculus2-midterm",
+    "groupId": "calculus2-midterm-2024",
+    "groupTitle": "2024年期中",
+    "numberInGroup": 15,
+    "stem": "已知数列 $\\{a_n\\}$ 满足 $a_1>0$，$a_{n+1}=\\frac{a_n}{\\ln(1+a_n)}-1$。证明：（1）$0<a_{n+1}<a_n$；（2）$\\sum_{n=1}^{\\infty}(-1)^na_n$ 收敛；（3）$\\sum_{n=1}^{\\infty}a_n$ 收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "三项结论均成立（见解析）。",
+    "translation": "",
+    "explanation": "（1）归纳得正值；$\\ln(1+a_n)>\\frac{a_n}{1+a_n}$ 得递减。（2）单调有界极限 $A$ 满足 $\\ln(1+A)=\\frac{A}{1+A}$，故 $A=0$，莱布尼茨得交错级数收敛。（3）$\\frac{a_{n+1}}{a_n}\\to\\frac12$，比值判别法得正项级数收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期中",
+      "position": 15,
+      "pages": [
+        7
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2m24 第7页；参考解答 c2m24 第7页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

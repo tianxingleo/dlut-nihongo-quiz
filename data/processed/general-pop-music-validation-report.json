@@ -1,0 +1,19 @@
+{
+  "category": "general-pop-music",
+  "papers": [
+    "chapter-test"
+  ],
+  "questions": 344,
+  "groups": [
+    "超星尔雅章节测试"
+  ],
+  "questionTypes": {
+    "single": 198,
+    "multi": 0,
+    "judgement": 146,
+    "fill": 0
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:49.398Z"
+}

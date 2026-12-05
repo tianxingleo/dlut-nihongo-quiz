@@ -1,0 +1,21 @@
+{
+  "category": "general-computational-intelligence",
+  "papers": [
+    "exam-2020",
+    "review-zy"
+  ],
+  "questions": 26,
+  "groups": [
+    "2020年真题（A卷，附答案）",
+    "复习自测题（第11-14回）"
+  ],
+  "questionTypes": {
+    "single": 3,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 23
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:32:01.926Z"
+}

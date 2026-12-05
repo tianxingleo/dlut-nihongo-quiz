@@ -1,0 +1,21 @@
+{
+  "category": "general-lingshui-network",
+  "papers": [
+    "makeup-2020",
+    "hw-compilation"
+  ],
+  "questions": 49,
+  "groups": [
+    "2020年计算机网络A补考试卷",
+    "计算机网络课程作业汇编"
+  ],
+  "questionTypes": {
+    "single": 10,
+    "multi": 0,
+    "judgement": 12,
+    "fill": 27
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:32:17.413Z"
+}

@@ -10175,5 +10175,394 @@
     "status": "ready",
     "explanationSource": "printed",
     "questionType": "judgement"
+  },
+  {
+    "id": "junior-xi-thought-xi-2025-recall-q001",
+    "category": "junior-xi-thought",
+    "groupId": "junior-xi-thought-xi-2025-recall",
+    "groupTitle": "2025习思想真题回忆",
+    "numberInGroup": 1,
+    "stem": "把习近平新时代中国特色社会主义思想确立为党必须长期坚持的指导思想并写入党章的会议是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "党的十八大"
+      },
+      {
+        "key": "B",
+        "text": "党的十九大"
+      },
+      {
+        "key": "C",
+        "text": "党的二十大"
+      },
+      {
+        "key": "D",
+        "text": "党的十九届六中全会"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "党的十九大",
+    "translation": "",
+    "explanation": "本题考查习近平新时代中国特色社会主义思想。2017年党的十九大把习近平新时代中国特色社会主义思想写入党章，B项正确。A、C、D三项不是。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xi-2025-recall.md",
+      "group": "2025习思想真题回忆",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "junior-xi-thought-xi-2025-recall-q002",
+    "category": "junior-xi-thought",
+    "groupId": "junior-xi-thought-xi-2025-recall",
+    "groupTitle": "2025习思想真题回忆",
+    "numberInGroup": 2,
+    "stem": "实现共同富裕要坚持的原则有（多选）（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "循序渐进"
+      },
+      {
+        "key": "B",
+        "text": "一蹴而就"
+      },
+      {
+        "key": "C",
+        "text": "尽力而为"
+      },
+      {
+        "key": "D",
+        "text": "长期目标短期化"
+      }
+    ],
+    "answerKey": "AC",
+    "answerText": "循序渐进、尽力而为",
+    "translation": "",
+    "explanation": "本题考查共同富裕。促进共同富裕要坚持鼓励勤劳创新致富、基本经济制度、尽力而为量力而行、循序渐进，A、C两项正确。B项一蹴而就违背循序渐进；D项长期目标短期化错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xi-2025-recall.md",
+      "group": "2025习思想真题回忆",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "junior-xi-thought-xi-2025-recall-q003",
+    "category": "junior-xi-thought",
+    "groupId": "junior-xi-thought-xi-2025-recall",
+    "groupTitle": "2025习思想真题回忆",
+    "numberInGroup": 3,
+    "stem": "要把专项治理和（多选）（ ）结合起来",
+    "options": [
+      {
+        "key": "A",
+        "text": "系统治理"
+      },
+      {
+        "key": "B",
+        "text": "依法治理"
+      },
+      {
+        "key": "C",
+        "text": "综合治理"
+      },
+      {
+        "key": "D",
+        "text": "源头治理"
+      }
+    ],
+    "answerKey": "ABCD",
+    "answerText": "系统治理、依法治理、综合治理、源头治理",
+    "translation": "",
+    "explanation": "本题考查社会治理。要把专项治理和系统治理、依法治理、综合治理、源头治理结合起来，四项都正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xi-2025-recall.md",
+      "group": "2025习思想真题回忆",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "junior-xi-thought-xi-2025-recall-q004",
+    "category": "junior-xi-thought",
+    "groupId": "junior-xi-thought-xi-2025-recall",
+    "groupTitle": "2025习思想真题回忆",
+    "numberInGroup": 4,
+    "stem": "“十个明确”、“十四个坚持”、“十三个方面成就”和“六个必须坚持”概括了习近平新时代中国特色社会主义思想的主要内容。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "“十个明确”、“十四个坚持”、“十三个方面成就”概括了习近平新时代中国特色社会主义思想的主要内容。“六个必须坚持”是世界观方法论和贯穿其中的立场观点方法，不属于主要内容，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xi-2025-recall.md",
+      "group": "2025习思想真题回忆",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-xi-thought-xi-2025-recall-q005",
+    "category": "junior-xi-thought",
+    "groupId": "junior-xi-thought-xi-2025-recall",
+    "groupTitle": "2025习思想真题回忆",
+    "numberInGroup": 5,
+    "stem": "人才是引领发展的第一动力。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "创新是引领发展的第一动力，人才是第一资源。把人才说成第一动力，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xi-2025-recall.md",
+      "group": "2025习思想真题回忆",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-xi-thought-xi-2025-recall-q006",
+    "category": "junior-xi-thought",
+    "groupId": "junior-xi-thought-xi-2025-recall",
+    "groupTitle": "2025习思想真题回忆",
+    "numberInGroup": 6,
+    "stem": "创新是实现民族振兴、赢得国际竞争主动的战略资源。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "人才是实现民族振兴、赢得国际竞争主动的战略资源，创新是第一动力。把创新说成战略资源，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xi-2025-recall.md",
+      "group": "2025习思想真题回忆",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-xi-thought-xi-2025-recall-q007",
+    "category": "junior-xi-thought",
+    "groupId": "junior-xi-thought-xi-2025-recall",
+    "groupTitle": "2025习思想真题回忆",
+    "numberInGroup": 7,
+    "stem": "基础研究是科技创新的源头。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "基础研究是科技创新的源头，这一表述正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xi-2025-recall.md",
+      "group": "2025习思想真题回忆",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-xi-thought-xi-2025-recall-q008",
+    "category": "junior-xi-thought",
+    "groupId": "junior-xi-thought-xi-2025-recall",
+    "groupTitle": "2025习思想真题回忆",
+    "numberInGroup": 8,
+    "stem": "群众路线是党的根本工作路线。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "群众路线是党的生命线和根本工作路线，这一表述正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xi-2025-recall.md",
+      "group": "2025习思想真题回忆",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-xi-thought-xi-2025-recall-q009",
+    "category": "junior-xi-thought",
+    "groupId": "junior-xi-thought-xi-2025-recall",
+    "groupTitle": "2025习思想真题回忆",
+    "numberInGroup": 9,
+    "stem": "在经济全球化逆流下，我国更加积极主动扩大对外开放。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "面对经济全球化逆流，我国坚持更加积极主动扩大对外开放，这一表述正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xi-2025-recall.md",
+      "group": "2025习思想真题回忆",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-xi-thought-xi-2025-recall-q010",
+    "category": "junior-xi-thought",
+    "groupId": "junior-xi-thought-xi-2025-recall",
+    "groupTitle": "2025习思想真题回忆",
+    "numberInGroup": 10,
+    "stem": "宪法具有最高的法律地位、法律权威、法律效力。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "宪法具有最高的法律地位、法律权威和法律效力，这一表述正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xi-2025-recall.md",
+      "group": "2025习思想真题回忆",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "junior-xi-thought-xi-2025-recall-q011",
+    "category": "junior-xi-thought",
+    "groupId": "junior-xi-thought-xi-2025-recall",
+    "groupTitle": "2025习思想真题回忆",
+    "numberInGroup": 11,
+    "stem": "生态环境是最普惠的民生福祉。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "习近平总书记指出，生态环境是最普惠的民生福祉，这一表述正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "xi-2025-recall.md",
+      "group": "2025习思想真题回忆",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
   }
 ]

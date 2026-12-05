@@ -1,0 +1,23 @@
+{
+  "category": "general-ai",
+  "papers": [
+    "exam-2020",
+    "exam-2022-06",
+    "exam-2022-12"
+  ],
+  "questions": 30,
+  "groups": [
+    "2020年真题（A卷）",
+    "2022年6月真题",
+    "2022年12月真题"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 30
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:32:00.174Z"
+}

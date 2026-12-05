@@ -4,22 +4,34 @@
     "final-2023",
     "final-2024",
     "final-2024-shaoji",
-    "final-2025"
+    "final-2025",
+    "quiz-ch1",
+    "quiz-ch2",
+    "quiz-ch3",
+    "quiz-ch4",
+    "quiz-ch5",
+    "quiz-ch6"
   ],
-  "questions": 145,
+  "questions": 205,
   "groups": [
     "2023年大物A1期末（主校区）",
     "2024年大物期末（Lionk排版）",
     "2024年大物A1期末（烧鸡版）",
-    "2025年大物A1期末"
+    "2025年大物A1期末",
+    "第一章单元检测",
+    "第二章单元检测",
+    "第三章单元检测",
+    "第四章单元检测",
+    "第五章单元检测",
+    "第六章单元检测"
   ],
   "questionTypes": {
-    "single": 20,
-    "multi": 0,
-    "judgement": 40,
-    "fill": 85
+    "single": 59,
+    "multi": 9,
+    "judgement": 51,
+    "fill": 86
   },
   "aiAnswers": 0,
   "needsReview": 0,
-  "builtAt": "2026-12-05T12:02:11.628Z"
+  "builtAt": "2026-12-05T22:32:26.734Z"
 }

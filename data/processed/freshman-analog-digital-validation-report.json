@@ -1,0 +1,33 @@
+{
+  "category": "freshman-analog-digital",
+  "papers": [
+    "exam-2017",
+    "exam-2024",
+    "exam-2025",
+    "hw-2025-1",
+    "hw-2025-2",
+    "hw-2025-3",
+    "hw-2025-4",
+    "hw-2025-5"
+  ],
+  "questions": 96,
+  "groups": [
+    "2017年期末回忆卷",
+    "2024年期末回忆卷",
+    "2025年期末回忆卷",
+    "2025年作业题第1卷",
+    "2025年作业题第2卷",
+    "2025年作业题第3卷",
+    "2025年作业题第4卷",
+    "2025年作业题第5卷"
+  ],
+  "questionTypes": {
+    "single": 34,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 62
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:23.122Z"
+}

@@ -1,0 +1,3640 @@
+[
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q001",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 1,
+    "stem": "分光计读数机构为双游标结构，目的是为了增加数据测量量，已达到减小数据测量过程中的偶然误差的目的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "双游标读数的目的是消除刻度盘与转轴不同心引起的偏心差，属于系统误差，与增加数据量、减小偶然误差无关，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q002",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 2,
+    "stem": "分光计调节时，载物台上双面反射镜的放置没有特殊要求",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "采用渐进法调节望远镜光轴时，双面反射镜必须按规定方位放置在载物台上，否则各调节螺钉相互耦合，调节效率很低甚至无法调好，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q003",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 3,
+    "stem": "分光计实验中，在实验的不同阶段需要使用不同的光学元件，为避免元件损坏，不用的光学元件应及时放置到专用的元件盒中",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "光学元件表面精密、易污染损坏，不用时及时放回专用元件盒是正确的操作习惯，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q004",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 4,
+    "stem": "实验中，若光学元件被污染，影响了实验效果，可用纸巾等轻轻擦拭，必要时可以沾少许清水或酒精。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "纸巾纤维粗糙，会划伤光学表面和镀膜；光学面只能用专用擦镜纸按规范擦拭，不能用纸巾代替，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q005",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 5,
+    "stem": "使用光学元件时，一定要分清光学面和磨砂面，拿取光学元件时只能拿取磨砂面。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "手指触碰光学面会留下油污、影响成像，只能拿取磨砂面（毛面），故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q006",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 6,
+    "stem": "分光计载物台上有三条互成120度的刻划线，调节仪器时，应保证三条线下各有一个螺钉，否则仪器调节将变得非常困难，甚至不能将其调到理想状态。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "三条刻划线指示了三个调平螺钉的正确方位，只有螺钉各就其位，后续单钉调节才能互不干扰，否则调节耦合、难以调好，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q007",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 7,
+    "stem": "当平行光管出射平行光时，光源（汞灯）刚好处在平行光管物镜的焦平面上。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "处在物镜焦平面上的是平行光管的狭缝，狭缝发出的光经物镜后才成为平行光；汞灯只是照亮狭缝的光源，并不在焦平面上，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q008",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 8,
+    "stem": "平行光管的狭缝是由经过研磨的刀口组成的，实验中为保护刀口，当在望远镜中不能看到清晰的狭缝像时，不能对狭缝的宽度做出调整。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "调节狭缝宽度是正常操作（控制亮度和谱线锐度），只要小心不使刀口相碰即可；保护刀口不等于禁止调节，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q009",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 9,
+    "stem": "当望远系统聚焦于无穷远时，分划板刚好处在望远镜目镜的焦平面上。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "望远系统聚焦于无穷远是指分划板处在望远镜物镜的焦平面上，而不是目镜的焦平面上，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q010",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 10,
+    "stem": "当通过望远镜可以看到清晰的狭缝像时，意味着平行光管发出的光是平行光。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "望远镜调焦后也能看清非平行光所成的像；只有在望远镜已聚焦于无穷远的前提下，看到清晰狭缝像才能断定入射的是平行光，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q011",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 11,
+    "stem": "分光计实验读数时，应转动望远镜使狭缝的像与分划板中心的竖线刚好重合，为避免读数时不小心碰到望远镜，应锁紧读数盘下边右侧的螺钉，以锁紧望远系统。该螺钉锁紧后若发现狭缝的像与中心竖线不刚好重合，可调节望远镜的微调螺钉使其刚好重合，再进行读数。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "读数前锁紧望远系统防止移位，再用微调螺钉使谱线与叉丝竖线精确重合后读数，是标准的读数操作，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q012",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 12,
+    "stem": "测量最小偏向角时，应转动载物台，同时观察狭缝像的移动方向，并判断偏向角的变化趋势，找到偏向角减小的方向，并一直沿该方向转动载物台，当观察到狭缝像折返时，停止转动载物台，读出此时望远镜的位置，即为最小偏向角的位置。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "折返处读出的是出射谱线的方位，还需测出入射光方位，两者相减才是偏向角；且读数前必须用望远镜叉丝对谱线精确对准。题干把望远镜位置直接等同于最小偏向角，表述错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q013",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 13,
+    "stem": "用调整好的望远镜观察平行光管狭缝像时，发现视场中狭缝像模糊不清，其主要原因是平行光管光轴与仪器转轴不垂直。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "光轴不垂直只影响狭缝像在视场中的位置，不影响清晰度；狭缝像模糊的主要原因是平行光管未发出平行光（狭缝不在物镜焦平面上），故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q014",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 14,
+    "stem": "当平行光管狭缝像相对分划板中心叉丝对称时，则平行光管光轴一定与仪器转轴垂直。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "狭缝像对称可能是望远镜与平行光管同向倾斜等多种情况造成的，对称是必要条件而非充分条件，“一定”过于绝对，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q015",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 15,
+    "stem": "采用自准法和渐进法将望远镜调好后，此时载物台台面也一定呈水平状态且与仪器转轴垂直。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "自准法和渐进法调好的是望远镜光轴和镜面法线，载物台台面本身是否水平并不确定，“一定”错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q016",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 16,
+    "stem": "若在望远镜视场中找不到由平面镜反射回来十字像，说明粗调未达到要求，应重新粗调。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "反射十字像进入视场要求镜面方位和望远镜指向大致正确，找不到说明粗调不到位，应重新粗调，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q017",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 17,
+    "stem": "当狭缝位于平行光管透镜的焦平面上时，从平行光管发出的光为平行光。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "焦平面上一点发出的光经透镜后成为平行光，这是平行光管发出平行光的原理，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q018",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 18,
+    "stem": "只要平行光管发出平行光，在望远镜视场中就能看到狭缝的像。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "看到狭缝像还要求望远镜光轴对准光路、望远镜已调焦配合等条件，平行光发出不等于自动可见，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q019",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 19,
+    "stem": "实验中如果找到绿光最小偏向角的方位，则其他颜色的光也处于最小偏向角的位置。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "三棱镜色散使不同波长的折射率不同，每种颜色的最小偏向角位置各不相同，绿光最小偏向角处其他颜色并不处于最小偏向角，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q020",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 20,
+    "stem": "三棱镜的折射率与棱镜的顶角和光的波长有关。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "折射率是材料属性，只与材料和光的波长有关，与棱镜的顶角等几何尺寸无关，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q021",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 21,
+    "stem": "采用渐进法调节望远镜光轴时，双面反射镜在载物台上不可随意放置。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "渐进法要求镜面与载物台螺钉方位满足特定关系，使单钉调节互不耦合，随意放置会使调节效率很低甚至失败，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q022",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 22,
+    "stem": "如果实验中只需调节望远镜对平行光聚焦，则双面反射镜在载物台上可随意放置。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "只调望远镜聚焦无穷远时，只需任一镜面把十字像反射回望远镜即可判断是否无视差，不涉及双面渐进调节，放置可随意，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q023",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 23,
+    "stem": "（单选题）分光计实验中，要锁紧望远系统应该锁紧（）[原卷附图：分光计制动与微调螺钉标注照片（A~D）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "螺钉A"
+      },
+      {
+        "key": "B",
+        "text": "螺钉B"
+      },
+      {
+        "key": "C",
+        "text": "螺钉C"
+      },
+      {
+        "key": "D",
+        "text": "螺钉D"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "螺钉C",
+    "translation": "",
+    "explanation": "图中C指向望远镜制动螺丝（读数盘下边右侧），锁紧它即锁紧望远系统。A为游标盘制动螺丝，B为望远系统与读数盘联动锁紧螺丝，D为望远镜微调螺丝，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q024",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 24,
+    "stem": "（单选题）分光计实验中，欲使望远系统与读数盘锁紧在一起，使得当望远镜转动时读数盘跟随转动，应该锁紧（  ）[原卷附图：分光计制动与微调螺钉标注照片（A~D）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-02.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "螺钉A"
+      },
+      {
+        "key": "B",
+        "text": "螺钉B"
+      },
+      {
+        "key": "C",
+        "text": "螺钉C"
+      },
+      {
+        "key": "D",
+        "text": "螺钉D"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "螺钉B",
+    "translation": "",
+    "explanation": "B为望远系统与读数盘之间的联动锁紧螺丝，锁紧后望远镜与读数盘一起转动。A管游标盘，C锁望远系统自身，D为微调，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q025",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 25,
+    "stem": "（单选题）分光计实验时，发现游标盘的刻度被平行光管遮挡，需改变游标的位置，应松开（ ）[原卷附图：分光计制动与微调螺钉标注照片（A~D）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-03.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "螺钉A"
+      },
+      {
+        "key": "B",
+        "text": "螺钉B"
+      },
+      {
+        "key": "C",
+        "text": "螺钉C"
+      },
+      {
+        "key": "D",
+        "text": "螺钉D"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "螺钉A",
+    "translation": "",
+    "explanation": "A为游标盘制动螺丝，松开后才能转动游标盘到读数方便的位置。B、C、D分别管读数盘联动、望远系统制动和微调，与游标盘位置无关，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q026",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 26,
+    "stem": "（单选题）实验中，读数前应锁紧望远系统，若发现此时狭缝的像与中心竖线不刚好重合，可调节（ ）[原卷附图：分光计制动与微调螺钉标注照片（A~D）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-04.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "螺钉A"
+      },
+      {
+        "key": "B",
+        "text": "螺钉B"
+      },
+      {
+        "key": "C",
+        "text": "螺钉C"
+      },
+      {
+        "key": "D",
+        "text": "螺钉D"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "螺钉D",
+    "translation": "",
+    "explanation": "D为望远镜微调螺丝，专用于制动后小范围精确对准叉丝。A、B、C均为制动或联动类螺丝，不能做精细调节，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q027",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 27,
+    "stem": "（单选题）实验中若需要调节望远镜的光轴，应调节螺钉（ ）[原卷附图：分光计光轴调节螺钉标注照片（A~D）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-05.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "螺钉A"
+      },
+      {
+        "key": "B",
+        "text": "螺钉C"
+      },
+      {
+        "key": "C",
+        "text": "螺钉A、C"
+      },
+      {
+        "key": "D",
+        "text": "都不对"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "螺钉A",
+    "translation": "",
+    "explanation": "图中A指向望远镜筒下方的俯仰调节螺丝，调它改变望远镜光轴俯仰；C为平行光管的俯仰调节螺丝。只调望远镜光轴时调A即可，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q028",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 28,
+    "stem": "（单选题）实验中若需要调节平行光管的光轴，应调节螺钉（ ）[原卷附图：分光计光轴调节螺钉标注照片（A~D）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-06.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "螺钉A"
+      },
+      {
+        "key": "B",
+        "text": "螺钉C"
+      },
+      {
+        "key": "C",
+        "text": "螺钉A、C"
+      },
+      {
+        "key": "D",
+        "text": "都不对"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "螺钉C",
+    "translation": "",
+    "explanation": "图中C指向平行光管下方的俯仰调节螺丝，调它改变平行光管光轴俯仰；A为望远镜的俯仰调节螺丝。只调平行光管光轴时调C即可，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q029",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 29,
+    "stem": "（单选题）实验中若分划板的“十”字叉丝不清晰，应该做如下调节（ ）[原卷附图：望远镜与平行光管部件标注照片（a~d）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-07.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "前后拉动b"
+      },
+      {
+        "key": "B",
+        "text": "旋转a"
+      },
+      {
+        "key": "C",
+        "text": "前后拉动d"
+      },
+      {
+        "key": "D",
+        "text": "旋转螺钉c"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "旋转a",
+    "translation": "",
+    "explanation": "分划板叉丝不清是目镜视度问题，应旋转目镜调视度环a。b为望远镜调焦套筒（管十字像与物像清晰），c、d为平行光管部件，与分划板清晰度无关，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q030",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 30,
+    "stem": "（单选题）实验中若分划板的“十”字叉丝清晰，但“十”字像不清晰，应该做如下调节（  ）[原卷附图：望远镜与平行光管部件标注照片（a~d）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-07.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "前后拉动b"
+      },
+      {
+        "key": "B",
+        "text": "旋转a"
+      },
+      {
+        "key": "C",
+        "text": "前后拉动d"
+      },
+      {
+        "key": "D",
+        "text": "旋转螺钉c"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "前后拉动b",
+    "translation": "",
+    "explanation": "叉丝清晰而反射十字像模糊，说明望远镜未聚焦于无穷远，应前后拉动望远镜调焦套筒b。旋转a只管目镜视度，c、d属平行光管，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q031",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 31,
+    "stem": "（单选题）望远系统聚焦于无穷的标志是",
+    "options": [
+      {
+        "key": "A",
+        "text": "望远镜中观察到的“十”字像清晰"
+      },
+      {
+        "key": "B",
+        "text": "望远镜中观察到分划板的划线清晰"
+      },
+      {
+        "key": "C",
+        "text": "望远镜中观察到的“十”字像与分划板的十字叉丝无视差"
+      },
+      {
+        "key": "D",
+        "text": "望远镜中能够观察到清晰的狭缝像"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "望远镜中观察到的“十”字像与分划板的十字叉丝无视差",
+    "translation": "",
+    "explanation": "无视差说明反射十字像与分划板共面，即分划板在物镜焦平面上，望远镜聚焦于无穷远。A、B各自清晰不等于共面，D还涉及平行光管状态，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q032",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 32,
+    "stem": "（单选题）下列现象可以判断望远系统与分光计主转轴垂直的是",
+    "options": [
+      {
+        "key": "A",
+        "text": "望远镜中观察到的平面镜的反射像被调节到分划板上划线的位置"
+      },
+      {
+        "key": "B",
+        "text": "望远镜中观察到的两个镜面的反射像均被调节到分划板上十字叉丝的位置"
+      },
+      {
+        "key": "C",
+        "text": "望远镜中观察到的狭缝的像被分划板上的中心划线平分"
+      },
+      {
+        "key": "D",
+        "text": "望远镜中观察到的狭缝的像被分划板上的上划线平分"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "望远镜中观察到的两个镜面的反射像均被调节到分划板上十字叉丝的位置",
+    "translation": "",
+    "explanation": "双面镜转180度后两面反射像都落在十字叉丝处，才能断定望远镜光轴垂直于主转轴。A只看单面不够，C、D是狭缝像判据，属于平行光管调节，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q033",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 33,
+    "stem": "（单选题）如图所示为载物台的俯视示意图，蓝色的线条代表双面反射镜，实验中需要调节镜面的法线方向应该调节（  ）[原卷附图：载物台俯视示意图，双面镜水平放置，螺钉a/b/c]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-08.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "a"
+      },
+      {
+        "key": "B",
+        "text": "b"
+      },
+      {
+        "key": "C",
+        "text": "c"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "a",
+    "translation": "",
+    "explanation": "图中镜面东西走向、法线沿南北，螺钉a正对镜面法线方向，调节a可直接改变法线俯仰而不引入方位耦合，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q034",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 34,
+    "stem": "（单选题）如图所示为载物台的俯视示意图，蓝色的线条代表双面反射镜，实验中调节（ ）对镜面的法线方向无影响[原卷附图：载物台俯视示意图，双面镜竖直放置，螺钉a/b/c]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-09.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "a"
+      },
+      {
+        "key": "B",
+        "text": "b"
+      },
+      {
+        "key": "C",
+        "text": "c"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "a",
+    "translation": "",
+    "explanation": "图中镜面南北走向、法线沿东西，调节a使台面绕b、c连线（东西向轴）转动，不改变东西向的镜面法线，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q035",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 35,
+    "stem": "（单选题）如图所示，调节三棱镜主截面与仪器转轴垂直时，若要调节三棱镜a1面的法线方向，同时又不想破坏a3面法线方向，应如何操作（  ）[原卷附图：载物台上三棱镜放置示意图（a1/a2/a3面，螺钉a/b/c）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-10.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "调节螺钉a"
+      },
+      {
+        "key": "B",
+        "text": "调节螺钉b"
+      },
+      {
+        "key": "C",
+        "text": "调节螺钉c"
+      },
+      {
+        "key": "D",
+        "text": "三棱镜放置位置不正确，单独调节哪一个螺钉都不能满足调节要求"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "三棱镜放置位置不正确，单独调节哪一个螺钉都不能满足调节要求",
+    "translation": "",
+    "explanation": "图中三棱镜偏置一侧，未按规范居中放置，a3面法线与各组两钉连线均不满足单钉调节条件，单独调任一螺钉都会破坏a3面已调好的法线，应先重新放置棱镜，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q036",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 36,
+    "stem": "（单选题）某同学分光计调节中，双面反射镜转动180度，两次接收到的小“十”的像都被调整到了如图的中间横线上，可以判断，此时[原卷附图：望远镜视场，两面十字像均在中间横线上]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-11.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "望远镜的光轴与分光计的主转轴垂直"
+      },
+      {
+        "key": "B",
+        "text": "望远镜的光轴扫过的平面与平面镜的法线扫过的平面平行"
+      },
+      {
+        "key": "C",
+        "text": "平面镜的法线方向与分光计的主转轴垂直"
+      },
+      {
+        "key": "D",
+        "text": "以上说法都不对"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "平面镜的法线方向与分光计的主转轴垂直",
+    "translation": "",
+    "explanation": "两面反射像等高（都在中间横线上），说明镜面两侧倾斜量已调平，即镜面法线垂直于主转轴；但像不在上划线处，说明望远镜光轴仍未垂直，排除A。B的平行关系不能由该现象单独断定，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q037",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 37,
+    "stem": "（单选题）某同学分光计调节中，双面反射镜转动180度，两次接收到的小“十”的像都被调整到了如图的中间横线上，为了使望远镜的光轴与分光计的主转轴垂直，下列调整中最佳的调节方法为：（ ）[原卷附图：望远镜视场，两面十字像均在中间横线上]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-11.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "仅需要在纵向上调节望远镜光轴"
+      },
+      {
+        "key": "B",
+        "text": "仅需调节双面反射镜的法线方向"
+      },
+      {
+        "key": "C",
+        "text": "使用“二分之一渐进法”，分别调节望远镜的光轴和平面镜的法线方向"
+      },
+      {
+        "key": "D",
+        "text": "上述现象已说明望远镜的光轴与分光计的主转轴垂直，不需要再进行调节"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "仅需要在纵向上调节望远镜光轴",
+    "translation": "",
+    "explanation": "两面像等高说明镜面法线已调好，只需在纵向上调节望远镜俯仰，把像从中间横线移到上划线即可。B会破坏已调好的镜面，C的二分之一渐进法用于两者都未调好时，D的判断错误，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q038",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 38,
+    "stem": "（单选题）某同学分光计调节中，当望远镜对准双面反射镜的某个镜面时，接收到的小“十”的像出现在如图的上划线上，说明了[原卷附图：望远镜视场，十字像在上划线上]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-12.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "望远镜的光轴与仪器的主转轴垂直"
+      },
+      {
+        "key": "B",
+        "text": "该面法线扫过的平面与望远镜的光轴扫过的平面平行"
+      },
+      {
+        "key": "C",
+        "text": "镜面的法线与仪器的主转轴垂直"
+      },
+      {
+        "key": "D",
+        "text": "条件不足，不能做判断"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "该面法线扫过的平面与望远镜的光轴扫过的平面平行",
+    "translation": "",
+    "explanation": "单面反射像落在上划线高度上，说明在该方位上镜面法线扫过的平面与望远镜光轴扫过的平面平行。仅凭单面现象不能断定垂直关系，排除A、C；现象充分可以判断，排除D，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q039",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 39,
+    "stem": "（单选题）某同学分光计调节中，发现如下现象：（1）分划板的划线不清晰；（2）两个镜面反射的像都在如图的位置；（3）“十”字像不清晰；（4）“十”字像与分划板划线之间无视差。根据上述现象，继续调解应该调整：[原卷附图：望远镜视场，十字像在上划线上]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-12.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "望远镜的光轴方向"
+      },
+      {
+        "key": "B",
+        "text": "平面镜的法线方向"
+      },
+      {
+        "key": "C",
+        "text": "前后拉动自准直目镜，使望远镜聚焦于无穷远"
+      },
+      {
+        "key": "D",
+        "text": "目镜视度调焦手轮"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "目镜视度调焦手轮",
+    "translation": "",
+    "explanation": "分划板不清且十字像也不清、但两者无视差（已共面），说明问题出在目镜视度上，应调目镜视度手轮。A、B调的是光路方向，C调的是物镜调焦（无视差说明已共面，不需再调），故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q040",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 40,
+    "stem": "（单选题）某同学在测量绿线的最小偏向角，如图所示，当逆时针方向旋转载物台并用望远镜追踪待测的绿光时，发现绿光的像向左移动，为尽快找到最小偏向角，该同学应该：[原卷附图：最小偏向角测量光路与视场示意图]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-13.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "继续逆时针旋转载物台，并追踪绿色狭缝的像，直到找到折返点"
+      },
+      {
+        "key": "B",
+        "text": "应顺时针旋转载物台，并追踪绿色狭缝的像，直到找到折返点"
+      },
+      {
+        "key": "C",
+        "text": "根据实验现象不足以对载物台的旋转方向作出准确判断"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "应顺时针旋转载物台，并追踪绿色狭缝的像，直到找到折返点",
+    "translation": "",
+    "explanation": "逆时针转动时谱线向偏向角增大的方向移动，说明转反了，应改向顺时针转动，使偏向角减小直至出现折返，折返点即最小偏向角位置，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q041",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 41,
+    "stem": "（单选题）在分光计的调节和介质折射率的测量实验中，下图为平行光管出射的光线入射到三棱镜上不同位置的情况，图中哪种三棱镜的放置方式可能找到入射光线的最小偏向角（ ）[原卷附图：三棱镜四种放置方式示意图（A~D）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-14.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "图A"
+      },
+      {
+        "key": "B",
+        "text": "图B"
+      },
+      {
+        "key": "C",
+        "text": "图C"
+      },
+      {
+        "key": "D",
+        "text": "图D"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "图B",
+    "translation": "",
+    "explanation": "图B中入射光经右侧光学面进入、从底部光学面出射，折射棱背向平行光管，符合测量要求的放置方位。图C中光线在第二面发生全反射无法出射，图D中光束落在毛面和棱边上，图A顶角正对平行光管不符合放置要求，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 41
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q042",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 42,
+    "stem": "（单选题）在分光计的调节和介质折射率的测量实验中，光栅和三棱镜都可以把汞灯的谱线分开，关于二者分光的描述，下列说法错误的是",
+    "options": [
+      {
+        "key": "A",
+        "text": "光栅分光是利用光的衍射现象"
+      },
+      {
+        "key": "B",
+        "text": "三棱镜分光是利用光的色散现象"
+      },
+      {
+        "key": "C",
+        "text": "光栅光谱有级次之分，三棱镜光谱无级次之分"
+      },
+      {
+        "key": "D",
+        "text": "光栅和三棱镜的光谱中，光线波长越小偏折角越小"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "光栅和三棱镜的光谱中，光线波长越小偏折角越小",
+    "translation": "",
+    "explanation": "光栅方程$d\\sin\\varphi=k\\lambda$表明光栅谱线波长越小衍射角越小；但三棱镜色散是波长越小折射率越大、偏向角越大。D把两者混为一谈，错误。A、B、C表述均正确，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 42
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q043",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 43,
+    "stem": "（单选题）在分光计的调节和介质折射率的测量实验中，需要调望远镜光轴和平行光管光轴垂直于仪器转轴，下图中给出了双面反射镜两个反射面所成的绿色“+”字像及狭缝像在分划板上的位置，哪种像的位置代表了望远镜和平行光管光轴已垂直于仪器转轴（ ）[原卷附图：十字像与狭缝像四种位置示意图（A~D）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-15.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "图A"
+      },
+      {
+        "key": "B",
+        "text": "图B"
+      },
+      {
+        "key": "C",
+        "text": "图C"
+      },
+      {
+        "key": "D",
+        "text": "图D"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "图B",
+    "translation": "",
+    "explanation": "调好的标志是十字像落在上划线处（望远镜光轴已垂直）且狭缝像被中央水平线平分（平行光管光轴已垂直），只有图B同时满足。图A狭缝像竖直异常，图C十字像在中间横线说明望远镜未调好，图D狭缝像在上划线说明平行光管未调好，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 43
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q044",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 44,
+    "stem": "（单选题）在测量光栅常数的过程中，同一级次谱线中衍射角最小的谱线是",
+    "options": [
+      {
+        "key": "A",
+        "text": "黄色谱线"
+      },
+      {
+        "key": "B",
+        "text": "紫色谱线"
+      },
+      {
+        "key": "C",
+        "text": "绿色谱线"
+      },
+      {
+        "key": "D",
+        "text": "蓝色谱线"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "紫色谱线",
+    "translation": "",
+    "explanation": "光栅方程$d\\sin\\varphi=k\\lambda$中，同级次下波长越小衍射角越小；汞灯谱线中紫光波长最短，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 44
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q045",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 45,
+    "stem": "（单选题）在分光计的调节和介质折射率的测量实验中，造成绿色的“十字像”比较模糊的原因可能是",
+    "options": [
+      {
+        "key": "A",
+        "text": "望远镜未聚焦于无穷远"
+      },
+      {
+        "key": "B",
+        "text": "望远镜光轴不垂直于分光计转轴"
+      },
+      {
+        "key": "C",
+        "text": "载物台不水平"
+      },
+      {
+        "key": "D",
+        "text": "平行光管未发出平行光"
+      },
+      {
+        "key": "E",
+        "text": "平行光管光轴不垂直于分光计转轴"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "望远镜未聚焦于无穷远",
+    "translation": "",
+    "explanation": "十字像模糊是像与分划板不共面所致，即望远镜未聚焦于无穷远。B、C只影响像的位置，D、E是平行光管的问题，只影响狭缝像，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 45
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q046",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 46,
+    "stem": "（单选题）在分光计的调节和介质折射率的测量实验中，正式测量前需要对分光计进行调节，其中细调中最先应该",
+    "options": [
+      {
+        "key": "A",
+        "text": "调望远镜的光轴垂直于分光计的转轴"
+      },
+      {
+        "key": "B",
+        "text": "调节平行光管使其发出平行光"
+      },
+      {
+        "key": "C",
+        "text": "用自准法调节望远镜聚焦于无穷远"
+      },
+      {
+        "key": "D",
+        "text": "调节平行光管光轴垂直于仪器转轴"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "用自准法调节望远镜聚焦于无穷远",
+    "translation": "",
+    "explanation": "细调的固定顺序是先调望远镜聚焦于无穷远，再调望远镜光轴垂直转轴，最后调平行光管。最先做的是C，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 46
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q047",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 47,
+    "stem": "（单选题）用最小偏向角法测量三棱镜的折射率，除需要测量最小偏向角外，还需要测量",
+    "options": [
+      {
+        "key": "A",
+        "text": "三棱镜顶角"
+      },
+      {
+        "key": "B",
+        "text": "三棱镜的边长"
+      },
+      {
+        "key": "C",
+        "text": "三棱镜的厚度"
+      },
+      {
+        "key": "D",
+        "text": "三棱镜的最小偏向角"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "三棱镜顶角",
+    "translation": "",
+    "explanation": "最小偏向角法公式为$n=\\dfrac{\\sin\\frac{\\delta_{\\min}+A}{2}}{\\sin\\frac{A}{2}}$，除最小偏向角$\\delta_{\\min}$外还需顶角$A$。边长、厚度与折射率无关，D与题干重复，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 47
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q048",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 48,
+    "stem": "（多选题）在分光计的调节和介质折射率的测量实验中，调节仪器过程中造成狭缝像比较模糊的原因可能是",
+    "options": [
+      {
+        "key": "A",
+        "text": "望远镜未聚焦于无穷远"
+      },
+      {
+        "key": "B",
+        "text": "望远镜光轴不垂直于分光计转轴"
+      },
+      {
+        "key": "C",
+        "text": "载物台不水平"
+      },
+      {
+        "key": "D",
+        "text": "平行光管未发出平行光"
+      },
+      {
+        "key": "E",
+        "text": "平行光管光轴不垂直于分光计转轴"
+      }
+    ],
+    "answerKey": "AD",
+    "answerText": "望远镜未聚焦于无穷远、平行光管未发出平行光",
+    "translation": "",
+    "explanation": "狭缝像模糊是调焦问题：望远镜未聚焦无穷远或平行光管发出的不是平行光（狭缝不在焦平面）都会使像模糊。B、E光轴不垂直只影响像的位置，C载物台水平与狭缝像清晰度无关，故选A、D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 48
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q049",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 49,
+    "stem": "（多选题）在分光计的调节和介质折射率的测量实验中，造成狭缝像未被“双十字叉丝”中央水平线平分的原因可能是",
+    "options": [
+      {
+        "key": "A",
+        "text": "望远镜未聚焦于无穷远"
+      },
+      {
+        "key": "B",
+        "text": "望远镜光轴不垂直于分光计转轴"
+      },
+      {
+        "key": "C",
+        "text": "载物台不水平"
+      },
+      {
+        "key": "D",
+        "text": "平行光管未发出平行光"
+      },
+      {
+        "key": "E",
+        "text": "平行光管光轴不垂直于分光计转轴"
+      }
+    ],
+    "answerKey": "BE",
+    "answerText": "望远镜光轴不垂直于分光计转轴、平行光管光轴不垂直于分光计转轴",
+    "translation": "",
+    "explanation": "狭缝像偏离中央水平线是光轴俯仰问题，望远镜或平行光管任一光轴不垂直于转轴都会造成。A、D是调焦问题，只影响清晰度，C载物台水平不直接决定狭缝像高度，故选B、E。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 49
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q050",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 50,
+    "stem": "（单选题）在用分光计完成光栅衍射实验中，已知平行光入射，所用光源为汞灯，观察到的谱线分布情况如图所示（W表示零级谱线，$P_{-1}$表示负一级紫光谱线，$G_{1}$表示正一级绿光谱线，其他按上述定义方法）。实验中欲准确测量紫光一级衍射角应____[原卷附图：光栅衍射谱线分布示意图]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-fengguangji-16.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "测量$\\angle WOP_{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "测量$\\angle WOG_{1}$"
+      },
+      {
+        "key": "C",
+        "text": "测量$\\angle P_{-1}OP_{1}$"
+      },
+      {
+        "key": "D",
+        "text": "测量$\\angle G_{-1}OG_{1}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "测量$\\angle P_{-1}OP_{1}$",
+    "translation": "",
+    "explanation": "紫光一级衍射角$\\varphi$应取正负一级谱线方位差的一半，即$\\varphi=\\angle P_{-1}OP_{1}/2$，这样可消除零级位置误差。A以零级为基准不够准确，B、D测的是绿光，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 50
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q051",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 51,
+    "stem": "（单选题）在望远镜视场中必须观察到什么现象才能确定望远镜已对平行光聚焦",
+    "options": [
+      {
+        "key": "A",
+        "text": "清晰看到分划板上的叉丝"
+      },
+      {
+        "key": "B",
+        "text": "绿色十字像与分划板上十字叉丝重合"
+      },
+      {
+        "key": "C",
+        "text": "分划板上的叉丝和绿色十字像无视差"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "分划板上的叉丝和绿色十字像无视差",
+    "translation": "",
+    "explanation": "无视差说明十字像与分划板共面，即分划板在物镜焦平面上，望远镜已对平行光聚焦。A只是目镜视度调好，B重合还需确认无视差才算数，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 51
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q052",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 52,
+    "stem": "（多选）实验中，采用渐进法调节望远镜光轴垂直于仪器转轴，影响该方法调整效率的因素主要有：",
+    "options": [
+      {
+        "key": "A",
+        "text": "双面镜在载物台上的放置位置"
+      },
+      {
+        "key": "B",
+        "text": "平行光管是否发出平行光"
+      },
+      {
+        "key": "C",
+        "text": "每次调节绿色十字像与上十字叉丝之间距离的准确性"
+      },
+      {
+        "key": "D",
+        "text": "载物台是否水平"
+      }
+    ],
+    "answerKey": "AC",
+    "answerText": "双面镜在载物台上的放置位置、每次调节绿色十字像与上十字叉丝之间距离的准确性",
+    "translation": "",
+    "explanation": "双面镜放置方位决定了各螺钉调节是否解耦，每次“调一半”的准确性决定了逼近速度，两者直接影响渐进效率。B平行光管与此步骤无关，D载物台水平是调节目标而非效率因素，故选A、C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 52
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q053",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 53,
+    "stem": "（单选）调节望远镜光轴时，发现由双面镜两个面反射回来的绿色十字像对称地分居于分划板上十字叉丝的上下两侧，此现象表明",
+    "options": [
+      {
+        "key": "A",
+        "text": "望远镜光轴已垂直于仪器转轴"
+      },
+      {
+        "key": "B",
+        "text": "望远镜已调焦无穷远"
+      },
+      {
+        "key": "C",
+        "text": "载物台台面已垂直于仪器转轴"
+      },
+      {
+        "key": "D",
+        "text": "上述说法均不正确"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "望远镜光轴已垂直于仪器转轴",
+    "translation": "",
+    "explanation": "两面像对称分居叉丝上下，说明望远镜自身的倾斜量为零（剩余偏差来自镜面两侧，转180度后反号），即望远镜光轴已垂直，接下来只需调镜面。B调焦、C台面水平不能由该现象断定，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 53
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q054",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 54,
+    "stem": "（单选）调节望远镜光轴垂直于仪器转轴时，发现由双面镜两个面反射回来的绿色十字像等距离地分布在分划板上十字叉丝的同一侧，此时应该如何进行快速调整",
+    "options": [
+      {
+        "key": "A",
+        "text": "调节载物台水平调节螺丝使绿色十字像与分划板上十字叉丝重合"
+      },
+      {
+        "key": "B",
+        "text": "渐近法调节绿色十字像与分划板上十字叉丝重合"
+      },
+      {
+        "key": "C",
+        "text": "调节望远镜俯仰调节螺丝使绿色十字像与分划板上十字叉丝重合"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "调节望远镜俯仰调节螺丝使绿色十字像与分划板上十字叉丝重合",
+    "translation": "",
+    "explanation": "两面像偏向同一侧且等距，说明偏差来自望远镜光轴倾斜（与镜面转180度无关的公共量），直接调望远镜俯仰螺丝即可一次到位，不必再用渐进法，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 54
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q055",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 55,
+    "stem": "（单选）用已调整好的望远镜观察平行光管狭缝像时，发现视场中狭缝像模糊不清，此时应调节",
+    "options": [
+      {
+        "key": "A",
+        "text": "狭缝的宽度"
+      },
+      {
+        "key": "B",
+        "text": "狭缝套筒的前后位置"
+      },
+      {
+        "key": "C",
+        "text": "望远镜目镜的焦距"
+      },
+      {
+        "key": "D",
+        "text": "平行光管光轴高低调节螺丝"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "狭缝套筒的前后位置",
+    "translation": "",
+    "explanation": "望远镜已调好，狭缝像模糊说明平行光管发出的不是平行光，即狭缝不在物镜焦平面上，应前后移动狭缝套筒。A缝宽影响亮度，C望远镜已调好不动，D只影响像的位置，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 55
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q056",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 56,
+    "stem": "（多选）平行光管的调整要求是",
+    "options": [
+      {
+        "key": "A",
+        "text": "发出平行光"
+      },
+      {
+        "key": "B",
+        "text": "接受平行光"
+      },
+      {
+        "key": "C",
+        "text": "光轴与望远镜光轴平行"
+      },
+      {
+        "key": "D",
+        "text": "光轴垂直于仪器转轴"
+      }
+    ],
+    "answerKey": "ACD",
+    "answerText": "发出平行光、光轴与望远镜光轴平行、光轴垂直于仪器转轴",
+    "translation": "",
+    "explanation": "平行光管的作用是产生平行光，且其光轴须垂直于仪器转轴（从而与已调好的望远镜光轴平行）。B接受平行光是望远镜的功能，故选A、C、D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 56
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q057",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 57,
+    "stem": "（多选）采用双游标读数的目的是",
+    "options": [
+      {
+        "key": "A",
+        "text": "消除偏心差"
+      },
+      {
+        "key": "B",
+        "text": "减小实验的系统误差"
+      },
+      {
+        "key": "C",
+        "text": "减小实验的随机误差"
+      }
+    ],
+    "answerKey": "AB",
+    "answerText": "消除偏心差、减小实验的系统误差",
+    "translation": "",
+    "explanation": "双游标取对径两次读数的平均值，可消除刻度盘与转轴不同心引起的偏心差；偏心差是系统误差。双游标与随机误差无关，故选A、B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 57
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q058",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 58,
+    "stem": "（多选）望远镜调好后，将三棱镜放在载物台上，采用自准法调节使棱镜两个光学面反射的绿色十字像都与分划板上十字叉丝重合，此时说明",
+    "options": [
+      {
+        "key": "A",
+        "text": "望远镜光轴已平行于棱镜的主截面"
+      },
+      {
+        "key": "B",
+        "text": "望远镜光轴已垂直于棱镜的主截面"
+      },
+      {
+        "key": "C",
+        "text": "仪器转轴已垂直于棱镜的主截面"
+      },
+      {
+        "key": "D",
+        "text": "仪器转轴已垂直于棱镜的上下两个毛面"
+      }
+    ],
+    "answerKey": "AC",
+    "answerText": "望远镜光轴已平行于棱镜的主截面、仪器转轴已垂直于棱镜的主截面",
+    "translation": "",
+    "explanation": "两光学面反射像都与叉丝重合，说明两面法线都与望远镜光轴平行，即光轴平行于主截面；望远镜光轴又垂直于仪器转轴，故转轴垂直于主截面。B与A矛盾，D中转轴平行于折射棱从而平行于毛面而非垂直，故选A、C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 58
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q059",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 59,
+    "stem": "（单选题）分光计的主要用途是",
+    "options": [
+      {
+        "key": "A",
+        "text": "测量光线的强度"
+      },
+      {
+        "key": "B",
+        "text": "测量光线的偏转角"
+      },
+      {
+        "key": "C",
+        "text": "测量物体的折射率"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "测量光线的偏转角",
+    "translation": "",
+    "explanation": "分光计本质是精密测角仪器，直接测量的是光线经光学元件后的偏转角；折射率等是算出来的，强度不在测量之列，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 59
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-fengguangji-q060",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-fengguangji",
+    "groupTitle": "章节测验·分光计",
+    "numberInGroup": 60,
+    "stem": "（单选题）反射法测顶角时如果转动望远镜找不到由棱镜反射过来的狭缝像，其可能的原因是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "平行光管的狭缝太宽"
+      },
+      {
+        "key": "B",
+        "text": "三棱镜在载物台上放置的位置不合适"
+      },
+      {
+        "key": "C",
+        "text": "载物台表面不够平整"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "三棱镜在载物台上放置的位置不合适",
+    "translation": "",
+    "explanation": "找不到反射狭缝像说明反射光路没有进入望远镜，最可能的是棱镜方位不对。A缝宽只影响像的亮度和锐度，C台面平整度与此现象无关，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-fengguangji.md",
+      "group": "章节测验·分光计",
+      "position": 60
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q001",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 1,
+    "stem": "铁磁物质内部的磁场强度H与磁感应强度B满足线性关系",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "铁磁物质的$B$与$H$呈非线性关系（起始磁化曲线弯曲，且存在磁滞回线），不满足线性关系，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q002",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 2,
+    "stem": "根据磁滞回线的不同，可将铁磁材料分为硬磁和软磁两大类，硬磁材料与软磁材料相比，矫顽力Hc大但剩磁Br较小",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "硬磁材料矫顽力大，而且剩磁也大、回线肥大；软磁材料矫顽力小、回线瘦长。题干说硬磁剩磁较小，错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q003",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 3,
+    "stem": "铁磁材料的磁导率μ与磁场强度H成非线性关系，μ具有极大值",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "铁磁材料的$\\mu$-$H$曲线先上升后下降，呈非线性且存在极大值，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q004",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 4,
+    "stem": "本节课测量的磁滞回线，均经过了充分的“磁锻炼”，是稳定的磁滞回线",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "交变励磁使样品反复磁化，相当于充分的磁锻炼，显示的是稳定的磁滞回线，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q005",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 5,
+    "stem": "如果测量到的磁滞回线位于二四象限，其中一种可能的原因是在连接导线时，将N2线圈的两个接线连反了",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "N2两端接反会使$B$通道电压反号，回线上下翻转，从一三象限跑到二四象限，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q006",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 6,
+    "stem": "本实验中，样品2的磁滞损耗大于样品1",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "样品二是硅钢片，回线面积大；样品一是铁氧体，回线瘦小。磁滞损耗正比于回线面积，故样品二损耗大，正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q007",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 7,
+    "stem": "磁滞现象是指H的变化始终落后于B的变化的现象",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "磁滞是指$B$的变化落后于$H$的变化，题干把两者说反了，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q008",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 8,
+    "stem": "相对磁导率与真空磁导率具有相同的单位",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "相对磁导率是无量纲的纯数，真空磁导率$\\mu_0$有单位，两者单位不同，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q009",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 9,
+    "stem": "本节课我们测量了铁磁材料的静态磁滞回线",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "本实验用交变电流励磁、示波器法观测，测的是动态磁滞回线，不是静态回线，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q010",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 10,
+    "stem": "在进行磁化时，幅度调节旋钮必须单调增加",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "测量磁化曲线时励磁幅度必须从零单调增加（退磁时则单调减小），中途回拧会留下历史痕迹、破坏对应关系，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q011",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 11,
+    "stem": "在测量磁滞回线时，H的值降到了0，B的值却保有不为0的一个值，这个B值叫做矫顽力",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "$H=0$时保留的$B$值叫做剩磁$B_r$；矫顽力$H_c$是使$B=0$所需的反向磁场，题干混淆了两者，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q012",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 12,
+    "stem": "（单选）磁场强度H从零开始增加，直至达到磁化饱和状态，由此可以得到",
+    "options": [
+      {
+        "key": "A",
+        "text": "起始磁化曲线"
+      },
+      {
+        "key": "B",
+        "text": "磁滞回线"
+      },
+      {
+        "key": "C",
+        "text": "基本磁化曲线"
+      },
+      {
+        "key": "D",
+        "text": "退磁曲线"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "起始磁化曲线",
+    "translation": "",
+    "explanation": "从退磁状态（$H=0$）开始单调磁化到饱和，得到的$B$-$H$曲线就是起始磁化曲线。磁滞回线是交变磁化的闭合曲线，基本磁化曲线是各回线顶点连线，退磁曲线从饱和出发单调减小，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q013",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 13,
+    "stem": "（多选）在仪器设置无误的前提下，从零励磁电流开始，顺时针调节幅度旋钮，直至达到磁化饱和状态，由此我们可以测得",
+    "options": [
+      {
+        "key": "A",
+        "text": "起始磁化曲线"
+      },
+      {
+        "key": "B",
+        "text": "磁滞回线"
+      },
+      {
+        "key": "C",
+        "text": "基本磁化曲线"
+      },
+      {
+        "key": "D",
+        "text": "退磁曲线"
+      }
+    ],
+    "answerKey": "BC",
+    "answerText": "磁滞回线、基本磁化曲线",
+    "translation": "",
+    "explanation": "交流法中每个励磁幅度下示波器直接显示一条磁滞回线，把各级回线的顶点连起来即得基本磁化曲线。起始磁化曲线是直流法概念，本实验不直接测量；退磁曲线需从饱和单调减小励磁，与题干操作相反，故选B、C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q014",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 14,
+    "stem": "（单选）图中哪条线为磁滞回线？[原卷附图：磁滞回线与磁化曲线示意图（abcdefa回线与Oa曲线）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-cizhihuixian-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "abcdefa"
+      },
+      {
+        "key": "B",
+        "text": "Oa"
+      },
+      {
+        "key": "C",
+        "text": "abcd"
+      },
+      {
+        "key": "D",
+        "text": "defa"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "abcdefa",
+    "translation": "",
+    "explanation": "磁滞回线是交变磁化一周的闭合曲线，即图中蓝色闭合环abcdefa。Oa是红色虚线磁化曲线，abcd和defa都只是回线的一段，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q015",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 15,
+    "stem": "（多选）用示波器法观测磁滞回线时，通过什么方法获得B和H两个磁学量？",
+    "options": [
+      {
+        "key": "A",
+        "text": "采用特斯拉计测量B"
+      },
+      {
+        "key": "B",
+        "text": "测量R1上的电压，计算得到H"
+      },
+      {
+        "key": "C",
+        "text": "测量C上的电压，计算得到B"
+      },
+      {
+        "key": "D",
+        "text": "测量R2上的电压，计算得到H"
+      }
+    ],
+    "answerKey": "BC",
+    "answerText": "测量R1上的电压计算得到H、测量C上的电压计算得到B",
+    "translation": "",
+    "explanation": "$H$由取样电阻$R_1$上的电压经安培环路定理换算，$B$由积分电容$C$上的电压换算。本实验不用特斯拉计，$R_2$上的电压不能直接给出$H$，故选B、C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q016",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 16,
+    "stem": "（单选）用示波器法进行铁磁材料动态磁滞回线测量时，示波器CH2通道应该接在哪一处？[原卷附图：磁滞回线测量电路图（接线端1~6）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-cizhihuixian-02.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      },
+      {
+        "key": "E",
+        "text": "5"
+      },
+      {
+        "key": "F",
+        "text": "6"
+      }
+    ],
+    "answerKey": "E",
+    "answerText": "5",
+    "translation": "",
+    "explanation": "CH2测量电容$C$两端电压（5、6端），信号线应接5端子（地接6）。1、2、3属一次侧，4是$R_2$上端，均不对，故选E。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q017",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 17,
+    "stem": "（单选）为了完成退磁，我们需要如何操作？",
+    "options": [
+      {
+        "key": "A",
+        "text": "关闭实验仪器"
+      },
+      {
+        "key": "B",
+        "text": "在X-Y模式下，调节示波器，使屏幕数据显示为一个居中的点"
+      },
+      {
+        "key": "C",
+        "text": "逆时针调节幅度调节旋钮到底"
+      },
+      {
+        "key": "D",
+        "text": "将R1调为0"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "逆时针调节幅度调节旋钮到底",
+    "translation": "",
+    "explanation": "交流退磁是把励磁幅度从饱和单调减小到零，即逆时针调节幅度旋钮到底。A关机不是退磁，B只是调示波器显示，D动取样电阻无意义，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q018",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 18,
+    "stem": "（多选）某同学在进行动态磁滞回线测量时，参数为：$f=50.00\\ \\mathrm{Hz}$，$R_1=8.0\\ \\Omega$，$R_2=15\\ \\mathrm{k\\Omega}$，$C=0.1\\ \\mu\\mathrm{F}$，示波器显示如下图形。以下说法错误的是[原卷附图：示波器显示的畸变磁滞回线照片]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-cizhihuixian-03.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "发生相位失真，应减小电阻R2的值，消除畸变后，再进行测量"
+      },
+      {
+        "key": "B",
+        "text": "发生相位失真，应增大R1的值，消除畸变后，再进行测量"
+      },
+      {
+        "key": "C",
+        "text": "图中横坐标与磁场强度H为线性关系"
+      },
+      {
+        "key": "D",
+        "text": "改变励磁电流，记录图中右侧顶点坐标的变化可得到基本磁化曲线"
+      }
+    ],
+    "answerKey": "ABD",
+    "answerText": "选项A、选项B、选项D错误",
+    "translation": "",
+    "explanation": "$1/\\omega C\\approx 32\\ \\mathrm{k\\Omega}$，而$R_2=15\\ \\mathrm{k\\Omega}$不满足积分条件$R_2\\gg 1/\\omega C$，导致图中S形相位失真。应增大$R_2$（A说减小，错误）；$R_1$管$H$通道，不管积分畸变（B错误）；畸变未消除时顶点数据无效，不能用来做基本磁化曲线（D错误）。横坐标取自$R_1$电压，仍与$H$成正比（C正确）。题干问错误的是，故选A、B、D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q019",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 19,
+    "stem": "（单选）当示波器显示出典型的极限磁滞回线后，可使磁滞回线右侧顶点坐标纵向读数为+4格的操作是",
+    "options": [
+      {
+        "key": "A",
+        "text": "调节励磁电流的大小"
+      },
+      {
+        "key": "B",
+        "text": "改变CH1通道的偏转因数"
+      },
+      {
+        "key": "C",
+        "text": "调节R2的值"
+      },
+      {
+        "key": "D",
+        "text": "调节信号源频率"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "调节R2的值",
+    "translation": "",
+    "explanation": "纵向幅度$U_C=N_2SB/(R_2C)$，调节$R_2$可直接改变纵向显示幅度而不破坏饱和状态。A会改变回线饱和程度，B只影响横向，D频率不管显示幅度，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q020",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 20,
+    "stem": "（单选）对铁氧体（样品一）及硅钢片（样品二）在同一频率下的磁滞回线进行测量。在某一励磁电流下，样品一达到了磁化饱和，保持仪器参数不变，换成样品二。此时，若使样品二达到磁化饱和，需如何调节",
+    "options": [
+      {
+        "key": "A",
+        "text": "减小R1"
+      },
+      {
+        "key": "B",
+        "text": "减小R2或C"
+      },
+      {
+        "key": "C",
+        "text": "因为参数不变，所以样品二已达到饱和，无需调节"
+      },
+      {
+        "key": "D",
+        "text": "增大励磁电流幅度值"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "增大励磁电流幅度值",
+    "translation": "",
+    "explanation": "硅钢片比铁氧体难饱和，同样励磁下样品二尚未饱和，应增大励磁电流幅度。A、B动的是取样和积分元件，C的判断错误，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q021",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 21,
+    "stem": "（多选）实验时，为获得基本磁化曲线，需要进行以下哪些操作[原卷附图：磁滞回线与磁化曲线示意图（同第14题图）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-cizhihuixian-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确连线"
+      },
+      {
+        "key": "B",
+        "text": "调出典型美观的极限磁滞回线"
+      },
+      {
+        "key": "C",
+        "text": "退磁"
+      },
+      {
+        "key": "D",
+        "text": "单调减小R1的值"
+      },
+      {
+        "key": "E",
+        "text": "顺时针调节幅度旋钮"
+      },
+      {
+        "key": "F",
+        "text": "记录正顶点的轨迹"
+      },
+      {
+        "key": "G",
+        "text": "记录ba曲线的坐标"
+      }
+    ],
+    "answerKey": "ABCEF",
+    "answerText": "正确连线、调出极限磁滞回线、退磁、顺时针调节幅度旋钮、记录正顶点的轨迹",
+    "translation": "",
+    "explanation": "基本磁化曲线是各级回线正顶点的连线（图中Oa虚线）：先正确连线并调出极限回线，退磁后从零单调增大励磁，记录各正顶点。$R_1$是定值取样电阻不能乱动（D错误）；ba段是回线的一部分，不是基本磁化曲线（G错误），故选A、B、C、E、F。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q022",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 22,
+    "stem": "（多选）某位同学在实验过程中获得了如下图形，请问如何调节有助于他获得典型美观的极限磁滞回线[原卷附图：示波器显示的过饱和磁滞回线照片]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-cizhihuixian-04.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "减小示波器CH1通道的增益"
+      },
+      {
+        "key": "B",
+        "text": "增加示波器CH1通道的增益"
+      },
+      {
+        "key": "C",
+        "text": "减小示波器CH2通道的增益"
+      },
+      {
+        "key": "D",
+        "text": "增加示波器CH2通道的增益"
+      },
+      {
+        "key": "E",
+        "text": "顺时针旋转幅度旋钮"
+      },
+      {
+        "key": "F",
+        "text": "逆时针旋转幅度旋钮"
+      },
+      {
+        "key": "G",
+        "text": "增大R2"
+      },
+      {
+        "key": "H",
+        "text": "减小R1"
+      },
+      {
+        "key": "I",
+        "text": "增加C"
+      }
+    ],
+    "answerKey": "ACF",
+    "answerText": "减小CH1增益、减小CH2增益、逆时针旋转幅度旋钮",
+    "translation": "",
+    "explanation": "图中回线顶部和底部出现很长的饱和平顶且纵向溢出屏幕，属于励磁过大（过饱和）叠加显示过大：应逆时针减小励磁回到刚饱和，并减小CH1、CH2增益使回线完整落在屏幕内。反向操作（B、D、E、H）会加重溢出，G、I改变积分条件不是当务之急，故选A、C、F。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q023",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 23,
+    "stem": "（多选）某位同学在实验过程中获得了如下图形，请问如何调节有助于他获得典型美观的极限磁滞回线[原卷附图：示波器显示的未饱和磁滞回线照片]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-cizhihuixian-05.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "减小示波器CH1通道的增益"
+      },
+      {
+        "key": "B",
+        "text": "增加示波器CH1通道的增益"
+      },
+      {
+        "key": "C",
+        "text": "减小示波器CH2通道的增益"
+      },
+      {
+        "key": "D",
+        "text": "增加示波器CH2通道的增益"
+      },
+      {
+        "key": "E",
+        "text": "顺时针旋转幅度旋钮"
+      },
+      {
+        "key": "F",
+        "text": "逆时针旋转幅度旋钮"
+      },
+      {
+        "key": "G",
+        "text": "增大R2"
+      },
+      {
+        "key": "H",
+        "text": "减小R1"
+      },
+      {
+        "key": "I",
+        "text": "增加C"
+      }
+    ],
+    "answerKey": "BDEGHI",
+    "answerText": "增加CH1增益、增加CH2增益、顺时针旋转幅度旋钮、增大R2、减小R1、增加C",
+    "translation": "",
+    "explanation": "图中是两端尖锐的未饱和杏仁形小回线：应顺时针增大励磁趋向饱和，减小$R_1$增大励磁电流，并增加CH1、CH2增益把图形放大到合适尺寸；增大$R_2$和$C$可改善积分条件、减小相位倾斜畸变。反向操作（A、C、F）会使图形更小或更不饱和，故选B、D、E、G、H、I。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q024",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 24,
+    "stem": "（多选）某位同学做实验时发现，在XY模式下，示波器显示图形一直为一条横线，可能的原因是什么",
+    "options": [
+      {
+        "key": "A",
+        "text": "N1线圈连线错误"
+      },
+      {
+        "key": "B",
+        "text": "N2线圈连线错误"
+      },
+      {
+        "key": "C",
+        "text": "示波器CH1通道增益过大"
+      },
+      {
+        "key": "D",
+        "text": "示波器CH2通道增益过大"
+      },
+      {
+        "key": "E",
+        "text": "示波器CH1通道信号线损坏"
+      },
+      {
+        "key": "F",
+        "text": "示波器CH2通道信号线损坏"
+      },
+      {
+        "key": "G",
+        "text": "R1过大"
+      },
+      {
+        "key": "H",
+        "text": "R2或C为零"
+      }
+    ],
+    "answerKey": "BF",
+    "answerText": "N2线圈连线错误、示波器CH2通道信号线损坏",
+    "translation": "",
+    "explanation": "横线说明X通道正常而Y通道无信号：N2回路接错或CH2信号线损坏都会使纵向无偏转。A无励磁只剩一个亮点，E无X信号应为竖线；D的CH2增益过大会使纵向溢出拉长而不可能是横线（卷面勾选含D项，经核对不能成立，已剔除）；C、G只会使回线横向展宽变扁，H会给出微分畸变环而非横线，故选B、F。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q025",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 25,
+    "stem": "（多选）以下哪种情况会导致示波器显示的图形为椭圆？",
+    "options": [
+      {
+        "key": "A",
+        "text": "励磁电流过小"
+      },
+      {
+        "key": "B",
+        "text": "电源信号接入CH1通道"
+      },
+      {
+        "key": "C",
+        "text": "R2或C过小"
+      },
+      {
+        "key": "D",
+        "text": "R1过小"
+      }
+    ],
+    "answerKey": "AB",
+    "answerText": "励磁电流过小、电源信号接入CH1通道",
+    "translation": "",
+    "explanation": "励磁过小时样品工作在线性区，回线退化为细椭圆；电源正弦信号接入CH1时，X、Y均为同频正弦，李萨如图形为椭圆。C积分条件破坏给出畸变微分环，D励磁更大使回线更肥大，都不是椭圆，故选A、B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q026",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 26,
+    "stem": "对于铁磁性材料来说，磁导率随着外加磁场的增加先增加后减小直至减小到零",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "磁导率先增后减是对的，但饱和后$\\mu$趋向真空磁导率$\\mu_0$（相对磁导率趋向1），不会减小到零，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q027",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 27,
+    "stem": "（单选）以下哪条是铁磁材料的磁化曲线[原卷附图：磁滞回线与磁化曲线示意图（同第14题图）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-cizhihuixian-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "ba段曲线"
+      },
+      {
+        "key": "B",
+        "text": "fa段曲线"
+      },
+      {
+        "key": "C",
+        "text": "Oa段曲线"
+      },
+      {
+        "key": "D",
+        "text": "abcdefa段曲线"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Oa段曲线",
+    "translation": "",
+    "explanation": "磁化曲线是从原点到饱和顶点的红色虚线Oa。abcdefa是完整磁滞回线，ba和fa都只是回线上的片段，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q028",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 28,
+    "stem": "（多选）用示波器法进行铁磁材料动态磁滞回线测量时，如何达到测量磁场强度H和磁感应强度B的实验目的[原卷附图：磁滞回线测量电路图（同第16题图）]\n![原卷附图](./banks/general/img/general-lingshui-physics-exp/quiz-cizhihuixian-02.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "磁场强度H通过测量2、3两端电压获得"
+      },
+      {
+        "key": "B",
+        "text": "磁场强度H通过测量1、2两端电压获得"
+      },
+      {
+        "key": "C",
+        "text": "磁感应强度B通过测量5、6两端电压获得"
+      },
+      {
+        "key": "D",
+        "text": "磁感应强度B通过测量4、5两端电压获得"
+      },
+      {
+        "key": "E",
+        "text": "利用安培环路定理来间接获得H"
+      },
+      {
+        "key": "F",
+        "text": "利用法拉第感应定律来间接获得B"
+      }
+    ],
+    "answerKey": "ACEF",
+    "answerText": "测2、3端电压得H，测5、6端电压得B，依据安培环路定理和法拉第感应定律",
+    "translation": "",
+    "explanation": "$H$取自取样电阻$R_1$两端（2、3端）电压，经安培环路定理换算；$B$取自电容$C$两端（5、6端）电压，经法拉第定律积分换算。1、2端是电源总电压，4、5端是$R_2$电压，都不能直接给出$H$、$B$，故选A、C、E、F。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q029",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 29,
+    "stem": "由磁化曲线和磁滞回线均可得到饱和磁感应强度",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "磁化曲线的饱和段纵坐标和磁滞回线顶点的纵坐标都是饱和磁感应强度$B_s$，两者均可读出，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q030",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 30,
+    "stem": "对于同一种材料来说，动态磁滞回线的形状不仅与外加磁场的大小有关，还和该磁场的频率有关",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "动态回线受涡流、磁后效等频率效应的影响，同一材料在不同频率下回线形状不同，故正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q031",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 31,
+    "stem": "（单选）根据磁滞回线的不同，可将铁磁材料分为硬磁和软磁两大类，其根本区别在于什么不同？",
+    "options": [
+      {
+        "key": "A",
+        "text": "矫顽力"
+      },
+      {
+        "key": "B",
+        "text": "饱和磁感应强度"
+      },
+      {
+        "key": "C",
+        "text": "剩磁"
+      },
+      {
+        "key": "D",
+        "text": "磁导率"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "矫顽力",
+    "translation": "",
+    "explanation": "硬磁与软磁按矫顽力$H_c$大小划分：$H_c$大的为硬磁，$H_c$小的为软磁。饱和磁感应强度、剩磁、磁导率都不是分类依据，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q032",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 32,
+    "stem": "（单选）当样品已达到磁化饱和状态后，顺时针调节幅度旋钮，磁场强度如何变化？",
+    "options": [
+      {
+        "key": "A",
+        "text": "增加"
+      },
+      {
+        "key": "B",
+        "text": "不变"
+      },
+      {
+        "key": "C",
+        "text": "减小"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "增加",
+    "translation": "",
+    "explanation": "顺时针调节增大励磁电流，磁场强度$H$随之继续增大；此时$B$虽已饱和基本不变，但$H$仍增加，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q033",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 33,
+    "stem": "本实验使用交变电流，每个状态都经过充分的“磁锻炼”，随时可以获得稳定的磁滞回线，因此可以不进行退磁。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "测量基本磁化曲线和起始磁化必须从退磁状态开始，磁锻炼充分也不能代替退磁，故错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-physics-exp-quiz-cizhihuixian-q034",
+    "category": "general-lingshui-physics-exp",
+    "groupId": "general-lingshui-physics-exp-quiz-cizhihuixian",
+    "groupTitle": "章节测验·磁滞回线",
+    "numberInGroup": 34,
+    "stem": "（多选）关于本实验，以下说法正确的是",
+    "options": [
+      {
+        "key": "A",
+        "text": "H与R1成反比，可通过减小R1来增加H"
+      },
+      {
+        "key": "B",
+        "text": "R1的值越大越好"
+      },
+      {
+        "key": "C",
+        "text": "R2的值越小越好"
+      },
+      {
+        "key": "D",
+        "text": "C的值越大越好"
+      },
+      {
+        "key": "E",
+        "text": "样品一比样品二更容易磁化饱和"
+      }
+    ],
+    "answerKey": "AE",
+    "answerText": "H与R1成反比可通过减小R1增加H、样品一比样品二更容易饱和",
+    "translation": "",
+    "explanation": "励磁电流近似反比于$R_1$，减小$R_1$可增大$H$；铁氧体样品一比硅钢片样品二容易饱和。$R_1$过大则励磁不足（B错误），$R_2$须满足积分条件不能过小（C错误），$C$过大会使纵向信号过小（D错误），故选A、E。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "quiz-cizhihuixian.md",
+      "group": "章节测验·磁滞回线",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  }
+]

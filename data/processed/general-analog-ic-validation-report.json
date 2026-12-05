@@ -1,0 +1,23 @@
+{
+  "category": "general-analog-ic",
+  "papers": [
+    "hw-2025-1",
+    "hw-2025-2",
+    "exercises"
+  ],
+  "questions": 34,
+  "groups": [
+    "2025年第一次作业",
+    "2025年第二次作业",
+    "2025年练习题"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 34
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:54.782Z"
+}

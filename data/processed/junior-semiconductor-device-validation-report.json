@@ -1,0 +1,33 @@
+{
+  "category": "junior-semiconductor-device",
+  "papers": [
+    "midterm-2021",
+    "midterm-2021-2",
+    "midterm-2022",
+    "midterm-2023",
+    "midterm-2023-2",
+    "midterm-2024",
+    "midterm-2024-2",
+    "midterm-2024-3"
+  ],
+  "questions": 43,
+  "groups": [
+    "2021 年期中阶段测试",
+    "2021 年阶段考试（二）",
+    "2022 年期中阶段测试",
+    "2023 秋期中阶段测试",
+    "2023 秋期中阶段测试（二）",
+    "2024 秋第一阶段测试",
+    "2024 秋二次阶段测试",
+    "2024 秋第一阶段测试（三）"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 43
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:45.780Z"
+}

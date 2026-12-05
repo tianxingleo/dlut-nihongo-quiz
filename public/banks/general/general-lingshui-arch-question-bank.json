@@ -1,0 +1,535 @@
+[
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q001",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 1,
+    "stem": "完整的计算机系统应包括（      ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "运算器、存储器、控制器"
+      },
+      {
+        "key": "B",
+        "text": "外部设备和主机"
+      },
+      {
+        "key": "C",
+        "text": "主机和应用程序"
+      },
+      {
+        "key": "D",
+        "text": "配套的硬件设备和软件系统"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "配套的硬件设备和软件系统",
+    "translation": "",
+    "explanation": "完整的计算机系统由硬件系统和软件系统两大部分组成，两者相辅相成、缺一不可。选项A只列出了部分硬件部件；选项B的外部设备和主机都属于硬件，没有软件；选项C中应用程序只是软件的一部分，且主机只是硬件的一部分。只有D完整概括了硬件设备和软件系统，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q002",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 2,
+    "stem": "下列（      ）是冯·诺依曼机工作方式的基本特点。",
+    "options": [
+      {
+        "key": "A",
+        "text": "多指令流单数据流"
+      },
+      {
+        "key": "B",
+        "text": "按地址访问并顺序执行指令"
+      },
+      {
+        "key": "C",
+        "text": "堆栈操作"
+      },
+      {
+        "key": "D",
+        "text": "存储器按内容选择地址"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "按地址访问并顺序执行指令",
+    "translation": "",
+    "explanation": "冯·诺依曼机的基本特点包括：指令和数据都用二进制表示并存放在存储器中，按地址访问存储器，顺序执行指令（一般按程序计数器顺序执行）。选项A多指令流单数据流是弗林分类中的MISD结构，不是冯·诺依曼机特点；选项C堆栈操作是堆栈型计算机的特点；选项D按内容选择地址是相联存储器的特点。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q003",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 3,
+    "stem": "以下说法错误的是（      ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "汇编指令和机器指令都能被计算机直接执行"
+      },
+      {
+        "key": "B",
+        "text": "可以直接用机器语言（机器指令）编写程序"
+      },
+      {
+        "key": "C",
+        "text": "汇编语言和机器语言都与计算机系统结构相关"
+      },
+      {
+        "key": "D",
+        "text": "软件的功能可以用硬件取代"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "汇编指令和机器指令都能被计算机直接执行",
+    "translation": "",
+    "explanation": "计算机硬件只能直接执行机器指令，汇编指令是机器指令的助记符形式，必须先经汇编程序翻译成机器指令才能执行，因此A说法错误。B正确：机器语言程序可被硬件直接执行，只是编写困难；C正确：汇编语言和机器语言都面向具体的机器结构，不同机器各不相同；D正确：软件和硬件在功能上具有等价性，软件的功能可以用硬件取代（反之亦然）。题干问说法错误的，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q004",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 4,
+    "stem": "（2015年）计算机硬件能够直接执行的是（      ）。\nⅠ. 机器语言程序 Ⅱ. 汇编语言程序 Ⅲ. 硬件描述语言程序",
+    "options": [
+      {
+        "key": "A",
+        "text": "仅Ⅰ"
+      },
+      {
+        "key": "B",
+        "text": "仅Ⅰ、Ⅱ"
+      },
+      {
+        "key": "C",
+        "text": "仅Ⅰ、Ⅲ"
+      },
+      {
+        "key": "D",
+        "text": "Ⅰ、Ⅱ、Ⅲ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "仅Ⅰ",
+    "translation": "",
+    "explanation": "计算机硬件只能直接执行机器语言程序（机器指令序列）。汇编语言程序必须先汇编成机器语言程序才能执行；硬件描述语言是用来描述数字电路和系统的语言，需要综合、实现后才能成为硬件，本身不能被硬件直接执行。因此只有Ⅰ符合要求，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q005",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 5,
+    "stem": "（2016年）将高级语言源程序转换为机器级目标代码文件的程序是（      ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "汇编程序"
+      },
+      {
+        "key": "B",
+        "text": "链接程序"
+      },
+      {
+        "key": "C",
+        "text": "编译程序"
+      },
+      {
+        "key": "D",
+        "text": "解释程序"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "编译程序",
+    "translation": "",
+    "explanation": "编译程序将高级语言源程序整体翻译成机器级的目标代码文件。汇编程序针对的是汇编语言源程序；链接程序将多个目标模块和库组合成可执行文件；解释程序对高级语言源程序逐句解释执行，不产生目标代码文件。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q006",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 6,
+    "stem": "（2019年）下列关于冯·诺依曼计算机基本思想的叙述中，错误的是（      ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "程序的功能都通过中央处理器执行指令实现"
+      },
+      {
+        "key": "B",
+        "text": "指令和数据都用二进制表示，形式上无差别"
+      },
+      {
+        "key": "C",
+        "text": "指令按地址访问，数据都在指令中直接给出"
+      },
+      {
+        "key": "D",
+        "text": "程序执行前，指令和数据需预先存放在存储器中"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "指令按地址访问，数据都在指令中直接给出",
+    "translation": "",
+    "explanation": "冯·诺依曼计算机中，指令按地址访问，但数据一般存放在存储器或寄存器中、按地址或寄存器号访问，只有立即寻址等少数情况下数据才直接包含在指令中，因此C说法错误。A、B、D都是冯·诺依曼基本思想的正确叙述：程序靠CPU执行指令实现功能；指令和数据统一用二进制表示；采用存储程序方式，执行前指令和数据都预存在存储器中。故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q007",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 7,
+    "stem": "（2022年）将高级语言源程序转换为可执行目标文件的主要过程是（      ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "预处理→编译→汇编→链接"
+      },
+      {
+        "key": "B",
+        "text": "预处理→汇编→编译→链接"
+      },
+      {
+        "key": "C",
+        "text": "预处理→编译→链接→汇编"
+      },
+      {
+        "key": "D",
+        "text": "预处理→汇编→链接→编译"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "预处理→编译→汇编→链接",
+    "translation": "",
+    "explanation": "高级语言源程序生成可执行文件的正确顺序是：预处理（处理宏、头文件、条件编译等）→编译（生成汇编代码）→汇编（生成机器级目标代码）→链接（合并目标模块生成可执行文件）。编译必须在汇编之前（编译的产物是汇编代码），链接是最后一步，只有A符合，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q008",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 8,
+    "stem": "（2010年）下列选项中，能缩短程序执行时间的措施是（      ）。\nⅠ. 提高CPU时钟频率 Ⅱ. 优化数据通路结构 Ⅲ. 对程序进行编译优化",
+    "options": [
+      {
+        "key": "A",
+        "text": "仅Ⅰ和Ⅱ"
+      },
+      {
+        "key": "B",
+        "text": "仅Ⅰ和Ⅲ"
+      },
+      {
+        "key": "C",
+        "text": "仅Ⅱ和Ⅲ"
+      },
+      {
+        "key": "D",
+        "text": "Ⅰ、Ⅱ、Ⅲ"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Ⅰ、Ⅱ、Ⅲ",
+    "translation": "",
+    "explanation": "程序执行时间 $=$ 程序指令数 $\\times$ 每条指令时钟数（CPI）$\\times$ 时钟周期 $T_c$。“优化”一般就是对性能的提高，会使得计算机在执行程序时的用时缩短：提高时钟频率可以缩短时钟周期 $T_c$；优化数据通路结构有可能减少指令时钟数CPI；编译优化可能减少程序的指令数或者优化指令结构。三项都能缩短程序执行时间，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q009",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 9,
+    "stem": "（2011年）下列选项中，描述浮点数操作速度指标的是（      ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "MIPS"
+      },
+      {
+        "key": "B",
+        "text": "CPI"
+      },
+      {
+        "key": "C",
+        "text": "IPC"
+      },
+      {
+        "key": "D",
+        "text": "MFLOPS"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "MFLOPS",
+    "translation": "",
+    "explanation": "MFLOPS表示每秒执行百万条浮点指令数，是描述浮点数操作速度的指标。MIPS表示每秒执行百万条指令数，一般用于描述整数运算速度；CPI表示执行一条指令所需的平均时钟数；IPC表示每个时钟周期执行的平均指令数，是CPI的倒数，与浮点速度无直接对应关系。故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q010",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 10,
+    "stem": "（2021年）2017年公布的全球超级计算机TOP500排名中，我国“神威·太湖之光”超级计算机蝉连第一，其浮点操作速度为93.0146PFLOPS，说明该计算机每秒完成的浮点操作次数约为（      ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$9.3\\times 10^{13}$次"
+      },
+      {
+        "key": "B",
+        "text": "$9.3\\times 10^{15}$次"
+      },
+      {
+        "key": "C",
+        "text": "9.3千万亿次"
+      },
+      {
+        "key": "D",
+        "text": "9.3亿亿次"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "9.3亿亿次",
+    "translation": "",
+    "explanation": "P（拍）表示 $10^{15}$，故 $93.0146\\mathrm{PFLOPS}=93.0146\\times 10^{15}\\approx 9.3\\times 10^{16}$ 次/秒。1亿亿 $=10^8\\times 10^8=10^{16}$，因此约为9.3亿亿次。选项A是 $10^{13}$ 量级（约十万亿），偏小；选项B的 $9.3\\times 10^{15}$ 只相当于约9.3PFLOPS；选项C中1千万亿 $=10^{15}$，9.3千万亿 $=9.3\\times 10^{15}$，同样偏小。只有D正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q011",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 11,
+    "stem": "（2013年）某计算机主频为1.2GHz，其指令分为4类，它们在基准程序中所占比例及CPI如下表所示。\n| 指令类型 | 所占比例 | CPI |\n| --- | --- | --- |\n| A | 50% | 2 |\n| B | 20% | 3 |\n| C | 10% | 4 |\n| D | 20% | 5 |\n该机的MIPS数是（      ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "100"
+      },
+      {
+        "key": "B",
+        "text": "200"
+      },
+      {
+        "key": "C",
+        "text": "400"
+      },
+      {
+        "key": "D",
+        "text": "600"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "400",
+    "translation": "",
+    "explanation": "根据公式\n\n$$MIPS=\\frac{F_C}{CPI\\times 10^6},\\quad CPI=\\sum_{i=1}^{n}\\left(CPI_i\\times \\frac{I_i}{I_N}\\right)$$\n\n其中 $n=4$。先求平均CPI：\n\n$$CPI=2\\times 0.5+3\\times 0.2+4\\times 0.1+5\\times 0.2=3$$\n\n再求MIPS：\n\n$$MIPS=(1.2\\times 10^9)\\div(3\\times 10^6)=400$$\n\n故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q012",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 12,
+    "stem": "（2014年）程序P在机器M上的执行时间是20s，编译优化后，P执行的指令数减少到原来的70%，而CPI增加到原来的1.2倍，则P在机器M上的执行时间是（      ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "8.4s"
+      },
+      {
+        "key": "B",
+        "text": "11.7s"
+      },
+      {
+        "key": "C",
+        "text": "14s"
+      },
+      {
+        "key": "D",
+        "text": "16.8s"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "16.8s",
+    "translation": "",
+    "explanation": "程序执行时间 $=T_{CPU}=I\\times CPI\\times T_C$，编译优化减少了程序的指令数 $I_N$，但增加了CPI，$T_C$ 不变。于是\n\n$$T_{CPU2}/T_{CPU1}=(I_{N2}\\times CPI2)/(I_{N1}\\times CPI1)$$\n\n$$T_{CPU2}=T_{CPU1}\\times (I_{N2}/I_{N1})\\times (CPI2/CPI1)=20\\mathrm{s}\\times(1.2\\times 0.7)=16.8\\mathrm{s}$$\n\n故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-arch-ch1-exercise-q013",
+    "category": "general-lingshui-arch",
+    "groupId": "general-lingshui-arch-ch1-exercise",
+    "groupTitle": "第1章 计算机系统概述课堂练习题",
+    "numberInGroup": 13,
+    "stem": "（2023年）若机器M的主频为1.5GHz，在M上执行程序P的指令数为$5\\times 10^5$，P的平均CPI为1.2，则P在M上的指令执行速度和用户CPU时间分别为（      ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.8GIPS，0.4ms"
+      },
+      {
+        "key": "B",
+        "text": "0.8GIPS，0.4μs"
+      },
+      {
+        "key": "C",
+        "text": "1.25GIPS，0.4ms"
+      },
+      {
+        "key": "D",
+        "text": "1.25GIPS，0.4μs"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "1.25GIPS，0.4ms",
+    "translation": "",
+    "explanation": "指令执行速度 $=$ 主频 $\\div$ 平均CPI，即\n\n$$(1.5\\times 10^9)\\div 1.2=1.25\\times 10^9\\text{条/秒}=1.25\\mathrm{GIPS}$$\n\n用户CPU时间 $=$ 指令数 $\\times$ 平均CPI $\\times$ 时钟周期，即\n\n$$(5\\times 10^5)\\times 1.2\\div(1.5\\times 10^9)=4\\times 10^{-4}\\mathrm{s}=0.4\\mathrm{ms}$$\n\n因此执行速度为1.25GIPS、用户CPU时间为0.4ms，故选C。注意 $4\\times 10^{-4}\\mathrm{s}=0.4\\mathrm{ms}$ 而非 $0.4\\mu\\mathrm{s}$，可排除D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "ch1-exercise.md",
+      "group": "第1章 计算机系统概述课堂练习题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  }
+]

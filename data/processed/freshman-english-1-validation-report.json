@@ -1,0 +1,21 @@
+{
+  "category": "freshman-english-1",
+  "papers": [
+    "selftest-unit-1",
+    "selftest-unit-2"
+  ],
+  "questions": 80,
+  "groups": [
+    "2026单元自测题 Unit 1",
+    "2026单元自测题 Unit 2"
+  ],
+  "questionTypes": {
+    "single": 40,
+    "multi": 16,
+    "judgement": 24,
+    "fill": 0
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:34.578Z"
+}

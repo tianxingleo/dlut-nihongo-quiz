@@ -1,0 +1,1360 @@
+[
+  {
+    "id": "calculus2-exercise-2025-q001",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 1,
+    "stem": "以下四个函数中，在点 $O(0,0)$ 处连续的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f(x,y)=\\begin{cases}\\frac{x^2-y^2}{x^2+y^2},&x^2+y^2\\ne0\\\\0,&x^2+y^2=0\\end{cases}$。"
+      },
+      {
+        "key": "B",
+        "text": "$f(x,y)=\\begin{cases}\\frac{x^2y}{x^4+y^2},&x^2+y^2\\ne0\\\\0,&x^2+y^2=0\\end{cases}$。"
+      },
+      {
+        "key": "C",
+        "text": "$f(x,y)=\\begin{cases}\\frac{\\sin(xy)}{\\sqrt{x^2+y^2}},&x^2+y^2\\ne0\\\\0,&x^2+y^2=0\\end{cases}$。"
+      },
+      {
+        "key": "D",
+        "text": "$f(x,y)=\\begin{cases}\\frac{\\ln(1+x^2+y^2)}{x^2+y^2},&x^2+y^2\\ne0\\\\0,&x^2+y^2=0\\end{cases}$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$f(x,y)=\\begin{cases}\\frac{\\sin(xy)}{\\sqrt{x^2+y^2}},&x^2+y^2\\ne0\\\\0,&x^2+y^2=0\\end{cases}$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：A 沿 $y=x$ 与 $y=0$ 极限不同；B 沿 $y=x^2$ 极限为 $\\frac12$；D 极限为 $1$；C 满足 $|f|\\le\\frac{\\rho}{2}\\to0$，连续。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 ex0419 第1页；参考解答 ex0419 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-exercise-2025-q002",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 2,
+    "stem": "设 $k$ 为常数，则极限 $\\lim_{(x,y)\\to(0,0)}\\frac{x^2\\sin ky}{x^4+y^2}$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "等于 $0$。"
+      },
+      {
+        "key": "B",
+        "text": "等于 $\\frac12$。"
+      },
+      {
+        "key": "C",
+        "text": "不存在。"
+      },
+      {
+        "key": "D",
+        "text": "存在与否与 $k$ 的取值有关。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "存在与否与 $k$ 的取值有关。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：$k=0$ 时极限为 $0$；$k\\ne0$ 时沿 $y=0$ 极限为 $0$，沿 $y=x^2$ 极限为 $\\frac{k}{2}\\ne0$，极限不存在。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 ex0419 第1页；参考解答 ex0419 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-exercise-2025-q003",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 3,
+    "stem": "设函数 $z=f(x,y)$ 在点 $(x_0,y_0)$ 处可偏导，则 $f_x'(x_0,y_0)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\lim_{\\Delta x\\to0}\\frac{f(x_0-2\\Delta x,y_0)-f(x_0,y_0)}{\\Delta x}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\lim_{\\Delta x\\to0}\\frac{f(x_0,y_0)-f(x_0-\\Delta x,y_0)}{\\Delta x}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\lim_{\\Delta x\\to0}\\frac{f(x_0+\\Delta x,y_0)-f(x_0-\\Delta x,y_0)}{\\Delta x}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\lim_{x\\to x_0}\\frac{f(x,y)-f(x_0,y_0)}{x-x_0}$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$\\lim_{\\Delta x\\to0}\\frac{f(x_0,y_0)-f(x_0-\\Delta x,y_0)}{\\Delta x}$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：B 即偏导数定义；A 等于 $-2f_x'$，C 等于 $2f_x'$，D 为二元极限，均不正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 ex0419 第1页；参考解答 ex0419 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-exercise-2025-q004",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 4,
+    "stem": "设函数 $f(x,y)=\\begin{cases}\\frac{xy}{x^2+y^2},&x^2+y^2\\ne0\\\\0,&x^2+y^2=0\\end{cases}$，则 $f(x,y)$ 在 $(0,0)$ 点（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "连续。"
+      },
+      {
+        "key": "B",
+        "text": "不连续，且偏导数不存在。"
+      },
+      {
+        "key": "C",
+        "text": "偏导数存在但不可微。"
+      },
+      {
+        "key": "D",
+        "text": "可微。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "偏导数存在但不可微。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：沿 $y=x$ 极限为 $\\frac12\\ne0$，不连续故不可微；两偏导在原点均为 $0$，存在。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 ex0419 第1页；参考解答 ex0419 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-exercise-2025-q005",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 5,
+    "stem": "设函数 $f(x,y)=\\begin{cases}\\frac{xy}{\\sqrt{x^2+y^2}},&x^2+y^2\\ne0\\\\0,&x^2+y^2=0\\end{cases}$，则 $f(x,y)$ 在 $(0,0)$ 点（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "不连续，可偏导。"
+      },
+      {
+        "key": "B",
+        "text": "连续，不可偏导。"
+      },
+      {
+        "key": "C",
+        "text": "连续，可偏导，不可微。"
+      },
+      {
+        "key": "D",
+        "text": "可微，但偏导数不连续。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "连续，可偏导，不可微。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：$|f|\\le\\frac{\\rho}{2}\\to0$ 连续；两偏导在原点均为 $0$；$\\Delta z/\\rho=xy/\\rho^2$ 沿 $y=x$ 趋于 $\\frac12$，不可微。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 ex0419 第1页；参考解答 ex0419 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-exercise-2025-q006",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 6,
+    "stem": "下列条件成立时能够推出“$z=f(x,y)$ 在 $(x_0,y_0)$ 点可微，且 $\\mathrm dz=0$”的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "在点 $(x_0,y_0)$ 处的两个偏导数 $f_x'=0$，$f_y'=0$。"
+      },
+      {
+        "key": "B",
+        "text": "$f(x,y)$ 在点 $(x_0,y_0)$ 处的全增量 $\\Delta z=\\frac{\\Delta x\\Delta y}{\\sqrt{(\\Delta x)^2+(\\Delta y)^2}}$。"
+      },
+      {
+        "key": "C",
+        "text": "$f(x,y)$ 在点 $(x_0,y_0)$ 处的全增量 $\\Delta z=\\frac{\\sin((\\Delta x)^2+(\\Delta y)^2)}{\\sqrt{(\\Delta x)^2+(\\Delta y)^2}}$。"
+      },
+      {
+        "key": "D",
+        "text": "$f(x,y)$ 在点 $(x_0,y_0)$ 处的全增量 $\\Delta z=((\\Delta x)^2+(\\Delta y)^2)\\sin\\frac{1}{(\\Delta x)^2+(\\Delta y)^2}$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$f(x,y)$ 在点 $(x_0,y_0)$ 处的全增量 $\\Delta z=((\\Delta x)^2+(\\Delta y)^2)\\sin\\frac{1}{(\\Delta x)^2+(\\Delta y)^2}$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：A 偏导为零推不出可微；B 中 $\\Delta z/\\rho$ 沿对角线趋于 $\\frac12$；C 中 $\\Delta z/\\rho\\to1$；D 中 $\\Delta z/\\rho=\\rho\\sin\\frac{1}{\\rho^2}\\to0$，可微且 $\\mathrm dz=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 6,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 ex0419 第2页；参考解答 ex0419 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-exercise-2025-q007",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 7,
+    "stem": "如果函数 $f(x,y)$ 在点 $(0,0)$ 处连续，那么下列命题正确的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "若极限 $\\lim_{(x,y)\\to(0,0)}\\frac{f(x,y)}{|x|+|y|}$ 存在，则 $f(x,y)$ 在点 $(0,0)$ 处可微。"
+      },
+      {
+        "key": "B",
+        "text": "若极限 $\\lim_{(x,y)\\to(0,0)}\\frac{f(x,y)}{x^2+y^2}$ 存在，则 $f(x,y)$ 在点 $(0,0)$ 处可微。"
+      },
+      {
+        "key": "C",
+        "text": "若 $f(x,y)$ 在点 $(0,0)$ 处可微，则极限 $\\lim_{(x,y)\\to(0,0)}\\frac{f(x,y)}{|x|+|y|}$ 存在。"
+      },
+      {
+        "key": "D",
+        "text": "若 $f(x,y)$ 在点 $(0,0)$ 处可微，则极限 $\\lim_{(x,y)\\to(0,0)}\\frac{f(x,y)}{x^2+y^2}$ 存在。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "若极限 $\\lim_{(x,y)\\to(0,0)}\\frac{f(x,y)}{x^2+y^2}$ 存在，则 $f(x,y)$ 在点 $(0,0)$ 处可微。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：B 中 $f=L\\rho^2+o(\\rho^2)=o(\\rho)$，可微；A 中极限存在但未必为零时（如锥面）不可微；C、D 中可微推不出相应极限存在。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 ex0419 第2页；参考解答 ex0419 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-exercise-2025-q008",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 8,
+    "stem": "设函数 $f(x,y)$ 可微，且对任意的 $x$、$y$ 都有 $\\frac{\\partial f(x,y)}{\\partial x}>0$，$\\frac{\\partial f(x,y)}{\\partial y}<0$，则使不等式 $f(x_1,y_1)<f(x_2,y_2)$ 成立的一个充分条件是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x_1>x_2$，$y_1>y_2$。"
+      },
+      {
+        "key": "B",
+        "text": "$x_1>x_2$，$y_1<y_2$。"
+      },
+      {
+        "key": "C",
+        "text": "$x_1<x_2$，$y_1>y_2$。"
+      },
+      {
+        "key": "D",
+        "text": "$x_1<x_2$，$y_1<y_2$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$x_1<x_2$，$y_1>y_2$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：$f(x_2,y_2)-f(x_1,y_1)=[f(x_2,y_2)-f(x_1,y_2)]+[f(x_1,y_2)-f(x_1,y_1)]$，$x_1<x_2$ 使第一项为正（$f_x>0$），$y_1>y_2$ 使第二项为正（$f_y<0$）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 ex0419 第2页；参考解答 ex0419 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-exercise-2025-q009",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 9,
+    "stem": "讨论 $\\sum_{n=1}^{\\infty}\\ln(n(n+1)^a(n+2)^b)$ 的敛散性，其中 $a,b$ 为常数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a=-2$ 且 $b=1$ 时绝对收敛，否则发散。",
+    "translation": "",
+    "explanation": "$u_n=(a+b+1)\\ln n+a\\ln(1+\\frac1n)+b\\ln(1+\\frac2n)$。$a+b+1\\ne0$ 时通项不趋于零；$a+b+1=0$ 时 $u_n\\sim\\frac{a+2b}{n}$；仅当 $a+2b=0$ 即 $a=-2$、$b=1$ 时 $u_n\\sim-\\frac{1}{n^2}$，绝对收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 9,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exref 第1页；参考解答 exref 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q010",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 10,
+    "stem": "设 $k$ 为常数，判别 $\\sum_{n=2}^{\\infty}(-1)^n\\frac{1}{n^k(\\ln n)^2}$ 的敛散性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$k\\ge1$ 时绝对收敛；$0\\le k<1$ 时条件收敛；$k<0$ 时发散。",
+    "translation": "",
+    "explanation": "$k>1$ 时比较 $\\sum\\frac{1}{n^k}$ 绝对收敛；$k=1$ 时积分判别法绝对收敛；$0\\le k<1$ 时莱布尼茨收敛但绝对值级数发散；$k<0$ 时通项不趋于零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 10,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exref 第1页；参考解答 exref 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q011",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 11,
+    "stem": "证明：$\\sum_{n=2}^{\\infty}\\frac{\\ln n}{n^p}$ 当 $p>1$ 时收敛；$p\\le1$ 时发散。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "结论成立（见解析）。",
+    "translation": "",
+    "explanation": "$p>1$ 时取 $1<q<p$，$\\frac{\\ln n}{n^p}/\\frac{1}{n^q}\\to0$，比较收敛；$p\\le1$ 时 $\\frac{\\ln n}{n^p}\\ge\\frac{1}{n^p}$（$n\\ge3$），比较发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 11,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exref 第2页；参考解答 exref 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q012",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 12,
+    "stem": "判别级数 $\\sum_{n=1}^{\\infty}(\\frac1n-\\ln\\frac{n+1}{n})$ 的敛散性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "收敛。",
+    "translation": "",
+    "explanation": "$u_n=\\frac1n-\\ln(1+\\frac1n)=\\frac{1}{2n^2}+o(\\frac{1}{n^2})\\sim\\frac{1}{2n^2}$，比较判别法知收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 12,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第1页；参考解答 ex2b 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q013",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 13,
+    "stem": "判别级数 $\\sum_{n=1}^{\\infty}\\frac{1}{1+a^n}$（$a>0$）的敛散性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a>1$ 时收敛；$0<a\\le1$ 时发散。",
+    "translation": "",
+    "explanation": "$0<a<1$ 时通项趋于 $1$；$a=1$ 时通项恒为 $\\frac12$；$a>1$ 时 $0<\\frac{1}{1+a^n}<\\frac{1}{a^n}$，比较收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 13,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "整理序号13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第1页；参考解答 ex2b 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q014",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 14,
+    "stem": "判别级数 $\\sum_{n=1}^{\\infty}\\frac{\\sqrt{n+1}-\\sqrt{n-1}}{n^p}$（$p>0$）的敛散性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$p>\\frac12$ 时收敛；$p\\le\\frac12$ 时发散。",
+    "translation": "",
+    "explanation": "有理化得通项 $\\sim\\frac{1}{n^{p+1/2}}$，由 $p$ 级数敛散性得结论。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 14,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第1页；参考解答 ex2b 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q015",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 15,
+    "stem": "判别级数 $\\sum_{n=1}^{\\infty}\\frac{(a+1)(2a+1)\\cdots(na+1)}{(b+1)(2b+1)\\cdots(nb+1)}$（$a,b>0$）的敛散性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$a<b$ 时收敛；$a\\ge b$ 时发散。",
+    "translation": "",
+    "explanation": "比值 $\\frac{u_n}{u_{n-1}}\\to\\frac{a}{b}$：$a<b$ 收敛，$a>b$ 发散；$a=b$ 时 $u_n\\equiv1$，通项不趋于零，发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 15,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第2页；参考解答 ex2b 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q016",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 16,
+    "stem": "若级数 $\\sum_{n=1}^{\\infty}u_n^2$ 和 $\\sum_{n=1}^{\\infty}v_n^2$ 都收敛，证明级数 $\\sum_{n=1}^{\\infty}|u_nv_n|$ 与 $\\sum_{n=1}^{\\infty}(u_n+v_n)^2$ 均收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "结论成立（见解析）。",
+    "translation": "",
+    "explanation": "$0\\le|u_nv_n|\\le\\frac12(u_n^2+v_n^2)$，比较得 $\\sum|u_nv_n|$ 收敛；$0\\le(u_n+v_n)^2\\le2(u_n^2+v_n^2)$，比较得 $\\sum(u_n+v_n)^2$ 收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 16,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第2页；参考解答 ex2b 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q017",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 17,
+    "stem": "命题是否正确？若正确请证明，若不正确请举反例：若级数 $\\sum_{n=1}^{\\infty}u_n$ 发散，则级数 $\\sum_{n=1}^{\\infty}u_n^2$ 也发散。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "错误，反例：$u_n=\\frac1n$。",
+    "translation": "",
+    "explanation": "$\\sum\\frac1n$ 发散，但 $\\sum\\frac{1}{n^2}$ 收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 17,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "整理序号17"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第2页；参考解答 ex2b 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q018",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 18,
+    "stem": "命题是否正确？若正确请证明，若不正确请举反例：设 $u_n>0$ 且数列 $\\{nu_n\\}$ 有界，则级数 $\\sum_{n=1}^{\\infty}u_n^2$ 必收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "正确（见解析）。",
+    "translation": "",
+    "explanation": "$0\\le nu_n\\le M$ 得 $0\\le u_n^2\\le(\\frac{M}{n})^2$，比较判别法知 $\\sum u_n^2$ 收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 18,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "整理序号18"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第2页；参考解答 ex2b 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q019",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 19,
+    "stem": "命题是否正确？若正确请证明，若不正确请举反例：若正项级数 $\\sum_{n=1}^{\\infty}u_n$ 和 $\\sum_{n=1}^{\\infty}v_n$ 都发散，则级数 $\\sum_{n=1}^{\\infty}\\max\\{u_n,v_n\\}$ 和 $\\sum_{n=1}^{\\infty}\\min\\{u_n,v_n\\}$ 都发散。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\max$ 部分正确，$\\min$ 部分错误（见解析）。",
+    "translation": "",
+    "explanation": "$\\max\\{u_n,v_n\\}\\ge u_n\\ge0$，比较得 $\\sum\\max$ 发散，正确。$\\min$ 部分错误，反例（独立补充）：奇偶项交错取 $\\frac1n$ 与 $\\frac{1}{n^2}$ 的两级数皆发散，但 $\\min$ 恒为 $\\frac{1}{n^2}$，级数收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 19,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "整理序号19"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "选解只给出不等式，min 反例独立补充。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第2页；参考解答 ex2b 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q020",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 20,
+    "stem": "判别级数 $\\sum_{n=2}^{\\infty}(\\sqrt[n]{e}-1)$ 的敛散性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "发散。",
+    "translation": "",
+    "explanation": "$\\sqrt[n]{e}-1=e^{1/n}-1\\sim\\frac1n$，比较判别法知发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 20,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号20"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第3页；参考解答 ex2b 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q021",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 21,
+    "stem": "判别级数 $\\sum_{n=1}^{\\infty}\\int_0^{\\pi/n}\\frac{\\sin x}{1+x}\\,\\mathrm dx$ 的敛散性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "收敛。",
+    "translation": "",
+    "explanation": "$0<\\int_0^{\\pi/n}\\frac{\\sin x}{1+x}\\,\\mathrm dx<\\int_0^{\\pi/n}x\\,\\mathrm dx=\\frac{\\pi^2}{2n^2}$，比较判别法知收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 21,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号21"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第3页；参考解答 ex2b 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q022",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 22,
+    "stem": "设 $a_n=\\int_0^{\\pi/4}\\tan^nx\\,\\mathrm dx$，证明对任意的常数 $\\lambda>0$，级数 $\\sum_{n=1}^{\\infty}\\frac{a_n}{n^\\lambda}$ 收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "结论成立（见解析）。",
+    "translation": "",
+    "explanation": "$a_n+a_{n+2}=\\int_0^{\\pi/4}\\tan^nx(1+\\tan^2x)\\,\\mathrm dx=\\frac{1}{n+1}$，故 $0<\\frac{a_n}{n^\\lambda}<\\frac{1}{n^{\\lambda+1}}$，比较收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 22,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第3页；参考解答 ex2b 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q023",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 23,
+    "stem": "设 $a_1=2$，$a_{n+1}=\\frac12(a_n+\\frac{1}{a_n})$（$n=1,2,\\cdots$），证明（1）$\\lim_{n\\to\\infty}a_n$ 存在；（2）级数 $\\sum_{n=1}^{\\infty}(\\frac{a_n}{a_{n+1}}-1)$ 收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两结论均成立（见解析）。",
+    "translation": "",
+    "explanation": "（1）$a_{n+1}\\ge1$ 且 $a_{n+1}-a_n=\\frac12(\\frac{1}{a_n}-a_n)\\le0$，单调有界收敛于 $1$。（2）$0\\le\\frac{a_n}{a_{n+1}}-1=\\frac{a_n-a_{n+1}}{a_{n+1}}\\le a_n-a_{n+1}$，比较收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 23,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第4页；参考解答 ex2b 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q024",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 24,
+    "stem": "（考研题）设 $0<a_n<\\frac{\\pi}{2}$，$0<b_n<\\frac{\\pi}{2}$，$\\sum_{n=1}^{\\infty}b_n$ 收敛，$\\cos a_n-a_n=\\cos b_n$，证明：（1）$\\lim_{n\\to\\infty}a_n=0$；（2）$\\sum_{n=1}^{\\infty}\\frac{a_n}{b_n}$ 收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两结论均成立（见解析）。",
+    "translation": "",
+    "explanation": "（1）$a_n=\\cos a_n-\\cos b_n>0$ 得 $0<a_n<b_n$，夹逼得极限为零。（2）和差化积得 $a_n< b_n^2$，故 $0<\\frac{a_n}{b_n}<b_n$，比较收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 24,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号24"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 ex2b 第4页；参考解答 ex2b 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q025",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 25,
+    "stem": "判断命题是否正确：若正项级数 $\\sum_{n=1}^{\\infty}a_n$ 收敛，则级数 $\\sum_{n=1}^{\\infty}\\frac{a_n}{n}$ 和 $\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{a_{2n}}}{\\sqrt[3]{n^2+1}}$ 收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "正确（见解析）。",
+    "translation": "",
+    "explanation": "$0\\le\\frac{a_n}{n}\\le a_n$，比较得 $\\sum\\frac{a_n}{n}$ 收敛；$|(-1)^n\\frac{\\sqrt{a_{2n}}}{\\sqrt[3]{n^2+1}}|\\le\\frac12(a_{2n}+\\frac{1}{(n^2+1)^{2/3}})$，比较得绝对收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 25,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "整理序号25"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exs1 第1页；参考解答 exs1 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q026",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 26,
+    "stem": "判断命题是否正确：若 $a_n\\sim\\frac1n$（$n\\to\\infty$），则交错级数 $\\sum_{n=1}^{\\infty}(-1)^na_n$ 收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "错误，反例：$a_n=\\frac1n+(-1)^n\\frac{1}{n\\ln n}$（$n\\ge3$）。",
+    "translation": "",
+    "explanation": "此时 $(-1)^na_n=\\frac{(-1)^n}{n}+\\frac{1}{n\\ln n}$，前者收敛而后者发散，故交错级数发散。不变号级数的比较法对变号级数不成立。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 26,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "整理序号26"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exs1 第1页；参考解答 exs1 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q027",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 27,
+    "stem": "判断命题是否正确：若 $\\sum_{n=1}^{\\infty}u_n$ 收敛，则 $\\sum_{n=1}^{\\infty}(-1)^n\\frac{u_n}{n}$ 收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "错误，反例：$u_n=\\frac{(-1)^n}{\\ln n}$（$n\\ge2$）。",
+    "translation": "",
+    "explanation": "$\\sum u_n$ 由莱布尼茨判别法收敛，但 $\\sum(-1)^n\\frac{u_n}{n}=\\sum\\frac{1}{n\\ln n}$ 发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 27,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "整理序号27"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exs1 第1页；参考解答 exs1 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q028",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 28,
+    "stem": "求无穷级数 $\\sum_{n=1}^{\\infty}\\frac{1}{n!(n+2)}$ 之和。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac12$。",
+    "translation": "",
+    "explanation": "$\\frac{1}{n!(n+2)}=\\frac{1}{(n+1)!}-\\frac{1}{(n+2)!}$，裂项求和得 $\\frac{1}{2!}=\\frac12$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 28,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exs1 第1页；参考解答 exs1 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q029",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 29,
+    "stem": "求 $\\sum_{n=1}^{\\infty}\\arctan\\frac{1}{n^2+n+1}$ 之和。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac{\\pi}{4}$。",
+    "translation": "",
+    "explanation": "$\\arctan\\frac{1}{n^2+n+1}=\\arctan(n+1)-\\arctan n$，裂项求和得 $\\frac{\\pi}{2}-\\frac{\\pi}{4}=\\frac{\\pi}{4}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 29,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exs1 第2页；参考解答 exs1 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q030",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 30,
+    "stem": "判别级数 $\\sum_{n=1}^{\\infty}\\frac{1}{a^{\\ln n}}$（$a>0$）的敛散性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$0<a\\le e$ 时发散，$a>e$ 时收敛。",
+    "translation": "",
+    "explanation": "$a^{\\ln n}=n^{\\ln a}$，$u_n=\\frac{1}{n^{\\ln a}}$，由 $p$ 级数敛散性（$\\ln a>1$ 即 $a>e$）得结论。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 30,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "整理序号30"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exs1 第2页；参考解答 exs1 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q031",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 31,
+    "stem": "判别级数 $\\sum_{n=1}^{\\infty}\\frac{1}{n^{\\ln n}}$ 的敛散性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "收敛。",
+    "translation": "",
+    "explanation": "$n\\ge3$ 时 $\\ln n\\ge\\ln3>1$，$0<u_n<\\frac{1}{n^{\\ln3}}$，比较收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 31,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "整理序号31"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exs1 第2页；参考解答 exs1 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q032",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 32,
+    "stem": "判别级数 $\\sum_{n=2}^{\\infty}\\frac{n^{\\ln n}}{\\ln^nn}$ 的敛散性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "收敛。",
+    "translation": "",
+    "explanation": "$\\sqrt[n]{u_n}=\\frac{1}{\\ln n}\\exp\\{\\frac{\\ln^2n}{n}\\}\\to0<1$，根值判别法知收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 32,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "整理序号32"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exs1 第2页；参考解答 exs1 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-exercise-2025-q033",
+    "category": "calculus2-exercise",
+    "groupId": "calculus2-exercise-2025",
+    "groupTitle": "习题课精选",
+    "numberInGroup": 33,
+    "stem": "设正项数列 $\\{u_n\\}$ 单减，且 $\\sum_{n=1}^{\\infty}(-1)^nu_n$ 发散，证明：$\\sum_{n=1}^{\\infty}(\\frac{1}{u_n+1})^n$ 收敛。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "结论成立（见解析）。",
+    "translation": "",
+    "explanation": "$\\{u_n\\}$ 单调递减有下界，极限 $u\\ge0$；若 $u=0$ 则交错级数收敛，矛盾，故 $u>0$，根值 $\\frac{1}{u+1}<1$，级数收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "习题课精选",
+      "position": 33,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 exs1 第2页；参考解答 exs1 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

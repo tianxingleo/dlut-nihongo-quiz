@@ -1,0 +1,21 @@
+{
+  "category": "japanese1-workbook",
+  "papers": [
+    "workbook-review-1-8",
+    "workbook-review-9-15"
+  ],
+  "questions": 124,
+  "groups": [
+    "标准习题集复习1~8课",
+    "标准习题集复习9~17课中1~15课部分"
+  ],
+  "questionTypes": {
+    "single": 0,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 124
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:32:23.053Z"
+}

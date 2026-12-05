@@ -1,0 +1,1483 @@
+[
+  {
+    "id": "general-lingshui-network-makeup-2020-q001",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 1,
+    "stem": "OSI 模型中，第N 层和其上的N+1 层的关系是（　　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "N 层为N+1 层提供服务"
+      },
+      {
+        "key": "B",
+        "text": "N+1 层将从N 层的信息增加一个报头"
+      },
+      {
+        "key": "C",
+        "text": "N 层利用N+1 层提供的服务"
+      },
+      {
+        "key": "D",
+        "text": "N 层对N+1 层没有任何作用"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "N 层为N+1 层提供服务",
+    "translation": "",
+    "explanation": "分层模型的基本原则是下层为上层提供服务、上层利用下层提供的服务。B项说反了（是N+1层把从上层收到的数据加报头后交给N层）；C项上下关系颠倒；D项否认了层间服务关系，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q002",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 2,
+    "stem": "在下列设备中，在网络层实现网络互连的是（　　　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "集线器"
+      },
+      {
+        "key": "B",
+        "text": "网桥"
+      },
+      {
+        "key": "C",
+        "text": "路由器"
+      },
+      {
+        "key": "D",
+        "text": "交换机"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "路由器",
+    "translation": "",
+    "explanation": "集线器工作在物理层，网桥和交换机工作在数据链路层，只有路由器工作在网络层并利用IP地址实现网络互连，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q003",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 3,
+    "stem": "给定一个子网掩码为255.255.255.240 的C 类网络，每个子网有（　）个主机。",
+    "options": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "14"
+      },
+      {
+        "key": "C",
+        "text": "16"
+      },
+      {
+        "key": "D",
+        "text": "32"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "14",
+    "translation": "",
+    "explanation": "掩码240的二进制是11110000，主机位还有4位，可用主机地址数为 $2^4-2=14$（减去全0网络地址和全1广播地址），故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q004",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 4,
+    "stem": "向源主机与目的主机之间提供端到端数据传输的是（　　　）的功能。",
+    "options": [
+      {
+        "key": "A",
+        "text": "传输层"
+      },
+      {
+        "key": "B",
+        "text": "网络层"
+      },
+      {
+        "key": "C",
+        "text": "应用层"
+      },
+      {
+        "key": "D",
+        "text": "数据链路层"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "传输层",
+    "translation": "",
+    "explanation": "端到端传输指从源主机的进程到目的主机的进程的可靠交付，这是传输层（TCP/UDP）的功能。网络层只提供主机到主机的交付，数据链路层只负责相邻节点间的帧传输，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q005",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 5,
+    "stem": "IP 协议提供的是（　　　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "无连接的不可靠的服务"
+      },
+      {
+        "key": "B",
+        "text": "无连接的可靠服务"
+      },
+      {
+        "key": "C",
+        "text": "有连接的不可靠服务"
+      },
+      {
+        "key": "D",
+        "text": "有连接的可靠服务"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "无连接的不可靠的服务",
+    "translation": "",
+    "explanation": "IP协议发送数据报前不需要建立连接，不保证交付、不保证顺序、不做差错恢复（仅首部校验），属于无连接的不可靠服务，可靠性由上层传输层提供，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q006",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 6,
+    "stem": "在某个子网中，给四台主机分配IP 地址（子网掩码为255.255.255.224），其中一台因IP 地址分配不当而存在通信故障，这一台主机的IP 地址是（　　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "200.10.1.60"
+      },
+      {
+        "key": "B",
+        "text": "200.10.1.65"
+      },
+      {
+        "key": "C",
+        "text": "200.10.1.70"
+      },
+      {
+        "key": "D",
+        "text": "200.10.1.75"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "200.10.1.60",
+    "translation": "",
+    "explanation": "掩码224对应块大小为32，第四字节按32划分网段：0～31、32～63、64～95等。60落在32～63网段，而65、70、75都落在64～95网段。A与其他三台不在同一子网，跨子网通信需要路由器，直接通信会故障，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q007",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 7,
+    "stem": "若两台主机在同一子网中，则两台主机的IP 地址分别于它们的子网掩码相“逻辑与”的结果一定（　　　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "为全0"
+      },
+      {
+        "key": "B",
+        "text": "为全1"
+      },
+      {
+        "key": "C",
+        "text": "相同"
+      },
+      {
+        "key": "D",
+        "text": "不同"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "相同",
+    "translation": "",
+    "explanation": "IP地址与子网掩码相与得到网络号。同一子网中的主机网络号相同，因此相与结果一定相同，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q008",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 8,
+    "stem": "能够使主机或路由器报告差错情况和提供有关异常情况的报告是下列哪种协议的功能。（　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "IP"
+      },
+      {
+        "key": "B",
+        "text": "HTTP"
+      },
+      {
+        "key": "C",
+        "text": "ICMP"
+      },
+      {
+        "key": "D",
+        "text": "TCP"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "ICMP",
+    "translation": "",
+    "explanation": "ICMP（网际控制报文协议）专门用于在主机与路由器之间传递差错报告和异常情况（如目的不可达、超时、路由重定向）。IP负责转发，HTTP是应用层协议，TCP是传输层可靠传输协议，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q009",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 9,
+    "stem": "在节点A 和B 之间建立一条TCP 连接。假定从A 到B 的TCP 报文段的源端口号是X，目的端口号是Y。从B 到A 的报文段的源端口号和目的端口号各是多少？（　　　　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "X+1, Y+1"
+      },
+      {
+        "key": "B",
+        "text": "X, Y"
+      },
+      {
+        "key": "C",
+        "text": "Y, X"
+      },
+      {
+        "key": "D",
+        "text": "Y+1, X+1"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Y, X",
+    "translation": "",
+    "explanation": "同一条TCP连接由两端套接字唯一标识，反向报文段的源端口就是正向的目的端口Y，目的端口就是正向的源端口X，端口号互换且数值不变，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q010",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 10,
+    "stem": "以下哪项不是路由器应具备的主要功能（　　　　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "转发所收到的IP 数据报"
+      },
+      {
+        "key": "B",
+        "text": "为需要转发的IP 数据报选择最佳路径"
+      },
+      {
+        "key": "C",
+        "text": "分析IP 数据报所携带的TCP 报文"
+      },
+      {
+        "key": "D",
+        "text": "维护路由表信息"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "分析IP 数据报所携带的TCP 报文",
+    "translation": "",
+    "explanation": "路由器工作在网络层，只依据IP首部（目的地址）选路转发和维护路由表，不解析上层TCP报文内容。端到端的TCP处理由两端主机完成，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q011",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 11,
+    "stem": "网桥能够互连两个采用不同数据链路层协议、不同传输介质与不同传输速率的网络。（　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "网桥工作在数据链路层，它可以互连不同传输介质、不同速率的网段，但要求帧格式相同（如各种速率的以太网）。采用不同数据链路层协议的网络（如以太网与令牌环）帧格式不同，网桥无法直接转换互连，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q012",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 12,
+    "stem": "假设主机A 通过一条TCP 连接向主机B 发送一个序号为300 的80 字节报文段，这个报文段的确认号必定是380。（　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "确认号表示期望对方下次发送的数据序号，由对方发往本方的数据流决定，与本方发送的数据序号无关。A发送序号300的数据时，其确认号取决于B已发给A的数据，不能断定为380，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q013",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 13,
+    "stem": "路由器可以有一个以上的IP 地址。（　　　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "路由器的每个接口都连接一个网络并分配一个IP地址，有多个接口的路由器自然拥有多个IP地址，故该说法正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q014",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 14,
+    "stem": "当路由器接收到一个目的地址为202.10.162.255 分组时，路由器将这个分组以广播方式传送给202.10.0.0 网络上所有的主机。（　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "一是路由器默认不转发广播分组，不会向整个网络广播；二是202开头属于C类地址，202.10.162.255是202.10.162.0网段的广播地址，与“202.10.0.0网络”无关，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q015",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 15,
+    "stem": "如果网络环境中的两台主机实现进程通信，则它们首先要约定好传输层协议类型。例如，两台主机中有一台传输层使用TCP 协议，而另一台主机的传输层协议可以使用UDP 协议。（　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "进程通信要求两端使用相同的传输层协议：TCP只与TCP对等实体通信，UDP只与UDP对等实体通信，一端用TCP而另一端用UDP无法建立有效通信，故例子错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q016",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 16,
+    "stem": "在CSMA/CD 中站点在发送完帧之后，再对冲突进行检测。（　　　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "CSMA/CD是边发送边检测冲突（一边发送一边监听信道），一旦检测到冲突立即停止发送并发送阻塞信号。发送完再检测就失去了冲突检测的意义，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q017",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 17,
+    "stem": "在TCP 连接的整个过程中，TCP 的接收窗口的大小不会变化。（　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "接收窗口由接收方根据自身可用缓存动态通告，用于流量控制，会随着数据的接收和应用的读取不断变化，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q018",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 18,
+    "stem": "两个不同的Web 页面，如www.mit.edu/research.html 和www.mit.edu/students.html 可以通过同一个持久TCP 连接发送。（　　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "两个页面位于同一服务器，持久HTTP连接允许在一条TCP连接上传送多个对象，因此可以用同一条持久连接先后请求这两个页面，故该说法正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q019",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 19,
+    "stem": "假设一个路由器有两个接口，每个接口都有自己的ARP 表，同样的MAC 地址可以在两张表中都出现。（　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "ARP表记录的是本接口所连局域网中其他设备的IP地址到MAC地址映射。MAC地址全球唯一，两个接口连接的是不同的局域网，对端设备各不相同，因此同一MAC地址不会同时出现在两张ARP表中，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q020",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 20,
+    "stem": "UDP 接收方接收到出错的数据报后向发送方通知差错。（　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "UDP是不可靠协议，接收方通过校验和发现差错后直接丢弃该数据报，不做任何差错通知和重传请求，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q021",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 21,
+    "stem": "主机A 通过一条TCP 连接向主机B 发送数据。假设主机B 没有数据发往主机A，就不能随数据捎带确认信息，所以主机B 将不向主机A 发送确认。（　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "错误",
+    "translation": "",
+    "explanation": "没有数据可捎带时，B可以发送不携带数据的纯确认报文段（确认号有效、数据长度为零），TCP不会因为无数据发送就不确认，故该说法错误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q022",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 22,
+    "stem": "UDP 只能提供不可靠的传输，发送数据之前不需要建立连接。（　）",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "正确",
+    "translation": "",
+    "explanation": "UDP是无连接的传输层协议，发送前不建立连接，不保证可靠交付、顺序和流量控制，应用需要可靠时须在应用层自行处理，故该说法正确。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "judgement"
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q023",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 23,
+    "stem": "请说明IP 地址与物理地址的区别。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "IP地址是网络层地址，由网络管理员按网络拓扑分配，具有层次结构（网络号加主机号），用于跨网络的全局寻址，可以因主机接入位置变化而改变；物理地址（如MAC地址）是数据链路层地址，固化在网卡中全球唯一且一般不变，只在同一局域网内有效，用于局域网内帧的直接交付。数据报在互联网中转发时目的IP地址不变，而每经过一个网络封装成的帧的目的物理地址都要按下一跳重新填写。",
+    "translation": "",
+    "explanation": "IP地址工作在网络层，长度为32位（IPv4），按接入的网络分配，可变，随主机位置改变而改变；物理地址工作在数据链路层（如48位MAC地址），由厂商固化，全球唯一，一般不变。IP地址用于端到端的跨网寻址，物理地址只用于同一局域网内下一跳的直接交付，发送方用ARP协议由下一跳IP地址解析出对应的物理地址。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q024",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 24,
+    "stem": "假定主机A 向主机B 发送封装在一个IP 数据报中的UDP 报文。当主机B 收到该数据报时，主机B 中的网络层怎样知道它应当将该报文段（即数据报的有效载荷）交给UDP 而不是TCP 或其他协议呢？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "主机B的网络层查看IP数据报首部中的协议字段，该字段值为17表示载荷是UDP报文（值为6表示TCP），于是把去掉IP首部后的载荷上交给UDP处理。",
+    "translation": "",
+    "explanation": "IP首部设有一个8位的协议字段，指明数据报载荷应上交给哪个传输层协议。发送方封装时按所用协议填入对应协议号（TCP为6、UDP为17、ICMP为1等），接收方网络层据此做协议分用。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q025",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 25,
+    "stem": "简述TCP 连接的建立与释放过程。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "建立采用三次握手：①A向B发送SYN报文段，请求建立连接并通告初始序号；②B回送SYN加ACK报文段，确认A的序号并通告自己的初始序号；③A再回送ACK确认，连接建立，双方可发送数据。释放采用四次挥手：①A发送FIN报文段请求释放；②B回送ACK确认，进入半关闭状态（B仍可发数据）；③B数据发完后发送FIN报文段；④A回送ACK确认，并等待2MSL后彻底关闭，B收到确认后关闭连接。",
+    "translation": "",
+    "explanation": "三次握手保证双方都确认对方的收发能力并同步初始序号；四次挥手是因为连接全双工、两个方向须分别关闭，A最后等待2MSL是为了确保B能收到最终确认并让本连接的旧报文段在网络中消失。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q026",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 26,
+    "stem": "简述链路层协议为什么要设置MTU？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设置最大传送单元（MTU）是为了限制一帧的最大长度：过长的帧占用信道时间太长，会增大其他站点的等待时延、降低共享信道的公平性；帧越长出错概率越高，一次出错就要重传更多比特；同时接收方缓冲和硬件处理能力有限，MTU使帧长与硬件、差错控制和信道共享效率相匹配。超过MTU的IP数据报需要在网络层分片后才能在链路上传送。",
+    "translation": "",
+    "explanation": "MTU是链路层与物理实现、差错控制和多址共享相协调的结果：帧太长则误帧重传代价大、实时性差；帧太短则首部开销占比过高。以太网的典型MTU为1500字节。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q027",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 27,
+    "stem": "收发两端之间的传输距离为1000km，信号在媒体上的传播速率为 $2\\times 10^7$m/s。试计算以下两种情况的发送时延和传播时延：\n(1) 数据长度为 $10^6$bit，数据发送速率为100kbit/s，传播距离为1000km。（3分）\n(2) 数据长度为 $10^3$bit，数据发送速率为1Gbit/s。（3分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 发送时延10s，传播时延0.05s；(2) 发送时延 $10^{-6}$s（1μs），传播时延0.05s。",
+    "translation": "",
+    "explanation": "发送时延等于数据长度除以发送速率，传播时延等于传播距离除以传播速率。\n\n(1) 发送时延 $=10^6/(100\\times 10^3)=10$s；传播时延 $=10^6/(2\\times 10^7)=0.05$s。\n\n(2) 与(1)同距离同传播速率，传播时延仍为0.05s；发送时延 $=10^3/10^9=10^{-6}$s，即1μs。\n\n可见高速网络传送短数据时传播时延远大于发送时延，不能忽略。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q028",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 28,
+    "stem": "主机A 和B 通过一个TCP 连接通信，假定初始序号值为0（即SYN 报文段序号）。TCP 连接建立后，主机A 向主机B 发送两个报文段。第一个和第二个报文段分别包含了30 和70 字节的数据。在第一个报文段中，源端口号是4567，目的端口号是80。无论何时主机B 接收到来自主机A 的报文段，它都会发送确认。\n(1) 在从主机A 发往B 的第二个报文段中，序号、源端口号和目的端口号各是什么？（3分）\n(2) 如果第一个报文段在第二个报文段之前到达，在第一个到达报文段的确认中，确认号、源端口号和目的端口号各是什么？（3分）\n(3) 如果第二个报文段在第一个报文段之前到达，在第二个到达报文段的确认中，确认号是什么？（3分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 序号31，源端口号4567，目的端口号80；(2) 确认号31，源端口号80，目的端口号4567；(3) 确认号1。",
+    "translation": "",
+    "explanation": "SYN报文段序号为0且占用一个序号，因此连接建立后数据部分的起始序号为1。第一个报文段携带序号1～30共30字节，第二个报文段序号从31开始，携带序号31～100共70字节；同一连接的端口号不变，仍为源4567、目的80。\n\n(2) 第一段先到，B已正确收到1～30，按累计确认期望下一个序号31，故确认号为31；确认由B发往A，源端口80、目的端口4567。\n\n(3) 第二段先到时出现序号空缺（缺1～30），TCP累计确认只能确认按序收到的部分，B仍期望序号1，故确认号为1。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q029",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 29,
+    "stem": "某单位分配到一个地址块128.238.12.64/26。现在需要进一步划分为4 个一样大的子网。试问：\n(1) 每个子网的网络前缀有多长？（2分）\n(2) 每一个子网中有多少个主机地址？（3分）\n(3) 每一个子网的地址块是什么？（3分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 每个子网前缀为/28；(2) 每个子网14个主机地址；(3) 四个地址块为128.238.12.64/28、128.238.12.80/28、128.238.12.96/28、128.238.12.112/28。",
+    "translation": "",
+    "explanation": "(1) 划分4个等大子网需再借 $log_2 4=2$ 位，前缀由/26延长为/28。\n\n(2) 主机位还剩 $32-28=4$ 位，每个子网主机地址数为 $2^4-2=14$（扣除全0网络地址和全1广播地址）。\n\n(3) 原块第四字节64的二进制为01000000，前6位010000是原子网号。借2位后子网号分别为010000、010100、011000、011100，即64、80、96、112，故四个地址块为128.238.12.64/28、128.238.12.80/28、128.238.12.96/28、128.238.12.112/28。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q030",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 30,
+    "stem": "假定你在浏览器中点击一个超链接获得Web 页面。假设相关的URL 的IP 地址缓存在本地主机上。进一步假定HTML 文件引用了三个非常小的对象（忽略所有发送时间）。令RTT 表示本地主机和包含对象的服务器之间的RTT（往返时延）值，则从客户机点击该超链接到接收到全部对象需要多长时间？（原卷“接收到”后脱字，依题意补“全部对象”三字）\n(1) 没有并行TCP 连接的非持续HTTP（3分）\n(2) 没有并行TCP 连接的持续HTTP（3分）\n(3) 有流水线的持续HTTP（3分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 8RTT；(2) 5RTT；(3) 3RTT。",
+    "translation": "",
+    "explanation": "IP已缓存不需要DNS解析。TCP建立连接需要1RTT，每个请求应答需要1RTT（对象很小，发送时间忽略）。\n\n(1) 非持续连接每个对象都要新建一条TCP连接：HTML文件需2RTT（建连1RTT加请求1RTT），三个小对象各需2RTT，共 $2+3\\times 2=8$RTT。\n\n(2) 持续连接只建连一次：建连1RTT，HTML请求1RTT，三个对象串行各1RTT，共 $1+1+3=5$RTT。\n\n(3) 流水线允许连续发送请求而不等待应答：建连1RTT，HTML请求1RTT，三个对象请求一次发出、一个RTT后全部收到，共 $1+1+1=3$RTT。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-makeup-2020-q031",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-makeup-2020",
+    "groupTitle": "2020年计算机网络A补考试卷",
+    "numberInGroup": 31,
+    "stem": "假定网络中的路由器B 的路由表有如下的项目（这三列分别表示“目的网络”、“距离”和“下一跳路由器”）：\n| 目的网络 | 距离 | 下一跳路由器 |\n| --- | --- | --- |\n| N1 | 7 | A |\n| N2 | 2 | C |\n| N6 | 8 | F |\n| N8 | 4 | E |\n| N9 | 4 | F |\n现在B 收到从C 发来的路由信息：\n| 目的网络 | 距离 | 下一跳路由器 |\n| --- | --- | --- |\n| N2 | 4 | D |\n| N3 | 8 | E |\n| N6 | 4 | E |\n| N8 | 3 | G |\n| N9 | 5 | A |\n试求出路由器B 更新后的路由表（详细说明每一个步骤和原因）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "更新后的路由表为：N1 7 A；N2 5 C；N3 9 C；N6 5 C；N8 4 E；N9 4 F。",
+    "translation": "",
+    "explanation": "RIP更新规则：把收到的距离加1作为经C的新距离（收到信息中的下一跳是C自己的下一跳，对B无用，更新后下一跳一律改为C）；新网络直接加入；下一跳相同的无条件更新；下一跳不同则只在新距离更小时更新。\n\nN1：C的通告中没有出现，保持不变，仍为N1 7 A。\n\nN2：经C的新距离为4+1=5，原表下一跳就是C，下一跳相同无条件更新，得N2 5 C。\n\nN3：原表没有，是新网络，直接加入，得N3 9 C（8+1=9）。\n\nN6：经C的新距离为4+1=5，小于原距离8，更新为更短路径，得N6 5 C。\n\nN8：经C的新距离为3+1=4，等于原距离4但原下一跳是E而非C，距离没有改进，保留原表，仍为N8 4 E。\n\nN9：经C的新距离为5+1=6，大于原距离4且下一跳不同，不更新，仍为N9 4 F。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "makeup-2020.md",
+      "group": "2020年计算机网络A补考试卷",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q001",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 1,
+    "stem": "1-10 试在下列条件下比较电路交换和分组交换。要传送的报文共 $x$ (bit)。从源点到终点共经过 $k$ 段链路，每段链路的传播时延为 $d$ (s)，数据率为 $b$ (bit/s)。在电路交换时电路的建立时间为 $s$ (s)。在分组交换时，分组长度为 $p$ (bit)，每个分组所必须添加的首部都很短，对分组的发送时延的影响在本题中可以不考虑。此外，各节点的排队等待时间也可忽略不计。问在怎样的条件下，分组交换的时延比电路交换的要小？（提示：画一下草图观察 $k$ 段链路共有几个节点。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "当 $s > (k-1)p/b$ 时，分组交换的时延比电路交换的时延小。",
+    "translation": "",
+    "explanation": "电路交换的总时延为建连时间加发送时延加传播时延：$s + x/b + kd$。\n\n分组交换把报文分成 $x/p$ 个分组。$k$ 段链路共有 $k-1$ 个中间节点，第一个分组经过 $k$ 段链路的发送时延为 $kp/b$，后面每个分组依次多一段发送时延，总发送时延为 $(x/p + k - 1)p/b = x/b + (k-1)p/b$，再加传播时延 $kd$，共 $x/b + (k-1)p/b + kd$。\n\n令分组交换时延小于电路交换时延：$x/b + (k-1)p/b + kd < s + x/b + kd$，约去相同项得 $(k-1)p/b < s$，即电路建立时间超过 $(k-1)$ 个分组的发送时间时，分组交换更优。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q002",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 2,
+    "stem": "1-11 在上题的分组交换网中，设报文长度和分组长度分别为 $x$ 和 $(p+h)$ (bit)，其中 $p$ 为分组的数据部分的长度，而 $h$ 为每个分组所添加的首部长度，与 $p$ 的大小无关。通信的两端共经过 $k$ 段链路。链路的数据率为 $b$ (bit/s)，但传播时延和节点的排队时间均可忽略不计。若打算使总的时延为最小，问分组的数据部分长度 $p$ 应取为多大？（提示：参考图1-11的分组交换部分，观察总的时延由哪几部分组成。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$p = \\sqrt{xh/(k-1)}$ 时总时延最小。",
+    "translation": "",
+    "explanation": "报文分成 $x/p$ 个分组，每分组长 $p+h$。首个分组经 $k$ 段链路需发送 $k$ 次，其余分组流水跟进，总发送时延为 $T = (x/p + k - 1)(p+h)/b$。展开分子得 $x + xh/p + (k-1)p + (k-1)h$，其中只有含 $p$ 的两项影响极值。对 $p$ 求导并令导数为零：$-xh/p^2 + (k-1) = 0$，解得 $p = \\sqrt{xh/(k-1)}$。$p$ 过小则分组数过多、首部开销过大；$p$ 过大则流水线填充太慢，该取值使两者折中。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q003",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 3,
+    "stem": "1-17 收发两端之间的传输距离为1000km，信号在媒体上的传播速率为 $2\\times 10^8$m/s。试计算以下两种情况的发送时延和传播时延：\n(1) 数据长度为 $10^7$bit，数据发送速率为100kbit/s。\n(2) 数据长度为 $10^3$bit，数据发送速率为1Gbit/s。\n从以上计算结果可得出什么结论？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 发送时延100s，传播时延0.005s；(2) 发送时延 $10^{-6}$s（1μs），传播时延0.005s。结论：传送大数据时发送时延主导，高速网络传送小数据时传播时延远大于发送时延、不可忽略。",
+    "translation": "",
+    "explanation": "(1) 发送时延 $= 10^7/(100\\times 10^3) = 100$s；传播时延 $= 10^6/(2\\times 10^8) = 0.005$s。\n\n(2) 传播距离与速率不变，传播时延仍为0.005s；发送时延 $= 10^3/10^9 = 10^{-6}$s，即1μs。\n\n(1)中发送时延是传播时延的2万倍，(2)中传播时延是发送时延的5000倍。说明不能只看数据率：高速网络中传播时延往往成为主要部分，协议设计必须考虑传播时延的影响。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q004",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 4,
+    "stem": "1-18 假设信号在媒体上的传播速率为 $2.3\\times 10^8$m/s。媒体长度 $l$ 分别为：\n(1) 10cm（网络接口卡）\n(2) 100m（局域网）\n(3) 100km（城域网）\n(4) 5000km（广域网）\n现在连续传送数据，数据率分别为1Mbit/s和10Gbit/s。试计算每一种情况下在媒体中的比特数。（提示：媒体中的比特数实际上无法用仪表测量。本题是假想我们能够看见媒体中正在传播的比特，能够给媒体中的比特拍个快照。媒体中的比特数取决于媒体的长度和数据率。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "媒体中比特数等于传播时延与数据率之积。1Mbit/s下四种媒体分别约为 $4.35\\times 10^{-4}$、0.435、435、$2.17\\times 10^4$比特；10Gbit/s下分别约为4.35、$4.35\\times 10^3$、$4.35\\times 10^6$、$2.17\\times 10^8$比特。",
+    "translation": "",
+    "explanation": "传播时延 $\\tau = l/(2.3\\times 10^8)$，媒体中比特数 $= \\tau \\times 数据率$。\n\n(1) $l = 0.1$m，$\\tau = 4.35\\times 10^{-10}$s：1Mbit/s时约 $4.35\\times 10^{-4}$比特（不足1比特），10Gbit/s时约4.35比特。\n\n(2) $l = 100$m，$\\tau = 4.35\\times 10^{-7}$s：1Mbit/s时约0.435比特，10Gbit/s时约 $4.35\\times 10^3$比特。\n\n(3) $l = 100$km，$\\tau = 4.35\\times 10^{-4}$s：1Mbit/s时约435比特，10Gbit/s时约 $4.35\\times 10^6$比特。\n\n(4) $l = 5000$km，$\\tau = 2.17\\times 10^{-2}$s：1Mbit/s时约 $2.17\\times 10^4$比特，10Gbit/s时约 $2.17\\times 10^8$比特。\n\n可见高速广域网中同时在媒体上传播的比特数非常庞大，这就是时延带宽积的含义。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q005",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 5,
+    "stem": "1-29 有一个点对点链路，长度为50km。若数据在此链路上的传播速率为 $2\\times 10^8$m/s，试问链路的带宽应为多少才能使传播时延和发送100字节的分组的发送时延一样大？如果发送的是512字节长的分组，结果又应如何？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "传播时延为250μs；发送100字节分组时带宽应为3.2Mbit/s；发送512字节分组时带宽应约为16.4Mbit/s。",
+    "translation": "",
+    "explanation": "传播时延 $= 50\\times 10^3/(2\\times 10^8) = 2.5\\times 10^{-4}$s，即250μs。\n\n令发送时延等于传播时延，带宽 $=$ 分组比特数 $/$ 传播时延。100字节即800比特，带宽 $= 800/(2.5\\times 10^{-4}) = 3.2\\times 10^6$bit/s。512字节即4096比特，带宽 $= 4096/(2.5\\times 10^{-4}) = 1.6384\\times 10^7$bit/s，约16.4Mbit/s。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q006",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 6,
+    "stem": "3-07 要发送的数据为1101011011。采用CRC的生成多项式是 $P(X) = X^4+X+1$。试求应添加在数据后面的余数。\n若要发送的数据在传输过程中最后一个1变成了0，即变成了1101011010，问接收端能否发现？\n若要发送的数据在传输过程中最后两个1都变成了0，即变成了1101011000，问接收端能否发现？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "余数为1110，发送帧为11010110111110；两种差错接收端都能发现。",
+    "translation": "",
+    "explanation": "生成多项式 $X^4+X+1$ 对应除数10011（5位）。在数据后补4个0得11010110110000，用模2除法除以10011，余数为1110，故发送帧为1101011011加1110。\n\n数据最后一个1变0后，接收的帧为11010110101110，除以10011得余数0011，非零故能发现。单个比特差错的差错多项式为 $X^i$，而生成多项式含常数项1，不可能整除 $X^i$，所以所有单比特差错都能检出。\n\n最后两个1变0后，接收帧为11010110001110，除以10011得余数0101，非零故也能发现。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q007",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 7,
+    "stem": "3-19 以太网使用的CSMA/CD协议是以争用方式接入到共享信道的，这与传统的时分复用TDM相比有何优缺点？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "CSMA/CD按需争用信道，轻载时接入时延小、信道利用率高，但重载时冲突增多、性能下降且时延无上界；TDM固定分配时隙，重载时稳定公平，但轻载时空闲时隙被浪费、利用率低。",
+    "translation": "",
+    "explanation": "CSMA/CD的优点是站点有数据就可发送，网络轻载时几乎不等待，统计复用使信道利用率高；缺点是重载下冲突概率上升，大量重传浪费带宽，且退避随机导致发送时延不确定，不适合对时延敏感的实时业务。TDM的优点是各站轮流独占时隙，无冲突、公平且时延可预测；缺点是时隙静态预留，无数据的站点白白占用时隙，轻载时信道利用率很低。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q008",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 8,
+    "stem": "3-20 假定1km长的CSMA/CD网络的数据率为1Gbit/s。设信号在网络上的传播速率为200000km/s。求能够使用此协议的最短帧长。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最短帧长为10000比特（1250字节）。",
+    "translation": "",
+    "explanation": "CSMA/CD要求帧的发送时延不小于争用期（两倍的端到端传播时延），否则发送完仍可能发生未被检测到的冲突。单程传播时延 $\\tau = 1/200000 = 5$μs，争用期 $2\\tau = 10$μs。最短帧长 $= 10\\times 10^{-6}\\times 10^9 = 10^4$比特，即1250字节。短于此长度的帧须填充到最短长度才能发送。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q009",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 9,
+    "stem": "3-22 假定在使用CSMA/CD协议的10Mbit/s以太网中某个站在发送数据时检测到碰撞，执行退避算法时选择了随机数 $r = 100$。试问这个站需要等待多长时间后才能再次发送数据？如果是100Mbit/s的以太网呢？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "10Mbit/s以太网需等待5.12ms；100Mbit/s以太网需等待512μs。",
+    "translation": "",
+    "explanation": "截断二进制指数退避的等待时间为 $r$ 倍的争用期。10Mbit/s以太网争用期为51.2μs，等待 $100\\times 51.2$μs $= 5120$μs，即5.12ms。100Mbit/s以太网争用期为5.12μs，等待 $100\\times 5.12$μs $= 512$μs。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q010",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 10,
+    "stem": "3-26 以太网上只有两个站，它们同时发送数据，产生了碰撞。于是按截断二进制指数退避算法进行重传。重传次数记为 $i$，$i = 1, 2, 3, \\cdots$。试计算第1次重传失败的概率、第2次重传失败的概率、第3次重传失败的概率，以及一个站成功发送数据之前的平均重传次数 $I$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "第1、2、3次重传失败的概率分别为1/2、1/4、1/8；平均重传次数约为1.64次。",
+    "translation": "",
+    "explanation": "第 $i$ 次重传时退避随机数取自 $0\\sim 2^k-1$（$k = \\min(i,10)$），两站各选一个随机数，选到相同值则再次碰撞。取值范围共 $2^k$ 个值，两站相同概率为 $1/2^k$。前三次 $k = i$，失败概率分别为1/2、1/4、1/8。\n\n第 $i$ 次重传成功的概率为前面全部失败再乘本次成功：$(1/2)(1/4)\\cdots(1/2^{i-1})(1-1/2^i)$。平均重传次数 $I = 1\\times 0.5 + 2\\times 0.5\\times 0.75 + 3\\times 0.5\\times 0.25\\times 0.875 + 4\\times 0.5\\times 0.25\\times 0.125\\times 0.9375 + \\cdots \\approx 1.64$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q011",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 11,
+    "stem": "3-33 在图3-31中，以太网交换机有6个端口，分别接到5台主机和一个路由器。\n![原卷附图](./banks/general/img/general-lingshui-network/hw-compilation-01.webp)\n在下面表中的“动作”一栏中，表示先后发送了4个帧。假定在开始时，以太网交换机的交换表是空的。试把该表中的其他的栏目都填写完。\n| 动作 | 交换表的状态 | 向哪些端口转发帧 | 说明 |\n| --- | --- | --- | --- |\n| A发送帧给D | | | |\n| D发送帧给A | | | |\n| E发送帧给A | | | |\n| A发送帧给E | | | |",
+    "options": [],
+    "answerKey": "",
+    "answerText": "填好的交换表变化为：动作1后学到A在端口1，向除1外的端口洪泛；动作2后学到D在端口4，只向端口1转发；动作3后学到E在端口5，只向端口1转发；动作4后表不变，只向端口5转发。",
+    "translation": "",
+    "explanation": "图中端口连接为：1接A，2接B，3接C，4接D，5接E，6接路由器。交换机按源地址学习、按目的地址转发，目的未知则洪泛。\n\nA发送帧给D：学到A在端口1，目的D未知，向2、3、4、5、6洪泛，表为{A:1}。D发送帧给A：学到D在端口4，目的A已知在端口1，只向端口1转发，表为{A:1, D:4}。E发送帧给A：学到E在端口5，目的A已知在端口1，只向端口1转发，表为{A:1, D:4, E:5}。A发送帧给E：源A刷新端口1，目的E已知在端口5，只向端口5转发，表不变。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q012",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 12,
+    "stem": "课堂PPT题：以太网交换机S1和S2的连接如下图所示。假设：A向B发送了一帧，C向E发送了一帧，E向A发送了一帧。请分析：此时，S1和S2的交换表内容分别是什么？\n![原卷附图](./banks/general/img/general-lingshui-network/hw-compilation-02.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "S1的交换表为A对应端口1、C对应端口2、E对应端口5；S2的交换表为A对应端口5、C对应端口5、E对应端口1。",
+    "translation": "",
+    "explanation": "图中S1的端口1、2、3、4分别接A、C、B、D，端口5连S2的端口5；S2的端口1、2、3、4分别接E、F、G、H。\n\nA向B发送一帧：S1学到A在端口1，B未知故洪泛（含端口5）；该帧到达S2，S2学到A在端口5，B未知故洪泛。C向E发送一帧：S1学到C在端口2，E未知故洪泛；S2学到C在端口5，E未知故洪泛，E收到。E向A发送一帧：S2学到E在端口1，A已知在端口5，只向端口5转发；S1学到E在端口5，A已知在端口1，只向端口1转发。因此S1表为{A:1, C:2, E:5}，S2表为{A:5, C:5, E:1}。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q013",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 13,
+    "stem": "4-18 设某路由器建立了如下转发表：\n| 前缀匹配 | 下一跳 |\n| --- | --- |\n| 192.4.153.0/26 | R3 |\n| 128.96.39.0/25 | 接口m0 |\n| 128.96.39.128/25 | 接口m1 |\n| 128.96.40.0/25 | R2 |\n| 192.4.153.0/26 | R3 |\n| *（默认） | R4 |\n（注：原卷第5行与第1行完全重复，疑为排版拼接重复，不影响最长前缀匹配结果。）\n现共收到5个分组，其目的地址分别为：\n(1) 128.96.39.10\n(2) 128.96.40.12\n(3) 128.96.40.151\n(4) 192.4.153.17\n(5) 192.4.153.90\n试分别计算其下一跳。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1) 接口m0；(2) R2；(3) R4（默认路由）；(4) R3；(5) R4（默认路由）。",
+    "translation": "",
+    "explanation": "按最长前缀匹配原则查找转发表。\n\n(1) 128.96.39.10：第三字节39小于128，匹配128.96.39.0/25，下一跳为接口m0。\n\n(2) 128.96.40.12：匹配128.96.40.0/25（覆盖40.0～40.127），下一跳为R2。\n\n(3) 128.96.40.151：40.151超出40.0/25的范围（0～127），无匹配前缀，走默认路由R4。\n\n(4) 192.4.153.17：153.17在192.4.153.0/26范围（0～63）内，下一跳为R3。\n\n(5) 192.4.153.90：90超出/26范围（0～63），无匹配前缀，走默认路由R4。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q014",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 14,
+    "stem": "4-19 某单位分配到一个地址块129.250/16。该单位有4000台机器，平均分布在16个不同的地点。试给每一个地点分配一个地址块，并算出每个地址块中IP地址的最小值和最大值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "每个地点分配一个/20地址块：129.250.(16i).0/20（i取0～15），第i块最小地址为129.250.(16i).0，最大地址为129.250.(16i+15).255。",
+    "translation": "",
+    "explanation": "16个地点需从主机位借4位划分子网（$2^4 = 16$），前缀由/16延长为/20，每块含 $2^{12} = 4096$ 个地址，平均250台机器绰绰有余。第三字节按步长16划分：\n\n129.250.0.0/20：最小129.250.0.0，最大129.250.15.255。\n\n129.250.16.0/20：最小129.250.16.0，最大129.250.31.255。\n\n129.250.32.0/20：最小129.250.32.0，最大129.250.47.255。\n\n129.250.48.0/20：最小129.250.48.0，最大129.250.63.255。\n\n129.250.64.0/20：最小129.250.64.0，最大129.250.79.255。\n\n129.250.80.0/20：最小129.250.80.0，最大129.250.95.255。\n\n129.250.96.0/20：最小129.250.96.0，最大129.250.111.255。\n\n129.250.112.0/20：最小129.250.112.0，最大129.250.127.255。\n\n129.250.128.0/20：最小129.250.128.0，最大129.250.143.255。\n\n129.250.144.0/20：最小129.250.144.0，最大129.250.159.255。\n\n129.250.160.0/20：最小129.250.160.0，最大129.250.175.255。\n\n129.250.176.0/20：最小129.250.176.0，最大129.250.191.255。\n\n129.250.192.0/20：最小129.250.192.0，最大129.250.207.255。\n\n129.250.208.0/20：最小129.250.208.0，最大129.250.223.255。\n\n129.250.224.0/20：最小129.250.224.0，最大129.250.239.255。\n\n129.250.240.0/20：最小129.250.240.0，最大129.250.255.255。\n\n最小值即网络地址（主机位全0），最大值即广播地址（主机位全1）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q015",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 15,
+    "stem": "4-20 一个数据报长度为4000字节（固定首部长度）。现在经过一个网络传送，但此网络能够传送的最大数据长度为1500字节。试问应当划分为几个短些的数据报片？各数据报片的数据字段长度、片偏移字段和MF标志应为何数值？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "划分为3个数据报片。片1：数据1480字节，片偏移0，MF为1；片2：数据1480字节，片偏移185，MF为1；片3：数据1020字节，片偏移370，MF为0。",
+    "translation": "",
+    "explanation": "固定首部20字节，原数据报数据部分 $4000 - 20 = 3980$字节。每片最多装 $1500 - 20 = 1480$字节数据，且除最后一片外数据长度须为8的倍数，1480满足（$1480/8 = 185$）。$3980 = 1480 + 1480 + 1020$，故分3片，每片总长度分别为1500、1500、1040字节。\n\n片偏移以8字节为单位：片1偏移0；片2偏移 $1480/8 = 185$；片3偏移 $2960/8 = 370$。前两片后面还有分片，MF置1；最后一片MF置0。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q016",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 16,
+    "stem": "4-37 假定网络中的路由器B的路由表有如下的项目（这三列分别表示“目的网络”“距离”和“下一跳路由器”）：\n| 目的网络 | 距离 | 下一跳路由器 |\n| --- | --- | --- |\n| N1 | 7 | A |\n| N2 | 2 | C |\n| N6 | 8 | F |\n| N8 | 4 | E |\n| N9 | 4 | F |\n现在B收到从C发来的路由信息（这两列分别表示“目的网络”和“距离”）：\n| 目的网络 | 距离 |\n| --- | --- |\n| N2 | 4 |\n| N3 | 8 |\n| N6 | 4 |\n| N8 | 3 |\n| N9 | 5 |\n试求出路由器B更新后的路由表（详细说明每一个步骤）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "更新后的路由表为：N1 7 A；N2 5 C；N3 9 C；N6 5 C；N8 4 E；N9 4 F。",
+    "translation": "",
+    "explanation": "RIP更新规则：收到的距离加1作为经C的新距离，更新后下一跳一律改为C；新网络直接加入；下一跳相同的无条件更新；下一跳不同只在新距离更小时更新。\n\nN1：C的通告中没有出现，保持不变，仍为N1 7 A。\n\nN2：经C的新距离为4+1=5，原表下一跳就是C，下一跳相同无条件更新，得N2 5 C。\n\nN3：原表没有，是新网络，直接加入，得N3 9 C（8+1=9）。\n\nN6：经C的新距离为4+1=5，小于原距离8，更新为更短路径，得N6 5 C。\n\nN8：经C的新距离为3+1=4，等于原距离4但原下一跳是E而非C，距离没有改进，保留原表，仍为N8 4 E。\n\nN9：经C的新距离为5+1=6，大于原距离4且下一跳不同，不更新，仍为N9 4 F。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q017",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 17,
+    "stem": "P14. 考虑下图所示的网络。假定AS3和AS2正在运行OSPF作为其AS内部路由选择协议。假定AS1和AS4正在运行RIP作为其AS内部路由选择协议。假定AS间路由选择协议使用的是eBGP和iBGP。假定最初在AS2和AS4之间不存在物理链路。\na. 路由器3c从哪个路由选择协议学习到了前缀x？\nb. 路由器3a从哪个路由选择协议学习到了前缀x？\nc. 路由器1c从哪个路由选择协议学习到了前缀x？\nd. 路由器1d从哪个路由选择协议学习到了前缀x？\n![原卷附图](./banks/general/img/general-lingshui-network/hw-compilation-03.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "a. OSPF；b. eBGP；c. RIP；d. RIP。",
+    "translation": "",
+    "explanation": "前缀x直连在AS4的边界路由器4a上。AS4通过eBGP把x通告给邻居AS3（4c与3c之间），3a作为AS3的另一台边界路由器通过与3c的eBGP会话学到x，故b为eBGP。3c和3a学到后经AS内部协议在AS3内扩散，AS3内部运行OSPF，故a为OSPF。\n\nAS3再通过eBGP把x通告给AS1（3a与1a之间），1a是AS1的边界路由器，之后在AS1内部经RIP扩散，1c和1d都是AS1内部路由器，故c、d均为RIP。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-network-hw-compilation-q018",
+    "category": "general-lingshui-network",
+    "groupId": "general-lingshui-network-hw-compilation",
+    "groupTitle": "计算机网络课程作业汇编",
+    "numberInGroup": 18,
+    "stem": "P15. 参考习题P14，一旦路由器1d知道了x的情况，它将一个表项（x, I）放入它的转发表中。\na. 对这个表项而言，I将等于I1还是I2？用一句话解释其原因。\nb. 现在假定在AS2和AS4之间有一条物理链路，显示为图中的虚线。假定路由器1d知道经AS2以及经AS3能够访问到x。I将设置为I1还是I2？用一句话解释其原因。\nc. 现在假定有另一个AS，称为AS5，其位于路径AS2和AS4之间（没有显示在图中）。假定路由器1d知道经AS2、AS5、AS4以及经过AS3、AS4能够访问到x。I将设置为I1还是I2？用一句话解释其原因。\n![原卷附图](./banks/general/img/general-lingshui-network/hw-compilation-03.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "a. I1，因为此时去往x的唯一路由经边界路由器1a，1d只能经接口I1把分组发往1a；b. 仅凭题面信息无法唯一确定，两条路由的AS路径等长且域内RIP代价均为1跳，最终取决于具体实现的BGP决胜规则；c. I1，因为经AS3的AS路径长度为2，短于经AS2、AS5的3，BGP选中经1a的出口。",
+    "translation": "",
+    "explanation": "a. 最初AS2与AS4无链路，AS1只能经AS3学到x，唯一的边界出口是1a，1d的转发表只能指向通往1a的接口I1。\n\nb. 有虚线链路后，1a学到的AS路径为（AS3, AS4），1b学到的为（AS2, AS4），长度都是2个外部AS；AS1内部运行RIP，1d到1a和到1b都是直连1跳，热土豆路由比较的域内代价也相同。BGP前面的本地偏好、AS路径长度、热土豆费用都无法区分，只能由后续决胜规则（如邻居路由器标识最小者）决定，而题面没有给出这些信息，因此I1和I2都有可能，实现相关。\n\nc. 加入AS5后，经1b的AS路径变为（AS2, AS5, AS4），长度3；经1a的仍为（AS3, AS4），长度2。BGP优先选择AS路径更短的路由，即经1a的出口，故I取I1。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-compilation.md",
+      "group": "计算机网络课程作业汇编",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

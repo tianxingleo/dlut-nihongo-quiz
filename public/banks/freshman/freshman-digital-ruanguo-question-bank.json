@@ -1,0 +1,1336 @@
+[
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q001",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 1,
+    "stem": "$(215)_{10}=(________)_{8}$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(327)_{8}$",
+    "translation": "",
+    "explanation": "十进制整数转八进制用除8取余、倒序排列：$215 \\div 8 = 26$ 余 $7$，$26 \\div 8 = 3$ 余 $2$，$3 \\div 8 = 0$ 余 $3$，故 $(215)_{10}=(327)_{8}$。验算：$3 \\times 64 + 2 \\times 8 + 7 = 215$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q002",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 2,
+    "stem": "$(3E4)_{16}=(________)_{10}$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$996$",
+    "translation": "",
+    "explanation": "按权展开：$(3E4)_{16} = 3 \\times 16^{2} + 14 \\times 16 + 4 = 768 + 224 + 4 = 996$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q003",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 3,
+    "stem": "$(11101.11)_{2}=(________)_{8}$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(35.6)_{8}$",
+    "translation": "",
+    "explanation": "二进制转八进制以小数点为界每3位一组：$011\\ 101\\ .\\ 110$，即 $3\\ 5\\ .\\ 6$，故 $(11101.11)_{2}=(35.6)_{8}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q004",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 4,
+    "stem": "$Y = AB + \\bar{A}C + \\bar{B}C$ can be simplified（简化）to ________",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y = AB + C$",
+    "translation": "",
+    "explanation": "后两项提公因子：$Y = AB + (\\bar{A}+\\bar{B})C = AB + \\overline{AB} \\cdot C$。再用吸收律 $X + \\bar{X}Y = X + Y$（取 $X = AB$），得 $Y = AB + C$。对照最小项：原式覆盖 $m_{1},m_{3},m_{5},m_{6},m_{7}$，$AB+C$ 覆盖 $m_{6},m_{7},m_{1},m_{3},m_{5},m_{7}$，完全一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q005",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 5,
+    "stem": "2114 RAM has 10 address lines ($A_{0} \\sim A_{9}$) and 4 data lines ($I/O_{0} \\sim I/O_{3}$), so its storage capacity（存储容量）is ________",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$1024 \\times 4$ 位（$1\\mathrm{K} \\times 4$）",
+    "translation": "",
+    "explanation": "10 根地址线对应 $2^{10} = 1024$ 个字，4 根数据线表示每个字 4 位，故存储容量为 $1024 \\times 4$ 位，即 $1\\mathrm{K} \\times 4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q006",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 6,
+    "stem": "If the waveforms of input variable A, B and output variable Y is shown in Figure 1 below, the logical expression is ____. [原卷附图：digital circuit 2019.pdf 第 1 页 Figure 1，输入 A、B 与输出 Y 的波形]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "$Y = \\bar{A}B + A\\bar{B}$"
+      },
+      {
+        "key": "B",
+        "text": "$Y = AB + \\bar{A}\\bar{B}$"
+      },
+      {
+        "key": "C",
+        "text": "$Y = A + \\bar{B}$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$Y = AB + \\bar{A}\\bar{B}$",
+    "translation": "",
+    "explanation": "逐段对照波形：$A=B=0$ 的区间 $Y=1$（排除选项A的异或），$A=B=1$ 的区间 $Y=1$，$A=1,B=0$ 的区间 $Y=0$（排除选项C，此时 $A+\\bar{B}=1$）。即 $Y=1$ 当且仅当 $A$ 与 $B$ 相等，为同或关系 $Y = AB+\\bar{A}\\bar{B}$。注：原图手绘波形中 A 的边沿与 B、Y 相比有轻微错位（约半个 B 脉冲宽度），按各段稳定电平判断，同或关系是唯一自洽的结论。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q007",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 7,
+    "stem": "In the following three formulas simplified by $Y = \\overline{\\bar{A}B} + \\bar{A}C + \\bar{B}D$, which is **wrong**（错误）____.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$Y = AB$"
+      },
+      {
+        "key": "B",
+        "text": "$Y = \\overline{AB}$"
+      },
+      {
+        "key": "C",
+        "text": "$Y = \\bar{A} + \\bar{B}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$Y = AB$",
+    "translation": "",
+    "explanation": "注：题面第一项印作 $\\overline{\\bar{A}B}$，疑为排版多出一横；因选项B与选项C是同一函数（$\\overline{AB}=\\bar{A}+\\bar{B}$），题目要求三项中恰有一项错误，故第一项原意应为 $\\overline{AB}$。按此化简：$Y = \\overline{AB} + \\bar{A}C + \\bar{B}D = \\bar{A}+\\bar{B}+\\bar{A}C+\\bar{B}D = \\bar{A}(1+C)+\\bar{B}(1+D) = \\bar{A}+\\bar{B} = \\overline{AB}$，故选项B、选项C正确，选项A（$Y=AB$，漏了非号）错误。若严格按印作第一项计算则 $Y=A+\\bar{B}+C$，三项皆错、题目无解，更印证第一项为印刷之误。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q008",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 8,
+    "stem": "The logical expression of the combined circuit shown in Figure 2 is ____. [原卷附图：digital circuit 2019.pdf 第 2 页 Figure 2，A 经带使能的三态反相缓冲器后与 B 进入或非门，使能端接地]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-02.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "$Y = \\overline{AB}$"
+      },
+      {
+        "key": "B",
+        "text": "$Y = \\bar{A}B$"
+      },
+      {
+        "key": "C",
+        "text": "$Y = A\\bar{B}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$Y = A\\bar{B}$",
+    "translation": "",
+    "explanation": "三态缓冲器使能端 $\\overline{EN}$ 接地（低电平有效，故处于工作状态），且其输出带反相圈，中间节点 $M = \\bar{A}$。后级为或非门：$Y = \\overline{B + M} = \\overline{B+\\bar{A}} = \\bar{B} \\cdot A = A\\bar{B}$，故选C。选项A是与非、选项B把反相位置放错，均不对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q009",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 9,
+    "stem": "The logical expression of the combined circuit shown in Figure 3 is ____. [原卷附图：digital circuit 2019.pdf 第 2 页 Figure 3，三个两输入与非门（输入分别为 A、B；B、C；C、A）输出再经一个三输入与非门得 Y]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-03.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "$Y = \\overline{AB + BC + CA}$"
+      },
+      {
+        "key": "B",
+        "text": "$Y = \\overline{AB} + \\overline{BC} + \\overline{CA}$"
+      },
+      {
+        "key": "C",
+        "text": "$Y = AB + BC + CA$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$Y = AB + BC + CA$",
+    "translation": "",
+    "explanation": "第一级三个与非门输出分别为 $\\overline{AB}$、$\\overline{BC}$、$\\overline{CA}$，第二级三输入与非门得 $Y = \\overline{\\overline{AB} \\cdot \\overline{BC} \\cdot \\overline{CA}} = AB + BC + CA$（与非-与非形即与或式），故选C。选项A是其反函数，选项B等于 $\\bar{A}+\\bar{B}+\\bar{C}$，都不对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q010",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 10,
+    "stem": "As shown in Figure 4, set the initial state（初始状态）Q=0, then the waveform of output Q is ____. （注意：J=1）[原卷附图：digital circuit 2019.pdf 第 2 页 Figure 4，下降沿 JK 触发器，J=1、K 接 Q，右侧为 CP 与三种候选 Q 波形 (1)(2)(3)]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-04.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "（1）"
+      },
+      {
+        "key": "B",
+        "text": "（2）"
+      },
+      {
+        "key": "C",
+        "text": "（3）"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "（2）",
+    "translation": "",
+    "explanation": "JK 触发器 $J=1$、$K=Q_{n}$（K 反馈自 Q 端），$Q_{n+1} = J\\bar{Q}_{n}+\\bar{K}Q_{n} = \\bar{Q}_{n}+\\bar{Q}_{n}Q_{n} = \\bar{Q}_{n}$，即每个 CP 下降沿翻转一次。从 $Q=0$ 出发，Q 应在第 1、2、3、4、5 个下降沿依次上翻、下翻、上翻、下翻、上翻。候选 (2) 每次跳变都对准下降沿虚线；候选 (1) 第一次上翻发生在上升沿，候选 (3) 后两个下降沿不再翻转，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q011",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 11,
+    "stem": "As shown in Figure 5, the trigger has the ______ function（功能）. [原卷附图：digital circuit 2019.pdf 第 2 页 Figure 5，下降沿 JK 触发器，J 接上 $\\bar{Q}$、K 接下 Q]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-05.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Count（计数）"
+      },
+      {
+        "key": "B",
+        "text": "Hold（保持）"
+      },
+      {
+        "key": "C",
+        "text": "Set 1（置1）"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Count（计数）",
+    "translation": "",
+    "explanation": "图中 $J = \\bar{Q}_{n}$、$K = Q_{n}$，代入 JK 特性方程：$Q_{n+1} = J\\bar{Q}_{n}+\\bar{K}Q_{n} = \\bar{Q}_{n}\\bar{Q}_{n}+\\bar{Q}_{n}Q_{n} = \\bar{Q}_{n}$，每个时钟有效沿翻转一次，即 T 触发器（计数功能），故选A。保持功能要求 $Q_{n+1}=Q_{n}$，置1要求恒为1，都不符合。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q012",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 12,
+    "stem": "In the circuit shown in Figure 6, the original state（原态）of the trigger is $Q_{1}Q_{0}=00$, then after the next CP, $Q_{1}Q_{0}$ is _______（次态）. [原卷附图：digital circuit 2019.pdf 第 2 页 Figure 6，两个 D 触发器：FF0 的 $D_{0}=\\bar{Q}_{0}$ 且时钟接 CP，FF1 的 $D_{1}=\\bar{Q}_{1}$ 且时钟接 $\\bar{Q}_{0}$]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-06.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "00"
+      },
+      {
+        "key": "B",
+        "text": "10"
+      },
+      {
+        "key": "C",
+        "text": "01"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "01",
+    "translation": "",
+    "explanation": "这是异步（行波）计数器：FF0 上升沿触发，$D_{0}=\\bar{Q}_{0}=1$，CP 上升沿后 $Q_{0}$ 由 0 变 1；FF1 的时钟是 $\\bar{Q}_{0}$，此时 $\\bar{Q}_{0}$ 由 1 变 0（下降沿），上升沿触发的 FF1 不动作，$Q_{1}$ 保持 0。故次态 $Q_{1}Q_{0}=01$，选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q013",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 13,
+    "stem": "Figure 7 is the ____-base counter.（几进制计数器）[原卷附图：digital circuit 2019.pdf 第 3 页 Figure 7，一片 74LS160：预置数 $A_{3}A_{2}A_{1}A_{0}=0000$，$EP=ET=1$，$\\bar{R}_{D}=1$，$\\bar{LD}$ 接 $Q_{3}$ 经反相器]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-07.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "7"
+      },
+      {
+        "key": "B",
+        "text": "8"
+      },
+      {
+        "key": "C",
+        "text": "9"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "9",
+    "translation": "",
+    "explanation": "74LS160 是异步清零、同步置数十进制计数器。此处 $\\bar{R}_{D}=1$（清零禁用），$\\overline{LD}=\\overline{Q_{3}}$：计数到 $Q_{3}Q_{2}Q_{1}Q_{0}=1000$（状态8）时 $\\overline{LD}=0$，下一个 CP 上升沿同步置入 $0000$。因此有效状态为 0、1、…、8 共 9 个，是九进制计数器，选C。若用异步清零法才会是八进制，但本图清零端接高电平，未采用。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q014",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 14,
+    "stem": "If the address decoder（地址译码器）of the ROM has a 10-bit input address code, then the number of its minimum terms（最小项）is ________.",
+    "options": [
+      {
+        "key": "A",
+        "text": "512"
+      },
+      {
+        "key": "B",
+        "text": "1024"
+      },
+      {
+        "key": "C",
+        "text": "2048"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "1024",
+    "translation": "",
+    "explanation": "$n$ 位地址输入对应 $2^{n}$ 个最小项（字线），$2^{10}=1024$，故选B。选项A是 $2^{9}$，选项C是 $2^{11}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q015",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 15,
+    "stem": "512K words * 8-bit RAM, the number of its address lines（地址线）is ______",
+    "options": [
+      {
+        "key": "A",
+        "text": "n=18"
+      },
+      {
+        "key": "B",
+        "text": "n=19"
+      },
+      {
+        "key": "C",
+        "text": "n=20"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "n=19",
+    "translation": "",
+    "explanation": "字数 $512\\mathrm{K} = 512 \\times 1024 = 2^{9} \\times 2^{10} = 2^{19}$，故地址线 $n=19$，选B。数据位数 8 只决定数据线根数，不影响地址线。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q016",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 16,
+    "stem": "Simplify the following logical function and write the simplest \"and-or\" expression（最简与或式）.\n（1）$Y = A\\bar{B} + B\\bar{C}\\bar{D} + ABD + \\bar{A}B\\bar{C}D$（Using Karnaugh Map）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y = A\\bar{B} + B\\bar{C} + AD$",
+    "translation": "",
+    "explanation": "四变量卡诺图上 1 的集合为 $\\{m_{4},m_{5},m_{8},m_{9},m_{10},m_{11},m_{12},m_{13},m_{15}\\}$（$A\\bar{B}$ 覆盖 $m_{8}\\sim m_{11}$，$B\\bar{C}\\bar{D}$ 覆盖 $m_{4},m_{12}$，$ABD$ 覆盖 $m_{13},m_{15}$，$\\bar{A}B\\bar{C}D$ 覆盖 $m_{5}$）。圈三个 4 格组：$m_{8},m_{9},m_{10},m_{11}$ 得 $A\\bar{B}$；$m_{4},m_{5},m_{12},m_{13}$ 得 $B\\bar{C}$；$m_{9},m_{11},m_{13},m_{15}$ 得 $AD$。三组恰好覆盖全部 1 且无多余 0，$m_{4}$、$m_{10}$、$m_{15}$ 分属不同必需组，故最简与或式为 $Y = A\\bar{B} + B\\bar{C} + AD$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q017",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 17,
+    "stem": "Simplify the following logical function and write the simplest \"and-or\" expression（最简与或式）.\n（2）$Y = A + \\bar{A}B + \\bar{A}\\bar{B}C + \\bar{A}\\bar{B}\\bar{C}D$（Using Karnaugh Map）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y = A + B + C + D$",
+    "translation": "",
+    "explanation": "卡诺图上：$A$ 覆盖 $m_{8}\\sim m_{15}$，$\\bar{A}B$ 覆盖 $m_{4}\\sim m_{7}$，$\\bar{A}\\bar{B}C$ 覆盖 $m_{2},m_{3}$，$\\bar{A}\\bar{B}\\bar{C}D$ 覆盖 $m_{1}$，即除 $m_{0}$ 外全为 1。$Y = \\sum m(1,2,\\ldots,15) = A+B+C+D$。也可用吸收律逐项合并：$A+\\bar{A}B=A+B$，$(A+B)+\\bar{A}\\bar{B}C=A+B+C$，$(A+B+C)+\\bar{A}\\bar{B}\\bar{C}D=A+B+C+D$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q018",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 18,
+    "stem": "Prove that circuit (a) and (b) have the same logic function.（证明（a）和（b）为同一逻辑）[原卷附图：digital circuit 2019.pdf 第 4 页，(a) 上与门输入 A 与反相后的 B、下与门输入反相后的 A 与 B，两路再或；(b) 上或门输入 A、B，下或门输入反相后的 A、B，两路再与]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-08.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两电路逻辑函数均为 $Y = A\\bar{B}+\\bar{A}B = A \\oplus B$，为同一逻辑。",
+    "translation": "",
+    "explanation": "(a) 上支：$A$ 与 $B$ 经反相器得 $\\bar{B}$，相与得 $A\\bar{B}$；下支：$A$ 经反相器得 $\\bar{A}$ 与 $B$ 相与得 $\\bar{A}B$；输出或门得 $Y_{(a)} = A\\bar{B}+\\bar{A}B = A \\oplus B$。(b) 上或门输出 $A+B$，下或门两输入为 $\\bar{A}$、$\\bar{B}$（各经一个反相器），输出 $\\bar{A}+\\bar{B}$，末级与门得 $Y_{(b)} = (A+B)(\\bar{A}+\\bar{B}) = A\\bar{A}+A\\bar{B}+B\\bar{A}+B\\bar{B} = A\\bar{B}+\\bar{A}B = A \\oplus B$。两式完全相同，证毕。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q019",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 19,
+    "stem": "The logic circuit is shown as follows. Try to analyze its logic function and write out the analysis process.（写出逻辑表达式并分析，注：D 为高位）[原卷附图：digital circuit 2019.pdf 第 5 页，8421 编码器（按键 0～9，输出 DCBA，D 为高位）后接与非-与非电路驱动发光二极管：左与非门输入为 A 与 $\\bar{D}$，右与非门输入为 D、$\\bar{C}$、$\\bar{B}$ 与 A，顶层两输入与非门输出 Y 接 LED 正端]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-09.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y = A\\bar{D} + AB\\bar{C}D$（即 $Y = A\\bar{D}+A\\bar{B}\\bar{C}D$）；电路为奇数检测电路，按下奇数键（1、3、5、7、9）时 $Y=1$、LED 亮，偶数键时 $Y=0$、LED 灭。",
+    "translation": "",
+    "explanation": "分析过程：左与非门输出 $L = \\overline{A\\bar{D}}$，右与非门输出 $R = \\overline{D\\bar{C}\\bar{B}A}$，顶层 $Y = \\overline{L \\cdot R} = A\\bar{D} + A\\bar{B}\\bar{C}D$。8421 码 $DCBA$ 中 $A$ 为最低位：偶数 $A=0$ 得 $Y=0$；奇数 1、3、5、7（$D=0,A=1$）由第一项得 $Y=1$，奇数 9（$DCBA=1001$）由第二项得 $Y=1$。故 $Y=1$ 当且仅当输入为奇数，LED 随之亮灭，电路实现奇偶判别中的奇数检测功能。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q020",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 20,
+    "stem": "Try to use two pieces of CT74LS161 (4 位二进制加法计数器) to form a 50-base counter. Please write out the design procedures and connect the circuit diagram.（设计步骤及连线）[原卷附图：digital circuit 2019.pdf 第 5 页，两片空白 CT74LS161 引脚框图（$CT_{T}$、$CT_{P}$、CP、$\\overline{CR}$、LD、$D_{0}\\sim D_{3}$、$Q_{0}\\sim Q_{3}$、CO）]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-10.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$50 = 10 \\times 5$。低位片接成十进制（异步清零反馈 $\\overline{CR}_{低} = \\overline{Q_{3}Q_{1}}$），高位片接成五进制（$\\overline{CR}_{高} = \\overline{Q_{2}Q_{0}}$）；两片 CP 并联，低位 $CT_{T}=CT_{P}=1$，低位 CO 接高位 $CT_{T}=CT_{P}$，两片 LD 均接高电平，$D_{0}\\sim D_{3}$ 任意（悬空或接地）。",
+    "translation": "",
+    "explanation": "设计步骤：CT74LS161 为异步清零（$\\overline{CR}$ 低有效）、同步置数十六进制计数器。(1) 低位片计 0～9：状态 $1010$（10）出现时清零，清零信号取 $S_{10}$ 中的 1，即 $\\overline{CR}_{低}=\\overline{Q_{3}Q_{1}}$（经与非门实现）。(2) 高位片计 0～4：状态 $0101$（5）出现时清零，$\\overline{CR}_{高}=\\overline{Q_{2}Q_{0}}$。(3) 级联：两片时钟 CP 并联同步工作；低位计数使能恒为 1；高位仅当低位为 9（$CO=1$）时计数，即低位 CO 同时接高位 $CT_{T}$ 与 $CT_{P}$。整体状态 00～49 共 50 个，逢五十自动归零，为五十进制计数器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q021",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 21,
+    "stem": "Try to design a circuit that uses 74LS138 decoder to monitor the working state of the signal light. There are three kinds of signal lights: red (A), yellow (B), and green (C). During normal operation, it can only be red, green, red yellow, or green yellow lights, other conditions are regarded as wrong, circuit alarm and the alarm output is 1. [原卷附图：digital circuit 2019.pdf 第 6 页，一片空白 74LS138（地址 $A_{2}A_{1}A_{0}$，使能 $\\bar{S}_{3}$、$\\bar{S}_{2}$、$S_{1}$，输出 $\\bar{Y}_{0}\\sim\\bar{Y}_{7}$）]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-11.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "报警函数 $F = \\sum m(0,2,5,7)$（变量顺序 $ABC$）。接法：$A_{2}=A$、$A_{1}=B$、$A_{0}=C$，$S_{1}=1$、$\\bar{S}_{3}=\\bar{S}_{2}=0$，$F$ 用一个四输入与非门接 $\\bar{Y}_{0}$、$\\bar{Y}_{2}$、$\\bar{Y}_{5}$、$\\bar{Y}_{7}$ 得到。",
+    "translation": "",
+    "explanation": "设计步骤：设灯亮为 1。正常状态只有红（100）、绿（001）、红黄（110）、绿黄（011），其余 $ABC \\in \\{000,010,101,111\\}$ 为故障，报警输出 $F=1$，即 $F = \\sum m(0,2,5,7)$。74LS138 输出低有效 $\\bar{Y}_{i}=\\bar{m}_{i}$，由 $F = m_{0}+m_{2}+m_{5}+m_{7} = \\overline{\\bar{Y}_{0}\\bar{Y}_{2}\\bar{Y}_{5}\\bar{Y}_{7}}$，将四个对应输出接入与非门即得报警信号，使能端按 $S_{1}=1$、$\\bar{S}_{3}=\\bar{S}_{2}=0$ 接成常开。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q022",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 22,
+    "stem": "（原卷八）A student takes four exams, the rules are as follows: (1) 1 point for passing course A, 0 points for failing; (2) 2 points for passing course B, 0 points for failing; (3) 4 points for passing course C, 0 points for failing; (4) 5 points for passing course D, 0 points for failing. If the total score is greater than 8 points (including 8 points), he can finish his study. Try to use the NAND gate to draw the logic circuit to achieve the above requirements.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y = DC + ABD$（$Y=1$ 表示修满学业）。电路：一个两输入与非门（输入 $D$、$C$）、一个三输入与非门（输入 $A$、$B$、$D$），二者输出再经一个两输入与非门得 $Y$，即 $Y = \\overline{\\overline{DC}\\cdot\\overline{ABD}}$。",
+    "translation": "",
+    "explanation": "设计步骤：设通过为 1，总分 $S=A+2B+4C+5D$。$Y=1 \\iff S \\ge 8$：$D=0$ 时最高 $1+2+4=7<8$，$Y$ 恒 0；$D=1$ 时需 $A+2B+4C \\ge 3$，即 $C=1$（任意 $A,B$）或 $C=0,B=A=1$。故 $Y = \\sum m(11,12,13,14,15)$（下标为 $8D+4C+2B+A$）。卡诺图圈得最简与或式 $Y = DC + ABD$（$DC$ 覆盖 $m_{12}\\sim m_{15}$，$ABD$ 覆盖 $m_{11},m_{15}$），两次求反即得与非-与非形，按上连线即可。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2019-q023",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2019",
+    "groupTitle": "2019年真题",
+    "numberInGroup": 23,
+    "stem": "Try to analyze (分析) the sequential logic circuit shown in the figure below：（1）Write out the output function, the driving function and the state function；（2）List the truth table of logic state conversion；（3）Draw the state diagram；（4）Explain the function of the circuit. [原卷附图：digital circuit 2019.pdf 第 8 页，三个下降沿 JK 触发器 $F_{0},F_{1},F_{2}$：$J_{0}=K_{0}=1$，$J_{1}=K_{1}=Q_{0}$，$J_{2}=K_{2}=Q_{0}Q_{1}$（$F_{2}$ 的 J、K 为两输入与），CP 与 $\\bar{R}_{D}$ 公共，$Y$ 为 $Q_{0}Q_{1}Q_{2}$ 三输入与]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2019-12.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "同步八进制加法计数器，$Y = Q_{2}Q_{1}Q_{0}$ 为进位输出（计满 111 时 $Y=1$）。驱动方程 $J_{0}=K_{0}=1$、$J_{1}=K_{1}=Q_{0}$、$J_{2}=K_{2}=Q_{0}Q_{1}$；状态方程 $Q_{0}^{*}= \\bar{Q}_{0}$、$Q_{1}^{*}=Q_{0}\\bar{Q}_{1}+\\bar{Q}_{0}Q_{1}$、$Q_{2}^{*}=Q_{0}Q_{1}\\bar{Q}_{2}+\\overline{Q_{0}Q_{1}}Q_{2}$；状态循环 $000 \\to 001 \\to 010 \\to 011 \\to 100 \\to 101 \\to 110 \\to 111 \\to 000$（按 $Q_{2}Q_{1}Q_{0}$ 排列）。",
+    "translation": "",
+    "explanation": "分析过程：(1) 三触发器共用 CP 下降沿，为同步时序电路。由连线得驱动方程 $J_{0}=K_{0}=1$、$J_{1}=K_{1}=Q_{0}$、$J_{2}=K_{2}=Q_{0}Q_{1}$，输出方程 $Y=Q_{2}Q_{1}Q_{0}$；代入 $Q^{*}=J\\bar{Q}+\\bar{K}Q$ 得上述状态方程。(2) 状态转换真值表（$Q_{2}Q_{1}Q_{0} \\to Q_{2}^{*}Q_{1}^{*}Q_{0}^{*}/Y$）：000→001/0，001→010/0，010→011/0，011→100/0，100→101/0，101→110/0，110→111/0，111→000/1。(3) 状态图为 8 状态单循环，无无效状态。(4) 电路对 CP 下降沿做二进制加法计数，模为 8，$Y$ 在 111 状态输出进位 1，可作级联进位。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年真题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q001",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 1,
+    "stem": "$(9.96875)_{10}=(________)_{8}$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(11.76)_{8}$",
+    "translation": "",
+    "explanation": "整数部分 $9=(11)_{8}$；小数部分乘8取整：$0.96875 \\times 8 = 7.75$ 取 7，$0.75 \\times 8 = 6.0$ 取 6，得 $.76$。故 $(9.96875)_{10}=(11.76)_{8}$。验算：$7/8+6/64=0.875+0.09375=0.96875$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q002",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 2,
+    "stem": "$(101.01011)_{2}=(________)_{16}$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(5.58)_{16}$",
+    "translation": "",
+    "explanation": "以小数点为界每4位一组：整数 $101$ 即 $5$；小数 $01011$ 补零为 $0101\\ 1000$，即 $58$。故 $(101.01011)_{2}=(5.58)_{16}$。验算小数：$5/16+8/256=11/32=0.34375=(0.01011)_{2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q003",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 3,
+    "stem": "$(2004)_{10}+(32)_{16}=(________)_{16}$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(806)_{16}$",
+    "translation": "",
+    "explanation": "$(32)_{16}=3 \\times 16+2=50$，$2004+50=2054$；$2054 = 8 \\times 256+6$，故结果为 $(806)_{16}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q004",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 4,
+    "stem": "$(2022)_{8}=(________)_{16}$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$(412)_{16}$",
+    "translation": "",
+    "explanation": "八进制每1位展成3位二进制：$(2022)_{8}=(010\\ 000\\ 010\\ 010)_{2}$，再每4位一组转十六进制：$0100\\ 0001\\ 0010$，即 $(412)_{16}$。验算十进制值均为 $1042$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q005",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 5,
+    "stem": "$Y = ABC + \\bar{A}B + AB\\bar{C}$ can be simplified as ________",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y = B$",
+    "translation": "",
+    "explanation": "原式第三项印作 $AB\\bar{C}$，故 $Y = ABC + \\bar{A}B + AB\\bar{C} = AB(C+\\bar{C})+\\bar{A}B = AB+\\bar{A}B = B$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q006",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 6,
+    "stem": "$Y = \\overline{(A+B)+AB}$ can be simplified as ________（非号覆盖整个 $(A+B)+AB$）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y = \\bar{A}\\bar{B}$",
+    "translation": "",
+    "explanation": "括号内先用吸收律：$(A+B)+AB = A+B$，再取反得 $Y = \\overline{A+B} = \\bar{A}\\bar{B}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q007",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 7,
+    "stem": "The output number of bits for the binary-decimal (2-10) encoder is ________",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$4$",
+    "translation": "",
+    "explanation": "二-十进制编码器（10线-4线编码器）把 0～9 十个输入编为 8421 码，输出 $4$ 位（$2^{4}=16 \\ge 10$，3 位不够）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q008",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 8,
+    "stem": "The Sum（求和位）expression of the full adder is ________",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$S_{i} = A_{i} \\oplus B_{i} \\oplus C_{i-1}$",
+    "translation": "",
+    "explanation": "全加器本位和为三个输入的异或：被加数 $A_{i}$、加数 $B_{i}$、低位进位 $C_{i-1}$，即 $S_{i} = A_{i} \\oplus B_{i} \\oplus C_{i-1}$（奇数个 1 时和为 1）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q009",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 9,
+    "stem": "The logical expression of the J-K trigger is ________",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Q_{n+1} = J\\bar{Q}_{n} + \\bar{K}Q_{n}$",
+    "translation": "",
+    "explanation": "JK 触发器特性方程为 $Q_{n+1} = J\\bar{Q}_{n}+\\bar{K}Q_{n}$（$J=K=0$ 保持，$J=K=1$ 翻转，其余置0/置1）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q010",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 10,
+    "stem": "The logical expression of the D trigger is ________",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Q_{n+1} = D$",
+    "translation": "",
+    "explanation": "D触发器特性方程为 $Q_{n+1}=D$，即时钟有效沿到达时输出跟随D端输入。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q011",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 11,
+    "stem": "The logical expression $\\overline{A+B+C}$ is equivalent（等同于）to ________",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\bar{A} \\cdot \\bar{B} \\cdot \\bar{C}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\overline{\\bar{A} \\cdot \\bar{B} \\cdot \\bar{C}}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\bar{A} + \\bar{B} + \\bar{C}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\bar{A} + \\overline{BC}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\bar{A} \\cdot \\bar{B} \\cdot \\bar{C}$",
+    "translation": "",
+    "explanation": "德摩根定律：$\\overline{A+B+C}=\\bar{A}\\bar{B}\\bar{C}$，故选A。选项B化简为 $A+B+C$，选项C把与或弄反，选项D等于 $\\bar{A}+\\bar{B}+\\bar{C}$，都不对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q012",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 12,
+    "stem": "If $Y = A\\bar{B} + AC = 1$, ________",
+    "options": [
+      {
+        "key": "A",
+        "text": "ABC = 001"
+      },
+      {
+        "key": "B",
+        "text": "ABC = 110"
+      },
+      {
+        "key": "C",
+        "text": "ABC = 100"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "ABC = 100",
+    "translation": "",
+    "explanation": "逐项代入：选项A（$A=0$）得 $Y=0$；选项B（$A=1,B=1,C=0$）得 $Y=1\\cdot0+1\\cdot0=0$；选项C（$A=1,B=0,C=0$）得 $Y=1\\cdot1+1\\cdot0=1$，满足 $Y=1$，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q013",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 13,
+    "stem": "The logical expression of Figure 1 is ____. [原卷附图：digital circuit 2022.pdf 第 A-1 页 Figure 1，A 经带使能的三态反相缓冲器后与 B 进入或非门，使能端接地]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2022-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "$Y = \\overline{AB}$"
+      },
+      {
+        "key": "B",
+        "text": "$Y = \\bar{A}B$"
+      },
+      {
+        "key": "C",
+        "text": "$Y = A\\bar{B}$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$Y = A\\bar{B}$",
+    "translation": "",
+    "explanation": "三态缓冲器使能端低有效且接地，处于工作状态，输出带反相圈，中间节点 $M=\\bar{A}$；后级或非门 $Y=\\overline{B+M}=\\overline{B+\\bar{A}}=A\\bar{B}$，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q014",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 14,
+    "stem": "The trigger is shown in Figure 2(b). If the initial state is set to 0, the waveform of output Q in the figure2(a) is ________ [原卷附图：digital circuit 2022.pdf 第 A-2 页 Figure 2，(b) 上升沿 D 触发器，$D$ 为 A、B 的或非，(a) 为 CP、A、B 与三种候选 Q 波形 (1)(2)(3)]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2022-02.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "(1)"
+      },
+      {
+        "key": "B",
+        "text": "(2)"
+      },
+      {
+        "key": "C",
+        "text": "(3)"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "(1)",
+    "translation": "",
+    "explanation": "(b) 中或门输出带反相圈，故 $D=\\overline{A+B}$，触发器为上升沿 D 触发器，$Q$ 在每个 CP 上升沿跟随 $D$。$D=1$ 仅当 $A=B=0$：第 1 个上升沿 $D=1$（A、B 均为 0），Q 上翻为 1；第 2 个上升沿 $A=1$ 得 $D=0$，Q 下翻为 0；第 3、4 个上升沿 $D=0$，Q 保持 0；第 5 个上升沿 A、B 回零得 $D=1$，Q 上翻为 1。只有候选 (1) 是“上升、下降、再上升”的形状，故选A。候选 (2) 从不下降，候选 (3) 跳变时刻与有效沿不符。注：原扫描图边沿手绘略有偏移，按有效沿与 D 取值判断，(1) 是唯一自洽的选项。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q015",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 15,
+    "stem": "In the circuit shown in Figure 3, if the current states of the flip-flops are $Q_{1}Q_{0} = 00$, the next states of $Q_{1}Q_{0}$ = ________ [原卷附图：digital circuit 2022.pdf 第 A-2 页 Figure 3，两个 D 触发器：FF0 的 $D_{0}=\\bar{Q}_{0}$ 且时钟接 CP，FF1 的 $D_{1}=\\bar{Q}_{1}$ 且时钟接 $\\bar{Q}_{0}$]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2022-03.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "00"
+      },
+      {
+        "key": "B",
+        "text": "01"
+      },
+      {
+        "key": "C",
+        "text": "10"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "01",
+    "translation": "",
+    "explanation": "这是异步计数器：CP 上升沿使 $D_{0}=\\bar{Q}_{0}=1$ 送入 FF0，$Q_{0}$ 由 0 变 1；$\\bar{Q}_{0}$ 随之由 1 变 0（下降沿），上升沿触发的 FF1 不动作，$Q_{1}$ 保持 0。故次态 $Q_{1}Q_{0}=01$，选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q016",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 16,
+    "stem": "Applying Karnaugh map（卡诺图）to simplify the following logic function.\n（1）$Y = \\bar{A} + \\bar{A}B + BC\\bar{D} + B\\bar{D}$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y = \\bar{A} + B\\bar{D}$",
+    "translation": "",
+    "explanation": "$\\bar{A}+\\bar{A}B=\\bar{A}$（吸收律），$BC\\bar{D}+B\\bar{D}=B\\bar{D}$（$C+\\bar{C}=1$），故 $Y=\\bar{A}+B\\bar{D}$。卡诺图上 $\\bar{A}$ 圈 8 格、$B\\bar{D}$ 圈 4 格（$m_{4},m_{6},m_{12},m_{14}$），已是最简。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q017",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 17,
+    "stem": "Applying Karnaugh map（卡诺图）to simplify the following logic function.\n（2）$Y = \\bar{A}\\bar{B}C + \\bar{A}BC + A\\bar{B}\\bar{C} + A\\bar{B}C + ABC + AB\\bar{C}$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y = A + C$",
+    "translation": "",
+    "explanation": "六项对应最小项 $\\{m_{1},m_{3},m_{4},m_{5},m_{6},m_{7}\\}$，即除 $m_{0},m_{2}$ 外全为 1。三变量卡诺图上 $C=1$ 列（$m_{1},m_{3},m_{5},m_{7}$）全 1 得 $C$，$m_{4},m_{6}$（$A=1,C=0$）得 $A\\bar{C}$，$Y=C+A\\bar{C}=C+A$，故最简与或式为 $Y=A+C$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q018",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 18,
+    "stem": "Let A、B、C、D be a four-digit 8421 code（8421 码）, representing the number x. When x < 3 or x > 6, the output is 1, otherwise it is 0. Using NAND gate（与非门）to draw the logic diagram.（写出逻辑真值表、表达式，卡诺图化简并画出图）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y = \\bar{B}\\bar{C} + BCD + \\bar{A}\\bar{B}\\bar{D}$（$A$ 为权 8 的最高位）。电路：三个与非门分别产生 $\\overline{\\bar{B}\\bar{C}}$、$\\overline{BCD}$、$\\overline{\\bar{A}\\bar{B}\\bar{D}}$（两输入、一三输入、一三输入），再经一个三输入与非门得 $Y$。",
+    "translation": "",
+    "explanation": "设计步骤：约定 $A,B,C,D$ 权重为 8、4、2、1。真值表：$x \\in \\{0,1,2,7,8,9\\}$ 时 $Y=1$，$x \\in \\{3,4,5,6\\}$ 时 $Y=0$，$10\\sim15$ 为无关项，即 $Y=\\sum m(0,1,2,7,8,9)+\\sum d(10,\\ldots,15)$。卡诺图圈得 $\\bar{B}\\bar{C}$（覆盖 $m_{0},m_{1},m_{8},m_{9}$）、$BCD$（覆盖 $m_{7}$，借无关项 $m_{15}$）、$\\bar{A}\\bar{B}\\bar{D}$（覆盖 $m_{0},m_{2}$），三项缺一不可且字数最少，故最简与或式如上；两次求反即得与非-与非形，按上连线。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q019",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 19,
+    "stem": "Please use the decoder to realize the following logical function（写出步骤）：$Y = AB + BC + CA$. [原卷附图：digital circuit 2022.pdf 第 A-5 页，一片 74LS138，已标 $A \\to A_{2}$、$B \\to A_{1}$、$C \\to A_{0}$]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2022-04.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y = \\sum m(3,5,6,7)$。接法：$A_{2}=A$、$A_{1}=B$、$A_{0}=C$，$S_{1}=1$、$\\bar{S}_{3}=\\bar{S}_{2}=0$，$Y$ 用一个四输入与非门接 $\\bar{Y}_{3}$、$\\bar{Y}_{5}$、$\\bar{Y}_{6}$、$\\bar{Y}_{7}$ 得到。",
+    "translation": "",
+    "explanation": "设计步骤：$AB$ 覆盖 $m_{6},m_{7}$，$BC$ 覆盖 $m_{3},m_{7}$，$CA$ 覆盖 $m_{5},m_{7}$，故 $Y=\\sum m(3,5,6,7)$。74LS138 输出低有效 $\\bar{Y}_{i}=\\bar{m}_{i}$，由 $Y=m_{3}+m_{5}+m_{6}+m_{7}=\\overline{\\bar{Y}_{3}\\bar{Y}_{5}\\bar{Y}_{6}\\bar{Y}_{7}}$，将四个对应输出接入与非门即得 $Y$，使能端接成常开。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q020",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 20,
+    "stem": "Using the given logical circuits to realize the following logical function（根据要求连线）：（1）$F = \\sum m(0,1,5,6,7,9,10,14,15)$ [原卷附图：digital circuit 2022.pdf 第 A-5～A-6 页，一片空白 74LS151 八选一数据选择器（数据 $D_{0}\\sim D_{7}$，选择 $A_{2}A_{1}A_{0}$，输出 $W$、$\\bar{W}$）；原卷另附一片备用空框]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2022-05.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "选择端 $A_{2}A_{1}A_{0}=ABC$（$A$ 为最高位），数据端 $D_{0}=D_{3}=D_{7}=1$，$D_{1}=D_{6}=0$（接地），$D_{2}=D_{4}=D$，$D_{5}=\\bar{D}$，选通 $\\overline{STB}=0$，$W=F$。",
+    "translation": "",
+    "explanation": "设计步骤：四变量函数用八选一 MUX 实现，取 $A,B,C$ 作选择变量、$D$ 作数据变量。对每组 $ABC=i$ 比较 $m_{2i},m_{2i+1}$：$i=0$（$m_{0},m_{1}$ 全 1）得 $D_{0}=1$；$i=1$ 全 0 得 $D_{1}=0$；$i=2$（$m_{4}=0,m_{5}=1$）得 $D_{2}=D$；$i=3$ 全 1 得 $D_{3}=1$；$i=4$（$m_{8}=0,m_{9}=1$）得 $D_{4}=D$；$i=5$（$m_{10}=1,m_{11}=0$）得 $D_{5}=\\bar{D}$；$i=6$ 全 0 得 $D_{6}=0$；$i=7$ 全 1 得 $D_{7}=1$。按上连接，使能有效后 $W=F$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q021",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 21,
+    "stem": "（2）50-based counter（50 进制计数器）[原卷附图：digital circuit 2022.pdf 第 A-6 页，两片空白 CT74LS161 引脚框图]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2022-06.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$50 = 10 \\times 5$。低位片接成十进制（异步清零反馈 $\\overline{CR}_{低} = \\overline{Q_{3}Q_{1}}$），高位片接成五进制（$\\overline{CR}_{高} = \\overline{Q_{2}Q_{0}}$）；两片 CP 并联，低位 $CT_{T}=CT_{P}=1$，低位 CO 接高位 $CT_{T}=CT_{P}$，两片 LD 均接高电平，$D_{0}\\sim D_{3}$ 任意（悬空或接地）。",
+    "translation": "",
+    "explanation": "设计步骤：CT74LS161 为异步清零（$\\overline{CR}$ 低有效）、同步置数十六进制计数器。(1) 低位片计 0～9：状态 $1010$（10）出现即清零，$\\overline{CR}_{低}=\\overline{Q_{3}Q_{1}}$（经与非门实现）。(2) 高位片计 0～4：状态 $0101$（5）出现即清零，$\\overline{CR}_{高}=\\overline{Q_{2}Q_{0}}$。(3) 级联：两片时钟 CP 并联；低位计数使能恒 1；高位仅当低位为 9（$CO=1$）时计数，即低位 CO 同时接高位 $CT_{T}$ 与 $CT_{P}$。整体状态 00～49 共 50 个，为五十进制计数器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q022",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 22,
+    "stem": "Using ROM to form a full adder. (使用 ROM 芯片构成一个全加器。注：给出全加器公式、画逻辑真值表，写公式并简化，最终在 ROM 上画出结果。) [原卷附图：digital circuit 2022.pdf 第 A-7 页，ROM 地址译码器框图：输入 A、B、C，输出最小项线 $m_{0}\\sim m_{7}$]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2022-07.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "和 $S=\\sum m(1,2,4,7)$，进位 $C_{o}=\\sum m(3,5,6,7)$。ROM 编程：$S$ 输出或线接通 $m_{1},m_{2},m_{4},m_{7}$ 四条字线（其余断开），$C_{o}$ 输出或线接通 $m_{3},m_{5},m_{6},m_{7}$ 四条字线；容量 $8 \\times 2$ 位。",
+    "translation": "",
+    "explanation": "设计步骤：设输入为被加数 A、加数 B、低位进位 C。真值表按 $ABC$ 从 000 到 111：$S$ 为 0,1,1,0,1,0,0,1（奇数个 1 则为 1），$C_{o}$ 为 0,0,0,1,0,1,1,1（两个以上 1 则为 1）。最小项表达式如上；简化式为 $S=A\\oplus B\\oplus C$、$C_{o}=AB+BC+CA$。ROM 的地址译码器天然产生 $m_{0}\\sim m_{7}$，只需在或阵列上按上连通对应交叉点（熔丝型 ROM 保留这些点、烧断其余点），两条位线即输出 $S$ 与 $C_{o}$，构成一位全加器。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-digital-ruanguo-exam-2022-q023",
+    "category": "freshman-digital-ruanguo",
+    "groupId": "freshman-digital-ruanguo-exam-2022",
+    "groupTitle": "2022年真题",
+    "numberInGroup": 23,
+    "stem": "Try to analyze（分析）the sequential logic circuit shown in the figure below. Set the initial state to 000. [原卷附图：digital circuit 2022.pdf 第 A-8 页，三个下降沿 JK 触发器 FF2、FF1、FF0：FF2 的 J 为 $Q_{1}$、$Q_{0}$ 相与，$K_{2}=\\bar{Q}_{1}$；$J_{1}=Q_{0}$，$K_{1}$ 接下方与非门输出；上方与非门输入 $Q_{2}$、$\\bar{Q}_{1}$，输出接 $J_{0}$；下方与非门输入 $\\bar{Q}_{2}$、$\\bar{Q}_{0}$，输出接 $K_{1}$；CP 公共；FF0 的 K 端原图未画出连线]\n![原卷附图](./banks/freshman/img/freshman-digital-ruanguo/exam-2022-08.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "同步五进制加法计数器，能自启动。驱动方程：$J_{0}=\\overline{Q_{2}\\bar{Q}_{1}}$、$K_{0}=1$，$J_{1}=Q_{0}$、$K_{1}=\\overline{\\bar{Q}_{2}\\bar{Q}_{0}}=Q_{2}+Q_{0}$，$J_{2}=Q_{1}Q_{0}$、$K_{2}=\\bar{Q}_{1}$。主循环（$Q_{2}Q_{1}Q_{0}$）：$000 \\to 001 \\to 010 \\to 011 \\to 100 \\to 000$；无效状态 $101 \\to 010$、$110 \\to 101$、$111 \\to 100$，均能回到主循环。",
+    "translation": "",
+    "explanation": "分析过程：三触发器共用 CP 下降沿，为同步时序电路。由连线得上述驱动方程（注：原图 FF0 的 K 端连线漏印，按 TTL 悬空为高电平取 $K_{0}=1$ 分析；在 $Q_{0}=1$ 的状态 $K_{0}$ 必须为 1 才能翻转归零，取 1 与原设计意图一致）。状态方程 $Q^{*} = J\\bar{Q}+\\bar{K}Q$。状态转换表（$Q_{2}Q_{1}Q_{0} \\to Q_{2}^{*}Q_{1}^{*}Q_{0}^{*}$）：000→001，001→010，010→011，011→100，100→000，101→010，110→101，111→100。状态图为 5 状态主循环加 3 个归入分支，无死循环，故为模 5 同步加法计数器且能自启动。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年真题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

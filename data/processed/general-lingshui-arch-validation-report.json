@@ -1,0 +1,19 @@
+{
+  "category": "general-lingshui-arch",
+  "papers": [
+    "ch1-exercise"
+  ],
+  "questions": 13,
+  "groups": [
+    "第1章 计算机系统概述课堂练习题"
+  ],
+  "questionTypes": {
+    "single": 13,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 0
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:32:19.434Z"
+}

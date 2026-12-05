@@ -36,13 +36,13 @@
     "count": 316
   },
   "history": {
-    "count": 2985
+    "count": 3245
   },
   "party": {
     "count": 1613
   },
   "military": {
-    "count": 753
+    "count": 2905
   },
   "sophomore-network-ruanguo": {
     "count": 169
@@ -63,7 +63,7 @@
     "count": 50
   },
   "sophomore-arch-ruanguo": {
-    "count": 366
+    "count": 443
   },
   "sophomore-os-ruanguo": {
     "count": 292
@@ -108,7 +108,7 @@
     "count": 22
   },
   "sophomore-mao": {
-    "count": 1016
+    "count": 1271
   },
   "sophomore-digital": {
     "count": 52
@@ -144,7 +144,7 @@
     "count": 67
   },
   "junior-xi-thought": {
-    "count": 259
+    "count": 270
   },
   "junior-ic-packaging": {
     "count": 146
@@ -153,7 +153,7 @@
     "count": 195
   },
   "freshman-physics-a1": {
-    "count": 145
+    "count": 205
   },
   "freshman-circuit": {
     "count": 80
@@ -162,10 +162,130 @@
     "count": 189
   },
   "freshman-linear-algebra": {
-    "count": 920
+    "count": 1074
+  },
+  "freshman-complex-function": {
+    "count": 181
+  },
+  "freshman-ai-intro": {
+    "count": 400
+  },
+  "freshman-smart-hardware": {
+    "count": 75
+  },
+  "freshman-analog-digital": {
+    "count": 96
+  },
+  "freshman-digital-ruanguo": {
+    "count": 46
+  },
+  "freshman-chemistry": {
+    "count": 81
+  },
+  "freshman-english-1": {
+    "count": 80
+  },
+  "freshman-english-2": {
+    "count": 90
+  },
+  "freshman-thermology": {
+    "count": 28
+  },
+  "freshman-ic-intro": {
+    "count": 348
+  },
+  "freshman-c-programming": {
+    "count": 11
+  },
+  "junior-protocol-stack": {
+    "count": 73
+  },
+  "junior-semiconductor-device": {
+    "count": 43
+  },
+  "general-cosmos": {
+    "count": 268
+  },
+  "general-pop-music": {
+    "count": 344
+  },
+  "general-art-philosophy": {
+    "count": 100
+  },
+  "general-software-testing": {
+    "count": 26
+  },
+  "general-analog-ic": {
+    "count": 34
+  },
+  "general-digital-ic": {
+    "count": 15
+  },
+  "general-power-device": {
+    "count": 3
+  },
+  "general-ai": {
+    "count": 30
+  },
+  "general-computational-intelligence": {
+    "count": 26
+  },
+  "general-advanced-ds": {
+    "count": 49
+  },
+  "general-distributed-system": {
+    "count": 45
+  },
+  "general-lingshui-integral-field": {
+    "count": 143
+  },
+  "general-lingshui-discrete": {
+    "count": 278
+  },
+  "general-lingshui-ds": {
+    "count": 21
+  },
+  "general-lingshui-logic": {
+    "count": 266
+  },
+  "general-lingshui-compiler": {
+    "count": 170
+  },
+  "general-lingshui-network": {
+    "count": 49
+  },
+  "general-lingshui-arch": {
+    "count": 13
+  },
+  "general-lingshui-physics-exp": {
+    "count": 94
+  },
+  "japanese1-workbook": {
+    "count": 124
+  },
+  "general-lingshui-circuit-analog": {
+    "count": 315
   },
   "ai-basics": {
-    "count": 159
+    "count": 189
+  },
+  "calculus1-final": {
+    "count": 138
+  },
+  "calculus1-midterm-supp": {
+    "count": 3
+  },
+  "calculus2-exercise": {
+    "count": 33
+  },
+  "calculus2-final": {
+    "count": 30
+  },
+  "calculus2-midterm": {
+    "count": 49
+  },
+  "calculus2-mooc": {
+    "count": 23
   },
   "computer-2021-final": {
     "count": 43

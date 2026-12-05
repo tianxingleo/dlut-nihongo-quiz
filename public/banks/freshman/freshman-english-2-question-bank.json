@@ -1,0 +1,3692 @@
+[
+  {
+    "id": "freshman-english-2-vocab-test-1-q001",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 1,
+    "stem": "We obtain energy from two different sources: **renewable energy** sources and non-renewable energy sources.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Energy from natural sources that are constantly replenished, such as sunlight, wind, and water flow."
+      },
+      {
+        "key": "B",
+        "text": "Energy that can only be used once and cannot be recovered after consumption."
+      },
+      {
+        "key": "C",
+        "text": "Energy generated exclusively through mechanical devices and human labor."
+      },
+      {
+        "key": "D",
+        "text": "Energy produced from underground resources that take millions of years to form."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Energy from natural sources that are constantly replenished, such as sunlight, wind, and water flow.",
+    "translation": "",
+    "explanation": "本题考查词组 renewable energy（可再生能源）。题干大意：我们从可再生能源与不可再生能源两类来源获取能量。A 项“取自可持续补给自然资源的能源，如太阳能、风能、水流能”与之对应，故选 A。B 项“一次性、消耗后无法复原的能源”描述的是不可再生能源；C 项“完全依靠机械与人力产出的能源”、D 项“需数百万年形成的地下资源能源”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q002",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 2,
+    "stem": "Companies will be able to provide **immersive** virtual reality, VR, and augmented reality, AR, experiences to enhance knowledge transfer among teams.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Providing deep mental engagement through surrounding stimulation."
+      },
+      {
+        "key": "B",
+        "text": "Exclusive focus on textual information without multimedia."
+      },
+      {
+        "key": "C",
+        "text": "Temporary experiences lasting less than 30 seconds."
+      },
+      {
+        "key": "D",
+        "text": "Superficial interaction with minimal user involvement."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Providing deep mental engagement through surrounding stimulation.",
+    "translation": "",
+    "explanation": "本题考查单词 immersive（沉浸式的）。题干大意：企业可提供沉浸式虚拟现实与增强现实体验，提升团队知识传递效率。A 项“通过环境刺激带来深度沉浸体验”与之对应，故选 A。B 项“仅文字信息”、C 项“不足 30 秒的短时体验”、D 项“参与度极低的浅层交互”都与沉浸式含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q003",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 3,
+    "stem": "Key to the promise of 6G, sensing is the basis for all interaction with and emulation of the physical environment, and its potential extends to autonomous vehicles, smart factories, **precision healthcare**, and much more.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emergency medical interventions without diagnostics."
+      },
+      {
+        "key": "B",
+        "text": "Alternative medicine without scientific validation."
+      },
+      {
+        "key": "C",
+        "text": "Medical care tailored to individual genetic and lifestyle factors."
+      },
+      {
+        "key": "D",
+        "text": "Standardized treatment protocols applied universally."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Medical care tailored to individual genetic and lifestyle factors.",
+    "translation": "",
+    "explanation": "本题考查词组 precision healthcare（精准医疗）。题干大意：感知技术是 6G 应用前景的关键，其潜力覆盖自动驾驶、智能工厂、精准医疗等领域。C 项“根据个人基因、生活习惯定制的医疗服务”与之对应，故选 C。A 项“不做诊断的紧急干预”、B 项“缺乏科学验证的替代疗法”、D 项“统一推行的标准化方案”都不是精准医疗的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q004",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 4,
+    "stem": "This, in turn, will make smart devices supported by up-to-date digital representations of ourselves, to be capable of offering physical assistance and **administering** medications.",
+    "options": [
+      {
+        "key": "A",
+        "text": "The destruction of organizational structures and hierarchies."
+      },
+      {
+        "key": "B",
+        "text": "The unauthorized removal of resources or property."
+      },
+      {
+        "key": "C",
+        "text": "Managing or supervising the execution of policies, systems, or medications."
+      },
+      {
+        "key": "D",
+        "text": "The passive observation of processes without intervention."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Managing or supervising the execution of policies, systems, or medications.",
+    "translation": "",
+    "explanation": "本题考查单词 administering（管理、执行给药）。题干大意：搭载实时人体数字镜像的智能设备将能提供肢体协助与药物管理服务。C 项“管控、监管政策、系统或药物的执行流程”与之对应，故选 C。A 项“摧毁组织架构”、B 项“未经许可侵占财物”、D 项“仅被动观测不干预”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q005",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 5,
+    "stem": "Six G technology holds great potential for transforming various aspects of our lives. One significant impact will be on the creation of the **metaverse**, a fully integrated virtual world.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A theoretical concept about parallel physical universes."
+      },
+      {
+        "key": "B",
+        "text": "An outdated computer operating system from the 1990s."
+      },
+      {
+        "key": "C",
+        "text": "A persistent virtual world combining augmented and virtual reality spaces."
+      },
+      {
+        "key": "D",
+        "text": "A single-player video game with limited online functionality."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "A persistent virtual world combining augmented and virtual reality spaces.",
+    "translation": "",
+    "explanation": "本题考查单词 metaverse（元宇宙）。题干大意：6G 技术潜力巨大，一项重要影响是构建元宇宙——一个高度融合的虚拟世界。C 项“融合增强现实与虚拟现实空间的永续虚拟世界”与之对应，故选 C。A 项“平行宇宙理论”、B 项“过时的操作系统”、D 项“单机游戏”都不是元宇宙的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q006",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 6,
+    "stem": "The **combustion** of fossil fuels for energy results in a significant amount of greenhouse gas emissions that contribute to global warming.",
+    "options": [
+      {
+        "key": "A",
+        "text": "The slow decomposition of materials at low temperatures."
+      },
+      {
+        "key": "B",
+        "text": "A mechanical process that generates electricity without heat."
+      },
+      {
+        "key": "C",
+        "text": "The freezing of liquids when exposed to extreme cold."
+      },
+      {
+        "key": "D",
+        "text": "A chemical process of burning that releases heat through fuel oxidation."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "A chemical process of burning that releases heat through fuel oxidation.",
+    "translation": "",
+    "explanation": "本题考查单词 combustion（燃烧）。题干大意：燃烧化石燃料获取能源会产生大量温室气体，加剧全球变暖。D 项“通过燃料氧化释放热量的燃烧化学反应”与之对应，故选 D。A 项“低温缓慢分解”、B 项“不产热的发电流程”、C 项“液体凝固”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q007",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 7,
+    "stem": "Current technologies like 5G lack the necessary bandwidth to deliver immersive **personalized** three-D experiences.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Products designed specifically for robotic or AI use."
+      },
+      {
+        "key": "B",
+        "text": "Services that intentionally ignore user preferences."
+      },
+      {
+        "key": "C",
+        "text": "Mass-produced items with identical features for all users."
+      },
+      {
+        "key": "D",
+        "text": "Customized or tailored to meet individual needs or preferences."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Customized or tailored to meet individual needs or preferences.",
+    "translation": "",
+    "explanation": "本题考查单词 personalized（个性化的、定制化的）。题干大意：5G 等现有技术带宽不足，无法提供沉浸式、个性化三维体验。D 项“定制化、贴合个人需求与偏好”与之对应，故选 D。A 项“专为机器人设计”、B 项“刻意忽略用户偏好”、C 项“批量同款商品”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q008",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 8,
+    "stem": "Thanks to these solar panels, we can capture sunlight energy and transform it into **thermal energy** to heat water in this house.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Energy that can only be produced through nuclear reactions."
+      },
+      {
+        "key": "B",
+        "text": "Energy generated solely through electrical resistance and friction."
+      },
+      {
+        "key": "C",
+        "text": "The internal energy present in a system due to the motion of its particles."
+      },
+      {
+        "key": "D",
+        "text": "The potential energy stored in chemical bonds between atoms."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "The internal energy present in a system due to the motion of its particles.",
+    "translation": "",
+    "explanation": "本题考查词组 thermal energy（热能）。题干大意：依靠太阳能板收集光能并转化为热能，为房屋供水加热。C 项“系统内粒子运动所具备的内能”即热能定义，故选 C。A 项“仅核反应产生”、B 项“仅电阻摩擦产生”都过于绝对；D 项“化学键势能”描述的是化学能，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q009",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 9,
+    "stem": "As these sources of energy are renewable, they are also **inexhaustible**. More importantly, they cause little to zero climate or environmental damage.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Restricted to limited availability and prone to quick depletion."
+      },
+      {
+        "key": "B",
+        "text": "Impossible to use up or deplete completely; existing in endless supply."
+      },
+      {
+        "key": "C",
+        "text": "Becoming stronger or more effective the more it is utilized."
+      },
+      {
+        "key": "D",
+        "text": "Changing form when exposed to external forces like heat or pressure."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Impossible to use up or deplete completely; existing in endless supply.",
+    "translation": "",
+    "explanation": "本题考查单词 inexhaustible（取之不尽的）。题干大意：这类能源可再生、取之不尽，且几乎不对气候环境造成破坏。B 项“无法彻底耗尽、储量无穷”与之对应，故选 B。A 项“储量有限易耗尽”含义相反；C 项“越用越强”、D 项“受外力改变形态”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q010",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 10,
+    "stem": "Like the **evolution** of all technologies, including faster networks and mobile, 6G will further transform how we do business, manage and operate our community infrastructures, and live.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cyclical repetition of identical patterns without change."
+      },
+      {
+        "key": "B",
+        "text": "Sudden spontaneous generation of complex life forms."
+      },
+      {
+        "key": "C",
+        "text": "Intentional design by external intelligent forces."
+      },
+      {
+        "key": "D",
+        "text": "Gradual development and adaptation of organisms/systems over time."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Gradual development and adaptation of organisms/systems over time.",
+    "translation": "",
+    "explanation": "本题考查单词 evolution（演进、发展）。题干大意：和所有技术的发展历程一样，6G 将进一步改变经商、运维社区基础设施和生活方式。D 项“随时间逐步发展、迭代适配”与之对应，故选 D。A 项“一成不变的循环”、B 项“自发突然生成”、C 项“刻意设计”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q011",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 11,
+    "stem": "According to studies by the World Health Organization, the presence of particles and other air pollutants above urban skies are responsible for millions of **premature** deaths and cost billions in health and economic costs.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Happening exactly at the scheduled or expected time."
+      },
+      {
+        "key": "B",
+        "text": "Delayed beyond the normal or expected timeframe."
+      },
+      {
+        "key": "C",
+        "text": "Occurring simultaneously with multiple other events."
+      },
+      {
+        "key": "D",
+        "text": "Occurring or done before the usual or proper time; too early."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Occurring or done before the usual or proper time; too early.",
+    "translation": "",
+    "explanation": "本题考查单词 premature（过早的、提前的）。题干大意：世卫组织研究表明，城市空气污染物造成数百万人过早离世，带来数十亿损失。D 项“在正常时间之前发生、过早的”与之对应，故选 D。A 项“准时发生”、B 项“延迟发生”、C 项“同步发生”都不符合 premature 的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q012",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 12,
+    "stem": "Moreover, 6G will facilitate the **proliferation** of smart devices. This means that more devices will be connected to the internet. Collecting and transmitting data which will lead to advancements in imaging, presence technology and location awareness.",
+    "options": [
+      {
+        "key": "A",
+        "text": "The careful selection and reduction of available options."
+      },
+      {
+        "key": "B",
+        "text": "Rapid increase in the number or amount of something."
+      },
+      {
+        "key": "C",
+        "text": "The stable maintenance of existing quantities without change."
+      },
+      {
+        "key": "D",
+        "text": "The complete elimination of a particular species or product."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Rapid increase in the number or amount of something.",
+    "translation": "",
+    "explanation": "本题考查单词 proliferation（激增、普及）。题干大意：6G 会推动智能设备大量普及，更多设备接入互联网，推动多项技术进步。B 项“事物数量快速增长”与之对应，故选 B。A 项“缩减可选范围”、C 项“维持数量不变”、D 项“彻底清除”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q013",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 13,
+    "stem": "**Leveraging** satellite and other technologies, the 6G network has the potential to empower tremendous intelligence and limitless connectivity and connect all aspects of our physical and digital worlds.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Using resources effectively to maximize advantage or influence."
+      },
+      {
+        "key": "B",
+        "text": "Reducing available options to minimum requirements."
+      },
+      {
+        "key": "C",
+        "text": "Isolating components from integrated systems."
+      },
+      {
+        "key": "D",
+        "text": "Randomly distributing assets without strategy."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Using resources effectively to maximize advantage or influence.",
+    "translation": "",
+    "explanation": "本题考查单词 leveraging（借助、利用）。题干大意：依托卫星等技术，6G 网络有望实现无边界互联，打通物理与数字世界。A 项“高效利用资源、最大化优势与影响力”与之对应，故选 A。B 项“缩减方案”、C 项“拆分隔离”、D 项“随机分配”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q014",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 14,
+    "stem": "Companies will be able to provide immersive virtual reality, VR, and **augmented reality**, AR, experiences to enhance knowledge transfer among teams.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Complete replacement of physical environments with virtual ones."
+      },
+      {
+        "key": "B",
+        "text": "Technology that superimposes digital elements onto the real world through devices."
+      },
+      {
+        "key": "C",
+        "text": "A historical recording technique using only analog equipment."
+      },
+      {
+        "key": "D",
+        "text": "The natural enhancement of human senses without technological aid."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Technology that superimposes digital elements onto the real world through devices.",
+    "translation": "",
+    "explanation": "本题考查词组 augmented reality（增强现实）。题干大意：企业可提供沉浸式虚拟现实与增强现实体验，提升团队知识传递效率。B 项“通过设备将数字内容叠加至真实世界的技术”与之对应，故选 B。A 项“完全替代现实环境”混淆了虚拟现实与增强现实；C 项“老式模拟记录技术”、D 项“不借助技术强化感官”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q015",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 15,
+    "stem": "These energy sources are present in nature and are naturally **replenished**. That's why they never run out.",
+    "options": [
+      {
+        "key": "A",
+        "text": "To restore something to its former level or condition by adding new supplies."
+      },
+      {
+        "key": "B",
+        "text": "To completely remove all existing resources from a system or environment."
+      },
+      {
+        "key": "C",
+        "text": "To permanently deplete a resource without possibility of recovery."
+      },
+      {
+        "key": "D",
+        "text": "To transform materials into different chemical compositions."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "To restore something to its former level or condition by adding new supplies.",
+    "translation": "",
+    "explanation": "本题考查单词 replenished（得到补充的）。题干大意：这类能源天然存在且能自然补给，因此永不枯竭。A 项“通过补充新供给恢复原有储量与状态”与之对应，故选 A。B 项“彻底清空资源”、C 项“永久耗尽”、D 项“转化为不同化学组分”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q016",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 16,
+    "stem": "**Holographic** technology will be integrated into many applications, including communication, telemedicine, architecture, interior design, and gaming.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Audio recordings of historical events."
+      },
+      {
+        "key": "B",
+        "text": "Text documents with special fonts."
+      },
+      {
+        "key": "C",
+        "text": "Three-dimensional images created through light diffraction patterns."
+      },
+      {
+        "key": "D",
+        "text": "Two-dimensional photographs with enhanced colors."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Three-dimensional images created through light diffraction patterns.",
+    "translation": "",
+    "explanation": "本题考查单词 holographic（全息的）。题干大意：全息技术将融入通信、远程医疗、建筑、室内设计、游戏等领域。C 项“通过光衍射成像生成的三维影像”与之对应，故选 C。A 项“音频录音”、B 项“特殊字体文档”无关；D 项“色彩增强的二维照片”错把三维说成二维，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q017",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 17,
+    "stem": "This, in turn, will make smart devices supported by up-to-date digital representations of ourselves, to be capable of offering physical assistance and administering **medications**.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Medical equipment like surgical tools or scanners."
+      },
+      {
+        "key": "B",
+        "text": "Nutritional supplements with no therapeutic claims."
+      },
+      {
+        "key": "C",
+        "text": "Substances used to treat, cure, or prevent diseases and symptoms."
+      },
+      {
+        "key": "D",
+        "text": "Recreational drugs used solely for pleasure purposes."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Substances used to treat, cure, or prevent diseases and symptoms.",
+    "translation": "",
+    "explanation": "本题考查单词 medications（药物）。题干大意：搭载实时人体数字镜像的智能设备将能提供肢体协助与药物管理服务。C 项“用于治疗、治愈或预防疾病与病症的物质”即药物定义，故选 C。A 项“手术刀等医疗设备”、B 项“无治疗功效的营养补充剂”、D 项“娱乐性药品”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q018",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 18,
+    "stem": "Instead of today's video conferences, it will be possible to speak to people in real-time in virtual reality (VR), using wearable sensors, allowing users to have the physical **sensation** of being in the same room together.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Logical conclusions derived from scientific data."
+      },
+      {
+        "key": "B",
+        "text": "Physical feeling or perception resulting from stimuli."
+      },
+      {
+        "key": "C",
+        "text": "Mechanical movements of robotic limbs."
+      },
+      {
+        "key": "D",
+        "text": "Digital data transmission without human interaction."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Physical feeling or perception resulting from stimuli.",
+    "translation": "",
+    "explanation": "本题考查单词 sensation（感觉、体感）。题干大意：未来人们可借助可穿戴传感器在虚拟现实中实时对话，获得共处一室的真实体感。B 项“外界刺激带来的身体感受、知觉”与之对应，故选 B。A 项“逻辑结论”、C 项“机械臂运动”、D 项“无人交互的数据传输”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q019",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 19,
+    "stem": "Although in situations where fossil fuels do appear to be the lower-cost option, this is largely due to them being heavily **subsidized** by financial institutions and governments.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Financially supported or partially paid for by an organization or government."
+      },
+      {
+        "key": "B",
+        "text": "Services that are prohibited from receiving any form of financial aid."
+      },
+      {
+        "key": "C",
+        "text": "Products sold at artificially inflated prices for maximum profit."
+      },
+      {
+        "key": "D",
+        "text": "Completely funded by private investors with no public assistance."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Financially supported or partially paid for by an organization or government.",
+    "translation": "",
+    "explanation": "本题考查单词 subsidized（受补贴的）。题干大意：化石燃料看似成本更低，很大程度是因为金融机构与政府给予了大量补贴。A 项“由机构或政府提供资金扶持、部分承担费用”与之对应，故选 A。B 项“禁止接受补助”、C 项“抬高售价谋暴利”含义相反；D 项“完全私人出资、无公共扶持”也不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q020",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 20,
+    "stem": "Key to the promise of 6G, sensing is the basis for all interaction with and **emulation** of the physical environment, and its potential extends to autonomous vehicles, smart factories, precision healthcare, and much more.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Imitation of another system's functions to achieve compatibility."
+      },
+      {
+        "key": "B",
+        "text": "Physical duplication of objects through 3D printing."
+      },
+      {
+        "key": "C",
+        "text": "Random generation of digital content without specific patterns."
+      },
+      {
+        "key": "D",
+        "text": "The original creation of entirely new technological standards."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Imitation of another system's functions to achieve compatibility.",
+    "translation": "",
+    "explanation": "本题考查单词 emulation（仿真、模拟）。题干大意：感知技术是与物理环境交互、模拟物理环境的基础，应用覆盖自动驾驶、智能工厂、精准医疗等领域。A 项“复刻另一系统功能以实现兼容”与之对应，故选 A。B 项“3D 打印实物复刻”指物理复制；C 项“随机生成内容”、D 项“从零制定新标准”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q021",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 21,
+    "stem": "However, the advantages over the devastating impacts of fossil fuels are undeniable: from the reduction of water and land use, less air and water pollution, less wildlife and **habitat** loss, to no or lower greenhouse gas emissions.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Temporary shelters constructed during natural disasters."
+      },
+      {
+        "key": "B",
+        "text": "Artificial environments created solely for human entertainment."
+      },
+      {
+        "key": "C",
+        "text": "The natural environment where a particular species lives and grows."
+      },
+      {
+        "key": "D",
+        "text": "Laboratory settings designed for scientific experiments."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "The natural environment where a particular species lives and grows.",
+    "translation": "",
+    "explanation": "本题考查单词 habitat（栖息地）。题干大意：相比化石燃料的毁灭性危害，可再生能源优势明显：水土消耗少、污染降低、野生动物栖息地损耗减少、温室气体低排放。C 项“特定物种生存繁衍的自然环境”与之对应，故选 C。A 项“临时避难所”、B 项“人工娱乐环境”、D 项“实验室环境”都不是栖息地的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q022",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 22,
+    "stem": "Leveraging satellite and other technologies, the 6G network has the potential to **empower** tremendous intelligence and limitless connectivity and connect all aspects of our physical and digital worlds.",
+    "options": [
+      {
+        "key": "A",
+        "text": "To give authority, confidence, or tools for independent action."
+      },
+      {
+        "key": "B",
+        "text": "To mechanically enhance physical strength only."
+      },
+      {
+        "key": "C",
+        "text": "To financially compensate without capability building."
+      },
+      {
+        "key": "D",
+        "text": "To restrict freedom through excessive regulations."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "To give authority, confidence, or tools for independent action.",
+    "translation": "",
+    "explanation": "本题考查单词 empower（赋能、赋权）。题干大意：依托卫星等技术，6G 网络有望赋能海量智能设备、实现无边界互联。A 项“赋予权限、能力、工具，使其自主运作”与之对应，故选 A。B 项“仅提升物理力量”、C 项“仅资金补偿不培育能力”都过于狭窄；D 项“限制自由”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q023",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 23,
+    "stem": "In pursuing economic growth, we must continue to focus on the **real economy**. We will advance new industrialization and move faster to boost China's strength in manufacturing, product quality, aerospace, transportation, cyberspace, and digital development.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Virtual transactions in digital currencies only."
+      },
+      {
+        "key": "B",
+        "text": "Government fiscal policies excluding private sector."
+      },
+      {
+        "key": "C",
+        "text": "Theoretical economic models without practical evidence."
+      },
+      {
+        "key": "D",
+        "text": "Productive activities creating goods/services (vs. financial markets)."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Productive activities creating goods/services (vs. financial markets).",
+    "translation": "",
+    "explanation": "本题考查词组 real economy（实体经济）。题干大意：谋求经济发展必须持续聚焦实体经济，推进新型工业化，提升多领域产业实力。D 项“生产商品、提供服务的实体产业（区别于金融市场）”与之对应，故选 D。A 项“数字货币虚拟交易”、B 项“不含私营领域的财政政策”、C 项“无落地依据的理论模型”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q024",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 24,
+    "stem": "Like the evolution of all technologies, including faster networks and mobile, 6G will further transform how we do business, manage and operate our **community infrastructures**, and live.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Online social media platforms without physical components."
+      },
+      {
+        "key": "B",
+        "text": "Temporary structures erected for special events."
+      },
+      {
+        "key": "C",
+        "text": "Shared physical and organizational structures serving local populations."
+      },
+      {
+        "key": "D",
+        "text": "Private facilities accessible only to paying members."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Shared physical and organizational structures serving local populations.",
+    "translation": "",
+    "explanation": "本题考查词组 community infrastructures（社区基础设施）。题干大意：6G 将进一步改变经商、运维社区基础设施和生活方式。C 项“服务本地居民的公共实体设施与配套体系”与之对应，故选 C。A 项“无实体硬件的社交平台”、B 项“临时建筑”、D 项“仅付费会员可用的私人设施”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q025",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 25,
+    "stem": "We can look forward to advances in precision healthcare as well, in which data science, **analytics**, and biomedicine are combined to create a learning system that conducts research in the context of clinical care while also optimizing tools and information to provide better outcomes for patients.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Artistic interpretation of qualitative concepts."
+      },
+      {
+        "key": "B",
+        "text": "Random collection of unrelated information."
+      },
+      {
+        "key": "C",
+        "text": "Physical storage of paper records."
+      },
+      {
+        "key": "D",
+        "text": "Systematic analysis of data to discover meaningful patterns."
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Systematic analysis of data to discover meaningful patterns.",
+    "translation": "",
+    "explanation": "本题考查单词 analytics（数据分析）。题干大意：精准医疗融合数据科学、数据分析与生物医学，构建学习系统，为患者带来更好疗效。D 项“对数据进行系统性分析、挖掘有价值规律”与之对应，故选 D。A 项“艺术化解读”、B 项“随机收集信息”、C 项“纸质档案存储”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q026",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 26,
+    "stem": "Throughout history, the importance of overcoming spatial and **temporal** distances in information transmission has been evident.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Relating to time or earthly life (vs. spiritual)."
+      },
+      {
+        "key": "B",
+        "text": "Concerning temperature variations."
+      },
+      {
+        "key": "C",
+        "text": "Spatial relationships between objects."
+      },
+      {
+        "key": "D",
+        "text": "Permanent and unchanging conditions."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Relating to time or earthly life (vs. spiritual).",
+    "translation": "",
+    "explanation": "本题考查单词 temporal（时间的）。题干大意：纵观历史，克服信息传输中的空间与时间距离的重要性不言而喻。A 项“和时间、现世相关”与之对应，故选 A。注意 temporal 易与 temperature（温度）混淆，B 项“与温度变化相关”是干扰项；C 项“空间位置关系”是 spatial 的含义；D 项“永久不变”也不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q027",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 27,
+    "stem": "**A** shift to renewables has been motivated by multiple global crises such as discouraging climate scenarios, skyrocketing fossil fuel prices, **macroeconomic** instability, and especially a pressing energy crisis.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pertaining exclusively to government taxation policies."
+      },
+      {
+        "key": "B",
+        "text": "Concerning the financial decisions of individual households and small businesses."
+      },
+      {
+        "key": "C",
+        "text": "Relating to the study of entire economic systems at national or global scales."
+      },
+      {
+        "key": "D",
+        "text": "Focused on the technical specifications of manufacturing equipment."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Relating to the study of entire economic systems at national or global scales.",
+    "translation": "",
+    "explanation": "本题考查单词 macroeconomic（宏观经济的）。题干大意：气候形势、燃料价格暴涨、宏观经济动荡、能源危机等多重危机推动各国转向可再生能源。C 项“针对国家或全球整体经济体系”与之对应，故选 C。A 项“仅税收政策”、B 项“家庭与小微企业财务决策”说的都是微观层面；D 项“生产设备技术参数”无关，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q028",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 28,
+    "stem": "**Deployment** of renewables creates employment opportunities and contributes to growth in gross domestic product, largely through the expansion of renewable energy manufacturing and deployment.",
+    "options": [
+      {
+        "key": "A",
+        "text": "The strategic implementation or distribution of resources or personnel."
+      },
+      {
+        "key": "B",
+        "text": "The permanent removal of equipment from active service."
+      },
+      {
+        "key": "C",
+        "text": "The experimental testing of concepts in controlled environments."
+      },
+      {
+        "key": "D",
+        "text": "The random scattering of materials without planning."
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "The strategic implementation or distribution of resources or personnel.",
+    "translation": "",
+    "explanation": "本题考查单词 deployment（部署、推广落地）。题干大意：推广可再生能源能创造就业、拉动国内生产总值增长。A 项“对资源、人力进行战略性落地投放与实施”与之对应，故选 A。B 项“设备永久停用”、C 项“受控实验测试”、D 项“随意散落物料”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q029",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 29,
+    "stem": "With far lower shares of renewable energy, these two sectors are both lagging far behind in **decarbonization**.",
+    "options": [
+      {
+        "key": "A",
+        "text": "The natural formation of carbon deposits in geological strata."
+      },
+      {
+        "key": "B",
+        "text": "The complete elimination of all carbon-based life forms."
+      },
+      {
+        "key": "C",
+        "text": "The process of reducing carbon emissions, especially carbon dioxide."
+      },
+      {
+        "key": "D",
+        "text": "The artificial production of carbon for industrial applications."
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "The process of reducing carbon emissions, especially carbon dioxide.",
+    "translation": "",
+    "explanation": "本题考查单词 decarbonization（脱碳）。题干大意：这两大行业可再生能源占比极低，脱碳进程远远落后。C 项“减少碳排放（尤其是二氧化碳）的过程”与之对应，故选 C。A 项“地层碳沉积自然形成”、B 项“清除所有碳基生物”、D 项“人工制造碳单质”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-1-q030",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-1",
+    "groupTitle": "第一次单词检测",
+    "numberInGroup": 30,
+    "stem": "We can look forward to advances in precision healthcare as well, in which data science, analytics, and biomedicine are combined to create a learning system that conducts research in the context of **clinical care** while also optimizing tools and information to provide better outcomes for patients.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Concerning theoretical concepts without practical application."
+      },
+      {
+        "key": "B",
+        "text": "Relating to medical observation and treatment of patients."
+      },
+      {
+        "key": "C",
+        "text": "Pertaining to courtroom legal procedures."
+      },
+      {
+        "key": "D",
+        "text": "Related to agricultural field studies."
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Relating to medical observation and treatment of patients.",
+    "translation": "",
+    "explanation": "本题考查词组 clinical care（临床诊疗）。题干大意：精准医疗融合多学科构建学习系统，在临床诊疗场景下开展研究，为患者带来更好疗效。B 项“和患者的医学检查、诊疗相关”与之对应，故选 B。A 项“纯理论概念”、C 项“法庭司法流程”、D 项“农业田野研究”分别对应 clinical 的其他干扰含义或无关领域，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-1.md",
+      "group": "第一次单词检测",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q001",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 1,
+    "stem": "Researchers rely on satellites in **extreme** environments.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Harsh or severe conditions"
+      },
+      {
+        "key": "B",
+        "text": "Artificially controlled labs"
+      },
+      {
+        "key": "C",
+        "text": "Urbanized regions"
+      },
+      {
+        "key": "D",
+        "text": "Mild and predictable settings"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Harsh or severe conditions",
+    "translation": "",
+    "explanation": "本题考查单词 extreme（极端的）。题干大意：研究人员依靠卫星在极端环境下开展工作。A 项“恶劣严酷的环境”与之对应，故选 A。B 项“人工受控实验室”、C 项“城市化区域”无关；D 项“温和可预判的环境”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q002",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 2,
+    "stem": "Satellite systems **bridge** infrastructure gaps in remote areas.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Monitor environmental changes"
+      },
+      {
+        "key": "B",
+        "text": "Connect or fill missing links"
+      },
+      {
+        "key": "C",
+        "text": "Destroy existing facilities"
+      },
+      {
+        "key": "D",
+        "text": "Delay development projects"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Connect or fill missing links",
+    "translation": "",
+    "explanation": "本题考查单词 bridge（弥合、衔接）。题干大意：卫星系统填补了偏远地区的基础设施缺口。B 项“衔接、填补缺失环节”与之对应，故选 B。A 项“监测环境变化”无关；C 项“摧毁现有设施”、D 项“推迟开发项目”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q003",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 3,
+    "stem": "Communication needs range from voice calls to **data transmission**.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Transfer of digital information"
+      },
+      {
+        "key": "B",
+        "text": "Manual recording of conversations"
+      },
+      {
+        "key": "C",
+        "text": "Visual display of maps"
+      },
+      {
+        "key": "D",
+        "text": "Storage of physical documents"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Transfer of digital information",
+    "translation": "",
+    "explanation": "本题考查词组 data transmission（数据传输）。题干大意：通信需求涵盖语音通话到数据传输各类场景。A 项“数字信息的传递”与之对应，故选 A。B 项“人工记录对话”、C 项“地图可视化展示”、D 项“纸质文件存储”都不是数据传输的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q004",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 4,
+    "stem": "The technical **utopia** of full automation is not yet reality.",
+    "options": [
+      {
+        "key": "A",
+        "text": "A legally restricted technology"
+      },
+      {
+        "key": "B",
+        "text": "An idealized perfect system or society"
+      },
+      {
+        "key": "C",
+        "text": "A financially unfeasible concept"
+      },
+      {
+        "key": "D",
+        "text": "A temporary experimental phase"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "An idealized perfect system or society",
+    "translation": "",
+    "explanation": "本题考查单词 utopia（乌托邦、理想国）。题干大意：全自动化这一技术乌托邦尚未成为现实。B 项“理想化的完美体系”与之对应，故选 B。A 项“受法律限制的技术”、C 项“资金上无法落地的构想”、D 项“临时试验阶段”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q005",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 5,
+    "stem": "Satellite communication plays an **indispensable** role in many fields.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Temporarily useful for specific tasks"
+      },
+      {
+        "key": "B",
+        "text": "Easily replaceable by alternatives"
+      },
+      {
+        "key": "C",
+        "text": "Absolutely necessary; cannot be omitted"
+      },
+      {
+        "key": "D",
+        "text": "Limited to experimental purposes"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Absolutely necessary; cannot be omitted",
+    "translation": "",
+    "explanation": "本题考查单词 indispensable（不可或缺的）。题干大意：卫星通信在诸多领域发挥着不可或缺的作用。C 项“绝对必要、不可缺少”与之对应，故选 C。A 项“仅临时有用”、B 项“可轻易被替代”、D 项“仅用于实验”都与不可或缺的含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q006",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 6,
+    "stem": "Satellite coverage is extremely wide due to **high-orbit** positioning.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Moving unpredictably"
+      },
+      {
+        "key": "B",
+        "text": "Located within the atmosphere"
+      },
+      {
+        "key": "C",
+        "text": "Positioned far from Earth's surface"
+      },
+      {
+        "key": "D",
+        "text": "Restricted to equatorial regions"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Positioned far from Earth's surface",
+    "translation": "",
+    "explanation": "本题考查词组 high-orbit（高轨道的）。题干大意：得益于高轨道部署，卫星覆盖范围极广。C 项“部署在远离地表的位置”与之对应，故选 C。A 项“无规律移动”、B 项“位于大气层内”、D 项“仅限赤道区域”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q007",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 7,
+    "stem": "Ground stations **transmit** signals to satellites.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Store information permanently"
+      },
+      {
+        "key": "B",
+        "text": "Send or transfer data electronically"
+      },
+      {
+        "key": "C",
+        "text": "Modify signal frequencies"
+      },
+      {
+        "key": "D",
+        "text": "Physically dismantle equipment"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Send or transfer data electronically",
+    "translation": "",
+    "explanation": "本题考查单词 transmit（传输、发送）。题干大意：地面站向卫星传输信号。B 项“通过电子方式发送、传递数据”与之对应，故选 B。A 项“永久存储信息”、C 项“修改信号频率”、D 项“物理拆解设备”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q008",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 8,
+    "stem": "Implementation involves **costly** technology and coordination.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Outdated in design"
+      },
+      {
+        "key": "B",
+        "text": "Primarily manual labor"
+      },
+      {
+        "key": "C",
+        "text": "Expensive to develop or acquire"
+      },
+      {
+        "key": "D",
+        "text": "Easily accessible"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Expensive to develop or acquire",
+    "translation": "",
+    "explanation": "本题考查单词 costly（高成本的）。题干大意：落地实施需要高成本的技术与多方协作。C 项“研发、购置成本高昂”与之对应，故选 C。A 项“设计老旧”、B 项“以人工为主”无关；D 项“易于获取”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q009",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 9,
+    "stem": "Ships use satellites to request emergency **assistance**.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fuel supply management"
+      },
+      {
+        "key": "B",
+        "text": "Routine maintenance checks"
+      },
+      {
+        "key": "C",
+        "text": "Help or support in urgent situations"
+      },
+      {
+        "key": "D",
+        "text": "Navigation route planning"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Help or support in urgent situations",
+    "translation": "",
+    "explanation": "本题考查单词 assistance（援助、协助）。题干大意：船舶借助卫星请求紧急救援。C 项“紧急情况下的援助、支援”与之对应，故选 C。A 项“燃油供给管理”、B 项“常规维护检修”、D 项“航行路线规划”都不是援助的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q010",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 10,
+    "stem": "Autonomous systems must **comprehend** dynamic driving environments.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Artificially simplify conditions"
+      },
+      {
+        "key": "B",
+        "text": "Memorize fixed routes"
+      },
+      {
+        "key": "C",
+        "text": "Visually display maps"
+      },
+      {
+        "key": "D",
+        "text": "Fully understand complex scenarios"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Fully understand complex scenarios",
+    "translation": "",
+    "explanation": "本题考查单词 comprehend（理解、领会）。题干大意：自动驾驶系统必须充分感知、理解动态行驶环境。D 项“充分理解复杂场景”与之对应，故选 D。A 项“人为简化路况”、B 项“记忆固定路线”、C 项“可视化展示地图”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q011",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 11,
+    "stem": "Aviation communication ensures flight **punctuality**.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increased passenger capacity"
+      },
+      {
+        "key": "B",
+        "text": "On-time operation"
+      },
+      {
+        "key": "C",
+        "text": "Lower fuel costs"
+      },
+      {
+        "key": "D",
+        "text": "Reduced noise levels"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "On-time operation",
+    "translation": "",
+    "explanation": "本题考查单词 punctuality（准时）。题干大意：航空通信保障航班准点运行。B 项“准点运营”与之对应，故选 B。A 项“提升载客量”、C 项“降低燃油消耗”、D 项“降低噪音”都不是准时的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q012",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 12,
+    "stem": "**Dynamic** processes in traffic require real-time calculations.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Artificially delayed"
+      },
+      {
+        "key": "B",
+        "text": "Slowly evolving"
+      },
+      {
+        "key": "C",
+        "text": "Constantly changing and active"
+      },
+      {
+        "key": "D",
+        "text": "Pre-programmed and static"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Constantly changing and active",
+    "translation": "",
+    "explanation": "本题考查单词 dynamic（动态的）。题干大意：交通中动态变化的过程需要实时运算。C 项“持续变化、实时变动的”与之对应，故选 C。A 项“人为延迟”、B 项“缓慢演变”、D 项“静态固定”都与动态含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q013",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 13,
+    "stem": "Autonomous driving **deployment** across the board requires solutions.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Widespread implementation"
+      },
+      {
+        "key": "B",
+        "text": "Selective cancellation"
+      },
+      {
+        "key": "C",
+        "text": "Theoretical discussion"
+      },
+      {
+        "key": "D",
+        "text": "Temporary testing"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Widespread implementation",
+    "translation": "",
+    "explanation": "本题考查 deployment across the board（全面推广落地）。题干大意：自动驾驶的全面普及落地需要配套解决方案。A 项“大范围落地应用”与之对应，故选 A。B 项“选择性取消”、C 项“理论探讨”、D 项“临时测试”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q014",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 14,
+    "stem": "Efficient driving reduces **annoying** and time-consuming traffic jams.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Causing irritation or frustration"
+      },
+      {
+        "key": "B",
+        "text": "Environmentally friendly"
+      },
+      {
+        "key": "C",
+        "text": "Government-regulated"
+      },
+      {
+        "key": "D",
+        "text": "Predictably scheduled events"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Causing irritation or frustration",
+    "translation": "",
+    "explanation": "本题考查单词 annoying（恼人的）。题干大意：高效通行能缓解恼人、耗时的交通拥堵。A 项“使人烦躁、心生不悦的”与之对应，故选 A。B 项“环保友好”无关；C 项“政府管控”、D 项“可预判规划的事项”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q015",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 15,
+    "stem": "Integration with 5G/6G creates **seamless** global networks.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Limited to specific users"
+      },
+      {
+        "key": "B",
+        "text": "Exclusively terrestrial"
+      },
+      {
+        "key": "C",
+        "text": "Fragmented and unstable"
+      },
+      {
+        "key": "D",
+        "text": "Smooth and uninterrupted"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Smooth and uninterrupted",
+    "translation": "",
+    "explanation": "本题考查单词 seamless（无缝的）。题干大意：与 5G/6G 融合打造无缝衔接的全球网络。D 项“流畅无中断的”与之对应，故选 D。A 项“仅限特定用户”、B 项“仅地面通信”无关；C 项“碎片化、不稳定”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q016",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 16,
+    "stem": "Vehicles should be able to independently **assess** traffic situations.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Analyze and judge carefully"
+      },
+      {
+        "key": "B",
+        "text": "Record video footage"
+      },
+      {
+        "key": "C",
+        "text": "Physically block other vehicles"
+      },
+      {
+        "key": "D",
+        "text": "Ignore potential dangers"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Analyze and judge carefully",
+    "translation": "",
+    "explanation": "本题考查单词 assess（评估、研判）。题干大意：车辆需具备自主研判交通路况的能力。A 项“细致分析、判断”与之对应，故选 A。B 项“录制视频”、C 项“物理阻挡车辆”、D 项“忽视危险”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q017",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 17,
+    "stem": "Satellite communication enables resource **optimization**.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Excessive consumption"
+      },
+      {
+        "key": "B",
+        "text": "Most efficient use of resources"
+      },
+      {
+        "key": "C",
+        "text": "Random distribution"
+      },
+      {
+        "key": "D",
+        "text": "Centralized control"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Most efficient use of resources",
+    "translation": "",
+    "explanation": "本题考查单词 optimization（优化）。题干大意：卫星通信能够实现资源优化配置。B 项“资源利用效率最大化”与之对应，故选 B。A 项“过度消耗”含义相反；C 项“随机分配”、D 项“集中管控”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q018",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 18,
+    "stem": "Autonomous vehicles **coordinate** with each other via Car2x communication.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Disable safety protocols"
+      },
+      {
+        "key": "B",
+        "text": "Organize actions collaboratively"
+      },
+      {
+        "key": "C",
+        "text": "Compete for road space"
+      },
+      {
+        "key": "D",
+        "text": "Randomly change directions"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Organize actions collaboratively",
+    "translation": "",
+    "explanation": "本题考查单词 coordinate（协同、协调）。题干大意：自动驾驶车辆通过车联网通信实现互相协同。B 项“协同统筹行驶动作”与之对应，故选 B。A 项“关闭安全协议”、C 项“争抢通行空间”、D 项“随意变换方向”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q019",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 19,
+    "stem": "Hybrid traffic raises questions about **priority** rules.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vehicle speed limits"
+      },
+      {
+        "key": "B",
+        "text": "Right to proceed before others"
+      },
+      {
+        "key": "C",
+        "text": "Fuel efficiency standards"
+      },
+      {
+        "key": "D",
+        "text": "Insurance requirements"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Right to proceed before others",
+    "translation": "",
+    "explanation": "本题考查单词 priority（优先权）。题干大意：混行交通引发了通行优先权规则的相关争议。B 项“优先通行权”与之对应，故选 B。A 项“限速标准”、C 项“燃油能效标准”、D 项“保险要求”都不是优先权的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q020",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 20,
+    "stem": "It enables **low-delay** communication services.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reduced signal strength"
+      },
+      {
+        "key": "B",
+        "text": "Increased hardware complexity"
+      },
+      {
+        "key": "C",
+        "text": "Frequent interruptions"
+      },
+      {
+        "key": "D",
+        "text": "Minimal time lag in data transmission"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Minimal time lag in data transmission",
+    "translation": "",
+    "explanation": "本题考查词组 low-delay（低时延的）。题干大意：它能够提供低时延通信服务。D 项“数据传输延迟极低”与之对应，故选 D。A 项“信号强度衰减”、B 项“硬件复杂度提升”、C 项“频繁中断”都是通信劣势，与低时延优势相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q021",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 21,
+    "stem": "Traditional communication facilities are **damaged** in disasters.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Physically harmed or broken"
+      },
+      {
+        "key": "B",
+        "text": "Upgraded automatically"
+      },
+      {
+        "key": "C",
+        "text": "Temporarily paused"
+      },
+      {
+        "key": "D",
+        "text": "Privately owned"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Physically harmed or broken",
+    "translation": "",
+    "explanation": "本题考查单词 damaged（受损的）。题干大意：传统通信设施会在灾害中遭到损毁。A 项“物理上受损、毁坏”与之对应，故选 A。B 项“自动升级”含义相反；C 项“临时暂停”、D 项“私人所有”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q022",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 22,
+    "stem": "**Elimination** of the driver as a source of error.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gradual improvement"
+      },
+      {
+        "key": "B",
+        "text": "Partial modification"
+      },
+      {
+        "key": "C",
+        "text": "Complete removal or exclusion"
+      },
+      {
+        "key": "D",
+        "text": "Temporary suspension"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Complete removal or exclusion",
+    "translation": "",
+    "explanation": "本题考查单词 elimination（消除、剔除）。题干大意：彻底消除由驾驶员带来的失误来源。C 项“完全剔除、排除”与之对应，故选 C。A 项“逐步改良”、B 项“局部修改”、D 项“临时中止”都不表示彻底消除，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q023",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 23,
+    "stem": "The accident rate can be reduced through increasing **sophistication** of systems.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Simplicity and basic functionality"
+      },
+      {
+        "key": "B",
+        "text": "Complexity and advanced design"
+      },
+      {
+        "key": "C",
+        "text": "User interface design"
+      },
+      {
+        "key": "D",
+        "text": "Reduced energy consumption"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Complexity and advanced design",
+    "translation": "",
+    "explanation": "本题考查单词 sophistication（精密先进）。题干大意：提升系统的精密先进程度能够降低事故发生率。B 项“复杂精密、先进的设计”与之对应，故选 B。A 项“简易性与基础功能”含义相反；C 项“用户界面设计”、D 项“降低能耗”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q024",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 24,
+    "stem": "The car can independently **transmit** the position data.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Physically relocate objects"
+      },
+      {
+        "key": "B",
+        "text": "Send information electronically"
+      },
+      {
+        "key": "C",
+        "text": "Encrypt sensitive files"
+      },
+      {
+        "key": "D",
+        "text": "Delete stored records"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Send information electronically",
+    "translation": "",
+    "explanation": "本题考查单词 transmit（传输、发送）。题干大意：车辆可自主传输位置数据。B 项“通过电子方式发送信息”与之对应，故选 B。A 项“物理转移物体”错把电子传输当成搬运；C 项“加密文件”、D 项“删除记录”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q025",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 25,
+    "stem": "The system must **reliably** plan driving courses in complex situations.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Through human intervention"
+      },
+      {
+        "key": "B",
+        "text": "Occasionally with errors"
+      },
+      {
+        "key": "C",
+        "text": "Dependably and consistently"
+      },
+      {
+        "key": "D",
+        "text": "Using outdated methods"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Dependably and consistently",
+    "translation": "",
+    "explanation": "本题考查单词 reliably（可靠地）。题干大意：该系统必须在复杂场景中稳定可靠地规划行驶路线。C 项“可靠稳定、持续稳定地”与之对应，故选 C。A 项“依靠人工介入”、D 项“使用过时方法”无关；B 项“偶尔出现差错”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q026",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 26,
+    "stem": "Low-orbit satellites reduce transmission **latency**.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Power consumption rate"
+      },
+      {
+        "key": "B",
+        "text": "Equipment maintenance time"
+      },
+      {
+        "key": "C",
+        "text": "Delay in data transfer"
+      },
+      {
+        "key": "D",
+        "text": "Signal encryption process"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Delay in data transfer",
+    "translation": "",
+    "explanation": "本题考查单词 latency（时延、延迟）。题干大意：低轨卫星能够降低传输时延。C 项“数据传输延迟”与之对应，故选 C。A 项“耗电速率”、B 项“设备维护时长”、D 项“信号加密流程”都不是时延的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q027",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 27,
+    "stem": "Cars continuously online provide **malicious** attack surfaces.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Intentionally harmful or hostile"
+      },
+      {
+        "key": "B",
+        "text": "Environmentally focused"
+      },
+      {
+        "key": "C",
+        "text": "Randomly occurring"
+      },
+      {
+        "key": "D",
+        "text": "Legally authorized"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Intentionally harmful or hostile",
+    "translation": "",
+    "explanation": "本题考查单词 malicious（恶意的）。题干大意：持续联网的车辆会产生恶意攻击入口。A 项“蓄意有害、带有攻击性的”与之对应，故选 A。B 项“聚焦环保”、C 项“随机发生”无关；D 项“经合法授权”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q028",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 28,
+    "stem": "It breaks geographical **restrictions** for global cooperation.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Financial investments"
+      },
+      {
+        "key": "B",
+        "text": "Cultural preferences"
+      },
+      {
+        "key": "C",
+        "text": "Technological advancements"
+      },
+      {
+        "key": "D",
+        "text": "Limitations or barriers"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Limitations or barriers",
+    "translation": "",
+    "explanation": "本题考查单词 restrictions（限制）。题干大意：它打破了全球合作中的地域限制。D 项“约束、壁垒”与之对应，故选 D。A 项“金融投资”、B 项“文化偏好”、C 项“技术进步”都不是限制的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q029",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 29,
+    "stem": "Satellite communication excels in **stability** and flexibility.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reliability and consistent performance"
+      },
+      {
+        "key": "B",
+        "text": "Rapid changes in functionality"
+      },
+      {
+        "key": "C",
+        "text": "High energy consumption"
+      },
+      {
+        "key": "D",
+        "text": "Limited coverage range"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Reliability and consistent performance",
+    "translation": "",
+    "explanation": "本题考查单词 stability（稳定性）。题干大意：卫星通信的优势在于稳定性与灵活性。A 项“运行可靠、性能稳定”与之对应，故选 A。B 项“功能快速变动”含义相反；C 项“高能耗”、D 项“有限覆盖”都是劣势，与题干优势语境不符，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-2-q030",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-2",
+    "groupTitle": "第二次单词检测",
+    "numberInGroup": 30,
+    "stem": "No real person can be **prosecuted** for automated vehicle offenses.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Technically trained"
+      },
+      {
+        "key": "B",
+        "text": "Legally charged with a crime"
+      },
+      {
+        "key": "C",
+        "text": "Financially rewarded"
+      },
+      {
+        "key": "D",
+        "text": "Publicly praised"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "Legally charged with a crime",
+    "translation": "",
+    "explanation": "本题考查单词 prosecuted（被起诉、被追责）。题干大意：自动驾驶车辆引发的违法行为无法追责到自然人。B 项“被依法起诉、追究刑责”与之对应，故选 B。A 项“受过技术培训”无关；C 项“获得经济奖励”、D 项“受到公开表彰”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-2.md",
+      "group": "第二次单词检测",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q001",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 1,
+    "stem": "Digital integrated circuits: Process **discrete** signals (e.g., binary data). Used in logic circuits, microprocessors, and memory chips.",
+    "options": [
+      {
+        "key": "A",
+        "text": "randomly generated"
+      },
+      {
+        "key": "B",
+        "text": "separate and distinct values"
+      },
+      {
+        "key": "C",
+        "text": "overlapping and blended"
+      },
+      {
+        "key": "D",
+        "text": "continuously variable"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "separate and distinct values",
+    "translation": "",
+    "explanation": "本题考查单词 discrete（离散的、不连续的）。题干大意：数字集成电路处理离散信号（如二进制数据），应用于逻辑电路、微处理器与存储芯片。B 项“相互独立、取值分明”与之对应，故选 B。A 项“随机生成”无关；C 项“重叠混合”、D 项“连续变化”都与离散含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q002",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 2,
+    "stem": "Microchips are manufactured using a process called photolithography, where layers of materials are **deposited** and etched on the semiconductor wafer to create the desired circuit pattern.",
+    "options": [
+      {
+        "key": "A",
+        "text": "chemically dissolved"
+      },
+      {
+        "key": "B",
+        "text": "layered or placed onto a surface"
+      },
+      {
+        "key": "C",
+        "text": "magnetically charged"
+      },
+      {
+        "key": "D",
+        "text": "permanently removed"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "layered or placed onto a surface",
+    "translation": "",
+    "explanation": "本题考查单词 deposited（沉积的）。题干大意：微芯片通过光刻工艺制造，在半导体晶圆上沉积多层材料并蚀刻，形成所需电路图案。B 项“分层铺设、附着在表面”与之对应，故选 B。A 项“化学溶解”、C 项“带磁性电荷”无关；D 项“永久移除”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q003",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 3,
+    "stem": "Examples in this area include the verbatim reproduction of code that has copyright restrictions such as the General Public License that would ordinarily exclude its use along with code under more **permissive** licenses.",
+    "options": [
+      {
+        "key": "A",
+        "text": "commercially expensive"
+      },
+      {
+        "key": "B",
+        "text": "legally ambiguous"
+      },
+      {
+        "key": "C",
+        "text": "highly restrictive"
+      },
+      {
+        "key": "D",
+        "text": "flexible and allowing freedom"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "flexible and allowing freedom",
+    "translation": "",
+    "explanation": "本题考查单词 permissive（宽松的、许可式的）。题干大意：相关案例包括完整复刻受版权限制的代码，这类代码通常不能与许可条款更宽松的代码混用。D 项“灵活、自由度高”与之对应，故选 D。A 项“商业成本高昂”、B 项“法律界定模糊”无关；C 项“限制严苛”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q004",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 4,
+    "stem": "Examples in this area include the **verbatim** reproduction of code that has copyright restrictions such as the General Public License that would ordinarily exclude its use along with code under more permissive licenses.",
+    "options": [
+      {
+        "key": "A",
+        "text": "summarized briefly"
+      },
+      {
+        "key": "B",
+        "text": "translated loosely or inaccurately"
+      },
+      {
+        "key": "C",
+        "text": "modified for clarity"
+      },
+      {
+        "key": "D",
+        "text": "using exactly the same words"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "using exactly the same words",
+    "translation": "",
+    "explanation": "本题考查单词 verbatim（一字不差的）。题干与第 3 题相同，但考查词不同。D 项“一字不差、原文照搬”与之对应，故选 D。A 项“简要概括”、B 项“粗略失真翻译”、C 项“为易懂而修改”都表示对原文做了改动，与 verbatim 相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q005",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 5,
+    "stem": "Numerous Chinese individuals, both ancient and modern, have achieved self-improvement and breakthroughs through **relentless** effort and sustained learning.",
+    "options": [
+      {
+        "key": "A",
+        "text": "occasional and sporadic"
+      },
+      {
+        "key": "B",
+        "text": "hesitant and doubtful"
+      },
+      {
+        "key": "C",
+        "text": "relaxed and effortless"
+      },
+      {
+        "key": "D",
+        "text": "persistent and unyielding"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "persistent and unyielding",
+    "translation": "",
+    "explanation": "本题考查单词 relentless（不懈的）。题干大意：古往今来无数中华儿女凭借不懈奋斗与持续学习，实现自我提升与突破。D 项“持之以恒、坚持不懈”与之对应，故选 D。A 项“断断续续”、B 项“迟疑不决”、C 项“松懈毫不费力”都与不懈含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q006",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 6,
+    "stem": "Individuals and organizations should take great care with the data they choose to submit in **prompts**.",
+    "options": [
+      {
+        "key": "A",
+        "text": "user inputs"
+      },
+      {
+        "key": "B",
+        "text": "activation signals"
+      },
+      {
+        "key": "C",
+        "text": "urgent requests"
+      },
+      {
+        "key": "D",
+        "text": "motivations for action"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "user inputs",
+    "translation": "",
+    "explanation": "本题考查单词 prompts（提示词、输入提示）。题干大意：个人与机构应当谨慎对待输入提示词中提交的数据。A 项“用户输入内容”与之对应，故选 A。B 项“激活信号”、C 项“紧急请求”、D 项“行为动机”都不是提示词的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q007",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 7,
+    "stem": "While recent large language models show enormous promise in accelerating the field of research software engineering, we should be **cognizant** of challenges that arise from the use of such a nascent technology.",
+    "options": [
+      {
+        "key": "A",
+        "text": "enthusiastic and supportive"
+      },
+      {
+        "key": "B",
+        "text": "confused about details"
+      },
+      {
+        "key": "C",
+        "text": "aware or mindful of something"
+      },
+      {
+        "key": "D",
+        "text": "dismissive of risks"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "aware or mindful of something",
+    "translation": "",
+    "explanation": "本题考查单词 cognizant（知晓的、留意的）。题干大意：大语言模型潜力巨大，但我们应当留意使用这类新兴技术带来的挑战。C 项“知晓、留意某事”与之对应，故选 C。A 项“全力支持”、B 项“对细节困惑”无关；D 项“无视风险”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q008",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 8,
+    "stem": "However, the use of LLMs also poses several challenges that need to be addressed to ensure software **sustainability** and integrity.",
+    "options": [
+      {
+        "key": "A",
+        "text": "immediate profitability"
+      },
+      {
+        "key": "B",
+        "text": "long-term viability or endurance"
+      },
+      {
+        "key": "C",
+        "text": "rapid obsolescence"
+      },
+      {
+        "key": "D",
+        "text": "temporary functionality"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "long-term viability or endurance",
+    "translation": "",
+    "explanation": "本题考查单词 sustainability（可持续性）。题干大意：大语言模型的应用带来诸多难题，需妥善解决以保障软件的长效稳定与完整可靠。B 项“长期可持续、长效存续”与之对应，故选 B。A 项“即时盈利”无关；C 项“快速淘汰”、D 项“临时可用”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q009",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 9,
+    "stem": "This includes addressing issues such as **authenticity**, ownership, and validity of output generated by LLMs, as well as the environmental impact of training such models.",
+    "options": [
+      {
+        "key": "A",
+        "text": "financial value"
+      },
+      {
+        "key": "B",
+        "text": "computational speed"
+      },
+      {
+        "key": "C",
+        "text": "artificial imitation"
+      },
+      {
+        "key": "D",
+        "text": "genuineness or reliability"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "genuineness or reliability",
+    "translation": "",
+    "explanation": "本题考查单词 authenticity（真实性）。题干大意：这包括解决大语言模型生成内容的真实性、权属、有效性问题，以及模型训练带来的环境影响。D 项“真实度、可靠性”与之对应，故选 D。A 项“经济价值”、B 项“运算速度”无关；C 项“人工仿造”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q010",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 10,
+    "stem": "Only by **striking** a balance between tradition and innovation can we retain our unique cultural identity and achieve genuine sustainable development as we move forward.",
+    "options": [
+      {
+        "key": "A",
+        "text": "achieving or establishing"
+      },
+      {
+        "key": "B",
+        "text": "artistically designing"
+      },
+      {
+        "key": "C",
+        "text": "violently hitting"
+      },
+      {
+        "key": "D",
+        "text": "accidentally discovering"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "achieving or establishing",
+    "translation": "",
+    "explanation": "本题考查 strike a balance（达成平衡）中的 striking。题干大意：唯有在传统与创新之间找到平衡，才能守住独特文化根基，实现真正可持续的发展。A 项“达成、建立”与之对应，故选 A。B 项“艺术化设计”、D 项“偶然发现”无关；C 项“猛烈撞击”是 strike 的字面义，不符合本搭配，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q011",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 11,
+    "stem": "Humble sand, this is what the building blocks of the future are made of. But making them is a long process **comprising** a great many steps.",
+    "options": [
+      {
+        "key": "A",
+        "text": "including or consisting of"
+      },
+      {
+        "key": "B",
+        "text": "shortening significantly"
+      },
+      {
+        "key": "C",
+        "text": "simplifying excessively"
+      },
+      {
+        "key": "D",
+        "text": "complicating unnecessarily"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "including or consisting of",
+    "translation": "",
+    "explanation": "本题考查单词 comprising（包含、由……构成）。题干大意：平凡的沙子是未来科技基石的原料，但其加工流程漫长，包含大量工序。A 项“包含、由……构成”与之对应，故选 A。B 项“大幅缩短”、C 项“过度简化”、D 项“无端复杂化”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q012",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 12,
+    "stem": "**A** microchip, also known as a computer chip or integrated circuit chip, is a small electronic device that contains thousands to billions of transistors, resistors, capacitors, and other components integrated onto a single semiconductor **wafer** or chip.",
+    "options": [
+      {
+        "key": "A",
+        "text": "thin slice of material"
+      },
+      {
+        "key": "B",
+        "text": "electrical connector"
+      },
+      {
+        "key": "C",
+        "text": "data storage unit"
+      },
+      {
+        "key": "D",
+        "text": "protective coating"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "thin slice of material",
+    "translation": "",
+    "explanation": "本题考查单词 wafer（晶圆、薄片）。题干大意：微芯片将数千至数十亿个元件集成在单块半导体晶圆之上。A 项“薄片材料”与之对应，故选 A。B 项“电气连接器”、C 项“数据存储单元”、D 项“防护涂层”都不是晶圆的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q013",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 13,
+    "stem": "Semiconductors, microchips, microprocessors and integrated circuits are essential **components** in modern electronics. While these terms are often used interchangeably, they have distinct differences.",
+    "options": [
+      {
+        "key": "A",
+        "text": "theoretical concepts"
+      },
+      {
+        "key": "B",
+        "text": "outdated designs"
+      },
+      {
+        "key": "C",
+        "text": "optional accessories"
+      },
+      {
+        "key": "D",
+        "text": "constituent parts or elements"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "constituent parts or elements",
+    "translation": "",
+    "explanation": "本题考查单词 components（组成部分、元件）。题干大意：半导体、微芯片、微处理器与集成电路是现代电子设备的核心组成部件，这些术语虽常混用但区别明确。D 项“组成构件、基础元件”与之对应，故选 D。A 项“理论概念”、B 项“过时设计”、C 项“可选配件”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q014",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 14,
+    "stem": "For tasks such as text generation, current LLMs do not offer a way to identify the source or inspiration of a quote, which could lead to unintentional **plagiarism**.",
+    "options": [
+      {
+        "key": "A",
+        "text": "using others' work without credit"
+      },
+      {
+        "key": "B",
+        "text": "accidental innovation"
+      },
+      {
+        "key": "C",
+        "text": "creating original content"
+      },
+      {
+        "key": "D",
+        "text": "ethical collaboration"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "using others' work without credit",
+    "translation": "",
+    "explanation": "本题考查单词 plagiarism（抄袭）。题干大意：现有大语言模型无法追溯引文来源，可能引发无意抄袭问题。A 项“使用他人成果却未标注来源”即抄袭定义，故选 A。B 项“偶然创新”无关；C 项“创作原创内容”、D 项“合规协作”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q015",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 15,
+    "stem": "The use of LLMs should be seen as a tool to assist and enhance software development, rather than a replacement for human intelligence and **ingenuity**.",
+    "options": [
+      {
+        "key": "A",
+        "text": "emotional intelligence"
+      },
+      {
+        "key": "B",
+        "text": "physical strength"
+      },
+      {
+        "key": "C",
+        "text": "basic computation"
+      },
+      {
+        "key": "D",
+        "text": "inventiveness or cleverness"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "inventiveness or cleverness",
+    "translation": "",
+    "explanation": "本题考查单词 ingenuity（创造力、巧思）。题干大意：大语言模型应被视作辅助优化软件开发的工具，而非人类智慧与创造力的替代品。D 项“创造力、巧思才智”与之对应，故选 D。A 项“情商”、B 项“体力”、C 项“基础运算”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q016",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 16,
+    "stem": "The data that such models have been trained on have been typically obtained from **scraping**, and it is unclear what license restrictions apply to a work created by an algorithm that has been trained on copyrighted data.",
+    "options": [
+      {
+        "key": "A",
+        "text": "licensed acquisition"
+      },
+      {
+        "key": "B",
+        "text": "automated data collection"
+      },
+      {
+        "key": "C",
+        "text": "selective filtering"
+      },
+      {
+        "key": "D",
+        "text": "manual transcription"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "automated data collection",
+    "translation": "",
+    "explanation": "本题考查单词 scraping（网络爬取）。题干大意：这类模型的训练数据大多通过网络爬虫自动采集获取，相关许可限制尚不明确。B 项“自动化数据采集”与之对应，故选 B。A 项“授权获取”、D 项“人工誊写”与爬取方式相反；C 项“选择性筛选”不是爬取的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q017",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 17,
+    "stem": "This includes addressing issues such as authenticity, ownership, and **validity** of output generated by LLMs, as well as the environmental impact of training such models.",
+    "options": [
+      {
+        "key": "A",
+        "text": "aesthetic appeal"
+      },
+      {
+        "key": "B",
+        "text": "outdated methodology"
+      },
+      {
+        "key": "C",
+        "text": "creative expression"
+      },
+      {
+        "key": "D",
+        "text": "soundness or logical accuracy"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "soundness or logical accuracy",
+    "translation": "",
+    "explanation": "本题考查单词 validity（有效性、正确性）。题干与第 9 题相同，但考查词不同。D 项“合理程度、逻辑准确性”与之对应，故选 D。A 项“美学吸引力”、B 项“过时研究方法”、C 项“创意表达”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q018",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 18,
+    "stem": "These materials can be doped with impurities to **modify** their electrical properties.",
+    "options": [
+      {
+        "key": "A",
+        "text": "alter or adjust characteristics"
+      },
+      {
+        "key": "B",
+        "text": "completely destroy"
+      },
+      {
+        "key": "C",
+        "text": "randomly shuffle"
+      },
+      {
+        "key": "D",
+        "text": "preserve unchanged"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "alter or adjust characteristics",
+    "translation": "",
+    "explanation": "本题考查单词 modify（改变、调整）。题干大意：可向这类材料掺入杂质，以此改变其电学特性。A 项“更改、调整特性”与之对应，故选 A。B 项“彻底损毁”程度过重；C 项“随机打乱”无关；D 项“保持原样不变”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q019",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 19,
+    "stem": "With the emergence of large language models (LLMs), such as OpenAI's GPT-4, the way we approach research and development has **drastically** changed.",
+    "options": [
+      {
+        "key": "A",
+        "text": "with careful planning"
+      },
+      {
+        "key": "B",
+        "text": "in a slow and gradual way"
+      },
+      {
+        "key": "C",
+        "text": "in an extreme or significant manner"
+      },
+      {
+        "key": "D",
+        "text": "without any noticeable effect"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "in an extreme or significant manner",
+    "translation": "",
+    "explanation": "本题考查单词 drastically（剧烈地、大幅度地）。题干大意：随着 GPT-4 等大语言模型问世，研发工作方式发生了翻天覆地的改变。C 项“极大程度、剧烈地”与之对应，故选 C。A 项“经过周密规划”无关；B 项“缓慢循序渐进”含义相反；D 项“无明显效果”也不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q020",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 20,
+    "stem": "With the **emergence** of large language models (LLMs), such as OpenAI's GPT-4, the way we approach research and development has drastically changed.",
+    "options": [
+      {
+        "key": "A",
+        "text": "gradual development over time"
+      },
+      {
+        "key": "B",
+        "text": "the act of leaving a place"
+      },
+      {
+        "key": "C",
+        "text": "the process of coming into existence"
+      },
+      {
+        "key": "D",
+        "text": "a sudden dangerous situation"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "the process of coming into existence",
+    "translation": "",
+    "explanation": "本题考查单词 emergence（出现、问世）。题干与第 19 题相同，但考查词不同。C 项“诞生、出现的过程”与之对应，故选 C。A 项“长期逐步发展”说的是演变过程而非出现；B 项“离开某处”、D 项“突发危险状况”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q021",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 21,
+    "stem": "LLMs have been shown to produce **subtly** incorrect code, and are of greater concern in areas such as generative text, made-up links to articles and books that do not exist.",
+    "options": [
+      {
+        "key": "A",
+        "text": "with very obvious errors"
+      },
+      {
+        "key": "B",
+        "text": "in a slight or hard-to-notice way"
+      },
+      {
+        "key": "C",
+        "text": "intentionally deceptively"
+      },
+      {
+        "key": "D",
+        "text": "rarely and infrequently"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "in a slight or hard-to-notice way",
+    "translation": "",
+    "explanation": "本题考查单词 subtly（细微地、难以察觉地）。题干大意：大语言模型会生成存在细微错误的代码，在生成文本、编造引用链接等场景中更值得警惕。B 项“程度轻微、难以察觉地”与之对应，故选 B。A 项“非常明显”含义相反；C 项“蓄意欺骗”多了主观故意；D 项“罕见偶尔”说的是频率，都不是细微的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q022",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 22,
+    "stem": "Microchips are used in a wide range of **applications**, from computers and smartphones to medical devices and automotive systems.",
+    "options": [
+      {
+        "key": "A",
+        "text": "decorative features"
+      },
+      {
+        "key": "B",
+        "text": "practical uses or functions"
+      },
+      {
+        "key": "C",
+        "text": "marketing strategies"
+      },
+      {
+        "key": "D",
+        "text": "theoretical concepts"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "practical uses or functions",
+    "translation": "",
+    "explanation": "本题考查单词 applications（实际应用）。题干大意：微芯片应用场景极广，涵盖计算机、智能手机、医疗设备与车载系统。B 项“实际用途、应用场景”与之对应，故选 B。A 项“装饰功能”、C 项“营销策略”、D 项“理论概念”均不符合。注：原卷黄色高亮落在 automotive 上，但四个选项与卷面答案均指向 applications，疑似原卷误标，转写时以答案对应的考查词为准。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q023",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 23,
+    "stem": "The conductivity can be controlled by adding **impurities**, creating either N-type or P-type semiconductors.",
+    "options": [
+      {
+        "key": "A",
+        "text": "structural reinforcements"
+      },
+      {
+        "key": "B",
+        "text": "conductive coatings"
+      },
+      {
+        "key": "C",
+        "text": "foreign substances altering properties"
+      },
+      {
+        "key": "D",
+        "text": "protective elements"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "foreign substances altering properties",
+    "translation": "",
+    "explanation": "本题考查单词 impurities（杂质）。题干大意：通过掺入杂质可调控导电性能，制备 N 型或 P 型半导体。C 项“改变材料特性的外来物质”与之对应，故选 C。A 项“结构加固材料”、B 项“导电涂层”、D 项“防护元件”都不是杂质的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q024",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 24,
+    "stem": "In this era of rapid digital development, the application of language models has **penetrated** into every field of our lives, whether it is entertainment, education or business.",
+    "options": [
+      {
+        "key": "A",
+        "text": "superficially touched"
+      },
+      {
+        "key": "B",
+        "text": "weakened gradually"
+      },
+      {
+        "key": "C",
+        "text": "spread widely"
+      },
+      {
+        "key": "D",
+        "text": "been rejected from"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "spread widely",
+    "translation": "",
+    "explanation": "本题考查单词 penetrated（渗透、普及）。题干大意：数字化高速发展的当下，大语言模型应用已渗透到生活的方方面面。C 项“广泛普及、深入渗透”与之对应，故选 C。A 项“浅层接触”程度太浅；B 项“逐步衰减”、D 项“被排斥”含义相反，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q025",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 25,
+    "stem": "**Analog** integrated circuits: Process continuous signals (e.g., audio/video). Used in amplifiers, filters, and signal processing.",
+    "options": [
+      {
+        "key": "A",
+        "text": "using binary data only"
+      },
+      {
+        "key": "B",
+        "text": "representing continuous physical quantities"
+      },
+      {
+        "key": "C",
+        "text": "digitally encrypted"
+      },
+      {
+        "key": "D",
+        "text": "wirelessly connected"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "representing continuous physical quantities",
+    "translation": "",
+    "explanation": "本题考查单词 analog（模拟的）。题干大意：模拟集成电路处理连续信号（如音频、视频信号），应用于放大器、滤波器与信号处理模块。B 项“表征连续的物理量”与之对应，故选 B。A 项“仅用二进制数据”说的是数字电路，与模拟相反；C 项“数字加密”、D 项“无线连接”无关，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q026",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 26,
+    "stem": "An integrated circuit (IC) is a complete electronic circuit that is **miniaturized** and integrated onto a single chip.",
+    "options": [
+      {
+        "key": "A",
+        "text": "enlarged for clarity"
+      },
+      {
+        "key": "B",
+        "text": "simplified structurally"
+      },
+      {
+        "key": "C",
+        "text": "made extremely small"
+      },
+      {
+        "key": "D",
+        "text": "rendered obsolete"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "made extremely small",
+    "translation": "",
+    "explanation": "本题考查单词 miniaturized（微型化的）。题干大意：集成电路是经过微型化处理后集成在单块芯片上的完整电子电路。C 项“制作得极小、微型化”与之对应，故选 C。A 项“放大以便观测”含义相反；B 项“结构简化”不是微型化的含义；D 项“被淘汰废弃”无关，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q027",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 27,
+    "stem": "Professionals and enthusiasts alike should stay updated on advancements to **harness** their full potential.",
+    "options": [
+      {
+        "key": "A",
+        "text": "weaken gradually"
+      },
+      {
+        "key": "B",
+        "text": "study theoretically"
+      },
+      {
+        "key": "C",
+        "text": "utilize or control effectively"
+      },
+      {
+        "key": "D",
+        "text": "ignore or neglect"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "utilize or control effectively",
+    "translation": "",
+    "explanation": "本题考查单词 harness（利用、驾驭）。题干大意：从业者与爱好者都应跟进技术进展，充分发挥其全部潜力。C 项“有效利用、掌控”与之对应，故选 C。A 项“逐步削弱”、D 项“忽视不理”含义相反；B 项“仅做理论研究”不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q028",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 28,
+    "stem": "While LLMs show remarkable general **proficiency** across a range of tasks, at their core such models are next token predictors, and it is unclear at this moment in their technological development whether they have any notion of understanding.",
+    "options": [
+      {
+        "key": "A",
+        "text": "skill or competence in a field"
+      },
+      {
+        "key": "B",
+        "text": "unpredictable behavior"
+      },
+      {
+        "key": "C",
+        "text": "lack of experience"
+      },
+      {
+        "key": "D",
+        "text": "theoretical knowledge only"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "skill or competence in a field",
+    "translation": "",
+    "explanation": "本题考查单词 proficiency（熟练、精通）。题干大意：大语言模型在各类任务中展现出极强的综合能力，但本质只是下一词预测器，是否具备真正理解能力尚不明确。A 项“某领域的专业能力、熟练度”与之对应，故选 A。B 项“不可预测的行为”、C 项“经验匮乏”含义相反；D 项“仅掌握理论知识”不是熟练的含义，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q029",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 29,
+    "stem": "To ensure the sustainability of software developed using LLMs, it is essential to develop safeguards and best practices to **mitigate** the risks associated with the use of LLMs.",
+    "options": [
+      {
+        "key": "A",
+        "text": "intensify and worsen"
+      },
+      {
+        "key": "B",
+        "text": "reduce or alleviate"
+      },
+      {
+        "key": "C",
+        "text": "profit from"
+      },
+      {
+        "key": "D",
+        "text": "ignore completely"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "reduce or alleviate",
+    "translation": "",
+    "explanation": "本题考查单词 mitigate（减轻、缓和）。题干大意：为保障基于大语言模型开发的软件可持续运行，必须制定防护机制与最优规范，降低使用风险。B 项“减轻、缓和”与之对应，故选 B。A 项“加剧恶化”含义相反；C 项“从中获利”、D 项“完全无视”均不符合，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-english-2-vocab-test-3-q030",
+    "category": "freshman-english-2",
+    "groupId": "freshman-english-2-vocab-test-3",
+    "groupTitle": "第三次单词检测",
+    "numberInGroup": 30,
+    "stem": "The size of transistors on a microchip has been **shrinking** over the years, allowing for increased performance and functionality in smaller packages.",
+    "options": [
+      {
+        "key": "A",
+        "text": "fluctuating randomly"
+      },
+      {
+        "key": "B",
+        "text": "decreasing in size"
+      },
+      {
+        "key": "C",
+        "text": "stabilizing gradually"
+      },
+      {
+        "key": "D",
+        "text": "increasing in complexity"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "decreasing in size",
+    "translation": "",
+    "explanation": "本题考查单词 shrinking（缩小）。题干大意：多年来微芯片上的晶体管尺寸持续缩小，让更小体积的芯片实现更强性能与更多功能。B 项“尺寸不断缩小”与之对应，故选 B。A 项“无规律波动”、C 项“趋于稳定”都不是缩小的含义；D 项“复杂度提升”说的是复杂程度，故排除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "vocab-test-3.md",
+      "group": "第三次单词检测",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  }
+]

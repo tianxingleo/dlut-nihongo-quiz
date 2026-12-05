@@ -1,0 +1,19 @@
+{
+  "category": "general-distributed-system",
+  "papers": [
+    "exam-study"
+  ],
+  "questions": 45,
+  "groups": [
+    "复习题 study"
+  ],
+  "questionTypes": {
+    "single": 45,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 0
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:32:05.578Z"
+}

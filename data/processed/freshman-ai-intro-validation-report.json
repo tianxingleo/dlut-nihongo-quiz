@@ -1,0 +1,25 @@
+{
+  "category": "freshman-ai-intro",
+  "papers": [
+    "exam-2026-recall",
+    "choice-50",
+    "short-answer-20",
+    "review-exercises"
+  ],
+  "questions": 400,
+  "groups": [
+    "2026年期末回忆版（B卷）",
+    "选择题试卷（50题）",
+    "简答题试卷（20题）",
+    "人工智能复习题（第一至四章、第六章第一节）"
+  ],
+  "questionTypes": {
+    "single": 148,
+    "multi": 83,
+    "judgement": 70,
+    "fill": 99
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:26.968Z"
+}

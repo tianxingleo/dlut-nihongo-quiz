@@ -17,9 +17,18 @@
     "lianxi-ch8-2",
     "lianxi-ch89",
     "lianxi-ch9",
-    "english-linear-algebra"
+    "english-linear-algebra",
+    "ch1-exercise",
+    "ch2a-exercise",
+    "ch2b-exercise",
+    "ch3-exercise",
+    "ch5-exercise",
+    "ch6-exercise",
+    "ch7-exercise",
+    "ch8-exercise",
+    "ch9-exercise"
   ],
-  "questions": 920,
+  "questions": 1074,
   "groups": [
     "期末真题",
     "2021线性代数期末",
@@ -37,15 +46,24 @@
     "第8章练习2",
     "第八九章练习题",
     "第9章二次型练习题",
-    "线性代数（英文）"
+    "线性代数（英文）",
+    "第1章习题·张旭",
+    "第2章2-2节习题·张旭",
+    "第2章2-3和2-4节习题·张旭",
+    "第3章习题·张旭",
+    "第5章习题·张旭",
+    "第6章习题·张旭",
+    "第7章习题·张旭",
+    "第8章习题·张旭",
+    "第9章习题·张旭"
   ],
   "questionTypes": {
-    "single": 424,
+    "single": 427,
     "multi": 19,
     "judgement": 154,
-    "fill": 323
+    "fill": 474
   },
   "aiAnswers": 0,
   "needsReview": 0,
-  "builtAt": "2026-12-05T14:02:20.879Z"
+  "builtAt": "2026-12-05T22:32:24.893Z"
 }

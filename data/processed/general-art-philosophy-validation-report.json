@@ -1,0 +1,19 @@
+{
+  "category": "general-art-philosophy",
+  "papers": [
+    "tiku-2026"
+  ],
+  "questions": 100,
+  "groups": [
+    "2026年超星尔雅考试题库·单选题100题"
+  ],
+  "questionTypes": {
+    "single": 100,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 0
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:51.194Z"
+}

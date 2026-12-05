@@ -6330,5 +6330,1155 @@
     "status": "ready",
     "explanationSource": "printed",
     "questionType": "judgement"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q001",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 1,
+    "stem": "在谓词逻辑中，下列哪一项正确表达了“有些程序员擅长深度学习”？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\forall x (Programmer(x) \\land GoodAt(x, DL))$"
+      },
+      {
+        "key": "B",
+        "text": "$\\forall x (Programmer(x) \\to GoodAt(x, DL))$"
+      },
+      {
+        "key": "C",
+        "text": "$\\exists x (Programmer(x) \\land GoodAt(x, DL))$"
+      },
+      {
+        "key": "D",
+        "text": "$\\exists x (Programmer(x) \\to GoodAt(x, DL))$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\exists x (Programmer(x) \\land GoodAt(x, DL))$",
+    "translation": "",
+    "explanation": "“有些”等价于存在量词，且“程序员”与“擅长深度学习”需同时成立，故用合取。A把全称与合取连用，断言所有个体都是擅长深度学习的程序员，错误；B表示所有程序员都擅长深度学习，是全称命题而非存在命题；D中 $\\exists x(P(x)\\to Q(x))$ 只要存在一个非程序员即为真，无法表达“有些程序员擅长”，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q002",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 2,
+    "stem": "产生式系统因其强大的推理能力和灵活性，在许多领域得到了广泛应用。产生式系统的核心组成部分不包括以下哪一项？",
+    "options": [
+      {
+        "key": "A",
+        "text": "规则库"
+      },
+      {
+        "key": "B",
+        "text": "推理机"
+      },
+      {
+        "key": "C",
+        "text": "数据库"
+      },
+      {
+        "key": "D",
+        "text": "卷积层"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "卷积层",
+    "translation": "",
+    "explanation": "产生式系统由规则库、推理机和数据库（综合数据库）三部分组成。卷积层是卷积神经网络的组件，与产生式系统无关，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q003",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 3,
+    "stem": "给定前提 $P \\to Q$ 和 $Q \\to R$，可以推导出的结论是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P \\to R$"
+      },
+      {
+        "key": "B",
+        "text": "$R \\to P$"
+      },
+      {
+        "key": "C",
+        "text": "$P \\land R$"
+      },
+      {
+        "key": "D",
+        "text": "$\\lnot P \\lor \\lnot R$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$P \\to R$",
+    "translation": "",
+    "explanation": "假言三段论：由 $P \\to Q$ 与 $Q \\to R$ 可得 $P \\to R$。B方向倒置；C的合取结论过强，前提为假时也可使蕴含为真，不能推出 $P \\land R$；D等价于 $\\lnot(P \\land R)$，与前提无关，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q004",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 4,
+    "stem": "关于归结原理，以下说法错误的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "归结原理的本质是反证法"
+      },
+      {
+        "key": "B",
+        "text": "归结过程需要将公式转化为子句集"
+      },
+      {
+        "key": "C",
+        "text": "归结只能用于命题逻辑，不能用于谓词逻辑"
+      },
+      {
+        "key": "D",
+        "text": "空子句的出现表明原命题集不可满足"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "归结只能用于命题逻辑，不能用于谓词逻辑",
+    "translation": "",
+    "explanation": "归结原理既适用于命题逻辑，也适用于一阶谓词逻辑（需配合合一置换），故C错误。归结反演的本质是否定结论后推导矛盾，即反证法；归结前需化为子句形；推出空子句说明子句集不可满足，原结论成立，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q005",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 5,
+    "stem": "以下哪种推理方式属于演绎推理？",
+    "options": [
+      {
+        "key": "A",
+        "text": "从多个具体案例总结出一般规律"
+      },
+      {
+        "key": "B",
+        "text": "从一般规则推导出具体结论"
+      },
+      {
+        "key": "C",
+        "text": "基于概率估算得出可能结论"
+      },
+      {
+        "key": "D",
+        "text": "基于经验判断给出合理推测"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "从一般规则推导出具体结论",
+    "translation": "",
+    "explanation": "演绎推理是从一般到特殊的推理，由一般规则推出具体结论。A是从特殊到一般，属于归纳推理；C属于概率推理或统计推理；D属于启发式或常识推理，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q006",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 6,
+    "stem": "启发式函数 $h(n)$ 满足什么条件时，A*算法能保证找到最优解？",
+    "options": [
+      {
+        "key": "A",
+        "text": "$h(n) \\le h^*(n)$（可采纳性）"
+      },
+      {
+        "key": "B",
+        "text": "$h(n) \\ge h^*(n)$"
+      },
+      {
+        "key": "C",
+        "text": "$h(n) = h^*(n)$"
+      },
+      {
+        "key": "D",
+        "text": "$h(n)$ 为常数"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$h(n) \\le h^*(n)$（可采纳性）",
+    "translation": "",
+    "explanation": "当启发式函数不高估从节点到目标的真实代价 $h^*(n)$，即满足可采纳性时，A*算法完备且最优。B会高估代价，可能错过最优解；C是最理想但一般无法达到的情况，不是必要条件；D为常数时一般不满足可采纳性，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q007",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 7,
+    "stem": "A*算法中，估价函数 $f(n) = g(n) + h(n)$，其中 $g(n)$ 表示？",
+    "options": [
+      {
+        "key": "A",
+        "text": "从当前节点到目标节点的估计代价"
+      },
+      {
+        "key": "B",
+        "text": "从初始节点到当前节点的实际代价"
+      },
+      {
+        "key": "C",
+        "text": "从初始节点到目标节点的总估计代价"
+      },
+      {
+        "key": "D",
+        "text": "已访问节点的总数量"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "从初始节点到当前节点的实际代价",
+    "translation": "",
+    "explanation": "$g(n)$ 是从初始节点到达当前节点 $n$ 的实际最小代价，$h(n)$ 才是从 $n$ 到目标的估计代价。A描述的是 $h(n)$；C描述的是 $f(n)$ 的含义；D与估价函数无关，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q008",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 8,
+    "stem": "LSTM 中哪种门控机制用于控制保留上一时刻细胞状态中信息的比例？",
+    "options": [
+      {
+        "key": "A",
+        "text": "输入门"
+      },
+      {
+        "key": "B",
+        "text": "遗忘门"
+      },
+      {
+        "key": "C",
+        "text": "输出门"
+      },
+      {
+        "key": "D",
+        "text": "更新门"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "遗忘门",
+    "translation": "",
+    "explanation": "遗忘门决定上一时刻细胞状态有多少信息被保留。输入门控制新信息写入多少，输出门控制细胞状态有多少输出到隐藏状态，标准 LSTM 中没有“更新门”（那是门控循环单元的术语），故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q009",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 9,
+    "stem": "LSTM 解决传统 RNN 梯度消失问题的关键是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "增加神经元数量"
+      },
+      {
+        "key": "B",
+        "text": "引入门控制和细胞状态"
+      },
+      {
+        "key": "C",
+        "text": "优化激活函数"
+      },
+      {
+        "key": "D",
+        "text": "减少网络层数"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "引入门控制和细胞状态",
+    "translation": "",
+    "explanation": "LSTM 用细胞状态构成跨时刻的线性直通通路，并用门控调节信息流动，使梯度可以长距离传播。单纯增减神经元或层数、更换激活函数都不能从根本上解决连乘导致的梯度消失，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q010",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 10,
+    "stem": "seq2seq 模型的编码器主要负责什么任务？",
+    "options": [
+      {
+        "key": "A",
+        "text": "将目标序列转换为固定长度向量"
+      },
+      {
+        "key": "B",
+        "text": "将源序列转换为固定长度向量"
+      },
+      {
+        "key": "C",
+        "text": "直接生成目标序列"
+      },
+      {
+        "key": "D",
+        "text": "计算序列之间的相似度"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "将源序列转换为固定长度向量",
+    "translation": "",
+    "explanation": "编码器读入源序列并压缩为上下文向量，解码器再据此逐步生成目标序列。A混淆了源序列与目标序列；C是解码器的任务；D是相似度计算或注意力打分的任务，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q011",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 11,
+    "stem": "seq2seq 模型中，在测试阶段，解码器的每一个时刻输入通常是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "源序列的反序序列"
+      },
+      {
+        "key": "B",
+        "text": "解码器自身上一时刻生成的 token"
+      },
+      {
+        "key": "C",
+        "text": "编码器的输出向量"
+      },
+      {
+        "key": "D",
+        "text": "随机生成的向量"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "解码器自身上一时刻生成的 token",
+    "translation": "",
+    "explanation": "测试时没有标准答案可喂入，解码器采用自回归方式，把上一时刻的输出作为下一时刻的输入。A是某些训练技巧而非测试输入；C中编码器输出只作为初始状态或注意力记忆，不作为逐时刻输入；D不符合自回归生成逻辑，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q012",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 12,
+    "stem": "极大极小过程中，若规定有利于 Max 方的态势取正值，那么 Max 节点的目标是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "最小化自身收益"
+      },
+      {
+        "key": "B",
+        "text": "最大化对手收益"
+      },
+      {
+        "key": "C",
+        "text": "最大化自身收益"
+      },
+      {
+        "key": "D",
+        "text": "最小化双方总收益"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "最大化自身收益",
+    "translation": "",
+    "explanation": "正值有利于 Max 方，Max 节点自然选择使估值最大的走步，即最大化自身收益。A是 Min 节点的目标；B与对抗目标相反；D在零和博弈中总收益恒为零，无需求极值，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q013",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 13,
+    "stem": "在双人零和博弈中，如果一个玩家的最大收益为 6，另一个玩家的最大损失是多少？",
+    "options": [
+      {
+        "key": "A",
+        "text": "-6"
+      },
+      {
+        "key": "B",
+        "text": "0"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "无法确定"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "6",
+    "translation": "",
+    "explanation": "零和博弈中双方收益之和为零，一方收益为 6 则另一方收益为 $-6$，即损失为 6。A的 $-6$ 是收益值而非损失值；B和D不符合零和关系，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q014",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 14,
+    "stem": "在神经网络中，激活函数的主要作用是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "增加模型的参数数量"
+      },
+      {
+        "key": "B",
+        "text": "引入非线性，增强模型表达能力"
+      },
+      {
+        "key": "C",
+        "text": "减少模型的训练时间"
+      },
+      {
+        "key": "D",
+        "text": "防止过拟合"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "引入非线性，增强模型表达能力",
+    "translation": "",
+    "explanation": "没有非线性激活函数，多层网络会退化为线性变换。激活函数使网络能拟合复杂非线性函数。激活函数本身一般不增加参数（除个别可学习参数版本），不直接缩短训练时间，也不是正则化手段，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q015",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 15,
+    "stem": "输入层有 8 个神经元，隐藏层有 4 个神经元，输出层有 2 个神经元的全连接网络中，输入层到隐藏层的权重矩阵维度是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "[8x4]"
+      },
+      {
+        "key": "B",
+        "text": "[4x8]"
+      },
+      {
+        "key": "C",
+        "text": "[2x4]"
+      },
+      {
+        "key": "D",
+        "text": "[4x2]"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "[8x4]",
+    "translation": "",
+    "explanation": "输入 8 维、隐藏 4 维时，权重矩阵为 $8 \\times 4$，使 $1 \\times 8$ 的输入行向量右乘后得到 $1 \\times 4$。B是转置维度；C、D混入了输出层维度 2，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q016",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 16,
+    "stem": "反向传播算法中，梯度计算的核心依据是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "链式法则"
+      },
+      {
+        "key": "B",
+        "text": "最小二乘法"
+      },
+      {
+        "key": "C",
+        "text": "极大似然估计"
+      },
+      {
+        "key": "D",
+        "text": "拉格朗日乘数法"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "链式法则",
+    "translation": "",
+    "explanation": "反向传播按链式法则把输出层误差逐层向前传，得到各参数梯度。最小二乘和极大似然是构造损失函数的准则，拉格朗日乘数法用于约束优化，都不是逐层求导的依据，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q017",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 17,
+    "stem": "卷积神经网络中，填充（Padding）的主要作用是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "增加特征图的数量"
+      },
+      {
+        "key": "B",
+        "text": "使边缘位置的图像像素点也参与卷积滤波"
+      },
+      {
+        "key": "C",
+        "text": "减少计算量"
+      },
+      {
+        "key": "D",
+        "text": "防止过拟合"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "使边缘位置的图像像素点也参与卷积滤波",
+    "translation": "",
+    "explanation": "填充在输入周围补边，使边缘像素能被卷积核中心覆盖，同时可控制输出尺寸。特征图数量由卷积核个数决定；填充反而略增计算量；防止过拟合靠正则化、丢弃等手段，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q018",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 18,
+    "stem": "卷积操作中，步长（Stride）增大会导致？",
+    "options": [
+      {
+        "key": "A",
+        "text": "特征图尺寸增大"
+      },
+      {
+        "key": "B",
+        "text": "特征图尺寸减小"
+      },
+      {
+        "key": "C",
+        "text": "特征图数量增多"
+      },
+      {
+        "key": "D",
+        "text": "特征图数量减少"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "特征图尺寸减小",
+    "translation": "",
+    "explanation": "步长越大，卷积窗口滑动次数越少，输出特征图尺寸越小。特征图数量由卷积核个数决定，与步长无关，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q019",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 19,
+    "stem": "ResNet 的核心创新点是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用更小的卷积核"
+      },
+      {
+        "key": "B",
+        "text": "引入残差连接，缓解梯度消失"
+      },
+      {
+        "key": "C",
+        "text": "采用注意力机制"
+      },
+      {
+        "key": "D",
+        "text": "优化池化操作"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "引入残差连接，缓解梯度消失",
+    "translation": "",
+    "explanation": "残差连接让网络学习残差映射并提供直通梯度通路，使超深网络可训练。小卷积核是 VGG 的特点，注意力机制属于 Transformer 系列，池化优化不是 ResNet 的核心，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q020",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 20,
+    "stem": "在图像分类任务中，池化层的作用不包括？",
+    "options": [
+      {
+        "key": "A",
+        "text": "降低特征图维度"
+      },
+      {
+        "key": "B",
+        "text": "下采样被检测物体不变模式"
+      },
+      {
+        "key": "C",
+        "text": "增加特征图的分辨率"
+      },
+      {
+        "key": "D",
+        "text": "减少计算量"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "增加特征图的分辨率",
+    "translation": "",
+    "explanation": "池化通过下采样降低特征图维度与计算量，并保留一定的平移与形变不变性。池化只会降低而不会增加分辨率，故C不是池化作用，选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q021",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 21,
+    "stem": "以下关于双向循环神经网络 BiRNN 的说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "只能处理英文等左到右的序列"
+      },
+      {
+        "key": "B",
+        "text": "包含两个方向相反的 RNN"
+      },
+      {
+        "key": "C",
+        "text": "训练速度比普通 RNN 快一倍"
+      },
+      {
+        "key": "D",
+        "text": "不需要反向传播算法训练"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "包含两个方向相反的 RNN",
+    "translation": "",
+    "explanation": "双向循环神经网络由前向和后向两个循环神经网络组成，同时利用过去与未来上下文。它适用于各种序列；参数更多导致训练更慢；仍需随时间的反向传播训练，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q022",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 22,
+    "stem": "Inception 模块的核心设计思想是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "采用不同大小的卷积核并行卷积"
+      },
+      {
+        "key": "B",
+        "text": "引入残差连接"
+      },
+      {
+        "key": "C",
+        "text": "优化池化操作"
+      },
+      {
+        "key": "D",
+        "text": "使用注意力机制"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "采用不同大小的卷积核并行卷积",
+    "translation": "",
+    "explanation": "Inception 模块用多种尺寸卷积核并行提取多尺度特征再拼接。残差连接属于 ResNet，注意力机制属于 Transformer 系列，池化优化不是 Inception 的核心，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q023",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 23,
+    "stem": "关于注意力机制，以下哪种说法是正确的？",
+    "options": [
+      {
+        "key": "A",
+        "text": "注意力机制在处理序列数据时，对所有输入部分赋予相同的权重以保持公平性"
+      },
+      {
+        "key": "B",
+        "text": "注意力机制允许模型处理序列数据时，将不同重要性权重分配给输入的不同部分"
+      },
+      {
+        "key": "C",
+        "text": "注意力机制只能用于自然语言处理任务"
+      },
+      {
+        "key": "D",
+        "text": "注意力机制在计算时，不考虑输入序列的长度"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "注意力机制允许模型处理序列数据时，将不同重要性权重分配给输入的不同部分。",
+    "translation": "",
+    "explanation": "注意力机制的核心是按相关性动态加权，聚焦重要部分。A的均匀加权违背该思想；注意力已广泛用于视觉、语音等领域，不限于自然语言；注意力权重经归一化计算，与序列长度有关，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q024",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 24,
+    "stem": "在 Transformer 模型中，位置编码（Positional Encoding）的作用是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "增加模型的非线性"
+      },
+      {
+        "key": "B",
+        "text": "为了降低模型的计算量"
+      },
+      {
+        "key": "C",
+        "text": "引入序列的顺序信息"
+      },
+      {
+        "key": "D",
+        "text": "为了增加模型的参数量"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "引入序列的顺序信息",
+    "translation": "",
+    "explanation": "自注意力本身不区分位置，位置编码把顺序信息注入输入表示。非线性由激活函数提供；位置编码不降低计算量；正弦位置编码甚至不引入可学习参数，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q025",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 25,
+    "stem": "关于 Transformer 模型的编码器-解码器结构，以下哪项描述是正确的？",
+    "options": [
+      {
+        "key": "A",
+        "text": "编码器和解码器的层数必须相同"
+      },
+      {
+        "key": "B",
+        "text": "解码器在训练时不能使用未来信息，因此使用了带掩码的自注意力"
+      },
+      {
+        "key": "C",
+        "text": "编码器使用自注意力，解码器不使用自注意力"
+      },
+      {
+        "key": "D",
+        "text": "编码器和解码器都不使用残差连接"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "解码器在训练时不能使用未来信息，因此使用了带掩码的自注意力。",
+    "translation": "",
+    "explanation": "解码器自回归生成，训练时用掩码遮住未来位置。编码器与解码器层数可以不同；解码器既有掩码自注意力，也有编码器—解码器注意力；两边子层都使用残差连接，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q026",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 26,
+    "stem": "（10分）计算题。卷积神经网络设有如下 $5\\times 5$ 的特征图 $X$，给定一个 $3\\times 3$ 的卷积核 $K$，步长为 1，给出卷积的计算过程和卷积后的结果。再根据卷积后的结果进行池化，给定池化窗口为 $2\\times 2$，池化步长为 1，请分别用最大池化法和平均池化法求出池化后的输出特征图。\n特征图 $X=\\begin{bmatrix}1.0&0.5&0.3&0.8&0.7\\\\\\\\0.2&0.7&0.4&0.1&0.5\\\\\\\\0.6&0.9&0.2&0.5&0.6\\\\\\\\0.3&0.4&0.7&0.6&1.3\\\\\\\\0.6&1.2&1.0&0.5&0.4\\end{bmatrix}$，卷积核 $K=\\begin{bmatrix}2&3&1\\\\\\\\4&5&2\\\\\\\\1&2&3\\end{bmatrix}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "卷积结果为 $\\begin{bmatrix}11.9&10.5&9.8\\\\\\\\13.4&11.9&11.9\\\\\\\\14.7&13.9&14.1\\end{bmatrix}$；最大池化为 $\\begin{bmatrix}13.4&11.9\\\\\\\\14.7&14.1\\end{bmatrix}$；平均池化为 $\\begin{bmatrix}11.925&11.025\\\\\\\\13.475&12.95\\end{bmatrix}$",
+    "translation": "",
+    "explanation": "$5\\times 5$ 输入经 $3\\times 3$ 卷积核、步长 1、-valid 卷积后得到 $3\\times 3$ 输出，每个输出为对应窗口与卷积核对应元素乘积累加。以左上角窗口为例：$1.0\\times 2+0.5\\times 3+0.3\\times 1+0.2\\times 4+0.7\\times 5+0.4\\times 2+0.6\\times 1+0.9\\times 2+0.2\\times 3=11.9$。其余窗口同理计算，得到卷积结果第一行为 $11.9,10.5,9.8$，第二行为 $13.4,11.9,11.9$，第三行为 $14.7,13.9,14.1$。\n\n$3\\times 3$ 结果经 $2\\times 2$ 窗口、步长 1 池化后得到 $2\\times 2$ 输出。最大池化取每窗最大值：左上窗 $\\max(11.9,10.5,13.4,11.9)=13.4$，右上窗 $11.9$，左下窗 $14.7$，右下窗 $14.1$。平均池化取每窗均值：$(11.9+10.5+13.4+11.9)/4=11.925$，$(10.5+9.8+11.9+11.9)/4=11.025$，$(13.4+11.9+14.7+13.9)/4=13.475$，$(11.9+11.9+13.9+14.1)/4=12.95$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q027",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 27,
+    "stem": "（10分）启发式函数选择问题。八数码游戏中，假设有如下初始状态和终止状态，请针对初始状态计算以下三种启发式函数的结果。（图中 0 代表空位）\n（1）计算错位棋牌数；\n（2）曼哈顿距离（Manhattan Distance，缩写为 MD）。具体来说，设 $(x_1,y_1)$ 是数字 $d$ 在当前状态中的坐标，$(x_2,y_2)$ 是它在目标状态中的坐标，则该数字的曼哈顿距离为：$MD(d)=|x_1-x_2|+|y_1-y_2|$，计算曼哈顿距离总和；\n（3）$h(n)=0.6\\times$错位棋牌数$+0.4\\times$曼哈顿距离。\n（4）比较上述三种结果，请指出上述三种函数哪种最适合解决该问题？为什么？\n初始状态：$\\begin{bmatrix}2&8&3\\\\\\\\1&0&4\\\\\\\\7&6&5\\end{bmatrix}$，终止状态：$\\begin{bmatrix}1&2&3\\\\\\\\8&0&4\\\\\\\\7&6&5\\end{bmatrix}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）错位棋牌数为 3；（2）曼哈顿距离总和为 4；（3）$h(n)=3.4$；（4）曼哈顿距离最适合，因为它可采纳且支配错位棋牌数，估计更接近真实代价",
+    "translation": "",
+    "explanation": "（1）不计空格，数字 2、8、1 不在目标位置，其余数字均已归位，错位棋牌数为 3。\n\n（2）逐个数字计算曼哈顿距离：数字 2 从 $(1,1)$ 到 $(1,2)$ 距离为 1；数字 8 从 $(1,2)$ 到 $(2,1)$ 距离为 2；数字 1 从 $(2,1)$ 到 $(1,1)$ 距离为 1；其余数字距离为 0。总和为 $1+2+1=4$。\n\n（3）$h(n)=0.6\\times 3+0.4\\times 4=1.8+1.6=3.4$。\n\n（4）曼哈顿距离最适合。错位棋牌数与曼哈顿距离都可采纳，但曼哈顿距离处处不小于错位棋牌数（每个错位棋子至少贡献距离 1），信息量更大、估计更接近真实代价，可减少 A* 扩展节点数。加权函数值为 3.4，小于纯曼哈顿距离，估计更保守，效果不如纯曼哈顿距离。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q028",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 28,
+    "stem": "（10分）问答题。下图为一个博弈树（方框代表 Max 节点，圆圈代表 Min 节点），按从左到右的顺序进行 $\\alpha-\\beta$ 剪枝搜索，要求：\n1. 标注各节点的倒推值（写在节点左侧）；\n2. 用“//”标记发生剪枝的边；\n3. 说明每一层的最优走步（可直接在图上标注 Max 层和 Min 层分别如何选择）。\n[原卷附图：博弈树剪枝示意图]\n博弈树结构：根节点为 Max 节点，有两个 Min 子节点；每个 Min 节点各有两个 Max 子节点；每个 Max 节点各有两个 Min 子节点；8 个 Min 节点自左向右的叶节点值分别为（7，-2）、（5，4）、（-1，8）、（3，6）、（-3，2）、（9，1）、（5，9）、（7，-1）。\n![原卷附图](./banks/sophomore/img/ai-basics/exam-2026-01-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "根节点倒推值为 3；剪枝发生在右子树 Min 节点取 $-3$ 后剪去叶节点 2 的边，以及右 Min 子节点取 1 后剪去其右 Max 分支整棵子树；最优走步为根选左、左 Min 选右、上层 Max 均选右、下层 Min 从左到右依次选右、右、左、左、左、右",
+    "translation": "",
+    "explanation": "自底向上倒推：底层 8 个 Min 节点值依次为 $-2,4,-1,3,-3,1,5,-1$；上层 4 个 Max 节点值依次为 $4,3,1,5$；中间层 2 个 Min 节点值依次为 $3,1$；根 Max 节点值为 $\\max(3,1)=3$。\n\n按从左到右搜索，左子树无剪枝，根的 $\\alpha$ 更新为 3。进入右子树后，其左 Max 分支的左 Min 节点读到 $-3$ 时已有 $\\beta=-3\\le\\alpha=3$，剪去叶节点 2 对应的边；该 Max 分支取值为 1 后，右 Min 节点已有 $\\beta=1\\le\\alpha=3$，剪去其右 Max 分支整棵子树（4 个叶节点 5、9、7、-1 均未访问）。\n\n最优走步：根 Max 层选左分支（3 大于 1）；中间 Min 层左节点选右分支（3 小于 4），右节点选左分支；上层 Max 层中左两个节点均选右分支（$4$ 与 $3$ 分别大于 $-2$ 与 $-1$），右子树访问到的 Max 节点选右分支（1 大于 $-3$）；底层 Min 层按 Min 取小原则选择。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q029",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 29,
+    "stem": "（10分）逻辑推理题。“优秀员工”问题。背景假设：\n1. 任何完成项目目标且遵守公司制度的人都是优秀员工；\n2. 任何努力工作或具备专业技能的人都能完成项目目标；\n3. 任何具备专业技能的人都遵守公司制度；\n4. 小李不努力工作但具备专业技能。\n使用一阶谓词逻辑，利用归结反演求证：小李是优秀员工。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "子句集归结出空子句，原命题得证；关键链条为小李具备专业技能推出完成目标与遵守制度，再推出优秀员工",
+    "translation": "",
+    "explanation": "设 $Complete(x)$ 为完成项目目标，$Obey(x)$ 为遵守公司制度，$Excellent(x)$ 为优秀员工，$WorkHard(x)$ 为努力工作，$Skilled(x)$ 为具备专业技能，常量 $L$ 为小李。背景与否定结论的子句集为：$C_1:\\lnot Complete(x)\\lor\\lnot Obey(x)\\lor Excellent(x)$；$C_2:\\lnot WorkHard(y)\\lor Complete(y)$；$C_3:\\lnot Skilled(y)\\lor Complete(y)$；$C_4:\\lnot Skilled(z)\\lor Obey(z)$；$C_5:\\lnot WorkHard(L)$；$C_6:Skilled(L)$；$C_7:\\lnot Excellent(L)$。\n\n归结过程：$C_7$ 与 $C_1$（取 $x=L$）归结得 $R_1:\\lnot Complete(L)\\lor\\lnot Obey(L)$；$R_1$ 与 $C_3$（取 $y=L$）归结得 $R_2:\\lnot Obey(L)\\lor\\lnot Skilled(L)$；$R_2$ 与 $C_6$ 归结得 $R_3:\\lnot Obey(L)$；$R_3$ 与 $C_4$（取 $z=L$）归结得 $R_4:\\lnot Skilled(L)$；$R_4$ 与 $C_6$ 归结得空子句。否定结论导致矛盾，故小李是优秀员工得证。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "ai-basics-exam-2026-01-q030",
+    "category": "ai-basics",
+    "groupId": "ai-basics-exam-2026-01",
+    "groupTitle": "2026年1月真题",
+    "numberInGroup": 30,
+    "stem": "（10分）计算题。考虑一个简单的单隐藏层循环神经网络，结构如下：\n输入层：输入向量 $x_t$，维度为 $2\\times 1$\n隐藏层：隐藏状态向量 $h_t$，维度为 $2\\times 1$，隐藏层激活函数为 sigmoid\n输出层：输出向量 $o_t$，维度为 $1\\times 1$，输出层激活函数为 ReLU\nt-1 时刻隐藏状态：$h_{t-1}=\\begin{bmatrix}0\\\\\\\\0\\end{bmatrix}$（零向量，简化计算）\n网络参数如下：\n1. 输入到隐藏层的权重矩阵：$W_{xh}=\\begin{bmatrix}1&0\\\\\\\\0&1\\end{bmatrix}$（单位矩阵，简化乘法）\n2. 隐藏层到隐藏层的权重矩阵：$W_{hh}=\\begin{bmatrix}0&0\\\\\\\\0&0\\end{bmatrix}$（零矩阵，消除历史状态干扰）\n3. 隐藏层到输出层的权重矩阵：$W_{ho}=\\begin{bmatrix}1&1\\end{bmatrix}$\n4. 偏置项：隐藏层偏置 $b_h=\\begin{bmatrix}0\\\\\\\\0\\end{bmatrix}$（零向量），输出层偏置 $b_o=1$\n已知条件：当前时刻输入 $x_t=\\begin{bmatrix}1\\\\\\\\0\\end{bmatrix}$\n问题：请计算当前时刻的隐藏状态 $h_t$ 和输出 $o_t$（计算结果保留 4 位小数，sigmoid 函数参考值：$\\sigma(0)=0.5$，$\\sigma(1)\\approx 0.7311$，$\\sigma(2)\\approx 0.8808$）。\n关键公式提示：\n1. 隐藏状态更新公式：$h_t=\\sigma(W_{xh}x_t+W_{hh}h_{t-1}+b_h)$\n2. 输出计算公式：$o_t=\\sigma(W_{ho}h_t+b_o)$\n其中，sigmoid 激活函数 $\\sigma(x)=\\frac{1}{1+e^{-x}}$，ReLU 激活函数 $f(x)=\\begin{cases}0,x<0\\\\\\\\x,x\\ge 0\\end{cases}$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$h_t=\\begin{bmatrix}0.7311\\\\\\\\0.5000\\end{bmatrix}$，$o_t=2.2311$",
+    "translation": "",
+    "explanation": "先算隐藏状态。$W_{xh}x_t=\\begin{bmatrix}1&0\\\\\\\\0&1\\end{bmatrix}\\begin{bmatrix}1\\\\\\\\0\\end{bmatrix}=\\begin{bmatrix}1\\\\\\\\0\\end{bmatrix}$，$W_{hh}h_{t-1}$ 为零向量，$b_h$ 为零向量，故隐藏层净输入为 $\\begin{bmatrix}1\\\\\\\\0\\end{bmatrix}$，逐元素经 sigmoid 得 $h_t=\\begin{bmatrix}\\sigma(1)\\\\\\\\\\sigma(0)\\end{bmatrix}=\\begin{bmatrix}0.7311\\\\\\\\0.5000\\end{bmatrix}$。\n\n再算输出。$W_{ho}h_t+b_o=1\\times 0.7311+1\\times 0.5000+1=2.2311$。输出层激活为 ReLU（题面输出公式中的 $\\sigma$ 为通用激活记号，实际按 ReLU 计算），$2.2311\\ge 0$，故 $o_t=2.2311$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026-01.md",
+      "group": "2026年1月真题",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
   }
 ]

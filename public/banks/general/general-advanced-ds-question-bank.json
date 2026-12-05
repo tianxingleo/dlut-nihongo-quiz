@@ -1,0 +1,1707 @@
+[
+  {
+    "id": "general-advanced-ds-exam-2021-q001",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 1,
+    "stem": "What is the correct sorting algorithm for generating the sequence {11, 12, 13, 7, 8, 9, 23, 4, 5} after the second pass. ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bubble sort"
+      },
+      {
+        "key": "B",
+        "text": "Selection sort"
+      },
+      {
+        "key": "C",
+        "text": "Insertion sort"
+      },
+      {
+        "key": "D",
+        "text": "Heap sort"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "Insertion sort",
+    "translation": "",
+    "explanation": "第二趟结束后序列前 3 个元素 11、12、13 恰好有序，而后面仍含有更小的 4、5、7、8、9。直接插入排序每趟只保证前 $k+1$ 个元素有序，对后面元素的位置没有任何要求，与该序列完全相容。选择排序两趟后前两个位置应为全局最小的两个元素，冒泡排序（大数下沉）或堆排序两趟后最后两个位置应为全局最大的两个元素，而 4、5 既不在前也不在后，故 A、B、D 都不可能，只能选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q002",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 2,
+    "stem": "For a given undirected graph (无向图) G = (V, E) having 7 vertices, what is the least number of edges to guarantee G is connected (联通) under any circumstances (情况). ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "6"
+      },
+      {
+        "key": "B",
+        "text": "15"
+      },
+      {
+        "key": "C",
+        "text": "16"
+      },
+      {
+        "key": "D",
+        "text": "21"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "16",
+    "translation": "",
+    "explanation": "7 个顶点的无向图要“在任何情况下都连通”，边数必须超过“不连通图最多能有的边数”。不连通时边数最多的情形是 6 个顶点构成完全图而剩下 1 个孤立点，共 $\\frac{6 \\times 5}{2} = 15$ 条边。再加 1 条边（$15 + 1 = 16$）就必然连通，故选 C。A 是连通的最小可能边数（树），不是“保证”连通的边数；D 是 7 阶完全图的边数，要求过高。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q003",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 3,
+    "stem": "What are the increments (增量) adopted in the first and second passes, respectively, when performing Merge sort on the initial sequence (初始序列) {8, 3, 9, 11, 2, 1, 4, 7, 5, 10, 6} to generate the sequence {1, 3, 7, 5, 2, 6, 4, 9, 11, 10, 8} after first pass and generate the sequence {1, 2, 6, 4, 3, 7, 5, 8, 11, 10, 9} after the second pass. ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "3, 1"
+      },
+      {
+        "key": "B",
+        "text": "3, 2"
+      },
+      {
+        "key": "C",
+        "text": "5, 2"
+      },
+      {
+        "key": "D",
+        "text": "5, 3"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "5, 3",
+    "translation": "",
+    "explanation": "题干中按增量分组、每组直接插入的过程是希尔排序（卷面“Merge sort”疑为笔误，照录原文）。验证：取增量 5 对初始序列分组插入排序，下标 0、5、10 上的 8、1、6 变为 1、6、8，下标 2、7 上的 9、7 变为 7、9，下标 3、8 上的 11、5 变为 5、11，下标 4、9 上的 2、10 不变，得到 {1, 3, 7, 5, 2, 6, 4, 9, 11, 10, 8}，与第一趟结果一致，故第一趟增量为 5，排除 A、B。再取增量 3：下标 0、3、6、9 上的 1、5、4、10 变为 1、4、5、10，下标 1、4、7、10 上的 3、2、9、8 变为 2、3、8、9，下标 2、5、8 上的 7、6、11 变为 6、7、11，得到 {1, 2, 6, 4, 3, 7, 5, 8, 11, 10, 9}，与第二趟结果一致，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q004",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 4,
+    "stem": "Given pseudo code of Dijkstra's Algorithm\n```\n1. //Initialise single source(G,s)\n2. S=∅\n3. Q=V[G]\n4. While Q != ∅\n5.     Do u=extract-min(Q)\n6.         S=S union {u}\n7.         For each vertex v in adj[u]\n8.             Do relax(u,v,w)\n```\nWhat happens when while loop in line 4 is changed to while Q>1? ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "While loop gets executed for v times"
+      },
+      {
+        "key": "B",
+        "text": "While loop gets executed for v-1 times"
+      },
+      {
+        "key": "C",
+        "text": "While loop gets executed only once"
+      },
+      {
+        "key": "D",
+        "text": "While loop does not get executed"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "While loop gets executed for v-1 times",
+    "translation": "",
+    "explanation": "原循环条件 `Q != ∅` 会把 $v$ 个顶点逐个取出，执行 $v$ 次。改为 `Q>1`（即 $|Q|>1$）后，当集合中只剩最后一个顶点时循环即停止，共执行 $v-1$ 次；此时最后一个顶点的最短距离其实已经确定，不影响正确性。故选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q005",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 5,
+    "stem": "For a given directed graph (有向图) G = (V, E), where vertices V={V0, V1, V2, V3}, edges E={<V0, V1>, <V0, V2>, <V0, V3>, <V1, V3>}. How many different sequences are generated after performing DFS (depth first search) for the graph, starting from V0. ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "5"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "5",
+    "translation": "",
+    "explanation": "从 V0 出发，邻接点 V1、V2、V3 的访问顺序有 6 种排列，但 V1 的子树恒包含 V3（V1→V3），因此 V1 在前、V3 紧随其后的两种排列（V1、V2、V3 和 V1、V3、V2）产生同一序列 V0、V1、V3、V2。其余 4 种排列各产生不同序列：V0、V2、V1、V3，V0、V2、V3、V1，V0、V3、V1、V2，V0、V3、V2、V1。去重后共 5 种不同序列，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q006",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 6,
+    "stem": "Complete the program. ( )\n```\nn=rows[W]\nD(0)=W\nfor k=1 to n\ndo for i=1 to n\ndo for j=1 to n\ndo _______________\nreturn D(n)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "$dij(k)=min(dij(k-1), dik(k-1)-dkj(k-1))$"
+      },
+      {
+        "key": "B",
+        "text": "$dij(k)=max(dij(k-1), dik(k-1)-dkj(k-1))$"
+      },
+      {
+        "key": "C",
+        "text": "$dij(k)=min(dij(k-1), dik(k-1)+dkj(k-1))$"
+      },
+      {
+        "key": "D",
+        "text": "$dij(k)=max(dij(k-1), dik(k-1)+dkj(k-1))$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$dij(k)=min(dij(k-1), dik(k-1)+dkj(k-1))$",
+    "translation": "",
+    "explanation": "这是弗洛伊德（Floyd）算法求所有点对最短路径，$d_{ij}(k)$ 表示只允许经过前 $k$ 个顶点时从 $i$ 到 $j$ 的最短距离。递推关系是“不经过 $k$”与“经过 $k$”（两段距离相加）二者取小，即 $d_{ij}(k)=\\min(d_{ij}(k-1), d_{ik}(k-1)+d_{kj}(k-1))$，故选 C。A、B 用减法不符合距离叠加；B、D 取大是求最长路的思想，不合题意。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q007",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 7,
+    "stem": "The minimum spanning trees generated from Prim and Kruskal algorithms are ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "same"
+      },
+      {
+        "key": "B",
+        "text": "different"
+      },
+      {
+        "key": "C",
+        "text": "maybe same or maybe different"
+      },
+      {
+        "key": "D",
+        "text": "incomparable"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "maybe same or maybe different",
+    "translation": "",
+    "explanation": "普里姆算法和克鲁斯卡尔算法都是正确的最小生成树算法，求出的总权值一定相等且最小。但当图的最小生成树不唯一时，两种算法按各自贪心顺序选边，得到的边集可能相同也可能不同，故选 C。A 过于绝对，B 与“都正确”矛盾，D 错误（两者都是最小生成树，完全可以比较）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q008",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 8,
+    "stem": "How many topological sequences for the following directed graph ( )\n![原卷附图](./banks/general/img/general-advanced-ds/exam-2021-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "5",
+    "translation": "",
+    "explanation": "图中 A→B→{C, D}，C→{E, F}，D→{E, G}，E→G，F→G。拓扑序列前两位必为 A、B。剩余 C、D、E、F、G 在约束 C 先于 E、F，D 先于 E、G，E、F 先于 G 下枚举：C、D 在前时 E、F 可交换得 2 种；D、C 在前时 E、F 可交换得 2 种；C、F 在前则后三位只能是 D、E、G，得 1 种。共 $2+2+1=5$ 种，故选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q009",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 9,
+    "stem": "What is the maximum number of comparisons for finding a nonexistent (不存在的) element in a sorted array containing 16 elements by using binary search. ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "5",
+    "translation": "",
+    "explanation": "对 16 个元素的有序数组做折半查找，判定树高度为 $\\lfloor \\log_2 16 \\rfloor + 1 = 5$。查找不存在的元素一定走到空指针（失败结点），最多比较次数等于树高，即 5 次，故选 B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q010",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 10,
+    "stem": "The maximum height for a three-order B tree containing 2047 keys is ( ) Note: leave not containing keys should be counted in the height of the tree.",
+    "options": [
+      {
+        "key": "A",
+        "text": "9"
+      },
+      {
+        "key": "B",
+        "text": "10"
+      },
+      {
+        "key": "C",
+        "text": "11"
+      },
+      {
+        "key": "D",
+        "text": "12"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "12",
+    "translation": "",
+    "explanation": "3 阶 B 树每个非根结点至少有 1 个关键字，含关键字层数为 $h'$ 的树最少有 $2^{h'} - 1$ 个关键字。$2047 = 2^{11} - 1$，故关键字层数最多为 11。按题注把不含关键字的失败层也计入高度，总高度为 $11 + 1 = 12$，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q011",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 11,
+    "stem": "Which sorting algorithm is unstable. ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bubble sort"
+      },
+      {
+        "key": "B",
+        "text": "Selection sort"
+      },
+      {
+        "key": "C",
+        "text": "Merge sort"
+      },
+      {
+        "key": "D",
+        "text": "Shell sort"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Shell sort",
+    "translation": "",
+    "explanation": "本题预期答案是希尔排序：希尔排序按增量分组跳跃式移动元素，相等元素的相对顺序可能被打乱，是典型的不稳定排序，故选 D。冒泡排序和归并排序是稳定的。说明：严格按“相等元素相对顺序是否保持不变”的定义，直接选择排序同样不稳定（如 5a、5b、2 会变成 2、5b、5a），本题 B、D 在严格意义下都成立，按考试的通常预期取 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q012",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 12,
+    "stem": "The difference between B trees and B+ trees is ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "Only B+ trees support sequential search (顺序查找)"
+      },
+      {
+        "key": "B",
+        "text": "Only B trees support sequential search"
+      },
+      {
+        "key": "C",
+        "text": "The root in both trees has two branches at least"
+      },
+      {
+        "key": "D",
+        "text": "All leaves in both trees are at the same level"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Only B+ trees support sequential search (顺序查找)",
+    "translation": "",
+    "explanation": "B+ 树的叶子结点用链表链接且包含全部关键字，天然支持顺序查找；B 树的关键字分散在各层、叶子无链接，不支持高效顺序查找，故选 A。B 正好说反。C 错误（只有一个结点时根可以没有分支）。D 是两者的共同点而非区别。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q013",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 13,
+    "stem": "Calculate the unsuccessful ASL (average searching length) for inserting keys 20, 30, 2, 13, 25, 24, 10, 9 in to a given empty hash table HT of 11 slots, using liner probing to resolve collisions. The hash function is H(K)=K%11. ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "15/8"
+      },
+      {
+        "key": "B",
+        "text": "16/8"
+      },
+      {
+        "key": "C",
+        "text": "30/11"
+      },
+      {
+        "key": "D",
+        "text": "31/11"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "31/11",
+    "translation": "",
+    "explanation": "按 $H(K)=K \\bmod 11$ 用线性探测插入：20→9，30→8，2→2，13→3，25→4，24→5，10→10，9→0（9、10 被占）。表为 0:9，2:2，3:13，4:25，5:24，8:30，9:20，10:10，其余空。查找失败的探测次数按槽位依次为 2、1、5、4、3、2、1、1、5、4、3，总和 31，平均 $31/11$，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q014",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 14,
+    "stem": "The following code shows finding the key x in the array A where n (n>1000) elements are listed in the ascending order\n```\nk=0;\nwhile(k<n && A[k]<x) k=k+3;\nif(k<n && A[k]==x) successful search;\nelse if(k-1<n && A[k-1]==x) successful search;\nelse if(k-2<n && A[k-2]==x) successful search;\nelse failed search;\n```\nComparing the above algorithm with the binary search algorithm, which one shows the fewer comparisons. ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "When x is near the beginning of the array"
+      },
+      {
+        "key": "B",
+        "text": "When x is near the end of the array"
+      },
+      {
+        "key": "C",
+        "text": "When x is in the middle of the array"
+      },
+      {
+        "key": "D",
+        "text": "When x is not in the array"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "When x is near the beginning of the array",
+    "translation": "",
+    "explanation": "该算法是步长为 3 的跳跃查找：先按步长 3 向前跳定位区间，再在区间内逐个比对，属于线性查找的变体，比较次数随目标位置线性增长。当 x 靠近数组头部时只需很少几次比较，少于折半查找约 $\\log_2 n$ 次的固定开销，故选 A。当 x 在中部、尾部或不存在时，约 $n/3$ 量级的跳跃比较远多于折半查找。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q015",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 15,
+    "stem": "What is the least number of probes (探测) for inserting K keys having the same hash value into the hash table by using linear probing ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "K-1"
+      },
+      {
+        "key": "B",
+        "text": "K"
+      },
+      {
+        "key": "C",
+        "text": "K+1"
+      },
+      {
+        "key": "D",
+        "text": "K(K+1)/2"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "K(K+1)/2",
+    "translation": "",
+    "explanation": "K 个同义词用线性探测依次插入，第 1 个探测 1 次，第 2 个探测 2 次，依此类推第 K 个探测 K 次，总探测次数恒为 $1+2+\\cdots+K = K(K+1)/2$。既然是确定的总数，“最少”也就是这个数，故选 D。A、B、C 都只够其中某一次插入，不合题意。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q016",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 16,
+    "stem": "Find the minimum spanning tree of the following graph using Kruskal's (克鲁斯卡尔) algorithm (starting from vertex 1). Please also list the edges according to the order where they are added to the MST (5 Points)\n![原卷附图](./banks/general/img/general-advanced-ds/exam-2021-02.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "依次加入边 (1,6)、(3,4)、(2,7)、(2,3)、(4,5)、(5,6)，最小生成树总权值 99。",
+    "translation": "",
+    "explanation": "图中 9 条边按权值从小到大为：(1,6)=10，(3,4)=12，(2,7)=14，(2,3)=16，(7,4)=18，(4,5)=22，(5,7)=24，(6,5)=25，(1,2)=28。克鲁斯卡尔算法依次考察：加入 (1,6)、(3,4)、(2,7)；(2,3) 连接两个不同连通分量 {2,7} 与 {3,4}，加入；(7,4) 两端已连通，跳过；(4,5) 把顶点 5 并入，加入；(5,7) 两端已连通，跳过；(6,5) 把 {1,6} 与其余连通分量合并，加入。此时 6 条边连通 7 个顶点，算法结束，总权值 $10+12+14+16+22+25=99$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q017",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 17,
+    "stem": "Use closed hashing with double hashing to resolve collisions, and insert the following keys into a hash table of thirteen slots (the slots are numbered 0 through 12). The hash functions to be used are H1 and Hi, defined below.\n```\nH1=RH(key)\nRH(key)=(7*key)%10+1\nHi=(H(i-1)+RH(key))%13\nKeys: 12, 23, 45, 57, 20, 03, 78, 31, 15, 36\n```\na) You should show the hash table after all ten keys have been inserted. Be sure to indicate how you are using H1 and Hi to do the hashing. (8 Points)\nb) Calculate Successful ASL (average searching length) (2 Points)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "a) 散列表为 1:20，2:23，3:36，4:03，5:12，6:45，7:78，8:31，10:57，12:15，其余槽空；b) 成功平均查找长度为 6/5。",
+    "translation": "",
+    "explanation": "先算每个关键字的 $RH=(7 \\times key) \\bmod 10+1$，即首次探测位置 $H_1$：12→5，23→2，45→6，57→10，20→1，03→2，78→7，31→8，15→6，36→3。03 的 $H_1=2$ 被 23 占据，按 $H_2=(2+2)\\bmod 13=4$ 存入 4 号槽；15 的 $H_1=6$ 被 45 占据，按 $H_2=(6+6)\\bmod 13=12$ 存入 12 号槽；其余关键字一次命中。最终 0、9、11 号槽为空。各关键字探测次数为 03 和 15 各 2 次、其余各 1 次，成功平均查找长度为 $(1 \\times 8 + 2 \\times 2)/10 = 12/10 = 6/5$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q018",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 18,
+    "stem": "Please describe the basic idea of the DFS (depth first searching) algorithm for a graph. Note: the graph is represented by the adjacent list. (5 points)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "从起点出发先访问再沿邻接表递归纵深搜索，不通则回溯换分支，要点如下。",
+    "translation": "",
+    "explanation": "深度优先搜索的基本思想：从起始顶点出发，访问它并标记为已访问，然后在它的邻接表中找第一个未访问的邻接点，递归地纵深搜索下去；当某顶点的邻接点全部访问过（走不通）时，回溯到上一个还有未访问邻接点的顶点继续搜索，直到与起点连通的所有顶点都被访问。若图不连通，则再从下一个未访问顶点开始重复上述过程。邻接表表示下，每个顶点的邻接点按链表顺序逐个尝试，算法可用递归或显式栈实现。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q019",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 19,
+    "stem": "For a sequence of keys 33, 58, 49, 11, 15, 69, 60, 16, what are the result of sorting those keys in ascending order using selection sort, quick sort (take the first element as the pivot), merge sort, shell sort (increment 增量 d1=3), and in-place (原地) heap sort, respectively, after one pass has completed. (10 points)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "一趟后结果依次为：选择排序 11, 58, 49, 33, 15, 69, 60, 16；快速排序 16, 15, 11, 33, 49, 69, 60, 58；归并排序 33, 58, 11, 49, 15, 69, 16, 60；希尔排序（d1=3）11, 15, 49, 33, 16, 69, 60, 58；堆排序 60, 58, 49, 16, 15, 11, 33, 69。",
+    "translation": "",
+    "explanation": "选择排序一趟把最小的 11 与首元素交换。快速排序以 33 为基准一趟划分，左边都小于 33，右边都大于 33，基准落到下标 3。归并排序一趟是两两归并：33、58 不变，49、11 变为 11、49，15、69 不变，60、16 变为 16、60。希尔排序增量 3 分三组插入：下标 0、3、6 上的 33、11、60 变为 11、33、60，下标 1、4、7 上的 58、15、16 变为 15、16、58，下标 2、5 上的 49、69 不变。堆排序先建成大顶堆 69, 58, 60, 16, 15, 49, 33, 11，再把堆顶 69 与末尾交换并调整前 7 个，得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q020",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 20,
+    "stem": "Given the following AOE graph representing a project, assume that any algorithm begins at vertex V1.\n![原卷附图](./banks/general/img/general-advanced-ds/exam-2021-03.webp)\na) Show the adjacent list corresponding to the given graph. (5 points)\nb) Show the critical path for completing the project. (5 points)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "a) 邻接表为 V1→(V2,a1)(V3,a2)(V5,a3)，V2→(V4,a4)(V3,a5)，V3→(V6,a7)(V5,a8)，V4→(V6,a6)，V5→(V7,a9)，V6→(V8,a10)(V7,a11)，V7→(V9,a12)，V8→(V9,a13)，V9 为空；b) 关键路径为 V1→V3→V5→V7→V9（活动 a2、a8、a9、a12），工程长度 16。",
+    "translation": "",
+    "explanation": "a) 按顶点编号顺序，每个顶点的出边按活动编号从小到大链接，即得上表。b) 事件最早发生时间为 ve：V1=0，V2=2，V3=5，V5=6，V4=5，V6=8，V7=12，V8=12，V9=16；最迟发生时间为 vl：V9=16，V8=14，V7=12，V6=9，V4=7，V5=6，V3=5，V2=3，V1=0。活动最早开始等于其起点 ve，最迟开始等于其终点 vl 减持续时间，二者相等的关键活动是 a2（V1→V3）、a8（V3→V5）、a9（V5→V7）、a12（V7→V9），连成关键路径，总长度 $5+1+6+4=16$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q021",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 21,
+    "stem": "Insert the keys 31, 41, 61, 63, 71, 79, 81 in the given order into an initially empty B-tree of order 3 (2-3 tree). Show the tree after each insertion. (10 Points)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "逐次插入结果如下，最终根为 [63]，左子树 [41] 带叶子 [31]、[61]，右子树 [79] 带叶子 [71]、[81]。",
+    "translation": "",
+    "explanation": "3 阶 B 树每结点至多 2 个关键字。插入 31 得 [31]；插入 41 得 [31 41]；插入 61 满而分裂，根为 [41]，叶子为 [31]、[61]；插入 63 得右叶 [61 63]；插入 71 使右叶 [61 63 71] 分裂，63 上升，根为 [41 63]，叶子为 [31]、[61]、[71]；插入 79 得右叶 [71 79]；插入 81 使右叶 [71 79 81] 分裂，79 上升使根 [41 63 79] 再分裂，63 成为新根。最终形态：根 [63]；左孩子 [41]，其下叶子 [31]、[61]；右孩子 [79]，其下叶子 [71]、[81]。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q022",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 22,
+    "stem": "Given the directed graph below, please generate the shortest path from vertex A to all the other vertices using Dijkstra (迪杰斯特拉) Algorithm. (Note: You need to give the detail of each step in the greedy selection process.) (10 points)\n![原卷附图](./banks/general/img/general-advanced-ds/exam-2021-04.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "贪心选点顺序为 A、B、C、E、F、D；最短距离为 B=20（A→B）、C=35（A→B→C）、E=40（A→B→C→E）、F=48（A→B→C→E→F）、D=51（A→B→C→E→D）。",
+    "translation": "",
+    "explanation": "图中边为 A→B=20，A→C=38，B→A=9，B→C=15，B→D=37，D→A=23，C→E=5，C→D=18，E→F=8，E→D=11，F→C=19，D→F=13。从 A 出发：第一步确定 B=20（经 A→B）；第二步经 B 松弛得 C=35、D=57，确定 C=35（A→B→C）；第三步经 C 得 E=40、D=53，确定 E=40；第四步经 E 得 F=48、D=51，确定 F=48；第五步确定 D=51（A→B→C→E→D）。每一步被确定的都是当前未确定顶点中距离最小者，符合贪心选择过程。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2021-q023",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2021",
+    "groupTitle": "2021年真题（B卷）",
+    "numberInGroup": 23,
+    "stem": "Write a Merge Sort algorithm for merging k (k>2) sorted linked lists and return it as one sorted list in an ascending order.\nExample:\nInput: [1->4->5>; 1->3->4>; 2->6>]\nOutput: 1->1->2->3->4->4->5->6\na) Please describe the basic idea of your algorithm. (You may use English, Chinese or pseudo code to describe the algorithm) (3 Points)\nb) Please write down the C or C++ codes for a solution (Provide comments if necessary). (7 Points)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "a) 用小顶堆每次取 k 个表头最小者摘链，或两两归并分治；b) 以下堆解法 C++ 参考代码。",
+    "translation": "",
+    "explanation": "```cpp\nstruct ListNode {\n    int val;\n    ListNode *next;\n};\n\n// 合并k个升序链表：小顶堆每次取最小表头\nListNode* mergeKLists(vector<ListNode*> &lists) {\n    struct Cmp { // 堆顶为值最小的结点\n        bool operator()(ListNode *a, ListNode *b) {\n            return a->val > b->val;\n        }\n    };\n    priority_queue<ListNode*, vector<ListNode*>, Cmp> pq;\n    for (auto h : lists) // 各非空表头入堆\n        if (h) pq.push(h);\n    ListNode dummy(0), *tail = &dummy; // 哑头收集结果\n    while (!pq.empty()) {\n        ListNode *p = pq.top(); pq.pop(); // 取最小者\n        tail->next = p; tail = p;          // 摘链到结果尾\n        if (p->next) pq.push(p->next);     // 同表后继入堆\n    }\n    return dummy.next;\n}\n```\n\na) 基本思想：k 个链表各自有序，可把 k 个表头放入小顶堆，每次取出堆顶（全局最小）摘到结果链表尾部，再把该结点的后继入堆，重复直到堆空；每个结点恰好入堆出堆一次。时间复杂度为 $O(N \\log k)$（N 为总结点数），空间为堆的 $O(k)$。也可以两两归并分治实现，复杂度相同。b) 上述代码用优先队列实现该思想：先把所有非空表头入堆，循环取堆顶续到哑头之后并压入其后继，最终返回哑头之后即为合并好的升序链表；对题示例输出 1->1->2->3->4->4->5->6。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2021.md",
+      "group": "2021年真题（B卷）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q001",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 1,
+    "stem": "If one directed graph has 10 vertices and 16 edges, then there are ( ) zeros in its adjacency matrix.",
+    "options": [
+      {
+        "key": "A",
+        "text": "16"
+      },
+      {
+        "key": "B",
+        "text": "32"
+      },
+      {
+        "key": "C",
+        "text": "84"
+      },
+      {
+        "key": "D",
+        "text": "68"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "84",
+    "translation": "",
+    "explanation": "有向图的邻接矩阵是 $10 \\times 10$ 共 100 个元素，其中 16 条边对应 16 个 1，其余 $100 - 16 = 84$ 个全为 0，故选 C。B 是把每条边按无向图计两次再减的误算，D 无依据。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q002",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 2,
+    "stem": "In the queue-based BFS (Breath-First Search) process for a graph with n vertices, each vertex will enter the queue at most ( ) times.",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "n"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "1",
+    "translation": "",
+    "explanation": "基于队列的广度优先搜索中，顶点入队的同时就标记为已访问，此后即使再被发现也不会重复入队，因此每个顶点至多入队一次，故选 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q003",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 3,
+    "stem": "For a B+ tree that can contain a maximum of 9 pointers in a node, what is the minimum number of keys in a leaf? ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "6"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "4",
+    "translation": "",
+    "explanation": "结点至多 9 个指针即 9 阶 B+ 树，非根结点至少有 $\\lceil 9/2 \\rceil = 5$ 个分支，叶子最少关键字数为分支数下限减 1，即 $5 - 1 = 4$，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q004",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 4,
+    "stem": "What is the pseudo code to compute the shortest path in Dijkstra's algorithm? ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "`if(!T[w].Known) if(T[v].Dist + C(v,w) < T[w].Dist) { Decrease(T[w].Dist to T[v].Dist + C(v,w)); T[w].path = v; }`"
+      },
+      {
+        "key": "B",
+        "text": "`if(T[w].Known) if(T[v].Dist + C(v,w) < T[w].Dist) { Increase(T[w].Dist to T[v].Dist + C(v,w)); T[w].path = v; }`"
+      },
+      {
+        "key": "C",
+        "text": "`if(!T[w].Known) if(T[v].Dist + C(v,w) > T[w].Dist) { Decrease(T[w].Dist to T[v].Dist + C(v,w)); T[w].path = v; }`"
+      },
+      {
+        "key": "D",
+        "text": "`if(T[w].Known) if(T[v].Dist + C(v,w) < T[w].Dist) { Increase(T[w].Dist to T[v].Dist); T[w].path = v; }`"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "对未确定顶点用更小值松弛（Decrease）并记录前驱",
+    "translation": "",
+    "explanation": "迪杰斯特拉算法的松弛只针对尚未确定的顶点（`!T[w].Known`），当经由 v 的新路径更短（`< T[w].Dist`）时减小其距离并记前驱为 v，这正是 A。B、D 对已确定顶点操作且用 Increase 增大距离，方向全错；C 把比较写成大于，会用更长的路替换短路，故都不对。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q005",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 5,
+    "stem": "Topological sort can be applied to which of the following graphs? ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "Undirected Cyclic Graphs"
+      },
+      {
+        "key": "B",
+        "text": "Directed Cyclic Graphs"
+      },
+      {
+        "key": "C",
+        "text": "Undirected Acyclic Graphs"
+      },
+      {
+        "key": "D",
+        "text": "Directed Acyclic Graphs"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "Directed Acyclic Graphs",
+    "translation": "",
+    "explanation": "拓扑排序要求顶点间有先后约束且无环，只能用于有向无环图，故选 D。有环的图（A、B）不存在拓扑序列；无向图（C）的边没有方向，不讨论拓扑排序。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q006",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 6,
+    "stem": "Complete the given snippet of code for the adjacency list representation of a weighted directed graph. ( )\n```\nclass neighbor{\nint vertex, weight;\n____ next;    }\nclass vertex{\nstring name;\n_____ adjlist;   }\nvertex adjlists[101];\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "vertex, vertex"
+      },
+      {
+        "key": "B",
+        "text": "neighbor, vertex"
+      },
+      {
+        "key": "C",
+        "text": "neighbor, neighbor"
+      },
+      {
+        "key": "D",
+        "text": "vertex, neighbor"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "neighbor, neighbor",
+    "translation": "",
+    "explanation": "邻接表用邻居结点链表表示出边：`neighbor` 的 `next` 指向下一个邻居结点，`vertex` 的 `adjlist` 是邻居链表的表头，两处类型都是 `neighbor`，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q007",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 7,
+    "stem": "What is the running time of the Floyd Warshall Algorithm? ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "O(n3)"
+      },
+      {
+        "key": "B",
+        "text": "O(n2)"
+      },
+      {
+        "key": "C",
+        "text": "O(log n)"
+      },
+      {
+        "key": "D",
+        "text": "O(n)"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "O(n3)",
+    "translation": "",
+    "explanation": "弗洛伊德算法是中间点 k、外层 i、内层 j 的三重循环，每层 $n$ 次，时间复杂度为 $O(n^3)$，故选 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q008",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 8,
+    "stem": "What are the keys in the rightmost leaf node in the following B-tree of order 3 after inserting key 53 ( )\n![原卷附图](./banks/general/img/general-advanced-ds/exam-2020-01.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "52 53"
+      },
+      {
+        "key": "B",
+        "text": "53"
+      },
+      {
+        "key": "C",
+        "text": "50 52"
+      },
+      {
+        "key": "D",
+        "text": "50 52 53"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "53",
+    "translation": "",
+    "explanation": "3 阶 B 树每结点至多 2 个关键字。53 应插入最右叶子 [50 52]，变成 [50 52 53] 后上溢分裂：中间关键字 52 上升到父结点 [48]，该叶分裂为 [50] 和 [53]，最右叶子只剩 53，故选 B。D 是分裂前中间态，不是最终结果。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q009",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 9,
+    "stem": "Suppose we're debugging a quicksort implementation that is supposed to sort an array in ascending order. After the first partition step has been completed, the contents of the array are in the following order:\n3 9 1 14 17 24 22 20\nWhich of the following statements is correct about the partition step? ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "The pivot could have been either 14 or 17"
+      },
+      {
+        "key": "B",
+        "text": "The pivot could have been 14, but could not have been 17"
+      },
+      {
+        "key": "C",
+        "text": "The pivot could have been 17, but could not have been 14"
+      },
+      {
+        "key": "D",
+        "text": "Neither 14 nor 17 could have been the pivot"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "The pivot could have been either 14 or 17",
+    "translation": "",
+    "explanation": "一趟划分后基准应落在最终位置，即左边都比它小、右边都比它大。14 处在下标 3，左边 3、9、1 都小于 14，右边 17、24、22、20 都大于 14，可以是基准；17 处在下标 4，左边 3、9、1、14 都小于 17，右边 24、22、20 都大于 17，也可以是基准。故两者皆有可能，选 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q010",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 10,
+    "stem": "Let P be a quick sort program to sort numbers in ascending order using the first element as the pivot. Let t1 and t2 be the number of comparisons made by P for the input [1 2 3 4 5] and [4 1 5 3 2] respectively. Which one of the following holds? ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "t1=5"
+      },
+      {
+        "key": "B",
+        "text": "t1<t2"
+      },
+      {
+        "key": "C",
+        "text": "t1>t2"
+      },
+      {
+        "key": "D",
+        "text": "t1=t2"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "t1>t2",
+    "translation": "",
+    "explanation": "以首元素为基准，[1 2 3 4 5] 每次划分都最不平衡，比较次数为 $4+3+2+1=10$，即 $t_1=10$，A 错误。对 [4 1 5 3 2]：基准 4 比较 4 次分成 [1 3 2] 和 [5]；[1 3 2] 以 1 为基准比较 2 次；[3 2] 以 3 为基准比较 1 次，$t_2=4+2+1=7$。$t_1=10>7=t_2$，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q011",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 11,
+    "stem": "The height of 2-3 tree with n elements is ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "between (n/2) and (n/3)"
+      },
+      {
+        "key": "B",
+        "text": "(n/6)"
+      },
+      {
+        "key": "C",
+        "text": "between (n) and log2(n + 1)"
+      },
+      {
+        "key": "D",
+        "text": "between log3(n + 1) and log2(n + 1)"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "between log3(n + 1) and log2(n + 1)",
+    "translation": "",
+    "explanation": "2-3 树是平衡的：全为 3 结点时高度最低，约为 $\\log_3(n+1)$；全为 2 结点时高度最高，约为 $\\log_2(n+1)$。故高度介于两者之间，选 D。A、B、C 给出线性高度，违背了 2-3 树的平衡性。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q012",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 12,
+    "stem": "For an undirected graph with n vertices and e edges, the sum of the degree of each vertex is equal to ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "2n"
+      },
+      {
+        "key": "B",
+        "text": "(2n-1)/2"
+      },
+      {
+        "key": "C",
+        "text": "2e"
+      },
+      {
+        "key": "D",
+        "text": "(e2)/2"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "2e",
+    "translation": "",
+    "explanation": "无向图中每条边给它的两个端点各贡献 1 度，所有顶点度数之和等于边数的两倍，即 $2e$，故选 C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q013",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 13,
+    "stem": "Consider the given graph\n![原卷附图](./banks/general/img/general-advanced-ds/exam-2020-02.webp)\nWhat is the weight of the minimum spanning tree using the Kruskal's algorithm? ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "24"
+      },
+      {
+        "key": "B",
+        "text": "53"
+      },
+      {
+        "key": "C",
+        "text": "48"
+      },
+      {
+        "key": "D",
+        "text": "39"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "39",
+    "translation": "",
+    "explanation": "图中边按权值从小到大为：A-D=5，C-E=5，D-F=6，A-B=7，B-E=7，B-C=8，F-E=8，D-B=9，E-G=9，F-G=11，D-E=15。克鲁斯卡尔算法依次加入 A-D、C-E、D-F、A-B；B-E 连接 {A,B,D,F} 与 {C,E}，加入；B-C、F-E、D-B 两端已连通，跳过；E-G 把 G 并入，加入。6 条边权值和为 $5+5+6+7+7+9=39$，故选 D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q014",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 14,
+    "stem": "For a given sequence of unsorted 3000 elements, which of following methods is the best for obtaining the largest 10 elements as quickly as possible? ( )",
+    "options": [
+      {
+        "key": "A",
+        "text": "Heap sort"
+      },
+      {
+        "key": "B",
+        "text": "Quick sort"
+      },
+      {
+        "key": "C",
+        "text": "Radix sort"
+      },
+      {
+        "key": "D",
+        "text": "Bubble sort"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "Heap sort",
+    "translation": "",
+    "explanation": "从 3000 个无序元素中取最大的 10 个，用堆排序思想建堆后输出 10 次堆顶（或维护 10 个元素的小顶堆），只需 $O(n + k \\log n)$，远快于整体排序，故选 A。快速排序要整体排序，基数排序不适合一般比较场景且常数大，冒泡排序最慢。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q015",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 15,
+    "stem": "For the given hash table, in what location will the element 58 be hashed using linear probing hash(x) = x mod 10 ? ( )\n| 槽位 | 内容 |\n| --- | --- |\n| 0 | 49 |\n| 1 |  |\n| 2 |  |\n| 3 |  |\n| 4 |  |\n| 5 |  |\n| 6 |  |\n| 7 |  |\n| 8 | 18 |\n| 9 | 89 |",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "1",
+    "translation": "",
+    "explanation": "$hash(58) = 58 \\bmod 10 = 8$，8 号槽已有 18；线性探测往后，9 号槽已有 89；再往后绕到 0 号槽，已有 49；继续到 1 号槽为空，故 58 存入 1 号槽，选 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q016",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 16,
+    "stem": "Find the minimum spanning tree of the following graph using Prim's algorithm (starting from vertex a). Please also list the edges according to the order where they are added to the MST (10 Points)\n![原卷附图](./banks/general/img/general-advanced-ds/exam-2020-03.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "依次加入边 (a,c)、(c,f)、(f,b)、(a,d)、(d,g)、(b,e)，最小生成树总权值 71。",
+    "translation": "",
+    "explanation": "从 a 出发：候选边 a-b=12、a-d=13、a-c=8，加入 (a,c)；连通集 {a,c} 的出边中 c-f=2 最小，加入 (c,f)；连通集 {a,c,f} 的出边中 f-b=7 最小，加入 (f,b)；连通集 {a,b,c,f} 的出边只有 a-d=13 和 b-e=32，加入 (a,d)；连通集 {a,b,c,d,f} 的出边中 d-g=9 最小，加入 (d,g)；最后加入 (b,e)=32。全树连通，总权值 $8+2+7+13+9+32=71$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q017",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 17,
+    "stem": "Given the directed graph below, produce the shortest path from vertex V0 to all the other vertices using Dijkstra's Algorithm. (10 points)\n![原卷附图](./banks/general/img/general-advanced-ds/exam-2020-04.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "贪心选点顺序为 V0、V1、V3、V2、V4；最短距离为 V1=10（V0→V1）、V3=30（V0→V3）、V2=50（V0→V3→V2）、V4=60（V0→V3→V2→V4）。",
+    "translation": "",
+    "explanation": "图中边为 V0→V1=10，V0→V3=30，V0→V4=100，V1→V2=50，V3→V4=60，V3→V2=20，V2→V4=10。从 V0 出发先确定 V1=10；经 V1 得 V2=60，再确定 V3=30；经 V3 把 V4 更新为 90、V2 更新为 50，确定 V2=50；经 V2 把 V4 更新为 60，最后确定 V4=60。各顶点路径如上，其中到 V4 的最短路为 V0→V3→V2→V4。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q018",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 18,
+    "stem": "For a sequence of keys 66, 77, 11, 88, 99, 22, 33, 44, 55, what will be the result of sorting in ascending order using selection sort, quick sort (take the first element as the pivot), merge sort, shell sort (increment 增量 d1=3), and heap sort after one pass has completed, respectively. (10 points)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "一趟后结果依次为：选择排序 11, 77, 66, 88, 99, 22, 33, 44, 55；快速排序 55, 44, 11, 33, 22, 66, 99, 88, 77；归并排序 66, 77, 11, 88, 22, 99, 33, 44, 55；希尔排序（d1=3）33, 44, 11, 66, 77, 22, 88, 99, 55；堆排序 88, 77, 33, 66, 55, 22, 11, 44, 99。",
+    "translation": "",
+    "explanation": "选择排序一趟把最小的 11 换到首位。快速排序以 66 为基准一趟划分，左边 55、44、11、33、22 都小于 66，右边 99、88、77 都大于 66，基准落下标 5。归并排序一趟两两归并：99、22 变为 22、99，其余各对不变，末尾 55 单独成组。希尔排序增量 3 分三组插入：下标 0、3、6 上的 66、88、33 变为 33、66、88，下标 1、4、7 上的 77、99、44 变为 44、77、99，下标 2、5、8 上的 11、22、55 不变。堆排序先建成大顶堆 99, 88, 33, 66, 77, 22, 11, 44, 55，再把堆顶 99 与末尾交换并调整前 8 个，得上式。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q019",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 19,
+    "stem": "Assume a weighted directed graph G has 6 vertexes {v0, v1, v2, v3, v4, v5}, its Adjacency Matrix is\n```\nv0  v1  v2  v3  v4  v5\nv0 [   0   7  ∞   2  ∞  60 ]\nv1 [  ∞   0  ∞  ∞   6  ∞ ]\nv2 [  ∞  ∞   0  ∞  ∞  ∞ ]\nv3 [  ∞  ∞  ∞   0  12  15 ]\nv4 [  ∞  ∞  25  ∞   0  ∞ ]\nv5 [  ∞  ∞  10  ∞   1   0 ]\n```\nDraw the weighted directed graph G according to its adjacency matrix. (5 points)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "图共 9 条有向边：v0→v1=7，v0→v3=2，v0→v5=60，v1→v4=6，v3→v4=12，v3→v5=15，v4→v2=25，v5→v2=10，v5→v4=1。",
+    "translation": "",
+    "explanation": "邻接矩阵中非对角、非无穷的元素即为有向边：逐行读出 v0 的 3 条出边（到 v1、v3、v5），v1 到 v4，v3 到 v4、v5，v4 到 v2，v5 到 v2、v4，按权值连线即得所求加权有向图；v2 没有出边。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q020",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 20,
+    "stem": "Given the following graph, find a valid topological ordering of the nodes. Assume that any algorithm begins at node A. (5 Points)\n![原卷附图](./banks/general/img/general-advanced-ds/exam-2020-05.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "一个合法的拓扑序列是 A、B、E、C、D。",
+    "translation": "",
+    "explanation": "图中边为 A→B=5，A→D=10，A→E=6，B→D=3，E→C=4，C→D=0。从 A 开始：A 无前驱先输出；此时 B、E 均可取，先取 B；再取 E；E 之后 C 就绪，取 C；最后 D 的三个前驱 A、B、C 都已输出，取 D。A、E、B、C、D 同样合法，任写一种即可。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q021",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 21,
+    "stem": "Insert the keys 68,54,82,35,75,90,103,22 in the given order into an initially empty B-tree of order 3 (2-3 tree)\na) show the tree after insertion. (5 Points)\nb) show the tree after deletion of keys 22 and 75 in turn (依次). (5 Points)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "a) 插入后根为 [68]，左孩子 [35] 带叶子 [22]、[54]，右孩子 [82] 带叶子 [75]、[90 103]；b) 依次删除 22、75 后根为 [68]，左叶 [35 54]，右孩子 [90] 带叶子 [82]、[103]。",
+    "translation": "",
+    "explanation": "a) 3 阶 B 树每结点至多 2 个关键字：68、54、82 插入后分裂，根 [68]，叶子 [54]、[82]；35 入左叶得 [35 54]；75 入右叶得 [75 82]；90 使右叶分裂，82 上升，根为 [68 82]；103 入右叶得 [90 103]；22 使左叶分裂，35 上升使根 [35 68 82] 再分裂，68 成新根，即得 a) 形态。b) 删 22 使其叶变空，兄弟 [54] 无多余关键字，与父关键字 35 合并为叶 [35 54]，中间层 [35] 消失；再删 75 使其叶变空，兄弟 [90 103] 出借：父关键字 82 下移，90 上升，叶变为 [82]、[103]，即得 b) 形态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q022",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 22,
+    "stem": "Suppose a hash table that has 13 positions indexed from 0 to 12, hash function h(key)=key%13. Utilize the closed hashing to solve the collisions. According to the keys to build a hash table. Keys: 19, 1, 23, 14, 55, 20, 27, 84.\na) You should show the hash table by utilizing a linear probing (6 points)\nb) Calculate the ASL of successful searching and unsuccessful searching, respectively (4 Points)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "a) 散列表为 1:1，2:14，3:55，4:27，6:19，7:20，8:84，10:23，其余槽空；b) 成功平均查找长度为 7/4，失败平均查找长度为 30/13。",
+    "translation": "",
+    "explanation": "a) 按 $h=key \\bmod 13$ 线性探测插入：19→6，1→1，23→10，14 的 1 被占改入 2，55→3，20→7，27 的 1、2、3 被占改入 4，84 的 6、7 被占改入 8。0、5、9、11、12 号槽为空。b) 各关键字探测次数为 27 用 4 次、84 用 3 次、14 用 2 次、其余各 1 次，成功平均为 $(1+1+1+2+1+1+4+3)/8 = 14/8 = 7/4$；按槽位统计失败探测次数为 1、5、4、3、2、1、4、3、2、1、2、1、1，总和 30，失败平均为 $30/13$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-exam-2020-q023",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-exam-2020",
+    "groupTitle": "2020年期末（C卷）",
+    "numberInGroup": 23,
+    "stem": "The following is a recursive function to traverse a graph:\n```\nvoid DFS(Graph& G, int v) {   // Recursive depth first search\n{ G.Mark[v] = VISITED; }  // Mark v as VISITED\nVisit(G,v);               // visit vertex v\nfor (Edge e = G.FirstEdge(v); G.IsEdge(e); e = G.NextEdge(e))\n//each unvisited vertex adjacent to vertex v\nif (G.Mark[G.ToVertex(e)] == UNVISITED)\nDFS(G, G.ToVertex(e));\n}\n```\nTo convert an inherently recursive procedure to an iterative one,\na) please describe the basic idea of your algorithm. (You may use English, Chinese or pseudo code to describe the algorithm) (3 Points)\nb) please write down the C or C++ codes for an iterative solution of traversing a graph using depth first search (Provide comments if necessary). (7 Points)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "a) 用显式栈模拟递归：起点入栈，循环取栈顶访问并把未访问邻接点压栈；b) 以下迭代版 C++ 参考代码。",
+    "translation": "",
+    "explanation": "```cpp\n// 迭代版深度优先搜索：显式栈模拟递归\nvoid DFS_iter(Graph &G, int v) {\n    auto &mark = G.Mark;  // 标记数组引用：入栈即标记\n    stack<int> st;        // 显式栈代替递归工作栈\n    st.push(v);           // 起点入栈\n    mark[v] = VISITED;    // 避免重复入栈\n    while (!st.empty()) {\n        int u = st.top(); st.pop(); // 取栈顶访问\n        Visit(G, u);\n        // 邻接点逆序入栈，使访问顺序与递归版一致\n        for (Edge e = G.LastEdge(u); G.IsEdge(e); e = G.PrevEdge(e)) {\n            int w = G.ToVertex(e);\n            if (mark[w] == UNVISITED) {\n                mark[w] = VISITED;\n                st.push(w);\n            }\n        }\n    }\n}\n```\n\na) 基本思想：递归的深度优先搜索依赖系统栈回溯，改迭代只需自建一个栈：把起点压栈并标记；循环弹出栈顶访问，再把它的未访问邻接点压栈；栈空时遍历结束。压栈时立即标记可防止同一顶点重复入栈；邻接点按逆序压栈能得到与递归版相同的访问顺序。b) 上述代码实现该思想：先处理起点入栈，循环中取栈顶访问并扩展邻接点，注释标明了标记时机与逆序压栈两处关键点；若图不连通，对每个未访问顶点各调用一次即可。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年期末（C卷）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-hw-exercises-q001",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-hw-exercises",
+    "groupTitle": "上机作业（3次）",
+    "numberInGroup": 1,
+    "stem": "Europe by Rail. The program calculates the cheapest route between two cities in a mock European rail system. A weighted graph is constructed to represent rail services to and from European cities. Each service from a city has an associated destination city, a fee (in Euros), and a distance (in kilometers). The file services.txt contains the data for the available services. The program processes user input of a source city and a destination city, then displays the cheapest route from the source city to the destination city, with the total cost and total distance for the route.\nThe pseudocode of Dijkstra can be as follows:\n```\nDijkstra(graph digraph, node first)\nFor all nodes v of the graph\ncurrDist(v)=INFINITY;\ncurrDist(first)=0;\ntoBechecked = all the nodes;\nwhile toBechecked is not empty\nv = the node with minimum currDist in toBechecked;\nremove v from toBechecked;\nfor every u that adjoins v in toBechecked\nif currDist(u)> currDist(v)+weight(edge(vu))\ncurrDist(u)= currDist(v)+weight(edge(vu));\npredecessor(u)=v;\n```\nTo be more efficient, toBecheck is better to be a heap. Tasks: the construction of a graph; the implementation of Dijkstra's shortest path algorithm; calculate the shortest path between two cities.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下参考实现要点：读 services.txt 建加权图，用堆优化的迪杰斯特拉算法按费用求最短路并回溯输出路径、总费用与总里程。",
+    "translation": "",
+    "explanation": "```cpp\n// 图结点：每个城市保存邻接表（目的地，费用，里程）\nstruct Edge { int to; int fee; int dist; };\n\n// 堆优化Dijkstra：按费用求源点到各城市的最短路\nvoid dijkstra(const vector<vector<Edge>> &g, int src,\n              vector<int> &fee, vector<int> &pre) {\n    const int INF = 1e9;\n    fee.assign(g.size(), INF);   // 最小费用初值无穷\n    pre.assign(g.size(), -1);    // 前驱用于回溯路径\n    fee[src] = 0;\n    using P = pair<int,int>;     // (费用, 城市)\n    priority_queue<P, vector<P>, greater<P>> pq;\n    pq.push({0, src});\n    while (!pq.empty()) {\n        auto [d, v] = pq.top(); pq.pop();\n        if (d != fee[v]) continue;      // 过期堆项跳过\n        for (auto e : g[v])             // 松弛每条出边\n            if (fee[e.to] > d + e.fee) {\n                fee[e.to] = d + e.fee;\n                pre[e.to] = v;\n                pq.push({fee[e.to], e.to});\n            }\n    }\n}\n```\n\n实现分三步：先逐行读 services.txt，把城市名映射为编号并建邻接表（每条服务记录目的地、费用、里程）；再以上述堆优化的迪杰斯特拉算法按费用求源点单源最短路，费用即边权；最后从终点沿前驱数组回溯得到城市序列，同时累加各段里程，输出路径、总费用与总里程。堆优化把每轮取最小值降到对数级，总复杂度为 $O(E \\log V)$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-exercises.md",
+      "group": "上机作业（3次）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-hw-exercises-q002",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-hw-exercises",
+    "groupTitle": "上机作业（3次）",
+    "numberInGroup": 2,
+    "stem": "Spellchecking. The program opens a word list text file given by a command line parameter and stores each word into a hash table. It then opens a file to spell check (also from the command line) and compares each word in the file against the words in the hash table. A word is misspelled if it does not exist in the hash table; the program displays the line number, the word, and a list of possible corrections. Possible corrections are generated by: transposing adjacent letters; removal of each letter; replacement of each letter; inserting any letter at any position.\nFiles in handout-files.zip: main.cpp, hashset.h, hashset.cpp, dictionary.h (class Dictionary inherits from class HashSet), wordlist.zip, test.txt. Tasks: complete class HashSet (search, insert, remove); complete class Dictionary constructor (loads the word list file into the dictionary); complete the hash function in dictionary.h; finish function check_spelling (use inherited search; generate corrections via create_suggestions).",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下参考实现要点：链地址散列表实现增删查，字典类继承散列集并加载词表，主程序逐词查表并对拼错词生成四类候选。",
+    "translation": "",
+    "explanation": "```cpp\n// 链地址散列集：search/insert/remove\nclass HashSet {\n    vector<list<string>> t; // 桶数组，链地址法处理冲突\n    hash<string> h;\npublic:\n    bool search(const string &key) { // 查到返回true\n        auto &b = t[h(key) % t.size()];\n        return find(b.begin(), b.end(), key) != b.end();\n    }\n    void insert(const string &key) { // 已存在则不重复插入\n        if (!search(key)) t[h(key) % t.size()].push_back(key);\n    }\n    void remove(const string &key) { // 删除对应结点\n        t[h(key) % t.size()].remove(key);\n    }\n};\n\n// 字典：继承散列集，构造时把词表全部装入\nclass Dictionary : public HashSet {\npublic:\n    Dictionary(const string &wordlist) {\n        ifstream fin(wordlist); string w;\n        while (fin >> w) insert(w);\n    }\n};\n```\n\n散列函数可取字符串多项式滚动散列再模桶数。check_spelling 逐行读待查文件，用 stringstream 分词：查表命中则正确，未命中则输出行号与该词，并调用 create_suggestions 按“相邻换位、删一字母、换一字母、插一字母”四类变形逐一查表，命中词表者即为候选纠正。提交 hashset.cpp、dictionary.h（含散列函数）、main.cpp 即可。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-exercises.md",
+      "group": "上机作业（3次）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-advanced-ds-hw-exercises-q003",
+    "category": "general-advanced-ds",
+    "groupId": "general-advanced-ds-hw-exercises",
+    "groupTitle": "上机作业（3次）",
+    "numberInGroup": 3,
+    "stem": "Stable vs. Non-Stable Sorting. A stable sort performs the same amount of work regardless of the data being sorted; a non-stable sort can vary significantly depending on the arrangement of data. Implement Bubblesort, Insertionsort, Selestsort and Shellsort, and complete the data initialization in main.cpp: consider the best case, worst case, and average case, and correspondingly generate the data (use the rand library function to generate random integers). A supplied main routine repeatedly initializes and sorts these arrays to demonstrate the runtime differences between the stable and non-stable sort algorithms. Submit main.cpp containing the sort functions and data initialization.",
+    "options": [],
+    "answerKey": "",
+    "answerText": "以下参考实现要点：实现四种排序并按最好、最坏、平均三种情形构造数据，用随机数生成器与计时对比验证稳定与非稳定之分。",
+    "translation": "",
+    "explanation": "```cpp\n// 四种排序（升序）：冒泡、插入、选择、希尔\nvoid bubbleSort(vector<int> &a) { // 相邻交换，小数前移\n    for (size_t i = 0; i < a.size(); i++)\n        for (size_t j = a.size() - 1; j > i; j--)\n            if (a[j] < a[j-1]) swap(a[j], a[j-1]);\n}\nvoid insertSort(vector<int> &a) { // 逐个插入有序前缀\n    for (size_t i = 1; i < a.size(); i++) {\n        int t = a[i], j = (int)i - 1;\n        while (j >= 0 && a[j] > t) { a[j+1] = a[j]; j--; }\n        a[j+1] = t;\n    }\n}\nvoid selectSort(vector<int> &a) { // 每趟选最小换到前面\n    for (size_t i = 0; i < a.size(); i++) {\n        size_t m = i;\n        for (size_t j = i + 1; j < a.size(); j++)\n            if (a[j] < a[m]) m = j;\n        swap(a[i], a[m]);\n    }\n}\nvoid shellSort(vector<int> &a) { // 缩小增量分组插入\n    for (size_t d = a.size()/2; d > 0; d /= 2)\n        for (size_t i = d; i < a.size(); i++) {\n            int t = a[i], j = (int)i - (int)d;\n            while (j >= 0 && a[j] > t) { a[j+d] = a[j]; j -= (int)d; }\n            a[j+d] = t;\n        }\n}\n// 数据初始化：最好取升序，最坏取降序，平均用rand随机\nvoid genData(vector<int> &a, int n, int mode) {\n    a.resize(n);\n    for (int i = 0; i < n; i++)\n        a[i] = (mode == 2) ? rand() : i; // 随机或升序\n    if (mode == 1) reverse(a.begin(), a.end()); // 降序\n}\n```\n\n按文档定义，选择排序三种情形工作量相同（恒为 $O(n^2)$ 比较），属于稳定排序；冒泡、插入、希尔排序的工作量随数据 arrangement 明显变化，属于非稳定排序。主程序对每种排序分别用升序（最好）、降序（最坏）、随机（平均）三组数据计时，即可演示稳定与非稳定排序的运行时间差异。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-exercises.md",
+      "group": "上机作业（3次）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

@@ -1,0 +1,1367 @@
+[
+  {
+    "id": "calculus2-final-2015-q001",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 1,
+    "stem": "曲面 $x^2+2y^2+3z=9$ 在点 $(1,1,2)$ 处的切平面方程是＿＿＿，法线方程是＿＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "切平面 $2x+4y+3z=12$；法线 $\\frac{x-1}{2}=\\frac{y-1}{4}=\\frac{z-2}{3}$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：梯度 $(2,4,3)$ 为法向量，即得切平面与法线方程。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第1页；参考解答 c2f15 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2015-q002",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 2,
+    "stem": "曲面 $x^2+2y^2+3z^2=6$ 在点 $P_0(1,1,1)$ 处指向外侧的单位法向量 $\\vec n=$＿＿＿，函数 $u(x,y,z)=x^2+2y^2+3z^2$ 在点 $P_0$ 沿方向 $\\vec n$ 的方向导数 $\\left.\\frac{\\partial u}{\\partial n}\\right|_{P_0}=$＿＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\vec n=\\frac{1}{\\sqrt{14}}(1,2,3)$；方向导数 $2\\sqrt{14}$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：梯度 $(2,4,6)$ 单位化（取外侧）得法向量；方向导数为梯度与该单位向量点积 $\\frac{28}{\\sqrt{14}}=2\\sqrt{14}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第1页；参考解答 c2f15 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2015-q003",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 3,
+    "stem": "函数 $f(x)=\\frac{1}{1+x}$ 在点 $x=1$ 处的幂级数为＿＿＿，收敛域为＿＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{2^{n+1}}(x-1)^n$；收敛域 $(-1,3)$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：$\\frac{1}{1+x}=\\frac{1}{2+(x-1)}=\\frac12\\sum_{n=0}^{\\infty}(-\\frac{x-1}{2})^n$，$|x-1|<2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第1页；参考解答 c2f15 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2015-q004",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 4,
+    "stem": "设函数 $f(x)=\\begin{cases}x^2,&0\\le x\\le\\frac12\\\\1-x,&\\frac12<x<1\\end{cases}$，函数 $f(x)$ 的正弦级数是 $\\sum_{n=1}^{\\infty}b_n\\sin n\\pi x$，$x\\in(-\\infty,+\\infty)$，其和函数是 $S(x)$，其中 $b_n=2\\int_0^1f(x)\\sin n\\pi x\\,\\mathrm dx$（$n=1,2,\\cdots$），则 $S(-\\frac12)=$＿＿＿，$S(9)=$＿＿＿。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$S(-\\frac12)=-\\frac38$，$S(9)=0$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：正弦级数对应奇延拓、周期 $2$。$f$ 在 $\\frac12$ 处跳跃，级数收敛于中点值 $\\frac38$；奇性给出 $S(-\\frac12)=-\\frac38$。$9$ 与 $1$ 等价，$S(1)=0$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第1页；参考解答 c2f15 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2015-q005",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 5,
+    "stem": "二次积分 $I=\\int_0^1\\mathrm dy\\int_y^1\\cos x^2\\,\\mathrm dx=$＿＿＿；曲线积分 $I=\\oint_L(x^2+\\sin y+\\sqrt{x^2+y^2})\\,\\mathrm ds=$＿＿＿，其中 $L$ 为圆周 $x^2+y^2=a^2$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac{\\sin1}{2}$；$\\pi a^3+2\\pi a^2$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：交换积分次序得 $\\int_0^1x\\cos x^2\\,\\mathrm dx=\\frac{\\sin1}{2}$。对称性得 $\\oint x^2\\,\\mathrm ds=\\pi a^3$，$\\oint\\sin y\\,\\mathrm ds=0$，$\\oint a\\,\\mathrm ds=2\\pi a^2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第1页；参考解答 c2f15 第1页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2015-q006",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 6,
+    "stem": "微分方程组 $\\begin{cases}y_1'=3y_1+4y_2\\\\y_2'=5y_1+2y_2\\end{cases}$ 的通解为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\begin{pmatrix}y_1\\\\y_2\\end{pmatrix}=c_1\\begin{pmatrix}1\\\\1\\end{pmatrix}e^{7x}+c_2\\begin{pmatrix}4\\\\-5\\end{pmatrix}e^{-2x}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\begin{pmatrix}y_1\\\\y_2\\end{pmatrix}=c_1\\begin{pmatrix}1\\\\-1\\end{pmatrix}e^{7x}+c_2\\begin{pmatrix}4\\\\-5\\end{pmatrix}e^{-2x}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\begin{pmatrix}y_1\\\\y_2\\end{pmatrix}=c_1\\begin{pmatrix}1\\\\-1\\end{pmatrix}e^{7x}+c_2\\begin{pmatrix}4\\\\5\\end{pmatrix}e^{-2x}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\begin{pmatrix}y_1\\\\y_2\\end{pmatrix}=c_1\\begin{pmatrix}1\\\\1\\end{pmatrix}e^{7x}+c_2\\begin{pmatrix}4\\\\5\\end{pmatrix}e^{-2x}$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\begin{pmatrix}y_1\\\\y_2\\end{pmatrix}=c_1\\begin{pmatrix}1\\\\1\\end{pmatrix}e^{7x}+c_2\\begin{pmatrix}4\\\\-5\\end{pmatrix}e^{-2x}$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：系数矩阵特征值为 $7,-2$，特征向量分别为 $(1,1)$ 与 $(4,-5)$，即得 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 6,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第2页；参考解答 c2f15 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2015-q007",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 7,
+    "stem": "设 $z=f(xy,\\frac12(x^2-y^2))$，其中 $f$ 具有二阶连续偏导数，则 $\\frac{\\partial^2z}{\\partial x\\partial y}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$xy(f_{11}''-f_{22}'')+f_1'+(x^2-y^2)f_{12}''$。"
+      },
+      {
+        "key": "B",
+        "text": "$xy(f_{11}''+f_{22}'')+f_1'+(x^2-y^2)f_{12}''$。"
+      },
+      {
+        "key": "C",
+        "text": "$xy(f_{11}''+f_{22}'')+f_1'+(x^2+y^2)f_{12}''$。"
+      },
+      {
+        "key": "D",
+        "text": "$xy(f_{11}''-f_{22}'')+f_1'+(x^2+y^2)f_{12}''$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$xy(f_{11}''-f_{22}'')+f_1'+(x^2-y^2)f_{12}''$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：$z_x=yf_1'+xf_2'$，再对 $y$ 求导并合并 $f_{12}''=f_{21}''$ 项即得 A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第2页；参考解答 c2f15 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2015-q008",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 8,
+    "stem": "向量场 $\\vec A(x,y,z)=(2x+y,2x-y,y-z)$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "既是无源场又是无旋场。"
+      },
+      {
+        "key": "B",
+        "text": "是无源场但不是无旋场。"
+      },
+      {
+        "key": "C",
+        "text": "是无旋场但不是无源场。"
+      },
+      {
+        "key": "D",
+        "text": "既不是无源场又不是无旋场。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "是无源场但不是无旋场。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：散度 $2-1-1=0$，故无源；旋度 $(1,0,1)\\ne0$，故不是无旋场。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第2页；参考解答 c2f15 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2015-q009",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 9,
+    "stem": "均匀锥面 $\\Sigma:z^2=x^2+y^2$，$0\\le z\\le1$ 的质心坐标是 $(0,0,\\bar z)$，则 $\\bar z=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac13$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac12$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac23$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac34$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\frac23$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：锥面面积元素 $\\mathrm dS=\\sqrt2\\,\\mathrm dx\\mathrm dy$，$\\bar z=\\frac{\\iint z\\,\\mathrm dS}{\\iint\\,\\mathrm dS}=\\frac{2\\sqrt2\\pi/3}{\\sqrt2\\pi}=\\frac23$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 9,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第2页；参考解答 c2f15 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2015-q010",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 10,
+    "stem": "设交错级数 $\\sum_{n=1}^{\\infty}(-1)^{n+1}u_n$ 条件收敛，其中 $u_n>0$，$n=1,2,\\cdots$，以下命题中正确的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sum_{n=1}^{\\infty}u_{2n-1}$ 收敛，$\\sum_{n=1}^{\\infty}u_{2n}$ 发散。"
+      },
+      {
+        "key": "B",
+        "text": "$\\sum_{n=1}^{\\infty}u_{2n-1}$ 发散，$\\sum_{n=1}^{\\infty}u_{2n}$ 收敛。"
+      },
+      {
+        "key": "C",
+        "text": "$\\sum_{n=1}^{\\infty}u_{2n-1}$ 和 $\\sum_{n=1}^{\\infty}u_{2n}$ 均收敛。"
+      },
+      {
+        "key": "D",
+        "text": "$\\sum_{n=1}^{\\infty}u_{2n-1}$ 和 $\\sum_{n=1}^{\\infty}u_{2n}$ 均发散。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$\\sum_{n=1}^{\\infty}u_{2n-1}$ 和 $\\sum_{n=1}^{\\infty}u_{2n}$ 均发散。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：若其中之一收敛，由 $\\sum(u_{2n-1}-u_{2n})$ 收敛推出另一个也收敛，进而绝对收敛，矛盾。故两者皆发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 10,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第2页；参考解答 c2f15 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2015-q011",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 11,
+    "stem": "求微分方程 $y''-5y'+6y=e^{2x}$ 的通解。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$y=c_1e^{2x}+c_2e^{3x}-xe^{2x}$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：特征根 $2,3$；$2$ 为单根，设特解 $y^*=Axe^{2x}$，代入得 $A=-1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 11,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "整理序号11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第2页；参考解答 c2f15 第2页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2015-q012",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 12,
+    "stem": "已知幂级数 $\\sum_{n=2}^{\\infty}(n^2-n)x^n$，求：1、收敛域；2、和函数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "收敛域 $(-1,1)$；和函数 $\\frac{2x^2}{(1-x)^3}$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：通项 $\\sim n^2x^n$，收敛半径 $1$，端点发散。和函数 $=x^2\\sum_{n=2}^{\\infty}n(n-1)x^{n-2}=\\frac{2x^2}{(1-x)^3}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 12,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第3页；参考解答 c2f15 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2015-q013",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 13,
+    "stem": "求曲面积分 $I=\\iint_\\Sigma\\frac{(xy^2+2xy)\\,\\mathrm dydz+(yz^2+xy)\\,\\mathrm dzdx+(x^2z+y)\\,\\mathrm dxdy}{x^2+y^2+z^2}$，其中 $\\Sigma$ 是下半球面 $z=-\\sqrt{1-x^2-y^2}$，取下侧。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac{2\\pi}{5}$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：在 $\\Sigma$ 上分母恒为 $1$。补圆盘 $z=0$ 用高斯公式：散度 $x^2+y^2+z^2+x+2y$ 在下半球积分为 $\\frac{2\\pi}{5}$，圆盘上积分为零。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 13,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第4页；参考解答 c2f15 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2015-q014",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 14,
+    "stem": "计算曲线积分 $I=\\oint_L\\frac{x\\,\\mathrm dy-y\\,\\mathrm dx}{a^2x^2+b^2y^2}$（$a,b>0$，$a\\ne b$），其中 $L$ 是以点 $(1,1)$ 为中心，$R$（$R>\\sqrt2$）为半径的圆周，取逆时针方向。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac{2\\pi}{ab}$。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：原点在曲线内部，被积式在穿孔平面上满足格林条件，化为小椭圆 $a^2x^2+b^2y^2=\\varepsilon^2$ 上的积分，参数计算得 $\\frac{2\\pi}{ab}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 14,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第5页；参考解答 c2f15 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2015-q015",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2015",
+    "groupTitle": "2015年期末（工数下）",
+    "numberInGroup": 15,
+    "stem": "求函数 $f(x,y)=x^3+y^3+3x^2+3y^2$ 在 $x^2+y^2\\le1$ 上的最大值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "最大值为 $4$（在 $(1,0)$ 与 $(0,1)$ 处取得）。",
+    "translation": "",
+    "explanation": "无参考答案，独立求解：内部唯一驻点 $(0,0)$，$f=0$。边界 $x^2+y^2=1$ 上拉格朗日乘子得候选点 $(\\pm1,0)$、$(0,\\pm1)$、$\\pm(\\frac{1}{\\sqrt2},\\frac{1}{\\sqrt2})$，最大值为 $f(1,0)=f(0,1)=4$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2015年期末（工数下）",
+      "position": 15,
+      "pages": [
+        6
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。",
+      "无参考答案，独立求解。"
+    ],
+    "sourceNotes": [
+      "试题 c2f15 第6页；参考解答 c2f15 第6页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2024-q001",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 1,
+    "stem": "在点 $(1,0,-1)$ 的小邻域内，由方程 $xyz+\\sqrt{x^2+y^2+z^2}=\\sqrt2$ 所确定的隐函数记为 $z=z(x,y)$，则全微分 $\\mathrm dz(1,0)=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\mathrm dx-\\sqrt2\\,\\mathrm dy$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\mathrm dx+\\sqrt2\\,\\mathrm dy$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt2\\,\\mathrm dx-\\mathrm dy$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt2\\,\\mathrm dx+\\mathrm dy$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\mathrm dx-\\sqrt2\\,\\mathrm dy$。",
+    "translation": "",
+    "explanation": "隐函数求导：$F_x=\\frac{1}{\\sqrt2}$，$F_y=-1$，$F_z=-\\frac{1}{\\sqrt2}$，$z_x=1$，$z_y=-\\sqrt2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 1,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "1"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第1页；参考解答 c2f24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2024-q002",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 2,
+    "stem": "已知曲面 $z=4-x^2-y^2$ 在点 $M$ 处的切平面平行于平面 $2x+2y+z=1$，则 $M$ 的坐标为（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(-1,1,2)$。"
+      },
+      {
+        "key": "B",
+        "text": "$(1,1,2)$。"
+      },
+      {
+        "key": "C",
+        "text": "$(-1,-1,2)$。"
+      },
+      {
+        "key": "D",
+        "text": "$(1,-1,2)$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$(1,1,2)$。",
+    "translation": "",
+    "explanation": "法向量 $(-2x,-2y,-1)$ 平行于 $(2,2,1)$，得 $x=1$，$y=1$，$z=2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 2,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "2"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第1页；参考解答 c2f24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2024-q003",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 3,
+    "stem": "设 $f(u,v)$ 具有二阶连续偏导数，$z=f(xy,y^2)$，则 $\\frac{\\partial^2z}{\\partial x\\partial y}=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$f_1'$。"
+      },
+      {
+        "key": "B",
+        "text": "$xyf_{11}''+2y^2f_{12}''$。"
+      },
+      {
+        "key": "C",
+        "text": "$f_1'+xf_{11}''+2yf_{12}''$。"
+      },
+      {
+        "key": "D",
+        "text": "$f_1'+xyf_{11}''+2y^2f_{12}''$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$f_1'+xyf_{11}''+2y^2f_{12}''$。",
+    "translation": "",
+    "explanation": "$z_x=yf_1'$，再对 $y$ 求导得 $f_1'+xyf_{11}''+2y^2f_{12}''$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 3,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "3"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第1页；参考解答 c2f24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2024-q004",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 4,
+    "stem": "将函数 $f(x)=x$（$0\\le x\\le\\pi$）展成正弦级数 $\\sum_{n=1}^{\\infty}b_n\\sin nx$，和函数记为 $S(x)$，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$b_1=1$，$S(\\frac{3\\pi}{2})=-\\frac{\\pi}{2}$。"
+      },
+      {
+        "key": "B",
+        "text": "$b_1=-1$，$S(\\frac{3\\pi}{2})=\\frac{\\pi}{2}$。"
+      },
+      {
+        "key": "C",
+        "text": "$b_1=2$，$S(\\frac{3\\pi}{2})=-\\frac{\\pi}{2}$。"
+      },
+      {
+        "key": "D",
+        "text": "$b_1=-2$，$S(\\frac{3\\pi}{2})=\\frac{\\pi}{2}$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$b_1=2$，$S(\\frac{3\\pi}{2})=-\\frac{\\pi}{2}$。",
+    "translation": "",
+    "explanation": "$b_1=\\frac{2}{\\pi}\\int_0^{\\pi}x\\sin x\\,\\mathrm dx=2$。奇延拓周期 $2\\pi$，$S(\\frac{3\\pi}{2})=-S(\\frac{\\pi}{2})=-\\frac{\\pi}{2}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 4,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "4"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第1页；参考解答 c2f24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2024-q005",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 5,
+    "stem": "在以下四个变号级数之中，条件收敛的是（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sum_{n=1}^{\\infty}\\frac{(-1)^n}{n\\ln(n+1)}$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\sum_{n=1}^{\\infty}\\frac{\\sin n}{n^2}$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\sum_{n=1}^{\\infty}\\frac{(-3)^n+n}{5^n}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\sum_{n=1}^{\\infty}\\frac{(-1)^n}{e^{\\sqrt n}}$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\sum_{n=1}^{\\infty}\\frac{(-1)^n}{n\\ln(n+1)}$。",
+    "translation": "",
+    "explanation": "A 满足莱布尼茨条件但绝对值级数发散，为条件收敛；B、D 绝对收敛，C 通项 $\\sim(3/5)^n$ 绝对收敛。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 5,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "5"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第1页；参考解答 c2f24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2024-q006",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 6,
+    "stem": "二次积分 $\\int_0^1\\mathrm dx\\int_x^1x^2e^{-y^2}\\,\\mathrm dy=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-\\frac16$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{3e}-\\frac16$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac16-\\frac{1}{3e}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac13-\\frac{2}{3e}$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\frac16-\\frac{1}{3e}$。",
+    "translation": "",
+    "explanation": "交换积分次序得 $\\int_0^1\\frac{y^3}{3}e^{-y^2}\\,\\mathrm dy=\\frac16(1-\\frac{2}{e})$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 6,
+      "pages": [
+        1
+      ],
+      "originalNumbers": [
+        "6"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第1页；参考解答 c2f24 第1页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2024-q007",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 7,
+    "stem": "设 $I=\\iiint_V(x+x^2+y^2)z\\,\\mathrm dV$，其中 $V$ 是由曲面 $z=x^2+y^2$ 和平面 $z=1$ 所围成的空间有界闭区域，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$I=\\iiint_V2x^2z\\,\\mathrm dV$。"
+      },
+      {
+        "key": "B",
+        "text": "$I=\\iiint_V(x^2+y^2)^2\\,\\mathrm dV$。"
+      },
+      {
+        "key": "C",
+        "text": "$I=\\iiint_V(x^2+y^2)\\,\\mathrm dV$。"
+      },
+      {
+        "key": "D",
+        "text": "$I=0$。"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$I=\\iiint_V2x^2z\\,\\mathrm dV$。",
+    "translation": "",
+    "explanation": "$xz$ 为奇函数积分为零；由对称性 $\\iiint_Vx^2z\\,\\mathrm dV=\\iiint_Vy^2z\\,\\mathrm dV$，故 $I=\\iiint_V2x^2z\\,\\mathrm dV$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 7,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "7"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第2页；参考解答 c2f24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2024-q008",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 8,
+    "stem": "设曲线 $L:\\frac{x^2}{4}+\\frac{y^2}{9}=1$，取顺时针方向，则（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\oint_L2x\\,\\mathrm dx+y\\,\\mathrm dy=-6\\pi$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\oint_L2x\\,\\mathrm dx+y\\,\\mathrm dy=6\\pi$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\oint_Ly\\,\\mathrm dx+2x\\,\\mathrm dy=-6\\pi$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\oint_Ly\\,\\mathrm dx+2x\\,\\mathrm dy=6\\pi$。"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$\\oint_Ly\\,\\mathrm dx+2x\\,\\mathrm dy=-6\\pi$。",
+    "translation": "",
+    "explanation": "格林公式（顺时针取负）：$\\oint_Ly\\,\\mathrm dx+2x\\,\\mathrm dy=-\\iint_D(2-1)\\,\\mathrm dx\\mathrm dy=-6\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 8,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "8"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第2页；参考解答 c2f24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2024-q009",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 9,
+    "stem": "设曲面 $S:z=\\sqrt{x^2+y^2}$（$1\\le z\\le3$），则 $\\iint_Sz\\sqrt{x^2+y^2}\\,\\mathrm dS=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$40\\pi$。"
+      },
+      {
+        "key": "B",
+        "text": "$40\\sqrt2\\pi$。"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{52\\pi}{3}$。"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{52\\sqrt2\\pi}{3}$。"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$40\\sqrt2\\pi$。",
+    "translation": "",
+    "explanation": "锥面上 $\\mathrm dS=\\sqrt2\\,\\mathrm dx\\mathrm dy$，化为极坐标 $\\sqrt2\\cdot2\\pi\\int_1^3r^3\\,\\mathrm dr=40\\sqrt2\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 9,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "9"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第2页；参考解答 c2f24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2024-q010",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 10,
+    "stem": "设平面曲线 $L:(x-1)^2+y^2=1$，函数 $f(x,y)$ 在 $L$ 上连续，且 $f(x,y)=x^2+y^2-\\frac{x}{2\\pi}\\oint_Lf(x,y)\\,\\mathrm ds$，则 $\\oint_Lf(x,y)\\,\\mathrm ds=$（    ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-\\pi$。"
+      },
+      {
+        "key": "B",
+        "text": "$\\pi$。"
+      },
+      {
+        "key": "C",
+        "text": "$-2\\pi$。"
+      },
+      {
+        "key": "D",
+        "text": "$2\\pi$。"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$2\\pi$。",
+    "translation": "",
+    "explanation": "记 $A=\\oint_Lf\\,\\mathrm ds$。在 $L$ 上 $x^2+y^2=2x$，$\\oint_Lx\\,\\mathrm ds=2\\pi$，得 $A=4\\pi-A$，故 $A=2\\pi$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 10,
+      "pages": [
+        2
+      ],
+      "originalNumbers": [
+        "10"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第2页；参考解答 c2f24 第2页。"
+    ],
+    "questionType": "single"
+  },
+  {
+    "id": "calculus2-final-2024-q011",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 11,
+    "stem": "计算曲面积分 $I=\\iint_S\\frac{(6x^2y+z)\\,\\mathrm dzdx+(x+2y^2+z^3)\\,\\mathrm dxdy}{x^2+y^2+z^2}$，其中 $S$ 为上半球面 $z=\\sqrt{1-x^2-y^2}$，取上侧。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\frac{17\\pi}{10}$。",
+    "translation": "",
+    "explanation": "在 $S$ 上分母恒为 $1$。补圆盘 $z=0$ 用高斯公式：体积分为 $\\frac{6\\pi}{5}$，圆盘上积分为 $-\\frac{\\pi}{2}$，合计 $\\frac{17\\pi}{10}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 11,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号11"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第3页；参考解答 c2f24 第3页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2024-q012",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 12,
+    "stem": "计算曲线积分 $\\int_L\\frac{y\\,\\mathrm dx-x\\,\\mathrm dy}{(y-x)^2}$，其中 $L$ 是平面曲线 $y=\\sqrt{4-x^2}$ 上从点 $A(0,2)$ 到点 $B(-2,0)$ 的有向弧段。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$-1$。",
+    "translation": "",
+    "explanation": "在 $y\\ne x$ 区域满足与路径无关条件，取直线路径 $y=x+2$（$x:0\\to-2$）计算得 $-1$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 12,
+      "pages": [
+        3
+      ],
+      "originalNumbers": [
+        "整理序号12"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第3页；参考解答 c2f24 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2024-q013",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 13,
+    "stem": "在椭球面 $2x^2+2y^2+z^2=1$ 上求一点，使得函数 $f(x,y,z)=x^2+y^2+z^2$ 在该点沿方向 $\\boldsymbol l=(1,-1,0)$ 的方向导数最大，并求此最大方向导数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "点 $(\\frac12,-\\frac12,0)$，最大方向导数 $\\sqrt2$。",
+    "translation": "",
+    "explanation": "方向导数为 $\\sqrt2x-\\sqrt2y$，拉格朗日乘子得驻点 $(\\pm\\frac12,\\mp\\frac12,0)$，比较得最大值 $\\sqrt2$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 13,
+      "pages": [
+        4
+      ],
+      "originalNumbers": [
+        "整理序号13"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第4页；参考解答 c2f24 第4页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2024-q014",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 14,
+    "stem": "解答以下三个问题：（1）将 $f(x)=\\frac{1}{1-x}$ 展成 $x$ 的幂级数（直接写出结果即可，不须推导）；（2）将 $g(x)=\\frac{1+x}{(1-x)^3}$ 展成 $x$ 的幂级数；（3）求数项级数 $\\sum_{n=0}^{\\infty}\\frac{(n+1)^2}{2^n}$ 之和。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "（1）$\\frac{1}{1-x}=\\sum_{n=0}^{\\infty}x^n$；（2）$g(x)=\\sum_{n=0}^{\\infty}(n+1)^2x^n$；（3）和为 $12$。",
+    "translation": "",
+    "explanation": "逐项求导得 $\\frac{1}{(1-x)^2}$ 与 $\\frac{2}{(1-x)^3}$ 的展开式，分解 $g=\\frac{2}{(1-x)^3}-\\frac{1}{(1-x)^2}$ 得（2）；令 $x=\\frac12$ 得（3）为 $g(\\frac12)=12$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 14,
+      "pages": [
+        5
+      ],
+      "originalNumbers": [
+        "整理序号14"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第5页；参考解答 c2f24 第5页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "calculus2-final-2024-q015",
+    "category": "calculus2-final",
+    "groupId": "calculus2-final-2024",
+    "groupTitle": "2024年期末",
+    "numberInGroup": 15,
+    "stem": "设数列 $a_n=\\int_{n\\pi}^{(n+1)\\pi}\\frac{\\sin x}{x}\\,\\mathrm dx$，$n$ 为正整数。证明：（1）$|a_{n+1}|<|a_n|$；（2）$\\lim_{n\\to\\infty}a_n=0$；（3）$\\sum_{n=1}^{\\infty}a_n$ 收敛；（4）$\\sum_{n=1}^{\\infty}|a_n|$ 发散。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "四项结论均成立（见解析）。",
+    "translation": "",
+    "explanation": "换元 $x=n\\pi+t$ 得 $a_n=(-1)^n\\int_0^{\\pi}\\frac{\\sin t}{n\\pi+t}\\,\\mathrm dt$。（1）分母比较；（2）$|a_n|<\\frac{2}{n\\pi}$ 夹逼；（3）莱布尼茨判别法；（4）$|a_n|>\\frac{2}{(n+1)\\pi}$ 比较发散。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "calculus-midterms/reviewed-papers.json",
+      "group": "2024年期末",
+      "position": 15,
+      "pages": [
+        6
+      ],
+      "originalNumbers": [
+        "整理序号15"
+      ]
+    },
+    "status": "needs_review",
+    "answerProvenance": "generated",
+    "explanationSource": "generated",
+    "reviewNotes": [
+      "AI 对照原卷复核，未经教师审核。"
+    ],
+    "sourceNotes": [
+      "试题 c2f24 第6页；参考解答 c2f24 第6页。"
+    ],
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

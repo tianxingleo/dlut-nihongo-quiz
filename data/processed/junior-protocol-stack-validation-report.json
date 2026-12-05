@@ -1,0 +1,25 @@
+{
+  "category": "junior-protocol-stack",
+  "papers": [
+    "exam-2024",
+    "hw-1",
+    "quiz",
+    "exercises"
+  ],
+  "questions": 73,
+  "groups": [
+    "2024期末回忆整理",
+    "第1次作业",
+    "课堂小测习题解析",
+    "课本习题与解答"
+  ],
+  "questionTypes": {
+    "single": 8,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 65
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:43.973Z"
+}

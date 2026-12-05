@@ -1,0 +1,5443 @@
+[
+  {
+    "id": "general-lingshui-compiler-exam-2009-q001",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 1,
+    "stem": "（一·1）编译程序必须完成的工作有 ____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "词法分析，语法分析，语义分析"
+      },
+      {
+        "key": "B",
+        "text": "词法分析，语法分析，语义分析，中间代码生成"
+      },
+      {
+        "key": "C",
+        "text": "词法分析，语法分析，语义分析，代码生成"
+      },
+      {
+        "key": "D",
+        "text": "词法分析，语法分析，代码优化，代码生成"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "词法分析，语法分析，语义分析，代码生成",
+    "translation": "",
+    "explanation": "编译程序必须完成后端代码生成，只做到分析或中间代码都不算交付目标程序，故A、B不完整；代码优化是可选阶段，且D漏掉了语义分析，故选C。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q002",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 2,
+    "stem": "（一·2）一个语言的文法是 ____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "唯一的"
+      },
+      {
+        "key": "B",
+        "text": "不唯一的"
+      },
+      {
+        "key": "C",
+        "text": "可能唯一，可能不唯一"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "不唯一的",
+    "translation": "",
+    "explanation": "同一语言可以由多个不同文法生成，例如同一正规语言既有左线性文法也有右线性文法，故文法不唯一，选B。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q003",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 3,
+    "stem": "（一·3）一个文法G[A]若存在推导序列A ⇒ … A …，则称G[A]是 ____ 文法，这类文法所产生的句子有 ____ 个。",
+    "options": [
+      {
+        "key": "A",
+        "text": "递归"
+      },
+      {
+        "key": "B",
+        "text": "非递归"
+      },
+      {
+        "key": "C",
+        "text": "无穷"
+      },
+      {
+        "key": "D",
+        "text": "有穷"
+      }
+    ],
+    "answerKey": "AC",
+    "answerText": "第一空A递归，第二空C无穷",
+    "translation": "",
+    "explanation": "开始符号能推出含自身的句型即递归文法；递归文法可无限展开，产生的句子有无穷个，故两空依次为A、C。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q004",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 4,
+    "stem": "（一·4）上下文无关文法中，每个 ____ 都有规范推导。",
+    "options": [
+      {
+        "key": "A",
+        "text": "句子"
+      },
+      {
+        "key": "B",
+        "text": "句型"
+      },
+      {
+        "key": "C",
+        "text": "短语"
+      },
+      {
+        "key": "D",
+        "text": "句柄"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "句子",
+    "translation": "",
+    "explanation": "规范推导即最右推导。上下文无关文法的每个句子都存在最右推导，而句型、短语、句柄并非都有规范推导，故选A。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q005",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 5,
+    "stem": "（一·5）文法S→0R|1R，R→S1|1按照乔姆斯基的文法分类应为 ____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0型文法"
+      },
+      {
+        "key": "B",
+        "text": "正规文法"
+      },
+      {
+        "key": "C",
+        "text": "1型文法"
+      },
+      {
+        "key": "D",
+        "text": "2型文法"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "2型文法",
+    "translation": "",
+    "explanation": "各产生式左部都是单个非终结符，故至少是2型文法；但右部既有右线性形式（如S→0R），又有非终结符打头的形式（R→S1），左右混用，故不是正规文法，应为2型，选D。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q006",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 6,
+    "stem": "（一·6）在栈式动态存储分配中，设置 ____ 用于非局部量的存取。",
+    "options": [
+      {
+        "key": "A",
+        "text": "基地址"
+      },
+      {
+        "key": "B",
+        "text": "动态链"
+      },
+      {
+        "key": "C",
+        "text": "静态链"
+      },
+      {
+        "key": "D",
+        "text": "栈顶指针"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "静态链",
+    "translation": "",
+    "explanation": "访问外层过程的非局部量需沿定义嵌套关系逐层定位，这条链就是静态链（访问链）；动态链用于调用返回时恢复环境，故选C。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q007",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 7,
+    "stem": "（一·7）文法G所描述的语言是 ____ 的集合。",
+    "options": [
+      {
+        "key": "A",
+        "text": "文法G的词汇表V中所有符号组成的符号串"
+      },
+      {
+        "key": "B",
+        "text": "文法G的词汇表V的闭包V\\*中的所有符号串"
+      },
+      {
+        "key": "C",
+        "text": "由文法G的开始符号推出的所有符号串"
+      },
+      {
+        "key": "D",
+        "text": "由文法G的开始符号推出的所有终极符号串"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "由文法G的开始符号推出的所有终极符号串",
+    "translation": "",
+    "explanation": "语言定义为开始符号推出的全部终结符号串。A、B把范围扩大到整个词汇表，C混入了含非终结符的句型，只有D准确，故选D。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q008",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 8,
+    "stem": "（一·8）C语言中过程说明的局部量地址分配在 ____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "调用者的数据区中"
+      },
+      {
+        "key": "B",
+        "text": "被调用者的数据区中"
+      },
+      {
+        "key": "C",
+        "text": "主程序的数据区中"
+      },
+      {
+        "key": "D",
+        "text": "公共数据区中"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "被调用者的数据区中",
+    "translation": "",
+    "explanation": "普通局部量随本次调用建立，存放在被调过程自己的活动记录（数据区）中，返回即释放，故选B。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q009",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 9,
+    "stem": "（一·9）按照右分析来建立句子的语法树，则语法树的生长次序是 ____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "自顶向下"
+      },
+      {
+        "key": "B",
+        "text": "自底向上"
+      },
+      {
+        "key": "C",
+        "text": "自右向左"
+      },
+      {
+        "key": "D",
+        "text": "自左向右"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "自底向上",
+    "translation": "",
+    "explanation": "右分析从句子出发逐步归约到开始符号，对应的语法树从叶子向根生长，即自底向上，故选B。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q010",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 10,
+    "stem": "（一·10）设有文法G[A]：A→A\\*A | A+A | (A) | a，该文法 ____ 二义性文法。",
+    "options": [
+      {
+        "key": "A",
+        "text": "是"
+      },
+      {
+        "key": "B",
+        "text": "不是"
+      },
+      {
+        "key": "C",
+        "text": "无法判断"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "是",
+    "translation": "",
+    "explanation": "该文法未区分运算符优先级，句子a+a\\*a既可按(A+A)\\*A也可按A+(A\\*A)分析，有两棵不同语法树，故是二义性文法，选A。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q011",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 11,
+    "stem": "（一·11）编译程序与具体的机器 ____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "有关"
+      },
+      {
+        "key": "B",
+        "text": "无关"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "有关",
+    "translation": "",
+    "explanation": "代码生成要选用目标机器支持的指令并分配机器资源，后端依赖目标机器，故选A。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q012",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 12,
+    "stem": "（一·12）上下文无关文法 ____ 产生语言L = { aⁿbⁿcⁿ | n≥1 }。",
+    "options": [
+      {
+        "key": "A",
+        "text": "可以"
+      },
+      {
+        "key": "B",
+        "text": "不可以"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "不可以",
+    "translation": "",
+    "explanation": "该语言需同时匹配三段计数，超出上下文无关文法的表达能力（它是典型的上下文有关语言），故选B。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q013",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 13,
+    "stem": "（一·13）下列叙述中，正确的是 ____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "含有优化部分的编译程序的执行效率高"
+      },
+      {
+        "key": "B",
+        "text": "存在这样一些语言，它们能被DFA识别，但不能用正则表达式表示"
+      },
+      {
+        "key": "C",
+        "text": "一个文法所产生的语言是唯一的"
+      },
+      {
+        "key": "D",
+        "text": "LR分析方法是一种确定的自顶向下的语法分析方法"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "一个文法所产生的语言是唯一的",
+    "translation": "",
+    "explanation": "A错在优化改善的是目标程序而非编译器自身的执行效率；B错在DFA与正则表达式刻画同一类语言；D错在LR是自底向上方法；给定文法能推出的终结串集合是确定的，故C正确。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q014",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 14,
+    "stem": "（一·14）设有文法G[S]：S→AB，A→bAa | ba，B→Bc | c，该文法所描述的具体语言是 ____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "L(S)={ aᵐbᵐcⁿ | m≥1，n≥1 }"
+      },
+      {
+        "key": "B",
+        "text": "L(S)={ bᵐaᵐcⁿ | m≥1，n≥0 }"
+      },
+      {
+        "key": "C",
+        "text": "L(S)={ bᵐaᵐcⁿ | m≥1，n≥1 }"
+      },
+      {
+        "key": "D",
+        "text": "L(S)={ bᵐaⁿcⁿ | m≥1，n≥1 }"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "L(S)={ bᵐaᵐcⁿ | m≥1，n≥1 }",
+    "translation": "",
+    "explanation": "由A→bAa|ba得A推出bᵐaᵐ（m≥1）；由B→Bc|c得B推出cⁿ（n≥1）；S→AB串接两者，故语言为{bᵐaᵐcⁿ|m,n≥1}，选C。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q015",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 15,
+    "stem": "（一·15）表达式a-b\\*(c-d/e)的逆波兰表示为 ____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ab-cde/-\\*"
+      },
+      {
+        "key": "B",
+        "text": "abcd-e/\\*-"
+      },
+      {
+        "key": "C",
+        "text": "abcde/-\\*-"
+      },
+      {
+        "key": "D",
+        "text": "上述都不正确"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "abcde/-\\*-",
+    "translation": "",
+    "explanation": "先算最内层d/e得de/，再算c减该商得cde/-，乘b得bcde/-*，最后从a中减去整个乘积得abcde/-*-，故选C。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q016",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 16,
+    "stem": "（一·16）使用LR方法进行语法分析时，从左到右扫描输入串，并逐个移进栈中，边移入边分析，一旦栈顶符号串形成某个句型的 ____，就用对应产生式的左部去替换它，完成一次 ____。",
+    "options": [
+      {
+        "key": "A",
+        "text": "句柄"
+      },
+      {
+        "key": "B",
+        "text": "最左短语"
+      },
+      {
+        "key": "C",
+        "text": "归约"
+      },
+      {
+        "key": "D",
+        "text": "推导"
+      }
+    ],
+    "answerKey": "AC",
+    "answerText": "第一空A句柄，第二空C归约",
+    "translation": "",
+    "explanation": "LR分析识别出句柄就用产生式左部替换，这一步称为归约，故两空依次为A、C。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q017",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 17,
+    "stem": "（二·1，4分）试构造生成下列语言的文法，并指出该文法是1型、2型还是3型文法：L1 = { x | x ∈ {0,1}\\*，且不含子串011 }。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "右线性文法S→0A|1S|ε，A→0A|1B|ε，B→0A|ε，属3型文法。",
+    "translation": "",
+    "explanation": "用三个状态记忆已读后缀：S表示起始或末尾为1，A表示末尾为0，B表示末尾为01。B后不允许再接1（否则出现011），故B只有0转移和空转移。各产生式均为右线性形式，故属3型文法。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q018",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 18,
+    "stem": "（二·2，4分）试构造生成下列语言的文法，并指出该文法是1型、2型还是3型文法：L2 = { aᵐbᵐcⁿdⁿ | m，n≥1 } ∪ { aᵐbⁿcⁿdᵐ | m，n≥1 }。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "文法S→AB|C，A→aAb|ab，B→cBd|cd，C→aCd|aDd，D→bDc|bc，属2型文法。",
+    "translation": "",
+    "explanation": "其中A、B分别生成aᵐbᵐ和cⁿdⁿ，AB串接得到并集前半；C经D生成aᵐbⁿcⁿdᵐ得到后半。两处配对计数需递归嵌套实现，非正规语言，故属2型文法。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q019",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 19,
+    "stem": "（二·3，4分）试构造生成下列语言的文法，并指出该文法是1型、2型还是3型文法：L3 = { x | x是非负奇数，不允许有无效的左零 }。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "右线性文法S→1A|3A|5A|7A|9A|1|3|5|7|9，A→0A|1A|…|9A|1|3|5|7|9，属3型文法。",
+    "translation": "",
+    "explanation": "首位取1、3、5、7、9保证非零，中间经A接任意数字，末位取奇数。全部产生式右线性，故属3型文法。注：卷面标2型存疑，该语言是正规语言，标准答案应为3型。（答案来源：合集参考解，独立验算）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q020",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 20,
+    "stem": "（三·1，4分）将下列语句翻译成四元式代码：IF a\\<b AND c\\<d THEN s:=a ELSE s:=a\\*b（其中a、b、c、d、s为普通整型变量，设当前四元式编号从10开始）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(10)(j\\<,a,b,12)，(11)(j,-,-,16)，(12)(j\\<,c,d,14)，(13)(j,-,-,16)，(14)(:=,a,-,s)，(15)(j,-,-,18)，(16)(\\*,a,b,T1)，(17)(:=,T1,-,s)。",
+    "translation": "",
+    "explanation": "AND用两条条件转移实现短路：任一条件不成立即转16进入ELSE。10真转12查第二个条件，12真转14执行THEN；14后经15跳过ELSE到后继18；16、17完成乘法与赋值。跳转目标写法等价即可。（答案来源：合集参考解，原卷仅有潦草草稿）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q021",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 21,
+    "stem": "（三·3，4分）简答：程序设计语言具有何种性质可采用栈式动态存储分配，简述栈式动态存储分配的实现。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "过程调用与返回满足后进先出嵌套性时可采用；进入过程压活动记录、返回按动态链恢复并弹栈，非局部量沿静态链访问。",
+    "translation": "",
+    "explanation": "可用性质：过程的调用与返回呈后进先出嵌套，允许递归与嵌套调用，活动记录随调用建立、随返回释放。实现：设运行栈，进入过程在栈顶压入活动记录（含参数、返回地址、局部量区、临时量区、静态链、动态链等）并上移栈顶指针；返回时按动态链恢复调用者环境并弹栈；非局部量沿静态链逐层访问。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q022",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 22,
+    "stem": "（三·4，3分）已知在A机器上有一个可运行的C语言编译程序。请问采用交叉编译技术，如何在B机器上实现C语言的编译程序？用T型图表示B机器上C语言编译程序的实现步骤。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "先用A机C编译器编译出运行于A、目标为B的交叉编译器，再用它编译出运行于B、目标为B的C编译器。",
+    "translation": "",
+    "explanation": "第一步：用A机上的C编译器编译以B机为目标机的C编译器源码，得到运行于A、输出B机代码的交叉编译器（T型图记作源语言C、实现语言A机语言、目标语言B机语言）。第二步：用该交叉编译器再编译同一份源码，得到运行于B机、以B为目标的C编译器，装入B机即完成自举。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q023",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 23,
+    "stem": "已知文法G[S]：$S \\to S+A \\mid A$，$A \\to A \\ast B \\mid B$，$B \\to b$。\n\n（三·2(1)，4分）画出句型B+A\\*b的语法树，并写出该句型中所有的短语、直接短语、句柄。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "短语为B+A\\*b、B、A\\*b、b；直接短语为B、A\\*b、b；句柄为B。",
+    "translation": "",
+    "explanation": "语法树：根S经S→S+A展开，左S经S→A、A→B得B，右A经A→A\\*B展开（其左A未展开，右B经B→b得b）。短语是各子树的结果：整树B+A\\*b、左部B、右部A\\*b、右下b。直接短语是一步推出的：B（A→B）、A\\*b（A→A\\*B）、b（B→b），最左的B即句柄。注：合集参考解漏列A\\*b，此处按定义补入。（答案来源：合集参考解，独立订正补全）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q024",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 24,
+    "stem": "已知文法G[S]：$S \\to S+A \\mid A$，$A \\to A \\ast B \\mid B$，$B \\to b$。\n\n（三·2(2)，3分）试写出消除了所有直接左递归的文法G′[S]。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$S \\to AS'$，$S' \\to +AS' \\mid \\varepsilon$；$A \\to BA'$，$A' \\to \\ast BA' \\mid \\varepsilon$；$B \\to b$。",
+    "translation": "",
+    "explanation": "对S→S+A|A引入S′得S→AS′、S′→+AS′|ε；对A→A\\*B|B引入A′得A→BA′、A′→\\*BA′|ε；B无左递归保持不变。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q025",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 25,
+    "stem": "（四·1，4分）试构造一个确定的有穷自动机，使其能识别所有包含奇数个a和奇数个b的a、b串。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "四状态DFA：初态q0（a、b皆偶数），终态q3（a、b皆奇数）；q0—a→q1、q0—b→q2，q1—a→q0、q1—b→q3，q2—a→q3、q2—b→q0，q3—a→q2、q3—b→q1。",
+    "translation": "",
+    "explanation": "用四个状态记录a、b个数的奇偶组合：q0偶偶、q1奇偶、q2偶奇、q3奇奇。读a翻转a的奇偶（q0↔q1、q2↔q3），读b翻转b的奇偶（q0↔q2、q1↔q3），只有q3为终态。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q026",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 26,
+    "stem": "设有正规文法G[S]：$S \\to aA$，$A \\to aA \\mid bS \\mid a$。\n\n（四·2(1)，4分）试构造一确定的有穷自动机M，使L(M)=L(G)。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "初态q0={S}，q1={A}，终态q2={A,F}；q0—a→q1，q1—a→q2、q1—b→q0，q2—a→q2、q2—b→q0（其余转移进死状态）。",
+    "translation": "",
+    "explanation": "先得NFA：S—a→A，A—a→A、A—a→终态F、A—b→S。子集构造：初态{S}记q0；{S}经a到{A}记q1；{A}经a到{A,F}记q2（含终态故q2为终态），经b回{S}；{A,F}经a到自身，经b回{S}。注：卷面草稿把A直接作终态会误收串a，存疑。（答案来源：合集参考解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q027",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 27,
+    "stem": "设有正规文法G[S]：$S \\to aA$，$A \\to aA \\mid bS \\mid a$。\n\n（四·2(2)，2分）求一正规式，恰好是该文法所定义的语言。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "a(a|ba)\\*a。",
+    "translation": "",
+    "explanation": "从上一题的DFA看：首a从q0到q1；随后a自回到q1经q2或ba回到q1，即(a|ba)\\*循环；末a进入终态q2。故语言为a(a|ba)\\*a。注：卷面三处草稿互不一致，存疑。（答案来源：合集参考解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q028",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 28,
+    "stem": "考虑字母表Σ={a}上的语言，该语言包含的所有串的长度要么是2的倍数，要么是3的倍数，其中包括了空串ε。（提示：串长只能是2、3的倍数，如aaaaa不满足要求）\n\n（四·3(1)，2分）试写出该语言的正则表达式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(aa)\\*|(aaa)\\*。",
+    "translation": "",
+    "explanation": "长为2的倍数的串是(aa)\\*，长为3的倍数的串是(aaa)\\*，两者取并即(aa)\\*|(aaa)\\*，空串被两边同时接受，串长5等被排除。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q029",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 29,
+    "stem": "考虑字母表Σ={a}上的语言，该语言包含的所有串的长度要么是2的倍数，要么是3的倍数，其中包括了空串ε。（提示：串长只能是2、3的倍数，如aaaaa不满足要求）\n\n（四·3(2)，2分）画出识别该语言的不确定有限自动机（NFA）；可直接画NFA，不必运用机械算法从正则表达式得到。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "初态q0兼终态，经ε分两支：2环p0—a→p1—a→p0（p0终态），3环r0—a→r1—a→r2—a→r0（r0终态）。",
+    "translation": "",
+    "explanation": "q0为初态兼终态接受空串；一条ε支进入长2环接受偶数长串，另一条ε支进入长3环接受3倍数长串。两条环必须独立分支，否则会误收a⁵。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q030",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 30,
+    "stem": "考虑字母表Σ={a}上的语言，该语言包含的所有串的长度要么是2的倍数，要么是3的倍数，其中包括了空串ε。（提示：串长只能是2、3的倍数，如aaaaa不满足要求）\n\n（四·3(3)，2分）画出识别该语言的确定有限自动机（DFA）；可直接画DFA，不必运用机械算法从上一小题的NFA确定化得到。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "6状态DFA：q0…q5记录已读长度模6，a边成环，终态为{q0,q2,q3,q4}。",
+    "translation": "",
+    "explanation": "2和3的最小公倍数是6，DFA只需记住长度模6的余数：余0、2、3、4接受（0、2、3、4皆为2或3的倍数），余1、5拒绝。注：卷面红笔草图不可辨，存疑。（答案来源：合集参考解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q031",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 31,
+    "stem": "给定文法G[S]：$S \\to BT$，$T \\to aB \\mid \\varepsilon$，$B \\to dC \\mid C$，$C \\to b \\mid \\varepsilon$。\n\n（五·1，3分）求每一非终结符的FIRST集和FOLLOW集，并将计算结果填入下表（行S、T、B、C，列First、Follow）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "FIRST(S)={a,d,b,ε}、FOLLOW(S)={#}；FIRST(T)={a,ε}、FOLLOW(T)={#}；FIRST(B)={d,b,ε}、FOLLOW(B)={a,#}；FIRST(C)={b,ε}、FOLLOW(C)={a,#}。",
+    "translation": "",
+    "explanation": "FIRST(C)={b,ε}，故FIRST(B)={d,b,ε}；FIRST(T)={a,ε}；B、T皆可空，故FIRST(S)={d,b,a,ε}。FOLLOW(S)={#}；T在S→BT尾部得FOLLOW(T)={#}；B后跟T得FIRST(T)去空加{a}，T可空再并FOLLOW(S)得{a,#}；C总在B产生式尾部附近得FOLLOW(C)={a,#}。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q032",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 32,
+    "stem": "给定文法G[S]：$S \\to BT$，$T \\to aB \\mid \\varepsilon$，$B \\to dC \\mid C$，$C \\to b \\mid \\varepsilon$。\n\n（五·2，3分）填写该文法的LL(1)分析表（行S、T、B、C，列a、d、b、#）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "S行四列全为S→BT；T行a列T→aB、#列T→ε；B行d列B→dC、a/b/#列B→C；C行b列C→b、a/#列C→ε。",
+    "translation": "",
+    "explanation": "SELECT(S→BT)={a,d,b,#}占满S行；SELECT(T→aB)={a}、SELECT(T→ε)={#}；SELECT(B→dC)={d}、SELECT(B→C)={b,a,#}；SELECT(C→b)={b}、SELECT(C→ε)={a,#}。每格至多一条产生式。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q033",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 33,
+    "stem": "给定文法G[S]：$S \\to BT$，$T \\to aB \\mid \\varepsilon$，$B \\to dC \\mid C$，$C \\to b \\mid \\varepsilon$。\n\n（五·3，2分）该文法是否是LL(1)文法？请解释你的回答。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "是LL(1)文法，各产生式SELECT集两两不交，分析表每格至多一条产生式。",
+    "translation": "",
+    "explanation": "S只有一个候选式；T的两个候选式SELECT集{a}与{#}不交；B的{d}与{b,a,#}不交；C的{b}与{a,#}不交，故满足LL(1)条件。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q034",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 34,
+    "stem": "已知文法G[S]：$S \\to rD$，$D \\to D,i \\mid i$。\n\n（六·1，3分）求该文法的LR(0)项目集规范族。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "规范族共7个项目集：I0={S′→·S,S→·rD}，I1={S′→S·}，I2={S→r·D,D→·D,i,D→·i}，I3={D→i·}，I4={S→rD·,D→D·,i}，I5={D→D,·i}，I6={D→D,i·}；转移I0—S→I1、I0—r→I2、I2—D→I4、I2—i→I3、I4—逗号→I5、I5—i→I6。",
+    "translation": "",
+    "explanation": "增广文法S′→S。对I0求闭包再按各文法符号求后继：r后得I2（含D的两个待约项），i后得I3，D后得I4（含归约与移进两项），逗号后得I5，i后再得I6，共7个状态。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2009-q035",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2009",
+    "groupTitle": "2009年期末真题（A卷）",
+    "numberInGroup": 35,
+    "stem": "已知文法G[S]：$S \\to rD$，$D \\to D,i \\mid i$。\n\n（六·2，5分）该文法是否为SLR(1)文法？若是，构造出相应的SLR(1)分析表；若不是，则阐明其理由（对每一个含有冲突的状态，列出引起冲突的输入符号以及冲突的类型）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "是SLR(1)文法（但不是LR(0)文法）；I4中归约S→rD·只在#上执行，与移进符号逗号分开，冲突消解。分析表：0行r列s2；1行#列acc；2行i列s3、D列4；3行逗号/#列按D→i归约；4行逗号列s5、#列按S→rD归约；5行i列s6；6行逗号/#列按D→D,i归约。",
+    "translation": "",
+    "explanation": "FOLLOW(S)={#}，FOLLOW(D)={#}并上逗号。I4中归约项S→rD·与移进项D→D·,i构成移进—归约冲突，但归约展望符#与移进符号，不相交，可用SLR(1)消解，故是有SLR(1)分析表的SLR(1)文法。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2009.md",
+      "group": "2009年期末真题（A卷）",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q001",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 1,
+    "stem": "（一·1）每一个（ ）G都对应一个DFA M，使得L(G)=L(M)。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0型文法"
+      },
+      {
+        "key": "B",
+        "text": "上下文无关文法"
+      },
+      {
+        "key": "C",
+        "text": "正规文法"
+      },
+      {
+        "key": "D",
+        "text": "上下文敏感文法"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "正规文法",
+    "translation": "",
+    "explanation": "正规文法（3型）与有穷自动机等价，每个正规文法都对应识别同一语言的DFA，故选C。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q002",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 2,
+    "stem": "（一·2）编译过程中，词法分析器的任务是（ ），语法分析器的任务是（ ）和（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "分析单词串是怎样构成语句和说明的"
+      },
+      {
+        "key": "B",
+        "text": "分析语句和说明是如何构成程序的"
+      },
+      {
+        "key": "C",
+        "text": "分析单词是怎样构成的"
+      },
+      {
+        "key": "D",
+        "text": "上述说法都不正确"
+      }
+    ],
+    "answerKey": "ABC",
+    "answerText": "第一空C，第二空A，第三空B",
+    "translation": "",
+    "explanation": "词法分析从字符识别单词，选C；语法分析先从单词构成语句和说明，选A，再从语句和说明构成程序，选B，故三空为C、A、B。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q003",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 3,
+    "stem": "（一·3）下列叙述中，不正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "含有优化部分的编译程序的执行效率高"
+      },
+      {
+        "key": "B",
+        "text": "一个正规式所对应的DFA可能是不唯一的"
+      },
+      {
+        "key": "C",
+        "text": "左递归文法不可能是LL文法"
+      },
+      {
+        "key": "D",
+        "text": "正则表达式是三型语言的描述工具"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "含有优化部分的编译程序的执行效率高",
+    "translation": "",
+    "explanation": "本题选错误项。优化改善的是目标程序的性能，而非编译器自身的执行效率，故A错误；同一正规式可对应多个不同DFA，左递归不符合LL分析要求，正则表达式确为三型语言描述工具，故B、C、D正确。注：原卷标记不清，亦有答案本取B，存疑，此处按题意取A。（答案来源：卷面手写答案存疑，独立核定）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q004",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 4,
+    "stem": "（一·4）下列叙述中，正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一个语言所对应的文法是唯一的"
+      },
+      {
+        "key": "B",
+        "text": "DFA和NFA不等价"
+      },
+      {
+        "key": "C",
+        "text": "LL文法一定是非歧义文法"
+      },
+      {
+        "key": "D",
+        "text": "LR分析方法是一种自顶向下的语法分析方法"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "LL文法一定是非歧义文法",
+    "translation": "",
+    "explanation": "LL的确定性分析要求同一句子结构唯一，故C正确；同一语言可对应多种文法，DFA与NFA识别能力等价，LR是自底向上方法，故A、B、D错误。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q005",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 5,
+    "stem": "（一·5）若a为终结符，B为非终结符，则A→α·aβ为（ ），A→α·Bβ为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "归约项目"
+      },
+      {
+        "key": "B",
+        "text": "移进项目"
+      },
+      {
+        "key": "C",
+        "text": "接受项目"
+      },
+      {
+        "key": "D",
+        "text": "待约项目"
+      }
+    ],
+    "answerKey": "BD",
+    "answerText": "第一空B移进项目，第二空D待约项目",
+    "translation": "",
+    "explanation": "圆点后是终结符a，期待移进，属移进项目；圆点后是非终结符B，期待归约出B后再处理，属待约项目，故两空为B、D。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q006",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 6,
+    "stem": "（一·6）在栈式动态存储分配中，设置（ ）用于非局部量的存取。",
+    "options": [
+      {
+        "key": "A",
+        "text": "动态链"
+      },
+      {
+        "key": "B",
+        "text": "静态链"
+      },
+      {
+        "key": "C",
+        "text": "基地址"
+      },
+      {
+        "key": "D",
+        "text": "栈顶指针"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "静态链",
+    "translation": "",
+    "explanation": "非局部量沿定义嵌套逐层定位，靠静态链实现，故选B。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q007",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 7,
+    "stem": "（一·7）设有文法G[S]：S→SaSa|ε，该文法（ ）二义性文法。",
+    "options": [
+      {
+        "key": "A",
+        "text": "是"
+      },
+      {
+        "key": "B",
+        "text": "不是"
+      },
+      {
+        "key": "C",
+        "text": "无法判断"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "是",
+    "translation": "",
+    "explanation": "句子aaaa既可由左部S先展开也可由右部S先展开得到，有两棵不同语法树，故是二义性文法，选A。（答案来源：卷面手写答案，仅见勾痕）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q008",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 8,
+    "stem": "（一·8）确定的自顶向下的语法分析方法有（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "LL分析和LR分析"
+      },
+      {
+        "key": "B",
+        "text": "LL分析和递归子程序"
+      },
+      {
+        "key": "C",
+        "text": "LR分析和递归子程序"
+      },
+      {
+        "key": "D",
+        "text": "LR(0)分析和SLR(1)分析"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "LL分析和递归子程序",
+    "translation": "",
+    "explanation": "确定的自顶向下方法是LL分析与递归子程序（含递归下降）；LR系列属自底向上，故选B。（答案来源：合集参考解，原卷无标记）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q009",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 9,
+    "stem": "（一·9）编译程序是对（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "汇编程序的翻译"
+      },
+      {
+        "key": "B",
+        "text": "高级语言程序的解释执行"
+      },
+      {
+        "key": "C",
+        "text": "机器语言的执行"
+      },
+      {
+        "key": "D",
+        "text": "高级语言的翻译"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "高级语言的翻译",
+    "translation": "",
+    "explanation": "按本卷口径，编译程序翻译高级语言程序；B描述解释执行，C描述机器执行，故选D。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q010",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 10,
+    "stem": "（一·10）下述语言中，不属于正规语言的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "L1={a^(2m+1) | i≥0}（原卷条件符号如此）"
+      },
+      {
+        "key": "B",
+        "text": "L2={ aⁿbᵐ | n,m≥1 }"
+      },
+      {
+        "key": "C",
+        "text": "L3={(aᵐbⁿcᵐ) | m, n≥0 }"
+      },
+      {
+        "key": "D",
+        "text": "L4={x | x是所有包含偶数个a和偶数个b的a、b串}"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "L3={(aᵐbⁿcᵐ) | m, n≥0 }",
+    "translation": "",
+    "explanation": "L3首尾两段a需配对计数，非正规语言；L1是奇数长a串，L2是a\\*b\\*子集，L4可用四状态DFA识别，皆为正规语言，故选C。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q011",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 11,
+    "stem": "（一·11）按照右分析来建立句子的语法树，则语法树的生长次序是（ ）的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "自顶向下"
+      },
+      {
+        "key": "B",
+        "text": "自底向上"
+      },
+      {
+        "key": "C",
+        "text": "自右向左"
+      },
+      {
+        "key": "D",
+        "text": "自左向右"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "自底向上",
+    "translation": "",
+    "explanation": "右分析从句子归约到开始符号，语法树从叶子向根生长，即自底向上，故选B。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q012",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 12,
+    "stem": "（一·12）文法符号仅使用综合属性的语法制导定义，称为（ ）。（ ）用于自下而上传递信息；而（ ）用于自上而下传递信息。",
+    "options": [
+      {
+        "key": "A",
+        "text": "综合属性"
+      },
+      {
+        "key": "B",
+        "text": "继承属性"
+      },
+      {
+        "key": "C",
+        "text": "S-属性定义"
+      },
+      {
+        "key": "D",
+        "text": "L-属性定义"
+      }
+    ],
+    "answerKey": "ABC",
+    "answerText": "第一空C，第二空A，第三空B",
+    "translation": "",
+    "explanation": "仅用综合属性的定义称为S-属性定义；子树汇总结果向上用综合属性，外层上下文向下用继承属性，故三空为C、A、B。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q013",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 13,
+    "stem": "（一·13）文法G所描述的语言是（ ）的集合。",
+    "options": [
+      {
+        "key": "A",
+        "text": "文法G的词汇表V中所有符号组成的符号串"
+      },
+      {
+        "key": "B",
+        "text": "文法G的词汇表V的闭包V\\*中的所有符号串"
+      },
+      {
+        "key": "C",
+        "text": "由文法G的开始符号推出的所有符号串"
+      },
+      {
+        "key": "D",
+        "text": "由文法G的开始符号推出的所有终极符号串"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "由文法G的开始符号推出的所有终极符号串",
+    "translation": "",
+    "explanation": "语言是开始符号推出的全部终结串，A、B范围过大，C混入句型，故选D。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q014",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 14,
+    "stem": "（一·14）文法S→0S1|R，R→1S|1按照乔姆斯基的文法分类应为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0型文法"
+      },
+      {
+        "key": "B",
+        "text": "1型文法"
+      },
+      {
+        "key": "C",
+        "text": "2型文法"
+      },
+      {
+        "key": "D",
+        "text": "3型文法"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "2型文法",
+    "translation": "",
+    "explanation": "左部均为单个非终结符，故是上下文无关文法；S→0S1含中心嵌套，非正规文法，故为2型，选C。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q015",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 15,
+    "stem": "（一·15）设有语言L={α | α∈{0,1}⁺，且α不以0开头，但以00结尾}，L的正规表达式为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "(0\\*|1\\*) 00"
+      },
+      {
+        "key": "B",
+        "text": "(1|0)\\* 00"
+      },
+      {
+        "key": "C",
+        "text": "1\\*0\\*0"
+      },
+      {
+        "key": "D",
+        "text": "1(0|1)\\* 00"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "1(0|1)\\* 00",
+    "translation": "",
+    "explanation": "首字符须为1，中间任意0、1串，末尾固定00，故为1(0|1)\\*00。A、B允许0开头，C不保证00结尾，故选D。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q016",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 16,
+    "stem": "（二·1，5分）试构造生成下列语言的文法，并指出该语言是2型还是3型语言：L1={ aᵐbⁿcⁿbᵐ | m≥1, n≥0 }。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "文法S→aSb|aCb，C→bCc|ε，属2型语言。",
+    "translation": "",
+    "explanation": "外层aᵐ…bᵐ与内层bⁿcⁿ需同时配对，非正规语言，故为2型。S生成外层a、b配对后经C生成内层b、c配对（C可空对应n=0）。注：合集作S→aSb|C会误收m=0的串，此处订正为S→aSb|aCb。（答案来源：合集参考解，独立订正）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q017",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 17,
+    "stem": "（二·2，5分）试构造生成下列语言的文法，并指出该语言是2型还是3型语言：L2={x | x是不允许0开头的非负奇数的集合}。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "右线性文法S→dA|o，A→dA|o（d∈{1,…,9}，o∈{1,3,5,7,9}），属3型语言。",
+    "translation": "",
+    "explanation": "首位取非零数字d，经A接任意多位后以奇数o结尾；一位数时S直接推o。全部产生式右线性，故属3型语言。（答案来源：合集参考解，卷面字迹不清）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q018",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 18,
+    "stem": "已知正规式b((ab)\\*|bb)\\*ab。\n\n（三·(1)，10分）构造正规式对应的非确定有穷自动机（NFA），并确定化。（要有确定化过程）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "按Thompson法由ab与bb并联、闭包、再与首尾b和ab串接得NFA；用ε闭包子集构造法求DFA各状态（含原终态的子集为终态）。",
+    "translation": "",
+    "explanation": "NFA构造：ab分支与bb分支并联后取闭包((ab)\\*|bb)\\*，前后分别与b和ab串接，各段以ε边连接。确定化：初态取NFA初态的ε闭包，对每状态按a、b求转移的ε闭包得后继子集，含原NFA终态的子集为DFA终态，依次展开至闭合。注：卷面答题区所写为以00结尾的串的自动机，与本题不符，未见解答。（答案来源：合集参考解，独立整理）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q019",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 19,
+    "stem": "已知正规式b((ab)\\*|bb)\\*ab。\n\n（三·(2)，5分）给出该NFA对应的正规文法。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "对NFA每条边A—a→B写A→aB；B为终态时另加A→a；初态对应开始符号。",
+    "translation": "",
+    "explanation": "把NFA状态视为非终结符，每条转移边转一条右线性产生式，终态对应加空产生式（或终结边直接产生终结符），即得识别同一语言的正规文法。（答案来源：合集参考解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q020",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 20,
+    "stem": "（四·1，5分）试求出下列文法所产生的语言（要求有步骤，按步骤给分）。文法G[S]：$S \\to aA \\mid bB$，$A \\to baS \\mid cB$，$B \\to cB \\mid bd$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "L(G)={(aba)ᵏ(a|b)cⁿbd | k≥0, n≥0}。",
+    "translation": "",
+    "explanation": "步骤：由B→cB|bd得B推出cⁿbd；代入A得A推出baS或(a|b前接的)cⁿbd；再代入S得S推出abaS或(a|b)cⁿbd。解方程X=abaX|β（β=(a|b)cⁿbd）得X=(aba)\\*β。注：卷面只写出前半式。（答案来源：合集参考解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q021",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 21,
+    "stem": "（四·3，5分）将下列语句翻译成等价的四元式代码（采用回填拉链方法，并设当前lc=10）：if(a+b>c) then x:=y-a\\*(c+d/b) else x:=a\\*d。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(10)(+,a,b,T1)，(11)(>,T1,c,T2)，(12)(jf,T2,-,19)，(13)(/,d,b,T3)，(14)(+,c,T3,T4)，(15)(\\*,a,T4,T5)，(16)(-,y,T5,T6)，(17)(:=,T6,-,x)，(18)(j,-,-,21)，(19)(\\*,a,d,T7)，(20)(:=,T7,-,x)。",
+    "translation": "",
+    "explanation": "先算条件a+b并生成真假两条跳转（目标暂空待回填）；then段按括号由内向外算d/b、c+d/b、乘a、y减之、写回x；18跳过else；19、20完成else分支。回填：12的假出口填19，18填后继21。临时变量命名与跳转指令写法等价即可。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q022",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 22,
+    "stem": "（四·5，3分）已知在A机器上有一个可运行的Ada语言编译程序。请问采用交叉编译技术，如何在B机器上实现Ada语言的编译程序？用T型图表示B机器上Ada语言编译程序的实现步骤。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "用A机Ada编译器交叉编译出运行于A、目标为B的编译器，再用它编译出运行于B、目标为B的Ada编译器。",
+    "translation": "",
+    "explanation": "记A机上可运行的Ada编译器为T_A（Ada到A机码，A机实现），另有Ada书写的目标为B机的编译器源码T_AB。第一步用T_A交叉编译T_AB，得运行于A、目标为B的交叉编译器；第二步用它编译T_AB，得运行于B、目标为B的Ada编译器。T型图上横边为源语言Ada，左竖边为实现语言，下横边为目标语言。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q023",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 23,
+    "stem": "已知文法G[S]：$S \\to S+A \\mid A$，$A \\to A \\ast B \\mid B$，$B \\to (S) \\mid b$。\n\n（四·2(1)，3分）画出句型(S+A)\\*b的语法树，并写出该句型中的句柄和所有短语。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "短语为S+A、(S+A)、b、(S+A)\\*b；直接短语为S+A、(S+A)\\*b、b；句柄为S+A。",
+    "translation": "",
+    "explanation": "语法树：S→A→A\\*B，左A经B→(S)→(S+A)展开，右B→b。短语是各子树的结果：S+A、(S+A)、b及整树(S+A)\\*b。直接短语是一步推出的：S+A（S→S+A）、(S+A)\\*b（A→A\\*B）、b（B→b），最左的S+A即句柄。注：合集作直接短语S+A与b，此处按定义补入(S+A)\\*b。（答案来源：卷面手写答案，独立订正补全）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q024",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 24,
+    "stem": "已知文法G[S]：$S \\to S+A \\mid A$，$A \\to A \\ast B \\mid B$，$B \\to (S) \\mid b$。\n\n（四·2(2)，2分）试写出消除了所有直接左递归的文法G′[S]。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$S \\to AS'$，$S' \\to +AS' \\mid \\varepsilon$；$A \\to BA'$，$A' \\to \\ast BA' \\mid \\varepsilon$；$B \\to (S) \\mid b$。",
+    "translation": "",
+    "explanation": "对S、A的两组直接左递归分别引入S′、A′改写，B无左递归不变。（答案来源：卷面手写答案）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q025",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 25,
+    "stem": "试设计接受下列语言的DFA（可直接构造DFA，也可先构造NFA再确定化）。\n\n（四·4(1)，3分）所有含有aab子串的a、b串。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "四状态DFA：q0—a→q1、q0—b→q0，q1—a→q2、q1—b→q0，q2—a→q2、q2—b→q3，q3—a、b→q3；终态q3。",
+    "translation": "",
+    "explanation": "q0、q1、q2分别记住已读后缀与aab的最长公共前缀长0、1、2；一旦读出aab进入终态陷阱q3不再出来。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q026",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 26,
+    "stem": "试设计接受下列语言的DFA（可直接构造DFA，也可先构造NFA再确定化）。\n\n（四·4(2)，3分）所有不含aab子串的a、b串。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "与上一题同一自动机，终态改为q0、q1、q2（q3为死状态）。",
+    "translation": "",
+    "explanation": "不含aab即上一题语言的补集，DFA结构不变，只把终态与非终态互换：q0、q1、q2为终态，q3为拒绝陷阱。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q027",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 27,
+    "stem": "（五·5分）简答：如果语言允许递归调用，采用何种存储分配策略？为什么要设置动态链？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "采用栈式动态存储分配；动态链指向调用者活动记录，用于返回时恢复环境。",
+    "translation": "",
+    "explanation": "每次过程调用在运行栈顶压入一个活动记录，返回时弹出，后进先出，故同一过程可有多份活动记录共存，天然支持递归调用。动态链（老SP）指向调用者的活动记录，使返回时能恢复调用者的栈顶指针与运行环境；静态链则指向定义层过程的活动记录，用于访问非局部量。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q028",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 28,
+    "stem": "已知文法G[E]：$E \\to TA$，$A \\to +TA \\mid \\varepsilon$，$T \\to FP$，$P \\to \\ast FP \\mid \\varepsilon$，$F \\to (E) \\mid i$。\n\n（六·1，4分）求每一非终结符的FIRST集和FOLLOW集，并将计算结果填入下表（行E、A、T、P、F，列First、Follow）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\text{FIRST}(E)=\\{(,i\\}$、$\\text{FOLLOW}(E)=\\{\\#,)\\}$；$\\text{FIRST}(A)=\\{+,\\varepsilon\\}$、$\\text{FOLLOW}(A)=\\{\\#,)\\}$；$\\text{FIRST}(T)=\\{(,i\\}$、$\\text{FOLLOW}(T)=\\{+,\\#,)\\}$；$\\text{FIRST}(P)=\\{\\ast,\\varepsilon\\}$、$\\text{FOLLOW}(P)=\\{+,\\#,)\\}$；$\\text{FIRST}(F)=\\{(,i\\}$、$\\text{FOLLOW}(F)=\\{\\ast,+,\\#,)\\}$。",
+    "translation": "",
+    "explanation": "FIRST集：E、T、F首符为左括号或i；A首符为加号或空；P首符为乘号或空。FOLLOW集：E后跟右括号或结束符；A在E、T产生式尾部得右括号与#；T后跟A的首符或尾随得加号、右括号与#；P、F依次类推。（答案来源：卷面填表）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q029",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 29,
+    "stem": "已知文法G[E]：$E \\to TA$，$A \\to +TA \\mid \\varepsilon$，$T \\to FP$，$P \\to \\ast FP \\mid \\varepsilon$，$F \\to (E) \\mid i$。\n\n（六·2，6分）填写该文法的LL(1)分析表（行E、A、T、P、F，列+、\\*、(、)、i、#；空格为出错入口）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "E行(列、i列为E→TA；A行+列为A→+TA，)列、#列为A→ε；T行(列、i列为T→FP；P行\\*列为P→\\*FP，+列、)列、#列为P→ε；F行(列为F→(E)，i列为F→i；其余为空。",
+    "translation": "",
+    "explanation": "按各产生式SELECT集填表：E只有一个候选式占(、i两列；A→+TA占+列，A→ε占)、#列；T占(、i列；P→\\*FP占\\*列，P→ε占+、)、#列；F的两个候选式各占(、i列。每格至多一条产生式。（答案来源：卷面填表）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q030",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 30,
+    "stem": "已知文法G[E]：$E \\to TA$，$A \\to +TA \\mid \\varepsilon$，$T \\to FP$，$P \\to \\ast FP \\mid \\varepsilon$，$F \\to (E) \\mid i$。\n\n（六·3，2分）该文法是否是LL(1)文法？请解释你的回答。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "是LL(1)文法，各产生式SELECT集两两不交。",
+    "translation": "",
+    "explanation": "其中E、T、F各仅一个候选式；SELECT(A→+TA)={+}与SELECT(A→ε)={#,)}不相交；SELECT(P→\\*FP)={\\*}与SELECT(P→ε)={+,#,右括号}不相交，故是LL(1)文法。（答案来源：合集参考解，卷面未写结论）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q031",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 31,
+    "stem": "已知文法G[S]：$S \\to SaA \\mid a$，$A \\to AbS \\mid b$。\n\n（七·1，5分）请写出该文法的LR(0)项目集规范族（或者构造识别文法所有活前缀的DFA）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "规范族共8个项目集：I0={S′→·S,S→·SaA,S→·a}，I1={S′→S·,S→S·aA}，I2={S→a·}，I3={S→Sa·A,A→·AbS,A→·b}，I4={S→SaA·,A→A·bS}，I5={A→b·}，I6={A→Ab·S,S→·SaA,S→·a}，I7={A→AbS·,S→S·aA}；转移I0—S→I1、I0—a→I2、I1—a→I3、I3—A→I4、I3—b→I5、I4—b→I6、I6—S→I7、I6—a→I2、I7—a→I3。",
+    "translation": "",
+    "explanation": "增广文法S′→S。对初态求闭包得I0，按S、a、A、b各符号求后继并闭包，依次得I1至I7，其中I6、I7含回边（I6—a→I2、I7—a→I3），共8个状态。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q032",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 32,
+    "stem": "已知文法G[S]：$S \\to SaA \\mid a$，$A \\to AbS \\mid b$。\n\n（七·2，2分）求出S,A的FIRST集和FOLLOW集。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "FIRST(S)={a}，FIRST(A)={b}；FOLLOW(S)=FOLLOW(A)={a,b,#}。",
+    "translation": "",
+    "explanation": "S的首符恒为a，A的首符恒为b。S后可跟a（S→SaA）、FOLLOW(A)经A→AbS尾部并入FOLLOW(S)；A后可跟b（A→AbS）、FOLLOW(S)经S→SaA尾部并入FOLLOW(A)；再并开始符号的#，得两者FOLLOW集均为{a,b,#}。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2015-q033",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2015",
+    "groupTitle": "2015年期末真题（A卷）",
+    "numberInGroup": 33,
+    "stem": "已知文法G[S]：$S \\to SaA \\mid a$，$A \\to AbS \\mid b$。\n\n（七·3，7分）该文法是否为LR(0)文法？为什么？是否为SLR(1)文法？说明理由，并构造出相应的SLR(1)分析表。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不是LR(0)文法，也不是SLR(1)文法；I4中归约项S→SaA·与移进项A→A·bS在b上冲突，且b属于FOLLOW(S)，SLR(1)无法消解，故无SLR(1)分析表。",
+    "translation": "",
+    "explanation": "I4同时含归约项目与移进项目，出现移进—归约冲突，故不是LR(0)文法。又b∈FOLLOW(S)={a,b,#}，归约与移进在b上重叠，FOLLOW集无法分开两者，故也不是SLR(1)文法，不存在无冲突的SLR(1)分析表（须改用LR(1)或LALR(1)）。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2015.md",
+      "group": "2015年期末真题（A卷）",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q001",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 1,
+    "stem": "（一·1）文法G所描述的语言是（ ）的集合。",
+    "options": [
+      {
+        "key": "A",
+        "text": "文法G的词汇表V中所有符号组成的符号串"
+      },
+      {
+        "key": "B",
+        "text": "文法G的词汇表V的闭包V\\*中的所有符号串"
+      },
+      {
+        "key": "C",
+        "text": "由文法G的开始符号推出的所有符号串"
+      },
+      {
+        "key": "D",
+        "text": "由文法G的开始符号推出的所有终极符号串"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "由文法G的开始符号推出的所有终极符号串",
+    "translation": "",
+    "explanation": "语言是开始符号推出的全部终结串，A、B范围过大，C混入含非终结符的句型，故选D。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q002",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 2,
+    "stem": "（一·2）每一个（ ）G都对应一个DFA M，使得L(G)=L(M)。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0型文法"
+      },
+      {
+        "key": "B",
+        "text": "上下文无关文法"
+      },
+      {
+        "key": "C",
+        "text": "正规文法"
+      },
+      {
+        "key": "D",
+        "text": "上下文敏感文法"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "正规文法",
+    "translation": "",
+    "explanation": "正规文法（3型）与有穷自动机等价，故选C。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q003",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 3,
+    "stem": "（一·3）语言L={ a^{2n+1}b^{2m}c^{2p+1} | n, m, p≥0 }的正规式表示为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "a\\*b\\*c\\*"
+      },
+      {
+        "key": "B",
+        "text": "a\\*(bb)\\*c\\*"
+      },
+      {
+        "key": "C",
+        "text": "a(aa)\\*(bb)\\*(cc)\\*c"
+      },
+      {
+        "key": "D",
+        "text": "(aa)\\*a(bb)\\*bb(cc)\\*ccc"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "a(aa)\\*(bb)\\*(cc)\\*c",
+    "translation": "",
+    "explanation": "a段奇数个（至少1个）为a(aa)\\*，b段偶数个为(bb)\\*，c段奇数个为(cc)\\*c，串接即C。A、B允许各段零个或奇偶不符，D要求b、c段至少2个、3个，故选C。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q004",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 4,
+    "stem": "（一·4）文法S→0A|10, A→S1按照乔姆斯基的文法分类应为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0型文法"
+      },
+      {
+        "key": "B",
+        "text": "1型文法"
+      },
+      {
+        "key": "C",
+        "text": "2型文法"
+      },
+      {
+        "key": "D",
+        "text": "3型文法"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "2型文法",
+    "translation": "",
+    "explanation": "左部均为单个非终结符，故是上下文无关文法；右部左右线性混用（S→0A右线性，A→S1非终结符打头），故非3型，应为2型，选C。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q005",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 5,
+    "stem": "（一·5）后缀式ab+cd-×可用表达式（ ）来表示。",
+    "options": [
+      {
+        "key": "A",
+        "text": "a×b+c×(-d)"
+      },
+      {
+        "key": "B",
+        "text": "-a+b+c×d"
+      },
+      {
+        "key": "C",
+        "text": "(a+b)×(c-d)"
+      },
+      {
+        "key": "D",
+        "text": "a+(b+c)-d"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "(a+b)×(c-d)",
+    "translation": "",
+    "explanation": "ab+得(a+b)，cd-得(c-d)，最后的×把两者相乘，故为(a+b)×(c-d)，选C。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q006",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 6,
+    "stem": "（一·6）LL文法与LR文法均是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正规文法"
+      },
+      {
+        "key": "B",
+        "text": "上下文相关文法"
+      },
+      {
+        "key": "C",
+        "text": "歧义文法"
+      },
+      {
+        "key": "D",
+        "text": "非歧义文法"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "非歧义文法",
+    "translation": "",
+    "explanation": "两类文法都能处理超出正规文法的结构，且确定性分析要求同一句子只有一棵语法树，故均是非歧义文法，选D。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q007",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 7,
+    "stem": "（一·7）下述语言中，不属于正规语言的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "L1={0^{2i} | i≥0}"
+      },
+      {
+        "key": "B",
+        "text": "L2={x | x是所有含有偶数个0和偶数个1的0、1串}"
+      },
+      {
+        "key": "C",
+        "text": "L3={ 0^n10^m | n,m≥1 }"
+      },
+      {
+        "key": "D",
+        "text": "L4={ 0^m1^n0^m | m,n≥0 }"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "L4",
+    "translation": "",
+    "explanation": "L4首尾两段0需配对计数，非正规语言；L1是(aa)\\*型，L2可用四状态DFA，L3是00\\*100\\*型，皆为正规语言，故选D。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q008",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 8,
+    "stem": "（一·8）词法分析器的输出结果是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "单词的种别编码和自身值"
+      },
+      {
+        "key": "B",
+        "text": "单词自身值"
+      },
+      {
+        "key": "C",
+        "text": "单词在符号表中的位置"
+      },
+      {
+        "key": "D",
+        "text": "单词的种别编码"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "单词的种别编码和自身值",
+    "translation": "",
+    "explanation": "若只传种别编码，后续无法区分数字3与5；标识符的自身值有时实现为符号表位置，但只有位置不足以概括所有单词，故输出二元式，选A。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q009",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 9,
+    "stem": "（一·9）编译的哪一阶段，需要经常查找符号表？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "词法分析"
+      },
+      {
+        "key": "B",
+        "text": "语法分析"
+      },
+      {
+        "key": "C",
+        "text": "语义分析"
+      },
+      {
+        "key": "D",
+        "text": "以上都不对"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "语义分析",
+    "translation": "",
+    "explanation": "每次遇到变量引用，语义分析都要查声明、类型和作用域，是查表最频繁的阶段，故选C。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q010",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 10,
+    "stem": "（一·10）如果文法G是非歧义文法，则它的任何句子（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "最左推导和最右推导必定相同"
+      },
+      {
+        "key": "B",
+        "text": "最左推导和最右推导所对应的语法树必定相同"
+      },
+      {
+        "key": "C",
+        "text": "最左推导和最右推导所对应的语法树可能不同"
+      },
+      {
+        "key": "D",
+        "text": "可能存在两个不同的最左推导，但它们对应的语法树相同"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "最左推导和最右推导所对应的语法树必定相同",
+    "translation": "",
+    "explanation": "非歧义指同一句子只有一棵语法树；先展开哪一侧只是对同一树采用不同展开顺序，推导步骤写法可以不同，故B正确，A、C、D错误。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q011",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 11,
+    "stem": "（一·11）采用栈式动态存储，其存储对象的生命周期（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "和整个程序执行时间相等"
+      },
+      {
+        "key": "B",
+        "text": "和其所属的函数执行时间相等"
+      },
+      {
+        "key": "C",
+        "text": "由用户决定"
+      },
+      {
+        "key": "D",
+        "text": "上述说法都不正确"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "和其所属的函数执行时间相等",
+    "translation": "",
+    "explanation": "对象随本次函数调用进栈、随返回出栈；即便递归调用同一函数，也按各次调用分别计算，故选B。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q012",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 12,
+    "stem": "（一·12）下列叙述中，正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一个语言所对应的文法是唯一的"
+      },
+      {
+        "key": "B",
+        "text": "{a^n b^m | n>m≥1} 属于3型语言"
+      },
+      {
+        "key": "C",
+        "text": "自底向上的语法分析的关键是选择候选式"
+      },
+      {
+        "key": "D",
+        "text": "编译方式与解释方式的根本区别在于是否生成目标代码"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "编译方式与解释方式的根本区别在于是否生成目标代码",
+    "translation": "",
+    "explanation": "同一语言可有多个文法；B需比较两段计数，非正规语言；自底向上分析的关键是找句柄归约；按本题划分，编译生成目标代码而解释直接执行，故D正确。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q013",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 13,
+    "stem": "（一·13）中间代码生成时所遵循的原则是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "语法规则"
+      },
+      {
+        "key": "B",
+        "text": "预测分析表"
+      },
+      {
+        "key": "C",
+        "text": "语义规则"
+      },
+      {
+        "key": "D",
+        "text": "词性分析"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "语义规则",
+    "translation": "",
+    "explanation": "预测分析表只帮助选择产生式；给定产生式后输出何种指令，由附着其上的语义规则决定，故选C。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q014",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 14,
+    "stem": "（一·14）确定的自顶向下的语法分析方法有（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "LL分析和LR分析"
+      },
+      {
+        "key": "B",
+        "text": "LL分析和递归子程序"
+      },
+      {
+        "key": "C",
+        "text": "LR分析和递归子程序"
+      },
+      {
+        "key": "D",
+        "text": "LR(0)分析和SLR(1)分析"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "LL分析和递归子程序",
+    "translation": "",
+    "explanation": "LR系列属自底向上，只有LL分析与递归子程序是确定的自顶向下方法，故选B。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q015",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 15,
+    "stem": "（一·15）在栈式动态存储分配中，设置（ ）用于非局部量的存取。",
+    "options": [
+      {
+        "key": "A",
+        "text": "动态链"
+      },
+      {
+        "key": "B",
+        "text": "静态链"
+      },
+      {
+        "key": "C",
+        "text": "基地址"
+      },
+      {
+        "key": "D",
+        "text": "栈顶指针"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "静态链",
+    "translation": "",
+    "explanation": "非局部量靠静态链逐层定位，故选B。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q016",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 16,
+    "stem": "（一·16）若a为终结符，B为非终结符，则A→α·aβ为（ ），A→α·Bβ为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "归约项目"
+      },
+      {
+        "key": "B",
+        "text": "移进项目"
+      },
+      {
+        "key": "C",
+        "text": "接受项目"
+      },
+      {
+        "key": "D",
+        "text": "待约项目"
+      }
+    ],
+    "answerKey": "BD",
+    "answerText": "第一空B移进项目，第二空D待约项目",
+    "translation": "",
+    "explanation": "圆点后是终结符时期待移进，属移进项目；圆点后是非终结符时属待约项目，故两空为B、D。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q017",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 17,
+    "stem": "（一·17）下述哪一项不是符号表的作用（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "目标代码生成"
+      },
+      {
+        "key": "B",
+        "text": "语义检查"
+      },
+      {
+        "key": "C",
+        "text": "语法检查"
+      },
+      {
+        "key": "D",
+        "text": "地址分配"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "语法检查",
+    "translation": "",
+    "explanation": "目标代码生成与地址分配要用名字关联存储位置，语义检查要核查声明和类型，都依赖符号表；判断语句结构属语法分析，不用符号表，故选C。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q018",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 18,
+    "stem": "（一·18）下列说法不正确的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "绝对地址=活动记录基地址(sp)+相对地址"
+      },
+      {
+        "key": "B",
+        "text": "目标代码区属于静态存储区"
+      },
+      {
+        "key": "C",
+        "text": "运行堆区用来存放编译时就能确定存储空间的数据"
+      },
+      {
+        "key": "D",
+        "text": "栈式动态存储分配策略适合于块结构语言"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "运行堆区用来存放编译时就能确定存储空间的数据。",
+    "translation": "",
+    "explanation": "堆区支持运行期按需分配，C把它说成编译期可安排空间的数据区，错误；A、B、D按题设运行模型成立，故选C。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q019",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 19,
+    "stem": "（一·19）文法符号仅使用综合属性的语法制导定义，称为（ ）。（ ）用于自下而上传递信息。",
+    "options": [
+      {
+        "key": "A",
+        "text": "综合属性"
+      },
+      {
+        "key": "B",
+        "text": "继承属性"
+      },
+      {
+        "key": "C",
+        "text": "S-属性定义"
+      },
+      {
+        "key": "D",
+        "text": "L-属性定义"
+      }
+    ],
+    "answerKey": "AC",
+    "answerText": "第一空C，第二空A",
+    "translation": "",
+    "explanation": "仅用综合属性的定义称为S-属性定义；子树汇总结果向上用综合属性，故两空为C、A。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "multi",
+    "multiAnswer": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q020",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 20,
+    "stem": "（一·20）（ ）是两类程序语言处理程序（Language Processor）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "高级语言和低级语言程序"
+      },
+      {
+        "key": "B",
+        "text": "系统程序和应用程序"
+      },
+      {
+        "key": "C",
+        "text": "编译程序和操作系统"
+      },
+      {
+        "key": "D",
+        "text": "编译程序和解释程序"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "编译程序和解释程序",
+    "translation": "",
+    "explanation": "一个将程序翻译为目标程序，一个解释执行程序，两者都是语言处理程序，故选D。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q021",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 21,
+    "stem": "已知正规式a\\*(c\\*|b\\*)ab\\*。（注：原卷此处印作15分，小题10+5分，与卷首标准分表的14分不一致。）\n\n（二·(1)，10分）构造正规式对应的非确定有穷自动机（NFA），并确定化。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "NFA状态s0初态、s3终态：s0—a→s0,s3，s0—b→s2，s0—c→s1，s1—a→s3、s1—c→s1，s2—a→s3、s2—b→s2，s3—b→s3；确定化得D0={s0}，D1={s0,s3}终，D2={s2}，D3={s1}，D4={s2,s3}终，D5={s3}终。",
+    "translation": "",
+    "explanation": "NFA无ε边：s0以a自环实现首部a\\*，c、b分支分别进入c\\*环s1与b\\*环s2，三处经a汇入s3（对应ab\\*中的a），s3以b自环。子集构造：D0={s0}经a、b、c分别到D1、D2、D3；D1={s0,s3}经b到D4={s2,s3}；D2={s2}经a到D5={s3}；D3={s1}经a到D5、经c自回；D4经a到D5、经b自回；D5经b自回；含s3的子集为终态。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q022",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 22,
+    "stem": "已知正规式a\\*(c\\*|b\\*)ab\\*。（注：原卷此处印作15分，小题10+5分，与卷首标准分表的14分不一致。）\n\n（二·(2)，5分）给出该NFA对应的正规文法。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "右线性文法S→aS|aC|bB|cA，A→cA|aC，B→bB|aC，C→bC|ε（S为开始符号）。",
+    "translation": "",
+    "explanation": "把NFA状态s0、s1、s2、s3依次记为S、A、B、C：s0的三条出边得S→aS|aC|bB|cA，s1得A→cA|aC，s2得B→bB|aC，s3是终态且有b自环得C→bC|ε。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q023",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 23,
+    "stem": "（三·1，4分）指出下列语言是2型还是3型语言，构造生成该语言的文法；若是3型语言，给出正则式表示：L1 = { a^m b^n c^k | m,n≥1, k≥2 }。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "3型语言；文法S→aA，A→aA|bB，B→bB|cC，C→cC|c；正规式aa\\*bb\\*ccc\\*。",
+    "translation": "",
+    "explanation": "三段计数互不制约，可用右线性文法逐段生成：S至少生一个a，A续a后转B生b段，B续b后转C生至少两个c。对应正规式aa\\*bb\\*ccc\\*。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q024",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 24,
+    "stem": "（三·2，4分）指出下列语言是2型还是3型语言，构造生成该语言的文法；若是3型语言，给出正则式表示：L2 = { x | x是所有不包含两个相邻1的0、1串 }。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "3型语言；文法S→0S|1A|ε，A→0S|ε；正规式(0|10)\\*(1|ε)。",
+    "translation": "",
+    "explanation": "S表示末尾非1（或起始），A表示末尾为1：S读1进A，A只能读0回S或结束，故永不出现相邻1。等价正规式为(0|10)\\*(1|ε)。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q025",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 25,
+    "stem": "（三·3，4分）指出下列语言是2型还是3型语言，构造生成该语言的文法；若是3型语言，给出正则式表示：L3 = { a^{2n}b^m c^n | m,n≥1 }。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "2型语言；文法S→aaSc|aaBc，B→bB|b。",
+    "translation": "",
+    "explanation": "a段长恒为c段长的两倍，须靠递归嵌套强制配对，故非正则、属2型。S每次两边各加aa与c，B在中间生成b段。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q026",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 26,
+    "stem": "已知文法G[S]：$S \\to S-F \\mid S+F \\mid F$，$F \\to i \\mid (S)$。\n\n（四·1(1)，5分）画出句型(F+(i-i))的语法树，指出该句型的短语、简单短语和句柄，可归约活前缀。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "短语为F、i、i、i-i、(i-i)、F+(i-i)、(F+(i-i))；简单短语为F、i、i；句柄为F；可归约活前缀为ε、(、(F。",
+    "translation": "",
+    "explanation": "推导：S⇒F⇒(S)⇒(S+F)⇒(F+F)⇒(F+(S))⇒(F+(S-F))⇒(F+(F-F))⇒(F+(i-i))。各子树结果即短语；一步推出的是F、i、i，最左的F为句柄；不超过句柄右端的前缀ε、(、(F为可归约活前缀。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q027",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 27,
+    "stem": "已知文法G[S]：$S \\to S-F \\mid S+F \\mid F$，$F \\to i \\mid (S)$。\n\n（四·1(2)，1分）能否对该文法进行自顶向下的预测分析，为什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不能；文法直接左递归，预测分析会在S上无限递归，且该文法二义。",
+    "translation": "",
+    "explanation": "S→S-F、S→S+F是直接左递归，递归下降展开S时永不消耗输入而无限递归；加减同级不分结合也使文法二义，故不能直接做自顶向下预测分析。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q028",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 28,
+    "stem": "已知文法G[S]：$S \\to S-F \\mid S+F \\mid F$，$F \\to i \\mid (S)$。\n\n（四·1(3)，2分）试对文法进行变换，给出消除左递归的文法G′[S]。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$S \\to FS'$，$S' \\to -FS' \\mid +FS' \\mid \\varepsilon$；$F \\to i \\mid (S)$。",
+    "translation": "",
+    "explanation": "对S→S-F|S+F|F引入S′改写，F无左递归不变。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q029",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 29,
+    "stem": "（四·2，4分）设有正规文法G[A]：$A \\to 1C \\mid 0A$，$C \\to aC \\mid bC \\mid a \\mid b$。求出该文法生成的语言，并用正规式表示。（要求有步骤，按步骤给分）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "L(G[A])={ 0^n1w | n≥0, w∈{a,b}⁺ }，正规式0\\*1(a|b)+。",
+    "translation": "",
+    "explanation": "步骤：由A→0A得A可推0^nA；经A→1C得0^n1C；C推出(a|b)⁺（k≥1个a、b串）。串接即0\\*1(a|b)+。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q030",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 30,
+    "stem": "（四·3，6分）给定下列语句：while (B>D) do if (B>C) then D:=D\\*2。下面是该语句等价的四元式代码序列（设当前四元式编号从100开始），请在横线位置填上适当内容：(100)(J>,B,D,＿)，(101)(J,＿,＿,＿)，(102)(J>,＿,＿,＿)，(103)(J,＿,＿,＿)，(104)(\\*,D,2,T1)，(105)(:=,T1,＿,D)，(106)(J,＿,＿,＿)，(107)为循环出口。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(100)目标102，(101)目标107，(102)填B、C、104，(103)目标100，(106)目标100。",
+    "translation": "",
+    "explanation": "100外层条件真进内层102，101外层假跳出循环到107；102内层条件B>C真进104执行乘法；103内层假跳回100重判while；赋值结束后106也回100。注：103填106再经106回100亦可。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q031",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 31,
+    "stem": "（五·(1)，4分）程序嵌套关系如下：A中含B与D，B中含C。给出当A→B→B→C时的运行栈及C的display表。（→表示调用；原卷调用链末段被笔迹覆盖，辨认不清。）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "运行栈自底向上为A、B、C三层活动记录；display[0]=A基址、display[1]=B基址、display[2]=C基址。若字面按A→B→B→C理解，则栈中为A、B、B、C四层，display各级取最新活动记录。",
+    "translation": "",
+    "explanation": "按嵌套关系调用链应为A→B→C，运行栈三层，display按层号0、1、2存放各层过程活动记录基址。因原卷调用链末段被覆盖，若字面作两次B调用，则栈中两份B记录上下相邻，display[1]取内层B。注：调用链存疑。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q032",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 32,
+    "stem": "（五·(2)，4分）Call P, n表示C语言过程调用。补充图中活动记录的内容（单元自低地址向高地址依次为待填、待填、参数个数、形参单元、局部、临时单元）。过程返回需完成：top=sp-1; sp=0[sp]; X=2[top]; J 0[X]；请简述上述过程。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两空白自下而上为老SP（动态链）、返回地址；返回时先收回栈顶、再取回老SP、取出返回信息、间接跳转回调用点。",
+    "translation": "",
+    "explanation": "活动记录底部两格依次是老SP（动态链）与返回地址。返回四步：top=sp-1把栈顶收回主调数据区顶部；sp=0[sp]从被调记录偏移0处取回老SP；X=2[top]从主调记录取出返回地址类信息；J 0[X]按该地址间接跳回调用点继续执行。注：各字段相对偏移因教材布局而异，此处按常见布局推断。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q033",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 33,
+    "stem": "已知文法G[S]：$S \\to aA \\mid BA$，$A \\to CB \\mid \\varepsilon$，$B \\to dB \\mid \\varepsilon$，$C \\to a \\mid bd$。（注：S→aA中a处原卷有墨点覆盖，辨认不清。）\n\n（六·1，4分）求每一非终结符的FIRST集和FOLLOW集，并将计算结果填入下表（行S、A、B、C，列First、Follow）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\text{FIRST}(S)=\\{a,b,d,\\varepsilon\\}$、$\\text{FOLLOW}(S)=\\{\\#\\}$；$\\text{FIRST}(A)=\\{a,b,\\varepsilon\\}$、$\\text{FOLLOW}(A)=\\{\\#\\}$；$\\text{FIRST}(B)=\\{d,\\varepsilon\\}$、$\\text{FOLLOW}(B)=\\{a,b,\\#\\}$；$\\text{FIRST}(C)=\\{a,b\\}$、$\\text{FOLLOW}(C)=\\{d,\\#\\}$。",
+    "translation": "",
+    "explanation": "FIRST(C)={a,b}；B可空得FIRST(B)={d,ε}；C非空得FIRST(A)={a,b,ε}；B可空故FIRST(BA)并入FIRST(A)得FIRST(S)={a,b,d,ε}。FOLLOW(S)={#}；A总在S产生式尾部得{#}；B后跟A得{a,b}，A可空再并{#}；C后跟B得{d}，B可空再并FOLLOW(A)。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q034",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 34,
+    "stem": "已知文法G[S]：$S \\to aA \\mid BA$，$A \\to CB \\mid \\varepsilon$，$B \\to dB \\mid \\varepsilon$，$C \\to a \\mid bd$。（注：S→aA中a处原卷有墨点覆盖，辨认不清。）\n\n（六·2，4分）填写该文法的LL(1)分析表（行S、A、B、C，列a、b、d、#）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "S行a列冲突（S→aA与S→BA），b/d/#列为S→BA；A行a/b列为A→CB，#列为A→ε；B行d列为B→dB，a/b/#列为B→ε；C行a列为C→a，b列为C→bd。",
+    "translation": "",
+    "explanation": "S→aA的SELECT={a}，S→BA的SELECT={a,b,d,#}，a列多重定义；A→CB占a、b列，A→ε占#列；B→dB占d列，B→ε占a、b、#列；C的两个候选式各占a、b列。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q035",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 35,
+    "stem": "已知文法G[S]：$S \\to aA \\mid BA$，$A \\to CB \\mid \\varepsilon$，$B \\to dB \\mid \\varepsilon$，$C \\to a \\mid bd$。（注：S→aA中a处原卷有墨点覆盖，辨认不清。）\n\n（六·3，2分）该文法是否是LL(1)文法？请解释你的回答。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不是LL(1)文法；aA与BA的FIRST集相交，M[S,a]有多重定义，分析动作不唯一。",
+    "translation": "",
+    "explanation": "S的两个候选式在a列冲突，预测分析读到a时无法唯一确定产生式，故不是LL(1)文法。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q036",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 36,
+    "stem": "（七·(1)，3分）构造DFA并写出其相应的正规式：接收{0,1}上能被2整除的二进制整数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "初态q0，终态q1：q0—0→q1、q0—1→q2，q1—0→q1、q1—1→q2，q2—0→q1、q2—1→q2；正规式(0|1)\\*0。",
+    "translation": "",
+    "explanation": "二进制整数末位为0即偶数，DFA记住末位：q1表示末位0（接受），q2表示末位1（拒绝）；对应正规式(0|1)\\*0。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q037",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 37,
+    "stem": "（七·(2)，3分）构造DFA并写出其相应的正规式：接收{0,1}上不能被2整除的二进制整数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "与上一题同一DFA，终态集改为{q2}；正规式(0|1)\\*1。",
+    "translation": "",
+    "explanation": "末位为1即奇数，把上一题的接受与拒绝状态互换即得；对应正规式(0|1)\\*1。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q038",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 38,
+    "stem": "已知文法G[S]：$S \\to Sf \\mid fAk$，$A \\to eSf \\mid eSh \\mid \\varepsilon$。识别活前缀的DFA骨架共10个状态框I0～I9：已印出边I0—f→I2、I0—S→I1、I1—f→I3、I2—A→I4、I2—e→I5、I4—k→I6、I7—f→I8、I7—h→I9；另有两条边未标符号，分别为I5→I2与I5→I7。\n\n（八·(1)，4分）写出拓广文法，并将识别活前缀的DFA补充完整。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "拓广文法0:S′→S，1:S→Sf，2:S→fAk，3:A→eSf，4:A→eSh，5:A→ε；I0={S′→·S,S→·Sf,S→·fAk}，I1={S′→S·,S→S·f}，I2={S→f·Ak,A→·eSf,A→·eSh,A→·}，I3={S→Sf·}，I4={S→fA·k}，I5={A→e·Sf,A→e·Sh,S→·Sf,S→·fAk}，I6={S→fAk·}，I7={A→eS·f,A→eS·h,S→S·f}，I8={A→eSf·,S→Sf·}，I9={A→eSh·}；待填两条边为I5—f→I2、I5—S→I7。",
+    "translation": "",
+    "explanation": "对增广初态求闭包得I0，按S、f、A、e、k、S、f、h各符号求后继得I1～I9；I5中S→·Sf、S→·fAk两项决定了I5—S→I7与I5—f→I2两条边。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q039",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 39,
+    "stem": "已知文法G[S]：$S \\to Sf \\mid fAk$，$A \\to eSf \\mid eSh \\mid \\varepsilon$。识别活前缀的DFA骨架共10个状态框I0～I9：已印出边I0—f→I2、I0—S→I1、I1—f→I3、I2—A→I4、I2—e→I5、I4—k→I6、I7—f→I8、I7—h→I9；另有两条边未标符号，分别为I5→I2与I5→I7。\n\n（八·(2)，2分）求出S, A的FIRST集和FOLLOW集。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\text{FIRST}(S)=\\{f\\}$；$\\text{FIRST}(A)=\\{e,\\varepsilon\\}$；$\\text{FOLLOW}(S)=\\{\\#,f,h\\}$；$\\text{FOLLOW}(A)=\\{k\\}$。",
+    "translation": "",
+    "explanation": "S的首符恒为f；A首符为e或空。S后可跟f（S→Sf、A→eSf）、h（A→eSh）及#；A后恒跟k（S→fAk）。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2019-q040",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2019",
+    "groupTitle": "2019年期末真题（B卷）",
+    "numberInGroup": 40,
+    "stem": "已知文法G[S]：$S \\to Sf \\mid fAk$，$A \\to eSf \\mid eSh \\mid \\varepsilon$。识别活前缀的DFA骨架共10个状态框I0～I9：已印出边I0—f→I2、I0—S→I1、I1—f→I3、I2—A→I4、I2—e→I5、I4—k→I6、I7—f→I8、I7—h→I9；另有两条边未标符号，分别为I5→I2与I5→I7。\n\n（八·(3)，6分）该文法是LR(0)文法吗？是SLR(1)文法吗？说明理由（指出LR(0)项目集规范族是否有冲突，如果有冲突，哪个项目集存在何种冲突）。判断后构造出相应的SLR(1)分析表。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不是LR(0)文法，是SLR(1)文法；I2有移进—归约冲突、I8有归约—归约冲突，但FOLLOW集可分开两者。SLR(1)分析表：0行f列s2、S列1；1行f列s3、#列acc；2行e列s5、k列按A→ε归约、A列4；3行#、f、h列按S→Sf归约；4行k列s6；5行f列s2、S列7；6行#、f、h列按S→fAk归约；7行f列s8、h列s9；8行k列按A→eSf归约、#、f、h列按S→Sf归约；9行按A→eSh归约。",
+    "translation": "",
+    "explanation": "I2中A→·归约与e上移进冲突，I8中A→eSf·与S→Sf·归约—归约冲突，故非LR(0)。SLR(1)下：I2只在k（FOLLOW(A)={k}）上归约、在e上移进；I8两归约的FOLLOW集{k}与{#,f,h}不交，故冲突消解，是SLR(1)文法。注：若FOLLOW(S)漏h，则状态3、6、8的h列为空，两种口径须前后一致。（答案来源：合集参考解，原卷空白）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2019.md",
+      "group": "2019年期末真题（B卷）",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q001",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 1,
+    "stem": "（一·1）LL文法与LR文法均是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正规文法"
+      },
+      {
+        "key": "B",
+        "text": "歧义"
+      },
+      {
+        "key": "C",
+        "text": "上下文相关"
+      },
+      {
+        "key": "D",
+        "text": "非歧义"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "非歧义",
+    "translation": "",
+    "explanation": "两类文法的确定性分析都要求同一句子只有一棵语法树，故均是非歧义文法，选D。注：候选文字按手写原照片转录（清晰版把中间两项改写为2型文法、上下文无关文法）。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q002",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 2,
+    "stem": "（一·2）编译程序多数时间花在（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "词法分析"
+      },
+      {
+        "key": "B",
+        "text": "语法分析"
+      },
+      {
+        "key": "C",
+        "text": "表格管理"
+      },
+      {
+        "key": "D",
+        "text": "出错处理"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "表格管理",
+    "translation": "",
+    "explanation": "按本卷口径，不同阶段反复登记、查找和更新表项，故选表格管理。这是这道历史题的答案，不能据此推出所有编译器的耗时比例。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q003",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 3,
+    "stem": "（一·3）若文法定义的语言是一个无穷集合，则文法必定是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "上下文有关"
+      },
+      {
+        "key": "B",
+        "text": "2型文法"
+      },
+      {
+        "key": "C",
+        "text": "二义文法"
+      },
+      {
+        "key": "D",
+        "text": "递归的"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "递归的",
+    "translation": "",
+    "explanation": "语言无穷则文法必含递归（开始符号能推出含自身的句型），与型别、二义性无关，故选D。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q004",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 4,
+    "stem": "（一·4）编译程序与具体的机器（ ），与具体的语言（ ）。（候选：有关/无关）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "有关、有关。",
+    "translation": "",
+    "explanation": "代码生成面向目标机器，后端与机器有关；语义检查取决于具体语言，前端与语言有关，故两空皆为有关。注：手写稿该题有涂改，答案文件作有关、有关，与2009年卷面答案及讲义一致。（答案来源：答案文件，手写稿存疑，独立核定）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q005",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 5,
+    "stem": "（一·5）设有文法G[S]：S → SS\\* | SS+ | a，该文法（ ）二义性。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "无（否）二义性。",
+    "translation": "",
+    "explanation": "该文法生成后缀表达式，每个句子只有唯一的后缀结构对应唯一语法树，故无二义性。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q006",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 6,
+    "stem": "（一·6）在语法制导翻译中，（ ）用于自上而下传递信息。",
+    "options": [
+      {
+        "key": "A",
+        "text": "综合属性"
+      },
+      {
+        "key": "B",
+        "text": "继承属性"
+      },
+      {
+        "key": "C",
+        "text": "两者"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "继承属性",
+    "translation": "",
+    "explanation": "外层声明的上下文（如类型）自上而下传给内层成分，靠继承属性实现，故选B。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q007",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 7,
+    "stem": "（一·7）在LR分析中，分析栈中存放的状态是识别规范句型（ ）的DFA状态。",
+    "options": [
+      {
+        "key": "A",
+        "text": "句柄"
+      },
+      {
+        "key": "B",
+        "text": "活前缀"
+      },
+      {
+        "key": "C",
+        "text": "前缀"
+      },
+      {
+        "key": "D",
+        "text": "LR(0)项目"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "活前缀",
+    "translation": "",
+    "explanation": "LR分析栈识别的是规范句型的活前缀，故选B。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q008",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 8,
+    "stem": "（一·8）确定的（自顶向下）语法分析方法有（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "LL分析、LR分析"
+      },
+      {
+        "key": "B",
+        "text": "LL、递归子程序"
+      },
+      {
+        "key": "C",
+        "text": "LR分析、递归子程序"
+      },
+      {
+        "key": "D",
+        "text": "LR(0)分析、SLR(1)分析"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "LL、递归子程序",
+    "translation": "",
+    "explanation": "LR系列属自底向上，只有LL分析与递归子程序是确定的自顶向下方法，故选B。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q009",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 9,
+    "stem": "（一·9）后缀式ab+c×d-可表示为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "a×b+c×(-d)"
+      },
+      {
+        "key": "B",
+        "text": "-a+b+c×d"
+      },
+      {
+        "key": "C",
+        "text": "(a+b)×c-d"
+      },
+      {
+        "key": "D",
+        "text": "a+(b+c)-d"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "(a+b)×c-d",
+    "translation": "",
+    "explanation": "先完成a+b，乘号遇到的另一量是c得(a+b)×c，最后读入d做减法，故选C。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q010",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 10,
+    "stem": "（一·10）S → 0A | 01，A → S，该文法属于（ ）型文法。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "3"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "3",
+    "translation": "",
+    "explanation": "各产生式S→0A、S→01、A→S均为右线性形式，故属3型（正则）文法，选D。注：手写稿标2疑误（右线性文法应属3型），答案文件作d。（答案来源：答案文件，独立核定）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q011",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 11,
+    "stem": "（一·11）在自底向上的语法分析方法中，分析的关键是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "寻找句柄"
+      },
+      {
+        "key": "B",
+        "text": "消除递归"
+      },
+      {
+        "key": "C",
+        "text": "逆波兰式"
+      },
+      {
+        "key": "D",
+        "text": "最长匹配（原卷此选项字迹不清）"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "寻找句柄",
+    "translation": "",
+    "explanation": "自底向上分析每步找句柄归约，故选A。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q012",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 12,
+    "stem": "（一·12）一个文法生成的语言是（ ）的，而一个语言对应的文法（ ）。（候选：唯一/不唯一）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "唯一、不唯一。",
+    "translation": "",
+    "explanation": "给定文法能推出的终结串集合是确定的；反之同一语言可有多个文法，故两空为唯一、不唯一。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q013",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 13,
+    "stem": "（一·13）FORTRAN语言在（ ）时可以确定每个存储变量的大小及位置，因此可采用（ ）编译、（ ）存储分配。（候选：运行/编译时；静态/动态）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "编译时、静态、静态。",
+    "translation": "",
+    "explanation": "FORTRAN变量的大小和位置在编译时即可确定，故可预先分配，采用静态存储分配。注：答案文件第三空作动态疑误，从手写稿与讲义取静态。（答案来源：手写品红解答，独立核定）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q014",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 14,
+    "stem": "（一·14）栈式动态存储分配中，存储对象的生命期（ ）。（手抄可辨候选：和整个程序执行时间相等/和其所属的函数执行时间相等/由用户决定）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "和其所属的函数的执行时间相同。",
+    "translation": "",
+    "explanation": "对象随本次函数调用进栈、随返回释放，故生命期与所属函数的本次执行时间相同。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q015",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 15,
+    "stem": "（一·15）下述不是正则语言的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "L1 = {0^{2i} | i ≥ 0}"
+      },
+      {
+        "key": "B",
+        "text": "L2 = {x | x是所有含有偶数个0和偶数个1的0,1串}"
+      },
+      {
+        "key": "C",
+        "text": "L3 = {0^n 1^m 0^n | n, m ≥ 1}（原卷下标略糊，n/m位置以图为准）"
+      },
+      {
+        "key": "D",
+        "text": "L4 = {0^m 1^n 0^p | m, n, p ≥ ?}（原卷此选项残缺，仅存0^m 1^n 0^p）"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "L3",
+    "translation": "",
+    "explanation": "L3首尾两段0需配对计数，非正则语言；L1是偶数长0串，L2可用四状态DFA，皆为正则语言，故选C。注：手写稿此题空着未答。（答案来源：答案文件，独立验算）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q016",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 16,
+    "stem": "（一·16）表达式(¬A∨B)∧(C∨D)的逆波兰式为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "A¬B∨∧CD∨"
+      },
+      {
+        "key": "B",
+        "text": "AB∨¬CD∨∧"
+      },
+      {
+        "key": "C",
+        "text": "A¬B∨CD∨∧"
+      },
+      {
+        "key": "D",
+        "text": "¬AB∨∧CD∨"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "A¬B∨CD∨∧",
+    "translation": "",
+    "explanation": "先把¬A写为A¬，左括号成A¬B∨，右括号成CD∨，最后添连接两组的∧。B会先算A∨B再取非，改变了¬的作用范围；A、D的∧位置错或含前缀¬，故选C。注：手写原照片圈C，答案文件字母d不符，疑答案键笔误，按表达式实质定案。（答案来源：手写原照片，独立验算）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q017",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 17,
+    "stem": "（一·17）中间代码生成所遵循的原则是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "语法规则"
+      },
+      {
+        "key": "B",
+        "text": "补充/递归分析（原卷此选项字迹不清）"
+      },
+      {
+        "key": "C",
+        "text": "语义规则"
+      },
+      {
+        "key": "D",
+        "text": "词法分析"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "语义规则",
+    "translation": "",
+    "explanation": "给定产生式后生成何种代码，由附着其上的语义规则决定，故选C。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q018",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 18,
+    "stem": "（一·18）如果文法G是无二义文法，则下列何者正确（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "最左推导和最右推导所对应的语法树必定相同（原卷此处另有不同字样，辨认不清）"
+      },
+      {
+        "key": "B",
+        "text": "最左推导和最右推导必定相同"
+      },
+      {
+        "key": "C",
+        "text": "可能存在两个不同的最左推导，但相应的语法树不同"
+      },
+      {
+        "key": "D",
+        "text": "可能存在两个不同的最左推导，但相应的语法树相同"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "最左推导和最右推导所对应的语法树必定相同",
+    "translation": "",
+    "explanation": "无二义即同一句子只有一棵语法树，最左、最右推导只是展开顺序不同。B混淆推导次序与语法树；C、D若有两个不同最左推导则已二义，故选A。注：手写稿此题空白，答案文件给相同文字，讲义亦取相同。（答案来源：答案文件与讲义，独立核定）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q019",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 19,
+    "stem": "（一·19）四元式之间的联系通过（ ）实现。",
+    "options": [
+      {
+        "key": "A",
+        "text": "指示器"
+      },
+      {
+        "key": "B",
+        "text": "临时变量"
+      },
+      {
+        "key": "C",
+        "text": "符号表"
+      },
+      {
+        "key": "D",
+        "text": "常数表"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "临时变量",
+    "translation": "",
+    "explanation": "上一条把计算结果写进临时变量，下一条把它当操作数，值就从产生处传到使用处，故选B。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q020",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 20,
+    "stem": "（一·20）文法G：S → xSyy | z所识别的语言是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "x^n z y^{2n} (n ≥ 1)"
+      },
+      {
+        "key": "B",
+        "text": "(xzyy)\\*"
+      },
+      {
+        "key": "C",
+        "text": "x^n z y^{2n} (n ≥ 0)"
+      },
+      {
+        "key": "D",
+        "text": "x\\* z (yy)\\*"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "x^n z y^{2n} (n ≥ 0)",
+    "translation": "",
+    "explanation": "S经k次递归得x^kS(yy)^k，再经S→z终止，k≥0，故语言为x^nzy^{2n}（n≥0），选C。（答案来源：手写品红解答与答案文件一致）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q021",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 21,
+    "stem": "（二·1，4分）指出下列语言是几型语言，并构造其对应的正则式或正则文法：L1 = {a^n b^m a^k | n, m, k ≥ 0}。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "3型（正则）语言；文法S→aS|B，B→bB|C，C→aC|ε；正则式a\\*b\\*a\\*。",
+    "translation": "",
+    "explanation": "三段计数互不制约，可用右线性文法逐段生成；等价正则式a\\*b\\*a\\*。（答案来源：合集参考解，原资料缺解补出，独立验算）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q022",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 22,
+    "stem": "（二·2，4分）指出下列语言是几型语言，并构造其对应的正则式或正则文法：L2 = {a^m b^n c^{2n} | m, n ≥ 1}。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "2型（上下文无关）语言；文法S→aScc|aBcc，B→bB|b。",
+    "translation": "",
+    "explanation": "c恒为b的两倍，须靠递归嵌套强制配对，故非正则、属2型。S每加一层a在外、cc在内，B在中间生成b段。（答案来源：合集参考解，原资料缺解补出，独立验算）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q023",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 23,
+    "stem": "（二·3，4分）指出下列语言是几型语言，并构造其对应的正则式或正则文法：L3 = {x | x是所有不含011子串的0,1串}（原卷011处有涂改，后两位辨认不清）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "3型（正则）语言；文法S→0A|1S|ε，A→0A|1B|ε，B→0A|ε。",
+    "translation": "",
+    "explanation": "S、A、B分别记住末尾为普通、0、01三种后缀：B后禁接1（否则出现011），故B只有0转移。全部右线性，属3型。注：卷面另有手写稿等价但书写不规范。（答案来源：合集参考解，独立验算）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q024",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 24,
+    "stem": "已知正则式a\\*(a\\*|b\\*)b(b|a)\\*b（首字符手写作希腊字母α形，按字母表{a,b}读作a）。\n\n（三·(1)，10分）构造该正则式对应的非确定有穷自动机（NFA），并确定化。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "NFA初态X经ε串接a自环、(a自环|b自环)并联、b及(a,b双自环)到终态Y；确定化得6状态DFA：0—a→1、0—b→2，1—a→1、1—b→2，2—a→3、2—b→4，3—a→3、3—b→5，4—a→3、4—b→4，5—a→3、5—b→5，终态为4、5。",
+    "translation": "",
+    "explanation": "NFA用ε边粘合：初态X经ε到a自环段，再经ε到a自环与b自环的并联段，汇合后读b进入a、b双自环段，最后经ε到终态Y。子集法求ε闭包：初态集{X,1,2,3,4,5}记0；0经a、b分别到1、2；2经a到3={6}、经b到4；3经b到5={6,Y}；4自回；终态为含Y的子集4、5。注：原稿状态2与4集合重复，为手写重号笔误。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q025",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 25,
+    "stem": "已知正则式a\\*(a\\*|b\\*)b(b|a)\\*b（首字符手写作希腊字母α形，按字母表{a,b}读作a）。\n\n（三·(2)，5分）给出该NFA对应的正则文法。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "S→aA|bB，A→aA|bB，B→aC|bD，C→aC|bE，D→aC|bD|ε，E→aC|bE|ε。",
+    "translation": "",
+    "explanation": "把DFA六个状态0～5依次记为非终结符S、A、B、C、D、E，每条转移写一条右线性产生式，终态D、E加空产生式。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q026",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 26,
+    "stem": "（四·1，5分）语句While (A>C) do if (E) then A:=A-1的四元式代码序列如下（假设四元式编号从100开始），请将下述四元式序列划分基本块：(100)(J>,A,C,102)，(101)(J,-,-,107)，(102)(JnZ,E,-,104)，(103)(J,-,-,100)，(104)(-,A,1,T1)，(105)(:=,T1,-,A)，(106)(J,-,-,100)，(107)为空（程序出口标号）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "入口为100、102、104、107；B1={100,101}、B2={102,103}、B3={104,105,106}、B4={107}。",
+    "translation": "",
+    "explanation": "入口判定：100是首条；102是100与106的转移目标；104是102的转移目标；107是101的转移目标兼程序出口。各入口到下一入口之前为一块。注：原资料无此解，按划分规则补出；另原手写稿任务是补全五处跳转地址（依次102、107、104、100、100），清晰版改录为划分基本块。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q027",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 27,
+    "stem": "已知文法G[S]：$S \\to S+F \\mid S-F \\mid F$，$F \\to i \\mid (S)$。\n\n（四·2(1)）画出句型((F+i)-i)的语法树，指出该句型的短语、简单短语、句柄。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "短语为((F+i)-i)、(F+i)-i、(F+i)、F+i、F、i（两处i各算一个）；简单短语为F、i、i；句柄为F。",
+    "translation": "",
+    "explanation": "语法树：根S经S→S-F展开，左S经S→F、F→(S)得(F+i)，右F→i；内层S经S→S+F，左S经S→F得F，右F→i。各子树结果即短语；一步推出的是未展开的F与两处i（F→i），最左的F为句柄。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q028",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 28,
+    "stem": "已知文法G[S]：$S \\to S+F \\mid S-F \\mid F$，$F \\to i \\mid (S)$。\n\n（四·2(2)）讨论该文法能否进行自顶向下预测分析，为什么？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不能；存在直接左递归（S→S+F|S-F），递归下降会无限递归。",
+    "translation": "",
+    "explanation": "S的两条产生式以S打头，自顶向下展开S时永不消耗输入而无限递归，故不能直接预测分析。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q029",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 29,
+    "stem": "已知文法G[S]：$S \\to S+F \\mid S-F \\mid F$，$F \\to i \\mid (S)$。\n\n（四·2(3)，2分）对该文法进行等价变换，写出消除左递归的文法G′[S]。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$S \\to FS'$，$S' \\to +FS' \\mid -FS' \\mid \\varepsilon$；$F \\to i \\mid (S)$。",
+    "translation": "",
+    "explanation": "对S→S+F|S-F|F引入S′改写，F无左递归不变。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 29
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q030",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 30,
+    "stem": "（四·3，4分）设有正则文法G[S]：$S \\to 1S \\mid 1A$，$A \\to 0B \\mid 0$，$B \\to 1B \\mid 1$。求该文法生成的语言，并用正则式表示。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "L(G)={1^m 0 1^n | m≥1, n≥0}，正则式1+01\\*（即11\\*01\\*）。",
+    "translation": "",
+    "explanation": "步骤：B→1B|1得B推出1⁺；A→0B|0得A推出01\\*；S→1S|1A得S推出1⁺01\\*。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 30
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q031",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 31,
+    "stem": "（四·4(1)，3分）构造一个DFA，它接收{0,1}上所有大于2的二进制整数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "初态S，终态陷阱T：S—0→S、S—1→A，A—0→B、A—1→T，B—0→T、B—1→T，T—0、1→T。",
+    "translation": "",
+    "explanation": "S表示前缀值0，A表示已读1（值1），B表示已读10（值2），T表示已大于2：一旦超过2即入终态陷阱不再出来。（答案来源：手写品红解答，据手绘图整理）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 31
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q032",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 32,
+    "stem": "（四·4(2)，3分）构造一个DFA，它接收{0,1}上所有大于5的二进制整数。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "初态S，终态陷阱T：S—0→S、S—1→A，A—0→C、A—1→B，B—0→T、B—1→T，C—0→D、C—1→E，D—0、1→T，E—0、1→T。",
+    "translation": "",
+    "explanation": "最小接受串是110。各状态记住前缀值：A值1，B值3，C值2，D值4，E值5；超过5即入终态陷阱T。（答案来源：手写品红解答，据手绘图整理）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 32
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q033",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 33,
+    "stem": "（五·(1)）设Call p表示C语言的过程调用，并设L是被调过程的局部数据区长度，如何设置栈中数据区首层指针？当退出过程调用、释放前面的活动记录时，如何恢复栈中数据区首层指针？（即sp与top的变化）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "进入时sp=top+1、top=top+L；退出时top=sp-1、sp=0[sp]。",
+    "translation": "",
+    "explanation": "进入调用：新sp取top+1（数据区首层指针），新top取top+L。退出调用：top=sp-1收回主调过程的top，sp=0[sp]从被调记录偏移0处取回主调过程的sp。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 33
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q034",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 34,
+    "stem": "（五·(2)）程序嵌套关系如下：P含Q与S，Q含R（S与Q同级）。画出当P→Q→Q→R时的运行栈及R的display表。（→表示调用）",
+    "options": [],
+    "answerKey": "",
+    "answerText": "运行栈自底向上为P、Q、Q、R四层活动记录；display[0]=P基址、display[1]=内层Q基址、display[2]=R基址。",
+    "translation": "",
+    "explanation": "栈顶top在上、sp在下，均在R记录处。层次P=0、Q=1、S=1、R=2；同层的Q→Q不增加层次，只覆盖display[1]。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 34
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q035",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 35,
+    "stem": "已知文法G[S]：$S \\to BA$，$A \\to aB \\mid \\varepsilon$，$B \\to DF$，$F \\to b \\mid \\varepsilon$，$D \\to d \\mid \\varepsilon$。\n\n（六·1）求每一非终结符的FIRST集和FOLLOW集，并将计算结果填入下表（行S、A、B、F、D，列First、Follow）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\text{FIRST}(S)=\\{d,b,a,\\varepsilon\\}$、$\\text{FOLLOW}(S)=\\{\\#\\}$；$\\text{FIRST}(A)=\\{a,\\varepsilon\\}$、$\\text{FOLLOW}(A)=\\{\\#\\}$；$\\text{FIRST}(B)=\\{b,d,\\varepsilon\\}$、$\\text{FOLLOW}(B)=\\{a,\\#\\}$；$\\text{FIRST}(F)=\\{b,\\varepsilon\\}$、$\\text{FOLLOW}(F)=\\{a,\\#\\}$；$\\text{FIRST}(D)=\\{d,\\varepsilon\\}$、$\\text{FOLLOW}(D)=\\{b,a,\\#\\}$。",
+    "translation": "",
+    "explanation": "FIRST(F)={b,ε}，FIRST(D)={d,ε}；D可空得FIRST(B)={d,b,ε}；FIRST(A)={a,ε}；B可空得FIRST(S)={d,b,a,ε}。FOLLOW(S)={#}；A、B在S产生式尾部附近得{#}、{a,#}；F在B产生式尾部得{a,#}；D后跟F得{b}，F可空再并FOLLOW(B)。注：原稿Select(S→BA)写作{d,a,#}漏b，应以含b的为准。（答案来源：手写品红解答，独立核对）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 35
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q036",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 36,
+    "stem": "已知文法G[S]：$S \\to BA$，$A \\to aB \\mid \\varepsilon$，$B \\to DF$，$F \\to b \\mid \\varepsilon$，$D \\to d \\mid \\varepsilon$。\n\n（六·2）构造该文法的LL(1)分析表（行S、A、B、F、D，列a、b、d、#）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "S行四列全为S→BA；A行a列A→aB、#列A→ε；B行四列全为B→DF；F行b列F→b、a/#列F→ε；D行d列D→d、a/b/#列D→ε。",
+    "translation": "",
+    "explanation": "SELECT(S→BA)={d,b,a,#}占满S行；SELECT(A→aB)={a}、SELECT(A→ε)={#}；SELECT(B→DF)={d,b,a,#}占满B行；SELECT(F→b)={b}、SELECT(F→ε)={a,#}；SELECT(D→d)={d}、SELECT(D→ε)={b,a,#}。每格唯一入口。（答案来源：手写品红解答，独立核对）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 36
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q037",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 37,
+    "stem": "已知文法G[S]：$S \\to BA$，$A \\to aB \\mid \\varepsilon$，$B \\to DF$，$F \\to b \\mid \\varepsilon$，$D \\to d \\mid \\varepsilon$。\n\n（六·3）该文法是否是LL(1)文法？请解释你的回答。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "是LL(1)文法，分析表中每个格子只有唯一入口，各SELECT集两两不交。",
+    "translation": "",
+    "explanation": "S、B各仅一个候选式；A的{a}与{#}不交；F的{b}与{a,#}不交；D的{d}与{b,a,#}不交，故满足LL(1)条件。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 37
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q038",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 38,
+    "stem": "已知文法G[S]：$S \\to D$，$D \\to Db \\mid bBa$，$B \\to aDc \\mid a \\mid aDb$。识别活前缀的项目集DFA转移：I0—S→I1、I0—D→I2、I0—b→I3、I2—b→I4、I3—B→I5、I3—a→I6、I6—b→I3（回弧）、I5—a→I7、I6—D→I8、I8—c→I9、I8—b→I10。\n\n（七·(1)）写出拓广文法，并将识别活前缀的DFA补充完整。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "拓广文法(0)S′→S，(1)S→D，(2)D→Db，(3)D→bBa，(4)B→aDc，(5)B→a，(6)B→aDb；I0={S′→·S,S→·D,D→·Db,D→·bBa}，I1={S′→S·}，I2={S→D·,D→D·b}，I3={D→b·Ba,B→·aDc,B→·a,B→·aDb}，I4={D→Db·}，I5={D→bB·a}，I6={B→a·Dc,B→a·,B→a·Db,D→·Db,D→·bBa}，I7={D→bBa·}，I8={B→aD·c,B→aD·b,D→D·b}，I9={B→aDc·}，I10={B→aDb·,D→Db·}。",
+    "translation": "",
+    "explanation": "对增广初态求闭包得I0，按S、D、b、B、a、c各符号求后继得I1～I10，其中I6—a来自I3含D闭包项，I6—I3为b回弧。注：原稿I6中B→a·Dc误写作B→aD·c，此处按GOTO(I3,a)订正。（答案来源：手写品红解答，独立订正）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 38
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q039",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 39,
+    "stem": "已知文法G[S]：$S \\to D$，$D \\to Db \\mid bBa$，$B \\to aDc \\mid a \\mid aDb$。识别活前缀的项目集DFA转移：I0—S→I1、I0—D→I2、I0—b→I3、I2—b→I4、I3—B→I5、I3—a→I6、I6—b→I3（回弧）、I5—a→I7、I6—D→I8、I8—c→I9、I8—b→I10。\n\n（七·(2)）求出S、D、B的FIRST集和FOLLOW集。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\text{FIRST}(S)=\\{b\\}$、$\\text{FOLLOW}(S)=\\{\\#\\}$；$\\text{FIRST}(D)=\\{b\\}$、$\\text{FOLLOW}(D)=\\{\\#,b,c\\}$；$\\text{FIRST}(B)=\\{a\\}$、$\\text{FOLLOW}(B)=\\{a\\}$。",
+    "translation": "",
+    "explanation": "S、D的首符恒为b，B的首符恒为a。D后可跟b（D→Db）、c（B→aDc）及#（S→D尾部）；B后恒跟a（D→bBa）。（答案来源：手写品红解答）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 39
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2022-q040",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2022",
+    "groupTitle": "2022年期末真题（手写还原版）",
+    "numberInGroup": 40,
+    "stem": "已知文法G[S]：$S \\to D$，$D \\to Db \\mid bBa$，$B \\to aDc \\mid a \\mid aDb$。识别活前缀的项目集DFA转移：I0—S→I1、I0—D→I2、I0—b→I3、I2—b→I4、I3—B→I5、I3—a→I6、I6—b→I3（回弧）、I5—a→I7、I6—D→I8、I8—c→I9、I8—b→I10。\n\n（七·(3)）该文法是LR(0)文法吗？是SLR(1)文法吗？说明理由（指出LR(0)项目集规范族是否有冲突，如果有冲突，哪个项目集存在何种冲突，能否用SLR(1)解决冲突）。判断后构造相应的SLR(1)分析表。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "不是LR(0)文法，是SLR(1)文法；I2、I6有移进—归约冲突，I10有归约—归约冲突，均可由FOLLOW集消解。SLR(1)分析表（S/n移进，r/n归约）：0行b列S3、S列1、D列2；1行#列acc；2行b列S4、#列r1；3行a列S6、B列5；4行#、b、c列r2；5行a列S7；6行a列r5、b列S3、D列8；7行#、b、c列r3；8行b列S10、c列S9；9行a列r4；10行a列r6、#、b、c列r2。",
+    "translation": "",
+    "explanation": "I2中S→D·归约与D→D·b移进冲突，归约展望FOLLOW(S)={#}与b不交；I6中B→a·归约与b上移进冲突，FOLLOW(B)={a}与b不交；I10两归约的FOLLOW集{a}与{#,b,c}不交。故非LR(0)但是SLR(1)。注：原照片把Goto(I6,D)=8误写在状态5行，此表按转移关系归入状态6行。（答案来源：手写品红解答，独立订正）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2022.md",
+      "group": "2022年期末真题（手写还原版）",
+      "position": 40
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q001",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 1,
+    "stem": "（一·1）以下工具中，主要用于实现词法分析功能的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "YACC"
+      },
+      {
+        "key": "B",
+        "text": "LEX"
+      },
+      {
+        "key": "C",
+        "text": "Bison"
+      },
+      {
+        "key": "D",
+        "text": "Antlr"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "LEX",
+    "translation": "",
+    "explanation": "LEX是词法分析器生成器；YACC、Bison、Antlr都是语法分析器生成器，故选B。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q002",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 2,
+    "stem": "（一·2）下列关于DFA和NFA的说法，错误的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "DFA的每个状态对每个输入符号只有一个转移方向"
+      },
+      {
+        "key": "B",
+        "text": "NFA可以存在ε转移"
+      },
+      {
+        "key": "C",
+        "text": "等价的DFA和NFA识别的语言完全相同"
+      },
+      {
+        "key": "D",
+        "text": "DFA的状态数量一定少于其等价的NFA"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "DFA的状态数量一定少于其等价的NFA",
+    "translation": "",
+    "explanation": "子集构造法可能使DFA状态数指数增长，DFA状态数常多于等价NFA，故D错误；A、B是定义，C是等价含义，皆正确。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q003",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 3,
+    "stem": "（一·3）在自上而下分析中，需要消除左递归的原因是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "左递归会导致无限循环"
+      },
+      {
+        "key": "B",
+        "text": "左递归会使分析表出现冲突"
+      },
+      {
+        "key": "C",
+        "text": "左递归不满足LL(1)文法的要求"
+      },
+      {
+        "key": "D",
+        "text": "以上都是"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "以上都是",
+    "translation": "",
+    "explanation": "左递归使递归下降不消耗输入而无限循环，使预测表同一格多重定义，也直接违反LL(1)条件，三项都对，故选D。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q004",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 4,
+    "stem": "（一·4）若文法G中某个句子存在两棵不同语法树，则G属于（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "二义性文法"
+      },
+      {
+        "key": "B",
+        "text": "左递归文法"
+      },
+      {
+        "key": "C",
+        "text": "LL(1)文法"
+      },
+      {
+        "key": "D",
+        "text": "SLR(1)文法"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "二义性文法",
+    "translation": "",
+    "explanation": "同一句子有两棵不同语法树正是二义性文法的定义；LL(1)、SLR(1)文法都无二义，左递归与二义无必然联系，故选A。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q005",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 5,
+    "stem": "（一·5）LR(0)项目$A \\to \\alpha\\cdot\\beta$表示（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "已经识别了α，期待识别β"
+      },
+      {
+        "key": "B",
+        "text": "已经识别了β，期待识别α"
+      },
+      {
+        "key": "C",
+        "text": "即将识别α"
+      },
+      {
+        "key": "D",
+        "text": "已经识别了αβ"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "已经识别了α，期待识别β",
+    "translation": "",
+    "explanation": "圆点左部是已识别部分，右部是期待部分，故圆点在α之后表示已识别α、期待β，选A。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q006",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 6,
+    "stem": "（一·6）下列关于属性文法的说法，正确的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "综合属性只能由父节点传递给子节点"
+      },
+      {
+        "key": "B",
+        "text": "继承属性只能由子节点传递给父节点"
+      },
+      {
+        "key": "C",
+        "text": "L属性文法中，继承属性可依赖父节点和左侧兄弟节点的属性"
+      },
+      {
+        "key": "D",
+        "text": "S属性文法是不包含综合属性的文法"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "L属性文法中，继承属性可依赖父节点和左侧兄弟节点的属性",
+    "translation": "",
+    "explanation": "综合属性由子传父，A反了；继承属性由父或兄弟传来，B反了；S属性文法只含综合属性，D反了；只有C符合L属性定义，故选C。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q007",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 7,
+    "stem": "（一·7）过程嵌套调用时，若内层过程要访问外层过程的局部变量，需通过（ ）实现",
+    "options": [
+      {
+        "key": "A",
+        "text": "全局变量区"
+      },
+      {
+        "key": "B",
+        "text": "显示参数传递"
+      },
+      {
+        "key": "C",
+        "text": "访问链"
+      },
+      {
+        "key": "D",
+        "text": "控制链（原卷该字印刷不清，印作拉制链）"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "访问链",
+    "translation": "",
+    "explanation": "访问外层局部量需沿静态嵌套关系逐层定位，靠访问链（静态链）实现；控制链（动态链）用于调用返回，故选C。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q008",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 8,
+    "stem": "（一·8）在代码优化中，基本块是指（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "程序中顺序执行的语句序列"
+      },
+      {
+        "key": "B",
+        "text": "只有一个入口和一个出口的代码段"
+      },
+      {
+        "key": "C",
+        "text": "没有跳转语句的代码段"
+      },
+      {
+        "key": "D",
+        "text": "以上都是"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "以上都是",
+    "translation": "",
+    "explanation": "基本块是顺序执行的语句序列，只有一个入口和一个出口，内部无跳转（跳转只在块尾），三项描述都成立，故选D。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q009",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 9,
+    "stem": "（一·9）在三地址代码中，语句t1=a+b; t2=t1\\*c; 对应的原中缀表达式是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "a+b\\*c"
+      },
+      {
+        "key": "B",
+        "text": "(a+b)\\*c"
+      },
+      {
+        "key": "C",
+        "text": "a\\*(b+c)"
+      },
+      {
+        "key": "D",
+        "text": "a+(b\\*c)"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "(a+b)\\*c",
+    "translation": "",
+    "explanation": "t1先算a+b，再乘c，故原式为(a+b)\\*c，选B。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q010",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 10,
+    "stem": "（一·10）活动记录中，用于保存调用者返回地址的区域，其信息的写入时机是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "函数调用前"
+      },
+      {
+        "key": "B",
+        "text": "函数执行过程中"
+      },
+      {
+        "key": "C",
+        "text": "函数返回时"
+      },
+      {
+        "key": "D",
+        "text": "函数声明时"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "函数调用前",
+    "translation": "",
+    "explanation": "返回地址在发起调用时由调用者写入被调过程的活动记录，以便返回时取用，故选A。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q011",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 11,
+    "stem": "（二·1，2分）已知文法G[S]如下：$S \\to \\text{if } E \\text{ then } S_1 \\text{ else } S_2$｛$S.val=(E.val==true?S_1.val:S_2.val)$｝$| E$｛$S.val=E.val$｝；$E \\to true$｛$E.val=true$｝$| false$｛$E.val=false$｝$| E_1 \\text{ and } E_2$｛$E.val=(E_1.val \\text{ and } E_2.val)$｝$| E_1 \\text{ or } E_2$｛$E.val=(E_1.val \\text{ or } E_2.val)$｝。假设E表达式中的true和false表示布尔值，S表示条件语句，且S.val是条件语句的执行结果。给定条件表达式：if false then true else if true then false else true，则S.val=____。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "false。",
+    "translation": "",
+    "explanation": "外层条件E=false，故取else分支S₂的值；内层if true then false else true的条件为真，取then分支false。故S.val=false。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q012",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 12,
+    "stem": "（二·2，8分）已知文法G[S]如下：$S \\to aSb \\mid aL \\mid (L)$，$L \\to L,S \\mid S$。则提取左公因子、消除左递归后，文法变为：S→____，S′→____，L→____，L′→____。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "S→aS′|(L)，S′→Sb|L，L→SL′，L′→,SL′|ε。",
+    "translation": "",
+    "explanation": "S的两条a打头产生式提左公因子得S→aS′|(L)、S′→Sb|L；L→L,S|S是直接左递归，改写得L→SL′、L′→,SL′|ε。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q013",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 13,
+    "stem": "（三·10分）已知代码段如下：1. fac=1；2. t1=n;；3. if t1>10 goto L1；4. L2: t2=i>n;；5. if t2 goto L1;；6. fac=fac\\*i;；7. i=i+1;；8. goto L2；9. L1: return fac;。请给出代码段的基本块和流图。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "B1={1,2,3}，B2={4,5}，B3={6,7,8}，B4={9}；流图边：B1→B2、B1→B4，B2→B3、B2→B4，B3→B2。",
+    "translation": "",
+    "explanation": "入口判定：1是首条；4是标号L2（3的条件后继、8的转移目标）；6是5的条件后继；9是标号L1（3、5的转移目标）。各入口到下一入口之前为一块。流图：B1条件真去B4、假落B2；B2条件真去B4、假落B3；B3尾部无条件回B2；B4为出口。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q014",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 14,
+    "stem": "（四·5分）翻译算术表达式-(x+y)\\*(c+d)+a为三地址语句序列。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "t1=x+y；t2=-t1；t3=c+d；t4=t2\\*t3；t5=t4+a。",
+    "translation": "",
+    "explanation": "先算括号x+y得t1，取一元负得t2；再算c+d得t3；两者相乘得t4；最后加a得t5。临时变量命名依次顺延即可。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q015",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 15,
+    "stem": "（五·15分）在字母表Σ={a,b}上，写出包含aaa的所有字符串的正规表达式。画出该正规表达式的NFA。画出该正规表达式的最简DFA。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "正规式(a|b)\\*aaa(a|b)\\*；NFA：初态q0以a、b自环，q0—a→q1—a→q2—a→q3终态，q3以a、b自环；最简DFA：q0—a→q1、q0—b→q0，q1—a→q2、q1—b→q0，q2—a→q3、q2—b→q0，q3—a、b→q3，终态q3。",
+    "translation": "",
+    "explanation": "含aaa子串的串形如前后各接任意串，故正规式(a|b)\\*aaa(a|b)\\*。NFA在初态自环等待aaa，一旦连读三个a进入终态陷阱。最简DFA用四状态记住已读后缀与aaa的最长公共前缀长（0～3），四状态两两可区分，已是最简。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q016",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 16,
+    "stem": "考虑文法G[S]：$S \\to aABe$，$A \\to bA'$，$A' \\to cA' \\mid \\varepsilon$，$B \\to d$。请设计语法制导定义（SDD），使得当输入一个字符串时，输出该字符串中c的数量。（注：原卷该大题标题装订裁切不清；题面示例串abce不在该文法语言中，疑为abcde之误。）\n\n（六·(1)，2分）属性定义说明：请明确定义非终结符的属性类型和含义。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "为S、A、A′各定义一个整型综合属性n，表示该子树对应串中c的个数；B无需属性。",
+    "translation": "",
+    "explanation": "c只出现在A′派生的c\\*段中，自底向上汇总最自然：A′.n从空0起逐层加1，经A传到S后输出。B恒推d，与计数无关。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q017",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 17,
+    "stem": "考虑文法G[S]：$S \\to aABe$，$A \\to bA'$，$A' \\to cA' \\mid \\varepsilon$，$B \\to d$。请设计语法制导定义（SDD），使得当输入一个字符串时，输出该字符串中c的数量。（注：原卷该大题标题装订裁切不清；题面示例串abce不在该文法语言中，疑为abcde之误。）\n\n（六·(2)，4分）请补全翻译模式中空白的语义动作：S→aABe｛｝，A→bA′｛｝，A′→cA′｛｝，A′→ε｛｝，B→d｛/\\*无需动作\\*/｝。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "S→aABe{S.n=A.n;输出S.n}，A→bA′{A.n=A′.n}，A′→cA′₁{A′.n=A′₁.n+1}，A′→ε{A′.n=0}。",
+    "translation": "",
+    "explanation": "空产生式计0；每读一个c在原计数上加1；A原样传递A′的计数；S取A的计数并输出。按abcde验算：内层A′.n=0→读c得1→A.n=1→S.n=1，输出1。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q018",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 18,
+    "stem": "考虑文法G[S]：$S \\to aABe$，$A \\to bA'$，$A' \\to cA' \\mid \\varepsilon$，$B \\to d$。请设计语法制导定义（SDD），使得当输入一个字符串时，输出该字符串中c的数量。（注：原卷该大题标题装订裁切不清；题面示例串abce不在该文法语言中，疑为abcde之误。）\n\n（六·(3)，4分）给出翻译方案的栈代码形式（产生式S→aABe、A→bA′、A′→cA′、A′→ε、B→d各对应一行栈代码，B→d行为空）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "S→aABe对应输出栈顶（print），A→bA′对应无动作（沿用栈顶值），A′→cA′对应栈顶加1（push 1; add），A′→ε对应压入0（push 0），B→d对应无。",
+    "translation": "",
+    "explanation": "语义栈自底向上求值：A′→ε先压0；每归约一次A′→cA′把栈顶加1；归约A→bA′时计数值已在栈顶，无需动作；归约S→aABe时栈顶即A.n，输出之。B→d无动作。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q019",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 19,
+    "stem": "假设有文法S：$S \\to L=R$，$S \\to R$，$L \\to x$，$R \\to L$。\n\n（七·(1)，7分）计算每个非终结符的FIRST集合和FOLLOW集合（行S、L、R，列FIRST、FOLLOW）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$\\text{FIRST}(S)=\\text{FIRST}(L)=\\text{FIRST}(R)=\\{x\\}$；$\\text{FOLLOW}(S)=\\{\\$\\}$，$\\text{FOLLOW}(L)=\\{=,\\$\\}$，$\\text{FOLLOW}(R)=\\{\\$\\}$。",
+    "translation": "",
+    "explanation": "三者首符恒为x。FOLLOW(S)={$}；S→L=R使=进FOLLOW(L)，R在尾部使$进FOLLOW(R)；R→L使FOLLOW(R)并入FOLLOW(L)；S→R使FOLLOW(S)并入FOLLOW(R)。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q020",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 20,
+    "stem": "假设有文法S：$S \\to L=R$，$S \\to R$，$L \\to x$，$R \\to L$。\n\n（七·(2)，5分）构造其预测分析表。判断该文法是否为LL(1)文法（行S、L、R，列x、=、$）。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "M[S,x]冲突（S→L=R与S→R），M[L,x]=L→x，M[R,x]=R→L；不是LL(1)文法。",
+    "translation": "",
+    "explanation": "S的两个候选式FIRST集均为{x}，在x列多重定义，预测分析无法唯一选产生式，故不是LL(1)文法；L、R各仅一个候选式占x列。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q021",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 21,
+    "stem": "假设有文法S：$S \\to L=R$，$S \\to R$，$L \\to x$，$R \\to L$。（注：题面增广产生式右部模糊，按通用的S′→S理解。）\n\n（八·(1)，8分）假设使用SLR(1)分析器来实现文法G的分析。假设添加了S′→S这个产生式。从I0开始请写出所有识别该文法活前缀的LR(0)自动机的状态。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "共8个状态：I0={S′→·S,S→·L=R,S→·R,L→·x,R→·L}，I1={S′→S·}，I2={S→L·=R,R→L·}，I3={S→R·}，I4={L→x·}，I5={S→L=·R,R→·L,L→·x}，I6={S→L=R·}，I7={R→L·}；转移I0—S→I1、I0—L→I2、I0—R→I3、I0—x→I4、I2—=→I5、I5—R→I6、I5—L→I7、I5—x→I4。",
+    "translation": "",
+    "explanation": "对增广初态求闭包得I0，按S、L、R、x求后继得I1～I4；I2经=到I5；I5经R、L、x分别到I6、I7、I4（回已有状态），共8个状态。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-lingshui-compiler-exam-2025-q022",
+    "category": "general-lingshui-compiler",
+    "groupId": "general-lingshui-compiler-exam-2025",
+    "groupTitle": "2025年编译技术真题（A卷）",
+    "numberInGroup": 22,
+    "stem": "假设有文法S：$S \\to L=R$，$S \\to R$，$L \\to x$，$R \\to L$。（注：题面增广产生式右部模糊，按通用的S′→S理解。）\n\n（八·(2)，10分）构建该文法对应的SLR(1)分析表，该文法是SLR(1)吗？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "是SLR(1)文法。分析表：0行x列s4、S列1、L列2、R列3；1行$列acc；2行=列s5、$列按R→L归约；3行$列按S→R归约；4行=、$列按L→x归约；5行x列s4、L列7、R列6；6行$列按S→L=R归约；7行$列按R→L归约。",
+    "translation": "",
+    "explanation": "FOLLOW(S)={$}，FOLLOW(L)={=,$}，FOLLOW(R)={$}。I2中移进（=）与归约R→L（展望$）不重叠，冲突消解；其余状态无冲突，故是SLR(1)文法（但I2有冲突，故非LR(0)文法）。（答案来源：独立求解）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年编译技术真题（A卷）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

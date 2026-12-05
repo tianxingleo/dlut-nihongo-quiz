@@ -1,0 +1,39 @@
+{
+  "category": "general-lingshui-integral-field",
+  "papers": [
+    "exam-2009",
+    "exam-2010",
+    "exam-2011",
+    "exam-2015",
+    "exam-2015-a",
+    "exam-2017-a",
+    "exam-2018",
+    "exam-2022-a",
+    "exam-2022-b",
+    "exam-2023",
+    "exam-2024"
+  ],
+  "questions": 143,
+  "groups": [
+    "2009年真题（附解答）",
+    "2010年真题",
+    "2011年7月真题（附解答）",
+    "2015年真题（附解答）",
+    "2015年11月A卷",
+    "2017年11月A卷",
+    "2018年11月真题",
+    "2022年11月A卷",
+    "2022年11月B卷",
+    "2023年11月A卷",
+    "2024年秋期末卷"
+  ],
+  "questionTypes": {
+    "single": 5,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 138
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:32:07.352Z"
+}

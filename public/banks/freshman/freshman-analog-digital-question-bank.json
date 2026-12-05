@@ -1,0 +1,2946 @@
+[
+  {
+    "id": "freshman-analog-digital-exam-2017-q001",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2017",
+    "groupTitle": "2017年期末回忆卷",
+    "numberInGroup": 1,
+    "stem": "下列不是组合逻辑电路的是__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "译码器"
+      },
+      {
+        "key": "B",
+        "text": "寄存器"
+      },
+      {
+        "key": "C",
+        "text": "全加器"
+      },
+      {
+        "key": "D",
+        "text": "编码器"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "寄存器",
+    "translation": "",
+    "explanation": "译码器、编码器、全加器都是组合逻辑电路（输出只与当前输入有关，无记忆功能）。寄存器由触发器构成，具有记忆功能，属于时序逻辑电路，故选B。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年期末回忆卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-exam-2017-q002",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2017",
+    "groupTitle": "2017年期末回忆卷",
+    "numberInGroup": 2,
+    "stem": "在单相桥式整流电容滤波电路中，变压器副边电压有效值为10V，则每只整流二极管承受的最大反向电压为__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10V"
+      },
+      {
+        "key": "B",
+        "text": "$10\\sqrt{2}V$"
+      },
+      {
+        "key": "C",
+        "text": "20V"
+      },
+      {
+        "key": "D",
+        "text": "9V"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$10\\sqrt{2}V$",
+    "translation": "",
+    "explanation": "单相桥式整流电路中，每只二极管承受的最大反向电压为变压器副边电压峰值 $U_{RM} = \\sqrt{2}U_2 = 10\\sqrt{2}V \\approx 14.14V$，故选B。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年期末回忆卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-exam-2017-q003",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2017",
+    "groupTitle": "2017年期末回忆卷",
+    "numberInGroup": 3,
+    "stem": "正弦波振荡电路的振荡频率由__决定。",
+    "options": [
+      {
+        "key": "A",
+        "text": "放大器"
+      },
+      {
+        "key": "B",
+        "text": "反馈网络"
+      },
+      {
+        "key": "C",
+        "text": "选频网络"
+      },
+      {
+        "key": "D",
+        "text": "噪声频率"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "选频网络",
+    "translation": "",
+    "explanation": "正弦波振荡电路由放大电路、反馈网络和选频网络组成，其中选频网络决定振荡频率（只允许特定频率信号通过并满足相位条件），放大器只提供增益，噪声只在起振时提供初始扰动，故选C。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年期末回忆卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-exam-2017-q004",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2017",
+    "groupTitle": "2017年期末回忆卷",
+    "numberInGroup": 4,
+    "stem": "放大电路静态工作点设置过高，容易造成__失真。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "饱和",
+    "translation": "",
+    "explanation": "静态工作点偏高时，输入正半周使基极电流增大，三极管趋向饱和，管压降不能继续减小，输出波形负半周被削顶，称为饱和失真。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年期末回忆卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2017-q005",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2017",
+    "groupTitle": "2017年期末回忆卷",
+    "numberInGroup": 5,
+    "stem": "十进制17的8421BCD码为__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "00010111",
+    "translation": "",
+    "explanation": "8421BCD码用4位二进制表示一位十进制数：$1 \\to 0001$，$7 \\to 0111$，故17的8421BCD码为00010111。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年期末回忆卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2017-q006",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2017",
+    "groupTitle": "2017年期末回忆卷",
+    "numberInGroup": 6,
+    "stem": "逻辑函数 $F = A\\bar{B} + BC$ 是否存在冒险现象？（是/否）__",
+    "options": [],
+    "answerKey": "",
+    "answerText": "是",
+    "translation": "",
+    "explanation": "当 $A = C = 1$ 时，$F = \\bar{B} + B$，B 变化时两条路径（$A\\bar{B}$ 项由1变0、$BC$ 项由0变1）存在竞争：若 $BC$ 支路上升慢于 $A\\bar{B}$ 支路下降，输出会出现短暂的0毛刺，即静态冒险，故存在冒险现象。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年期末回忆卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2017-q007",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2017",
+    "groupTitle": "2017年期末回忆卷",
+    "numberInGroup": 7,
+    "stem": "用两片CT74LS160设计75进制计数器。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两片160级联，整体置零法，当十位为7、个位为5时异步清零，清零函数 $CR = \\overline{Q_{2H}Q_{1H}Q_{0H}Q_{2L}Q_{0L}}$",
+    "translation": "",
+    "explanation": "两片160分别作十位和个位级联（个位进位输出接十位使能端，CP 并联，LD 接高电平，置数端接地）。75 的8421BCD码为十位0111、个位0101，采用整体置零法：当计数到十位 $Q_{2H}Q_{1H}Q_{0H} = 111$ 且个位 $Q_{2L}Q_{0L} = 11$（即 $Q_{3L}Q_{2L}Q_{1L}Q_{0L} = 0101$）时，通过与非门产生低电平同时清除两片计数器（160 的 CR 为异步清零低电平有效）。十位在 00–74 范围内 $Q_{3H}$ 恒为0，可省略。计数范围 00–74，共75个状态。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年期末回忆卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2017-q008",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2017",
+    "groupTitle": "2017年期末回忆卷",
+    "numberInGroup": 8,
+    "stem": "单相桥式整流电容滤波电路中，已知 $f = 50Hz$，$U_2 = 20V$，$R_L = 50\\Omega$，$C = 2000\\mu F$。试求：(1)正常工作时输出电压 $U_o$；(2)$R_L$ 开路时 $U_o$；(3)$C$ 开路时 $U_o$；(4)$D_3$ 开路时 $U_o$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$24V$；(2)约 $28.3V$；(3)$18V$；(4)$20V$",
+    "translation": "",
+    "explanation": "(1)放电时间常数 $R_LC = 50 \\times 2000\\mu = 0.1s$，$T/2 = 0.01s$，$R_LC = 10 \\times T/2$ 满足 $(3 \\sim 5)T/2$ 条件，故 $U_o \\approx 1.2U_2 = 24V$。\n\n(2)$R_L$ 开路时负载电流为零，电容充电到峰值，$U_o \\approx \\sqrt{2}U_2 \\approx 28.3V$。\n\n(3)$C$ 开路即无滤波，为普通全波桥式整流，$U_o \\approx 0.9U_2 = 18V$。\n\n(4)$D_3$ 开路后桥臂缺一只二极管，变为半波整流加电容滤波，$U_o \\approx U_2 = 20V$。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年期末回忆卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2017-q009",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2017",
+    "groupTitle": "2017年期末回忆卷",
+    "numberInGroup": 9,
+    "stem": "用74LS138实现全加器。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$S_i = \\Sigma m(1,2,4,7)$，$C_{i+1} = \\Sigma m(3,5,6,7)$；138地址接 $A_iB_iC_i$，使能端 $G_1 = 1$、$\\bar{G}_{2A} = \\bar{G}_{2B} = 0$，输出经两个与非门得到 $S_i$ 和 $C_{i+1}$",
+    "translation": "",
+    "explanation": "一位全加器本位和 $S_i = A_i \\oplus B_i \\oplus C_i = \\Sigma m(1,2,4,7)$，进位 $C_{i+1} = A_iB_i + B_iC_i + C_iA_i = \\Sigma m(3,5,6,7)$。74LS138 地址端 $A_2A_1A_0$ 依次接 $A_i$、$B_i$、$C_i$，使能端 $G_1$ 接高电平、$\\bar{G}_{2A}$ 和 $\\bar{G}_{2B}$ 接地；138 输出为低电平有效，用一只与非门接 $\\bar{Y}_1$、$\\bar{Y}_2$、$\\bar{Y}_4$、$\\bar{Y}_7$ 得到 $S_i$，另一只与非门接 $\\bar{Y}_3$、$\\bar{Y}_5$、$\\bar{Y}_6$、$\\bar{Y}_7$ 得到 $C_{i+1}$。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2017.md",
+      "group": "2017年期末回忆卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2024-q001",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2024",
+    "groupTitle": "2024年期末回忆卷",
+    "numberInGroup": 1,
+    "stem": "半导体的特性有光敏性、热敏性和__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "掺杂性",
+    "translation": "",
+    "explanation": "半导体具有光敏性（光照显著改变导电能力）、热敏性（温度显著影响导电能力）和掺杂性（掺入微量杂质可极大改变导电能力）三大特性。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2024-q002",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2024",
+    "groupTitle": "2024年期末回忆卷",
+    "numberInGroup": 2,
+    "stem": "影响半导体三极管工作点Q最重要的因素是__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "温度",
+    "translation": "",
+    "explanation": "温度变化会引起三极管的穿透电流 $I_{CEO}$、发射结电压 $U_{BE}$ 和电流放大系数 $\\beta$ 变化，其中 $I_{CEO}$ 随温度升高而显著增大，是导致静态工作点Q不稳定的最重要因素。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2024-q003",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2024",
+    "groupTitle": "2024年期末回忆卷",
+    "numberInGroup": 3,
+    "stem": "全加器输入 $A_i$、$B_i$、$C_i$，进位 $C_{i+1} =$__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$A_iB_i + B_iC_i + C_iA_i$",
+    "translation": "",
+    "explanation": "全加器进位为多数表决函数：$C_{i+1} = A_iB_i + B_iC_i + C_iA_i = \\Sigma m(3,5,6,7)$。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2024-q004",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2024",
+    "groupTitle": "2024年期末回忆卷",
+    "numberInGroup": 4,
+    "stem": "具有约束条件的触发器是__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "JK触发器"
+      },
+      {
+        "key": "B",
+        "text": "D触发器"
+      },
+      {
+        "key": "C",
+        "text": "RS触发器"
+      },
+      {
+        "key": "D",
+        "text": "T触发器"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "RS触发器",
+    "translation": "",
+    "explanation": "基本RS触发器存在约束条件 $RS = 0$（R、S 不允许同时为1，否则出现不定状态）。JK、D、T触发器均无此约束，故选C。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-exam-2024-q005",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2024",
+    "groupTitle": "2024年期末回忆卷",
+    "numberInGroup": 5,
+    "stem": "三八译码器 $G_1$、$\\bar{G}_{2A}$、$\\bar{G}_{2B}$ 为何种组态时有效？__",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$G_1 = 1$、$\\bar{G}_{2A} = \\bar{G}_{2B} = 0$",
+    "translation": "",
+    "explanation": "74LS138 有三个使能端：高电平有效的 $G_1$ 和低电平有效的 $\\bar{G}_{2A}$、$\\bar{G}_{2B}$，只有当 $G_1 = 1$ 且 $\\bar{G}_{2A} = \\bar{G}_{2B} = 0$ 时译码器才正常工作，否则输出全为高电平。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2024-q006",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2024",
+    "groupTitle": "2024年期末回忆卷",
+    "numberInGroup": 6,
+    "stem": "桥式整流电路，变压器副边电压有效值10V，则输出电压为__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "9V",
+    "translation": "",
+    "explanation": "单相桥式整流电路（无滤波）输出电压平均值 $U_O \\approx 0.9U_2 = 0.9 \\times 10 = 9V$。\n\n（回忆括号内附带9V，核对一致。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2024-q007",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2024",
+    "groupTitle": "2024年期末回忆卷",
+    "numberInGroup": 7,
+    "stem": "正弦波振荡电路的振荡频率由__而定。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "选频网络",
+    "translation": "",
+    "explanation": "正弦波振荡电路中选频网络决定振荡频率（只允许特定频率信号通过并满足相位平衡条件），故填选频网络。\n\n（回忆括号内附带选频网络，核对一致。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2024-q008",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2024",
+    "groupTitle": "2024年期末回忆卷",
+    "numberInGroup": 8,
+    "stem": "某集成运放电路中，反相输入端经 $R_1$、$R_2$ 接输入 $U_{i1}$、$U_{i2}$，同相输入端经 $R_3$ 接输入 $U_{i3}$ 并经 $R$ 接地，输出经 $R_F$ 反馈到反相输入端。要求：(1)判断反馈元件及反馈类型；(2)写出 $U_o$ 与 $U_{i1}$、$U_{i2}$、$U_{i3}$ 的关系式。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)反馈元件为 $R_F$，对反相端输入为电压并联负反馈，对同相端输入为电压串联负反馈；(2)$U_o = \\frac{R}{R_3+R}(1+\\frac{R_F}{R_1}+\\frac{R_F}{R_2})U_{i3} - \\frac{R_F}{R_1}U_{i1} - \\frac{R_F}{R_2}U_{i2}$",
+    "translation": "",
+    "explanation": "(1)$R_F$ 将输出电压引回到反相输入端，取样对象为输出电压：对反相端输入为电流求和比较，属电压并联负反馈；对同相端输入为电压比较，属电压串联负反馈。\n\n(2)由虚短虚断，同相端电位 $U_+ = U_{i3}R/(R_3+R) = U_-$；反相端节点电流为零：$(U_{i1}-U_-)/R_1 + (U_{i2}-U_-)/R_2 = (U_--U_o)/R_F$，解得 $U_o = U_-(1+R_F/R_1+R_F/R_2) - R_F(U_{i1}/R_1+U_{i2}/R_2)$，代入 $U_-$ 即得上式。\n\n（回忆未给出电阻值，关系式为符号解；回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2024-q009",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2024",
+    "groupTitle": "2024年期末回忆卷",
+    "numberInGroup": 9,
+    "stem": "稳压二极管稳压电路中，已知输入电压 $U_i = 15V$（波动范围 $\\pm 10\\%$），稳压管稳定电压 $U_Z = 5V$，$I_{Zmin} = 10mA$，$I_{Zmax} = 40mA$，负载 $R_L = 200\\Omega \\sim 500\\Omega$，求限流电阻R的取值范围。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "约 $131\\Omega \\sim 575\\Omega$",
+    "translation": "",
+    "explanation": "输入电压范围 $U_{imin} = 13.5V$、$U_{imax} = 16.5V$；负载电流范围 $I_{Lmax} = U_Z/200 = 25mA$、$I_{Lmin} = U_Z/500 = 10mA$。$R_{min} = (U_{imin}-U_Z)/(I_{Zmax}+I_{Lmax}) = 8.5/65 \\approx 131\\Omega$，$R_{max} = (U_{imax}-U_Z)/(I_{Zmin}+I_{Lmin}) = 11.5/20 = 575\\Omega$。$R_{min} < R_{max}$，故R应取 $131\\Omega \\sim 575\\Omega$。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2024-q010",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2024",
+    "groupTitle": "2024年期末回忆卷",
+    "numberInGroup": 10,
+    "stem": "用74LS161设计13进制加法计数器。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "反馈清零法，清零函数 $CR = \\overline{Q_3Q_2Q_0}$",
+    "translation": "",
+    "explanation": "13 的二进制为1101，采用反馈清零法：当计数到 $Q_3Q_2Q_1Q_0 = 1101$ 时，通过与非门产生低电平送到161的异步清零端 $CR$（低电平有效），即 $CR = \\overline{Q_3Q_2Q_0}$；$LD$ 接高电平，置数端接地，使能端 $CT_P$、$CT_T$ 接高电平，$CP$ 接计数脉冲，$CO$ 作进位输出。计数范围 0000–1100，共13个状态。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2024-q011",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2024",
+    "groupTitle": "2024年期末回忆卷",
+    "numberInGroup": 11,
+    "stem": "四门科目，通过分别记5、4、3、2分，总分达到9分判为通过（$<9$ 不通过），试用8选1数据选择器实现该判断电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设四门通过状态为A、B、C、D，$W = \\Sigma m(7,11,12,13,14,15)$；8选1地址接A、B、C，数据端 $D_0 = D_1 = D_2 = D_4 = 0$，$D_3 = D_5 = D$，$D_6 = D_7 = 1$",
+    "translation": "",
+    "explanation": "$W = 1 \\iff 5A+4B+3C+2D \\ge 9$。$A = 0$ 时仅 $BCD = 111$ 满足（$m_7$）；$A = 1$ 时 $4B+3C+2D \\ge 4$，除 $BCD = 000$、$001$、$010$ 外均满足（$m_{11}$、$m_{12}$、$m_{13}$、$m_{14}$、$m_{15}$）。用8选1数据选择器降维实现：地址端 $A_2A_1A_0$ 接A、B、C，D 作数据变量，查真值表得 $D_0 = D_1 = D_2 = D_4 = 0$，$D_3 = D_5 = D$，$D_6 = D_7 = 1$，使能端接地（低电平有效端）/接高，输出即W。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2024.md",
+      "group": "2024年期末回忆卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2025-q001",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2025",
+    "groupTitle": "2025年期末回忆卷",
+    "numberInGroup": 1,
+    "stem": "逻辑函数 $F = AB + BC$ 是否存在冒险现象？__",
+    "options": [],
+    "answerKey": "",
+    "answerText": "否（不存在）",
+    "translation": "",
+    "explanation": "$F = AB + BC = \\Sigma m(3,6,7)$，卡诺图上1方格为 $m_3$、$m_6$、$m_7$：相邻的1方格均被同一个与项覆盖（$m_3$、$m_7$ 同属 $BC$ 项，$m_6$、$m_7$ 同属 $AB$ 项），且表达式中每个变量只以原变量出现，不存在竞争冒险。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末回忆卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2025-q002",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2025",
+    "groupTitle": "2025年期末回忆卷",
+    "numberInGroup": 2,
+    "stem": "整流电路可以将交流电压变成脉冲的__电压。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "直流",
+    "translation": "",
+    "explanation": "整流电路利用二极管单向导电性，将交流电压变换为单方向脉动的直流电压（再经滤波可得平滑直流）。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末回忆卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2025-q003",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2025",
+    "groupTitle": "2025年期末回忆卷",
+    "numberInGroup": 3,
+    "stem": "D触发器的特征方程为__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Q^{n+1} = D$",
+    "translation": "",
+    "explanation": "D触发器的次态只取决于D端输入，与现态无关，特征方程为 $Q^{n+1} = D$。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末回忆卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2025-q004",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2025",
+    "groupTitle": "2025年期末回忆卷",
+    "numberInGroup": 4,
+    "stem": "某T触发器由D触发器接成：T端与Q端经异或门接D触发器的D端。当 $T = 1$ 时，该触发器实现什么功能？",
+    "options": [
+      {
+        "key": "A",
+        "text": "保持"
+      },
+      {
+        "key": "B",
+        "text": "计数"
+      },
+      {
+        "key": "C",
+        "text": "置0"
+      },
+      {
+        "key": "D",
+        "text": "置1"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "计数",
+    "translation": "",
+    "explanation": "图中 $D = T \\oplus Q^n$，构成T触发器。$T = 1$ 时 $D = \\bar{Q}^n$，即 $Q^{n+1} = \\bar{Q}^n$，每个时钟脉冲到来翻转一次，实现计数功能，故选B。\n\n（回忆卷无答案，答案为独立求解；回忆草图异或门输出端有一小圈，据门标注“异或门”及“T触发器”判断为连接点而非非号，按异或门转写。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末回忆卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-exam-2025-q005",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2025",
+    "groupTitle": "2025年期末回忆卷",
+    "numberInGroup": 5,
+    "stem": "集成运放工作在线性区应该满足__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "开环"
+      },
+      {
+        "key": "B",
+        "text": "闭环"
+      },
+      {
+        "key": "C",
+        "text": "引入正反馈"
+      },
+      {
+        "key": "D",
+        "text": "引入负反馈"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "引入负反馈",
+    "translation": "",
+    "explanation": "集成运放开环增益极大，开环或引入正反馈都会进入饱和区（非线性区）；只有引入负反馈（深度负反馈下满足虚短虚断）才能稳定工作在线性区，故选D。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末回忆卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-exam-2025-q006",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2025",
+    "groupTitle": "2025年期末回忆卷",
+    "numberInGroup": 6,
+    "stem": "已知 $F_A = A$、$F_B = \\bar{A}B$、$F_C = A\\bar{B}C$，试用与非门设计实现该逻辑功能的电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$F_A$ 直接连接；$F_B = \\overline{\\overline{\\bar{A}B}}$ 用一只2输入与非门（输入 $\\bar{A}$、B）实现；$F_C = \\overline{\\overline{A\\bar{B}C}}$ 用一只3输入与非门（输入A、$\\bar{B}$、C）实现",
+    "translation": "",
+    "explanation": "$F_A = A$ 直接用导线连接。$F_B = \\bar{A}B$ 写成与非—与非形式 $F_B = \\overline{\\overline{\\bar{A}B}}$，用一只2输入与非门实现（另需非门产生 $\\bar{A}$）。$F_C = A\\bar{B}C = \\overline{\\overline{A\\bar{B}C}}$，用一只3输入与非门实现（另需非门产生 $\\bar{B}$）。\n\n（回忆原文明示表达式为“大概”，按此转写；回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末回忆卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-exam-2025-q007",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-exam-2025",
+    "groupTitle": "2025年期末回忆卷",
+    "numberInGroup": 7,
+    "stem": "某车间用A、B、C分别表示三项指标是否超标（1表示超标），F表示风扇是否启动（1表示启动）。当有两项及两项以上指标超标时风扇启动，试用8选1数据选择器实现该控制电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$F = AB + BC + AC = \\Sigma m(3,5,6,7)$；8选1地址端接A、B、C，数据端 $D_3 = D_5 = D_6 = D_7 = 1$，其余为0",
+    "translation": "",
+    "explanation": "三变量多数表决函数 $F = AB + BC + AC = \\Sigma m(3,5,6,7)$。用8选1数据选择器实现：地址端 $A_2A_1A_0$ 依次接A、B、C，数据端 $D_3$、$D_5$、$D_6$、$D_7$ 接高电平1，其余数据端接地，选通使能后输出即F。\n\n（回忆卷无答案，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2025.md",
+      "group": "2025年期末回忆卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-1-q001",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-1",
+    "groupTitle": "2025年作业题第1卷",
+    "numberInGroup": 1,
+    "stem": "对于共发射极放大电路，输出电压与输入电压的相位__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "相反",
+    "translation": "",
+    "explanation": "共发射极放大电路的电压放大倍数为负值，即输出电压与输入电压相位相反（相差180°）。这是共发射极组态的基本特征。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-1.md",
+      "group": "2025年作业题第1卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-1-q002",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-1",
+    "groupTitle": "2025年作业题第1卷",
+    "numberInGroup": 2,
+    "stem": "引起三极管静态工作点 $Q$ 不稳定的最重要因素为__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "温度",
+    "translation": "",
+    "explanation": "温度变化会引起三极管的穿透电流 $I_{CEO}$、发射结电压 $U_{BE}$ 和电流放大系数 $\\beta$ 变化，其中 $I_{CEO}$ 随温度升高而显著增大，是导致静态工作点 $Q$ 不稳定的最重要因素。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-1.md",
+      "group": "2025年作业题第1卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-1-q003",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-1",
+    "groupTitle": "2025年作业题第1卷",
+    "numberInGroup": 3,
+    "stem": "将放大电路的前级输出端直接连接到后级输入端，称为__耦合。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "直接",
+    "translation": "",
+    "explanation": "多级放大电路级间耦合方式有阻容耦合、变压器耦合和直接耦合三种。前级输出端与后级输入端直接连接、不经过电容或变压器的方式称为直接耦合。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-1.md",
+      "group": "2025年作业题第1卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-1-q004",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-1",
+    "groupTitle": "2025年作业题第1卷",
+    "numberInGroup": 4,
+    "stem": "差分放大电路双端输出时，共模电压放大倍数为__。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "0（零）",
+    "translation": "",
+    "explanation": "理想差分放大电路两边完全对称，共模信号在双端输出时互相抵消，故共模电压放大倍数 $A_{uc} = 0$，共模抑制比为无穷大。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-1.md",
+      "group": "2025年作业题第1卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-1-q005",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-1",
+    "groupTitle": "2025年作业题第1卷",
+    "numberInGroup": 5,
+    "stem": "共发射极放大电路的交流输出电压波形正半周期失真时为__失真。",
+    "options": [
+      {
+        "key": "A",
+        "text": "饱和"
+      },
+      {
+        "key": "B",
+        "text": "截止"
+      },
+      {
+        "key": "C",
+        "text": "交越"
+      },
+      {
+        "key": "D",
+        "text": "线性"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "截止",
+    "translation": "",
+    "explanation": "共发射极放大电路输出与输入反相。当静态工作点偏低时，输入负半周使基极电流减小，三极管趋向截止，集电极电流不能继续减小，对应的输出正半周顶部被削平，称为截止失真。饱和失真对应输出负半周失真；交越失真是乙类功率放大电路特有的失真；线性失真一般指频率失真，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-1.md",
+      "group": "2025年作业题第1卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-1-q006",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-1",
+    "groupTitle": "2025年作业题第1卷",
+    "numberInGroup": 6,
+    "stem": "共发射极放大电路的交流输出电压波形负半周期失真时为__失真。",
+    "options": [
+      {
+        "key": "A",
+        "text": "饱和"
+      },
+      {
+        "key": "B",
+        "text": "截止"
+      },
+      {
+        "key": "C",
+        "text": "交越"
+      },
+      {
+        "key": "D",
+        "text": "线性"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "饱和",
+    "translation": "",
+    "explanation": "共发射极放大电路输出与输入反相。当静态工作点偏高时，输入正半周使基极电流增大，三极管趋向饱和，管压降 $U_{CE}$ 不能继续减小，对应的输出负半周被削顶，称为饱和失真。截止失真对应输出正半周失真；交越失真是乙类功率放大电路特有的失真；线性失真一般指频率失真，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-1.md",
+      "group": "2025年作业题第1卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-1-q007",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-1",
+    "groupTitle": "2025年作业题第1卷",
+    "numberInGroup": 7,
+    "stem": "共模抑制比越小，差分放大电路对共模信号的抑制作用__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "越强"
+      },
+      {
+        "key": "B",
+        "text": "越弱"
+      },
+      {
+        "key": "C",
+        "text": "与共模抑制比无关"
+      },
+      {
+        "key": "D",
+        "text": "不能判断"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "越弱",
+    "translation": "",
+    "explanation": "共模抑制比 $K_{CMR} = |A_{ud} / A_{uc}|$ 定义为差模放大倍数与共模放大倍数之比的绝对值，它直接衡量电路抑制共模信号的能力。共模抑制比越小，说明共模放大倍数相对越大，对共模信号的抑制作用越弱，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-1.md",
+      "group": "2025年作业题第1卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-1-q008",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-1",
+    "groupTitle": "2025年作业题第1卷",
+    "numberInGroup": 8,
+    "stem": "乙类功率放大电路存在__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "效率低"
+      },
+      {
+        "key": "B",
+        "text": "交越失真"
+      },
+      {
+        "key": "C",
+        "text": "非线性失真"
+      },
+      {
+        "key": "D",
+        "text": "线性失真"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "交越失真",
+    "translation": "",
+    "explanation": "乙类功率放大电路中两只三极管轮流导通，在输入信号过零附近因三极管死区电压而出现两管都截止的区间，输出波形在过零处产生失真，称为交越失真。乙类电路效率比甲类高；交越失真虽属非线性失真，但题干问的是乙类电路特有的现象，应选最准确的B；线性失真一般指频率失真，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-1.md",
+      "group": "2025年作业题第1卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q001",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 1,
+    "stem": "在电路中引入电压负反馈可以__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "稳定输出电流"
+      },
+      {
+        "key": "B",
+        "text": "稳定输出电压"
+      },
+      {
+        "key": "C",
+        "text": "增大输出电阻"
+      },
+      {
+        "key": "D",
+        "text": "增大输入电阻"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "稳定输出电压",
+    "translation": "",
+    "explanation": "电压负反馈从输出电压取样，反馈信号与输出电压成正比，负反馈自动调节使输出电压趋于稳定。稳定输出电流是电流负反馈的作用；电压负反馈使输出电阻减小而非增大；输入电阻由串联/并联反馈方式决定，电压负反馈本身不直接增大输入电阻，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q002",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 2,
+    "stem": "放大电路开环放大倍数 1000，引入负反馈后，放大倍数稳定性提高到原来的 100 倍，闭环放大倍数为__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "20"
+      },
+      {
+        "key": "C",
+        "text": "100"
+      },
+      {
+        "key": "D",
+        "text": "200"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "10",
+    "translation": "",
+    "explanation": "引入负反馈后放大倍数稳定性提高的倍数等于反馈深度 $1 + AF$。稳定性提高到原来的 100 倍，即 $1 + AF = 100$，闭环放大倍数 $A_f = A / (1 + AF) = 1000 / 100 = 10$，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q003",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 3,
+    "stem": "在电路中引入负反馈可以__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "降低电路增益的稳定性"
+      },
+      {
+        "key": "B",
+        "text": "扩展通频带"
+      },
+      {
+        "key": "C",
+        "text": "增强非线性失真"
+      },
+      {
+        "key": "D",
+        "text": "提高放大倍数"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "扩展通频带",
+    "translation": "",
+    "explanation": "负反馈以牺牲放大倍数为代价换取性能改善：提高增益稳定性、减小非线性失真、扩展通频带。引入负反馈后放大倍数下降而非提高，增益稳定性提高而非降低，非线性失真减小而非增强，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q004",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 4,
+    "stem": "在下列元件中，__不能集成在集成电路中。",
+    "options": [
+      {
+        "key": "A",
+        "text": "大电感"
+      },
+      {
+        "key": "B",
+        "text": "三极管"
+      },
+      {
+        "key": "C",
+        "text": "场效应管"
+      },
+      {
+        "key": "D",
+        "text": "二极管"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "大电感",
+    "translation": "",
+    "explanation": "集成电路适合制作三极管、场效应管、二极管、电阻和小电容，而大电感、大电容和大电阻因占用芯片面积过大、工艺困难，一般不能集成，需采用外接元件，故选A。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q005",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 5,
+    "stem": "理想的集成运放组成的放大电路引入负反馈，电路增益与运放本身的参数__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "有关"
+      },
+      {
+        "key": "B",
+        "text": "无关"
+      },
+      {
+        "key": "C",
+        "text": "有无关系不确定"
+      },
+      {
+        "key": "D",
+        "text": "关系可推导"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "无关",
+    "translation": "",
+    "explanation": "理想运放工作于线性区时满足虚短、虚断，由此导出的闭环增益只取决于外部反馈网络电阻的比值，与运放本身的开环增益等参数无关，这是深度负反馈下 $A_f \\approx 1/F$ 的体现，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q006",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 6,
+    "stem": "某测量放大电路，要求输入电阻高，输出电流稳定，应引入__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "并联电流负反馈"
+      },
+      {
+        "key": "B",
+        "text": "串联电流负反馈"
+      },
+      {
+        "key": "C",
+        "text": "串联电压负反馈"
+      },
+      {
+        "key": "D",
+        "text": "并联电压负反馈"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "串联电流负反馈",
+    "translation": "",
+    "explanation": "输入电阻高要求反馈信号与输入信号串联比较（串联反馈提高输入电阻，并联反馈降低输入电阻）；输出电流稳定要求从输出电流取样（电流反馈稳定输出电流，电压反馈稳定输出电压）。两者结合应引入串联电流负反馈，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q007",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 7,
+    "stem": "已知 F007 运算放大器的开环电压放大倍数 $A_{od} = 100dB$，差模输入电阻 $R_{id} = 2M\\Omega$，最大输出电压 $U_{OM} = \\pm 13V$。为了保证工作在线性区，试求：(1)$u^+$ 和 $u^-$ 的最大允许差值。(2)输入端电流的最大允许值。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$u_i = u_+ - u_- = \\pm 0.13mV$；(2)$i_+ = i_- = \\pm 0.065nA$",
+    "translation": "",
+    "explanation": "(1) $A_{od} = 100dB = 10^5$。线性区 $u_o = A_{od} u_{id}$，$|u_o| \\le |U_{OM}| = 13V$，故差模输入电压最大允许值 $|u_{id}|_{max} = |U_{OM}| / A_{od} = 13 / 10^5 = 130\\mu V = 0.13mV$，即 $u_+$ 与 $u_-$ 的差值绝对值不能超过 $0.13mV$，否则运放进入饱和区。\n\n(2) 输入端电流 $|i_{id}|_{max} = |u_{id}|_{max} / R_{id} = 130\\mu V / 2M\\Omega = 6.5 \\times 10^{-11}A = 0.065nA$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q008",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 8,
+    "stem": "在图5.4.1的反相比例运算电路中，设 $R_1 = 10k\\Omega$，$R_F = 500k\\Omega$。试求闭环电压放大倍数 $A_{uf}$ 和平衡电阻 $R_2$。若 $u_i = 10mV$，则 $u_o$ 为多少？[原卷附图：反相比例运算电路图5.4.1]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-2-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$A_{uf} = -50$，$R_2 \\approx 9.80k\\Omega$，$u_o = -0.5V$",
+    "translation": "",
+    "explanation": "反相比例运算电路闭环电压放大倍数 $A_{uf} = -R_F / R_1 = -500 / 10 = -50$。平衡电阻取反相端与同相端对地电阻相等，即 $R_2 = R_1 // R_F = (10 \\times 500)/(10 + 500) = 5000/510 \\approx 9.80k\\Omega$。$u_o = A_{uf} u_i = -50 \\times 10mV = -0.5V$。\n\n（本卷面官方答案行未拍到，答案由学生满分作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q009",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 9,
+    "stem": "在如图5.14所示的同相比例运算电路中，已知 $R_1 = 2k\\Omega$，$R_F = 10k\\Omega$，$R_2 = 2k\\Omega$，$R_3 = 18k\\Omega$，$u_I = 1V$，求 $u_o$。[原卷附图：同相比例运算电路图5.14]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-2-02.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$u_o = 5.4V$",
+    "translation": "",
+    "explanation": "同相端电位由 $R_2$、$R_3$ 对 $u_I$ 分压得到：$u_+ = u_I \\cdot R_3/(R_2 + R_3) = 1 \\times 18/20 = 0.9V$。同相比例闭环增益 $A_{uf} = 1 + R_F/R_1 = 1 + 10/2 = 6$。故 $u_o = A_{uf} u_+ = 6 \\times 0.9 = 5.4V$。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q010",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 10,
+    "stem": "电路如图5.16所示，已知 $u_{I1} = 1V$，$u_{I2} = 2V$，$u_{I3} = 3V$，$u_{I4} = 4V$，$R_1 = R_2 = 2k\\Omega$，$R_3 = R_4 = R_F = 1k\\Omega$，试计算输出电压 $u_o$。[原卷附图：加减法运算电路图5.16]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-2-03.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$u_o = 5.5V$",
+    "translation": "",
+    "explanation": "由虚断，同相端节点电流为零：$(u_{I3} - u_+)/R_3 + (u_{I4} - u_+)/R_4 = 0$，得 $u_+ = (R_4 u_{I3} + R_3 u_{I4})/(R_3 + R_4) = (3 + 4)/2 = 3.5V$。由虚短 $u_- = u_+ = 3.5V$，反相端节点电流为零：$(u_{I1} - u_-)/R_1 + (u_{I2} - u_-)/R_2 + (u_o - u_-)/R_F = 0$，代入得 $(1 - 3.5)/2 + (2 - 3.5)/2 + (u_o - 3.5)/1 = 0$，解得 $u_o = 5.5V$。\n\n（本卷面官方答案行未拍到，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q011",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 11,
+    "stem": "求如图5.17所示电路中 $u_o$ 与 $u_I$ 的运算关系式。[原卷附图：两级反相比例运算电路图5.17]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-2-04.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$u_o = (R_F / R_1) u_I$",
+    "translation": "",
+    "explanation": "第一级为反相比例运算电路，设其输出为 $u_{o1}$，则 $u_{o1} = -(R_F / R_1) u_I$。第二级也是反相比例运算电路，输入电阻与反馈电阻均为 $R$，故 $u_o = -(R / R) u_{o1} = -u_{o1} = (R_F / R_1) u_I$。\n\n（本卷面官方答案行未拍到，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q012",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 12,
+    "stem": "求如图5.18所示的电路中 $u_o$ 与各输入电压的运算关系式。[原卷附图：反相比例与反相加法两级运算电路图5.18]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-2-05.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$u_o = 10u_{I1} - 2u_{I2} - 5u_{I3}$",
+    "translation": "",
+    "explanation": "第一级为反相比例电路，$u_{o1} = -(10k\\Omega / 1k\\Omega) u_{I1} = -10u_{I1}$。第二级为反相加法电路，反馈电阻 $10k\\Omega$，三路输入电阻分别为 $10k\\Omega$、$5k\\Omega$、$2k\\Omega$，故 $u_o = -(u_{o1} + 2u_{I2} + 5u_{I3}) = 10u_{I1} - 2u_{I2} - 5u_{I3}$。\n\n（本卷面官方答案行未拍到，答案由学生满分作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q013",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 13,
+    "stem": "在如图5.21所示的减法运算电路中，$R_1 = R_2 = 4k\\Omega$，$R_F = R_3 = 20k\\Omega$，$u_{i1} = 1.5V$，$u_{i2} = 1V$。要求：(1)找出反馈元件，并判断反馈形态。(2)计算输出电压 $u_o$。[原卷附图：减法运算电路图5.21]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-2-06.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)反馈元件为 $R_F$，电压并联负反馈；(2)$u_o = -2.5V$",
+    "translation": "",
+    "explanation": "(1) $R_F$ 将输出电压引回到反相输入端，取样对象为输出电压、比较方式为反相端电流求和，故为电压并联负反馈。\n\n(2) 同相端电位 $u_+ = u_{i2} \\cdot R_3/(R_2 + R_3) = 1 \\times 20/24 = 5/6 V$。减法电路输出 $u_o = (1 + R_F/R_1) u_+ - (R_F/R_1) u_{i1} = 6 \\times (5/6) - 5 \\times 1.5 = 5 - 7.5 = -2.5V$。\n\n（本卷面官方答案行未拍到，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-2-q014",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-2",
+    "groupTitle": "2025年作业题第2卷",
+    "numberInGroup": 14,
+    "stem": "有一负反馈放大电路，已知 $A = 300$，$F = 0.01$。试问：(1)闭环电压放大倍数 $A_f$ 为多少？(2)如果 $A$ 发生 $\\pm 20\\%$ 的变化，则 $A_f$ 的相对变化为多少？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$A_f = 75$；(2)$+4.35\\%$，$-5.88\\%$",
+    "translation": "",
+    "explanation": "(1) 反馈深度 $1 + AF = 1 + 300 \\times 0.01 = 4$，闭环放大倍数 $A_f = A/(1 + AF) = 300/4 = 75$。\n\n(2) $A$ 增大 $20\\%$ 时 $A' = 360$，$A_f' = 360/(1 + 360 \\times 0.01) = 360/4.6 \\approx 78.26$，相对变化 $(78.26 - 75)/75 \\approx +4.35\\%$；$A$ 减小 $20\\%$ 时 $A' = 240$，$A_f' = 240/3.4 \\approx 70.59$，相对变化 $(70.59 - 75)/75 \\approx -5.88\\%$。用相对变化近似公式 $dA_f/A_f = (dA/A)/(1 + AF)$ 估算约为 $\\pm 5\\%$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-2.md",
+      "group": "2025年作业题第2卷",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-3-q001",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-3",
+    "groupTitle": "2025年作业题第3卷",
+    "numberInGroup": 1,
+    "stem": "稳压二极管正常工作的电流范围是__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "没有任何限制"
+      },
+      {
+        "key": "B",
+        "text": "大于 $I_{Zmin}$，小于 $I_{Zmax}$"
+      },
+      {
+        "key": "C",
+        "text": "大于 $I_{Zmin}$"
+      },
+      {
+        "key": "D",
+        "text": "小于 $I_{Zmax}$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "大于 $I_{Zmin}$，小于 $I_{Zmax}$",
+    "translation": "",
+    "explanation": "稳压二极管工作在反向击穿区：电流小于 $I_{Zmin}$ 时未充分击穿，稳压效果差；电流超过 $I_{Zmax}$ 会因功耗过大而烧坏管子。因此正常工作电流必须大于 $I_{Zmin}$ 且小于 $I_{Zmax}$，只满足一侧限制的C、D均不完整，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025年作业题第3卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-3-q002",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-3",
+    "groupTitle": "2025年作业题第3卷",
+    "numberInGroup": 2,
+    "stem": "单相桥式或全波整流电路，电容滤波后，负载电阻 $R_L$ 上平均电压等于__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.9U_2$"
+      },
+      {
+        "key": "B",
+        "text": "$1.2U_2$"
+      },
+      {
+        "key": "C",
+        "text": "$1.4U_2$"
+      },
+      {
+        "key": "D",
+        "text": "$U_2$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$1.2U_2$",
+    "translation": "",
+    "explanation": "桥式或全波整流电路无滤波时输出平均电压约为 $0.9U_2$；接入电容滤波后，输出电压被抬高，一般负载下约为 $1.2U_2$（空载时接近峰值 $\\sqrt{2}U_2 \\approx 1.4U_2$）。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025年作业题第3卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-3-q003",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-3",
+    "groupTitle": "2025年作业题第3卷",
+    "numberInGroup": 3,
+    "stem": "单相半波整流电路中二极管在输入电压的__有电流流过。",
+    "options": [
+      {
+        "key": "A",
+        "text": "整个周期"
+      },
+      {
+        "key": "B",
+        "text": "半个周期"
+      },
+      {
+        "key": "C",
+        "text": "四分之一周期"
+      },
+      {
+        "key": "D",
+        "text": "四分之三周期"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "半个周期",
+    "translation": "",
+    "explanation": "单相半波整流电路每周期内二极管只在输入电压正半周（阳极电位高于阴极）导通，负半周截止，因此每周期导通时间约为半个周期，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025年作业题第3卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-3-q004",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-3",
+    "groupTitle": "2025年作业题第3卷",
+    "numberInGroup": 4,
+    "stem": "单相桥式整流电路中，如果一个二极管接反，则错误结论是__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "将引起电源短路"
+      },
+      {
+        "key": "B",
+        "text": "将成为半波整流电路"
+      },
+      {
+        "key": "C",
+        "text": "仍是全波整流"
+      },
+      {
+        "key": "D",
+        "text": "将引起负载短路"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "仍是全波整流",
+    "translation": "",
+    "explanation": "桥式整流中一只二极管接反后，在输入电压的一个半周内会与另一支路二极管同时导通，造成电源短路（可能烧坏二极管或变压器）；另一半周电路相当于半波整流。因此A、B、D描述的现象都可能发生，只有C“仍是全波整流”是错误的结论。题干问的是错误结论，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025年作业题第3卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-3-q005",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-3",
+    "groupTitle": "2025年作业题第3卷",
+    "numberInGroup": 5,
+    "stem": "单相桥式整流电路中，变压器副边电压为10V（有效值），则输出电压平均值为__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "5V"
+      },
+      {
+        "key": "B",
+        "text": "9V"
+      },
+      {
+        "key": "C",
+        "text": "10V"
+      },
+      {
+        "key": "D",
+        "text": "14V"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "9V",
+    "translation": "",
+    "explanation": "单相桥式整流电路（无滤波）输出电压平均值 $U_O \\approx 0.9U_2 = 0.9 \\times 10 = 9V$，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025年作业题第3卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-3-q006",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-3",
+    "groupTitle": "2025年作业题第3卷",
+    "numberInGroup": 6,
+    "stem": "在图6.10中，试求输出电压 $U_O$ 的可调范围是多少？[原卷附图：W7805可调稳压电源电路图6.10]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-3-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$U_O$ 可调范围约为 $6.96V \\sim 17.73V$",
+    "translation": "",
+    "explanation": "W7805 输出端与公共端之间保持 $5V$，其公共端电位被运放跟随器抬高到电位器 $R_P$ 滑动端电位 $U_W$，故 $U_O = 5 + U_W$。\n\n分压器总电阻 $R_T = R_1 + R_P + R_2 = 3.3 + 5.1 + 3.3 = 11.7k\\Omega$，流过分压器的电流 $I = U_O / R_T$。设滑动端上部电阻为 $R_{P上}$，则 $U_W = U_O - I(R_1 + R_{P上})$，代入得 $U_O = 5R_T / (R_1 + R_{P上})$。\n\n滑动端移到最下端时 $R_{P上} = 5.1k\\Omega$，$U_{Omin} = 5 \\times 11.7 / (3.3 + 5.1) = 58.5 / 8.4 \\approx 6.96V$；滑动端移到最上端时 $R_{P上} = 0$，$U_{Omax} = 5 \\times 11.7 / 3.3 = 58.5 / 3.3 \\approx 17.73V$。即输出电压可在约 $6.96V \\sim 17.73V$ 范围内调节。\n\n（本卷面官方答案行未拍到，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-3.md",
+      "group": "2025年作业题第3卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q001",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 1,
+    "stem": "逻辑表达式 $A+BC=$__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$AB$"
+      },
+      {
+        "key": "B",
+        "text": "$A+C$"
+      },
+      {
+        "key": "C",
+        "text": "$(A+B)(A+C)$"
+      },
+      {
+        "key": "D",
+        "text": "$B+C$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$(A+B)(A+C)$",
+    "translation": "",
+    "explanation": "由分配律 $(A+B)(A+C)=A+BC$，故 $A+BC=(A+B)(A+C)$，选C。其余三项可用真值表验证，均与 $A+BC$ 不等。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q002",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 2,
+    "stem": "逻辑表达式 $(A+B)\\cdot(A+C)=$__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$AB+AC$"
+      },
+      {
+        "key": "B",
+        "text": "$A+BC$"
+      },
+      {
+        "key": "C",
+        "text": "$B+AC$"
+      },
+      {
+        "key": "D",
+        "text": "$C+AB$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$A+BC$",
+    "translation": "",
+    "explanation": "由分配律 $(A+B)(A+C)=A\\cdot A+AC+AB+BC=A+AB+AC+BC=A(1+B+C)+BC=A+BC$，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q003",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 3,
+    "stem": "下面逻辑式中，正确的是__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$A+AB=B$"
+      },
+      {
+        "key": "B",
+        "text": "$A\\cdot(A+B)=B$"
+      },
+      {
+        "key": "C",
+        "text": "$A+\\bar{A}B=A$"
+      },
+      {
+        "key": "D",
+        "text": "$A+A\\cdot B$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$A+A\\cdot B$",
+    "translation": "",
+    "explanation": "A错：由吸收律 $A+AB=A$，而非 $B$。B错：$A(A+B)=A+AB=A$，而非 $B$。C错：$A+\\bar{A}B=A+B$，而非 $A$。D为吸收律，正确。（D项原卷公式图片截断，按吸收律应为 $A+A\\cdot B=A$。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q004",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 4,
+    "stem": "设 $F=\\bar{A}\\bar{B}+CD$，则它的非函数是__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\bar{F}=(A+B)\\cdot(\\bar{C}+\\bar{D})$"
+      },
+      {
+        "key": "B",
+        "text": "$\\bar{F}=A+B\\cdot\\bar{C}+\\bar{D}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\bar{F}=(\\bar{A}+\\bar{B})\\cdot(C+D)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\bar{F}=\\overline{A+B}\\cdot\\bar{C}\\bar{D}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$\\bar{F}=(A+B)\\cdot(\\bar{C}+\\bar{D})$",
+    "translation": "",
+    "explanation": "由摩根定律 $\\bar{F}=\\overline{\\bar{A}\\bar{B}+CD}=\\overline{\\bar{A}\\bar{B}}\\cdot\\overline{CD}=(A+B)(\\bar{C}+\\bar{D})$，故选A。B错在未给 $(A+B)$ 加括号且丢掉了与关系；C错在变量未取反；D错在对 $(A+B)$ 多加了非号。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q005",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 5,
+    "stem": "下面表达式中，正确的是__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\overline{ABC}=A\\cdot B\\cdot C$"
+      },
+      {
+        "key": "B",
+        "text": "$A\\oplus B=\\overline{A\\odot B}$"
+      },
+      {
+        "key": "C",
+        "text": "$AB+AC=(A+B)(A+C)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\overline{A+B+C}=\\bar{A}+\\bar{B}+\\bar{C}$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$A\\oplus B=\\overline{A\\odot B}$",
+    "translation": "",
+    "explanation": "A错：由摩根定律 $\\overline{ABC}=\\bar{A}+\\bar{B}+\\bar{C}$。B正确：异或与同或互补。C错：左边 $AB+AC=A(B+C)$，右边 $(A+B)(A+C)=A+BC$，两边不等。D错：由摩根定律应为 $\\bar{A}\\bar{B}\\bar{C}$。故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q006",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 6,
+    "stem": "逻辑表达式 $A(B+C)=AB+AC$ 的对偶式是__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\bar{A}+\\bar{B}\\bar{C}=(\\bar{A}+\\bar{B})(\\bar{A}+\\bar{C})$"
+      },
+      {
+        "key": "B",
+        "text": "$\\bar{A}+\\bar{B}\\bar{C}=(\\bar{A}+\\bar{B})(\\bar{A}+\\bar{C})$"
+      },
+      {
+        "key": "C",
+        "text": "$AB+AC=A(B+C)$"
+      },
+      {
+        "key": "D",
+        "text": "$A+BC=(A+B)(A+C)$"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "$A+BC=(A+B)(A+C)$",
+    "translation": "",
+    "explanation": "对偶规则：将等式中的与、或互换（$+$ 与 $\\cdot$ 互换），0、1互换。对 $A(B+C)=AB+AC$ 作对偶变换得 $A+BC=(A+B)(A+C)$，故选D。C只是原式的移项，不是变换；A、B改变了变量，不是对偶式。（A、B两项原文相同。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q007",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 7,
+    "stem": "逻辑表达式 $(A+B)(A+C)$ 的对偶式是__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$A(B+C)=AB+AC$"
+      },
+      {
+        "key": "B",
+        "text": "$\\bar{A}(\\bar{B}+\\bar{C})=\\bar{A}\\bar{B}+\\bar{A}\\bar{C}$"
+      },
+      {
+        "key": "C",
+        "text": "$A+B\\cdot C=A\\cdot B+AC$"
+      },
+      {
+        "key": "D",
+        "text": "$\\bar{A}+\\bar{B}\\bar{C}=\\bar{A}\\bar{B}+\\bar{A}\\bar{C}$"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": "$A(B+C)=AB+AC$",
+    "translation": "",
+    "explanation": "原恒等式为 $(A+B)(A+C)=A+BC$，按对偶规则（与、或互换）得其对偶式 $A(B+C)$ 的对应恒等式为 $A(B+C)=AB+AC$，故选A。B、D改变了原变量，不是对偶式；C只是把与、或记号换了位置而未真正互换。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q008",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 8,
+    "stem": "逻辑函数 $F=A\\oplus(A\\oplus B)$ 的值是__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$A\\oplus B$"
+      },
+      {
+        "key": "B",
+        "text": "$A\\odot B$"
+      },
+      {
+        "key": "C",
+        "text": "$B$"
+      },
+      {
+        "key": "D",
+        "text": "$A$"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "$B$",
+    "translation": "",
+    "explanation": "异或运算满足结合律且 $A\\oplus A=0$、$0\\oplus B=B$，故 $F=A\\oplus(A\\oplus B)=(A\\oplus A)\\oplus B=0\\oplus B=B$，选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q009",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 9,
+    "stem": "用布尔代数简化下列函数为最简与或表达式。\n(1) $F=(\\bar{A}+\\bar{B})(B+\\bar{C}+\\bar{D})(\\bar{B}+\\bar{C}+D)$\n(2) $F=\\overline{(A+B\\bar{C})(\\bar{A}+\\bar{D}E)}$\n(3) $F=A(C+BD)(\\bar{A}+BD)+B(\\bar{C}+DE)+BC$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$F=\\bar{A}\\bar{C}+\\bar{A}BD+\\bar{B}\\bar{C}+\\bar{B}\\bar{D}$；(2)$F=\\bar{A}\\bar{B}+\\bar{A}C+AD+A\\bar{E}$；(3)$F=B$",
+    "translation": "",
+    "explanation": "(1) 后两项 $(B+\\bar{C}+\\bar{D})(\\bar{B}+\\bar{C}+D)=\\bar{C}+(B+\\bar{D})(\\bar{B}+D)=\\bar{C}+BD+\\bar{B}\\bar{D}$，于是 $F=(\\bar{A}+\\bar{B})(\\bar{C}+BD+\\bar{B}\\bar{D})=\\bar{A}\\bar{C}+\\bar{A}BD+\\bar{B}\\bar{C}+\\bar{B}\\bar{D}$（其中 $\\bar{A}\\bar{B}\\bar{D}$ 被 $\\bar{B}\\bar{D}$ 吸收），四项均为必备项。\n\n(2) 由摩根定律 $F=\\overline{A+B\\bar{C}}+\\overline{\\bar{A}+\\bar{D}E}=\\bar{A}\\cdot\\overline{B\\bar{C}}+A\\cdot\\overline{\\bar{D}E}=\\bar{A}(\\bar{B}+C)+A(D+\\bar{E})=\\bar{A}\\bar{B}+\\bar{A}C+AD+A\\bar{E}$。\n\n(3) $(C+BD)(\\bar{A}+BD)=BD+\\bar{A}C$，故第一项为 $A(BD+\\bar{A}C)=ABD$；第二、三项为 $B\\bar{C}+BDE+BC=B+BDE=B$。于是 $F=ABD+B=B$。\n\n（本卷面官方答案行未拍到，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q010",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 10,
+    "stem": "用卡诺图化简下列逻辑函数，并写出其最简与或表达式。\n(1) $F(A,B,C,D)=A\\bar{D}+ABC+A\\bar{C}D+\\bar{A}B\\bar{D}+\\bar{A}\\bar{B}CD$\n(2) $F(A,B,C,D)=(\\bar{B}+C+\\bar{D})(\\bar{B}+\\bar{C})(A+\\bar{B}+C+D)$\n(3) $F(A,B,C,D)=\\sum m(0,1,5,7,8,10,14)+\\sum\\Phi(3,9,11,15)$\n(4) $F(W,X,Y,Z)=\\sum m(0,2,7,13,15)+\\sum\\Phi(1,3,4,5,6,8,10)$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$F=AB+B\\bar{C}+\\bar{B}CD$；(2)$F=\\bar{A}\\bar{B}+\\bar{B}\\bar{C}+\\bar{B}\\bar{D}+A\\bar{C}\\bar{D}$；(3)$F=\\bar{B}\\bar{C}+\\bar{A}D+AC$；(4)$F=\\bar{W}+XZ$",
+    "translation": "",
+    "explanation": "(1) 各与项对应最小项为 $A\\bar{D}$：$m_{12}\\sim m_{15}$；$ABC$：$m_{14},m_{15}$；$A\\bar{C}D$：$m_{11}$；$\\bar{A}B\\bar{D}$：$m_4,m_5$；$\\bar{A}\\bar{B}CD$：$m_3$。卡诺图上 $m_3$ 只与 $m_{11}$ 相邻，得必备项 $\\bar{B}CD$；$m_{12}\\sim m_{15}$ 圈四得 $AB$；$m_4,m_5,m_{12},m_{13}$ 圈四得 $B\\bar{C}$。故 $F=AB+B\\bar{C}+\\bar{B}CD$。\n\n(2) 三个或项为零的点分别是 $m_5,m_{13}$、$m_6,m_7,m_{14},m_{15}$、$m_4$，故 $F=1$ 的点为 $m_0,m_1,m_2,m_3,m_8,m_9,m_{10},m_{12}$。其中 $m_{12}$ 只与 $m_8$ 相邻，得必备项 $A\\bar{C}\\bar{D}$；$m_0\\sim m_3$ 圈四得 $\\bar{A}\\bar{B}$；$m_0,m_1,m_8,m_9$ 圈四得 $\\bar{B}\\bar{C}$；$m_0,m_2,m_8,m_{10}$ 圈四得 $\\bar{B}\\bar{D}$。故 $F=\\bar{A}\\bar{B}+\\bar{B}\\bar{C}+\\bar{B}\\bar{D}+A\\bar{C}\\bar{D}$。\n\n(3) 圈 $m_0,m_1,m_8$（借无关项 $m_9$）得 $\\bar{B}\\bar{C}$；圈 $m_1,m_5,m_7$（借无关项 $m_3$）得 $\\bar{A}D$；圈 $m_{10},m_{14}$（借无关项 $m_{11},m_{15}$）得 $AC$。三项覆盖全部 $1$ 点且不覆盖任何 $0$ 点，故 $F=\\bar{B}\\bar{C}+\\bar{A}D+AC$。\n\n(4) $m_0\\sim m_7$ 均为 $1$ 或无关项，圈八得 $\\bar{W}$；$m_5,m_7,m_{13},m_{15}$（其中 $m_5$ 为无关项）圈四得 $XZ$。两项覆盖全部 $1$ 点且不覆盖 $0$ 点，故 $F=\\bar{W}+XZ$。\n\n（本卷面官方答案行未拍到，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q011",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 11,
+    "stem": "试用74138译码器和与非门设计一个1位二进制数全加器电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设输入为 $A$、$B$、$C_{in}$，输出为和 $S$ 与进位 $C_{out}$，则 $S=\\sum m(1,2,4,7)$，$C_{out}=\\sum m(3,5,6,7)$；取 $A_2=A$、$A_1=B$、$A_0=C_{in}$，使能端 $G_1=1$、$\\bar{G}_{2A}=\\bar{G}_{2B}=0$，用两个与非门实现 $S=\\overline{\\bar{Y}_1\\bar{Y}_2\\bar{Y}_4\\bar{Y}_7}$、$C_{out}=\\overline{\\bar{Y}_3\\bar{Y}_5\\bar{Y}_6\\bar{Y}_7}$",
+    "translation": "",
+    "explanation": "列真值表：输入 $1$ 的个数为奇数时 $S=1$（$m_1,m_2,m_4,m_7$），输入中至少两个 $1$ 时 $C_{out}=1$（$m_3,m_5,m_6,m_7$）。74138 输出低电平有效（$\\bar{Y}_i=\\bar{m}_i$），故用与非门把对应输出相与非即得原函数。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q012",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 12,
+    "stem": "旅客列车分为特快、直快和慢车，它们的优先顺序为特快、直快、慢车。同一时间内只能有一种列车从车站开出，即只能给出一个开车信号。试用3～8线译码器74138设计一个满足上述要求的排队电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设请求信号为 $T$、$Z$、$M$（1表示有车请求），开车信号为 $Y_T$、$Y_Z$、$Y_M$，则 $Y_T=T=\\sum m(4,5,6,7)$，$Y_Z=\\bar{T}Z=\\sum m(2,3)$，$Y_M=\\bar{T}\\bar{Z}M=m_1$；取 $A_2=T$、$A_1=Z$、$A_0=M$，使能端 $G_1=1$、$\\bar{G}_{2A}=\\bar{G}_{2B}=0$，$Y_T$、$Y_Z$ 分别用与非门实现 $Y_T=\\overline{\\bar{Y}_4\\bar{Y}_5\\bar{Y}_6\\bar{Y}_7}$、$Y_Z=\\overline{\\bar{Y}_2\\bar{Y}_3}$，$Y_M=\\bar{\\bar{Y}}_1$ 用一个与非门作反相器",
+    "translation": "",
+    "explanation": "按优先级列真值表：有特快请求时只准特快（$Y_T=T$）；无特快有直快时准直快（$Y_Z=\\bar{T}Z$）；只有慢车请求时准慢车（$Y_M=\\bar{T}\\bar{Z}M$）。化为最小项后利用译码器低有效输出加与非门实现。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q013",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 13,
+    "stem": "采用8选1数据选择器74LS151实现三人表决电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设表决输入为 $A$、$B$、$C$（1同意0不同意），表决结果为 $Y=AB+BC+AC=\\sum m(3,5,6,7)$；取地址 $A_2=A$、$A_1=B$、$A_0=C$，数据端 $D_3=D_5=D_6=D_7=1$、$D_0=D_1=D_2=D_4=0$，使能端 $\\bar{G}=0$",
+    "translation": "",
+    "explanation": "三人表决为多数函数，输入中至少两个 $1$ 时输出 $1$，即 $Y=\\sum m(3,5,6,7)$。数据选择器地址选通对应数据端，把为 $1$ 的最小项对应的数据端接高电平、为 $0$ 的接低电平，并使能芯片即可。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q014",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 14,
+    "stem": "学校礼堂举办新年游艺会，规定先生持红票入场，女士持绿票入场，持黄票的人不论男女均可入场。如果一人同时持有几种票，只要有票符合入场条件就可入场。试分别用与非门和或非门为学校礼堂新年游艺会场设计一个入场控制电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设 $A=1$ 为先生（$A=0$ 为女士），$R$、$G$、$Y$ 分别表示持有红、绿、黄票，$F=1$ 允许入场，则 $F=AR+\\bar{A}G+Y$；与非门实现 $F=\\overline{\\overline{AR}\\cdot\\overline{\\bar{A}G}\\cdot\\bar{Y}}$；或非门实现 $F=\\overline{\\overline{A+G+Y}+\\overline{\\bar{A}+R+Y}}$",
+    "translation": "",
+    "explanation": "先生持红票（$AR$）、女士持绿票（$\\bar{A}G$）、持黄票（$Y$）三种情况任一满足即可入场，故 $F=AR+\\bar{A}G+Y$。与非门实现时把与或式两次求反；或非门实现时先化为或与式 $F=(A+G+Y)(\\bar{A}+R+Y)$ 再两次求反，第一级用两个或非门，第二级用一个或非门汇总。\n\n（本卷面官方答案行未拍到，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q015",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 15,
+    "stem": "利用 74LS138 译码器和与非门实现下列函数：\n$$F_1=\\bar{A}B+\\bar{B}C+AC$$\n$$F_2=A\\bar{C}+BC+\\bar{A}C$$\n$$F_3=AB+\\bar{A}BC+B\\bar{C}$$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$F_1=\\sum m(1,2,3,5,7)$，$F_2=\\sum m(1,3,4,6,7)$，$F_3=\\sum m(2,3,6,7)$；取 $A_2=A$、$A_1=B$、$A_0=C$，使能端 $G_1=1$、$\\bar{G}_{2A}=\\bar{G}_{2B}=0$，用三个与非门实现 $F_1=\\overline{\\bar{Y}_1\\bar{Y}_2\\bar{Y}_3\\bar{Y}_5\\bar{Y}_7}$、$F_2=\\overline{\\bar{Y}_1\\bar{Y}_3\\bar{Y}_4\\bar{Y}_6\\bar{Y}_7}$、$F_3=\\overline{\\bar{Y}_2\\bar{Y}_3\\bar{Y}_6\\bar{Y}_7}$",
+    "translation": "",
+    "explanation": "$F_1$ 中 $\\bar{A}B$ 对应 $m_2,m_3$，$\\bar{B}C$ 对应 $m_1,m_5$，$AC$ 对应 $m_5,m_7$，合计 $\\sum m(1,2,3,5,7)$；$F_2$ 中 $A\\bar{C}$ 对应 $m_4,m_6$，$BC$ 对应 $m_3,m_7$，$\\bar{A}C$ 对应 $m_1,m_3$，合计 $\\sum m(1,3,4,6,7)$；$F_3$ 中 $AB$ 对应 $m_6,m_7$，$\\bar{A}BC$ 对应 $m_3$，$B\\bar{C}$ 对应 $m_2,m_6$，合计 $\\sum m(2,3,6,7)$。利用译码器低有效输出加与非门实现。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q016",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 16,
+    "stem": "采用 8 选 1 数据选择器 74LS151 实现三变量函数 $F=\\bar{A}+BC$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$F=\\bar{A}+BC=\\sum m(0,1,2,3,7)$；取地址 $A_2=A$、$A_1=B$、$A_0=C$，数据端 $D_0=D_1=D_2=D_3=D_7=1$、$D_4=D_5=D_6=0$，使能端 $\\bar{S}_T=0$",
+    "translation": "",
+    "explanation": "$\\bar{A}$ 对应 $m_0\\sim m_3$，$BC$ 对应 $m_3,m_7$，故 $F=\\sum m(0,1,2,3,7)$。地址端接 $A$、$B$、$C$，为 $1$ 的最小项对应的数据端接高电平、为 $0$ 的接低电平，并使能芯片即可。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q017",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 17,
+    "stem": "旅客列车分特快、普快和普慢三种，并依此为优先通行次序。某站在同一时间只能有一趟列车从车站开出，即只能给出一个开车信号，试画出满足上述要求的逻辑电路。设A、B、C分别代表特快、普快、普慢，开车信号分别为 $Y_A$、$Y_B$、$Y_C$。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$Y_A=A$，$Y_B=\\bar{A}B$，$Y_C=\\bar{A}\\bar{B}C$；$Y_A$ 由 $A$ 直连，$Y_B$ 用一个非门和一个与门实现，$Y_C$ 用两个非门和一个三输入与门实现",
+    "translation": "",
+    "explanation": "按优先级：有特快请求时 $Y_A=1$；无特快、有普快时 $Y_B=1$；只有普慢请求时 $Y_C=1$。故 $Y_A=A$，$Y_B=\\bar{A}B$，$Y_C=\\bar{A}\\bar{B}C$，同一时间最多一个开车信号为 $1$。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 17
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q018",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 18,
+    "stem": "某同学参加四门课程考试，规定如下：课程A及格得1分，不及格得0分；课程B及格得2分，不及格得0分；课程C及格得4分，不及格得0分；课程D及格得5分，不及格得0分。若总得分大于8分（含8分），就可结业。试用与非门画出实现上述要求的逻辑电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "设 $A$、$B$、$C$、$D$ 为1表示及格，$F=1$ 表示可结业，则 $F=CD+ABD=\\overline{\\overline{CD}\\cdot\\overline{ABD}}$；第一级用两个与非门分别实现 $\\overline{CD}$ 和 $\\overline{ABD}$，第二级用一个与非门汇总",
+    "translation": "",
+    "explanation": "总分 $S=A+2B+4C+5D\\ge 8$ 的情况为 $m_3,m_7,m_{11},m_{13},m_{15}$。其中 $C=D=1$ 时至少 $9$ 分（$m_3,m_7,m_{11},m_{15}$），$A=B=D=1$ 时恰 $8$ 分（$m_{13}$），其余组合均不足 $8$ 分，故 $F=CD+ABD$，化为与非-与非式用三个与非门实现。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 18
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q019",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 19,
+    "stem": "下列触发器中，有约束条件的是__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "JK触发器"
+      },
+      {
+        "key": "B",
+        "text": "D触发器"
+      },
+      {
+        "key": "C",
+        "text": "RS触发器"
+      },
+      {
+        "key": "D",
+        "text": "T触发器"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "RS触发器",
+    "translation": "",
+    "explanation": "RS触发器要求 $R$、$S$ 不能同时为 $1$（约束条件 $RS=0$），否则触发器状态不定。JK、D、T触发器对输入没有这种约束，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 19
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q020",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 20,
+    "stem": "存储8位二进制信息需要__个触发器。",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "10"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "8",
+    "translation": "",
+    "explanation": "一个触发器存储一位二进制信息，存储 $8$ 位二进制信息需要 $8$ 个触发器，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 20
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q021",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 21,
+    "stem": "74LS160是__计数器。",
+    "options": [
+      {
+        "key": "A",
+        "text": "异步十进制加法"
+      },
+      {
+        "key": "B",
+        "text": "同步二进制加法"
+      },
+      {
+        "key": "C",
+        "text": "异步二进制加法"
+      },
+      {
+        "key": "D",
+        "text": "同步十进制加法"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "同步十进制加法",
+    "translation": "",
+    "explanation": "74LS160 是同步十进制（8421BCD码）加法计数器，具有异步清零、同步置数功能；74LS161 才是同步二进制（十六进制）加法计数器，故选D。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 21
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q022",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 22,
+    "stem": "74LS161是__计数器。",
+    "options": [
+      {
+        "key": "A",
+        "text": "异步十进制加法"
+      },
+      {
+        "key": "B",
+        "text": "异步二进制加法"
+      },
+      {
+        "key": "C",
+        "text": "同步二进制加法"
+      },
+      {
+        "key": "D",
+        "text": "同步十进制加法"
+      }
+    ],
+    "answerKey": "C",
+    "answerText": "同步二进制加法",
+    "translation": "",
+    "explanation": "74LS161 是同步四位二进制（十六进制）加法计数器，具有异步清零、同步置数功能；74LS160 才是同步十进制加法计数器，故选C。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q023",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 23,
+    "stem": "某移位寄存器的时钟脉冲频率为 $100kHz$，欲将存放在该寄存器中的数左移8位，完成该操作需要__。",
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\mu s$"
+      },
+      {
+        "key": "B",
+        "text": "$80\\mu s$"
+      },
+      {
+        "key": "C",
+        "text": "$800ms$"
+      },
+      {
+        "key": "D",
+        "text": "$900ms$"
+      }
+    ],
+    "answerKey": "B",
+    "answerText": "$80\\mu s$",
+    "translation": "",
+    "explanation": "时钟周期 $T=1/100kHz=10\\mu s$，每来一个时钟脉冲数据移动一位，左移 $8$ 位需要 $8$ 个时钟脉冲，即 $8\\times 10\\mu s=80\\mu s$，故选B。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 23
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q024",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 24,
+    "stem": "逻辑电路如图9.14所示。设 $Q_A=1$，红灯亮；$Q_B=1$，绿灯亮；$Q_C=1$，黄灯亮。试分析该电路，说明三组彩灯点亮的顺序。在初始状态，三个触发器的Q端均为0。此电路可用于晚会对彩灯采光。[原卷附图：JK触发器彩灯控制电路图9.14]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-4-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "彩灯按“全灭→红灯亮→绿灯亮→黄灯亮→全亮→全灭”循环点亮",
+    "translation": "",
+    "explanation": "三个JK触发器接成同步时序电路，下降沿触发。由图可得驱动方程 $J_A=\\bar{Q}_B$、$J_B=Q_A+Q_C$、$J_C=Q_B$、$K_C=Q_A$（$K_A$、$K_B$ 的接法等效于接 $1$），状态方程为 $Q_A^{n+1}=\\bar{Q}_A\\bar{Q}_B$、$Q_B^{n+1}=(Q_A+Q_C)\\bar{Q}_B$、$Q_C^{n+1}=Q_B\\bar{Q}_C+\\bar{Q}_AQ_C$。\n\n状态转换关系为 $000\\rightarrow100\\rightarrow010\\rightarrow001\\rightarrow111\\rightarrow000$，其余状态 $101\\rightarrow000$、$110\\rightarrow001$、$011\\rightarrow001$，均能进入主循环，电路能自启动。从初始状态 $000$ 开始，$Q_AQ_BQ_C$ 依次为 $000$（全灭）、$100$（红灯亮）、$010$（绿灯亮）、$001$（黄灯亮）、$111$（全亮），然后回到 $000$ 循环往复。\n\n（本卷面官方答案行未拍到，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 24
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q025",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 25,
+    "stem": "分析如图9.15所示的逻辑电路，说明发光二极管作亮3s、暗2s的循环。[原卷附图：D触发器LED控制电路图9.15，CP周期1s]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-4-02.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "电路是五进制同步计数器，主循环为 $001\\rightarrow011\\rightarrow111\\rightarrow010\\rightarrow100\\rightarrow001$，$Q_C=1$ 的三个状态发光二极管亮、$Q_C=0$ 的两个状态暗，CP周期为1s，故发光二极管亮3s、暗2s循环",
+    "translation": "",
+    "explanation": "三个D触发器接成同步时序电路。由图可得驱动方程 $D_A=\\bar{Q}_AQ_B$、$D_B=Q_C$、$D_C=\\bar{Q}_AQ_C+\\bar{Q}_B$，状态方程为 $Q_A^{n+1}=\\bar{Q}_AQ_B$、$Q_B^{n+1}=Q_C$、$Q_C^{n+1}=\\bar{Q}_AQ_C+\\bar{Q}_B$。\n\n状态转换关系为 $000\\rightarrow001\\rightarrow011\\rightarrow111\\rightarrow010\\rightarrow100\\rightarrow001$，$101\\rightarrow011$、$110\\rightarrow000$ 也能进入主循环，电路能自启动，主循环共 $5$ 个状态。发光二极管阴极经非门由 $Q_C$ 控制，$Q_C=1$ 时非门输出低电平、二极管亮；主循环中 $001$、$011$、$111$ 三个状态 $Q_C=1$，$010$、$100$ 两个状态 $Q_C=0$。CP周期为 $1s$，每个状态持续 $1s$，故发光二极管亮3s、暗2s循环往复。\n\n（本卷面官方答案行未拍到，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 25
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q026",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 26,
+    "stem": "试用两片74LS161型计数器接成七十八进制计数器。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "先用两片74LS161级联成256进制计数器，$S_{78}=01001110$，反馈清零函数 $\\overline{CR}=\\overline{Q_2'Q_3Q_2Q_1}$（$Q_2'$ 为高位片的 $Q_2$，$Q_3Q_2Q_1$ 为低位片输出），将该与非信号同时接两片的 $\\overline{CR}$ 端，电路图略",
+    "translation": "",
+    "explanation": "74LS161 是异步清零的同步二进制加法计数器。两片级联（低位片进位输出 $CO$ 接高位片使能端）构成 $256$ 进制计数器。$78$ 的二进制代码为 $01001110$（高位 $0100$、低位 $1110$），检测高位 $Q_2'=1$ 且低位 $Q_3Q_2Q_1=111$ 的状态作异步清零，则计数到 $78$ 时立即清零，有效状态为 $0\\sim77$ 共 $78$ 个状态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 26
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q027",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 27,
+    "stem": "试用两片74LS160型计数器接成七十八进制计数器。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "先用两片74LS160级联成100进制计数器，$S_{78}=01111000$，反馈清零函数 $\\overline{CR}=\\overline{Q_2'Q_1'Q_0'Q_3}$（$Q_2'Q_1'Q_0'$ 为高位片输出，$Q_3$ 为低位片输出），将该与非信号同时接两片的 $\\overline{CR}$ 端，电路图略",
+    "translation": "",
+    "explanation": "74LS160 是异步清零的同步十进制加法计数器。两片级联（低位片进位输出 $CO$ 接高位片使能端）构成 $100$ 进制计数器。$78$ 的8421BCD码为 $01111000$（高位 $0111=7$、低位 $1000=8$），检测高位 $Q_2'Q_1'Q_0'=111$ 且低位 $Q_3=1$ 的状态作异步清零，则计数到 $78$ 时立即清零，有效状态为 $0\\sim77$ 共 $78$ 个状态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 27
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-4-q028",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-4",
+    "groupTitle": "2025年作业题第4卷",
+    "numberInGroup": 28,
+    "stem": "试用两片74LS290型计数器接成二十四进制计数器。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "先用两片74LS290级联成100进制计数器，$(24)_{10}=(00100100)_2$，取复位端 $R_{0A}=R_{0B}=Q_1'Q_2$（$Q_1'$ 为高位片的 $Q_1$，$Q_2$ 为低位片的 $Q_2$），置9端 $S_{9A}=S_{9B}=0$，电路图略",
+    "translation": "",
+    "explanation": "74LS290 是异步清零（$R_{0A}=R_{0B}=1$ 时清零）的二-五-十进制计数器。两片级联（低位片 $Q_3$ 接高位片时钟端）构成 $100$ 进制计数器。$24$ 的8421BCD码为 $00100100$（高位 $0010=2$、低位 $0100=4$），检测高位 $Q_1'=1$ 且低位 $Q_2=1$ 的状态：计数 $0\\sim23$ 时该信号恒为 $0$，计到 $24$ 时为 $1$ 使两片立即清零，有效状态为 $0\\sim23$ 共 $24$ 个状态。\n\n（本卷面官方答案只拍到首句，答案由学生满分作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-4.md",
+      "group": "2025年作业题第4卷",
+      "position": 28
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q001",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 1,
+    "stem": "电路如图1.1所示，求 $b$ 点的电位。[原卷附图：a(12V)—7Ω—b—9Ω—c(−4V)]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$V_b = 5V$",
+    "translation": "",
+    "explanation": "a、c 两点电位已知，$U_{ac} = V_a - V_c = 12 - (-4) = 16V$，总电阻 $R = 7 + 9 = 16\\Omega$，电流 $I = U_{ac}/R = 1A$（方向由 a 流向 c）。$V_b = V_a - I \\times 7 = 12 - 7 = 5V$（验算：$V_b = V_c + I \\times 9 = -4 + 9 = 5V$）。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q002",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 2,
+    "stem": "试用叠加原理计算如图1.19(a)所示电路中标出的电压 $U$ 和图1.19(b)中的电流 $I$。[原卷附图：(a)3A电流源、20Ω、10Ω、15Ω、5V电压源（+左−右）、5Ω，标出电压U；(b)1V电压源、1Ω、两个并联1Ω（下支标电流I向右）、1Ω、2A电流源]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-02.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)$U = 25/3V \\approx 8.33V$；(b)$I = 3/5A = 0.6A$",
+    "translation": "",
+    "explanation": "(a) 3A 单独作用（5V 短路）：中间横线与右节点短接，3A 经 10Ω 与 5Ω 并联入地，5Ω 支路电流 $I_1 = 3 \\times 10/(10+5) = 2A$，$U_1 = 5 \\times 2 = 10V$。5V 单独作用（3A 开路）：顶节点悬空无电流，中间横线电位 $U_M$ 与右节点电位 $U_R = U_2$ 满足 $U_M - U_R = 5$ 及节点方程 $U_M/10 + U_R/5 = 0$，解得 $U_2 = -5/3V$。叠加得 $U = U_1 + U_2 = 10 - 5/3 = 25/3V$。\n\n(b) 1V 单独作用（2A 开路）：回路总电阻 $1 + (1 // 1) + 1 = 2.5\\Omega$，主电流 $1/2.5 = 0.4A$，在两个 1Ω 上平均分配，$I' = 0.2A$。2A 单独作用（1V 短路）：2A 在 1Ω 支路与 $[1\\Omega + (1 // 1)] = 1.5\\Omega$ 支路间分配，后者电流 $2 \\times 1/(1+1.5) = 0.8A$，再平均分配得 $I'' = 0.4A$。叠加得 $I = I' + I'' = 0.6A = 3/5A$，为正说明实际方向与参考方向一致。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认；(b)问作答部分被界面按钮遮挡，中间推导按叠加原理独立补全，最终结果一致。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q003",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 3,
+    "stem": "用戴维南定理分析如图1.23所示电路中流过 $R_L$ 的电流 $I$，已知 $R_L = 8\\Omega$。[原卷附图：100V电源，中间支路20Ω—a—80Ω，右支路80Ω—b—20Ω，RL接a—b，电流I由a流向b]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-03.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I = 1.5A$（方向由 a 流向 b）",
+    "translation": "",
+    "explanation": "断开 $R_L$ 求开路电压：$U_a = 100 \\times 80/(20+80) = 80V$，$U_b = 100 \\times 20/(80+20) = 20V$，$U_{oc} = U_a - U_b = 60V$。将电压源短路求等效电阻：$R_{eq} = (20 // 80) + (80 // 20) = 16 + 16 = 32\\Omega$。接上 $R_L$：$I = U_{oc}/(R_{eq} + R_L) = 60/(32+8) = 1.5A$，为正说明实际方向与参考方向一致（由 a 流向 b）。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q004",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 4,
+    "stem": "电路如图1.30所示，求图中电流 $I_1$ 和电压 $U_{AB}$。[原卷附图：9V电源，6Ω，A—B间5Ω，右支5Ω与0.4I1受控电流源（向下）串联]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-04.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_1 = 1A$，$U_{AB} = 3V$",
+    "translation": "",
+    "explanation": "对节点 A 列 KCL：$I_1 = I_{AB} + 0.4I_1$，得流过 A—B 间 5Ω 电阻的电流 $I_{AB} = 0.6I_1$，$U_{AB} = 5I_{AB} = 3I_1$。对左回路列 KVL：$9 = 6I_1 + U_{AB} = 9I_1$，解得 $I_1 = 1A$，$U_{AB} = 3V$。\n\n（本卷面官方答案行未拍到，答案由学生满分作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q005",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 5,
+    "stem": "电路如图1.24所示，求图中电阻 $R_1$ 所连接网络的戴维南和诺顿等效电路。[原卷附图：6V电源经2kΩ到中间节点，3mA电流源（向上）注入该节点，节点经4kΩ、R1(1kΩ)回到底线]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-05.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "戴维南等效为 12V 电压源串联 6kΩ 电阻；诺顿等效为 2mA 电流源并联 6kΩ 电阻",
+    "translation": "",
+    "explanation": "将 $R_1$ 断开，设中间节点电位为 $U_N$：经 2kΩ 的电流 $(6-U_N)/2k$ 与 3mA 电流源在该节点汇合（4kΩ 支路开路无电流），$(6-U_N)/2 + 3 = 0$（mA），得 $U_N = 12V$，即开路电压 $U_{oc} = 12V$，等效电阻 $R_{eq} = 2 + 4 = 6k\\Omega$。诺顿等效：短路电流 $I_{SC} = U_{oc}/R_{eq} = 12/6 = 2mA$（或将 a、b 短路列节点方程：设 4kΩ 左端电位为 $U_1$，$(6-U_1)/2 + 3 = U_1/4$，解得 $U_1 = 8V$，$I_{SC} = U_1/4 = 2mA$），并联电阻同样为 6kΩ。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q006",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 6,
+    "stem": "在如图3.7所示的各电路图中，$U = 5V$，$u_i = 10\\sin\\omega t V$，二极管的正向压降可忽略不计，试分别画出输出电压 $u_O$ 的波形。[原卷附图：(a)(c)并联型限幅电路，R串联、D与5V源串联支路并联于输出端；(b)(d)串联型限幅电路，D串联、R与5V源串联支路并联于输出端]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-06.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)(b)为上限幅，$u_O = \\min(u_i, 5V)$；(c)(d)为下限幅，$u_O = \\max(u_i, 5V)$",
+    "translation": "",
+    "explanation": "输入为峰值 $\\pm 10V$ 的正弦波，波形描述如下。(a)并联型，二极管阴极朝上接输出端：$u_i > 5V$ 时二极管导通，输出被钳位在 5V；$u_i < 5V$ 时截止，$u_O = u_i$。波形跟随正弦，仅正半周顶部超过 5V 的部分削平为 5V 直线。(b)串联型，二极管阴极在输入侧：$u_i > 5V$ 时二极管截止（阳极 5V 低于阴极 $u_i$），R 支路无电流，$u_O = 5V$；$u_i < 5V$ 时导通，$u_O = u_i$。波形与(a)相同，为上限幅。(c)并联型，二极管方向与(a)相反（阳极朝上）：$u_i < 5V$ 时导通钳位 5V，为下限幅：输出大部分时间为 5V 平顶，仅正弦顶部超过 5V 处跟随。(d)串联型，二极管阳极在输入侧：$u_i > 5V$ 时导通 $u_O = u_i$，$u_i < 5V$ 时截止 $u_O = 5V$，波形与(c)相同，为下限幅。\n\n（本卷面官方答案行未拍到；学生作答照片基本空白，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q007",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 7,
+    "stem": "在图3.9中，试求下列几种情况下输出端 Y 的电位 $V_Y$ 及各元器件（$R$，$D_A$，$D_B$）中通过的电流：(1)$V_A = V_B = 0V$。(2)$V_A = +3V$，$V_B = 0V$。(3)$V_A = V_B = 3V$。二极管的正向压降可忽略不计。[原卷附图：+12V经R(3.9kΩ)到Y节点，DA、DB阳极在Y侧、阴极在输入侧，构成与门]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-07.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$V_Y = 0V$，$I_R \\approx 3.08mA$，$I_{DA} = I_{DB} \\approx 1.54mA$；(2)$V_Y = 0V$，$I_R \\approx 3.08mA$，$I_{DA} = 0$，$I_{DB} \\approx 3.08mA$；(3)$V_Y = 3V$，$I_R \\approx 2.31mA$，$I_{DA} = I_{DB} \\approx 1.15mA$",
+    "translation": "",
+    "explanation": "两管阳极均在 Y 侧、阴极在输入侧，构成与门，Y 电位跟随较低的输入。(1)$V_A = V_B = 0V$：两管同时导通，$V_Y = 0V$，$I_R = 12/3.9 \\approx 3.08mA$，平均分配 $I_{DA} = I_{DB} \\approx 1.54mA$。(2)$V_A = 3V$、$V_B = 0V$：$V_B$ 侧钳位 $V_Y = 0V$，$D_A$ 阳极 0V 低于阴极 3V 而反偏截止，$I_{DA} = 0$，$I_{DB} = I_R = 12/3.9 \\approx 3.08mA$。(3)$V_A = V_B = 3V$：两管同时导通，$V_Y = 3V$，$I_R = (12-3)/3.9 \\approx 2.31mA$，$I_{DA} = I_{DB} \\approx 1.15mA$。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q008",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 8,
+    "stem": "在图3.12中，$U = 20V$，$R_1 = 900\\Omega$，$R_2 = 1100\\Omega$。稳压二极管 $D_Z$ 的稳定电压 $U_Z = 10V$，最大稳定电流 $I_{ZM} = 8mA$。试求稳压二极管中通过的电流 $I_Z$ 是否超过 $I_{ZM}$？如果超过，怎么办？[原卷附图：U经R1到节点，R2与DZ并联到地，标出电流IZ]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-08.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$I_Z \\approx 2.02mA$，未超过 $I_{ZM}$，稳压管正常工作；若超过可增大 $R_1$ 从而减小 $I_Z$",
+    "translation": "",
+    "explanation": "先判断稳压管是否击穿：$R_2$ 两端开路电压 $U \\times R_2/(R_1+R_2) = 20 \\times 1100/2000 = 11V > U_Z = 10V$，故 $D_Z$ 反向击穿，$R_2$ 两端电压钳位在 10V。$U_{R1} = U - U_Z = 10V$，$I_{R1} = 10/900 \\approx 11.11mA$，$I_{R2} = U_Z/R_2 = 10/1100 \\approx 9.09mA$，$I_Z = I_{R1} - I_{R2} \\approx 2.02mA < I_{ZM} = 8mA$，未超过，稳压管可以正常工作。若 $I_Z$ 超过 $I_{ZM}$，可增大限流电阻 $R_1$，使 $I_{R1}$ 减小，从而减小 $I_Z$。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q009",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 9,
+    "stem": "在如图3.13所示的各个电路中，试问晶体管工作于何种状态？[原卷附图：(a)+12V经1kΩ到集电极，+6V经50kΩ到基极，β=50；(b)+12V经1.5kΩ到集电极，+12V经47kΩ到基极，β=40；(c)+12V经1kΩ到集电极，−6V经20kΩ到基极，β=40；均为NPN管、发射极接地]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-09.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(a)放大状态；(b)饱和状态；(c)截止状态",
+    "translation": "",
+    "explanation": "用 $\\beta I_B$ 与 $I_{CS} = U_{CC}/R_C$ 比较判别（取 $U_{BE} = 0.7V$）。(a)$I_B = (6-0.7)/50 \\approx 0.106mA$，$\\beta I_B \\approx 5.3mA < I_{CS} = 12/1 = 12mA$，放大状态。(b)$I_B = (12-0.7)/47 \\approx 0.24mA$，$\\beta I_B \\approx 9.6mA > I_{CS} = 12/1.5 = 8mA$，饱和状态。(c)基极经电阻接 $-6V$，发射结反偏，$I_B \\approx 0$，截止状态。\n\n（本卷面官方答案行未拍到，答案由学生作答核对并经独立验算确认；作答照片右侧结论尾字被裁，结论按 $\\beta I_B$ 与 $I_{CS}$ 比较结果补全。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q010",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 10,
+    "stem": "在图4.3.2的分压式偏置放大电路中，已知 $V_{CC} = 24V$，$R_C = 3.3k\\Omega$，$R_E = 1.5k\\Omega$，$R_{B1} = 33k\\Omega$，$R_{B2} = 10k\\Omega$，$R_L = 5.1k\\Omega$，三极管的 $\\beta = 66$，并设 $R_S \\approx 0$。要求：(1)试求静态值 $I_B$，$I_C$ 和 $U_{CE}$。(2)画出微变等效电路。(3)计算三极管的输入电阻 $r_{be}$。(4)计算电压放大倍数 $A_u$。(5)计算放大电路输出端开路时的电压放大倍数 $A'_u$，并说明负载电阻 $R_L$ 对电压放大倍数的影响。(6)估算放大电路的输入电阻 $R_i$ 和输出电阻 $R_o$。[原卷附图：分压偏置共射放大电路图4.3.2，发射极带旁路电容CE]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-10.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$I_B \\approx 48.6\\mu A$，$I_C \\approx 3.21mA$，$U_{CE} \\approx 8.54V$；(3)$r_{be} \\approx 0.84k\\Omega$；(4)$A_u \\approx -158$；(5)$A'_u \\approx -261$，$R_L$ 使 $|A_u|$ 减小；(6)$R_i \\approx 0.75k\\Omega$，$R_o = 3.3k\\Omega$",
+    "translation": "",
+    "explanation": "(1)分压偏置：$V_B = V_{CC} \\times R_{B2}/(R_{B1}+R_{B2}) = 24 \\times 10/43 \\approx 5.58V$，$V_E = V_B - 0.7 \\approx 4.88V$，$I_E = V_E/R_E \\approx 3.25mA$，$I_C \\approx 3.21mA$，$I_B = I_C/\\beta \\approx 48.6\\mu A$；$U_{CE} = V_{CC} - I_CR_C - I_ER_E \\approx 24 - 10.58 - 4.88 \\approx 8.54V$（$U_C \\approx 13.4V > U_B$，工作于放大区）。\n\n(2)微变等效电路：信号源经 $C_1$ 到基极 b（$R_S \\approx 0$）；$R_{B1}$、$R_{B2}$ 并联于 b—地之间；b—e 间接 $r_{be}$，发射极 e 经 $C_E$ 交流接地；c—e 间为 $\\beta i_b$ 受控电流源（由 c 流向 e）；集电极 c 经 $R_C$ 到交流地、经 $C_2$ 接 $R_L$ 到地，$u_o$ 从 c 端取出。\n\n(3)$r_{be} = 300 + (1+\\beta) \\times 26/I_E(mA) = 300 + 67 \\times 26/3.25 \\approx 0.84k\\Omega$。\n\n(4)$A_u = -\\beta(R_C // R_L)/r_{be}$，$R_C // R_L \\approx 2.00k\\Omega$，$A_u \\approx -66 \\times 2.00/0.84 \\approx -158$。\n\n(5)开路时 $A'_u = -\\beta R_C/r_{be} \\approx -66 \\times 3.3/0.84 \\approx -261$。接入 $R_L$ 后 $|A_u|$ 由 261 降为 158：负载电阻越小，交流负载 $(R_C // R_L)$ 越小，电压放大倍数下降越多。\n\n(6)$R_i = R_{B1} // R_{B2} // r_{be} \\approx 0.75k\\Omega$；$R_o = R_C = 3.3k\\Omega$。\n\n（本卷面官方答案行与学生作答均未拍到，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q011",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 11,
+    "stem": "在上题中，将图4.3.2中的发射极旁路电容 $C_E$ 除去。要求：(1)试问静态值有无变化？(2)画出微变等效电路。(3)计算电压放大倍数 $A_u$，并说明发射极电阻 $R_E$ 对电压放大倍数的影响。(4)计算放大电路的输入电阻 $R_i$ 和输出电阻 $R_o$。[原卷附图：与上题相同的图4.3.2，但发射极旁路电容CE已除去（RE=1.5kΩ未被旁路）]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-10.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)静态值无变化；(3)$A_u \\approx -1.30$，$R_E$ 引入电流串联负反馈使 $|A_u|$ 急剧减小；(4)$R_i \\approx 7.13k\\Omega$，$R_o = 3.3k\\Omega$",
+    "translation": "",
+    "explanation": "(1)无变化：$C_E$ 只在交流通路中起旁路作用，直流通路中电容本就相当于开路，除去 $C_E$ 不改变直流偏置，$I_B$、$I_C$、$U_{CE}$ 与上题相同。\n\n(2)微变等效电路：与上题基本相同，区别是发射极 e 不再交流接地，而是经 $R_E$（1.5kΩ）接地，流过 $R_E$ 的信号电流为 $(1+\\beta)i_b$。\n\n(3)$A_u = -\\beta(R_C // R_L)/[r_{be}+(1+\\beta)R_E] = -66 \\times 2.00/(0.84 + 67 \\times 1.5) \\approx -132/101.3 \\approx -1.30$。未旁路的 $R_E$ 引入本级电流串联负反馈，使 $|A_u|$ 从 158 急剧降到约 1.3；$R_E$ 越大负反馈越深，$|A_u|$ 越小（趋近于 $-(R_C // R_L)/R_E \\approx -1.34$），但工作点稳定性、输入电阻和失真指标得到改善。\n\n(4)$R_i = R_{B1} // R_{B2} //[r_{be}+(1+\\beta)R_E] = 33 // 10 // 101.3 \\approx 7.13k\\Omega$；$R_o = R_C = 3.3k\\Omega$（不变）。\n\n（本卷面学生作答照片为空白纸、无官方答案行，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q012",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 12,
+    "stem": "在如图4.4所示的射极输出器中，已知 $R_S = 50\\Omega$，$R_{B1} = 100k\\Omega$，$R_{B2} = 30k\\Omega$，$R_E = 1k\\Omega$，晶体管的 $\\beta = 50$，$r_{be} = 1k\\Omega$，试求 $A_u$，$R_i$ 和 $R_o$。[原卷附图：射极输出器图4.4，分压偏置、发射极输出]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-11.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "$A_u \\approx 0.98$，$R_i \\approx 16k\\Omega$，$R_o \\approx 20\\Omega$",
+    "translation": "",
+    "explanation": "$R_B = R_{B1} // R_{B2} = 100 \\times 30/130 \\approx 23.08k\\Omega$。基极回路输入电阻 $R_{ib} = r_{be} + (1+\\beta)R_E = 1 + 51 \\times 1 = 52k\\Omega$，$R_i = R_B // R_{ib} = 52 \\times 23.08/75.08 \\approx 16k\\Omega$。$A_u = (1+\\beta)R_E/[r_{be}+(1+\\beta)R_E] = 51/52 \\approx 0.98$（同相、略小于 1）。输出电阻 $R_o = R_E // [(R_S // R_{B1} // R_{B2} + r_{be})/(1+\\beta)] \\approx 1k\\Omega // [(50+1000)/51] \\approx 1k\\Omega // 20.6\\Omega \\approx 20\\Omega$。\n\n（本卷面官方答案行未拍到；$A_u$ 与 $R_i$ 由学生作答核对并经独立验算确认，$R_o$ 部分学生作答未拍到，为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "freshman-analog-digital-hw-2025-5-q013",
+    "category": "freshman-analog-digital",
+    "groupId": "freshman-analog-digital-hw-2025-5",
+    "groupTitle": "2025年作业题第5卷",
+    "numberInGroup": 13,
+    "stem": "在图4.6中，$U_{CC} = 12V$，$R_C = 2k\\Omega$，$R_E = 2k\\Omega$，$R_B = 300k\\Omega$，晶体管的 $\\beta = 50$。电路有两个输出端。试求：(1)电压放大倍数 $A_{u1} = u_{o1}/u_i$ 和 $A_{u2} = u_{o2}/u_i$。(2)输出电阻 $R_{o1}$ 和 $R_{o2}$。[原卷附图：双输出放大电路图4.6，uo1为集电极输出（上端），uo2为发射极输出（下端），RE无旁路电容]\n![原卷附图](./banks/freshman/img/freshman-analog-digital/hw-2025-5-12.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "(1)$A_{u1} \\approx -0.97$，$A_{u2} \\approx +0.99$；(2)$R_{o1} = 2k\\Omega$，$R_{o2} \\approx 24\\Omega$",
+    "translation": "",
+    "explanation": "原图标注：上输出端为集电极输出 $u_{o1}$，下输出端为发射极输出 $u_{o2}$。静态：$I_B = (U_{CC}-U_{BE})/[R_B+(1+\\beta)R_E] = (12-0.7)/(300+51 \\times 2) \\approx 28.1\\mu A$，$I_E \\approx 1.43mA$；$r_{be} = 300 + (1+\\beta) \\times 26/I_E \\approx 1.22k\\Omega$。(1)发射极电阻无旁路电容：$A_{u1} = -\\beta R_C/[r_{be}+(1+\\beta)R_E] = -50 \\times 2/(1.22+102) \\approx -0.97$；$A_{u2} = (1+\\beta)R_E/[r_{be}+(1+\\beta)R_E] = 102/103.2 \\approx +0.99$。两输出幅度基本相等、相位相反（倒相输出）。(2)$R_{o1} = R_C = 2k\\Omega$；$R_{o2} = R_E //[r_{be}/(1+\\beta)] \\approx 2k\\Omega // 24\\Omega \\approx 24\\Omega$（输入直接耦合，信号源内阻按 0 计）。\n\n（本卷面官方答案行未拍到，学生作答只拍到开头两行直流方程，答案为独立求解。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "hw-2025-5.md",
+      "group": "2025年作业题第5卷",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

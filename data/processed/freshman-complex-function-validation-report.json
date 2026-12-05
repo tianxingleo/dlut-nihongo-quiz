@@ -1,0 +1,35 @@
+{
+  "category": "freshman-complex-function",
+  "papers": [
+    "exam-2013-a",
+    "exam-2015-a",
+    "exam-2016-a",
+    "exam-2017-a-math",
+    "exam-2018-a",
+    "exam-2023-2024",
+    "exam-2024-2025",
+    "exam-2024-lingshui-a",
+    "exam-2025"
+  ],
+  "questions": 181,
+  "groups": [
+    "2013年期末A卷",
+    "2015年期末A卷",
+    "2016年期末A卷",
+    "2017年期末A卷（数学学院）",
+    "2018年期末A卷",
+    "2023-2024学年期末（附解答）",
+    "2024-2025学年期末（附解答）",
+    "2024级凌水期末A卷（回忆版）",
+    "2025年期末（回忆版）"
+  ],
+  "questionTypes": {
+    "single": 38,
+    "multi": 0,
+    "judgement": 22,
+    "fill": 121
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:25.052Z"
+}

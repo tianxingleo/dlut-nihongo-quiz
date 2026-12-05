@@ -1,0 +1,23 @@
+{
+  "category": "general-advanced-ds",
+  "papers": [
+    "exam-2021",
+    "exam-2020",
+    "hw-exercises"
+  ],
+  "questions": 49,
+  "groups": [
+    "2021年真题（B卷）",
+    "2020年期末（C卷）",
+    "上机作业（3次）"
+  ],
+  "questionTypes": {
+    "single": 30,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 19
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:32:03.786Z"
+}

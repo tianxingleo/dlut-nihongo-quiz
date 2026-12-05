@@ -1,0 +1,708 @@
+[
+  {
+    "id": "general-computational-intelligence-exam-2020-q001",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-exam-2020",
+    "groupTitle": "2020年真题（A卷，附答案）",
+    "numberInGroup": 1,
+    "stem": "一、最適化問題（10点）\n空欄を埋めるのに最も適した言葉を選択肢の中から選び解答欄に該当する番号を答えよ．\n最適化問題とは，特定の集合上で定義された実数値関数についてその値が最小/最大となる状態を解析する問題である．この実数値関数を[ A ]と呼び，対象問題で決定すべき変数を[ B ]と呼ぶ．組み合わせ最適化問題の典型例として，ナップザック問題と[ C ]などがある．ナップザック問題における[ A ]は[ D ]，[ B ]は[ E ]であり，[ C ]における[ A ]は経路の総距離，[ B ]は経路である．\n〈選択肢〉①ナップザックの容量 ②決定変数 ③巡回セールスマン問題 ④フレーム問題 ⑤荷物 ⑥欲張り法 ⑦最短経路問題 ⑧目的関数 ⑨荷物の総価値 ⑩制御関数 ⑪確率変数 ⑫可能解領域",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A=⑧目的関数；B=②決定変数；C=③巡回セールスマン問題；D=⑨荷物の総価値；E=⑤荷物",
+    "translation": "",
+    "explanation": "A：最优化问题中定义在特定集合上的实值函数称为目的函数（目标函数），故选⑧。B：问题中需要决定的量称为决定变量，故选②。C：组合优化问题的典型例子是背包问题与巡回售货员问题（TSP），故选③；⑦最短路径问题可用多项式算法求解，不属于组合优化典型例。D：背包问题的目标是所装物品总价值最大，故目的函数是荷物的总价值，选⑨；①容量是约束条件而非目标。E：背包问题要决定的变量是装哪些荷物，故选⑤。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年真题（A卷，附答案）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-exam-2020-q002",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-exam-2020",
+    "groupTitle": "2020年真题（A卷，附答案）",
+    "numberInGroup": 2,
+    "stem": "二、ニューロコンピューティング（各2点，計10点）\n空欄を埋めるのに最も適した言葉を選択肢の中から選び解答欄に該当する番号を答えよ．\nニューロンは，信号を処理する本体部である細胞体，入力信号を受け取る樹状突起，出力信号を伝達する[ A ]，他ニューロンとの接合部分である[ B ]から構成される多入力1出力の情報処理素子として解釈できる．ニューロンの発火は，他のニューロンからの入力の重み付き和で計算される[ C ]を引数とする[ D ]によりモデル化される．代表的な[ D ]として，S字型の[ E ]がよく使われる．\n〈選択肢〉①活性化関数 ②シナプス ③階層型ネットワーク ④軸索 ⑤リボゾーム ⑥シグモイド関数 ⑦Sin関数 ⑧確率変数 ⑨凸関数 ⑩静電容量 ⑪ゴルジ体 ⑫膜電位",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A=④軸索；B=②シナプス；C=⑫膜電位；D=①活性化関数；E=⑥シグモイド関数",
+    "translation": "",
+    "explanation": "A：向其他神经元传递输出信号的是轴索（输出电缆），故选④。B：与其他神经元的接合部分是突触，故选②。C：其他神经元输入的加权和计算出膜电位，作为激活函数的输入，故选⑫。D：神经元发放由以膜电位为参数的激活函数建模，故选①。E：代表性的S型激活函数是Sigmoid函数，故选⑥。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年真题（A卷，附答案）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-exam-2020-q003",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-exam-2020",
+    "groupTitle": "2020年真题（A卷，附答案）",
+    "numberInGroup": 3,
+    "stem": "三、計算知能（各2点，計10点）\n空欄を埋めるのに最も適した言葉を選択肢の中から選び解答欄に該当する番号を答えよ．\n計算知能とは，人工知能研究の一分野であり，生物にヒントを得た[ A ]なモデルやアルゴリズムを扱うのが特徴である．その中でも，生物の進化をモデル化した[ B ]や生体の神経回路網を模倣した[ C ]，人の曖昧な理論を模倣した[ D ]や人の試行錯誤のプロセスをモデル化した[ E ]などは，計算知能における主要なアプローチである．\n〈選択肢〉①記号論理 ②遺伝的アルゴリズム ③決定木 ④ドメスティック ⑤模倣学習 ⑥ファジィ理論 ⑦マルコス決定過程 ⑧ヒューリスティック ⑨制御理論 ⑩ニューラルネットワーク ⑪最適化問題 ⑫強化学習",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A=⑧ヒューリスティック；B=②遺伝的アルゴリズム；C=⑩ニューラルネットワーク；D=⑥ファジィ理論；E=⑫強化学習",
+    "translation": "",
+    "explanation": "A：计算智能的特点是处理从生物获得启发的启发式模型与算法，故选⑧。B：对生物进化建模的是遗传算法，故选②。C：模仿生物神经回路网的是神经网络，故选⑩。D：模仿人的模糊理论的是模糊理论，故选⑥。E：对人的试错过程建模的是强化学习，故选⑫。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年真题（A卷，附答案）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-exam-2020-q004",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-exam-2020",
+    "groupTitle": "2020年真题（A卷，附答案）",
+    "numberInGroup": 4,
+    "stem": "四、ニューラルネットワーク（各2点，計10点）\n空欄を埋めるのに最も適した言葉を選択肢の中から選び解答欄に該当する番号を答えよ．\n誤り訂正学習法による単純パーセプトロンの学習では，[ A ]と閾値が修正される．この時，「誤り」とは出力値と[ B ]が一致しない場合である．[ C ]な2クラス分類課題に対しては，それを実現する単純パーセプトロンが得られる事が知られている．また，連続値をとるA層とR層の2層からなるネットワークに誤り訂正学習法を拡張して適用したアルゴリズムとして[ D ]がある．[ D ]は，関数の最小点を探す[ E ]として解釈する事ができる．\n〈選択肢〉①シグモイド関数 ②線形非分離 ③結合荷重 ④入力値 ⑤線形分離可能 ⑥ランダム探索 ⑦教師信号 ⑧デルタ則 ⑨デジタル信号 ⑩最急降下法 ⑪畳み込み演算 ⑫最小二乗法",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A=③結合荷重；B=⑦教師信号；C=⑤線形分離可能；D=⑧デルタ則；E=⑩最急降下法",
+    "translation": "",
+    "explanation": "A：误差修正学习修正的是突触结合权重与阈值，故选③。B：「误差」指输出值与教师信号不一致的情形，故选⑦。C：已知对线性可分的二分类课题一定能学到实现它的简单感知机，故选⑤。D：把误差修正学习推广到取连续值的A层-R层两层网络的算法是Delta规则，故选⑧。E：Delta规则可解释为寻找函数最小点的最速下降法，故选⑩。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年真题（A卷，附答案）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-exam-2020-q005",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-exam-2020",
+    "groupTitle": "2020年真题（A卷，附答案）",
+    "numberInGroup": 5,
+    "stem": "五、進化型計算（各2点，計10点）\n空欄を埋めるのに最も適した言葉を選択肢の中から選び解答欄に該当する番号を答えよ．\n遺伝的アルゴリズムは，2つの遺伝子を入れ替える[ A ]と一部をランダムに操作する[ B ]，適応度の高い生命を残す「選択」の三つの操作で構成される．「選択」の戦略としては，各個体の適応度の統計から計算した確率により生命を選択する[ C ]などがある．遺伝的アルゴリズムでは，遺伝子の構成と配列を個体の[ D ]，遺伝情報に基づいて発現する形質を[ E ]と呼ぶ．\n〈選択肢〉①置換 ②交叉 ③動的均衡 ④エリート保存戦略 ⑤突然変異 ⑥遺伝子型 ⑦ルーレット選択 ⑧実物型 ⑨確率的支配戦略 ⑩表現型 ⑪構成型 ⑫挿入",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A=②交叉；B=⑤突然変異；C=⑦ルーレット選択；D=⑥遺伝子型；E=⑩表現型",
+    "translation": "",
+    "explanation": "A：交换两个基因的操作是交叉，故选②。B：以一定概率随机操作染色体一部分的是突变，故选⑤。C：按由各体适应度统计算出的概率选择个体的策略是轮盘赌选择，故选⑦。D：个体所持基因的构成与排列称为基因型，故选⑥。E：基于遗传信息在环境中表现出的性状称为表现型，故选⑩。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年真题（A卷，附答案）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-exam-2020-q006",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-exam-2020",
+    "groupTitle": "2020年真题（A卷，附答案）",
+    "numberInGroup": 6,
+    "stem": "六、多層ニューラルネットワーク（各2点，計10点）\n空欄を埋めるのに最も適した言葉を選択肢の中から選び解答欄に該当する番号を答えよ．\nシグモイドニューロンの3層ネットワークは，入力層，[ A ]層，出力層から構成される．また、多層のニューロンの結合荷重の修正量は，[ B ]というアルゴリズムにより計算される．このアルゴリズムに基づいて出力層から入力層に向かって結合荷重を修正する操作（学習過程）を[ C ]を呼ぶ．この学習過程は，[ D ]関数の微分により達成される．このとき，誤差関数E(w)は，教師信号と出力の誤差の[ E ]として定式化される．\n〈選択肢〉①基盤 ②ステップ ③デルタ則 ④隠れ ⑤畳み込み ⑥一般化デルタ則 ⑦シグモイド ⑧合成 ⑨二乗和 ⑩バッチ学習 ⑪誤差逆伝搬法 ⑫結合荷重",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A=④隠れ；B=⑥一般化デルタ則；C=⑪誤差逆伝搬法；D=⑧合成；E=⑨二乗和",
+    "translation": "",
+    "explanation": "A：三层网络由输入层、隐藏层、输出层构成，故选④。B：计算多层神经元结合权重修正量的算法是广义Delta规则，故选⑥；③Delta规则只适用于两层网络。C：基于该算法从输出层向输入层修正权重的学习过程称为误差反向传播法，故选⑪。D：该学习过程通过对合成函数逐次求微分实现，故选⑧。E：误差函数 $E(w)$ 定义为教师信号与输出误差的平方和，故选⑨。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年真题（A卷，附答案）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-exam-2020-q007",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-exam-2020",
+    "groupTitle": "2020年真题（A卷，附答案）",
+    "numberInGroup": 7,
+    "stem": "七、ファジィ理論（各2点，計10点）\n空欄を埋めるのに最も適した言葉を選択肢の中から選び解答欄に該当する番号を答えよ．\nファジィ理論は，[ A ]についての数学的な理論である．ファジィ論理の論理値は，二値ではなく[ B ]により計算される実数が用いられる．また，ファジィ集合に対して一般的な集合の事を[ C ]と呼ぶ．ファジィ推論は，[ A ]を含むルールをファジィ論理に基づいて扱うものであり，前件部と後件部から構成される[ D ]ルールが用いられる．ファジィ推論の出力では，結果として数値を出力する非ファジィ化が必要であり，[ E ]という手法が広く使用されている．\n〈選択肢〉①結合 ②非ファジィ化 ③ソフトマックス ④階段関数 ⑤重心法 ⑥クリスプ集合 ⑦IF-THEN ⑧堅実性 ⑨曖昧性 ⑩メンバシップ関数 ⑪マルコフ集合 ⑫具体性",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A=⑨曖昧性；B=⑩メンバシップ関数；C=⑥クリスプ集合；D=⑦IF-THEN；E=⑤重心法",
+    "translation": "",
+    "explanation": "A：模糊理论是关于模糊性的数学理论，故选⑨。B：模糊逻辑的逻辑值不是二值，而是由隶属函数算出的实数，故选⑩。C：相对于模糊集合，一般集合称为清晰集合，故选⑥。D：由前件部和后件部构成的规则是 IF-THEN 规则，故选⑦。E：把推理结果输出为数值需要去模糊化，广泛使用的是重心法，故选⑤。注意：卷面手写答案 B、D 两空为⑦、⑩且 B 栏旁标有问号，含义互换有误，已据知识点订正。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年真题（A卷，附答案）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-exam-2020-q008",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-exam-2020",
+    "groupTitle": "2020年真题（A卷，附答案）",
+    "numberInGroup": 8,
+    "stem": "八、決定木（各2点，計10点）\n空欄を埋めるのに最も適した言葉を選択肢の中から選び解答欄に該当する番号を答えよ．\n決定木は，[ A ]の学習に用いられる一般的な学習法である．決定木の目的は，属性とその値の組によって表現されたデータを[ B ]と呼ぶものに分類する事である．システム設計者は，学習アルゴリズムに[ C ]を与えて決定木を生成する．しかしながら，属性をどのような順番でテストするかによって，生成される決定木は異なる．そこで単純なヒューリスティックによる簡素な決定木の取得法として[ D ]が提案されている．[ D ]は，識別力の高い順に属性をテストする事で決定木を取得する．このとき，識別力の計算には[ E ]が用いられる．\n〈選択肢〉①訓練例 ②最急降下法 ③欲張り法 ④報酬 ⑤決定論 ⑥クラス ⑦特殊例 ⑧情報ゲイン ⑨構造 ⑩情報倫理 ⑪クリスプ ⑫バッチ処理",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A=⑨構造；B=⑥クラス；C=①訓練例；D=③欲張り法；E=⑧情報ゲイン",
+    "translation": "",
+    "explanation": "A：决策树是用于学习结构的最一般的学习方法（区别于神经网络等学习数值的方法），故选⑨。B：决策树把由属性及其值的组合表示的数据分类为若干类，故选⑥。C：系统设计者给学习算法提供训练例以生成决策树，故选①。D：用简单启发式获取近似最小决策树的方法是贪心法（ID3 算法即基于贪心法），故选③。E：按识别力从高到低测试属性，识别力用信息增益计算，故选⑧。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年真题（A卷，附答案）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-exam-2020-q009",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-exam-2020",
+    "groupTitle": "2020年真题（A卷，附答案）",
+    "numberInGroup": 9,
+    "stem": "九、強化学習（各2点，計10点）\n空欄を埋めるのに最も適した言葉を選択肢の中から選び解答欄に該当する番号を答えよ．\n強化学習は，[ A ]を通じて環境に適応する学習制御の枠組みである．強化学習は，[ B ]→[ C ]→状態遷移→報酬獲得を繰り返して，報酬合計が最大となる行動列を探索する．エージェントは，[ D ]の最大化を目的として，状態観測から行動出力を決定する[ E ]を獲得する．\n〈選択肢〉①能動学習 ②試行錯誤 ③模倣学習 ④誤差 ⑤学習率 ⑥強化訓練 ⑦ベイズ推論 ⑧割引率 ⑨状態観測 ⑩利得 ⑪行動選択 ⑫方策",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A=②試行錯誤；B=⑨状態観測；C=⑪行動選択；D=⑩利得；E=⑫方策",
+    "translation": "",
+    "explanation": "A：强化学习是通过试错适应环境的学习控制框架，故选②。B、C：强化学习重复状态观测→行动选择→状态迁移→获得奖励的过程，故 B 选⑨、C 选⑪。D：智能体以利得（回报，最简单情形下为奖励合计）的最大化为目标，故选⑩。E：智能体获得从状态观测到行动输出的映射，即策略，故选⑫。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年真题（A卷，附答案）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-exam-2020-q010",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-exam-2020",
+    "groupTitle": "2020年真题（A卷，附答案）",
+    "numberInGroup": 10,
+    "stem": "十、最急降下法（各2点，計10点）\n下記の関数について最急降下法を用いて最良解を探索し．空欄を埋めるのに最も適した数式または数値を選択肢の中から選び回答欄に該当する番号を答えよ．\n$$f(x) = x^2 + 2$$\n最急降下法における解の更新式は，[ A ]である．ここで，関数 $f(x)$ の微分 $f'(x)$ は，[ B ]であり，解の初期値を $x=5$、$\\eta=0.1$ とした場合，それぞれ1回目の探索の解 $x^{(1)}$ は[ C ]，2回目の探索の解 $x^{(2)}$ は[ D ]，3回目の探索の解 $x^{(3)}$ は[ E ]となる．\n〈選択肢〉① $2x+2$ ② $2x^2$ ③ $2x$ ④ $x^{(k+1)} = x^{(k)} - \\eta(\\frac{\\partial f(x)}{\\partial x})$ ⑤ $x^{(k+1)} = \\eta x^{(k)} - (\\frac{\\partial f(x)}{\\partial x})$ ⑥ $x^{(k+1)} = \\eta + x^{(k)} - (\\frac{\\partial f(x)}{\\partial x})$ ⑦ $2.36$ ⑧ $4$ ⑨ $3$ ⑩ $3.1$ ⑪ $3.2$ ⑫ $2.56$",
+    "options": [],
+    "answerKey": "",
+    "answerText": "A=④；B=③ $2x$；C=⑧ $4$；D=⑪ $3.2$；E=⑫ $2.56$",
+    "translation": "",
+    "explanation": "A：最速下降法的解更新式是沿负梯度方向移动，即 $x^{(k+1)} = x^{(k)} - \\eta(\\frac{\\partial f(x)}{\\partial x})$，故选④；⑤⑥把学习率位置放错。B：$f(x) = x^2 + 2$ 求导得 $f'(x) = 2x$，故选③。C：$x^{(1)} = 5 - 0.1 \\times 2 \\times 5 = 4$，故选⑧。D：$x^{(2)} = 4 - 0.1 \\times 2 \\times 4 = 3.2$，故选⑪。E：$x^{(3)} = 3.2 - 0.1 \\times 2 \\times 3.2 = 2.56$，故选⑫。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2020.md",
+      "group": "2020年真题（A卷，附答案）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q001",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 1,
+    "stem": "S字型の活性化関数を何というか？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "シグモイド関数",
+    "translation": "",
+    "explanation": "S型激活函数的代表就是Sigmoid函数，它把膜电位平滑地映射到0到1之间，是多层神经网络最常用的激活函数之一。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q002",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 2,
+    "stem": "多層のニューロンの結合荷重の修正量を計算するアルゴリズムは何か？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "一般化デルタ則",
+    "translation": "",
+    "explanation": "计算多层神经元结合权重修正量的算法是广义Delta规则，它把只适用于两层网络的Delta规则推广到多层网络，通过最速下降法不断减小误差。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q003",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 3,
+    "stem": "上記アルゴリズムに基づいて出力層から入力層に向かって各層の結合荷重を修正する操作（学習過程）を何というか？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "誤差逆伝搬法",
+    "translation": "",
+    "explanation": "基于广义Delta规则、从输出层向输入层逐层修正结合权重的学习过程称为误差反向传播法（BP法），它是多层神经网络学习得以实现的关键。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q004",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 4,
+    "stem": "上記の学習過程は、どういった関数を微分する事で達成されるか？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "合成関数",
+    "translation": "",
+    "explanation": "误差反向传播的关键只是按顺序计算合成函数的微分：网络整体是线性变换与非线性变换多段叠加的合成函数，把误差沿网络反向传播即可求出各连接权重的梯度。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q005",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 5,
+    "stem": "CNN特有の二種類の層を何というか？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "畳み込み層、プーリング層",
+    "translation": "",
+    "explanation": "卷积神经网络特有的两种层是卷积层与池化层：卷积层用滤波器提取特征并输出特征图，池化层通过取局部最大值或平均值压缩尺寸、增强位置鲁棒性。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q006",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 6,
+    "stem": "フィルタ演算の結果として得られる出力を何というか？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "特徴マップ",
+    "translation": "",
+    "explanation": "卷积层把接收到的图像与滤波器做卷积运算，得到的输出图像称为特征图，它反映了图像与滤波器的相关程度。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q007",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 7,
+    "stem": "複数のユニットをまとめて学習する方法を何というか？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "バッチ学習",
+    "translation": "",
+    "explanation": "多个单元结合共享同一权重时，把多个结合放在一起统一更新的方法称为批量学习；没有结合的单元之间误差反向传播记为0。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q008",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 8,
+    "stem": "CNNは何型のニューラルネットワークか？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "伝搬型（feedforward）",
+    "translation": "",
+    "explanation": "CNN是包含卷积层与池化层这两种特殊层的前向传播型（顺传播型）网络，与一般顺传播网络一样用误差反向传播法学习。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q009",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 9,
+    "stem": "以下から最も不適切なものを選べ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "深層学習はEnd-to-End learningにより入力から出力までの変換を一気通貫で学習する．"
+      },
+      {
+        "key": "B",
+        "text": "画像や音声などのパターン情報の認識タスクを行うルールを人手で作るのは難しい．"
+      },
+      {
+        "key": "C",
+        "text": "機械学習を用いた多くのタスクで事前にどのような特徴量を入力とするのかは重要な問題である．"
+      },
+      {
+        "key": "D",
+        "text": "深層学習は少数の学習用データから学習出来るために注目された．"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "深層学習は少数の学習用データから学習出来るために注目された．",
+    "translation": "",
+    "explanation": "深度学习受关注恰恰是因为能用大量训练数据做端到端学习，连特征提取器部分一起优化，而不是因为能从少量数据学习，故D最不恰当。A正确：深度学习把从输入到输出的变换一气贯通地学习。B正确：图像语音等模式信息的识别规则很难手工编写。C正确：特征工程（事先决定输入什么特征量）是机器学习的重要课题。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q010",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 10,
+    "stem": "深層学習の特徴として以下から最も不適切なものを選べ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "GPUを用いて最適化計算を実行出来ることから大規模なネットワークを学習させられるようになった．"
+      },
+      {
+        "key": "B",
+        "text": "特徴抽出器自体を学習することが出来る．"
+      },
+      {
+        "key": "C",
+        "text": "自動的に微分を計算するフレームワークを用いることによって効率的なプログラム開発が行える．"
+      },
+      {
+        "key": "D",
+        "text": "計算グラフとは幅優先探索や深さ優先探索を行うことでニューラルネットワークの学習を効率化するものである．"
+      },
+      {
+        "key": "E",
+        "text": "BPアルゴリズムは重みの勾配を計算するための効率的なアルゴリズムである．"
+      }
+    ],
+    "answerKey": "D",
+    "answerText": "計算グラフとは幅優先探索や深さ優先探索を行うことでニューラルネットワークの学習を効率化するものである．",
+    "translation": "",
+    "explanation": "计算图主要用于描述计算过程、实现自动微分以高效求梯度，而不是通过做宽度优先或深度优先搜索来提高学习效率，故D最不恰当。A、B、C、E都是对深度学习特征的正确表述：GPU使大规模网络训练成为可能、特征提取器本身可学习、自动微分框架提升开发效率、BP算法是高效的梯度计算方法。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q011",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 11,
+    "stem": "以下から基本的なCNNの構成要素でないものを選べ。",
+    "options": [
+      {
+        "key": "A",
+        "text": "畳み込み層"
+      },
+      {
+        "key": "B",
+        "text": "プーリング層"
+      },
+      {
+        "key": "C",
+        "text": "出力層"
+      },
+      {
+        "key": "D",
+        "text": "全結合層"
+      },
+      {
+        "key": "E",
+        "text": "データリンク層"
+      }
+    ],
+    "answerKey": "E",
+    "answerText": "データリンク層",
+    "translation": "",
+    "explanation": "基本的CNN由卷积层、池化层、全连接层和输出层构成：卷积层是可学习的线性滤波器与激活函数的组合，池化层负责压缩尺寸，全连接层与输出层完成分类。数据链路层是计算机网络术语，不属于CNN构成要素，故选E。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q012",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 12,
+    "stem": "練習問題14-1：Q学習を用いて以下の経路図のスタート（①）地点からゴール地点（⑫）を目指す。①→②→③→⑦→⑧→⑫という状態遷移を3回繰り返した後の0でないQ値をすべて答えよ。報酬、Q値の更新式は前スライドのものと同じ。\n条件（原卷第11页）：行動は上下左右4方向，報酬はゴール到達時 $r=1$・他は $r=0$，学習率 $\\alpha=0.5$，割引率 $\\gamma=0.1$，初期Q値はすべて0。更新式は $Q(s_t,a) \\leftarrow (1-\\alpha)Q(s_t,a)+\\alpha[r_{t+1}+\\gamma\\max_a Q(s_{t+1},a)]$。\n![原卷附图](./banks/general/img/general-computational-intelligence/review-zy-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "3轮后非零Q值共3个：$Q($③,下$)=0.00125$，$Q($⑦,右$)=0.05$，$Q($⑧,下$)=0.875$；其余Q值（含 $Q($①,右$)$、$Q($②,右$)$）均为0。",
+    "translation": "",
+    "explanation": "路径上的5个状态行动对是 (①,右)、(②,右)、(③,下)、(⑦,右)、(⑧,下)，只有进入终点⑫的转移奖励 $r=1$，其余 $r=0$，终点无后续Q值。第1轮：前4对奖励与后续最大值都为0，只有 $Q($⑧,下$)=0.5\\times 0+0.5\\times[1+0.1\\times 0]=0.5$。第2轮：$Q($⑦,右$)=0.5\\times 0+0.5\\times[0+0.1\\times 0.5]=0.025$，$Q($⑧,下$)=0.5\\times 0.5+0.5\\times 1=0.75$，其余仍为0。第3轮：$Q($③,下$)=0.5\\times 0+0.5\\times[0+0.1\\times 0.025]=0.00125$，$Q($⑦,右$)=0.5\\times 0.025+0.5\\times[0+0.1\\times 0.75]=0.05$，$Q($⑧,下$)=0.5\\times 0.75+0.5\\times 1=0.875$。可见奖励从终点逐轮向前传播一格，这正是Q学习用更新式反向传播价值的过程。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q013",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 13,
+    "stem": "強化学習の目的は何を探索する事か？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "報酬合計が最大になる行動列",
+    "translation": "",
+    "explanation": "强化学习重复状态观测→行动选择→状态迁移→获得奖励的过程，其目的是探索使奖励合计最大的行动序列。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q014",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 14,
+    "stem": "マルコフ決定過程の最適性は何によって評価されるか？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "割引報酬",
+    "translation": "",
+    "explanation": "马尔可夫决策过程的最优性用折扣奖励评价，即利得 $V_t=r_{t+1}+\\gamma r_{t+2}+\\gamma^2 r_{t+3}+\\cdots=\\sum_{k=0}^{\\infty}\\gamma^k r_{t+k+1}$，其中 $\\gamma$ 为折扣率。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q015",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 15,
+    "stem": "Q学習におけるQ値は何によって計算されるか？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "Q値は更新式 $Q(s_t,a) \\leftarrow (1-\\alpha)Q(s_t,a)+\\alpha[r_{t+1}+\\gamma\\max_a Q(s_{t+1},a)]$ により、報酬 $r_{t+1}$・学習率 $\\alpha$・割引率 $\\gamma$・次状態の最大Q値から計算される。",
+    "translation": "",
+    "explanation": "Q值按Q学习的更新式迭代计算：新Q值是旧Q值与目标值 $r_{t+1}+\\gamma\\max_a Q(s_{t+1},a)$ 按学习率 $\\alpha$ 的加权平均。得到最优行动价值函数即得到最优策略。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-computational-intelligence-review-zy-q016",
+    "category": "general-computational-intelligence",
+    "groupId": "general-computational-intelligence-review-zy",
+    "groupTitle": "复习自测题（第11-14回）",
+    "numberInGroup": 16,
+    "stem": "教師あり学習では教師信号が与えられるが強化学習では何が与えられるか？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "報酬",
+    "translation": "",
+    "explanation": "有监督学习中每个状态对应正确行动都有明确的教师信号，而强化学习中只在目标状态等处给予奖励，智能体通过试错自动习得到达目标的方法。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "review-zy.md",
+      "group": "复习自测题（第11-14回）",
+      "position": 16
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "category": "freshman-digital-ruanguo",
+  "papers": [
+    "exam-2019",
+    "exam-2022"
+  ],
+  "questions": 46,
+  "groups": [
+    "2019年真题",
+    "2022年真题"
+  ],
+  "questionTypes": {
+    "single": 15,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 31
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:30.945Z"
+}

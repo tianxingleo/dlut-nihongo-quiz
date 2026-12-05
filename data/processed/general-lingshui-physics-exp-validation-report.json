@@ -1,0 +1,21 @@
+{
+  "category": "general-lingshui-physics-exp",
+  "papers": [
+    "quiz-fengguangji",
+    "quiz-cizhihuixian"
+  ],
+  "questions": 94,
+  "groups": [
+    "章节测验·分光计",
+    "章节测验·磁滞回线"
+  ],
+  "questionTypes": {
+    "single": 41,
+    "multi": 16,
+    "judgement": 37,
+    "fill": 0
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:32:21.299Z"
+}

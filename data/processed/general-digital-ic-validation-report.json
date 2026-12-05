@@ -1,0 +1,19 @@
+{
+  "category": "general-digital-ic",
+  "papers": [
+    "exam-2026"
+  ],
+  "questions": 15,
+  "groups": [
+    "2026年期末考试（回忆版）"
+  ],
+  "questionTypes": {
+    "single": 5,
+    "multi": 0,
+    "judgement": 0,
+    "fill": 10
+  },
+  "aiAnswers": 0,
+  "needsReview": 0,
+  "builtAt": "2026-12-05T22:31:56.553Z"
+}

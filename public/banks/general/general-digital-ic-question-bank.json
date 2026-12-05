@@ -1,0 +1,437 @@
+[
+  {
+    "id": "general-digital-ic-exam-2026-q001",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 1,
+    "stem": "CMOS数字集成电路中的CMOS，每个字母是什么意思？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "C为互补（Complementary）、M为金属（Metal）、O为氧化物（Oxide）、S为半导体（Semiconductor），合称互补金属氧化物半导体。",
+    "translation": "",
+    "explanation": "C指互补：电路同时使用NMOS管与PMOS管，两者导通条件互补，静态时总有一侧截止，因此静态功耗极低。M指金属：最初指金属栅电极（现代工艺多用多晶硅栅或金属栅）。O指氧化物：指栅极与沟道之间的二氧化硅绝缘层。S指半导体：指作为衬底的硅半导体。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 1
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q002",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 2,
+    "stem": "LATCH与DFF是时序电路还是组合电路？是动态电路还是静态电路？二者采样有什么区别？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "两者都是时序电路；常规CMOS实现两者都是静态电路；LATCH是电平敏感的透明锁存，DFF是边沿触发的主从寄存器。",
+    "translation": "",
+    "explanation": "LATCH（锁存器）与DFF（边沿触发器）内部都有反馈环或前后级保持结构，输出不仅取决于当前输入，还与历史状态和时钟有关，因此属于时序电路。常规CMOS实现依靠交叉耦合或反馈环持续驱动来保持数据，只要不断电数据就不会丢失，因此属于静态电路（区别于靠电容电荷临时存储、需要定期刷新的动态电路）。\n\n采样区别：LATCH在使能电平有效期间透明，输出跟随输入变化，使能电平无效时锁定数据；DFF只在时钟边沿时刻采集输入，边沿前后输出保持不变。典型DFF由两级电平敏感锁存器接成主从结构，用互补的时钟相位实现边沿触发。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 2
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q003",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 3,
+    "stem": "DFF中的建立时间与保持时间的概念是什么？以一个下降沿采样的DFF为例，画出建立时间、保持时间。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "建立时间是采样边沿到来之前数据必须保持稳定的最短时间；保持时间是采样边沿过后数据必须继续保持稳定的最短时间。以下降沿为基准，向前一段为建立时间窗口，向后一段为保持时间窗口，数据在整个窗口内都必须稳定。",
+    "translation": "",
+    "explanation": "```\n              建立时间         保持时间\n          |<---------->| |<------------->|\n数据D  ───┤    数据稳定   ├───────┴───────┤────────\n                                    ↓\n时钟clk ───────╲_________________________\n                 下降沿（采样时刻）\n```\n\n建立时间（$t_{setup}$）保证数据在采样边沿到来前已经传播稳定，使内部主锁存器采到正确的值；保持时间（$t_{hold}$）保证边沿到来后数据不会过早变化，避免把新数据错误地写入。若违反建立或保持时间，触发器可能采到错误的值，甚至进入亚稳态。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 3
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q004",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 4,
+    "stem": "输出F的表达式是不是$F=(A+B)$？如果不是的话请给出表达式。[原卷附图：两管传输电路]\n上管栅极接$\\bar B$，左端接A，右端接F；下管栅极接B，左端接B，右端接F；两管均为NMOS传输管。\n![原卷附图](./banks/general/img/general-digital-ic/exam-2026-01.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "理想开关下逻辑功能就是$F=A+B$，即$F=A\\cdot\\bar B+B=A+B$；但两管都是NMOS，只能传强0弱1，输出高电平时存在阈值损失。",
+    "translation": "",
+    "explanation": "分情况看导通关系：$B=0$时上管导通、下管截止，$F=A$；$B=1$时上管截止、下管导通，$F=B=1$。合起来$F=A\\cdot\\bar B+B$，由吸收律等于$A+B$，所以逻辑表达式成立。\n\n电学上要注意：NMOS传输高电平时输出最高只能到$V_{DD}-V_{Tn}$，无论是$A=1$经上管传输，还是$B=1$经下管传输，输出的1都是弱1。若要求满摆幅输出，需要改用CMOS传输门或在输出端加恢复电路。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 4
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q005",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 5,
+    "stem": "什么是双稳态电路？画出门级电路。双稳态电路的亚稳态有可能被DFF采到吗？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "双稳态电路是有两个稳定工作点、靠正反馈长期保持0或1的电路；门级典型画法是两个反相器首尾相接成环（或两个或非门／与非门交叉耦合构成SR锁存器）；亚稳态有可能被DFF采到，并会继续向后级传播。",
+    "translation": "",
+    "explanation": "双稳态电路的环路增益在两个状态下为负反馈、能长期保持，在中间电平处为正反馈、处于亚稳平衡点。门级电路文字描述：反相器1的输出接反相器2的输入，反相器2的输出接回反相器1的输入，形成闭环；交叉耦合或非门构成的SR锁存器是带置位复位端的双稳态电路。\n\n当输入在建立保持窗口内变化、或异步信号直接送入时钟域时，双稳态单元可能被推到亚稳点，输出在中间电平附近停留一段时间后才随机决断到0或1。如果DFF恰好在决断完成前采样，就会采到亚稳态值（表现为延迟超长的跳变或中间电平），并继续传播。工程上用两级以上DFF构成同步器来降低亚稳态失效率，但不能从原理上完全消除。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 5
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q006",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 6,
+    "stem": "以NMOS为例，讲述一下什么是体效应？体效应对阈值电压有什么影响？为了降低漏电功耗，如何利用体效应？",
+    "options": [],
+    "answerKey": "",
+    "answerText": "体效应指源极与衬底之间的电压改变阈值电压的现象；NMOS源衬反偏（$V_{SB}>0$）时阈值电压升高；待机时给衬底加反向偏置抬高阈值，可以抑制亚阈值漏电。",
+    "translation": "",
+    "explanation": "以NMOS为例：正常工作时衬底接地，若源极电位高于衬底（$V_{SB}>0$），源衬PN结反偏加宽，耗尽层展宽，栅极需要更高的电压才能反型出沟道，阈值电压$V_{Tn}$随之增大，满足\n\n$$V_{Tn}=V_{T0}+\\gamma\\left(\\sqrt{2\\phi_F+V_{SB}}-\\sqrt{2\\phi_F}\\right)$$\n\n其中$V_{T0}$是零偏阈值，$\\gamma$是体效应系数。反之源衬正偏会降低阈值。\n\n降低漏电的用法是反向体偏置：在待机或低速模式下给NMOS衬底加负偏压（PMOS衬底加高于电源的偏压），抬高阈值，使亚阈值漏电流指数级下降；需要高速工作时再撤掉偏置或改加正向偏置，用漏换速。这是多阈值、自适应体偏置等低功耗技术的基本原理。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 6
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q007",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 7,
+    "stem": "画出下图的输出波形，其中电源电压为5V，NMOS与PMOS的阈值电压（的绝对值）都是0.4V。[原卷附图：两级电路与输入波形]\n第一级为标准CMOS反相器（上PMOS接电源，下NMOS接地）；第二级上管为NMOS（漏接电源、源接输出），下管为PMOS（源接输出、漏接地），两栅极相连作为第二级输入。输入IN为0到5V的方波，右侧为空的OUT坐标轴。\n![原卷附图](./banks/general/img/general-digital-ic/exam-2026-02.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "OUT与IN反相；输出高电平约为4.6V，低电平约为0.4V，即每个边沿都损失一个阈值电压。",
+    "translation": "",
+    "explanation": "第一级是标准反相器，中间节点为满摆幅的$\\overline{IN}$。第二级是共漏（源跟随）接法：中间节点为高（5V）时，上NMOS导通传高，输出最高充到$5-0.4=4.6V$后$V_{GS}$小于阈值而截止；中间节点为低（0V）时，下PMOS导通下拉，输出最低放到$0+0.4=0.4V$后源栅电压不足阈值而截止。\n\n因此第二级是同相的劣化缓冲器，整条链仍为反相器功能：IN为0时OUT约为4.6V，IN为5V时OUT约为0.4V，波形与IN反相、上下各压缩0.4V。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 7
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q008",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 8,
+    "stem": "分析这样的一个环形振荡器，其中有11级反相器，每一级反相器的电学努力f = 1，最小尺寸的标准反相器的延迟$t_{p0} = 50ps$，请计算这个环形振荡器的振荡周期。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "振荡周期约为1100ps（1.1ns），对应频率约909MHz。",
+    "translation": "",
+    "explanation": "奇数级反相器首尾相接才能振荡，信号绕环一周（上升沿变下降沿再变回上升沿）需要经过每级延迟两次，故周期为\n\n$$T=2\\cdot N\\cdot t_p=2\\times 11\\times 50\\text{ps}=1100\\text{ps}=1.1\\text{ns}$$\n\n其中每级电学努力$f=1$，即每级负载与最小反相器相同，级延迟就等于最小反相器延迟$t_{p0}$。频率为周期的倒数，约$1/1.1\\text{ns}\\approx 909\\text{MHz}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 8
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q009",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 9,
+    "stem": "请画出$\\overline{a(b+c)}$的CMOS电路。",
+    "options": [],
+    "answerKey": "",
+    "answerText": "下拉网络用a管与（b、c并联支路）串联实现$a(b+c)$，上拉网络取其对偶，用a管与（b、c串联支路）并联。",
+    "translation": "",
+    "explanation": "逻辑$F=\\overline{a(b+c)}$的下拉网络实现原函数$a(b+c)$：串联表与、并联表或，所以b管与c管并联后再与a管串联，接在OUT与GND之间。上拉网络是下拉的对偶（串并互换）：b管与c管串联后再与a管并联，接在VDD与OUT之间。\n\n```\n上拉（VDD到OUT）：          下拉（OUT到GND）：\nVDD----+----[p_a]----+----OUT   OUT--[n_a]--+--[n_b]--+\n         |             |                |         |\n         +--[p_b]-[p_c]-+                +--[n_c]--+----GND\n```\n\n验算：$a=1$且$b、c$至少其一为1时下拉导通，输出为0；否则上拉导通，输出为1，与$\\overline{a(b+c)}=\\bar a+\\bar b\\bar c$一致。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 9
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q010",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 10,
+    "stem": "对于如下图所示的DCVSL电路，若其逻辑为$F=\\overline{ab+cd}$。[原卷附图：DCVSL差分电路]\n$M_1$、$M_2$为交叉耦合PMOS管（源接$V_{DD}$，栅极互连对方漏极），左侧漏极输出OUT、下接PDN1，右侧漏极输出$\\overline{OUT}$、下接PDN2，两下拉网络均接地。原图输入端仅标出A、$\\bar A$、B、$\\bar B$，疑为回忆时简化，实现该逻辑实际还需要C、D及其反信号。\n![原卷附图](./banks/general/img/general-digital-ic/exam-2026-03.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "分别画出PDN1、PDN2网络的电路原理图；"
+      },
+      {
+        "key": "B",
+        "text": "解释该电路工作的原理"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": ". PDN1实现$ab+cd$（a串b支路与c串d支路并联，接在OUT与地之间）；PDN2实现其对偶$(\\bar a+\\bar b)(\\bar c+\\bar d)$（a反并b反支路与c反并d反支路串联，接在反输出与地之间）。B. 两侧差分下拉竞争，导通的一侧把本端拉低，交叉耦合PMOS正反馈把另一端上拉到电源电压并锁定，实现全摆幅差分输出。",
+    "translation": "",
+    "explanation": "A. DCVSL要求两个下拉网络互补：PDN1在$F=0$时导通，即实现$\\bar F=ab+cd$，画法是a、b两NMOS串联成一条支路，c、d两NMOS串联成另一条支路，两条支路并联；PDN2在$\\bar F=0$（即$F=1$）时导通，实现$\\overline{ab+cd}$的反函数$(\\bar a+\\bar b)(\\bar c+\\bar d)$，画法是$\\bar a$、$\\bar b$并联，$\\bar c$、$\\bar d$并联，两组再串联。两侧各用4个NMOS，共用a、b、c、d及其反信号输入。\n\nB. 工作原理：设输入使PDN1导通、PDN2截止，OUT端被放电拉低，$M_2$栅压降低而开启，把$\\overline{OUT}$端充到$V_{DD}$，$M_1$随之彻底关闭，OUT被PDN1稳定钳在0，状态锁定；输入反转时过程对称。交叉耦合PMOS构成正反馈锁存，省去了静态CMOS中的对偶上拉网络，输入电容小、速度快，且稳态时一侧PMOS彻底关闭、无静态功耗。代价是需要互补输入、两套下拉网络面积翻倍，且要求两侧不能同时强导通。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 10
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q011",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 11,
+    "stem": "用下图的二选一电路实现八选一，输入信号为$M_1\\sim M_8$，选择信号为$S_1\\sim S_3$，输出为X。[原卷附图：二选一符号]\n二选一符号：A接1路输入，B接0路输入，S为选择端，Y为输出，$S=1$选A，$S=0$选B。\n![原卷附图](./banks/general/img/general-digital-ic/exam-2026-04.webp)",
+    "options": [],
+    "answerKey": "",
+    "answerText": "用7个二选一接成4-2-1选择树：第一级4个用$S_1$从相邻奇偶对中选1，第二级2个用$S_2$从两组中选1，第三级1个用$S_3$从上下半区中选1，即$X=M_k$，$k-1=(S_3S_2S_1)_2$。",
+    "translation": "",
+    "explanation": "具体连接（每个二选一记为$Y=S?A:B$）：\n\n第一级（$S=S_1$）：$U_1$取$A=M_2、B=M_1$；$U_2$取$A=M_4、B=M_3$；$U_3$取$A=M_6、B=M_5$；$U_4$取$A=M_8、B=M_7$。$S_1=1$选偶数路，$S_1=0$选奇数路。\n\n第二级（$S=S_2$）：$U_5$取$A=U_2、B=U_1$；$U_6$取$A=U_4、B=U_3$。$S_2$在相邻两组之间再选一组。\n\n第三级（$S=S_3$）：$U_7$取$A=U_6、B=U_5$，输出$X$。$S_3$在上下半区之间选定最终一路。\n\n选择关系满足二进制译码：$(S_3S_2S_1)=000$时$X=M_1$，$001$时$X=M_2$，依此类推至$111$时$X=M_8$，共用7个二选一单元。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 11
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill",
+    "selfAssessment": true
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q012",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 12,
+    "stem": "对于下图的电路进行分析。[原卷附图：两级选择器锁存电路]\n左选择器0路接IN、1路经两级反相器环接回自身输出（主锁存环），选择端经反相器接clk；右选择器0路接左选择器输出、1路经两级反相器环接回OUT（从锁存环），选择端经反相器接$\\overline{clk}$。两选择器均为1路对应$S=1$。\n![原卷附图](./banks/general/img/general-digital-ic/exam-2026-05.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "这个电路是DFF还是LATCH？"
+      },
+      {
+        "key": "B",
+        "text": "这个电路如果是LATCH的话是高电平采样还是低电平采样；这个电路如果是DFF的话是上升沿采样还是下降沿采样？"
+      },
+      {
+        "key": "C",
+        "text": "选择器的延迟为$D_{MUX}$，反向器的延迟为$D_{INV}$，请计算建立时间、保持时间、传播延迟"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": ". DFF（两级选择器锁存器构成的主从寄存器）。B. 下降沿采样。C. 建立时间约为$D_{MUX}$，保持时间约为0，时钟到输出传播延迟为$D_{INV}+D_{MUX}$。",
+    "translation": "",
+    "explanation": "A、B. 左选择器的选择信号为$\\overline{clk}$：$clk=1$时选0路，主级透明采样IN；$clk=0$时选1路，主级经双反相器环保持。右选择器的选择信号为$\\overline{\\overline{clk}}=clk$：$clk=0$时选0路，从级透明跟随主级；$clk=1$时选1路，从级保持。主级高电平透明、从级低电平透明，数据在时钟下降沿从主级倒入从级，因此是下降沿触发的DFF。\n\nC. 建立时间：IN必须提前经左选择器传播到主级输出并稳定，主级在下降沿后$D_{INV}$才关闭，保守取建立时间$t_{setup}=D_{MUX}$（严格值为$D_{MUX}-D_{INV}$量级）。保持时间：下降沿后选择端翻转，主级输入通路即被切断（选择器一般比反相器慢，沿后数据变化赶不上破坏已锁存的值），故$t_{hold}\\approx 0$。传播延迟：下降沿经从级选择端反相器（$D_{INV}$）打开从级，再经右选择器（$D_{MUX}$）到达OUT，故$t_{clk\\to Q}=D_{INV}+D_{MUX}$。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 12
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q013",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 13,
+    "stem": "考虑时钟的$Delay_{max}$与$Delay_{min}$（原卷误写为两个max，图注为最大／最小延迟），考虑$T_{jitter}$，时序电路如下图所示。[原卷附图：两触发器时序路径]\n左触发器经组合逻辑连右触发器；时钟clk直接送右触发器，经一级缓冲器（延迟$t_{delay,max}$／$t_{delay,min}$）送左触发器；组合逻辑延迟为$t_{p,max}$／$t_{p,min}$，触发器参数为$t_{setup}$、$t_{hold}$、$t_{c\\to Q}$，时钟抖动为$t_{jitter}$。\n![原卷附图](./banks/general/img/general-digital-ic/exam-2026-06.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "建立时间和保持时间需满足的关系；"
+      },
+      {
+        "key": "B",
+        "text": "若芯片已经生产出来，发现该段电路的建立时间违例，可以做一些牺牲以保证芯片功能正常吗，若可以，怎么处理？若不可以，说明理由；"
+      },
+      {
+        "key": "C",
+        "text": "若芯片已经生产出来，发现该段电路的保持时间违例，可以做一些牺牲以保证芯片功能正常吗，若可以，怎么处理？若不可以，说明理由"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": ". 建立约束为$t_{delay,max}+t_{c\\to Q,max}+t_{p,max}+t_{setup}+t_{jitter}\\le T_{clk}$，保持约束为$t_{delay,min}+t_{c\\to Q,min}+t_{p,min}\\ge t_{hold}+t_{jitter}$。B. 可以，降低时钟频率（增大周期）修复建立违例，牺牲性能。C. 不可以，保持约束与时钟周期无关，降频无效，芯片基本只能重新流片。",
+    "translation": "",
+    "explanation": "A. 发射时钟经过缓冲器比捕获时钟晚到$t_{delay}$，是最不利的时钟偏斜。建立约束按相邻两拍推导：最晚发射（$t_{delay,max}+t_{c\\to Q,max}$）加最长组合延迟（$t_{p,max}$），必须在下一捕获沿（周期$T_{clk}$，扣除建立时间与抖动裕量）之前到达，即$t_{delay,max}+t_{c\\to Q,max}+t_{p,max}+t_{setup}+t_{jitter}\\le T_{clk}$。保持约束按同拍推导：最早到达的新数据（$t_{delay,min}+t_{c\\to Q,min}+t_{p,min}$）必须晚于捕获端的保持窗口（含抖动），即$t_{delay,min}+t_{c\\to Q,min}+t_{p,min}\\ge t_{hold}+t_{jitter}$。\n\nB. 建立违例是数据来得太慢、周期不够分，可以降低时钟频率（增大$T_{clk}$）给数据留出更多时间，代价是主频下降、性能受损，但功能正确。这是流片后挽救建立违例的常规手段。\n\nC. 保持违例是数据来得太快、冲掉了本该保持的旧数据，约束两边都不含时钟周期，降频不能改变同一时钟沿附近的数据竞争关系，因此无法修复。流片后保持违例一般意味着芯片功能错误，只能报废或重新流片（除非芯片预留了可调时钟树或延迟线）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 13
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q014",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 14,
+    "stem": "对于一个二输入的或非门电路而言，$P(A=0)=0.2$、$P(B=0)=0.5$。[原卷附图：静态与动态或非门]\n左侧为静态CMOS或非门（上部A、B两PMOS串联接电源，下部A、B两NMOS并联接地）；右侧为带尾管的动态或非门（顶部钟控预充PMOS，中部A、B两NMOS并联，底部钟控求值NMOS）。\n![原卷附图](./banks/general/img/general-digital-ic/exam-2026-07.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "请写出二输入或非门的真值表"
+      },
+      {
+        "key": "B",
+        "text": "请计算二输入或非门输出为0以及输出为1的概率"
+      },
+      {
+        "key": "C",
+        "text": "请分别计算动态逻辑门的活动因子与静态CMOS逻辑门的活动因子"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": ". 真值表为00→1、01→0、10→0、11→0。B. 输出为1的概率0.1，为0的概率0.9。C. 静态门活动因子0.09，动态门活动因子0.9。",
+    "translation": "",
+    "explanation": "A. 或非门$OUT=\\overline{A+B}$，真值表如下：\n\n| A | B | OUT |\n|---|---|-----|\n| 0 | 0 | 1   |\n| 0 | 1 | 0   |\n| 1 | 0 | 0   |\n| 1 | 1 | 0   |\n\nB. 设两输入相互独立，输出为1当且仅当两输入全0：$P(OUT=1)=P(A=0)P(B=0)=0.2\\times 0.5=0.1$，故$P(OUT=0)=1-0.1=0.9$。\n\nC. 活动因子$\\alpha$是每个周期输出发生0到1跳变的概率。静态门输出在相邻周期独立取值，$\\alpha_{静态}=P_0P_1=0.9\\times 0.1=0.09$。动态门每周期先预充到1，再有条件放电：只要本周期求值结果为0，下一预充沿就会产生一次0到1跳变，故$\\alpha_{动态}=P(求值放电)=P(OUT=0)=0.9$，远高于静态门，这是动态逻辑功耗高、需要权衡速度与功耗的原因。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 14
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  },
+  {
+    "id": "general-digital-ic-exam-2026-q015",
+    "category": "general-digital-ic",
+    "groupId": "general-digital-ic-exam-2026",
+    "groupTitle": "2026年期末考试（回忆版）",
+    "numberInGroup": 15,
+    "stem": "对于下图的结构进行分析。[原卷附图：逻辑努力 sizing 结构]\n第一级为二输入与非门（门内标4，下方标P:N = 2:2），驱动两个三输入与非门（门内标X，上支路输出悬空）；下支路三输入与非门驱动三个二输入或非门（门内标Y），三者输出负载分别为30、90与$C_0=45\\times 4$。分析主路径：与非门→与非门→或非门→$C_0$。\n![原卷附图](./banks/general/img/general-digital-ic/exam-2026-08.webp)",
+    "options": [
+      {
+        "key": "A",
+        "text": "请计算NAND2、NAND3以及NOR2的逻辑努力"
+      },
+      {
+        "key": "B",
+        "text": "请计算总的逻辑努力、分支努力、电学努力"
+      },
+      {
+        "key": "C",
+        "text": "请计算每一级的最优努力（Best stage effort）"
+      },
+      {
+        "key": "D",
+        "text": "请计算每一级逻辑门的N管与P管的尺寸"
+      }
+    ],
+    "answerKey": "A",
+    "answerText": ". $g_{NAND2}=4/3$，$g_{NAND3}=5/3$，$g_{NOR2}=5/3$。B. 总逻辑努力$G=100/27$，分支努力$B=6$，电学努力$H=45$，总努力$F=1000$。C. 每级最优努力$f^*=10$。D. 第一级沿用已知尺寸（每管N=2、P=2）；第二级每输入端电容15（每管N=9、P=6）；第三级每输入端电容30（每管N=6、P=24），均以最小NMOS宽度为1计。",
+    "translation": "",
+    "explanation": "A. 取最小反相器为模板（P=2、N=1，每输入端电容3）。平衡 sizing 下：NAND2每输入见N=2（串联加倍）、P=2，$g=(2+2)/3=4/3$；NAND3每输入见N=3、P=2，$g=(3+2)/3=5/3$；NOR2每输入见P=4（串联加倍）、N=1，$g=(4+1)/3=5/3$。第一级P:N = 2:2恰为平衡NAND2，每输入端电容$2+2=4$，与门内标注一致。\n\nB. 主路径三级门型为NAND2→NAND3→NOR2，总逻辑努力$G=\\frac{4}{3}\\times\\frac{5}{3}\\times\\frac{5}{3}=\\frac{100}{27}$。第一级带两个等尺寸NAND3，$b_1=2$；第二级带三个等尺寸NOR2，$b_2=3$；第三级无分支，$b_3=1$，故$B=2\\times 3\\times 1=6$（支路末端30、90负载只影响支路自身延迟，不计入主路径分支）。电学努力$H=C_0/C_{in1}=180/4=45$。总努力$F=GBH=1000$。\n\nC. 三级最优努力相等，$f^*=F^{1/3}=10$。\n\nD. 从负载倒推（$h=f^*/g$，$C_{in}=C_{out}/h$）：第三级$h_3=10/(5/3)=6$，$C_{in3}=180/6=30$，NOR2按P:N = 4:1分配得每管P=24、N=6；第二级总负载为三个30即90，$h_2=10/(5/3)=6$，$C_{in2}=90/6=15$，NAND3按N:P = 3:2分配得每管N=9、P=6；第一级输入电容固定为4，负载为两个15即30，$h_1=30/4=7.5$，$f_1=(4/3)\\times 7.5=10$，恰为最优值，尺寸维持P=2、N=2。附带验算路径延迟约为$3\\times 10+(2+3+2)=37\\tau$（括号内为三级寄生延迟之和）。",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "exam-2026.md",
+      "group": "2026年期末考试（回忆版）",
+      "position": 15
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
+  }
+]
