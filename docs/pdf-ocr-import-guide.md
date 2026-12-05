@@ -23,14 +23,16 @@ cp .env.example .env                   # 填 STEPFUN_API_KEY 与 DEEPSEEK_API_KE
 python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\马" --dry-run
 
 # 3) 正式跑：一个文件夹 = 一个入口，文件夹里每份 PDF = 一张试卷卡
-#    （marxism 入口已存在，只给 --entry-key 就能挂进去；新建入口还要加 --entry-stage）
+#    （marxism 入口已存在，只给 --entry-key 就能挂进去；新建入口还要加 --entry-stage 和 --entry-kind，
+#      专业课再加 --entry-track）
 python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\马" --entry-key marxism
 ```
 
-跑完去 `npm run dev` 打开首页：入口卡 → 试卷卡 → 进 `/home` 刷题。
+跑完去 `npm run dev` 打开首页：沿目录点到课程卡 → 试卷卡 → 进 `/home` 刷题。
 
 **一句话规则**：入口名默认就是**文件夹名**；`--entry-key` 是路由（`/<key>`，只能 `a-z0-9-`，中文名必须显式给）；
-新建入口时必须带培养阶段（`--entry-stage`，见 §4），入口已存在时只要 `--entry-key` 就能挂进去。
+新建入口时必须带年级（`--entry-stage`）和课程类别（`--entry-kind`，通识课不用；专业课再给 `--entry-track`），
+三者都见 §4；入口已存在时只要 `--entry-key` 就能挂进去。
 
 ---
 
@@ -95,7 +97,7 @@ python pdf-ocr/1_render.py "试卷.pdf" --category my-paper --dpi 200
 python pdf-ocr/1_render.py .\扫描件\ --category my-paper --max-side 2600   # 一叠扫描图当一份卷
 python pdf-ocr/4_build_md.py --category my-paper --force        # 只重做 md
 python pdf-ocr/5_check.py --category my-paper                   # 看门禁结论
-python pdf-ocr/6_publish.py --category my-paper --entry "某门课" --entry-key some-course --entry-stage sophomore --paper "试卷卡名" --position 3
+python pdf-ocr/6_publish.py --category my-paper --entry "某门课" --entry-key some-course --entry-stage sophomore --entry-kind basic --paper "试卷卡名" --position 3
 ```
 
 ---
@@ -109,7 +111,9 @@ python pdf-ocr/6_publish.py --category my-paper --entry "某门课" --entry-key 
 | `--entry-key <key>`          | 路由 key（`/<key>`）。中文入口名推不出 key，**必须显式给**                                                    |
 | `--entry-icon <字>`          | 入口图标，1 个字（如 `马`）                                                                                   |
 | `--entry-desc <文字>`        | 入口卡副标题，默认自动「N 份试卷 · M 题」                                                                     |
-| `--entry-stage <阶段>`       | 新建入口时的培养阶段，**必填**：接受阶段 key 或中文名（如 `sophomore`、「大二基础必修」）；入口已存在时不需要 |
+| `--entry-stage <阶段>`       | 新建入口时的年级，**必填**：接受年级 key 或中文名（如 `sophomore`、「大二」，旧的「大二基础必修」也认）；入口已存在时不需要 |
+| `--entry-kind <类别>`        | 新建入口时的课程类别，年级不是通识时**必填**：`major` 专业课 / `basic` 基础课 / `language` 语言课 / `ideology` 思政课，也接受中文名；入口已存在时不需要 |
+| `--entry-track <方向>`       | 专业课（`--entry-kind major`）的软件 / 硬件方向，**必填**：`software` / `hardware`，也接受中文名；别的类别不要给 |
 | `--paper-prefix <前缀>`      | 卡片标题前缀（默认空 = 就用文件名）                                                                           |
 | `--category-prefix <前缀>`   | 分类名前缀，默认 = `--entry-key`                                                                              |
 | `--dpi <数字>`               | S1 的 PDF 渲染分辨率，默认 200（图片按原始像素）                                                              |
@@ -134,13 +138,13 @@ python pdf-ocr/6_publish.py --category my-paper --entry "某门课" --entry-key 
 
 ```bash
 # 一个文件夹的扫描图 = 一份卷的连续页（最常见：扫描 App 一次导出一叠 IMG_*.jpg）
-python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\扫描件" --entry "某门课" --entry-key some-course --entry-stage sophomore
+python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\扫描件" --entry "某门课" --entry-key some-course --entry-stage sophomore --entry-kind basic
 
 # 手机拍的照偏大 → 最长边缩到 2600 再 OCR（省 token；按 2 的幂缩，不会拉花）
-python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\照片" --entry "某门课" --entry-key some-course --entry-stage sophomore --max-side 2600
+python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\照片" --entry "某门课" --entry-key some-course --entry-stage sophomore --entry-kind basic --max-side 2600
 
 # 一张图就是一份卷
-python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\单页卷" --entry "某门课" --entry-key some-course --entry-stage sophomore --images each
+python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\单页卷" --entry "某门课" --entry-key some-course --entry-stage sophomore --entry-kind basic --images each
 
 # 只调 S1（比如先看看页序对不对）
 python pdf-ocr/1_render.py .\扫描件\ --category my-paper --max-side 2600
@@ -183,10 +187,10 @@ python pdf-ocr/7_import.py --folder .\inbox --entry-key marxism --from-step 3
 
 ```bash
 # 一个文件夹全是没有答案的卷子（auto 会自动判定：覆盖率 <50% 就走 AI 解题）
-python pdf-ocr/7_import.py --folder .\无答案的卷子 --entry "某门课" --entry-key some-course --entry-stage sophomore
+python pdf-ocr/7_import.py --folder .\无答案的卷子 --entry "某门课" --entry-key some-course --entry-stage sophomore --entry-kind basic
 
 # 强制每一份都用 AI 解（卷面有答案的题一律不动）
-python pdf-ocr/7_import.py --folder .\inbox --entry "某门课" --entry-key some-course --entry-stage sophomore --answers ai
+python pdf-ocr/7_import.py --folder .\inbox --entry "某门课" --entry-key some-course --entry-stage sophomore --entry-kind basic --answers ai
 
 # 只想先看 AI 解得对不对（不花钱重跑别的）：单独跑 S4
 python pdf-ocr/4_build_md.py --category some-course-1 --answers ai --force
@@ -315,7 +319,7 @@ python pdf-ocr/tests/run_all.py --quiet         # 只打印每行结果
 | `test_markdown_build.py`         | md 渲染与格式契约（跨页拼接、题组、字段完整性）                 |
 | `test_answer_matching.py`        | 答案表 / 评分标准贴回题目（含不印题号的答案页）                 |
 | `test_dedupe_and_ai_review.py`   | 页内判重 + 全卷 AI 终审 / 判型 / 答案护栏                       |
-| `test_publish.py`                | 发布与下架：入口带培养阶段、入口 + 5 处注册点                   |
+| `test_publish.py`                | 发布与下架：入口带年级与课程类别、入口 + 5 处注册点、分组写法回归 |
 | `test_batch_import.py`           | 批量导入计划、退出码三桶、`--only`、失败后自动继续              |
 
 改哪一步就跑对应的那个文件；`tests/prepare_real_parser.py` 是拿真实 TS 解析端验收 md 的辅助工具（见 [`tests/README.md`](../pdf-ocr/tests/README.md)）。站点侧另有 `npm test`（vitest + `node --test`）。

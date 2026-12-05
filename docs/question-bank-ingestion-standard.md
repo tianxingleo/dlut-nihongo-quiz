@@ -1,6 +1,6 @@
 # 题库入库规范
 
-本规范适用于把 PDF、照片、Word 和文本资料做成网站上的可练习题库。已有题库的编辑入口见 [题库维护流程](question-bank.md)。课程名称、培养阶段和软国版归属见 [课程分类表](course-classification.md)。
+本规范适用于把 PDF、照片、Word 和文本资料做成网站上的可练习题库。已有题库的编辑入口见 [题库维护流程](question-bank.md)。课程名称、年级、课程类别和软国版归属见 [课程分类表](course-classification.md)。
 
 ## 一、先确认材料和目标
 
@@ -23,7 +23,7 @@
 
 ## 三、转写、合并与课程注册
 
-以现有课程 `sophomore-os` 为例。新课程先按 [课程分类表](course-classification.md) 确定归属，再填写映射表。已有课程保留目录、课程键和发布路径。
+以现有课程 `sophomore-os` 为例。新课程先按 [课程分类表](course-classification.md) 确定年级与课程类别，再填写映射表：`entry_stage` 写年级，`entry_kind` 写课程类别，专业课再写 `entry_track`（软件 / 硬件），缺了注册会被拦住。已有课程保留目录、课程键和发布路径。
 
 1. **落盘和清点。** 云盘原件放到 `data/downloads/sophomore/<网盘课程名>/`，本地合集放到 `data/downloads/local-zips/`。保留相对路径和原卷页号，便于复核。
 2. **转写和登记。** 按 [人工转写格式](sophomore-conversion-guide.md#3-试卷源格式必须逐字遵守)，一卷写一个 `data/raw/sophomore/<课程键>/papers/<试卷标识>.md`。在同级课程目录的 `papers.json` 登记 `slug`、`title`、`sources`，数组顺序就是题单顺序。云盘来源写相对路径，本地合集来源加 `local:` 前缀。来源完全重复的卷合并为一条，把两处路径都列入 `sources`。
@@ -65,14 +65,14 @@ python scripts/pan/register-course.py --course sophomore-os
 
 ## 七、站点注册检查
 
-每门课程在其培养阶段有一个课程入口，试卷和作业在入口内作为题库或题单显示。新课程用 `register-course.py` 注册（入口 + 5 处），往已有课程追加单份试卷用 `6_publish.py --entry-key <入口 key>`（入口已存在时不需要 `--entry-stage`）。复核脚本产生的差异。
+每门课程在其年级与课程类别下有一个课程入口，试卷和作业在入口内作为题库或题单显示。新课程用 `register-course.py` 注册（入口 + 5 处），往已有课程追加单份试卷用 `6_publish.py --entry-key <入口 key>`（入口已存在时不需要 `--entry-stage`、`--entry-kind`、`--entry-track`）。复核脚本产生的差异。
 
-| 文件                            | 核对内容                                                         |
-| ------------------------------- | ---------------------------------------------------------------- |
-| `src/types/question.ts`         | `Category` 包含新分类键                                          |
-| `src/config/categories.ts`      | 显示名、图标、`bankFile` 与真实运行时文件一致                    |
-| `src/config/entries.ts`         | 课程入口带培养阶段，题库顺序与归属正确；单题库课程首页直达题库   |
-| `src/config/courseTree.ts`      | 侧栏能在相应培养阶段找到目标课程（由课程清单自动生成，无需手改） |
+| 文件                            | 核对内容                                                                         |
+| ------------------------------- | -------------------------------------------------------------------------------- |
+| `src/types/question.ts`         | `Category` 包含新分类键                                                          |
+| `src/config/categories.ts`      | 显示名、图标、`bankFile` 与真实运行时文件一致                                    |
+| `src/config/entries.ts`         | 课程入口带年级与课程类别（专业课带方向），题库顺序与归属正确；单题库课程首页直达题库 |
+| `src/config/courseTree.ts`      | 首页目录与侧栏能在相应年级、类别下找到目标课程（由课程清单自动生成，无需手改）   |
 | `src/config/categories.test.ts` | 现有注册测试覆盖新增分类                                         |
 | `scripts/generate-meta.mjs`     | 题数汇总覆盖该分类，子目录路径映射正确                           |
 | `scripts/audit-banks.mjs`       | 通用题库审计覆盖该运行时 JSON                                    |

@@ -3,8 +3,10 @@
 用法：
   python pdf-ocr/6_publish.py --category computer-2026-midterm
   python pdf-ocr/6_publish.py --category X --short "2026期中（软国）" --long "计算机组成 · 2026期中" --dry-run
-  # 新建入口（一门新课）时必须给培养阶段；--entry-stage 接受阶段 key 或中文显示名：
-  python pdf-ocr/6_publish.py --category X --entry "大学英语3" --entry-key sophomore-english-3 --entry-stage sophomore
+  # 新建入口（一门新课）时必须给培养阶段，不是通识课的还要给课程类别（专业课再给方向）；
+  # 这几个参数都接受 key 或中文显示名：
+  python pdf-ocr/6_publish.py --category X --entry "大学英语3" --entry-key sophomore-english-3 --entry-stage sophomore --entry-kind basic
+  python pdf-ocr/6_publish.py --category Y --entry "编译原理" --entry-key sophomore-compilers --entry-stage 大二 --entry-kind 专业课 --entry-track 软件
 
 **下架**（把一套卷 / 一个入口从站点撤掉，改动量与发布对称）：
   python pdf-ocr/6_publish.py --unpublish --category marxism-4            # 只下架这一套卷
@@ -26,9 +28,10 @@
      | `scripts/audit-banks.mjs` | `BANKS` 列表（否则新库不在审计范围内） |
 
      入口（`src/config/entries.ts`）在这 5 处之前先处理：试卷挂进所属入口的 `papers[]`
-     （**顺序即课程页卡片顺序**），入口不存在就新建 —— 新入口必须带培养阶段
-     （`--entry-stage`，插到同阶段最后一个入口之后）。侧栏课程树（`src/config/courseTree.ts`）
-     由 entries 自动生成，不需要也不应该在这里拼接。
+     （**顺序即课程页卡片顺序**），入口不存在就新建 —— 新入口必须带培养阶段（`--entry-stage`），
+     不是通识课的还要带课程类别（`--entry-kind`，专业课再给 `--entry-track`）：
+     首页目录和侧栏课程树（`src/config/courseTree.ts`）按「年级 → 课程类别 → 方向」分层，
+     都由 entries 自动生成，不需要也不应该在这里拼接。
 
      > 试卷清单本身**不需要登记**：`parse-computer-paper.ts` 从 `data/processed/*-check.json`
      > （S5 写的结论）自动发现所有已通过校验的试卷。
@@ -287,18 +290,37 @@ PATCHERS = [
 ]
 ENTRIES_RELATIVE = "src/config/entries.ts"
 
-# 培养阶段（首页分区 = 侧栏课程树的顶层分组），与 src/config/stages.ts 保持一致：
-# 顺序即显示顺序；值为 (站上显示名, 图标字, 对应的云盘目录名)。
+# 培养阶段（首页目录的第一层 = 侧栏课程树的顶层分组），与 src/config/stages.ts 保持一致：
+# 顺序即显示顺序（年级在前，通识课放最后）；值为 (站上显示名, 图标字, 对应的云盘目录名)。
 STAGES = {
-    "general": ("公共基础通识", "通", "00公共基础通识课程"),
-    "freshman": ("大一基础必修", "一", "01大一基础必修课程"),
-    "sophomore": ("大二基础必修", "二", "02大二基础必修课程"),
-    "junior": ("大三基础必修", "三", "03大三基础必修课程"),
+    "freshman": ("大一", "一", "01大一基础必修课程"),
+    "sophomore": ("大二", "二", "02大二基础必修课程"),
+    "junior": ("大三", "三", "03大三基础必修课程"),
+    "general": ("选修与通识课", "通", "00公共基础通识课程"),
 }
+# 阶段改名前的显示名：老命令、老文档里还写着「大二基础必修」，继续认得
+LEGACY_STAGE_NAMES = {
+    "公共基础通识": "general",
+    "大一基础必修": "freshman",
+    "大二基础必修": "sophomore",
+    "大三基础必修": "junior",
+}
+
+# 课程类别（首页目录的第二层 = 侧栏课程树的二层分组），与 src/config/courseKinds.ts 保持一致：
+# 顺序即显示顺序；值为显示名。只有专业课再分软件 / 硬件方向（`tracks`）。
+COURSE_KINDS = {"major": "专业课", "basic": "基础课", "language": "语言课", "ideology": "思政课"}
+TRACKS = {"software": "软件", "hardware": "硬件"}
+# 通识课不分类别，直接挂在阶段下面；别的阶段新建入口都必须带类别
+UNCATEGORIZED_STAGE = "general"
+
+
+def _enum_key(text: str, names: dict[str, str]) -> str:
+    """枚举 key 或中文显示名 → key；认不出来返回空串（不报错，由调用方决定）。"""
+    return text if text in names else next((key for key, name in names.items() if name == text), "")
 
 
 def normalize_stage(value: str | None) -> str:
-    """`--entry-stage` 规范化：接受阶段 key（sophomore）或中文显示名（「大二基础必修」）。"""
+    """`--entry-stage` 规范化：接受阶段 key（sophomore）或中文显示名（「大二」「大二基础必修」都认）。"""
     text = str(value or "").strip()
     if not text:
         return ""
@@ -314,11 +336,67 @@ def normalize_stage(value: str | None) -> str:
 
 
 def stage_key(value: str | None) -> str:
-    """阶段 key 或中文显示名 → 阶段 key；认不出来返回空串（不报错，由调用方决定）。"""
+    """阶段 key 或中文显示名（新旧都认）→ 阶段 key；认不出来返回空串（不报错，由调用方决定）。"""
     text = str(value or "").strip()
     if text in STAGES:
         return text
-    return next((key for key, meta in STAGES.items() if meta[0] == text), "")
+    names = LEGACY_STAGE_NAMES | {meta[0]: key for key, meta in STAGES.items()}
+    return names.get(text, "")
+
+
+def kind_key(value: str | None) -> str:
+    """类别 key 或中文显示名 → 类别 key；认不出来返回空串（不报错，由调用方决定）。"""
+    return _enum_key(str(value or "").strip(), COURSE_KINDS)
+
+
+def normalize_kind(value: str | None) -> str:
+    """`--entry-kind` 规范化：接受类别 key（major）或中文显示名（「专业课」）；不给就是空（通识课）。"""
+    text = str(value or "").strip()
+    if not text:
+        return ""
+    kind = kind_key(text)
+    if not kind:
+        c.fail(
+            f"--entry-kind「{text}」不是有效的课程类别。"
+            f"可用：{'/'.join(COURSE_KINDS)}，或中文显示名：{'、'.join(COURSE_KINDS.values())}",
+            1,
+        )
+    return kind
+
+
+def track_key(value: str | None) -> str:
+    """方向 key 或中文显示名 → 方向 key；认不出来返回空串（不报错，由调用方决定）。"""
+    return _enum_key(str(value or "").strip(), TRACKS)
+
+
+def normalize_track(value: str | None) -> str:
+    """`--entry-track` 规范化：接受方向 key（software）或中文显示名（「软件」）；不给就是空。"""
+    text = str(value or "").strip()
+    if not text:
+        return ""
+    track = track_key(text)
+    if not track:
+        c.fail(
+            f"--entry-track「{text}」不是有效的方向（只有专业课分软件 / 硬件）。"
+            f"可用：{'/'.join(TRACKS)}，或中文显示名：{'、'.join(TRACKS.values())}",
+            1,
+        )
+    return track
+
+
+def stage_rank(stage: str | None) -> int:
+    """阶段的先后（大一 < 大二 < 大三 < 通识，同首页目录）；认不出的排在最前。"""
+    return list(STAGES).index(stage) if stage in STAGES else -1
+
+
+def entry_place(entry: dict) -> str:
+    """入口在目录里的位置，给人看的：「大二 · 专业课 · 软件」。`entry` 用入口自己的字段。"""
+    names = [
+        STAGES[entry["stage"]][0] if entry.get("stage") in STAGES else "",
+        COURSE_KINDS.get(entry.get("kind") or "", ""),
+        TRACKS.get(entry.get("track") or "", ""),
+    ]
+    return " · ".join(name for name in names if name)
 
 
 # ── 入口卡（src/config/entries.ts）：先建入口，再挂试卷 ──────────────────
@@ -329,9 +407,10 @@ def parse_entries(text: str) -> tuple[str, list[dict], str]:
     """把 `src/config/entries.ts` 拆成 (前文, 入口列表, 后文)。
 
     这个文件是**我们生成的**（格式固定），所以直接解析结构比正则手术稳。
-    分节注释（`// ── 大二基础必修（云盘 …）`）不属于任何入口块，重写时按 `stage`
-    重新生成。每个入口 = 一门课程：`stage` 是所属培养阶段，`notes` 是挂在课程下的
-    笔记页，两者都要原样往返（丢了会让课程从首页分区里掉出去）。
+    分节注释（`// ── 大二（云盘 …）`）不属于任何入口块，重写时按 `stage`
+    重新生成。每个入口 = 一门课程：`stage` 是所属培养阶段，`kind` / `track` 是课程类别
+    与专业课的方向（首页目录和侧栏按它们分组），`notes` 是挂在课程下的笔记页，
+    都要原样往返（丢了课程会从首页目录里掉出去、分组会散掉）。
     """
     start = text.index(ENTRIES_MARKER) + len(ENTRIES_MARKER)
     end = text.index("\n]\n", start)
@@ -343,6 +422,8 @@ def parse_entries(text: str) -> tuple[str, list[dict], str]:
         icon = re.search(r"icon: '([^']*)'", chunk)
         desc = re.search(r"desc: '([^']*)'", chunk)
         stage = re.search(r"(?m)^    stage: '([^']+)',", chunk)
+        kind = re.search(r"(?m)^    kind: '([^']+)',", chunk)
+        track = re.search(r"(?m)^    track: '([^']+)',", chunk)
         papers_block = re.search(r"papers: \[(.*?)\]", chunk, re.S)
         if not key:
             continue
@@ -350,6 +431,14 @@ def parse_entries(text: str) -> tuple[str, list[dict], str]:
         # 收在第一个 `],` 上（它可能就是入口块的最后一行，后面没有换行）：
         # 分组对象都是单行（`papers: [...] }`），不会提前撞上
         groups_block = re.search(r"groups: \[(.*?)\],(?:\n|$)", chunk, re.S)
+        if groups_block and groups_block.group(1).count("{") != groups_block.group(1).count("}"):
+            # 分组对象被写成了多行（别的格式化工具、手改），上面会在对象中间截断、把分组读成空，
+            # 重写文件时这一组就没了。宁可停下，也不悄悄丢数据。
+            c.fail(
+                f"入口「{key.group(1)}」的 groups 里有写成多行的分组对象，解析不了。"
+                f"请把每个分组写回一行：{{ key: '…', name: '…', papers: ['…'] }}",
+                1,
+            )
         if groups_block:
             for gm in re.findall(r"\{(.*?)\}", groups_block.group(1), re.S):
                 gk = re.search(r"key: '([^']+)'", gm)
@@ -384,6 +473,8 @@ def parse_entries(text: str) -> tuple[str, list[dict], str]:
                 "icon": icon.group(1) if icon else "组",
                 "desc": desc.group(1) if desc else "",
                 "stage": stage.group(1) if stage else "",
+                "kind": kind.group(1) if kind else "",
+                "track": track.group(1) if track else "",
                 "papers": re.findall(r"'([^']+)'", papers_block.group(1)) if papers_block else [],
                 "groups": groups,
                 "notes": notes,
@@ -439,7 +530,7 @@ def render_entries(entries: list[dict]) -> str:
     blocks: list[str] = []
     last_stage = None
     for entry in entries:
-        # 每个阶段的第一门课前留一行分节注释：文件按阶段成段，人读起来和首页分区对得上
+        # 每个阶段的第一门课前留一行分节注释：文件按阶段成段，人读起来和首页目录对得上
         stage = entry.get("stage") or ""
         if stage and stage != last_stage:
             name, _, source = STAGES.get(stage) or (stage, "", "")
@@ -455,6 +546,10 @@ def render_entries(entries: list[dict]) -> str:
             lines.append(f"    desc: '{entry['desc']}',")
         if entry.get("stage"):
             lines.append(f"    stage: '{entry['stage']}',")
+        if entry.get("kind"):
+            lines.append(f"    kind: '{entry['kind']}',")
+        if entry.get("track"):
+            lines.append(f"    track: '{entry['track']}',")
         # 短数组写在一行、放不下才逐行 —— 与 prettier 的折行规则一致，
         # 这样重渲染能逐字复原盘上文件（见 render_entries 的说明）
         papers_text = ", ".join(f"'{paper}'" for paper in entry["papers"])
@@ -494,7 +589,7 @@ def resolve_entry(text: str, category: str, meta: dict, want_name: str, want_key
 
     返回 (入口 key, 入口名, 图标, 副标题, 是否新建)。
     匹配顺序：`--entry-key` 精确 → `--entry` 名字精确 → 这份试卷当前所在入口 → 新建。
-    入口已存在时把它现有的培养阶段回填进 `meta['entryStage']`（阶段跟着入口走，
+    入口已存在时把它现有的培养阶段、课程类别回填进 `meta`（阶段和类别都跟着入口走，
     不因为这次调用而搬动已有入口）。
     """
     _, entries, _ = parse_entries(text)
@@ -508,6 +603,8 @@ def resolve_entry(text: str, category: str, meta: dict, want_name: str, want_key
         found = next((e for e in entries if category in e["papers"]), None)
     if found is not None:
         meta["entryStage"] = found.get("stage") or meta.get("entryStage") or ""
+        meta["entryKind"] = found.get("kind") or ""
+        meta["entryTrack"] = found.get("track") or ""
         return found["key"], found["name"], found["icon"], found["desc"], False
 
     # 新建：key 优先用 --entry-key，否则从名字里抽 ASCII（中文名抽不出来就必须显式给）
@@ -529,14 +626,18 @@ def patch_entries(text: str, key: str, meta: dict, order: dict) -> tuple[str, st
     """把这份试卷挂进目标入口的 `papers[]`（**顺序即课程页的卡片顺序**）。
 
     - 入口已存在 → 只加试卷；不存在 → 先新建入口再挂（新入口必须给 `meta['entryStage']`，
-      插到同阶段最后一个入口之后 —— 文件按阶段成段，首页与侧栏的顺序才一致）。
+      阶段不是通识时还必须给 `meta['entryKind']`、专业课再给 `meta['entryTrack']`；
+      插到同阶段、同类别最后一个入口之后 —— 文件按阶段、类别成段，读起来和首页目录对得上）。
     - 一份试卷只能属于一个入口：会先从其它入口的 `papers` 里摘掉它。
-    - 已经在目标入口里时，位置参数会把它**移动**到新位置（默认追加到最后）。
+    - 已经在目标入口里时，位置参数会把它**移动**到新位置（默认追加到最后）；
+      `{"mode": "keep"}` 是例外：已经在里面就留在原位（register-course.py 用它）。
     """
     head, entries, tail = parse_entries(text)
     target_key = meta["entryKey"]
     target_before = next((e for e in entries if e["key"] == target_key), None)
     present_here = target_before is not None and key in target_before["papers"]
+    # 先记下它原来在第几张：下面摘卷改的就是这同一个 dict，之后就找不到它了
+    original_index = target_before["papers"].index(key) if present_here else -1
     for entry in entries:
         entry["papers"] = [p for p in entry["papers"] if p != key]
 
@@ -548,26 +649,65 @@ def patch_entries(text: str, key: str, meta: dict, order: dict) -> tuple[str, st
             c.fail(
                 f"新建入口「{target_key}」必须指定培养阶段（{'/'.join(STAGES)}，"
                 f"收到的是「{stage or '未指定'}」）。新课程要带培养阶段："
-                f"用 --entry-stage 给阶段 key 或中文显示名（如 sophomore / 大二基础必修）",
+                f"用 --entry-stage 给阶段 key 或中文显示名（如 sophomore / 大二）",
                 1,
             )
+        # 命令行和映射表来的值在各自入口处已经规范过；这里再兜一道，给 key 或中文名都认
+        kind = kind_key(meta.get("entryKind"))
+        track = track_key(meta.get("entryTrack"))
+        if stage != UNCATEGORIZED_STAGE and not kind:
+            c.fail(
+                f"新建入口「{target_key}」没有课程类别：首页目录和侧栏按「年级 → 课程类别」分层，"
+                f"{STAGES[stage][0]}的课没有类别就没地方放。"
+                f"请加 --entry-kind（{'/'.join(COURSE_KINDS)}，或中文名如 专业课）；"
+                f"走 register-course.py 的，在课程映射表里写 entry_kind",
+                1,
+            )
+        if kind == "major" and not track:
+            c.fail(
+                f"专业课要再分方向：请加 --entry-track（{'/'.join(TRACKS)}，或中文名如 软件）；"
+                f"走 register-course.py 的，在课程映射表里写 entry_track",
+                1,
+            )
+        if track and kind != "major":
+            c.fail(f"--entry-track 只用于专业课，别丢了 --entry-kind major（收到的是「{kind or '未指定'}」）", 1)
         target = {
             "key": target_key,
             "name": meta["entryName"],
             "icon": meta.get("entryIcon") or "组",
             "desc": meta.get("entryDesc") or "",
             "stage": stage,
+            "kind": kind,
+            "track": track,
             "papers": [],
             "groups": [],
             "notes": [],
         }
-        # 新入口排在同阶段最后一个入口之后；这个阶段还没有入口时排到全表末尾
+
+        # 新入口排在同阶段、同类别（专业课再分方向）最后一个入口之后，文件读起来和首页目录对得上；
+        # 这个阶段还没有同类的入口时排到同阶段最后一个入口之后，连入口都没有就排到下一个阶段
+        # 第一个入口之前（阶段先后同首页目录），已经是最后一个阶段才排到全表末尾
+        def same_group(entry: dict) -> bool:
+            return entry.get("stage") == stage and (entry.get("track") or entry.get("kind") or "") == (track or kind)
+
+        later_stage = [i for i, e in enumerate(entries) if stage_rank(e.get("stage")) > stage_rank(stage)]
+        same_group_at = [i for i, e in enumerate(entries) if same_group(e)]
         same_stage = [i for i, e in enumerate(entries) if e.get("stage") == stage]
-        entries.insert(same_stage[-1] + 1 if same_stage else len(entries), target)
+        at = (
+            same_group_at[-1]
+            if same_group_at
+            else same_stage[-1] if same_stage else (later_stage[0] - 1 if later_stage else len(entries) - 1)
+        )
+        entries.insert(at + 1, target)
 
     assert target is not None
     siblings = list(target["papers"])
-    index = insertion_index(siblings, order)
+    if (order or {}).get("mode") == "keep" and present_here:
+        # 已经在这个入口里就留在原位：一门课并了软国版和通用版之后卷有先后，
+        # 重建题库后重跑注册不该把排在前面的那张挪到最后
+        index = original_index
+    else:
+        index = insertion_index(siblings, order)
     target["papers"].insert(index, key)
     result = head + render_entries(entries) + tail
     # 语义幂等：盘上文件经过 prettier（papers 空/单项会折成单行），重渲染的文本可能
@@ -576,7 +716,10 @@ def patch_entries(text: str, key: str, meta: dict, order: dict) -> tuple[str, st
     if parse_entries(result)[1] == parse_entries(text)[1]:
         return text, f"已在第 {index + 1} 张（无改动）"
     if created:
-        detail = f"新建入口「{target['name']}」（/{target_key}，阶段 {target['stage']}）并把试卷挂到第 {index + 1} 张"
+        detail = (
+            f"新建入口「{target['name']}」（/{target_key}，{entry_place(target)}）"
+            f"并把试卷挂到第 {index + 1} 张"
+        )
     elif present_here:
         detail = f"入口「{target['name']}」：试卷移动到{_describe_position(siblings, index)}"
     else:
@@ -901,7 +1044,16 @@ def main() -> int:
     parser.add_argument(
         "--entry-stage",
         help="新入口所属的培养阶段（新建入口时必填，入口已存在可不给）。"
-        "接受阶段 key 或中文显示名，如 sophomore / 大二基础必修",
+        "接受阶段 key 或中文显示名，如 sophomore / 大二",
+    )
+    parser.add_argument(
+        "--entry-kind",
+        help="新入口的课程类别（新建入口且阶段不是通识时必填，入口已存在可不给）。"
+        "接受类别 key 或中文显示名，如 major / 专业课",
+    )
+    parser.add_argument(
+        "--entry-track",
+        help="专业课的方向（--entry-kind major 时必填）。接受方向 key 或中文显示名，如 software / 软件",
     )
     parser.add_argument("--paper", help="试卷名 = 卡片标题（等价于 --short）")
     # 卡片位置（同类卡片之间，默认追加到最后一张）
@@ -992,6 +1144,8 @@ def main() -> int:
     meta["entryIcon"] = args.entry_icon
     meta["entryDesc"] = args.entry_desc
     meta["entryStage"] = normalize_stage(args.entry_stage)
+    meta["entryKind"] = normalize_kind(args.entry_kind)
+    meta["entryTrack"] = normalize_track(args.entry_track)
 
     picked = [
         x
@@ -1016,7 +1170,7 @@ def main() -> int:
     else:
         order = {"mode": "last"}
 
-    # ③-1 入口（entries.ts）：存在就把试卷加进去，不存在就新建入口（带培养阶段）
+    # ③-1 入口（entries.ts）：存在就把试卷加进去，不存在就新建入口（带培养阶段与课程类别）
     entries_path = c.REPO_ROOT / ENTRIES_RELATIVE
     if not entries_path.exists():
         c.fail(f"找不到 {ENTRIES_RELATIVE}", 1)
@@ -1030,10 +1184,13 @@ def main() -> int:
         entryIcon=args.entry_icon or entry_icon,
         entryDesc=args.entry_desc or entry_desc,
     )
-    stage_note = f"，阶段 {meta['entryStage']}" if meta.get("entryStage") else ""
+    place = entry_place(
+        {"stage": meta["entryStage"], "kind": meta["entryKind"], "track": meta["entryTrack"]}
+    )
+    place_note = f"，{place}" if place else ""
     c.info(
         f"    入口：{'新建 ' if created else '已有 '}「{entry_name}」（/{entry_key}）"
-        f"{'，图标 ' + meta['entryIcon'] if created else ''}{stage_note}"
+        f"{'，图标 ' + meta['entryIcon'] if created else ''}{place_note}"
     )
     updated, detail = patch_entries(original, category, meta, order)
     if updated == original:

@@ -1,13 +1,21 @@
 <script setup lang="ts">
 import { ref, onMounted, computed, watch, defineAsyncComponent } from 'vue'
-import { useRoute } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 import { pruneInactiveSessions, sessionActivityMs } from '../features/quiz/sessionResume'
 import { loadCatalog, summarizeProgress } from '../features/question-bank/questionCatalog'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { CATEGORIES, getCategoryMeta } from '../config/categories'
 import { findScopeFilter } from '../config/scopeFilters'
-import { ENTRIES, entryHasContent, entryTarget, findEntry, visibleNotes } from '../config/entries'
-import { STAGES, stageOf } from '../config/stages'
+import {
+  ENTRIES,
+  entryDir,
+  entryHasContent,
+  entryTarget,
+  findEntry,
+  visibleNotes,
+} from '../config/entries'
+import { dirNode, isDirectory, type TreeNode } from '../config/courseTree'
+import { stageOf } from '../config/stages'
 import { db } from '../db/database'
 import {
   filterVisibleQuestions,
@@ -19,6 +27,7 @@ import type { CategoryMeta } from '../config/categories'
 import type { EntryNote } from '../config/entries'
 
 const route = useRoute()
+const router = useRouter()
 const PaperExportDialog = defineAsyncComponent(
   () => import('../components/quiz/PaperExportDialog.vue'),
 )
@@ -65,36 +74,28 @@ const entrySummary = computed(() => {
 })
 
 /**
- * 首页：按培养阶段分区，每行是一门课。
+ * 首页的课程卡，每张一行；`dir` 是这门课所在的目录（见 entries.ts 的 entryDir）。
  * 只有一份题库的课程点进去直达题库，其余进课程页再选（规则见 entries.ts 的 entryTarget）。
  */
-const stageSections = computed(() =>
-  STAGES.map((stage) => ({
-    key: stage.key,
-    name: stage.name,
-    icon: stage.icon,
-    courses: ENTRIES.filter(
-      (entry) => entry.stage === stage.key && entryHasContent(entry, isUnlocked.value),
-    ).map((entry) => ({
-      key: entry.key,
-      name: entry.name,
-      icon: entry.icon,
-      desc: entry.desc || autoDesc(entry),
-      notes: visibleNotes(entry, isUnlocked.value),
-      to: entryTarget(entry, isUnlocked.value),
-      // 行尾的规模：有题库写题数；只有笔记的课程写「笔记」
-      count:
-        entry.papers.length > 0
-          ? `${entry.papers.reduce((sum, key) => sum + (counts.value[key] || 0), 0)} 题`
-          : '笔记',
-      progress: aggregateProgress(entry.papers),
-    })),
-  })).filter((stage) => stage.courses.length > 0),
+const courseCards = computed(() =>
+  ENTRIES.filter((entry) => entryHasContent(entry, isUnlocked.value)).map((entry) => ({
+    dir: entryDir(entry).join('/'),
+    key: entry.key,
+    name: entry.name,
+    icon: entry.icon,
+    desc: entry.desc || autoDesc(entry),
+    notes: visibleNotes(entry, isUnlocked.value),
+    to: entryTarget(entry, isUnlocked.value),
+    // 行尾的规模：有题库写题数；只有笔记的课程写「笔记」
+    count:
+      entry.papers.length > 0
+        ? `${entry.papers.reduce((sum, key) => sum + (counts.value[key] || 0), 0)} 题`
+        : '笔记',
+    progress: aggregateProgress(entry.papers),
+  })),
 )
-/** 第一层的课程数 */
-const subjectCount = computed(() =>
-  stageSections.value.reduce((sum, stage) => sum + stage.courses.length, 0),
-)
+/** 首页统计条上的课程数 */
+const subjectCount = computed(() => courseCards.value.length)
 
 /** 没手写副标题的课程：多份题库写份数；只有一份时用该题库自己的说明（题数在行尾已有，不重复） */
 function autoDesc(entry: { papers: Category[]; notes?: EntryNote[] }): string {
@@ -103,11 +104,44 @@ function autoDesc(entry: { papers: Category[]; notes?: EntryNote[] }): string {
   return getCategoryMeta(entry.papers[0])?.desc.replace(/ · \d+ 题(?= ·|$)/, '') ?? ''
 }
 
-/** 跳到某个阶段的分区。路由是 hash 模式，不能靠改 location.hash，直接滚动到那个元素 */
-function jumpToStage(key: string) {
-  document.getElementById(`stage-${key}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+/**
+ * 首页目录：年级 → 课程类别 → 软件 / 硬件，一层层往里选，`?dir=` 记着走到了哪一层。
+ * 走的就是侧栏那棵课程树（src/config/courseTree.ts），所以首页和侧栏永远是一套结构。
+ */
+const selection = computed(() =>
+  typeof route.query.dir === 'string' ? route.query.dir.split('/') : [],
+)
+/** 当前这一层；路径走不通（没有这一层）时为空，页面只留返回入口 */
+const dir = computed(() => dirNode(selection.value))
+/** 标题里的面包屑，如「大二 · 专业课 · 软件」 */
+const crumbs = computed(() =>
+  selection.value
+    .map((_, depth) => dirNode(selection.value.slice(0, depth + 1))?.label)
+    .filter(Boolean)
+    .join(' · '),
+)
+/** 还能往下点的分组（年级 / 类别 / 方向）；没有了就说明这一层直接是课程 */
+const subdirs = computed(() => dir.value?.children?.filter(isDirectory) ?? [])
+const visibleCourses = computed(() =>
+  courseCards.value.filter((course) => course.dir === selection.value.join('/')),
+)
+/** 某个分组下一共有几门课：它的 key 就是目录路径，下面的课程都在这个路径之下 */
+function courseCount(node: TreeNode): number {
+  return courseCards.value.filter(
+    (course) => course.dir === node.key || course.dir.startsWith(node.key + '/'),
+  ).length
 }
-
+/** 目录路径走不通（手改的地址、过期的链接）就退到最近的一层有效目录，别把人留在空页面上 */
+watch(
+  selection,
+  (path) => {
+    if (!path.length || dirNode(path)) return
+    let depth = path.length - 1
+    while (depth > 0 && !dirNode(path.slice(0, depth))) depth--
+    router.replace({ path: '/', query: depth ? { dir: path.slice(0, depth).join('/') } : {} })
+  },
+  { immediate: true },
+)
 const counts = ref<Record<Category, number>>({} as Record<Category, number>)
 const categoryProgress = ref<Partial<Record<Category, ReturnType<typeof summarizeProgress>>>>({})
 function aggregateProgress(papers: Category[]) {
@@ -282,40 +316,38 @@ watch(isUnlocked, refresh)
               ? entryPapers.length
                 ? '选择试卷'
                 : '笔记'
-              : '课程列表'
+              : crumbs || '选择年级或通识课程'
         }}
       </h2>
 
-      <!-- 首页：培养阶段 → 课程。清单与顺序都由 src/config/entries.ts 决定 -->
+      <!-- 首页目录：年级 → 课程类别 → 软件 / 硬件，一层层往里选；结构与侧栏课程树同源 -->
       <template v-if="!currentEntry">
-        <nav v-if="stageSections.length > 1" class="stage-jump" aria-label="按培养阶段跳转">
-          <button
-            v-for="stage in stageSections"
-            :key="stage.key"
-            type="button"
-            class="stage-jump-btn"
-            @click="jumpToStage(stage.key)"
-          >
-            <span class="stage-jump-icon" aria-hidden="true">{{ stage.icon }}</span>
-            <span>{{ stage.name }}</span>
-            <span class="stage-jump-count">{{ stage.courses.length }}</span>
-          </button>
-        </nav>
-        <section
-          v-for="stage in stageSections"
-          :id="`stage-${stage.key}`"
-          :key="stage.key"
-          class="stage"
-          :aria-label="stage.name"
+        <RouterLink
+          v-if="selection.length"
+          class="btn btn-ghost dir-back"
+          :to="{
+            path: '/',
+            query: { dir: selection.slice(0, -1).join('/') || undefined },
+          }"
+          >← 返回上一级</RouterLink
         >
-          <h3 class="stage-title">
-            <span class="stage-icon" aria-hidden="true">{{ stage.icon }}</span>
-            <span class="stage-name">{{ stage.name }}</span>
-            <span class="stage-count">{{ stage.courses.length }} 门课程</span>
-          </h3>
-          <div class="subject-grid">
+        <nav v-if="subdirs.length" class="subject-grid" aria-label="课程目录">
+          <RouterLink
+            v-for="node in subdirs"
+            :key="node.key"
+            class="subject-card subject-link dir-option"
+            :to="{ path: '/', query: { dir: node.key } }"
+          >
+            <span class="sc-icon" aria-hidden="true">{{ node.icon }}</span>
+            <span class="sc-title">{{ node.label }}</span>
+            <span class="sc-count">{{ courseCount(node) }} 门课程</span>
+          </RouterLink>
+        </nav>
+        <section v-else>
+          <p v-if="!visibleCourses.length">该分类暂无题库。</p>
+          <div v-else class="subject-grid">
             <RouterLink
-              v-for="c in stage.courses"
+              v-for="c in visibleCourses"
               :key="c.key"
               class="subject-card subject-link"
               :to="c.to"
@@ -653,87 +685,15 @@ watch(isUnlocked, refresh)
   font-variant-numeric: tabular-nums;
 }
 
-/* 首页：培养阶段 → 课程 */
+/* 首页目录：年级 → 课程类别 → 软件 / 硬件 → 课程 */
 .subjects-index {
   margin-bottom: clamp(32px, 5vw, 56px);
 }
 .subjects-index h2 {
   margin-bottom: 8px;
 }
-.stage-jump {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+.dir-back {
   margin-bottom: 12px;
-}
-.stage-jump-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 10px;
-  border: 1px solid var(--border);
-  background: transparent;
-  color: var(--text-secondary);
-  font-family: inherit;
-  font-size: 13px;
-  cursor: pointer;
-  transition:
-    border-color 0.18s var(--ease-ink),
-    color 0.18s var(--ease-ink);
-}
-.stage-jump-btn:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-.stage-jump-btn:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-}
-.stage-jump-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 18px;
-  height: 18px;
-  font-size: 11px;
-  color: var(--text-muted);
-  background: var(--bg-hover);
-}
-.stage-jump-count {
-  color: var(--text-muted);
-  font-variant-numeric: tabular-nums;
-}
-.stage {
-  margin-top: 20px;
-  /* 顶栏是 sticky 的 44px，跳转过来时给标题留出位置 */
-  scroll-margin-top: 60px;
-}
-.stage-title {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding-bottom: 8px;
-  border-bottom: 2px solid var(--border);
-  font-family: var(--font-display);
-  font-size: 17px;
-  font-weight: 600;
-}
-.stage-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 22px;
-  height: 22px;
-  font-size: 12px;
-  color: var(--text-secondary);
-  background: var(--bg-hover);
-}
-.stage-count {
-  margin-left: auto;
-  font-family: var(--font-body);
-  font-size: 12px;
-  font-weight: 400;
-  color: var(--text-muted);
 }
 .subjects-index .subject-card {
   align-items: center;
@@ -771,6 +731,11 @@ watch(isUnlocked, refresh)
 .subjects-index .sc-desc {
   line-height: 1.5;
   text-wrap: pretty;
+}
+/* 目录里的分组（年级 / 类别 / 方向）只有一行：图标 + 名称 + 这一层下有几门课 */
+.subjects-index .dir-option .sc-title {
+  flex: 1;
+  margin-bottom: 0;
 }
 
 /* 课程页里的笔记 */
@@ -869,10 +834,6 @@ watch(isUnlocked, refresh)
   .hero {
     padding: 16px 0 20px;
   }
-  /* 窄屏去掉阶段跳转按钮里的图标，四个按钮能排成两行 */
-  .stage-jump-icon {
-    display: none;
-  }
   .stats-strip {
     flex-wrap: wrap;
     gap: 12px;
@@ -891,9 +852,6 @@ watch(isUnlocked, refresh)
   .subjects-index .subject-card {
     padding-block: 12px;
     gap: 10px;
-  }
-  .stage {
-    margin-top: 16px;
   }
   .feature-grid {
     grid-template-columns: 1fr;

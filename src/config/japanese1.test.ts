@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
-import { findEntry } from './entries'
-import { COURSE_TREE } from './courseTree'
+import { entryDir, findEntry } from './entries'
+import { dirNode } from './courseTree'
 import { getCategoryMeta } from './categories'
 
 describe('Japanese 1 integration', () => {
@@ -9,9 +9,10 @@ describe('Japanese 1 integration', () => {
     expect(entry.groups).toEqual([
       { key: 'words', name: '单词', papers: ['japanese1-midterm', 'japanese1-final'] },
     ])
+    // 侧栏里：大一 → 语言课 → 综合日语1 → 「单词」文件夹 → 两份题库
     expect(
-      COURSE_TREE.find((n) => n.key === 'freshman')
-        ?.children?.find((n) => n.key === 'japanese1')
+      dirNode(entryDir(entry))
+        ?.children?.find((n) => n.key === entry.key)
         ?.children?.[0]?.children?.map((n) => n.category),
     ).toEqual(entry.papers)
     for (const category of entry.papers)
