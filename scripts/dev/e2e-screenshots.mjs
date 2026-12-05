@@ -1,5 +1,5 @@
 /**
- * E2E 实机截图：用真浏览器走一遍「入口 → 选卷 → 刷题 → 错题本 → 分析」，把关键页面拍下来。
+ * E2E 实机截图：用真浏览器走一遍「首页目录 → 入口 → 选卷 → 刷题 → 错题本 → 分析」，把关键页面拍下来。
  *
  * 用法（先起站点，再跑脚本）：
  *   npm run dev                                   # 另开一个终端，默认 http://localhost:5173
@@ -7,6 +7,8 @@
  *   node scripts/dev/e2e-screenshots.mjs --headed      # 想看着它跑
  *   node scripts/dev/e2e-screenshots.mjs --mobile-only # 只拍手机视口
  *   node scripts/dev/e2e-screenshots.mjs --base https://tianxingleo.top/dlut-nihongo-quiz/
+ *   node scripts/dev/e2e-screenshots.mjs --entry-key sophomore-os --dir sophomore/major/software
+ *                                                  # 拍别的课：--dir 是它在首页目录里的位置
  *
  * 依赖：本脚本**不写进 package.json**（避免给 CI 的 npm ci 加几十 MB 依赖），
  * 需要自己装一次浏览器驱动（浏览器本体一般已经在 ms-playwright 里了）：
@@ -32,6 +34,8 @@ const OUT = resolve(argValue('--out', 'docs/screenshots'))
 const HEADED = args.includes('--headed')
 const MOBILE_ONLY = args.includes('--mobile-only')
 const ENTRY_KEY = argValue('--entry-key', 'marxism')
+/** 这门课在首页目录里的位置（地址栏 `?dir=` 后面那一段）：拍落地页时沿它一层层点进去 */
+const ENTRY_DIR = argValue('--dir', 'sophomore/ideology')
 const PAPER = argValue('--paper', '马原试卷7')
 const VIEWPORT = { width: 1440, height: 900 }
 const MOBILE = { width: 390, height: 844 }
@@ -130,6 +134,18 @@ async function clickText(page, needle, { exact = false } = {}) {
   }
 }
 
+/** 点首页目录里通往某一层的卡片（按链接里的 `?dir=` 找，不靠显示名）；没有这一层就返回 false。 */
+async function clickDirOption(page, path) {
+  for (const option of await page.locator('.dir-option').all()) {
+    const href = decodeURIComponent((await option.getAttribute('href')) ?? '')
+    if (href.split('dir=')[1] !== path) continue
+    await option.click()
+    await page.waitForTimeout(600)
+    return true
+  }
+  return false
+}
+
 async function openQuiz(page) {
   // 试卷页 → 刷整套 · 顺序
   await clickText(page, '刷整套 · 顺序')
@@ -209,10 +225,7 @@ async function findQuestion(page, predicate, limit = 30) {
 /** 电脑视口：完整旅程 */
 async function desktopJourney() {
   const { context, page } = await newPage(VIEWPORT)
-  await page.goto(`${BASE}/#/`, { waitUntil: 'networkidle' })
-  await page.waitForTimeout(1500)
-  await shot(page, 'e2e-01-landing', '落地页：学科入口卡（含「马克思主义原理 510 题」）')
-
+  // 先到课程页读出各试卷卡的链接与题数：待会儿回首页目录里找这门课的课程卡
   await page.goto(`${BASE}/#/${ENTRY_KEY}`, { waitUntil: 'networkidle' })
   await page.waitForTimeout(1500)
   const entryText = await text(page)
@@ -220,6 +233,60 @@ async function desktopJourney() {
   for (const paper of ['机考真题', '马原试卷1', '马原试卷5', '马原试卷6', PAPER]) {
     if (!entryText.includes(paper)) problems.push(`入口页缺少试卷卡：${paper}`)
   }
+  // 课程卡的落点：多份题库的课程卡去课程页；只有一份题库的直达题库（与课程页里的试卷卡同一个链接）
+  const cardTargets = [
+    `#/${ENTRY_KEY}`,
+    ...(await page
+      .locator('a.subject-card[href*="category="]')
+      .evaluateAll((links) => links.map((link) => link.getAttribute('href')))),
+  ]
+  const entryCount = (await page.locator('.paper-row .sc-count').allInnerTexts()).reduce(
+    (sum, label) => sum + Number(label.replace(/\D/g, '')),
+    0,
+  )
+
+  // 落地页：首页目录的第一层（年级与通识课）
+  await page.goto(`${BASE}/#/`, { waitUntil: 'networkidle' })
+  await page.waitForTimeout(1500)
+  await shot(page, 'e2e-01-landing', '落地页：首页目录的第一层（年级与通识课）')
+
+  // 沿 --dir 一层层点进去：这门课的课程卡要出现，卡上的题数 = 课程页各试卷题数之和
+  let path = ''
+  for (const segment of ENTRY_DIR.split('/').filter(Boolean)) {
+    path = path ? `${path}/${segment}` : segment
+    if (await clickDirOption(page, path)) continue
+    problems.push(
+      `首页目录里没有「${path}」这一层：--dir 要写这门课所在的目录（地址栏 ?dir= 后面那一段）`,
+    )
+    break
+  }
+  let card
+  for (const target of cardTargets) {
+    const found = page.locator(`a.subject-card[href="${target}"]`)
+    if (await found.count()) {
+      card = found.first()
+      break
+    }
+  }
+  let cardCount
+  if (card) {
+    cardCount = Number((await card.locator('.sc-count').innerText()).replace(/\D/g, ''))
+    if (cardCount !== entryCount) {
+      problems.push(`课程卡写 ${cardCount} 题，课程页各试卷加起来是 ${entryCount} 题`)
+    }
+  } else {
+    problems.push(
+      `首页目录「${ENTRY_DIR}」里没有「${ENTRY_KEY}」的课程卡：新课程要带培养阶段与课程类别，否则在目录里没地方放`,
+    )
+  }
+  await shot(
+    page,
+    'e2e-01b-landing-dir',
+    `首页目录「${ENTRY_DIR}」里的课程卡（${card ? `${cardCount} 题` : '缺失'}）`,
+  )
+
+  await page.goto(`${BASE}/#/${ENTRY_KEY}`, { waitUntil: 'networkidle' })
+  await page.waitForTimeout(1500)
   await shot(page, 'e2e-02-entry-papers', '入口页：7 张试卷卡（机考真题 + 试卷1/2/3/5/6/7）')
 
   await clickText(page, PAPER)
@@ -299,7 +366,7 @@ async function desktopJourney() {
   await clickNav(page, '分析', '#/analysis')
   const analysisText = await text(page)
   if (!/正确率|掌握|分析/.test(analysisText)) problems.push('分析页没看到统计内容')
-  await shot(page, 'e2e-11-analysis', '分析页：本次会话 33 题 / 已做 19 / 正确率 26%')
+  await shot(page, 'e2e-11-analysis', '分析页：本次会话 33 题、已做 19，按题组统计正确率')
 
   await context.close()
 }

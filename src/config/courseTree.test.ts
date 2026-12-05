@@ -1,8 +1,9 @@
 import { describe, it, expect } from 'vitest'
-import { COURSE_TREE, type TreeNode } from './courseTree'
-import { ENTRIES, findEntry } from './entries'
+import { COURSE_TREE, dirNode, type TreeNode } from './courseTree'
+import { ENTRIES, entryDir, entryHasContent, findEntry } from './entries'
 import { STAGES } from './stages'
 import { CATEGORIES } from './categories'
+import { COURSE_KINDS, TRACKS } from './courseKinds'
 
 function walk(nodes: TreeNode[], visit: (n: TreeNode) => void): void {
   for (const n of nodes) {
@@ -21,21 +22,137 @@ function findNodeByKey(key: string): TreeNode | undefined {
   return flatten(COURSE_TREE).find((n) => n.key === key)
 }
 
+/** 某个目录下一层的 [key, label]；根目录传空数组 */
+function outline(path: string[]) {
+  return dirNode(path)?.children?.map((n) => [n.key, n.label])
+}
+
 describe('COURSE_TREE config', () => {
-  it('top-level groups mirror STAGES in key, order, label and icon', () => {
-    expect(COURSE_TREE.map((n) => n.key)).toEqual(STAGES.map((s) => s.key))
-    STAGES.forEach((stage, i) => {
+  it('top-level groups are the stages that have courses, in STAGES order', () => {
+    const withCourses = STAGES.filter((stage) => ENTRIES.some((e) => e.stage === stage.key))
+    expect(COURSE_TREE.map((n) => n.key)).toEqual(withCourses.map((s) => s.key))
+    withCourses.forEach((stage, i) => {
       expect(COURSE_TREE[i]?.label).toBe(stage.name)
       expect(COURSE_TREE[i]?.icon).toBe(stage.icon)
     })
   })
 
-  it('stage children follow the ENTRIES order of their stage', () => {
-    STAGES.forEach((stage, i) => {
+  it('groups courses by year, kind and track', () => {
+    // 年级在前、通识课放最后；没有课程的大三不出现
+    expect(outline([])).toEqual([
+      ['freshman', '大一'],
+      ['sophomore', '大二'],
+      ['general', '选修与通识课'],
+    ])
+    // 通识课不分类别，直接挂在阶段下
+    expect(outline(['general'])).toEqual([
+      ['party', '中共党史'],
+      ['creativity', '创造性思维与创新方法'],
+    ])
+    expect(outline(['freshman'])).toEqual([
+      ['freshman/major', '专业课'],
+      ['freshman/basic', '基础课'],
+      ['freshman/language', '语言课'],
+      ['freshman/ideology', '思政课'],
+    ])
+    // 专业课再分软件 / 硬件
+    expect(outline(['freshman', 'major'])).toEqual([
+      ['freshman/major/software', '软件'],
+      ['freshman/major/hardware', '硬件'],
+    ])
+    const courses = (path: string[]) => dirNode(path.split('/'))?.children?.map((n) => n.key)
+    expect(courses('freshman/major/software')).toEqual(['ai-basics'])
+    expect(courses('freshman/major/hardware')).toEqual(['digital-circuit'])
+    expect(courses('sophomore/major/software')).toEqual([
+      'sophomore-os',
+      'sophomore-network',
+      'sophomore-db',
+      'sophomore-ds',
+      'sophomore-se-ruanguo',
+      'sophomore-java',
+    ])
+    expect(courses('sophomore/major/hardware')).toEqual([
+      'computer-organization',
+      'sophomore-analog',
+      'sophomore-digital',
+      'sophomore-semiconductor',
+      'sophomore-microfab',
+      'sophomore-ic-env',
+    ])
+    expect(courses('sophomore/basic')).toEqual([
+      'sophomore-discrete-2',
+      'sophomore-prob',
+      'sophomore-numerical-ruanguo',
+      'sophomore-mathphys-ruanguo',
+      'sophomore-math-cs',
+      'sophomore-physics-a2',
+      'sophomore-solid',
+      'sophomore-thermo',
+    ])
+    expect(courses('sophomore/language')).toEqual(['jp-3'])
+    expect(courses('sophomore/ideology')).toEqual(['marxism', 'sophomore-mao'])
+    // 军事理论、人工智能基础按实际上课的学期归大一
+    expect(courses('freshman/ideology')).toEqual(['military', 'history'])
+    expect(dirNode(['junior'])).toBeUndefined()
+  })
+
+  it('every directory lists its sub-groups first, then courses in ENTRIES order', () => {
+    // 根目录下一层是有课程的阶段；其余每个目录都按课程的 entryDir 找到
+    expect(outline([])).toEqual(
+      STAGES.filter((stage) => ENTRIES.some((e) => e.stage === stage.key)).map((s) => [
+        s.key,
+        s.name,
+      ]),
+    )
+    const directories = new Set(ENTRIES.map((entry) => entryDir(entry).join('/')))
+    for (const dir of directories) {
+      const level = dir ? dir.split('/') : []
+      const node = dirNode(level)!
+      const courses = ENTRIES.filter(
+        (entry) => entryHasContent(entry) && entryDir(entry).join('/') === dir,
+      )
+      // 直接挂在这个目录下的课程：entryDir 到这里就结束了（通识课没有类别、非专业课没有方向）
+      const loose = courses.filter((entry) => entryDir(entry).length === level.length)
+      // 子分组：阶段下是类别、类别下是方向，各按自己表里的顺序，没有课程的不出现
+      const groups = (level.length === 1 ? COURSE_KINDS : level.length === 2 ? TRACKS : [])
+        .filter((meta) => courses.some((entry) => entryDir(entry)[level.length] === meta.key))
+        .map((meta) => `${dir}/${meta.key}`)
       expect(
-        COURSE_TREE[i]?.children?.map((c) => c.key),
-        `stage ${stage.key} children order`,
-      ).toEqual(ENTRIES.filter((e) => e.stage === stage.key).map((e) => e.key))
+        node.children?.map((n) => n.key),
+        dir,
+      ).toEqual([...groups, ...loose.map((entry) => entry.key)])
+    }
+  })
+
+  it('dirNode walks the directory path and rejects unknown paths', () => {
+    // 某门课所在的目录 = 它的 entryDir，课程节点就在这个目录的下一层
+    for (const entry of ENTRIES) {
+      const dir = dirNode(entryDir(entry))
+      expect(dir?.key, entry.key).toBe(entryDir(entry).join('/'))
+      expect(
+        dir?.children?.some((n) => n.key === entry.key),
+        entry.key,
+      ).toBe(true)
+    }
+    expect(dirNode([])?.children).toBe(COURSE_TREE)
+    expect(dirNode(['sophomore', 'nope'])).toBeUndefined()
+    expect(dirNode(['freshman', 'basic', 'software'])).toBeUndefined()
+    expect(dirNode(['junior'])).toBeUndefined()
+  })
+
+  it('a paper leaf named after its course gets a distinct key', () => {
+    // 分类 key 与入口 key 都叫 sophomore-os：课程节点保留入口 key，题库叶子另起一个
+    const os = findNodeByKey('sophomore-os')!
+    expect(os.type).toBe('group')
+    expect(os.children?.map((n) => [n.key, n.category, n.label])).toEqual([
+      ['sophomore-os-ruanguo', 'sophomore-os-ruanguo', '操作系统（软国）'],
+      ['paper-sophomore-os', 'sophomore-os', '操作系统'],
+    ])
+    const jp3 = findNodeByKey('jp-3')!
+    expect(jp3.type).toBe('group')
+    expect(jp3.children?.find((n) => n.category === 'jp-3')).toMatchObject({
+      key: 'paper-jp-3',
+      label: '学习通期中',
     })
   })
 

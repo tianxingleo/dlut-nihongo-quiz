@@ -12,8 +12,10 @@
     # 用一个文件夹批量导入到**指定入口**（文件夹里多份 PDF 都挂到同一入口下）
     python pdf-ocr/7_import.py --folder .\\inbox --entry "英语四级" --entry-key english-cet4 --entry-icon 英
 
-    # 新建入口（一门新课）时必须给培养阶段；--entry-stage 接受阶段 key 或中文显示名：
-    python pdf-ocr/7_import.py --folder .\\inbox --entry "大学英语3" --entry-key sophomore-english-3 --entry-stage sophomore
+    # 新建入口（一门新课）时必须给培养阶段，不是通识课的还要给课程类别（专业课再给方向）；
+    # 这几个参数都接受 key 或中文显示名：
+    python pdf-ocr/7_import.py --folder .\\inbox --entry "大学英语3" --entry-key sophomore-english-3 --entry-stage sophomore --entry-kind basic
+    python pdf-ocr/7_import.py --folder .\\inbox --entry "编译原理" --entry-key sophomore-compilers --entry-stage 大二 --entry-kind 专业课 --entry-track 软件
 
     # 先看计划不跑（打印每个 PDF 的分类名与要执行的步骤）
     python pdf-ocr/7_import.py --folder .\\inbox --dry-run
@@ -34,7 +36,8 @@
   * 入口名默认 = **文件夹名**；`--entry` 可覆盖。
   * `--entry-key` 不填时由入口名推（只用 a-z 0-9 -；中文名推不出来时必须显式给）。
   * 入口还不存在（新课）时必须给 `--entry-stage`（培养阶段，见 `src/config/stages.ts`）；
-    入口已存在时可不给（阶段跟着入口走）。
+    阶段不是通识时还必须给 `--entry-kind`（课程类别，见 `src/config/courseKinds.ts`），
+    专业课再给 `--entry-track`（软件 / 硬件）。入口已存在时可不给（阶段和类别都跟着入口走）。
   * 每个 PDF 一张试卷：卡片标题默认 = **PDF 文件名**（去扩展名）；`--paper-prefix` 可加前缀。
   * 分类名（= `data/raw/<分类名>/` + `public/<分类名>-question-bank.json` 的 key）默认
     `<entry-key>-<序号>`，可用 `--category-prefix` 换前缀。
@@ -239,6 +242,10 @@ def import_one(row: dict, opts: argparse.Namespace, first: bool) -> int:
                 argv += ["--entry-desc", opts.entry_desc]
             if opts.entry_stage:
                 argv += ["--entry-stage", opts.entry_stage]
+            if opts.entry_kind:
+                argv += ["--entry-kind", opts.entry_kind]
+            if opts.entry_track:
+                argv += ["--entry-track", opts.entry_track]
             if opts.no_build:
                 argv.append("--no-build")
             if opts.no_verify:
@@ -319,7 +326,16 @@ def main() -> int:
     parser.add_argument(
         "--entry-stage",
         help="新入口所属的培养阶段（新建入口时必填，入口已存在可不给）。"
-        "接受阶段 key 或中文显示名，如 sophomore / 大二基础必修",
+        "接受阶段 key 或中文显示名，如 sophomore / 大二",
+    )
+    parser.add_argument(
+        "--entry-kind",
+        help="新入口的课程类别（新建入口且阶段不是通识时必填，入口已存在可不给）。"
+        "接受类别 key 或中文显示名，如 major / 专业课",
+    )
+    parser.add_argument(
+        "--entry-track",
+        help="专业课的方向（--entry-kind major 时必填）。接受方向 key 或中文显示名，如 software / 软件",
     )
     parser.add_argument("--paper-prefix", default="", help="卡片标题前缀（默认空，标题就是文件名）")
     parser.add_argument(
