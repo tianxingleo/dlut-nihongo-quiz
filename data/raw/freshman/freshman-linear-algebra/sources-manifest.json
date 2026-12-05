@@ -8,7 +8,7 @@
    "id": "uxhiwmqhy8mx",
    "size": 5892168,
    "local": "data\\downloads\\freshman\\线性代数与解析几何\\25dwj各章线代练习题.zip",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/2020-线代-期末题.pdf",
@@ -32,7 +32,7 @@
    "id": "3aw4qzd2j21a",
    "size": 256207,
    "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\2021线性代数期末.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/2022线性代数期末.pdf",
@@ -40,7 +40,7 @@
    "id": "39qsxwd2jfee",
    "size": 1226861,
    "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\2022线性代数期末.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/2023线性代数期末.pdf",
@@ -48,7 +48,7 @@
    "id": "3ah5cfd2ja98",
    "size": 605913,
    "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\2023线性代数期末.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/2024线代期末.pdf",
@@ -64,7 +64,7 @@
    "id": "hnt2dr9via8a",
    "size": 1362791,
    "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\期末真题.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/期末考试合集   线性代数11121~18191.pdf",
@@ -208,7 +208,7 @@
    "id": "p5hkthjm59au",
    "size": 2048180,
    "local": "data\\downloads\\freshman\\线性代数与解析几何\\exam\\线性代数.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/exam/线性代数2020年考题.pdf",
@@ -451,6 +451,78 @@
    "status": "blocked-skipped"
   },
   {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/ppt_2025_张旭/1-x第1章习题.pdf",
+   "name": "1-x第1章习题.pdf",
+   "id": "ymfpnckhvd8f",
+   "size": 699444,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\ppt_2025_张旭\\1-x第1章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/ppt_2025_张旭/2-a_2-2节习题.pdf",
+   "name": "2-a_2-2节习题.pdf",
+   "id": "yjp8wqkhu8m4",
+   "size": 483739,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\ppt_2025_张旭\\2-a_2-2节习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/ppt_2025_张旭/2-b_2-3和2-4节习题.pdf",
+   "name": "2-b_2-3和2-4节习题.pdf",
+   "id": "yjkf2tkhu4zg",
+   "size": 550072,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\ppt_2025_张旭\\2-b_2-3和2-4节习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/ppt_2025_张旭/3-x第3章习题.pdf",
+   "name": "3-x第3章习题.pdf",
+   "id": "zgk8zykhtnez",
+   "size": 584474,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\ppt_2025_张旭\\3-x第3章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/ppt_2025_张旭/5-x第5章习题.pdf",
+   "name": "5-x第5章习题.pdf",
+   "id": "zevf4qkhsjce",
+   "size": 443379,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\ppt_2025_张旭\\5-x第5章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/ppt_2025_张旭/6-x第6章习题.pdf",
+   "name": "6-x第6章习题.pdf",
+   "id": "zfidzgkhs6yx",
+   "size": 456275,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\ppt_2025_张旭\\6-x第6章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/ppt_2025_张旭/7-x第7章习题.pdf",
+   "name": "7-x第7章习题.pdf",
+   "id": "yu9i65khzqf2",
+   "size": 289205,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\ppt_2025_张旭\\7-x第7章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/ppt_2025_张旭/8-x第8章习题.pdf",
+   "name": "8-x第8章习题.pdf",
+   "id": "yva2uakhz7xx",
+   "size": 561631,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\ppt_2025_张旭\\8-x第8章习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/ppt_2025_张旭/9-x第9章习题.pdf",
+   "name": "9-x第9章习题.pdf",
+   "id": "ysakpdkhyrea",
+   "size": 294568,
+   "local": "data\\downloads\\freshman\\线性代数与解析几何\\ppt_2025_张旭\\9-x第9章习题.pdf",
+   "status": "downloaded"
+  },
+  {
    "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代上机作业2022.pdf",
    "name": "线代上机作业2022.pdf",
    "id": "uajnkm982v38",
@@ -464,7 +536,7 @@
    "id": "gzxswf9wdnuu",
    "size": 23740309,
    "local": "data\\downloads\\freshman\\线性代数与解析几何\\线代第二次过程考核题库！.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/线性代数与解析几何/线代课本习题答案/第1章习题答案.doc",

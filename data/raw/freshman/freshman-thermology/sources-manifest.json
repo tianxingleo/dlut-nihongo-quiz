@@ -1,0 +1,38 @@
+{
+ "course": "热学",
+ "key": "freshman-thermology",
+ "files": [
+  {
+   "path": "/00课程资料/01大一基础必修课程/热学/热学 (1).jpg",
+   "name": "热学 (1).jpg",
+   "id": "2ynark8g3gp4",
+   "size": 147335,
+   "local": "data\\downloads\\freshman\\热学\\热学 (1).jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/热学/热学 (2).jpg",
+   "name": "热学 (2).jpg",
+   "id": "2x2ecf8g3aay",
+   "size": 312084,
+   "local": "data\\downloads\\freshman\\热学\\热学 (2).jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/热学/热学 (3).jpg",
+   "name": "热学 (3).jpg",
+   "id": "2y72ar8g3pf6",
+   "size": 311131,
+   "local": "data\\downloads\\freshman\\热学\\热学 (3).jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/热学/热学(1)_202506121149_10346.pdf",
+   "name": "热学(1)_202506121149_10346.pdf",
+   "id": "2ygjfk8g3j8c",
+   "size": 1326006,
+   "local": "data\\downloads\\freshman\\热学\\热学(1)_202506121149_10346.pdf",
+   "status": "downloaded"
+  }
+ ]
+}

@@ -24,7 +24,7 @@
    "id": "8i71upuuyt3y",
    "size": 519717,
    "local": "data\\downloads\\freshman\\大学物理A1\\exam\\大物期末\\2024大物期末.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/大学物理A1/exam/大物期末/2025年大物A1期末-答案.pdf",
@@ -32,7 +32,7 @@
    "id": "fecn9k7te4d6",
    "size": 411249,
    "local": "data\\downloads\\freshman\\大学物理A1\\exam\\大物期末\\2025年大物A1期末-答案.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/大学物理A1/exam/大物期末/2025年大物A1期末.pdf",
@@ -40,7 +40,7 @@
    "id": "rnw3c83zyc8v",
    "size": 338292,
    "local": "data\\downloads\\freshman\\大学物理A1\\exam\\大物期末\\2025年大物A1期末.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/大学物理A1/exam/大物期末/IMG_20210619_171353.jpg",
@@ -280,7 +280,7 @@
    "id": "66g8phjaetuv",
    "size": 13486357,
    "local": "data\\downloads\\freshman\\大学物理A1\\exam\\大物期末\\exam_2023_答案.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/大学物理A1/exam/大物期末/大学物理2012 - 2016.pdf",
@@ -296,7 +296,7 @@
    "id": "2ths8f86h39u",
    "size": 853489,
    "local": "data\\downloads\\freshman\\大学物理A1\\exam\\大物期末\\大连理工_2023_大物A1（主校区）_烧鸡.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/大学物理A1/exam/大物期末/大连理工_2024_大物A1_烧鸡.pdf",
@@ -304,7 +304,7 @@
    "id": "ykirth7jnuix",
    "size": 851001,
    "local": "data\\downloads\\freshman\\大学物理A1\\exam\\大物期末\\大连理工_2024_大物A1_烧鸡.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/大学物理A1/exam/大物期末/大连理工_2025_大物A1_烧鸡.pdf",
@@ -312,7 +312,7 @@
    "id": "2t85fs86h75r",
    "size": 351183,
    "local": "data\\downloads\\freshman\\大学物理A1\\exam\\大物期末\\大连理工_2025_大物A1_烧鸡.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/大学物理A1/exam/大物期末/概率论 26年考题.docx",
@@ -320,7 +320,7 @@
    "id": "r7pgyp2i82tv",
    "size": 17904,
    "local": "data\\downloads\\freshman\\大学物理A1\\exam\\大物期末\\概率论 26年考题.docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/01大一基础必修课程/大学物理A1/hw/15   大物—平时作业答案  015.pdf",
@@ -457,6 +457,54 @@
    "size": 75193,
    "local": "data\\downloads\\freshman\\大学物理A1\\hw\\课堂练习题\\4月8日波动练习题.docx",
    "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/大学物理A1/单元检测（秦福文老师）/第一章.docx",
+   "name": "第一章.docx",
+   "id": "3y1eihsy5cvh",
+   "size": 615909,
+   "local": "data\\downloads\\freshman\\大学物理A1\\单元检测（秦福文老师）\\第一章.docx",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/大学物理A1/单元检测（秦福文老师）/第三章.png",
+   "name": "第三章.png",
+   "id": "38wmmkiaghww",
+   "size": 510982,
+   "local": "data\\downloads\\freshman\\大学物理A1\\单元检测（秦福文老师）\\第三章.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/大学物理A1/单元检测（秦福文老师）/第二章.png",
+   "name": "第二章.png",
+   "id": "3eddkviaaf3c",
+   "size": 314850,
+   "local": "data\\downloads\\freshman\\大学物理A1\\单元检测（秦福文老师）\\第二章.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/大学物理A1/单元检测（秦福文老师）/第五章.png",
+   "name": "第五章.png",
+   "id": "36st2ziafkgu",
+   "size": 422152,
+   "local": "data\\downloads\\freshman\\大学物理A1\\单元检测（秦福文老师）\\第五章.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/大学物理A1/单元检测（秦福文老师）/第六章.png",
+   "name": "第六章.png",
+   "id": "6zagqqiakrk8",
+   "size": 331196,
+   "local": "data\\downloads\\freshman\\大学物理A1\\单元检测（秦福文老师）\\第六章.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/大学物理A1/单元检测（秦福文老师）/第四章.png",
+   "name": "第四章.png",
+   "id": "6ty2tqiahikf",
+   "size": 365854,
+   "local": "data\\downloads\\freshman\\大学物理A1\\单元检测（秦福文老师）\\第四章.png",
+   "status": "downloaded"
   }
  ]
 }

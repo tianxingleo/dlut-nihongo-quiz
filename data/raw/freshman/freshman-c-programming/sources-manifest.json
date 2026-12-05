@@ -1,0 +1,990 @@
+{
+ "course": "程序设计基础与C程序设计",
+ "key": "freshman-c-programming",
+ "files": [
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/2023C语言双语阶段测试.pdf",
+   "name": "2023C语言双语阶段测试.pdf",
+   "id": "ti22yk97fxij",
+   "size": 205753,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\2023C语言双语阶段测试.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/2023C语言阶段测试.pdf",
+   "name": "2023C语言阶段测试.pdf",
+   "id": "sa56gu973nzh",
+   "size": 282028,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\2023C语言阶段测试.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/2023C语言阶段测试答案.pdf",
+   "name": "2023C语言阶段测试答案.pdf",
+   "id": "s93jak9735hi",
+   "size": 318286,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\2023C语言阶段测试答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/C语言期末复习资料.doc",
+   "name": "C语言期末复习资料.doc",
+   "id": "s5vewz974ry5",
+   "size": 714240,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\C语言期末复习资料.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/c语言考试题型及例题讲解2025(1).doc",
+   "name": "c语言考试题型及例题讲解2025(1).doc",
+   "id": "p987z2vycf2r",
+   "size": 351232,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\c语言考试题型及例题讲解2025(1).doc",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_2024_期末/24级软院C语言一考真题.pdf",
+   "name": "24级软院C语言一考真题.pdf",
+   "id": "tusa364nuhk9",
+   "size": 4477821,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_2024_期末\\24级软院C语言一考真题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/1_C语言程序设计复习题（修订）.pdf",
+   "name": "1_C语言程序设计复习题（修订）.pdf",
+   "id": "qu6c5iz2n4xn",
+   "size": 388259,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\1_C语言程序设计复习题（修订）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/2016高级语言程序设计期末答案.doc",
+   "name": "2016高级语言程序设计期末答案.doc",
+   "id": "qzu7f5z2pwg9",
+   "size": 64000,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\2016高级语言程序设计期末答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/2017高级程序语言期末试题.pdf",
+   "name": "2017高级程序语言期末试题.pdf",
+   "id": "qsup52z2peyw",
+   "size": 2300235,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\2017高级程序语言期末试题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/2020秋_C语言程序设计(医学院)_A卷-附答案.pdf",
+   "name": "2020秋_C语言程序设计(医学院)_A卷-附答案.pdf",
+   "id": "q8nwywz2c2xx",
+   "size": 578726,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\2020秋_C语言程序设计(医学院)_A卷-附答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/2021C语言程序设计期末答案.docx",
+   "name": "2021C语言程序设计期末答案.docx",
+   "id": "q52w4sz2d7uj",
+   "size": 24883,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\2021C语言程序设计期末答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/2021秋_C语言程序设计(医学院)_A卷.pdf",
+   "name": "2021秋_C语言程序设计(医学院)_A卷.pdf",
+   "id": "q231ffz29rc6",
+   "size": 403814,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\2021秋_C语言程序设计(医学院)_A卷.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/2022春_C语言程序设计(医学院)_A卷-答案.pdf",
+   "name": "2022春_C语言程序设计(医学院)_A卷-答案.pdf",
+   "id": "q3kn6gz29hnj",
+   "size": 332170,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\2022春_C语言程序设计(医学院)_A卷-答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/2022春_C语言程序设计(医学院)_A卷.pdf",
+   "name": "2022春_C语言程序设计(医学院)_A卷.pdf",
+   "id": "q2rx38z2a1z8",
+   "size": 330426,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\2022春_C语言程序设计(医学院)_A卷.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/21_C_期末_无高亮版(1).pdf",
+   "name": "21_C_期末_无高亮版(1).pdf",
+   "id": "qfi3cnz2gx3f",
+   "size": 1157124,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\21_C_期末_无高亮版(1).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/21_C_期末_高亮版.pdf",
+   "name": "21_C_期末_高亮版.pdf",
+   "id": "qm69n2z2hqch",
+   "size": 1168899,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\21_C_期末_高亮版.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/2_C语言程序设计复习题答案（修订）.pdf",
+   "name": "2_C语言程序设计复习题答案（修订）.pdf",
+   "id": "qem39dz2hdd5",
+   "size": 184141,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\2_C语言程序设计复习题答案（修订）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/北航C语言小测验.pdf",
+   "name": "北航C语言小测验.pdf",
+   "id": "qafcqjz2evta",
+   "size": 559841,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\北航C语言小测验.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2014-2015-1学期/2014~2015_1C试题(A卷).doc",
+   "name": "2014~2015_1C试题(A卷).doc",
+   "id": "95y97sdssraq",
+   "size": 115712,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2014-2015-1学期\\2014~2015_1C试题(A卷).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2014-2015-1学期/2014~2015_1C试题答案(A卷).doc",
+   "name": "2014~2015_1C试题答案(A卷).doc",
+   "id": "dt3zeqdsvhj9",
+   "size": 55296,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2014-2015-1学期\\2014~2015_1C试题答案(A卷).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2014-2015-2学期/2014~2015_2C试题(A卷).doc",
+   "name": "2014~2015_2C试题(A卷).doc",
+   "id": "duan6ndsvvz3",
+   "size": 111616,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2014-2015-2学期\\2014~2015_2C试题(A卷).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2014-2015-2学期/2014~2015_2C试题答案(A卷).doc",
+   "name": "2014~2015_2C试题答案(A卷).doc",
+   "id": "dt6g4edsvk89",
+   "size": 55296,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2014-2015-2学期\\2014~2015_2C试题答案(A卷).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2015-2016-2学期/15-16-2C试题(A卷).doc",
+   "name": "15-16-2C试题(A卷).doc",
+   "id": "98fx6ndsugmm",
+   "size": 100864,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2015-2016-2学期\\15-16-2C试题(A卷).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2015-2016-2学期/15~16-2C试题答案(A卷).doc",
+   "name": "15~16-2C试题答案(A卷).doc",
+   "id": "98xpa3dsu7vt",
+   "size": 64000,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2015-2016-2学期\\15~16-2C试题答案(A卷).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2016-2017-1学期/2016~2017_1C试题(A卷).doc",
+   "name": "2016~2017_1C试题(A卷).doc",
+   "id": "981fhddsujc7",
+   "size": 83968,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2016-2017-1学期\\2016~2017_1C试题(A卷).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2016-2017-1学期/2016~2017_1C试题答案(A卷).doc",
+   "name": "2016~2017_1C试题答案(A卷).doc",
+   "id": "rh2i24dv6aks",
+   "size": 57856,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2016-2017-1学期\\2016~2017_1C试题答案(A卷).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2016-2017-2学期/2017-2018-1学期/2017-2018-1-C语言期末试题A.doc",
+   "name": "2017-2018-1-C语言期末试题A.doc",
+   "id": "rfemgudv59m2",
+   "size": 122368,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2016-2017-2学期\\2017-2018-1学期\\2017-2018-1-C语言期末试题A.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2016-2017-2学期/2017-2018-1学期/2017-2018-1-C语言期末试题答案A.doc",
+   "name": "2017-2018-1-C语言期末试题答案A.doc",
+   "id": "rfwcv9dv51vd",
+   "size": 62464,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2016-2017-2学期\\2017-2018-1学期\\2017-2018-1-C语言期末试题答案A.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2017-2018-2学期/2017-2018-2-C语言期末试题A.docx",
+   "name": "2017-2018-2-C语言期末试题A.docx",
+   "id": "rgr65cdv5m5i",
+   "size": 60640,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2017-2018-2学期\\2017-2018-2-C语言期末试题A.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2017-2018-2学期/2017-2018-2-C语言期末试题答案A.doc",
+   "name": "2017-2018-2-C语言期末试题答案A.doc",
+   "id": "r5vsyxdv8dec",
+   "size": 68096,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2017-2018-2学期\\2017-2018-2-C语言期末试题答案A.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2018-19-2-c语言期末试卷a答案.docx",
+   "name": "2018-19-2-c语言期末试卷a答案.docx",
+   "id": "dwqzykdswswy",
+   "size": 29437,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2018-19-2-c语言期末试卷a答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2018-19-2-c语言期末试卷a试卷.docx",
+   "name": "2018-19-2-c语言期末试卷a试卷.docx",
+   "id": "dwkcmndswr5i",
+   "size": 50335,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2018-19-2-c语言期末试卷a试卷.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2018-2019-1-C语言期末试卷A卷.docx",
+   "name": "2018-2019-1-C语言期末试卷A卷.docx",
+   "id": "dj82fmdszhec",
+   "size": 51126,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2018-2019-1-C语言期末试卷A卷.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2018-2019-1-C语言期末试卷A卷答案 .doc",
+   "name": "2018-2019-1-C语言期末试卷A卷答案 .doc",
+   "id": "djqijidsz8ry",
+   "size": 80896,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2018-2019-1-C语言期末试卷A卷答案 .doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2018-2019-1学期/2018-2019-1-C语言期末试卷A卷.docx",
+   "name": "2018-2019-1-C语言期末试卷A卷.docx",
+   "id": "r45uqkdv88s1",
+   "size": 51914,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2018-2019-1学期\\2018-2019-1-C语言期末试卷A卷.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2018-2019-1学期/2018-2019-1-C语言期末试卷A卷答案 .doc",
+   "name": "2018-2019-1-C语言期末试卷A卷答案 .doc",
+   "id": "r6ugtadv8y78",
+   "size": 80896,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2018-2019-1学期\\2018-2019-1-C语言期末试卷A卷答案 .doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2018-2019-2学期/2018-19-2-c语言期末试卷a答案.docx",
+   "name": "2018-19-2-c语言期末试卷a答案.docx",
+   "id": "r22jgcdv7cki",
+   "size": 29437,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2018-2019-2学期\\2018-19-2-c语言期末试卷a答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2018-2019-2学期/2018-19-2-c语言期末试卷a试卷.docx",
+   "name": "2018-19-2-c语言期末试卷a试卷.docx",
+   "id": "r2jtd4dv73uy",
+   "size": 50335,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2018-2019-2学期\\2018-19-2-c语言期末试卷a试卷.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2019-2020-1学期/2019-2020秋季期末c语言a.docx",
+   "name": "2019-2020秋季期末c语言a.docx",
+   "id": "r4zar4dv7x61",
+   "size": 48691,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2019-2020-1学期\\2019-2020秋季期末c语言a.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2019-2020-1学期/2019-2020秋季期末c语言a答案.docx",
+   "name": "2019-2020秋季期末c语言a答案.docx",
+   "id": "r3hmwgdv7pfu",
+   "size": 22998,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2019-2020-1学期\\2019-2020秋季期末c语言a答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2020-2021-1c语言补考试卷.docx",
+   "name": "2020-2021-1c语言补考试卷.docx",
+   "id": "dk6g5idszzy5",
+   "size": 61532,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2020-2021-1c语言补考试卷.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2020-2021-1c语言补考试卷（答案）.docx",
+   "name": "2020-2021-1c语言补考试卷（答案）.docx",
+   "id": "dkj5u8dszq7c",
+   "size": 35162,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2020-2021-1c语言补考试卷（答案）.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2020-2021-1期末c语言a.docx",
+   "name": "2020-2021-1期末c语言a.docx",
+   "id": "dz34tfdsyggi",
+   "size": 51780,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2020-2021-1期末c语言a.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2020-2021-1期末c语言a答案.docx",
+   "name": "2020-2021-1期末c语言a答案.docx",
+   "id": "dzjv3vdsy7qq",
+   "size": 31545,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2020-2021-1期末c语言a答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2020-2021-1期末c语言b.docx",
+   "name": "2020-2021-1期末c语言b.docx",
+   "id": "die9ppdsyx2f",
+   "size": 50825,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2020-2021-1期末c语言b.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2020-2021-1期末c语言b答案.docx",
+   "name": "2020-2021-1期末c语言b答案.docx",
+   "id": "diw89ddsypa4",
+   "size": 31067,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2020-2021-1期末c语言b答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2021-2022-1期末c语言试卷A.pdf",
+   "name": "2021-2022-1期末c语言试卷A.pdf",
+   "id": "96a1a7dstfjt",
+   "size": 382812,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2021-2022-1期末c语言试卷A.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2021-2022-1期末c语言试卷A答案.pdf",
+   "name": "2021-2022-1期末c语言试卷A答案.pdf",
+   "id": "96stp2dst6th",
+   "size": 224353,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2021-2022-1期末c语言试卷A答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2022-2023-1C语言期末试卷.pdf",
+   "name": "2022-2023-1C语言期末试卷.pdf",
+   "id": "97dr32dstw1p",
+   "size": 311221,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2022-2023-1C语言期末试卷.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_其他学校/河海大学_C语言期末考试试卷（2014-2022）/2022-2023-1C语言期末试卷答案.pdf",
+   "name": "2022-2023-1C语言期末试卷答案.pdf",
+   "id": "97vhzqdstn9v",
+   "size": 267347,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_其他学校\\河海大学_C语言期末考试试卷（2014-2022）\\2022-2023-1C语言期末试卷答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/10章概念题.doc",
+   "name": "10章概念题.doc",
+   "id": "u8v2uuefwsrm",
+   "size": 31232,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\10章概念题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/10章概念题（1）.doc",
+   "name": "10章概念题（1）.doc",
+   "id": "u84fafefwwmx",
+   "size": 32256,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\10章概念题（1）.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/10章概念题（2）.doc",
+   "name": "10章概念题（2）.doc",
+   "id": "u6cazwefw2hs",
+   "size": 33792,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\10章概念题（2）.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/11章概念题.doc",
+   "name": "11章概念题.doc",
+   "id": "u5knpgefw6dd",
+   "size": 88576,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\11章概念题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/56章概念题.doc",
+   "name": "56章概念题.doc",
+   "id": "u5uidhefwa8g",
+   "size": 32768,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\56章概念题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/7章概念题.doc",
+   "name": "7章概念题.doc",
+   "id": "ucxvy2efv978",
+   "size": 33280,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\7章概念题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/8章概念题.doc",
+   "name": "8章概念题.doc",
+   "id": "uc78n5efve39",
+   "size": 40960,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\8章概念题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/9章概念题.doc",
+   "name": "9章概念题.doc",
+   "id": "u5d7rtefwiyf",
+   "size": 35840,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\9章概念题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/9章概念题（1）.doc",
+   "name": "9章概念题（1）.doc",
+   "id": "u8m6wpefwnvq",
+   "size": 35328,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\9章概念题（1）.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/CH8 习题.doc",
+   "name": "CH8 习题.doc",
+   "id": "upawzvefn6v3",
+   "size": 89088,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\CH8 习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/Ch13练习.doc",
+   "name": "Ch13练习.doc",
+   "id": "unjjqdefnazh",
+   "size": 36864,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\Ch13练习.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/Ch6 习题(1).doc",
+   "name": "Ch6 习题(1).doc",
+   "id": "up39piefn2r6",
+   "size": 62464,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\Ch6 习题(1).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/C语言期末复习资料.doc",
+   "name": "C语言期末复习资料.doc",
+   "id": "urn1grefnshn",
+   "size": 714240,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\C语言期末复习资料.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/C语言样题（一）.docx",
+   "name": "C语言样题（一）.docx",
+   "id": "urtq5nefnxms",
+   "size": 21238,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\C语言样题（一）.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/单选题.doc",
+   "name": "单选题.doc",
+   "id": "u53v1sefwf42",
+   "size": 714240,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\单选题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第1-2章出题知识点.doc",
+   "name": "第1-2章出题知识点.doc",
+   "id": "uqa9u5efppey",
+   "size": 46080,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第1-2章出题知识点.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第1章习题.doc",
+   "name": "第1章习题.doc",
+   "id": "ujyzftefpuim",
+   "size": 74240,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第1章习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第2章习题.doc",
+   "name": "第2章习题.doc",
+   "id": "uj7mryefpyni",
+   "size": 61952,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第2章习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第3章习题.doc",
+   "name": "第3章习题.doc",
+   "id": "uqqs68efp7wd",
+   "size": 35840,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第3章习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第3章出题知识点.doc",
+   "name": "第3章出题知识点.doc",
+   "id": "urh52hefp3sf",
+   "size": 49664,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第3章出题知识点.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第4章习题.doc",
+   "name": "第4章习题.doc",
+   "id": "uq8t79efpg8y",
+   "size": 52224,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第4章习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第4章出题知识点.doc",
+   "name": "第4章出题知识点.doc",
+   "id": "uqia7eefpc36",
+   "size": 30208,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第4章出题知识点.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第5章习题.doc",
+   "name": "第5章习题.doc",
+   "id": "uigm46efqkc4",
+   "size": 55296,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第5章习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第6章习题1.doc",
+   "name": "第6章习题1.doc",
+   "id": "umvpx3efqvka",
+   "size": 37888,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第6章习题1.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第6章习题2.doc",
+   "name": "第6章习题2.doc",
+   "id": "um4ahhefqzqc",
+   "size": 37888,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第6章习题2.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第6章出题知识点.doc",
+   "name": "第6章出题知识点.doc",
+   "id": "umq8a5efqqg5",
+   "size": 47104,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第6章出题知识点.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第6章字符数组程序题.doc",
+   "name": "第6章字符数组程序题.doc",
+   "id": "ujdxthefq4ur",
+   "size": 20480,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第6章字符数组程序题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第7章选择题.doc",
+   "name": "第7章选择题.doc",
+   "id": "uimjmcefq8yi",
+   "size": 43520,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第7章选择题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第8章出题知识点.doc",
+   "name": "第8章出题知识点.doc",
+   "id": "ui5tjiefqh7r",
+   "size": 43008,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第8章出题知识点.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第8章程序题.doc",
+   "name": "第8章程序题.doc",
+   "id": "uix6pjefqd3x",
+   "size": 26112,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第8章程序题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第8章选择题.doc",
+   "name": "第8章选择题.doc",
+   "id": "ukdcg9efrmfc",
+   "size": 102400,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第8章选择题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第9章出题知识点.doc",
+   "name": "第9章出题知识点.doc",
+   "id": "ufiv35efrsjf",
+   "size": 35840,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第9章出题知识点.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题1/第9章选择题.doc",
+   "name": "第9章选择题.doc",
+   "id": "ufsgigefrwp1",
+   "size": 60928,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题1\\第9章选择题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第一章/第一二章出题知识点.doc",
+   "name": "第一二章出题知识点.doc",
+   "id": "pgnd49efaga2",
+   "size": 44032,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第一章\\第一二章出题知识点.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第一章/第一章 习题.doc",
+   "name": "第一章 习题.doc",
+   "id": "p9utc4efckh3",
+   "size": 72704,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第一章\\第一章 习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第一章/第一章 习题答案.doc",
+   "name": "第一章 习题答案.doc",
+   "id": "p91ekvefcrm8",
+   "size": 28160,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第一章\\第一章 习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第七章/第七章 函数调用(7.4～7.6).doc",
+   "name": "第七章 函数调用(7.4～7.6).doc",
+   "id": "p71kayeffqix",
+   "size": 31232,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第七章\\第七章 函数调用(7.4～7.6).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第七章/第七章 函数调用（7.1～7.3）.doc",
+   "name": "第七章 函数调用（7.1～7.3）.doc",
+   "id": "p7q52keffjeq",
+   "size": 25600,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第七章\\第七章 函数调用（7.1～7.3）.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第七章/第七章 函数调用（7.8～7.11）.doc",
+   "name": "第七章 函数调用（7.8～7.11）.doc",
+   "id": "p2sz8seffuni",
+   "size": 28672,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第七章\\第七章 函数调用（7.8～7.11）.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第七章/第七章 答案-- 函数调用（7.1～7.3）.doc",
+   "name": "第七章 答案-- 函数调用（7.1～7.3）.doc",
+   "id": "p65iz2efea8e",
+   "size": 24576,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第七章\\第七章 答案-- 函数调用（7.1～7.3）.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第七章/第七章 答案--函数调用_（7.8-7.11）.doc",
+   "name": "第七章 答案--函数调用_（7.8-7.11）.doc",
+   "id": "p5wwpcefefdd",
+   "size": 29696,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第七章\\第七章 答案--函数调用_（7.8-7.11）.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第七章/第七章_上机编程题目.doc",
+   "name": "第七章_上机编程题目.doc",
+   "id": "p2jc39effysr",
+   "size": 22016,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第七章\\第七章_上机编程题目.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第三章/第三章 习题.doc",
+   "name": "第三章 习题.doc",
+   "id": "p9j4iwefchds",
+   "size": 31232,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第三章\\第三章 习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第三章/第三章 习题答案.doc",
+   "name": "第三章 习题答案.doc",
+   "id": "pc8wpfefdmed",
+   "size": 27648,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第三章\\第三章 习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第三章/第三章 出题知识点.doc",
+   "name": "第三章 出题知识点.doc",
+   "id": "paahimefcd8w",
+   "size": 49664,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第三章\\第三章 出题知识点.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第九章/第九章 结构体习题.doc",
+   "name": "第九章 结构体习题.doc",
+   "id": "p7i6u1effgg2",
+   "size": 63488,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第九章\\第九章 结构体习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第九章/第九章 结构体出题知识点.doc",
+   "name": "第九章 结构体出题知识点.doc",
+   "id": "p88f5geffc58",
+   "size": 35840,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第九章\\第九章 结构体出题知识点.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第二章/第二章 习题.doc",
+   "name": "第二章 习题.doc",
+   "id": "pa2wv8efc84m",
+   "size": 37888,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第二章\\第二章 习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第二章/第二章 答案.doc",
+   "name": "第二章 答案.doc",
+   "id": "pas8wfefc4zq",
+   "size": 45568,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第二章\\第二章 答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第五章/第5章  数据类型与输入输出.docx",
+   "name": "第5章  数据类型与输入输出.docx",
+   "id": "pda152efd53s",
+   "size": 19843,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第五章\\第5章  数据类型与输入输出.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第五章/第五章 习题.doc",
+   "name": "第五章 习题.doc",
+   "id": "pcts4refdeck",
+   "size": 54272,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第五章\\第五章 习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第五章/第五章 答案.doc",
+   "name": "第五章 答案.doc",
+   "id": "pd2e2yefd97p",
+   "size": 54784,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第五章\\第五章 答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第八章/第八章 习题-最终.doc",
+   "name": "第八章 习题-最终.doc",
+   "id": "p8h22jeff71c",
+   "size": 70144,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第八章\\第八章 习题-最终.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第八章/第八章 出题知识点.doc",
+   "name": "第八章 出题知识点.doc",
+   "id": "p89pvgeff3wc",
+   "size": 43008,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第八章\\第八章 出题知识点.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第六章/数组1 习题.doc",
+   "name": "数组1 习题.doc",
+   "id": "p8yhm5efexvz",
+   "size": 29696,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第六章\\数组1 习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第六章/数组2 习题.doc",
+   "name": "数组2 习题.doc",
+   "id": "p6prdvefe2z3",
+   "size": 37888,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第六章\\数组2 习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第六章/数组3 习题.doc",
+   "name": "数组3 习题.doc",
+   "id": "p6e4idefe642",
+   "size": 39424,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第六章\\数组3 习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第六章/第六章 数组一答案.doc",
+   "name": "第六章 数组一答案.doc",
+   "id": "p573snefetrs",
+   "size": 28160,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第六章\\第六章 数组一答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第六章/第六章 数组三 习题答案.doc",
+   "name": "第六章 数组三 习题答案.doc",
+   "id": "p5fps9efepmn",
+   "size": 21504,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第六章\\第六章 数组三 习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第六章/第六章 数组二答案.doc",
+   "name": "第六章 数组二答案.doc",
+   "id": "p5m9dqefeihh",
+   "size": 27136,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第六章\\第六章 数组二答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第十章/第十章练习.doc",
+   "name": "第十章练习.doc",
+   "id": "p1dq9hefgmmw",
+   "size": 38400,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第十章\\第十章练习.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第四章/第四章 习题.doc",
+   "name": "第四章 习题.doc",
+   "id": "p6v9uvefdwu7",
+   "size": 52224,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第四章\\第四章 习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第四章/第四章 习题答案.doc",
+   "name": "第四章 习题答案.doc",
+   "id": "pdknwmefd1yv",
+   "size": 28672,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第四章\\第四章 习题答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/各章出题点/习题2/第四章/第四章 出题知识点.doc",
+   "name": "第四章 出题知识点.doc",
+   "id": "pcf4tdefdsq2",
+   "size": 30208,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\各章出题点\\习题2\\第四章\\第四章 出题知识点.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/指针与数组详解.txt",
+   "name": "指针与数组详解.txt",
+   "id": "unee4nefnndj",
+   "size": 8593,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\指针与数组详解.txt",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/数组习题(2).doc",
+   "name": "数组习题(2).doc",
+   "id": "u7rngiefx3ei",
+   "size": 49152,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\数组习题(2).doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/第11章指针习题.doc",
+   "name": "第11章指针习题.doc",
+   "id": "u2i4ezefxpsz",
+   "size": 124928,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\第11章指针习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/第7章习题.doc",
+   "name": "第7章习题.doc",
+   "id": "u2rvt1efxjz5",
+   "size": 45568,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\第7章习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/结构体习题.doc",
+   "name": "结构体习题.doc",
+   "id": "u219s2efxxip",
+   "size": 65024,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\结构体习题.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/计算机二级c语言历年(2004-2010)真题及标准答案.doc",
+   "name": "计算机二级c语言历年(2004-2010)真题及标准答案.doc",
+   "id": "u2sh3qefxtnu",
+   "size": 426496,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\计算机二级c语言历年(2004-2010)真题及标准答案.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/exam_未知年份_祖传C语言试题/选择题大全.doc",
+   "name": "选择题大全.doc",
+   "id": "un5xr4efni7g",
+   "size": 1021440,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\exam_未知年份_祖传C语言试题\\选择题大全.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/hw_2018_软国上机题/第七次习题+答案+第八次习题.zip",
+   "name": "第七次习题+答案+第八次习题.zip",
+   "id": "p1uxdsefgdcy",
+   "size": 85850,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\hw_2018_软国上机题\\第七次习题+答案+第八次习题.zip",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/01大一基础必修课程/程序设计基础与C程序设计/程序设计基础（C语言）25软国最新/程序设计基础上机测试2025真题（宋斌洋老师）.pdf",
+   "name": "程序设计基础上机测试2025真题（宋斌洋老师）.pdf",
+   "id": "iu9jhd9uzc7h",
+   "size": 200409,
+   "local": "data\\downloads\\freshman\\程序设计基础与C程序设计\\程序设计基础（C语言）25软国最新\\程序设计基础上机测试2025真题（宋斌洋老师）.pdf",
+   "status": "downloaded"
+  }
+ ]
+}
