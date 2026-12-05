@@ -38,10 +38,11 @@ describe('COURSE_TREE config', () => {
   })
 
   it('groups courses by year, kind and track', () => {
-    // 年级在前、通识课放最后；没有课程的大三不出现
+    // 年级在前、通识课放最后
     expect(outline([])).toEqual([
       ['freshman', '大一'],
       ['sophomore', '大二'],
+      ['junior', '大三'],
       ['general', '选修与通识课'],
     ])
     // 通识课不分类别，直接挂在阶段下
@@ -55,13 +56,13 @@ describe('COURSE_TREE config', () => {
       ['freshman/language', '语言课'],
       ['freshman/ideology', '思政课'],
     ])
-    // 专业课再分软件 / 硬件
-    expect(outline(['freshman', 'major'])).toEqual([
-      ['freshman/major/software', '软件'],
-      ['freshman/major/hardware', '硬件'],
+    // 专业课再分软件 / 硬件，哪边有课哪边才出现
+    expect(outline(['freshman', 'major'])).toEqual([['freshman/major/hardware', '硬件']])
+    expect(outline(['sophomore', 'major'])).toEqual([
+      ['sophomore/major/software', '软件'],
+      ['sophomore/major/hardware', '硬件'],
     ])
-    const courses = (path: string[]) => dirNode(path.split('/'))?.children?.map((n) => n.key)
-    expect(courses('freshman/major/software')).toEqual(['ai-basics'])
+    const courses = (path: string) => dirNode(path.split('/'))?.children?.map((n) => n.key)
     expect(courses('freshman/major/hardware')).toEqual(['digital-circuit'])
     expect(courses('sophomore/major/software')).toEqual([
       'sophomore-os',
@@ -91,9 +92,12 @@ describe('COURSE_TREE config', () => {
     ])
     expect(courses('sophomore/language')).toEqual(['jp-3'])
     expect(courses('sophomore/ideology')).toEqual(['marxism', 'sophomore-mao'])
-    // 军事理论、人工智能基础按实际上课的学期归大一
+    // 军事理论在云盘 00 与 01 下各有一份，归大一
     expect(courses('freshman/ideology')).toEqual(['military', 'history'])
-    expect(dirNode(['junior'])).toBeUndefined()
+    // 人工智能基础在云盘 03 大三下
+    expect(outline(['junior'])).toEqual([['junior/major', '专业课']])
+    expect(outline(['junior', 'major'])).toEqual([['junior/major/software', '软件']])
+    expect(courses('junior/major/software')).toEqual(['ai-basics'])
   })
 
   it('every directory lists its sub-groups first, then courses in ENTRIES order', () => {
@@ -137,7 +141,7 @@ describe('COURSE_TREE config', () => {
     expect(dirNode([])?.children).toBe(COURSE_TREE)
     expect(dirNode(['sophomore', 'nope'])).toBeUndefined()
     expect(dirNode(['freshman', 'basic', 'software'])).toBeUndefined()
-    expect(dirNode(['junior'])).toBeUndefined()
+    expect(dirNode(['junior', 'basic'])).toBeUndefined()
   })
 
   it('a paper leaf named after its course gets a distinct key', () => {

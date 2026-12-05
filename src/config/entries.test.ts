@@ -185,10 +185,70 @@ describe('ENTRIES config', () => {
     expect(calculus2.papers).toEqual(['math-1', 'math-2'])
     expect(calculus2.notes?.map((n) => n.route)).toContain('/calculus-notes')
     expect(entryOfCategory('sophomore-arch-ruanguo')?.key).toBe('computer-organization')
-    // 军事理论、人工智能基础按实际上课的学期归大一
+    // 人工智能基础在云盘 03 大三下；军事理论在 00 与 01 下各有一份，归大一
+    expect(findEntry('ai-basics')?.stage).toBe('junior')
     expect(findEntry('military')?.stage).toBe('freshman')
-    expect(findEntry('ai-basics')?.stage).toBe('freshman')
     expect(findEntry('marxism')?.stage).toBe('sophomore')
+  })
+
+  it('every course sits in the year of its cloud-drive directory', () => {
+    // 大工云盘 /00课程资料 的编号目录，逐门课的对照见 docs/course-classification.md 第 2 节。
+    // 年级跟目录编号走，别按「实际上课的学期」挪：挪过一次人工智能基础，首页就把它从大三
+    // 挪到了大一。并了软国版与通用版的课按两版共同的目录算
+    const cloudDir: Record<string, string> = {
+      // 01 大一基础必修课程
+      'digital-circuit': '01',
+      math: '01',
+      calculus2: '01',
+      physics1: '01',
+      japanese1: '01',
+      'listening-speaking': '01',
+      military: '01', // 00 与 01 下各有一份，按 01 算
+      history: '01',
+      // 02 大二基础必修课程
+      'sophomore-os': '02',
+      'sophomore-network': '02',
+      'sophomore-db': '02',
+      'sophomore-ds': '02',
+      'sophomore-se-ruanguo': '02',
+      'sophomore-java': '02',
+      'computer-organization': '02',
+      'sophomore-analog': '02',
+      'sophomore-digital': '02',
+      'sophomore-semiconductor': '02',
+      'sophomore-microfab': '02',
+      'sophomore-ic-env': '02',
+      'sophomore-discrete-2': '02',
+      'sophomore-prob': '02',
+      'sophomore-numerical-ruanguo': '02',
+      'sophomore-mathphys-ruanguo': '02',
+      'sophomore-math-cs': '02',
+      'sophomore-physics-a2': '02',
+      'sophomore-solid': '02',
+      'sophomore-thermo': '02',
+      'jp-3': '02',
+      marxism: '02',
+      'sophomore-mao': '02',
+      // 03 大三基础必修课程
+      'ai-basics': '03',
+      // 00 公共基础通识课程
+      party: '00',
+      creativity: '00',
+    }
+    // 阶段声明的网盘目录（stages.ts 的 source）以两位编号开头，如 01大一基础必修课程
+    const stageOfDir = Object.fromEntries(STAGES.map((s) => [s.source.slice(0, 2), s.key]))
+    for (const entry of ENTRIES) {
+      // 云盘里没有的课（下面单独点名）没有目录可对
+      if (!(entry.key in cloudDir)) continue
+      expect(
+        stageOfDir[cloudDir[entry.key]],
+        `${entry.key} sits in cloud dir ${cloudDir[entry.key]}`,
+      ).toBe(entry.stage)
+    }
+    // 云盘里没有的课单独点名，别悄悄多出来
+    expect(ENTRIES.filter((e) => !(e.key in cloudDir)).map((e) => e.key)).toEqual([
+      'japanese2-exams',
+    ])
   })
 
   it('entryTarget sends single-paper courses to the bank and note-only courses to the note', () => {

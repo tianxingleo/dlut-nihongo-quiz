@@ -262,19 +262,28 @@ test('首页按年级与通识分类，专业方向与侧栏均可导航', async
   await page.goto('./')
   // 一级目录：年级在前、通识在后，每一项都带着这一层下有几门课
   const options = page.locator('.dir-option')
-  await expect(options).toHaveText([/大一.*10 门课程/, /大二.*23 门课程/, /选修与通识课.*2 门课程/])
+  await expect(options).toHaveText([
+    /大一.*9 门课程/,
+    /大二.*23 门课程/,
+    /大三.*1 门课程/,
+    /选修与通识课.*2 门课程/,
+  ])
   await option(page, '大一').click()
   await expect(options).toHaveText([
-    /专业课.*2 门课程/,
+    /专业课.*1 门课程/,
     /基础课.*3 门课程/,
     /语言课.*3 门课程/,
     /思政课.*2 门课程/,
   ])
+  // 人工智能基础在云盘 03 大三下：大三 → 专业课 → 软件
+  await page.getByRole('link', { name: '返回上一级' }).click()
+  await option(page, '大三').click()
+  await expect(options).toHaveText([/专业课.*1 门课程/])
   await option(page, '专业课').click()
-  await expect(options).toHaveText([/软件.*1 门课程/, /硬件.*1 门课程/])
+  await expect(options).toHaveText([/软件.*1 门课程/])
   await option(page, '软件').click()
   await expect(
-    page.getByRole('heading', { name: '大一 · 专业课 · 软件', exact: true }),
+    page.getByRole('heading', { name: '大三 · 专业课 · 软件', exact: true }),
   ).toBeVisible()
   await expect(page.locator('.subject-card:not(.dir-option)')).toContainText(['人工智能基础'])
 
@@ -316,6 +325,7 @@ test('首页目录与侧栏课程树是同一套结构', async ({ page }) => {
   const homeTop = await homeLevel('', '选择年级或通识课程')
   const homeFreshman = await homeLevel('freshman', '大一')
   const homeMajor = await homeLevel('freshman/major', '大一 · 专业课')
+  const homeJunior = await homeLevel('junior', '大三')
 
   // 侧栏里同一层：沿路径走到某个分组（每层先展开再往下），读它下面一层的分组
   await page.locator('.nav-drawer-btn').click()
@@ -333,6 +343,7 @@ test('首页目录与侧栏课程树是同一套结构', async ({ page }) => {
   expect(await sidebarLevel([])).toEqual(homeTop)
   expect(await sidebarLevel(['大一'])).toEqual(homeFreshman)
   expect(await sidebarLevel(['大一', '专业课'])).toEqual(homeMajor)
+  expect(await sidebarLevel(['大三'])).toEqual(homeJunior)
 })
 
 test('首页目录每换一层都回到顶部，走不通的路径退到最近的一层', async ({ page }) => {

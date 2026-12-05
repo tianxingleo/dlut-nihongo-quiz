@@ -71,15 +71,6 @@ export type EntryTarget = string | { path: string; query: { category: Category }
 export const ENTRIES: EntryMeta[] = [
   // ── 大一（云盘 01大一基础必修课程）
   {
-    key: 'ai-basics',
-    name: '人工智能基础',
-    icon: '智',
-    stage: 'freshman',
-    kind: 'major',
-    track: 'software',
-    papers: ['ai-basics'],
-  },
-  {
     key: 'digital-circuit',
     name: '数字电路（软国）',
     icon: '电',
@@ -420,6 +411,16 @@ export const ENTRIES: EntryMeta[] = [
     stage: 'sophomore',
     kind: 'ideology',
     papers: ['sophomore-mao'],
+  },
+  // ── 大三（云盘 03大三基础必修课程）
+  {
+    key: 'ai-basics',
+    name: '人工智能基础',
+    icon: '智',
+    stage: 'junior',
+    kind: 'major',
+    track: 'software',
+    papers: ['ai-basics'],
   },
   // ── 选修与通识课（云盘 00公共基础通识课程）
   {
