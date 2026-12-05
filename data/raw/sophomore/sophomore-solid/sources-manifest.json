@@ -3,6 +3,14 @@
  "key": "sophomore-solid",
  "files": [
   {
+   "path": "/00课程资料/02大二基础必修课程/固体物理/ebook_2022/固体物理知识点和习题总结.docx",
+   "name": "固体物理知识点和习题总结.docx",
+   "id": "ewzu789ewmgf",
+   "size": 1451675,
+   "local": "data\\downloads\\sophomore\\固体物理\\ebook_2022\\固体物理知识点和习题总结.docx",
+   "status": "blocked-skipped"
+  },
+  {
    "path": "/00课程资料/02大二基础必修课程/固体物理/ebook_2022/黄昆固体物理习题解答-完整版.pdf",
    "name": "黄昆固体物理习题解答-完整版.pdf",
    "id": "er1imc9ezn7s",
@@ -88,7 +96,7 @@
    "id": "55xzsuwdxjiu",
    "size": 184509,
    "local": "data\\downloads\\sophomore\\固体物理\\exam_2025\\2025半导体物理期中A卷.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/固体物理/hw_2019/1 第一次作业答案.pdf",
@@ -208,7 +216,7 @@
    "id": "ndh5ym8gn3kj",
    "size": 501087,
    "local": "data\\downloads\\sophomore\\固体物理\\hw_2024\\半导体物理期中A.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/固体物理/hw_2024/固体物理复习.docx",

@@ -3,6 +3,14 @@
  "key": "sophomore-os",
  "files": [
   {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/2020年操作系统原题参考解答_compressed.pdf",
+   "name": "2020年操作系统原题参考解答_compressed.pdf",
+   "id": "ru1p4apk6qyi",
+   "size": 1173748,
+   "local": "data\\downloads\\sophomore\\操作系统\\191_Learning_Group\\2020年操作系统原题参考解答_compressed.pdf",
+   "status": "blocked-skipped"
+  },
+  {
    "path": "/00课程资料/02大二基础必修课程/操作系统/191_Learning_Group/2020年操作系统期末考试参考答案（软件191级队自编）.pdf",
    "name": "2020年操作系统期末考试参考答案（软件191级队自编）.pdf",
    "id": "rvhg8ypk6z7q",
@@ -280,7 +288,7 @@
    "id": "93xqehk9q3fg",
    "size": 498993,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2018_期末真题\\2018操作系统a卷.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2018_期末真题/IMG20180704135601.jpg",
@@ -360,7 +368,7 @@
    "id": "wvvz14ei2f1y",
    "size": 1459366,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2024_期末真题\\24操作系统（软件）.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/0E150E1E56D8AA7444C8A06FB7F99664.png",
@@ -368,7 +376,7 @@
    "id": "izu3wq11mdhv",
    "size": 224814,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\0E150E1E56D8AA7444C8A06FB7F99664.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/1F76CB51051F515FC0EA63C34861344C.png",
@@ -376,7 +384,7 @@
    "id": "izkgf411m8dq",
    "size": 234838,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\1F76CB51051F515FC0EA63C34861344C.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/25操作系统（软件）.pdf",
@@ -384,7 +392,7 @@
    "id": "wsc9mcei2ns2",
    "size": 2542776,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\25操作系统（软件）.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/2B1481DD02E113763F411DD1DC07BF65.png",
@@ -392,7 +400,7 @@
    "id": "iydv4i11m48j",
    "size": 165649,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\2B1481DD02E113763F411DD1DC07BF65.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/50A4DBF3C2196D321BC24BFD48FC9135.png",
@@ -400,7 +408,7 @@
    "id": "iy459111kz4e",
    "size": 205945,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\50A4DBF3C2196D321BC24BFD48FC9135.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/A7AA59BEC137690B828F10E981AEE60A.png",
@@ -408,7 +416,7 @@
    "id": "iynmi311kt1r",
    "size": 181520,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\A7AA59BEC137690B828F10E981AEE60A.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/A910BF7EA72775FC330C8A5B5E41C875.png",
@@ -416,7 +424,7 @@
    "id": "ixhhkd11kp5u",
    "size": 132830,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\A910BF7EA72775FC330C8A5B5E41C875.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/E78403988F0256F19BACA65CF9383DE9.png",
@@ -424,7 +432,7 @@
    "id": "ix8dwe11kj9x",
    "size": 131624,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\E78403988F0256F19BACA65CF9383DE9.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2025_期末真题/F1B053BD04C1C9AFD5762D2226904BAC.png",
@@ -432,7 +440,7 @@
    "id": "ixz85t11kff8",
    "size": 176104,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2025_期末真题\\F1B053BD04C1C9AFD5762D2226904BAC.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_2026_期末真题/2026年(2024级)操作系统期末试题.pdf",
@@ -440,7 +448,7 @@
    "id": "ahpy7uf8vjct",
    "size": 117635,
    "local": "data\\downloads\\sophomore\\操作系统\\exam_2026_期末真题\\2026年(2024级)操作系统期末试题.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/操作系统/exam_历年期末合集/2020年操作系统原题参考解答.pdf",
@@ -728,6 +736,14 @@
    "id": "t7a278i2pezt",
    "size": 16903,
    "local": "data\\downloads\\sophomore\\操作系统\\hw_2021\\第四次作业答案.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/操作系统/ppt_2023_胡燕/L17-OS-offline-进程和内存习题讲解-v1-r6_20240523.pdf",
+   "name": "L17-OS-offline-进程和内存习题讲解-v1-r6_20240523.pdf",
+   "id": "ud3ziki4822c",
+   "size": 2309642,
+   "local": "data\\downloads\\sophomore\\操作系统\\ppt_2023_胡燕\\L17-OS-offline-进程和内存习题讲解-v1-r6_20240523.pdf",
    "status": "blocked-skipped"
   }
  ]

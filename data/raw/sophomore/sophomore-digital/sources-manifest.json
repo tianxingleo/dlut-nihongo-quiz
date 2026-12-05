@@ -3,6 +3,62 @@
  "key": "sophomore-digital",
  "files": [
   {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/ebook/作业答案/1章  数字逻辑基础 作业.pdf",
+   "name": "1章  数字逻辑基础 作业.pdf",
+   "id": "z92g51amjswd",
+   "size": 820933,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\ebook\\作业答案\\1章  数字逻辑基础 作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/ebook/作业答案/2章 逻辑代数 作业.pdf",
+   "name": "2章 逻辑代数 作业.pdf",
+   "id": "zaj8tkamj252",
+   "size": 1993391,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\ebook\\作业答案\\2章 逻辑代数 作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/ebook/作业答案/3章 门电路 作业.pdf",
+   "name": "3章 门电路 作业.pdf",
+   "id": "za2xd8amjaez",
+   "size": 879377,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\ebook\\作业答案\\3章 门电路 作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/ebook/作业答案/4章 组合电路 作业.pdf",
+   "name": "4章 组合电路 作业.pdf",
+   "id": "zgjnw7amijkn",
+   "size": 932272,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\ebook\\作业答案\\4章 组合电路 作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/ebook/作业答案/6章 时序电路 作业.pdf",
+   "name": "6章 时序电路 作业.pdf",
+   "id": "z5nsvtammkpg",
+   "size": 534553,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\ebook\\作业答案\\6章 时序电路 作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/ebook/作业答案/7章 脉冲 作业.pdf",
+   "name": "7章 脉冲 作业.pdf",
+   "id": "z6rgi7amm45k",
+   "size": 1134270,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\ebook\\作业答案\\7章 脉冲 作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数字电路与系统/ebook/作业答案/数电课后题答案.pdf",
+   "name": "数电课后题答案.pdf",
+   "id": "zcrwc3amkmn8",
+   "size": 5219619,
+   "local": "data\\downloads\\sophomore\\数字电路与系统\\ebook\\作业答案\\数电课后题答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
    "path": "/00课程资料/02大二基础必修课程/数字电路与系统/exam/前四章的习题总结.docx",
    "name": "前四章的习题总结.docx",
    "id": "ztahzvamt213",
@@ -24,7 +80,7 @@
    "id": "1wiy1vz9rxah",
    "size": 7121451,
    "local": "data\\downloads\\sophomore\\数字电路与系统\\exam\\数电试卷.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数字电路与系统/exam/第七章典型题.doc",

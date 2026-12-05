@@ -3,6 +3,14 @@
  "key": "sophomore-arch-ruanguo",
  "files": [
   {
+   "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/前八讲复习讲义(辞典排版含原题).pdf",
+   "name": "前八讲复习讲义(辞典排版含原题).pdf",
+   "id": "8qc77hh7s3zm",
+   "size": 4062709,
+   "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\前八讲复习讲义(辞典排版含原题).pdf",
+   "status": "downloaded"
+  },
+  {
    "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/演習/习题.pdf",
    "name": "习题.pdf",
    "id": "7vac7nrt6cy2",
@@ -16,7 +24,7 @@
    "id": "x9yarv4rjk97",
    "size": 548172,
    "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\试题\\19计组期中题_202510222329_59698.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/试题/2021A_exam.pdf",
@@ -24,7 +32,7 @@
    "id": "xeiafn4rme9q",
    "size": 2180495,
    "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\试题\\2021A_exam.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/试题/2021B_exam.pdf",
@@ -32,7 +40,7 @@
    "id": "wqvp5k4rijde",
    "size": 2006378,
    "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\试题\\2021B_exam.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/试题/2024_exam.pdf",
@@ -40,7 +48,7 @@
    "id": "wpdz824riakq",
    "size": 942397,
    "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\试题\\2024_exam.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/计算机组成与结构（软国）/试题/2026期中_exam.pdf",
@@ -48,7 +56,7 @@
    "id": "x2mynjym158a",
    "size": 247351,
    "local": "data\\downloads\\sophomore\\计算机组成与结构（软国）\\试题\\2026期中_exam.pdf",
-   "status": "downloaded"
+   "status": "exists"
   }
  ]
 }

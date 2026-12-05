@@ -32,7 +32,7 @@
    "id": "ay9hktnrancw",
    "size": 1610569,
    "local": "data\\downloads\\sophomore\\数据结构与算法\\2019年数据结构期末参考答案.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据结构与算法/2019试卷.pdf",
@@ -48,7 +48,7 @@
    "id": "axjw6vnrai78",
    "size": 661195,
    "local": "data\\downloads\\sophomore\\数据结构与算法\\2020 数据结构与算法1试卷.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据结构与算法/2020年数据结构期末参考答案.pdf",
@@ -56,7 +56,7 @@
    "id": "axt9n1nrae3c",
    "size": 1066420,
    "local": "data\\downloads\\sophomore\\数据结构与算法\\2020年数据结构期末参考答案.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据结构与算法/2022年数据结构期末参考答案.pdf",
@@ -64,7 +64,55 @@
    "id": "axx152nraazk",
    "size": 1167711,
    "local": "data\\downloads\\sophomore\\数据结构与算法\\2022年数据结构期末参考答案.pdf",
-   "status": "downloaded"
+   "status": "exists"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据结构与算法/ebook/数据结构课后答案/数据结构 课后题答案（第1章）.docx",
+   "name": "数据结构 课后题答案（第1章）.docx",
+   "id": "m377ung9htd1",
+   "size": 16186,
+   "local": "data\\downloads\\sophomore\\数据结构与算法\\ebook\\数据结构课后答案\\数据结构 课后题答案（第1章）.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据结构与算法/ebook/数据结构课后答案/数据结构 课后题答案（第2章）.docx",
+   "name": "数据结构 课后题答案（第2章）.docx",
+   "id": "m6ujmhg9g1m7",
+   "size": 17074,
+   "local": "data\\downloads\\sophomore\\数据结构与算法\\ebook\\数据结构课后答案\\数据结构 课后题答案（第2章）.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据结构与算法/ebook/数据结构课后答案/数据结构 课后题答案（第3章）.docx",
+   "name": "数据结构 课后题答案（第3章）.docx",
+   "id": "m6dsn1g9g9ve",
+   "size": 1439628,
+   "local": "data\\downloads\\sophomore\\数据结构与算法\\ebook\\数据结构课后答案\\数据结构 课后题答案（第3章）.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据结构与算法/ebook/数据结构课后答案/数据结构 课后题答案（第4章）.docx",
+   "name": "数据结构 课后题答案（第4章）.docx",
+   "id": "m5u3ceg9gi3k",
+   "size": 350442,
+   "local": "data\\downloads\\sophomore\\数据结构与算法\\ebook\\数据结构课后答案\\数据结构 课后题答案（第4章）.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据结构与算法/ebook/数据结构课后答案/数据结构 课后题答案（第5章）.docx",
+   "name": "数据结构 课后题答案（第5章）.docx",
+   "id": "m5dc2vg9gsc8",
+   "size": 227304,
+   "local": "data\\downloads\\sophomore\\数据结构与算法\\ebook\\数据结构课后答案\\数据结构 课后题答案（第5章）.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/数据结构与算法/ebook/数据结构课后答案/数据结构 课后题答案（第6章）.docx",
+   "name": "数据结构 课后题答案（第6章）.docx",
+   "id": "m8hjykg9f8i1",
+   "size": 38234,
+   "local": "data\\downloads\\sophomore\\数据结构与算法\\ebook\\数据结构课后答案\\数据结构 课后题答案（第6章）.docx",
+   "status": "blocked-skipped"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据结构与算法/exam_2014_期末/大连理工大学软件学院2014数据结构期末考试(学长手抄整理).docx",
@@ -104,15 +152,7 @@
    "id": "m95c16g9eu69",
    "size": 55,
    "local": "data\\downloads\\sophomore\\数据结构与算法\\exam_2019_大题综合练习\\README.md",
-   "status": "downloaded"
-  },
-  {
-   "path": "/00课程资料/02大二基础必修课程/数据结构与算法/exam_2019_大题综合练习/~$结构与算法综合练习(1).doc",
-   "name": "~$结构与算法综合练习(1).doc",
-   "id": "vpxsdin1j4nw",
-   "size": 162,
-   "local": "data\\downloads\\sophomore\\数据结构与算法\\exam_2019_大题综合练习\\~$结构与算法综合练习(1).doc",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据结构与算法/exam_2019_大题综合练习/数据结构与算法综合练习(1).doc",
@@ -136,7 +176,7 @@
    "id": "afxqs2f8uppj",
    "size": 139649,
    "local": "data\\downloads\\sophomore\\数据结构与算法\\exam_2026_期末\\2026年(2024级)数据结构与算法期末试题.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据结构与算法/exam_未知年份_期末试卷/数据结构_期末考试试卷.doc",
@@ -152,7 +192,7 @@
    "id": "mx6dm8g93i2w",
    "size": 292,
    "local": "data\\downloads\\sophomore\\数据结构与算法\\hw_2023_上机与头歌平台\\README.md",
-   "status": "downloaded"
+   "status": "exists"
   }
  ]
 }

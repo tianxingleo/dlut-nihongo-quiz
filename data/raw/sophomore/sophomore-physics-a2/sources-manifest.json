@@ -56,7 +56,7 @@
    "id": "1xveuffz7scj",
    "size": 1065088,
    "local": "data\\downloads\\sophomore\\大学物理A2\\exam\\3_2023A2(1).pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/exam/大学物理A2 2024一月.pdf",
@@ -72,7 +72,7 @@
    "id": "239pyqfz5k1h",
    "size": 13750450,
    "local": "data\\downloads\\sophomore\\大学物理A2\\exam\\大学物理A2(2024带参考答案）.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/exam/大物.pdf",
@@ -96,7 +96,7 @@
    "id": "nxdfja4vcd33",
    "size": 16679576,
    "local": "data\\downloads\\sophomore\\大学物理A2\\note&review_2026\\review\\光学复习及习题总结.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/note&review_2026/review/量子力学复习及习题总结.pdf",
@@ -104,7 +104,7 @@
    "id": "nyze5c4vciy6",
    "size": 15956771,
    "local": "data\\downloads\\sophomore\\大学物理A2\\note&review_2026\\review\\量子力学复习及习题总结.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/大学物理下答案详解(1)(1).pdf",
@@ -112,7 +112,7 @@
    "id": "k7vx739d946a",
    "size": 3776473,
    "local": "data\\downloads\\sophomore\\大学物理A2\\大学物理下答案详解(1)(1).pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通单元检测_于杰老师/光的偏振（写Readme一般没人看，直接写文件名上了：）.png",
@@ -120,7 +120,7 @@
    "id": "93kjr5wzf97v",
    "size": 623082,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通单元检测_于杰老师\\光的偏振（写Readme一般没人看，直接写文件名上了：）.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通单元检测_于杰老师/光的干涉（但是题目顺序应该会不一样）.png",
@@ -128,7 +128,7 @@
    "id": "94575hwzg235",
    "size": 695679,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通单元检测_于杰老师\\光的干涉（但是题目顺序应该会不一样）.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通单元检测_于杰老师/光的衍射（同一个老师的题目应该每年不会变）.png",
@@ -136,7 +136,7 @@
    "id": "9243p2wzf12f",
    "size": 627154,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通单元检测_于杰老师\\光的衍射（同一个老师的题目应该每年不会变）.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通单元检测_于杰老师/恒定磁场（慢慢找吧，哎）.png",
@@ -144,7 +144,7 @@
    "id": "9hui89wzhuuy",
    "size": 1861981,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通单元检测_于杰老师\\恒定磁场（慢慢找吧，哎）.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通单元检测_于杰老师/电磁感应（每章题目比较多）.png",
@@ -152,7 +152,7 @@
    "id": "9hygmswzhx7v",
    "size": 587935,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通单元检测_于杰老师\\电磁感应（每章题目比较多）.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通题库/光学.jpeg",
@@ -160,7 +160,7 @@
    "id": "nzw63q4vd3ay",
    "size": 5894569,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通题库\\光学.jpeg",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通题库/光学.pdf",
@@ -168,7 +168,7 @@
    "id": "nkc32z4veug6",
    "size": 9254990,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通题库\\光学.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通题库/电磁学.jpeg",
@@ -176,7 +176,7 @@
    "id": "nz59j74vd766",
    "size": 5901033,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通题库\\电磁学.jpeg",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通题库/电磁学.pdf",
@@ -184,7 +184,7 @@
    "id": "nmk7774veyc1",
    "size": 6561491,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通题库\\电磁学.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通题库/说明.docx",
@@ -192,7 +192,7 @@
    "id": "nug2ym4v9uj6",
    "size": 15690,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通题库\\说明.docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通题库/量子力学.jpeg",
@@ -200,7 +200,7 @@
    "id": "nvq51u4v9yf3",
    "size": 4706392,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通题库\\量子力学.jpeg",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/学习通题库/量子力学.pdf",
@@ -208,7 +208,7 @@
    "id": "nk2yma4veqkg",
    "size": 3934005,
    "local": "data\\downloads\\sophomore\\大学物理A2\\学习通题库\\量子力学.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学物理A2/期末突击/大学物理A2课程总结.pdf",
@@ -216,7 +216,7 @@
    "id": "ezyryemr61uu",
    "size": 2020214,
    "local": "data\\downloads\\sophomore\\大学物理A2\\期末突击\\大学物理A2课程总结.pdf",
-   "status": "downloaded"
+   "status": "exists"
   }
  ]
 }

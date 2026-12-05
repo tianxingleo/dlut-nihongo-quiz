@@ -8,7 +8,7 @@
    "id": "xx29jvvaufc4",
    "size": 80877,
    "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\2025x思想真题共享.docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/毛泽东思想和中国特色社会主义理论体系概论/exam_2023_部分真题/毛概2023年期末部分真题.pdf",
@@ -24,7 +24,7 @@
    "id": "zrtchw4c7h2f",
    "size": 67393503,
    "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等 (2).zip",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等.zip",
@@ -56,7 +56,7 @@
    "id": "ttdrr6sk5c72",
    "size": 68561,
    "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\2025春概论知识要点.docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/2026年春概论课程知识要点(1).docx",
@@ -64,7 +64,7 @@
    "id": "5n82kkg5hae9",
    "size": 58043,
    "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\2026年春概论课程知识要点(1).docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/8cbb227cf1f64fc8ab3aa68ff267c809/55efb25d9bad45eba2ac44fd438bcd0b.pdf",
@@ -73,30 +73,6 @@
    "size": 288843,
    "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\8cbb227cf1f64fc8ab3aa68ff267c809\\55efb25d9bad45eba2ac44fd438bcd0b.pdf",
    "status": "blocked-skipped"
-  },
-  {
-   "path": "/00课程资料/02大二基础必修课程/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/~$23 毛中特知识要点.docx",
-   "name": "~$23 毛中特知识要点.docx",
-   "id": "xzet6qihue1n",
-   "size": 162,
-   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\~$23 毛中特知识要点.docx",
-   "status": "downloaded"
-  },
-  {
-   "path": "/00课程资料/02大二基础必修课程/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/~$26年春概论课程知识要点(1).docx",
-   "name": "~$26年春概论课程知识要点(1).docx",
-   "id": "3qfxg3f33ncz",
-   "size": 162,
-   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\~$26年春概论课程知识要点(1).docx",
-   "status": "downloaded"
-  },
-  {
-   "path": "/00课程资料/02大二基础必修课程/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/~$理工大学毛概机房模拟题截图版.doc",
-   "name": "~$理工大学毛概机房模拟题截图版.doc",
-   "id": "4yfmd8h1fie7",
-   "size": 162,
-   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\~$理工大学毛概机房模拟题截图版.doc",
-   "status": "downloaded"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/【优印堂】本部含简答题的毛概题库(54页).pdf",
@@ -251,28 +227,244 @@
    "status": "blocked-skipped"
   },
   {
-   "path": "/00课程资料/02大二基础必修课程/毛泽东思想和中国特色社会主义理论体系概论/~$25x思想真题共享.docx",
-   "name": "~$25x思想真题共享.docx",
-   "id": "3qqy7df33tqg",
-   "size": 162,
-   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\~$25x思想真题共享.docx",
-   "status": "downloaded"
-  },
-  {
-   "path": "/00课程资料/02大二基础必修课程/毛泽东思想和中国特色社会主义理论体系概论/~$工资源共享群553442097）25年5月毛中特真题汇总 (1).docx",
-   "name": "~$工资源共享群553442097）25年5月毛中特真题汇总 (1).docx",
-   "id": "4urnvgh1hkcw",
-   "size": 162,
-   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\~$工资源共享群553442097）25年5月毛中特真题汇总 (1).docx",
-   "status": "downloaded"
-  },
-  {
    "path": "/00课程资料/02大二基础必修课程/毛泽东思想和中国特色社会主义理论体系概论/（大工资源共享群553442097）25年5月毛中特真题汇总 (1).docx",
    "name": "（大工资源共享群553442097）25年5月毛中特真题汇总 (1).docx",
    "id": "19fs4gv9pgpp",
    "size": 53634,
    "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\（大工资源共享群553442097）25年5月毛中特真题汇总 (1).docx",
-   "status": "downloaded"
+   "status": "exists"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/2025x思想真题共享.docx",
+   "name": "2025x思想真题共享.docx",
+   "id": "rufknrfv4ksz",
+   "size": 80877,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\2025x思想真题共享.docx",
+   "status": "exists"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_2023_部分真题/毛概2023年期末部分真题.pdf",
+   "name": "毛概2023年期末部分真题.pdf",
+   "id": "rsit7cfv3pvp",
+   "size": 675967,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_2023_部分真题\\毛概2023年期末部分真题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等 (2).zip",
+   "name": "exam_历年真题资料等 (2).zip",
+   "id": "rs12itfv3fmd",
+   "size": 67393503,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等 (2).zip",
+   "status": "exists"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等.zip",
+   "name": "exam_历年真题资料等.zip",
+   "id": "rtauqefv32r5",
+   "size": 1884160,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等.zip",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/2023 毛中特知识要点.docx",
+   "name": "2023 毛中特知识要点.docx",
+   "id": "rth839fv35d2",
+   "size": 61217,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\2023 毛中特知识要点.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/2024知识要点.pdf",
+   "name": "2024知识要点.pdf",
+   "id": "ryn5drfv2s23",
+   "size": 332868,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\2024知识要点.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/2025春概论知识要点.docx",
+   "name": "2025春概论知识要点.docx",
+   "id": "rywm98fv2w68",
+   "size": 68561,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\2025春概论知识要点.docx",
+   "status": "exists"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/2026年春概论课程知识要点(1).docx",
+   "name": "2026年春概论课程知识要点(1).docx",
+   "id": "ry8hgyfv2it9",
+   "size": 58043,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\2026年春概论课程知识要点(1).docx",
+   "status": "exists"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/8cbb227cf1f64fc8ab3aa68ff267c809/55efb25d9bad45eba2ac44fd438bcd0b.pdf",
+   "name": "55efb25d9bad45eba2ac44fd438bcd0b.pdf",
+   "id": "rznr3xfv29jq",
+   "size": 288843,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\8cbb227cf1f64fc8ab3aa68ff267c809\\55efb25d9bad45eba2ac44fd438bcd0b.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/【优印堂】本部含简答题的毛概题库(54页).pdf",
+   "name": "【优印堂】本部含简答题的毛概题库(54页).pdf",
+   "id": "rz4mvefv1z5g",
+   "size": 450569,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\【优印堂】本部含简答题的毛概题库(54页).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/【优印堂】本部毛概题库(80页).pdf",
+   "name": "【优印堂】本部毛概题库(80页).pdf",
+   "id": "rwcej8fv1ms2",
+   "size": 83382820,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\【优印堂】本部毛概题库(80页).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/大工2023开发区毛概机考题.pdf",
+   "name": "大工2023开发区毛概机考题.pdf",
+   "id": "rwks8ufv1rw5",
+   "size": 1913298,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\大工2023开发区毛概机考题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/大工毛概机房模拟题截图版(1).pdf",
+   "name": "大工毛概机房模拟题截图版(1).pdf",
+   "id": "rxvrf7fv1diz",
+   "size": 802237,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\大工毛概机房模拟题截图版(1).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/大工毛概机房模拟题截图版新版.pdf",
+   "name": "大工毛概机房模拟题截图版新版.pdf",
+   "id": "rw35dcfv1hqp",
+   "size": 802237,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\大工毛概机房模拟题截图版新版.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/大连理工大学毛概机房模拟题截图版(1).pdf",
+   "name": "大连理工大学毛概机房模拟题截图版(1).pdf",
+   "id": "rxa38ufv13ck",
+   "size": 776122,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\大连理工大学毛概机房模拟题截图版(1).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/大连理工大学毛概机房模拟题截图版.doc",
+   "name": "大连理工大学毛概机房模拟题截图版.doc",
+   "id": "rxgmzhfv172h",
+   "size": 804864,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\大连理工大学毛概机房模拟题截图版.doc",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/毛中特（一）复习要点.docx",
+   "name": "毛中特（一）复习要点.docx",
+   "id": "qxa53jfvhu6p",
+   "size": 50673,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\毛中特（一）复习要点.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/毛概2014机房模拟题_截图及答案.pdf",
+   "name": "毛概2014机房模拟题_截图及答案.pdf",
+   "id": "qxijhzfvhyts",
+   "size": 1155119,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\毛概2014机房模拟题_截图及答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/毛概2023年期末考试真题.pdf",
+   "name": "毛概2023年期末考试真题.pdf",
+   "id": "q3sffufvhkxz",
+   "size": 188949,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\毛概2023年期末考试真题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/毛概救命版.pdf",
+   "name": "毛概救命版.pdf",
+   "id": "qx2v9sfvhqj3",
+   "size": 316949,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\毛概救命版.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/毛概知识要点2024.pdf",
+   "name": "毛概知识要点2024.pdf",
+   "id": "q3aqv3fvhcp2",
+   "size": 332868,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\毛概知识要点2024.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/毛概试卷1.pdf",
+   "name": "毛概试卷1.pdf",
+   "id": "q4nj25fvh2ae",
+   "size": 638732,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\毛概试卷1.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/毛概试卷2.pdf",
+   "name": "毛概试卷2.pdf",
+   "id": "q4wxcxfvh6fd",
+   "size": 595933,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\毛概试卷2.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/毛概试卷3.pdf",
+   "name": "毛概试卷3.pdf",
+   "id": "q46vuafvgt1q",
+   "size": 651163,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\毛概试卷3.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/毛概试题.pdf",
+   "name": "毛概试题.pdf",
+   "id": "q4e5zsfvgx5x",
+   "size": 1296679,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\毛概试题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/毛概题库.docx",
+   "name": "毛概题库.docx",
+   "id": "q1r4amfvgjsi",
+   "size": 26577,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\毛概题库.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/超级题库.pdf",
+   "name": "超级题库.pdf",
+   "id": "q1zet6fvgpwn",
+   "size": 1337299,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\超级题库.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/exam_历年真题资料等/选择题.pdf",
+   "name": "选择题.pdf",
+   "id": "q15cmmfvgaia",
+   "size": 334157,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\exam_历年真题资料等\\选择题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/毛泽东思想和中国特色社会主义理论体系概论/（大工资源共享群553442097）25年5月毛中特真题汇总 (1).docx",
+   "name": "（大工资源共享群553442097）25年5月毛中特真题汇总 (1).docx",
+   "id": "q2vtdmfvg5e1",
+   "size": 53634,
+   "local": "data\\downloads\\sophomore\\毛泽东思想和中国特色社会主义理论体系概论\\（大工资源共享群553442097）25年5月毛中特真题汇总 (1).docx",
+   "status": "exists"
   }
  ]
 }

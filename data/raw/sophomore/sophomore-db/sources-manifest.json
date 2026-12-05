@@ -8,7 +8,7 @@
    "id": "8jxtcpsesh7t",
    "size": 32635,
    "local": "data\\downloads\\sophomore\\数据库系统\\2026上机\\BookShop_SQL答案学生讲解版(1).md",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/2026上机/数据库课程在线测试题目整理.md",
@@ -16,7 +16,7 @@
    "id": "8jn3e4sesdd7",
    "size": 36181,
    "local": "data\\downloads\\sophomore\\数据库系统\\2026上机\\数据库课程在线测试题目整理.md",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2018_拍摄真题/1.jpg",
@@ -88,7 +88,7 @@
    "id": "54mjvxturvnf",
    "size": 6437576,
    "local": "data\\downloads\\sophomore\\数据库系统\\exam_2018_拍摄真题\\数据库18.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2019_数据库原题/2019年数据库系统期末考试野生答案（完整版）.pdf",
@@ -168,7 +168,7 @@
    "id": "533p53tur4ha",
    "size": 4712753,
    "local": "data\\downloads\\sophomore\\数据库系统\\exam_2019_数据库原题\\数据库19.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2020_期末真题/2020-线上-数据库系统-A-双语班.pdf",
@@ -211,14 +211,6 @@
    "status": "blocked-skipped"
   },
   {
-   "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2024_期末真题/~$库试卷2024.docx",
-   "name": "~$库试卷2024.docx",
-   "id": "c1j18zskf8m1",
-   "size": 162,
-   "local": "data\\downloads\\sophomore\\数据库系统\\exam_2024_期末真题\\~$库试卷2024.docx",
-   "status": "downloaded"
-  },
-  {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2024_期末真题/数据库试卷2024.docx",
    "name": "数据库试卷2024.docx",
    "id": "m6a3iekh4jmu",
@@ -232,7 +224,7 @@
    "id": "j5vvcw11fxxm",
    "size": 298306,
    "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\06EDA369D13C5BA7E9BF43B3DD7A30B4.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/2E15085B710A71DAEA44F9789152EFEA.png",
@@ -240,7 +232,7 @@
    "id": "iwhz4411k6pa",
    "size": 193812,
    "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\2E15085B710A71DAEA44F9789152EFEA.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/5A5298DE5CCC96754146064941E330D2.png",
@@ -248,7 +240,7 @@
    "id": "iw8uak11k2tq",
    "size": 344674,
    "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\5A5298DE5CCC96754146064941E330D2.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/6433D5691DAA8A681642EC4886464184.png",
@@ -256,7 +248,7 @@
    "id": "j48pfj11fn6p",
    "size": 187891,
    "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\6433D5691DAA8A681642EC4886464184.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/761C74E9C2B9BC7D6560A31A09DD8407.png",
@@ -264,7 +256,7 @@
    "id": "j4ht4v11fs2i",
    "size": 203659,
    "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\761C74E9C2B9BC7D6560A31A09DD8407.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/B796FB85A4D061F596674F801F0AE423.png",
@@ -272,7 +264,7 @@
    "id": "j4ygqz11ficc",
    "size": 174461,
    "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\B796FB85A4D061F596674F801F0AE423.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2025_期末真题/E4EAE2E1647A6F895ABD2CE735A93C08.png",
@@ -280,7 +272,7 @@
    "id": "j4qcii11fegh",
    "size": 155354,
    "local": "data\\downloads\\sophomore\\数据库系统\\exam_2025_期末真题\\E4EAE2E1647A6F895ABD2CE735A93C08.png",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/exam_2026_期末真题/2026年(2024级)数据库系统期末试题.pdf",
@@ -288,7 +280,7 @@
    "id": "4gi7ic4t6rxj",
    "size": 1109786,
    "local": "data\\downloads\\sophomore\\数据库系统\\exam_2026_期末真题\\2026年(2024级)数据库系统期末试题.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/hw_2021_单世民_上机/关系数据库理论-作业题-净.pdf",
@@ -339,6 +331,14 @@
    "status": "blocked-skipped"
   },
   {
+   "path": "/00课程资料/02大二基础必修课程/数据库系统/ppt_2024_知识点总结+复习资料/数据库复习重点(试题).doc",
+   "name": "数据库复习重点(试题).doc",
+   "id": "eqsqkvi9ahvn",
+   "size": 419840,
+   "local": "data\\downloads\\sophomore\\数据库系统\\ppt_2024_知识点总结+复习资料\\数据库复习重点(试题).doc",
+   "status": "blocked-skipped"
+  },
+  {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库复习重点(试题).doc",
    "name": "数据库复习重点(试题).doc",
    "id": "9i9hdexh4rvp",
@@ -360,22 +360,6 @@
    "id": "9wcsggxhaped",
    "size": 372736,
    "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\复习题\\E-R.doc",
-   "status": "blocked-skipped"
-  },
-  {
-   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/复习题/~$库复习重点(试题).doc",
-   "name": "~$库复习重点(试题).doc",
-   "id": "9ctun4xhgcf5",
-   "size": 162,
-   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\复习题\\~$库复习重点(试题).doc",
-   "status": "blocked-skipped"
-  },
-  {
-   "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/复习题/~$库考试经典试题.doc",
-   "name": "~$库考试经典试题.doc",
-   "id": "99vkzfxhhd1y",
-   "size": 162,
-   "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\复习题\\~$库考试经典试题.doc",
    "status": "blocked-skipped"
   },
   {
@@ -496,7 +480,7 @@
    "id": "9ea7rcxhjj4p",
    "size": 189480,
    "local": "data\\downloads\\sophomore\\数据库系统\\其他\\数据库系统1901班\\真题\\2020-线上-数据库系统-A-双语班.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/数据库系统/其他/数据库系统1901班/真题/2021-数据库系统知识点.pdf",

@@ -1,0 +1,223 @@
+{
+ "course": "人工智能基础",
+ "key": "ai-basics",
+ "files": [
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/2026年1月真题.pdf",
+   "name": "2026年1月真题.pdf",
+   "id": "qfwz9vuffzwc",
+   "size": 4187286,
+   "local": "data\\downloads\\junior\\人工智能基础\\2026年1月真题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/exam_2022_期末真题/人工智能期末2022.12.pdf",
+   "name": "人工智能期末2022.12.pdf",
+   "id": "a2erwid9i5tu",
+   "size": 406650,
+   "local": "data\\downloads\\junior\\人工智能基础\\exam_2022_期末真题\\人工智能期末2022.12.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验1/20222241379-林洋-人工智能第1次作业.md",
+   "name": "20222241379-林洋-人工智能第1次作业.md",
+   "id": "8wk9mx9xqq98",
+   "size": 736,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验1\\20222241379-林洋-人工智能第1次作业.md",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验1/20222241379-林洋-人工智能第1次作业.pdf",
+   "name": "20222241379-林洋-人工智能第1次作业.pdf",
+   "id": "8mmtvs9xq7tk",
+   "size": 605838,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验1\\20222241379-林洋-人工智能第1次作业.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验1/20222241379-林洋-人工智能第1次作业/PixPin_2024-11-27_20-17-03.png",
+   "name": "PixPin_2024-11-27_20-17-03.png",
+   "id": "8cma2f9xjtee",
+   "size": 87430,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验1\\20222241379-林洋-人工智能第1次作业\\PixPin_2024-11-27_20-17-03.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验1/20222241379-林洋-人工智能第1次作业/PixPin_2024-11-27_20-19-59.jpg",
+   "name": "PixPin_2024-11-27_20-19-59.jpg",
+   "id": "8aw1ph9xjazs",
+   "size": 220304,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验1\\20222241379-林洋-人工智能第1次作业\\PixPin_2024-11-27_20-19-59.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验1/20222241379-林洋-人工智能第1次作业/PixPin_2024-11-27_20-46-31.jpg",
+   "name": "PixPin_2024-11-27_20-46-31.jpg",
+   "id": "89smkd9xiw1s",
+   "size": 86492,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验1\\20222241379-林洋-人工智能第1次作业\\PixPin_2024-11-27_20-46-31.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验1/20222241379-林洋-人工智能第1次作业/PixPin_2024-11-27_20-46-37.jpg",
+   "name": "PixPin_2024-11-27_20-46-37.jpg",
+   "id": "8hsfag9xieje",
+   "size": 103335,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验1\\20222241379-林洋-人工智能第1次作业\\PixPin_2024-11-27_20-46-37.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验1/20222241379-林洋-人工智能第1次作业/PixPin_2024-11-27_20-46-42.jpg",
+   "name": "PixPin_2024-11-27_20-46-42.jpg",
+   "id": "7hg3k99xzvfx",
+   "size": 153429,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验1\\20222241379-林洋-人工智能第1次作业\\PixPin_2024-11-27_20-46-42.jpg",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验2/20222241379-林洋-人工智能第2次作业.md",
+   "name": "20222241379-林洋-人工智能第2次作业.md",
+   "id": "7evsa99xyqe5",
+   "size": 1117,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验2\\20222241379-林洋-人工智能第2次作业.md",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验2/20222241379-林洋-人工智能第2次作业.pdf",
+   "name": "20222241379-林洋-人工智能第2次作业.pdf",
+   "id": "7e5qa29xy7xm",
+   "size": 393776,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验2\\20222241379-林洋-人工智能第2次作业.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验2/decision_tree_prediction_comparison.png",
+   "name": "decision_tree_prediction_comparison.png",
+   "id": "7418q89xxtfh",
+   "size": 102250,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验2\\decision_tree_prediction_comparison.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验2/traffic_flow_plot.png",
+   "name": "traffic_flow_plot.png",
+   "id": "7735hc9xvdr5",
+   "size": 106817,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验2\\traffic_flow_plot.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验2/traffic_prediction_comparison.png",
+   "name": "traffic_prediction_comparison.png",
+   "id": "768q589xuu89",
+   "size": 71334,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验2\\traffic_prediction_comparison.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验3/20222241379-林洋-人工智能第3次作业.md",
+   "name": "20222241379-林洋-人工智能第3次作业.md",
+   "id": "8u59ri9xtarv",
+   "size": 3181,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验3\\20222241379-林洋-人工智能第3次作业.md",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验3/20222241379-林洋-人工智能第3次作业.pdf",
+   "name": "20222241379-林洋-人工智能第3次作业.pdf",
+   "id": "8ssrqd9xss1s",
+   "size": 201464,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验3\\20222241379-林洋-人工智能第3次作业.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验3/20222241379-林洋-人工智能第3次作业/image-20241212224118298.png",
+   "name": "image-20241212224118298.png",
+   "id": "1x6cyg9x84ud",
+   "size": 58494,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验3\\20222241379-林洋-人工智能第3次作业\\image-20241212224118298.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验4/20222241379-林洋-人工智能第4次作业.md",
+   "name": "20222241379-林洋-人工智能第4次作业.md",
+   "id": "1wdrs39x7uwc",
+   "size": 2096,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验4\\20222241379-林洋-人工智能第4次作业.md",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验4/20222241379-林洋-人工智能第4次作业.pdf",
+   "name": "20222241379-林洋-人工智能第4次作业.pdf",
+   "id": "1mita49x7ffz",
+   "size": 236650,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验4\\20222241379-林洋-人工智能第4次作业.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验4/20222241379-林洋-人工智能第4次作业/Figure_1.png",
+   "name": "Figure_1.png",
+   "id": "1p2syi9x48me",
+   "size": 31365,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验4\\20222241379-林洋-人工智能第4次作业\\Figure_1.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验4/20222241379-林洋-人工智能第4次作业/Figure_2.png",
+   "name": "Figure_2.png",
+   "id": "1n6c569x3q4s",
+   "size": 22968,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验4\\20222241379-林洋-人工智能第4次作业\\Figure_2.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验4/20222241379-林洋-人工智能第4次作业/PixPin_2024-12-18_19-44-48.png",
+   "name": "PixPin_2024-12-18_19-44-48.png",
+   "id": "1d64fa9x37kp",
+   "size": 251054,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验4\\20222241379-林洋-人工智能第4次作业\\PixPin_2024-12-18_19-44-48.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验4/Figure_1.png",
+   "name": "Figure_1.png",
+   "id": "1kid2y9x6xx4",
+   "size": 31365,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验4\\Figure_1.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验4/Figure_2.png",
+   "name": "Figure_2.png",
+   "id": "1jpsuv9x6egr",
+   "size": 22968,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验4\\Figure_2.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/hw_2024_上机/实验4/PixPin_2024-12-18_19-44-48.png",
+   "name": "PixPin_2024-12-18_19-44-48.png",
+   "id": "1ipgiu9x5wzw",
+   "size": 251054,
+   "local": "data\\downloads\\junior\\人工智能基础\\hw_2024_上机\\实验4\\PixPin_2024-12-18_19-44-48.png",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/人工智能基础（徐秀娟 2022 年秋）慕课章节测试答案.pdf",
+   "name": "人工智能基础（徐秀娟 2022 年秋）慕课章节测试答案.pdf",
+   "id": "9vc54fd9nzhn",
+   "size": 554993,
+   "local": "data\\downloads\\junior\\人工智能基础\\人工智能基础（徐秀娟 2022 年秋）慕课章节测试答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/03大三基础必修课程/人工智能基础/人工智能期末2022.12.pdf",
+   "name": "人工智能期末2022.12.pdf",
+   "id": "cfeh236pf2c3",
+   "size": 406650,
+   "local": "data\\downloads\\junior\\人工智能基础\\人工智能期末2022.12.pdf",
+   "status": "downloaded"
+  }
+ ],
+ "note": "manifest relocated from data/raw/junior/ai-basics/sources-manifest.json"
+}

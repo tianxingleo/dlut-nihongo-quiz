@@ -35,14 +35,6 @@
    "status": "blocked-skipped"
   },
   {
-   "path": "/00课程资料/02大二基础必修课程/计算机网络/exam_2019_名词解释/~$机网络名词解释.docx",
-   "name": "~$机网络名词解释.docx",
-   "id": "t179syw68kt5",
-   "size": 162,
-   "local": "data\\downloads\\sophomore\\计算机网络\\exam_2019_名词解释\\~$机网络名词解释.docx",
-   "status": "blocked-skipped"
-  },
-  {
    "path": "/00课程资料/02大二基础必修课程/计算机网络/exam_2019_名词解释/名词解释--重点.docx",
    "name": "名词解释--重点.docx",
    "id": "19pw6aig2q7v",
@@ -152,7 +144,7 @@
    "id": "4g41ef4t6z7d",
    "size": 1155845,
    "local": "data\\downloads\\sophomore\\计算机网络\\exam_2026_期末\\2026年(2024级)计算机网络期末试题.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/计算机网络/exam_未知年份_期末真题带答案/计算机网络期末考试原题.pdf",
@@ -160,6 +152,126 @@
    "id": "w4hk7eihwce1",
    "size": 192615,
    "local": "data\\downloads\\sophomore\\计算机网络\\exam_未知年份_期末真题带答案\\计算机网络期末考试原题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_复习资料杂/笔记/计算机网络试卷.pdf",
+   "name": "计算机网络试卷.pdf",
+   "id": "y9iguvy5enxh",
+   "size": 23569126,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_复习资料杂\\笔记\\计算机网络试卷.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_复习资料杂/计网_new/真题/2017-2018学年春季计网期末手抄原题.pdf",
+   "name": "2017-2018学年春季计网期末手抄原题.pdf",
+   "id": "y1e7wty59izj",
+   "size": 797668,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_复习资料杂\\计网_new\\真题\\2017-2018学年春季计网期末手抄原题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_复习资料杂/计网_new/真题/2020计网试卷.zip",
+   "name": "2020计网试卷.zip",
+   "id": "y8mhh4y5a98z",
+   "size": 565362,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_复习资料杂\\计网_new\\真题\\2020计网试卷.zip",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_复习资料杂/计网_new/真题/2021计网真题.pdf",
+   "name": "2021计网真题.pdf",
+   "id": "y84p5ay5a1h3",
+   "size": 192615,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_复习资料杂\\计网_new\\真题\\2021计网真题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_复习资料杂/计网_new/练习题.pdf",
+   "name": "练习题.pdf",
+   "id": "wugaevy6kxkp",
+   "size": 3133821,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_复习资料杂\\计网_new\\练习题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_复习资料等_191_Learning_Group/191级队期末复习资料（《计算机网络》期末真题解析）2021.4.24.pdf",
+   "name": "191级队期末复习资料（《计算机网络》期末真题解析）2021.4.24.pdf",
+   "id": "ixytx7pmkik1",
+   "size": 1716581,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_复习资料等_191_Learning_Group\\191级队期末复习资料（《计算机网络》期末真题解析）2021.4.24.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_复习资料等_191_Learning_Group/2020年《计算机网络》期末考试答案补充及勘误.pdf",
+   "name": "2020年《计算机网络》期末考试答案补充及勘误.pdf",
+   "id": "ic9zpspmeyds",
+   "size": 1083235,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_复习资料等_191_Learning_Group\\2020年《计算机网络》期末考试答案补充及勘误.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_复习资料等_191_Learning_Group/计算机网络2020年期末考试答案（完整版）_compressed.pdf",
+   "name": "计算机网络2020年期末考试答案（完整版）_compressed.pdf",
+   "id": "m7c4c1pmqs89",
+   "size": 873072,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_复习资料等_191_Learning_Group\\计算机网络2020年期末考试答案（完整版）_compressed.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_复习资料等_191_Learning_Group/计算机网络期末考试原题.pdf",
+   "name": "计算机网络期末考试原题.pdf",
+   "id": "imxr5tpmjjms",
+   "size": 192615,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_复习资料等_191_Learning_Group\\计算机网络期末考试原题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_复习资料等_191_Learning_Group/计算机网络期末考试（2020）.pdf",
+   "name": "计算机网络期末考试（2020）.pdf",
+   "id": "ikrmuepmj5wt",
+   "size": 478997,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_复习资料等_191_Learning_Group\\计算机网络期末考试（2020）.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_复习资料等_191_Learning_Group/计算机网络期末考试（2020）解析——干货之王（2021.5.9）.docx",
+   "name": "计算机网络期末考试（2020）解析——干货之王（2021.5.9）.docx",
+   "id": "iwfz98pmjtdq",
+   "size": 519370,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_复习资料等_191_Learning_Group\\计算机网络期末考试（2020）解析——干货之王（2021.5.9）.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_期末复习资料/计算机网络知识要点与习题解析.pdf",
+   "name": "计算机网络知识要点与习题解析.pdf",
+   "id": "4cy8xgigicj9",
+   "size": 40497666,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_期末复习资料\\计算机网络知识要点与习题解析.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_未知年份/chap2作业.docx",
+   "name": "chap2作业.docx",
+   "id": "xifgu8y6zraf",
+   "size": 136135,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_未知年份\\chap2作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_未知年份/chap3作业.docx",
+   "name": "chap3作业.docx",
+   "id": "xhtf6sy6wh27",
+   "size": 100051,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_未知年份\\chap3作业.docx",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/02大二基础必修课程/计算机网络/ppt_未知年份/chap4 作业.docx",
+   "name": "chap4 作业.docx",
+   "id": "xh96gjy6w8t1",
+   "size": 126921,
+   "local": "data\\downloads\\sophomore\\计算机网络\\ppt_未知年份\\chap4 作业.docx",
    "status": "blocked-skipped"
   }
  ]

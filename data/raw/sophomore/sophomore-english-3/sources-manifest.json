@@ -3,20 +3,12 @@
  "key": "sophomore-english-3",
  "files": [
   {
-   "path": "/00课程资料/02大二基础必修课程/大学英语3/卡米的学习通答案补全计划之大英3/~$3学习通参考答案.docx",
-   "name": "~$3学习通参考答案.docx",
-   "id": "52i7ghsk5ysh",
-   "size": 162,
-   "local": "data\\downloads\\sophomore\\大学英语3\\卡米的学习通答案补全计划之大英3\\~$3学习通参考答案.docx",
-   "status": "downloaded"
-  },
-  {
    "path": "/00课程资料/02大二基础必修课程/大学英语3/卡米的学习通答案补全计划之大英3/增加单选题能力的脚本（感兴趣的自行替换示例答案后测试）.txt",
    "name": "增加单选题能力的脚本（感兴趣的自行替换示例答案后测试）.txt",
    "id": "55912mh1ed4d",
    "size": 14897,
    "local": "data\\downloads\\sophomore\\大学英语3\\卡米的学习通答案补全计划之大英3\\增加单选题能力的脚本（感兴趣的自行替换示例答案后测试）.txt",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学英语3/卡米的学习通答案补全计划之大英3/大英3-学习通答案填充脚本 (目前无法作答选择题，需手动选择).txt",
@@ -24,7 +16,7 @@
    "id": "3ggnj7d2itse",
    "size": 23102,
    "local": "data\\downloads\\sophomore\\大学英语3\\卡米的学习通答案补全计划之大英3\\大英3-学习通答案填充脚本 (目前无法作答选择题，需手动选择).txt",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学英语3/卡米的学习通答案补全计划之大英3/大英3学习通参考答案.docx",
@@ -32,7 +24,7 @@
    "id": "44pw7m8ajefh",
    "size": 30861,
    "local": "data\\downloads\\sophomore\\大学英语3\\卡米的学习通答案补全计划之大英3\\大英3学习通参考答案.docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学英语3/卡米的学习通答案补全计划之大英3/脚本使用注意事项.txt",
@@ -40,7 +32,7 @@
    "id": "5vjeu6h1ehh6",
    "size": 1572,
    "local": "data\\downloads\\sophomore\\大学英语3\\卡米的学习通答案补全计划之大英3\\脚本使用注意事项.txt",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/大学英语3/学习通单词测试答案/1-20.pdf",

@@ -168,7 +168,7 @@
    "id": "63rdd8r81858",
    "size": 1139419,
    "local": "data\\downloads\\sophomore\\半导体物理\\exam_2025\\大连理工大学试卷格式A.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/半导体物理/exam_2025/大连理工大学试卷格式B.pdf",
@@ -176,7 +176,7 @@
    "id": "63z77kr81413",
    "size": 1138971,
    "local": "data\\downloads\\sophomore\\半导体物理\\exam_2025\\大连理工大学试卷格式B.pdf",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/半导体物理/hw_2022/3月20日随堂测试.docx",
@@ -235,6 +235,14 @@
    "status": "blocked-skipped"
   },
   {
+   "path": "/00课程资料/02大二基础必修课程/半导体物理/hw_2022/半导体物理讲义课后习题答案/期末考试5和6的解答.docx",
+   "name": "期末考试5和6的解答.docx",
+   "id": "d625y69g8zfv",
+   "size": 1278720,
+   "local": "data\\downloads\\sophomore\\半导体物理\\hw_2022\\半导体物理讲义课后习题答案\\期末考试5和6的解答.docx",
+   "status": "blocked-skipped"
+  },
+  {
    "path": "/00课程资料/02大二基础必修课程/半导体物理/hw_2022/第一章作业1答案.docx",
    "name": "第一章作业1答案.docx",
    "id": "cpz1m59g1i95",
@@ -288,7 +296,7 @@
    "id": "617a23r7z15z",
    "size": 1870059,
    "local": "data\\downloads\\sophomore\\半导体物理\\hw_2025\\作业答案后32学时\\作业第九周-答案.docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/半导体物理/hw_2025/作业答案后32学时/第10章 非平衡载流子习题答案.docx",
@@ -296,7 +304,7 @@
    "id": "621i66r7zirm",
    "size": 90295,
    "local": "data\\downloads\\sophomore\\半导体物理\\hw_2025\\作业答案后32学时\\第10章 非平衡载流子习题答案.docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/半导体物理/hw_2025/作业答案后32学时/第11章作业-答案.docx",
@@ -304,7 +312,7 @@
    "id": "62snp8r7znmt",
    "size": 271015,
    "local": "data\\downloads\\sophomore\\半导体物理\\hw_2025\\作业答案后32学时\\第11章作业-答案.docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/半导体物理/hw_2025/作业答案后32学时/第12章作业答案.docx",
@@ -312,7 +320,7 @@
    "id": "6cre2mr7w9zy",
    "size": 600764,
    "local": "data\\downloads\\sophomore\\半导体物理\\hw_2025\\作业答案后32学时\\第12章作业答案.docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/半导体物理/hw_2025/作业答案后32学时/第八周作业答案.pdf",
@@ -320,7 +328,7 @@
    "id": "62cqj3r7zfs5",
    "size": 2458080,
    "local": "data\\downloads\\sophomore\\半导体物理\\hw_2025\\作业答案后32学时\\第八周作业答案.pdf",
-   "status": "downloaded"
+   "status": "blocked-skipped"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/半导体物理/hw_2025/作业答案后32学时/第十二周作业答案.docx",
@@ -328,7 +336,7 @@
    "id": "62j339r7zsep",
    "size": 195673,
    "local": "data\\downloads\\sophomore\\半导体物理\\hw_2025\\作业答案后32学时\\第十二周作业答案.docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/半导体物理/hw_2025/作业答案后32学时/第十周作业答案.docx",
@@ -336,7 +344,7 @@
    "id": "61yfvdr7z51u",
    "size": 2749356,
    "local": "data\\downloads\\sophomore\\半导体物理\\hw_2025\\作业答案后32学时\\第十周作业答案.docx",
-   "status": "downloaded"
+   "status": "exists"
   },
   {
    "path": "/00课程资料/02大二基础必修课程/半导体物理/hw_2025/作业答案后32学时/课前练习答案.docx",
@@ -344,7 +352,7 @@
    "id": "63a7rjr7zw9i",
    "size": 575442,
    "local": "data\\downloads\\sophomore\\半导体物理\\hw_2025\\作业答案后32学时\\课前练习答案.docx",
-   "status": "downloaded"
+   "status": "exists"
   }
  ]
 }
