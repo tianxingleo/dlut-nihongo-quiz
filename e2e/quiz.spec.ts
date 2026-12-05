@@ -274,7 +274,8 @@ test('首页按年级与通识分类，专业方向与侧栏均可导航', async
   ])
   await page.locator('.drawer-close').click()
 
-  // 从列表靠下的位置点进课程，新页面从顶部开始（不停在上一个页面的滚动位置）
+  // 主动滚动，验证进入课程页后回到顶部。
+  await page.evaluate(() => window.scrollBy({ top: 300, behavior: 'instant' }))
   expect(await page.evaluate(() => window.scrollY)).toBeGreaterThan(0)
   await page.locator('.subject-card', { hasText: '人工智能基础' }).click()
   await expect(page).toHaveURL(/#\/home\?category=ai-basics$/)
