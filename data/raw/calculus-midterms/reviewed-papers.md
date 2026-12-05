@@ -1,4 +1,4 @@
-# 微积分1期中试卷校对归档
+# 微积分试卷校对归档
 
 依据试题与参考答案配对整理。以下为 AI 复核稿；更正和暂缓题均保留记录。
 
@@ -2736,3 +2736,3953 @@ D. $\frac{10!}{(\ln 5)^{10}}$.
 对数的真数必须为正，解 $e+1/x>0$ 得 $I=(-\infty,-1/e)\cup(0,+\infty)$。当 $x\to(-1/e)^-$ 时，令 $t=e+1/x\to0^+$，则 $f(x)=\ln t/(t-e)\to+\infty$，故垂直渐近线为 $x=-1/e$。当 $x\to0^+$ 时 $x\ln(e+1/x)\to0$，这里不是垂直渐近线。当 $x\to\pm\infty$ 时，$f(x)=x+x\ln(1+1/(ex))=x+1/e+o(1)$，故斜渐近线为 $y=x+1/e$，无水平渐近线。
 
 校对记录：原解析把 t→0⁺ 写成 t→0⁻，且误插 x→−∞；按定义域与代换更正。
+
+## 2025年期中
+
+### 1
+
+考虑级数 $\sum_{n=1}^{\infty}\frac{n^{\beta}+\ln^{\gamma}n+\alpha^n}{n^{\alpha}+\beta^n}$，其中 $\alpha,\beta,\gamma$ 均为大于 $1$ 的常数，则（　）。
+
+A. 当 $\alpha>\gamma$ 时，该级数收敛。
+
+B. 当 $\alpha<\gamma$ 时，该级数收敛。
+
+C. 当 $\alpha>\beta$ 时，该级数收敛。
+
+D. 当 $\alpha<\beta$ 时，该级数收敛。
+
+参考解答：D 当 $\alpha<\beta$ 时，该级数收敛。
+
+分子中指数项 $\alpha^n$ 占优，分母中指数项 $\beta^n$ 占优，通项渐近于 $(\alpha/\beta)^n$，故级数收敛当且仅当 $\alpha<\beta$。
+
+### 2
+
+设 $f(x)$ 是周期为 $2$ 的周期函数，且 $f(x)=1-x$，$x\in[0,1]$。若 $f(x)=\frac{a_0}{2}+\sum_{n=1}^{\infty}a_n\cos n\pi x$，则（　）。
+
+A. $\sum_{n=1}^{\infty}a_{2n}=-\frac12$，$\sum_{n=1}^{\infty}a_{2n-1}=0$。
+
+B. $\sum_{n=1}^{\infty}a_{2n}=\frac12$，$\sum_{n=1}^{\infty}a_{2n-1}=0$。
+
+C. $\sum_{n=1}^{\infty}a_{2n}=0$，$\sum_{n=1}^{\infty}a_{2n-1}=\frac12$。
+
+D. $\sum_{n=1}^{\infty}a_{2n}=0$，$\sum_{n=1}^{\infty}a_{2n-1}=-\frac12$。
+
+参考解答：C $\sum_{n=1}^{\infty}a_{2n}=0$，$\sum_{n=1}^{\infty}a_{2n-1}=\frac12$。
+
+偶延拓后 $f(0)=1$，$f(1)=0$，$a_0=1$。由 $f(0)=\frac{a_0}{2}+\sum a_n$ 与 $f(1)=\frac{a_0}{2}+\sum(-1)^n a_n$ 相加减，得 $\sum a_{2n}=0$，$\sum a_{2n-1}=\frac12$。
+
+### 3
+
+设级数 $\sum_{n=0}^{\infty}a_n(2x-2)^n$ 在 $x=-1$ 处条件收敛，则级数 $\sum_{n=0}^{\infty}a_n(2x-1)^n$ 在 $x=\frac43$ 处（　）。
+
+A. 条件收敛。
+
+B. 绝对收敛。
+
+C. 发散。
+
+D. 敛散性不确定。
+
+参考解答：B 绝对收敛。
+
+记 $t=2x-2$，级数在 $t=-4$ 处条件收敛，故收敛半径 $R=4$。$x=\frac43$ 对应 $t=\frac23$，$|t|<R$，故绝对收敛。
+
+### 4
+
+幂级数 $\sum_{n=0}^{\infty}\left(\frac{1}{2^n}-\sin\frac{1}{2^n}\right)x^n$ 的收敛域为（　）。
+
+A. $(-2,2)$。
+
+B. $(-2,2]$。
+
+C. $(-8,8)$。
+
+D. $[-8,8]$。
+
+参考解答：C $(-8,8)$。
+
+系数 $a_n=\frac{1}{2^n}-\sin\frac{1}{2^n}\sim\frac{1}{6\cdot 8^n}$，收敛半径 $R=8$；两端点处通项不趋于零，均发散。
+
+### 5
+
+将函数 $e^{-x^2}$ 展开为幂级数 $\sum_{n=0}^{\infty}a_nx^n$，则下面等式对所有 $x$ 都成立的是（　）。
+
+A. $\sum_{n=0}^{\infty}2a_nx^{n+1}+\sum_{n=0}^{\infty}(n+1)a_{n+1}x^n=0$。
+
+B. $\sum_{n=0}^{\infty}a_nx^{n+1}+\sum_{n=0}^{\infty}(n+1)a_{n+1}x^n=0$。
+
+C. $\sum_{n=0}^{\infty}2a_nx^{n+1}-\sum_{n=0}^{\infty}(n+1)a_{n+1}x^n=0$。
+
+D. $\sum_{n=0}^{\infty}a_nx^{n+1}-\sum_{n=0}^{\infty}(n+1)a_{n+1}x^n=0$。
+
+参考解答：A $\sum_{n=0}^{\infty}2a_nx^{n+1}+\sum_{n=0}^{\infty}(n+1)a_{n+1}x^n=0$。
+
+$y=e^{-x^2}$ 满足 $y'+2xy=0$，将幂级数逐项求导后代入即得 A。
+
+### 6
+
+设 $g(t)$ 为实轴上的连续函数，则函数 $f(x,y)=\begin{cases}\int_0^{xy}g(t)\,\mathrm dt,&x^2+y^2\ne0\\0,&x^2+y^2=0\end{cases}$ 在点 $(0,0)$ 处（　）。
+
+A. 不连续。
+
+B. 连续，但不可偏导。
+
+C. 可偏导，但不可微。
+
+D. 可微。
+
+参考解答：D 可微。
+
+$f_x=y\,g(xy)$，$f_y=x\,g(xy)$，两偏导数在原点连续，故 $f$ 在原点可微。
+
+### 7
+
+设 $u=f(x,xy,xyz)$ 具有二阶连续偏导数，则 $\frac{\partial^2u}{\partial z\partial y}=$（　）。
+
+A. $yf_3'+x^2yf_{32}''+x^2yzf_{33}''$。
+
+B. $xf_3'+x^2yf_{32}''+x^2yzf_{33}''$。
+
+C. $xf_3'+x^2yzf_{33}''$。
+
+D. $yf_3'+x^2yzf_{33}''$。
+
+参考解答：B $xf_3'+x^2yf_{32}''+x^2yzf_{33}''$。
+
+$u_y=xf_2'+xzf_3'$，再对 $z$ 求偏导，并利用 $f_{23}''=f_{32}''$ 即得 B。
+
+### 8
+
+设 $f(u)$ 存在连续的二阶导数，且 $f''(u)$ 在任何点 $u$ 处均不等于零。令 $z=f(x+ay)$，若 $2\frac{\partial^2z}{\partial x\partial y}=\frac{\partial^2z}{\partial x^2}+\frac{\partial^2z}{\partial y^2}$，则常数 $a=$（　）。
+
+A. $-1$。
+
+B. $1$。
+
+C. $-2$。
+
+D. $2$。
+
+参考解答：B $1$。
+
+$z_{xx}=f''$，$z_{xy}=af''$，$z_{yy}=a^2f''$，代入得 $2a=1+a^2$，故 $a=1$。
+
+### 9
+
+设函数 $y=f(x)$ 是由方程 $\varphi(x,y)=C$（常数 $C>0$）确定的隐函数，且 $y'(x)=-\frac{2x}{y}$，则 $\varphi(x,y)=$（　）。
+
+A. $x^2+\frac12y^2$。
+
+B. $x^2-\frac12y^2$。
+
+C. $\frac12x^2-y^2$。
+
+D. $\frac12x^2+y^2$。
+
+参考解答：A $x^2+\frac12y^2$。
+
+隐函数求导得 $y'=-\varphi_x/\varphi_y$，只有 A 给出 $y'=-2x/y$。
+
+### 10
+
+设函数 $f(x,y)=\begin{cases}\frac{x^2y}{x^2+y^2},&(x,y)\ne(0,0)\\0,&(x,y)=(0,0)\end{cases}$，则函数 $f(x,y)$ 在点 $(0,0)$ 处沿方向 $l=(1,2)$ 的方向导数 $\frac{\partial f}{\partial l}(0,0)=$（　）。
+
+A. $0$。
+
+B. $\frac25$。
+
+C. $\frac{2}{5\sqrt5}$。
+
+D. 不存在。
+
+参考解答：C $\frac{2}{5\sqrt5}$。
+
+单位方向为 $(1,2)/\sqrt5$，沿该射线 $f=\frac{2s}{5\sqrt5}$，故方向导数为 $\frac{2}{5\sqrt5}$。
+
+### 11
+
+设 $a_n=\int_0^{\pi/4}\sin^nx\cdot\cos x\,\mathrm dx$（$n=0,1,2,\cdots$），求级数 $\sum_{n=1}^{\infty}a_n$ 的值。
+
+
+
+参考解答： $\ln(2+\sqrt2)-\frac{\sqrt2}{2}$。
+
+$a_n=\frac{1}{n+1}\left(\frac{\sqrt2}{2}\right)^{n+1}$。记 $S(x)=\sum_{n=1}^{\infty}\frac{x^{n+1}}{n+1}$，逐项求导得 $S'(x)=\frac{x}{1-x}$，积分并由 $S(0)=0$ 得 $S(x)=-x-\ln(1-x)$，代入 $x=\frac{\sqrt2}{2}$ 即得。
+
+### 12
+
+设 $a_n=\int_0^{\pi/4}\tan^nx\,\mathrm dx$（$n=1,2,\cdots$），求 $a_n+a_{n+2}$，并证明：对任意的常数 $\lambda>0$，级数 $\sum_{n=1}^{\infty}\frac{a_n}{n^{\lambda}}$ 收敛。
+
+
+
+参考解答： $a_n+a_{n+2}=\frac{1}{n+1}$，级数收敛（见解析）。
+
+$a_n+a_{n+2}=\int_0^{\pi/4}\tan^nx\sec^2x\,\mathrm dx=\frac{1}{n+1}$，故 $0\le a_n\le\frac1n$。由 $0\le\frac{a_n}{n^{\lambda}}\le\frac{1}{n^{1+\lambda}}$ 及比较判别法得收敛。
+
+### 13
+
+设函数 $z=f(x,y)$ 在点 $(1,0)$ 处连续，且 $\lim_{(x,y)\to(1,0)}\frac{f(x,y)-3x+2y+6}{\sqrt{(x-1)^2+y^2}}=0$，求曲面 $z=f(x,y)$ 在点 $(1,0,f(1,0))$ 处的切平面。
+
+
+
+参考解答： $3x-2y-z=6$。
+
+由连续性得 $f(1,0)=-3$。记 $\rho=\sqrt{(x-1)^2+y^2}$，已知极限等价于 $f(x,y)=3x-2y-6+o(\rho)$，故 $f$ 在 $(1,0)$ 可微且 $f_x=3$，$f_y=-2$，切平面为 $z+3=3(x-1)-2y$。
+
+### 14
+
+设函数 $z=z(x,y)$ 在 $\mathbb R^2$ 上具有二阶连续偏导数，且满足方程 $\frac{\partial^2z}{\partial x^2}-\frac{\partial^2z}{\partial y^2}+4\left(\frac{\partial z}{\partial x}+\frac{\partial z}{\partial y}\right)=0$，试确定实数 $a,b$，使得通过变换 $z(x,y)=w(x,y)e^{ax+by}$ 导出的关于 $w(x,y)$ 的新方程中不再含有 $w$ 的一阶偏导数项，并写出变换后的新方程。
+
+
+
+参考解答： $a=-2$，$b=2$；新方程为 $w_{xx}-w_{yy}=0$。
+
+代入得 $(w_{xx}+2aw_x+a^2w)-(w_{yy}+2bw_y+b^2w)+4(w_x+aw+w_y+bw)=0$。令一阶项系数为零：$2a+4=0$，$-2b+4=0$，得 $a=-2$，$b=2$；此时零阶项系数 $a^2-b^2+4a+4b=0$，新方程为 $w_{xx}-w_{yy}=0$。
+
+### 15
+
+设 $z=z(x,y)$ 是由 $x^2-6xy+10y^2-2yz-z^2+18=0$ 确定的非负函数，判断 $(9,3)$ 是否为函数 $z=z(x,y)$ 的极值点？
+
+
+
+参考解答： $(9,3)$ 是极小值点。
+
+隐函数求导得 $z_x=\frac{x-3y}{y+z}$，$z_y=\frac{-3x+10y-z}{y+z}$（$y+z\ne0$，否则推出 $(0,0,0)$，不满足原方程）。由 $z_x=z_y=0$ 及原方程得驻点 $(9,3)$（对应 $z=3$）。二阶偏导在驻点处给出黑塞矩阵 $\begin{pmatrix}1/6&-1/2\\-1/2&5/3\end{pmatrix}$，行列式 $\frac{1}{36}>0$ 且正定，故 $(9,3)$ 为极小值点。
+
+## 2020年期末（开发区卷）
+
+### 1
+
+点 $x=0$ 是函数 $f(x)=\frac{1}{1+e^{1/x}}$ 的（    ）。
+
+A. 可去间断点。
+
+B. 跳跃间断点。
+
+C. 无穷间断点。
+
+D. 振荡间断点。
+
+参考解答：B 跳跃间断点。
+
+$x\to0^+$ 时 $f\to0$，$x\to0^-$ 时 $f\to1$，左右极限存在但不等，故为跳跃间断点。
+
+### 2
+
+设 $f(x)$ 为不恒等于零的奇函数，且 $f'(0)$ 存在，则函数 $g(x)=\frac{f(x)}{x}$（    ）。
+
+A. 在点 $x=0$ 处左极限不存在。
+
+B. 有跳跃间断点 $x=0$。
+
+C. 在点 $x=0$ 处右极限不存在。
+
+D. 有可去间断点 $x=0$。
+
+参考解答：D 有可去间断点 $x=0$。
+
+$\lim_{x\to0}g(x)=f'(0)$ 存在，而 $g(0)$ 无定义，故 $x=0$ 为可去间断点。
+
+### 3
+
+设 $f(x)=\lim_{t\to\infty}x(1+\frac1t)^{2tx}$，则 $f'(x)=$（    ）。
+
+A. $(1+2x)e^{2x}$。
+
+B. $(1+x)e^x$。
+
+C. $xe^{2x}$。
+
+D. $1$。
+
+参考解答：A $(1+2x)e^{2x}$。
+
+$f(x)=\lim_{t\to\infty}x(1+1/t)^{2tx}=xe^{2x}$，故 $f'(x)=(1+2x)e^{2x}$。
+
+### 4
+
+函数 $f(x)=\cos\frac1x$ 在以下哪个区间不一致连续？（    ）
+
+A. $(0,1)$。
+
+B. $(1,2)$。
+
+C. $[2,3]$。
+
+D. $(3,+\infty)$。
+
+参考解答：A $(0,1)$。
+
+$\cos\frac1x$ 在 $0$ 附近振荡越来越快，在 $(0,1)$ 上不一致连续；在后三个远离原点的区间上导数有界，故一致连续。
+
+### 5
+
+设函数 $y=y(x)$ 由方程 $2^{xy}=x+y$ 所确定，则 $\left.\frac{\mathrm dy}{\mathrm dx}\right|_{x=0}=$（    ）。
+
+A. $\ln2-1$。
+
+B. $\ln2+1$。
+
+C. $-1$。
+
+D. $0$。
+
+参考解答：A $\ln2-1$。
+
+$x=0$ 时 $y=1$。两边求导得 $2^{xy}\ln2\cdot(y+xy')=1+y'$，代入 $(0,1)$ 得 $y'=\ln2-1$。
+
+### 6
+
+设 $\begin{cases}x=f'(t)\\y=tf'(t)-f(t)\end{cases}$，其中 $f(t)$ 有二阶连续导数，且 $f''(t)\ne0$，则 $\frac{\mathrm d^2y}{\mathrm dx^2}=$（    ）。
+
+A. $f''(t)+tf'''(t)$。
+
+B. $1$。
+
+C. $\frac{t}{f''(t)}$。
+
+D. $\frac{1}{f''(t)}$。
+
+参考解答：D $\frac{1}{f''(t)}$。
+
+$\frac{\mathrm dy}{\mathrm dx}=\frac{f'(t)+tf''(t)-f'(t)}{f''(t)}=t$，故 $\frac{\mathrm d^2y}{\mathrm dx^2}=\frac{\mathrm dt}{\mathrm dx}=\frac{1}{f''(t)}$。
+
+### 7
+
+设函数 $f(x)=xe^x$，则 $f^{(2020)}(0)=$（    ）。
+
+A. $2019$。
+
+B. $2020$。
+
+C. $2021$。
+
+D. $0$。
+
+参考解答：B $2020$。
+
+$f^{(n)}(x)=(x+n)e^x$，故 $f^{(2020)}(0)=2020$。
+
+### 8
+
+设周期为 $4$ 的函数 $f(x)$ 在 $(-\infty,+\infty)$ 内可导，且 $\lim_{x\to0}\frac{f(1)-f(1-x)}{2x}=-1$，则曲线 $y=f(x)$ 在点 $(5,f(5))$ 处的斜率为（    ）。
+
+A. $1$。
+
+B. $-1$。
+
+C. $2$。
+
+D. $-2$。
+
+参考解答：D $-2$。
+
+已知极限等于 $\frac12f'(1)=-1$，得 $f'(1)=-2$；周期为 $4$，故 $f'(5)=f'(1)=-2$。
+
+### 9
+
+函数 $f(x)=\int_0^x\frac{2t-1}{t^2-t+1}\,\mathrm dt$ 在 $[-1,1]$ 上的最大值为（    ）。
+
+A. $\ln\frac34$。
+
+B. $\ln\frac32$。
+
+C. $0$。
+
+D. $\ln3$。
+
+参考解答：D $\ln3$。
+
+$f'(x)=0$ 得驻点 $x=\frac12$。$f(1)=0$，$f(-1)=\ln3$，$f(\frac12)=\ln\frac34<0$，故最大值为 $\ln3$。
+
+### 10
+
+定积分 $\int_0^{\pi}2e^x\sin x\,\mathrm dx=$（    ）。
+
+A. $-e^{\pi}+1$。
+
+B. $-e^{\pi}-1$。
+
+C. $e^{\pi}+1$。
+
+D. $e^{\pi}-1$。
+
+参考解答：C $e^{\pi}+1$。
+
+$\int e^x\sin x\,\mathrm dx=\frac{e^x(\sin x-\cos x)}{2}$，代入上下限得 $e^{\pi}+1$。
+
+### 11
+
+定积分 $\int_{\pi}^{2\pi}\sin^4x\,\mathrm dx=$（    ）。
+
+A. $\frac{\pi}{2}$。
+
+B. $\frac{3\pi}{8}$。
+
+C. $\frac{\pi}{4}$。
+
+D. $\frac{\pi}{8}$。
+
+参考解答：B $\frac{3\pi}{8}$。
+
+被积函数以 $\pi$ 为周期，原式 $=\int_0^{\pi}\sin^4x\,\mathrm dx=2\cdot\frac{3\pi}{16}=\frac{3\pi}{8}$。
+
+### 12
+
+定积分 $\int_0^4\frac{x}{\sqrt{2x+1}}\,\mathrm dx=$（    ）。
+
+A. $\frac53$。
+
+B. $\frac{10}{3}$。
+
+C. $5$。
+
+D. $\frac{20}{3}$。
+
+参考解答：B $\frac{10}{3}$。
+
+令 $u=\sqrt{2x+1}$，原式 $=\frac12\int_1^3(u^2-1)\,\mathrm du=\frac{10}{3}$。
+
+### 13
+
+心形线 $r=1+\cos\theta$（极坐标系下的方程）所围平面图形的面积为（    ）。
+
+A. $\frac{3\pi}{8}$。
+
+B. $\frac{3\pi}{4}$。
+
+C. $\frac{3\pi}{2}$。
+
+D. $3\pi$。
+
+参考解答：C $\frac{3\pi}{2}$。
+
+面积 $=\frac12\int_0^{2\pi}(1+\cos\theta)^2\,\mathrm d\theta=\frac12(2\pi+\pi)=\frac{3\pi}{2}$。
+
+### 14
+
+函数 $f(x)=\ln x-\frac{x}{e}+1$ 在 $(0,+\infty)$ 内的零点个数为（    ）。
+
+A. $0$。
+
+B. $1$。
+
+C. $2$。
+
+D. $3$。
+
+参考解答：C $2$。
+
+$f'=1/x-1/e$，$f$ 在 $x=e$ 处取得极大值 $f(e)=1>0$，两端均趋于 $-\infty$，故有 $2$ 个零点。
+
+### 15
+
+微分方程 $\frac{\mathrm dy}{\mathrm dx}=\cos x\cdot\csc y$ 的通解为（    ）。
+
+A. $\sin x+\cos y=c$。
+
+B. $\sin x-\cos y=c$。
+
+C. $\cos x-\sin y=c$。
+
+D. $\cos x+\sin y=c$。
+
+参考解答：A $\sin x+\cos y=c$。
+
+分离变量得 $\sin y\,\mathrm dy=\cos x\,\mathrm dx$，积分得 $-\cos y=\sin x+C'$，即 $\sin x+\cos y=c$。
+
+### 16
+
+求解微分方程初值问题 $\begin{cases}\frac{\mathrm dy}{\mathrm dx}=\frac{2xy}{2x^2+y^2}\\y(0)=1\end{cases}$。
+
+
+
+参考解答： $y=e^{x^2/y^2}$。
+
+令 $u=y/x$，得 $x\frac{\mathrm du}{\mathrm dx}=\frac{-u^3}{2+u^2}$。分离变量积分得 $-\frac{x^2}{y^2}+\ln|y|=C_1$，通解 $y=C e^{x^2/y^2}$；由 $y(0)=1$ 得 $C=1$。
+
+### 17
+
+求极限 $\lim_{x\to0}\frac{\ln(1+x^2)-\ln(1+\sin^2x)}{(e^x-1)\sin^3x}$。
+
+
+
+参考解答： $\frac13$。
+
+分母 $\sim x^4$，分子 $\ln\frac{1+x^2}{1+\sin^2x}\sim\frac{x^2-\sin^2x}{1+\sin^2x}$。原式 $=\lim_{x\to0}\frac{x+\sin x}{x}\cdot\frac{x-\sin x}{x^3}=2\cdot\frac16=\frac13$。
+
+### 18
+
+设函数 $f(x)$ 在 $[-\pi,\pi]$ 上连续。（1）证明：$\int_0^{\pi}xf(\sin x)\,\mathrm dx=\frac{\pi}{2}\int_0^{\pi}f(\sin x)\,\mathrm dx$。（2）当 $f(x)=\frac{x}{1+\cos^2x}+\int_{-\pi}^{\pi}f(x)\sin x\,\mathrm dx$ 时，利用（1）的结论求 $f(x)$。
+
+
+
+参考解答： （1）得证；（2）$f(x)=\frac{x}{1+\cos^2x}+\frac{\pi^2}{2}$。
+
+（1）令 $x=\pi-t$，得 $\int_0^{\pi}xf(\sin x)\mathrm dx=\pi\int_0^{\pi}f(\sin x)\mathrm dx-\int_0^{\pi}xf(\sin x)\mathrm dx$，移项即得。（2）记 $A=\int_{-\pi}^{\pi}f\sin x\,\mathrm dx$，则 $A=2\int_0^{\pi}\frac{x\sin x}{1+\cos^2x}\mathrm dx$；由（1），$A=\pi\int_0^{\pi}\frac{\sin x}{1+\cos^2x}\mathrm dx=\pi\int_{-1}^{1}\frac{\mathrm du}{1+u^2}=\frac{\pi^2}{2}$。
+
+校对记录：参考答案在第（2）问中段截断，后半独立求解。
+
+### 19
+
+设函数 $f(x)$ 在 $[0,1]$ 上二阶可导，且 $|f''(x)|\le1$。已知 $f(x)$ 在 $(0,1)$ 内取到最大值 $\frac14$。证明：$|f(0)|+|f(1)|\le1$。
+
+
+
+参考解答： 不等式成立（见解析）。
+
+设最大值在 $c\in(0,1)$ 处取得，则 $f(c)=\frac14$，$f'(c)=0$。泰勒展开：$f(0)=\frac14+\frac{f''(\xi_1)}{2}c^2$，$f(1)=\frac14+\frac{f''(\xi_2)}{2}(1-c)^2$。故 $|f(0)|+|f(1)|\le\frac12+\frac{c^2+(1-c)^2}{2}\le\frac12+\frac12=1$。
+
+校对记录：参考答案缺失，独立求解。
+
+## 2020年期末（2020级）
+
+### 1
+
+设 $f(x)=\frac{\tan x}{|x|}\arctan\frac1x$，则（    ）。
+
+A. $x=0$ 是振荡间断点。
+
+B. $x=0$ 是无穷间断点。
+
+C. $x=0$ 是可去间断点。
+
+D. $x=0$ 是跳跃间断点。
+
+参考解答：C $x=0$ 是可去间断点。
+
+$x\to0^+$ 与 $x\to0^-$ 时极限均为 $\pi/2$，极限存在但 $f(0)$ 无定义，故为可去间断点。
+
+### 2
+
+$\lim_{x\to0}\left(\frac{1}{\sin x}-\frac{1}{e^x-1}\right)=$（    ）。
+
+A. $\frac12$。
+
+B. $-\frac12$。
+
+C. $0$。
+
+D. $\infty$。
+
+参考解答：A $\frac12$。
+
+通分得 $\frac{e^x-1-\sin x}{(e^x-1)\sin x}\sim\frac{x^2/2}{x^2}$，极限为 $\frac12$。
+
+### 3
+
+设 $\lim_{x\to+\infty}(\sqrt{x^2+2x+2}-ax-b)=0$，则常数（    ）。
+
+A. $a=1$，$b=1$。
+
+B. $a=1$，$b=-1$。
+
+C. $a=-1$，$b=1$。
+
+D. $a=-1$，$b=-1$。
+
+参考解答：A $a=1$，$b=1$。
+
+$\sqrt{x^2+2x+2}=x\sqrt{1+2/x+2/x^2}=x+1+o(1)$（$x\to+\infty$），故 $a=1$，$b=1$。
+
+### 4
+
+设函数 $y=y(x)$ 由参数方程 $\begin{cases}x=t-\ln(1+t)\\y=t^3+t^2\end{cases}$ 所确定，则 $\frac{\mathrm d^2y}{\mathrm dx^2}=$（    ）。
+
+A. $6t+5$。
+
+B. $\frac{(6t+5)(1+t)}{t}$。
+
+C. $(6t+2)(1+t)^2$。
+
+D. $-(6t+2)(1+t)^2$。
+
+参考解答：B $\frac{(6t+5)(1+t)}{t}$。
+
+$\frac{\mathrm dy}{\mathrm dx}=\frac{3t^2+2t}{t/(1+t)}=(3t+2)(1+t)$，故 $\frac{\mathrm d^2y}{\mathrm dx^2}=\frac{(6t+5)(1+t)}{t}$。
+
+### 5
+
+设函数 $y=y(x)$ 由方程 $x^3-ax^2y^2+by^3=0$ 所确定，$y(1)=1$，$x=1$ 是 $y=y(x)$ 的驻点，则常数（    ）。
+
+A. $a=3$，$b=2$。
+
+B. $a=\frac52$，$b=\frac32$。
+
+C. $a=\frac32$，$b=\frac12$。
+
+D. $a=-2$，$b=-3$。
+
+参考解答：C $a=\frac32$，$b=\frac12$。
+
+代入 $(1,1)$ 得 $1-a+b=0$；隐函数求导并代入 $y'(1)=0$ 得 $3-2a=0$，故 $a=\frac32$，$b=\frac12$。
+
+### 6
+
+设 $f(x)=\begin{cases}x^2,&x为有理数\\0,&x为无理数\end{cases}$，则（    ）。
+
+A. $f(x)$ 在点 $x=0$ 处不连续。
+
+B. $f(x)$ 在点 $x=0$ 处连续，但不可导。
+
+C. $f(x)$ 仅在点 $x=0$ 处可导。
+
+D. $f(x)$ 处处可导，且 $f'(x)=\begin{cases}2x,&x为有理数\\0,&x为无理数\end{cases}$。
+
+参考解答：C $f(x)$ 仅在点 $x=0$ 处可导。
+
+$x\ne0$ 处 $f$ 不连续故不可导；在 $x=0$ 处按定义得 $f'(0)=0$，故仅在 $0$ 处可导。
+
+### 7
+
+设 $f(x)$ 在点 $x_0$ 的某邻域内有三阶连续导数，且 $f'(x_0)=0$，$f''(x_0)=0$，$f'''(x_0)>0$，则（    ）。
+
+A. $f(x_0)$ 是 $f(x)$ 的一个极大值。
+
+B. $f(x_0)$ 是 $f(x)$ 的一个极小值。
+
+C. $f'(x_0)$ 是 $f'(x)$ 的一个极大值。
+
+D. $(x_0,f(x_0))$ 是曲线 $y=f(x)$ 的一个拐点。
+
+参考解答：D $(x_0,f(x_0))$ 是曲线 $y=f(x)$ 的一个拐点。
+
+$f'''(x_0)>0$ 蕴含 $f''$ 在 $x_0$ 两侧变号，故为拐点；一、二阶导数皆为零且三阶非零，故非极值。
+
+### 8
+
+设 $f(x)=\cos^4x+\sin^4x$，则 $f^{(2020)}(0)=$（    ）。
+
+A. $4^{2018}$。
+
+B. $4^{2019}$。
+
+C. $4^{2020}$。
+
+D. $4^{2021}$。
+
+参考解答：B $4^{2019}$。
+
+$f=\cos^4x+\sin^4x=\frac34+\frac14\cos4x$，故 $f^{(2020)}(0)=\frac14\cdot4^{2020}=4^{2019}$。
+
+### 9
+
+定积分 $\int_0^1\frac{1-x}{(1+x)(1+x^2)}\,\mathrm dx=$（    ）。
+
+A. $\ln2+\frac{\pi}{4}$。
+
+B. $\ln2-\frac{\pi}{4}$。
+
+C. $0$。
+
+D. $\frac12\ln2$。
+
+参考解答：D $\frac12\ln2$。
+
+部分分式：被积函数 $=\frac{1}{1+x}-\frac{x}{1+x^2}$，积分得 $\ln2-\frac12\ln2=\frac12\ln2$。
+
+### 10
+
+定积分 $\int_0^{\pi/4}\frac{1}{\cos^4x}\,\mathrm dx=$（    ）。
+
+A. $\frac13$。
+
+B. $\frac{\pi}{3}$。
+
+C. $\frac{2\sqrt2}{3}$。
+
+D. $\frac43$。
+
+参考解答：D $\frac43$。
+
+令 $u=\tan x$，原式 $=\int_0^1(1+u^2)\,\mathrm du=\frac43$。
+
+### 11
+
+定积分 $\int_0^1\arcsin x\,\mathrm dx=$（    ）。
+
+A. $\frac{\pi}{3}-1$。
+
+B. $1-\frac{\pi}{4}$。
+
+C. $\frac{\pi}{2}-\frac12$。
+
+D. $\frac{\pi}{2}-1$。
+
+参考解答：D $\frac{\pi}{2}-1$。
+
+分部积分：$[x\arcsin x]_0^1-\int_0^1\frac{x}{\sqrt{1-x^2}}\,\mathrm dx=\frac{\pi}{2}-1$。
+
+### 12
+
+定积分 $\int_0^{6\pi}(\sin x+\sin^2x)\cos^4x\,\mathrm dx=$（    ）。
+
+A. $\frac32$。
+
+B. $\frac{3\pi}{4}$。
+
+C. $\frac34$。
+
+D. $\frac{3\pi}{8}$。
+
+参考解答：D $\frac{3\pi}{8}$。
+
+$\sin x\cos^4x$ 在整周期上积分为零；$\sin^2x\cos^4x$ 的周期平均值为 $\frac{1}{16}$，故原式 $=6\pi\cdot\frac{1}{16}=\frac{3\pi}{8}$。
+
+### 13
+
+设 $D$ 是由抛物线 $y=x(1-x)$（$0\le x\le1$）与 $x$ 轴围成的平面图形，则 $D$ 绕 $y$ 轴旋转一周所形成的旋转体的体积 $V=$（    ）。
+
+A. $\frac{\pi}{6}$。
+
+B. $\frac{\pi}{4}$。
+
+C. $\frac{\pi}{3}$。
+
+D. $\frac{\pi}{2}$。
+
+参考解答：A $\frac{\pi}{6}$。
+
+柱壳法：$V=2\pi\int_0^1x^2(1-x)\,\mathrm dx=2\pi(\frac13-\frac14)=\frac{\pi}{6}$。
+
+### 14
+
+设曲线 $y=y(x)$ 在其上任一点 $(x,y)$ 处的切线斜率是 $-\frac{2x}{y}$（$y\ne0$ 时），则此曲线是（    ）。
+
+A. 摆线。
+
+B. 抛物线。
+
+C. 椭圆。
+
+D. 双曲线。
+
+参考解答：C 椭圆。
+
+由 $yy'=-2x$ 得 $2x^2+y^2=C$，为椭圆。
+
+### 15
+
+（高数、微积分）设 $f(x)$ 连续、单调增加，$f(0)=0$，$F(x)=\int_0^xxf(x-t)\,\mathrm dt$，则（    ）。
+
+A. $F(x)$ 在 $[0,+\infty)$ 上单调减少。
+
+B. $F(x)$ 在 $[0,+\infty)$ 上单调增加。
+
+C. $F'(x)\equiv0$。
+
+D. $F'(x)$ 在 $[0,+\infty)$ 上变号。
+
+参考解答：B $F(x)$ 在 $[0,+\infty)$ 上单调增加。
+
+$F(x)=x\int_0^xf(u)\,\mathrm du$，$F'(x)=\int_0^xf(u)\,\mathrm du+xf(x)\ge0$（$x\ge0$ 时 $f\ge0$），故单调增加。
+
+### 16
+
+（高数、微积分）求二阶常系数非齐次线性微分方程 $y''+y'-2y=3e^x$ 的通解。
+
+
+
+参考解答： $y=c_1e^x+c_2e^{-2x}+xe^x$。
+
+特征方程 $r^2+r-2=0$，特征根 $1,-2$，齐次通解 $c_1e^x+c_2e^{-2x}$。设特解 $y^*=Axe^x$，代入得 $A=1$，故通解为 $y=c_1e^x+c_2e^{-2x}+xe^x$。
+
+### 17
+
+求 $\lim_{x\to0}\left(\frac{1+x}{1+\sin x}\right)^{\frac{1}{x^2\ln(1+2x)}}$。
+
+
+
+参考解答： $e^{1/12}$。
+
+取对数：指数部分 $=\frac{1}{x^2\ln(1+2x)}\ln\frac{1+x}{1+\sin x}\sim\frac{1}{2x^3}\cdot\frac{x-\sin x}{1+\sin x}\to\frac{1}{2}\cdot\frac16=\frac{1}{12}$，故原极限为 $e^{1/12}$。
+
+### 18
+
+设 $f(x)$ 在 $[a,b]$ 上连续，证明 $\int_a^bf(x)\,\mathrm dx=\int_a^bf(a+b-x)\,\mathrm dx$，并由此计算 $\int_0^{\pi}\frac{x}{2+\sin x}\,\mathrm dx$。
+
+
+
+参考解答： 等式得证；$\int_0^{\pi}\frac{x}{2+\sin x}\,\mathrm dx=\frac{\pi^2}{3\sqrt3}$。
+
+令 $x=a+b-t$ 即得对称等式。于是 $\int_0^{\pi}\frac{x}{2+\sin x}=\frac{\pi}{2}\int_0^{\pi}\frac{\mathrm dx}{2+\sin x}$；万能代换 $u=\tan\frac{x}{2}$ 得 $\frac{\pi}{2}\int_0^{+\infty}\frac{\mathrm du}{1+u+u^2}=\frac{\pi^2}{3\sqrt3}$。
+
+### 19
+
+设函数 $f(x)$ 在 $[0,1]$ 上连续，在 $(0,1)$ 内二阶可导，且 $\lim_{x\to0^+}\frac{f(x)}{x}=1$，$\lim_{x\to1^-}\frac{f(x)}{x-1}=2$。证明：（1）存在 $\xi\in(0,1)$，使得 $f(\xi)=0$。（2）存在 $\xi_1,\xi_2\in(0,1)$，$\xi_1\ne\xi_2$，使得 $f'(\xi_1)-f(\xi_1)=f'(\xi_2)-f(\xi_2)=0$。（3）存在 $\eta\in(0,1)$，使得 $f''(\eta)-3f'(\eta)+2f(\eta)=0$。
+
+
+
+参考解答： 三项存在性命题均成立（见解析）。
+
+由极限得 $f(0)=f(1)=0$，$f'(0)=1$，$f'(1)=2$。（1）保号性得 $f(a)>0>f(b)$，零点定理得 $f(\xi)=0$。（2）$g=e^{-x}f$ 在 $0,\xi,1$ 处为零，两次罗尔定理得 $f'-f$ 的两个零点。（3）$h=e^{-2x}(f'-f)$ 在 $\xi_1,\xi_2$ 处为零，罗尔定理得 $f''(\eta)-3f'(\eta)+2f(\eta)=0$。
+
+## 2020年期末（工数差异）
+
+### 15
+
+（工数）以下命题中错误的是（    ）。
+
+A. 若 $f(x)$ 在 $[a,b]$ 上连续，则 $f(x)$ 在 $[a,b]$ 上一致连续。
+
+B. 若 $f(x)$ 在 $(a,b)$ 内连续且有界，则 $f(x)$ 在 $(a,b)$ 内一致连续。
+
+C. 若 $f(x)$ 在 $(a,b)$ 内连续，且 $\lim_{x\to a^+}f(x)$ 和 $\lim_{x\to b^-}f(x)$ 都存在，则 $f(x)$ 在 $(a,b)$ 内一致连续。
+
+D. 若 $f(x)$ 在 $(a,b)$ 内可导，且 $f'(x)$ 有界，则 $f(x)$ 在 $(a,b)$ 内一致连续。
+
+参考解答：B 若 $f(x)$ 在 $(a,b)$ 内连续且有界，则 $f(x)$ 在 $(a,b)$ 内一致连续。
+
+B 错误，反例：$\sin\frac1x$ 在 $(0,1)$ 上连续有界，但不一致连续。A、C、D 均为真命题。
+
+校对记录：工数版与高数、微积分版不同的题目，单独收录。
+
+### 16
+
+（工数）求伯努利方程 $y'=\frac{y^2+x^3}{2xy}$（$x>0$）的通解。
+
+
+
+参考解答： $y^2=\frac{x^3}{2}+cx$。
+
+方程化为 $y'-\frac{1}{2x}y=\frac{x^2}{2}y^{-1}$。令 $z=y^2$，得线性方程 $z'-\frac1xz=x^2$，解得 $z=\frac{x^3}{2}+cx$。
+
+校对记录：工数版与高数、微积分版不同的题目，单独收录。
+
+## 2021年期末（2021级）
+
+### 1
+
+设函数 $f(x)$ 在区间 $[-1,1]$ 上连续，则 $x=0$ 是函数 $g(x)=\frac{\int_0^xf(t)\,\mathrm dt}{x}$ 的（    ）。
+
+A. 跳跃间断点。
+
+B. 可去间断点。
+
+C. 无穷间断点。
+
+D. 振荡间断点。
+
+参考解答：B 可去间断点。
+
+$\lim_{x\to0}g(x)=f(0)$ 存在，而 $g(0)$ 无定义，故为可去间断点。
+
+### 2
+
+设函数 $f(x)=x\cos x$，则 $f^{(2021)}(0)=$（    ）。
+
+A. $2021$。
+
+B. $-2021$。
+
+C. $2021!$。
+
+D. $-(2021!)$。
+
+参考解答：A $2021$。
+
+莱布尼茨公式：$(x\cos x)^{(n)}=x(\cos x)^{(n)}+n(\cos x)^{(n-1)}$，在 $0$ 处得 $2021\cdot(\cos x)^{(2020)}(0)=2021$。
+
+### 3
+
+微分方程 $\frac{\mathrm dy}{\mathrm dx}=\frac{y}{x}-\cot\frac{y}{x}$ 的通解是（    ）。
+
+A. $\cos\frac{y}{x}=Cx$。
+
+B. $\cos\frac{x}{y}=Cx$。
+
+C. $\cos\frac{y}{x}=\frac{C}{x}$。
+
+D. $\cos\frac{x}{y}=\frac{C}{x}$。
+
+参考解答：A $\cos\frac{y}{x}=Cx$。
+
+令 $u=y/x$，得 $x\frac{\mathrm du}{\mathrm dx}=-\cot u$，即 $\tan u\,\mathrm du=-\frac{\mathrm dx}{x}$，积分得 $\cos u=Cx$。
+
+### 4
+
+当 $x\to0$ 时，$\sqrt{1+x^2}-1-\frac{x^2}{2}$ 的等价无穷小是（    ）。
+
+A. $0$。
+
+B. $-\frac{x^2}{4}$。
+
+C. $\frac{x^3}{6}$。
+
+D. $-\frac{x^4}{8}$。
+
+参考解答：D $-\frac{x^4}{8}$。
+
+$\sqrt{1+x^2}=1+\frac{x^2}{2}-\frac{x^4}{8}+o(x^4)$，故等价无穷小为 $-\frac{x^4}{8}$。
+
+### 5
+
+设函数 $f(x)$ 连续，且 $f(x)=\frac{x}{\sqrt{1+x^2}}+x\int_0^1f(t)\,\mathrm dt$，则 $\int_0^1f(t)\,\mathrm dt=$（    ）。
+
+A. $\ln(1+\sqrt2)$。
+
+B. $2\ln(1+\sqrt2)$。
+
+C. $\sqrt2-1$。
+
+D. $2\sqrt2-2$。
+
+参考解答：D $2\sqrt2-2$。
+
+记 $A=\int_0^1f(t)\,\mathrm dt$，两边积分得 $A=\int_0^1\frac{x}{\sqrt{1+x^2}}\,\mathrm dx+A\int_0^1x\,\mathrm dx=(\sqrt2-1)+\frac{A}{2}$，故 $A=2\sqrt2-2$。
+
+### 6
+
+设函数 $f(x)=\begin{cases}\frac{1-\cos x}{x},&x<0\\e^x-1,&x\ge0\end{cases}$，则 $f(x)$ 在点 $x=0$ 处（    ）。
+
+A. 不连续。
+
+B. 连续，不可导。
+
+C. 可导，且 $f'(0)=\frac12$。
+
+D. 可导，且 $f'(0)=1$。
+
+参考解答：B 连续，不可导。
+
+左右极限均为 $0$，连续；左导数为 $\frac12$，右导数为 $1$，不相等，故不可导。
+
+### 7
+
+设函数 $y=y(x)$ 由方程 $e^y+6xy+x^2-1=0$ 所确定，则 $y''(0)=$（    ）。
+
+A. $-2$。
+
+B. $2$。
+
+C. $-3$。
+
+D. $3$。
+
+参考解答：A $-2$。
+
+$x=0$ 时 $y=0$。求导得 $e^yy'+6y+6xy'+2x=0$，故 $y'(0)=0$；再求导得 $e^y(y')^2+e^yy''+12y'+6xy''+2=0$，代入得 $y''(0)=-2$。
+
+### 8
+
+$\lim_{x\to0}(1+\ln(1+x))^{\frac{2}{x}}=$（    ）。
+
+A. $\infty$。
+
+B. $1$。
+
+C. $e^2$。
+
+D. $e^{-2}$。
+
+参考解答：C $e^2$。
+
+$\frac{2}{x}\ln(1+\ln(1+x))\sim\frac{2}{x}\cdot x=2$，故极限为 $e^2$。
+
+### 9
+
+设函数 $f(x)=x^{\frac53}$，则（    ）。
+
+A. 函数 $f(x)$ 有极值点 $x=0$，曲线 $y=f(x)$ 有拐点 $(0,0)$。
+
+B. 函数 $f(x)$ 有极值点 $x=0$，曲线 $y=f(x)$ 没有拐点。
+
+C. 函数 $f(x)$ 没有极值点，曲线 $y=f(x)$ 有拐点 $(0,0)$。
+
+D. 函数 $f(x)$ 没有极值点，曲线 $y=f(x)$ 没有拐点。
+
+参考解答：C 函数 $f(x)$ 没有极值点，曲线 $y=f(x)$ 有拐点 $(0,0)$。
+
+$f'=\frac53x^{2/3}\ge0$，无极值点；$f''=\frac{10}{9}x^{-1/3}$ 在 $0$ 两侧变号，故 $(0,0)$ 为拐点。
+
+### 10
+
+下列各定积分不等于零的是（    ）。
+
+A. $\int_{-1}^1\cos x\ln\frac{2-x}{2+x}\,\mathrm dx$。
+
+B. $\int_{-1}^1\frac{x\cos^3x}{x^4+3x^2+2}\,\mathrm dx$。
+
+C. $\int_0^{9\pi/2}\sin^9x\,\mathrm dx$。
+
+D. $\int_{-1}^1\frac{e^x-e^{-x}}{e^x+e^{-x}}\,\mathrm dx$。
+
+参考解答：C $\int_0^{9\pi/2}\sin^9x\,\mathrm dx$。
+
+A、B、D 的被积函数均为奇函数，在对称区间上积分为零；C 的被积函数非负且不恒为零，积分大于零。
+
+### 11
+
+计算 $\lim_{x\to0}\frac{\int_0^{\sin x}\sin t^2\,\mathrm dt}{(\sqrt[3]{1+\sin^3x}-1)(3+\sin x)}$。
+
+
+
+参考解答： $\frac13$。
+
+分母 $\sim\frac{\sin^3x}{3}\cdot3=x^3$，故原式 $=\lim_{x\to0}\frac{\int_0^{\sin x}\sin t^2\,\mathrm dt}{x^3}=\lim_{x\to0}\frac{\sin(\sin x)^2\cdot\cos x}{3x^2}=\frac13$。
+
+### 12
+
+（高数，微积分）求微分方程 $y''+y'-6y=(x+1)e^{2x}$ 的通解。
+
+
+
+参考解答： $y=\left(\frac{1}{10}x^2+\frac{4}{25}x\right)e^{2x}+c_1e^{2x}+c_2e^{-3x}$。
+
+特征方程 $\lambda^2+\lambda-6=0$，特征根 $2,-3$。设特解 $y^*=x(ax+b)e^{2x}$，代入得 $10ax+(2a+5b)=x+1$，故 $a=\frac{1}{10}$，$b=\frac{4}{25}$。
+
+### 13
+
+设由曲线 $y=x^2-2x$（$1\le x\le2$），直线 $y=0$ 及 $x=1$ 所围成的平面图形为 $D_1$；由曲线 $y=x^2-2x$（$2\le x\le3$），直线 $y=0$ 及 $x=3$ 所围成的平面图形为 $D_2$。（1）求 $D_1$ 的面积 $A$。（2）求 $D_2$ 绕 $y$ 轴旋转一周所形成的旋转体的体积 $V$。
+
+
+
+参考解答： $A=\frac23$，$V=\frac{43\pi}{6}$。
+
+（1）$A=\int_1^2(2x-x^2)\,\mathrm dx=\frac23$。（2）柱壳法：$V=\int_2^32\pi x(x^2-2x)\,\mathrm dx=2\pi\left[\frac14x^4-\frac23x^3\right]_2^3=\frac{43\pi}{6}$。
+
+### 14
+
+设 $a$ 为实数，讨论方程 $\ln^4x-4\ln x+4x-a=0$ 的实根个数。
+
+
+
+参考解答： $a>4$ 时有两个实根；$a=4$ 时有唯一实根；$a<4$ 时没有实根。
+
+$f'=4\cdot\frac{\ln^3x-1+x}{x}$。记 $h=\ln^3x-1+x$，$h(1)=0$ 且 $h'>0$，故 $f$ 在 $(0,1)$ 递减、$(1,+\infty)$ 递增，极小值 $f(1)=4-a$；两端极限均为 $+\infty$，故按 $4-a$ 的符号得结论。
+
+### 15
+
+设函数 $f(x)$ 可导，且 $f'(x)=\arcsin(x-1)^2$，$f(0)=0$，求 $I=\int_0^1f(x)\,\mathrm dx$。
+
+
+
+参考解答： $\frac{\pi}{4}-\frac12$。
+
+分部积分得 $I=f(1)-\int_0^1x\arcsin(x-1)^2\,\mathrm dx=\int_0^1(1-x)\arcsin(x-1)^2\,\mathrm dx$。依次代换 $t=1-x$、$u=t^2$ 得 $I=\frac12\int_0^1\arcsin u\,\mathrm du=\frac12(\frac{\pi}{2}-1)$。
+
+## 2021年期末（工数差异）
+
+### 12
+
+（工数）求微分方程 $\frac{\mathrm dy}{\mathrm dx}+\frac{2x}{1+x^2}y=\frac{e^x\cos x}{1+x^2}$ 的通解。
+
+
+
+参考解答： $y=\frac{1}{1+x^2}\left(\frac12e^x(\cos x+\sin x)+C\right)$。
+
+一阶线性方程，积分因子 $e^{\int\frac{2x}{1+x^2}\,\mathrm dx}=1+x^2$，得 $y=\frac{1}{1+x^2}\left(\int e^x\cos x\,\mathrm dx+C\right)$，积出即得。
+
+校对记录：工数版与高数、微积分版不同的题目，单独收录。
+
+## 2022年期末（2022级）
+
+### 1
+
+$\lim_{x\to0}\left((\cos x)^{\frac{1}{x^2}}+\frac{\tan x-x}{x^3}\right)=$（    ）。
+
+A. $e^{-\frac12}+\frac13$。
+
+B. $e^{-\frac12}-\frac13$。
+
+C. $e^{\frac12}+\frac13$。
+
+D. $e^{\frac12}-\frac13$。
+
+参考解答：A $e^{-\frac12}+\frac13$。
+
+$(\cos x)^{1/x^2}\to e^{-1/2}$，$\frac{\tan x-x}{x^3}\to\frac13$，相加即得。
+
+### 2
+
+设 $f(x)=\begin{cases}\frac{\sin x}{x},&x\ne0\\1,&x=0\end{cases}$，则（    ）。
+
+A. $f'(0)=0$，$f''(0)=-\frac13$。
+
+B. $f'(0)=0$，$f''(0)=-\frac16$。
+
+C. $f'(0)=1$，$f''(0)=\frac13$。
+
+D. $f'(0)=1$，$f''(0)=\frac16$。
+
+参考解答：A $f'(0)=0$，$f''(0)=-\frac13$。
+
+$f$ 为偶函数，故 $f'(0)=0$；展开 $\frac{\sin x}{x}=1-\frac{x^2}{6}+o(x^2)$ 得 $f''(0)=-\frac13$。
+
+### 3
+
+$\lim_{x\to+\infty}\frac{x^3+x^5\sin\frac1x}{e^x+\ln(1+x^3)}=$（    ）。
+
+A. $0$。
+
+B. $1$。
+
+C. $4$。
+
+D. $\infty$。
+
+参考解答：A $0$。
+
+分子为多项式级（含振荡因子但有界），分母含指数项 $e^x$，故极限为 $0$。
+
+### 4
+
+$\lim_{x\to0}\frac{\ln(1+x)-ax-bx^2}{x^3}=\frac13$，则（    ）。
+
+A. $a=1$，$b=-\frac12$。
+
+B. $a=1$，$b=\frac12$。
+
+C. $a=-1$，$b=\frac12$。
+
+D. $a=-1$，$b=-\frac12$。
+
+参考解答：A $a=1$，$b=-\frac12$。
+
+$\ln(1+x)=x-\frac{x^2}{2}+\frac{x^3}{3}+o(x^3)$，取 $a=1$，$b=-\frac12$ 恰使极限为 $\frac13$。
+
+### 5
+
+设 $f(x)=(x^2-1)\arctan\frac{1+2x^2}{1+x+x^2}$，则 $f'(1)=$（    ）。
+
+A. $\frac{\pi}{2}$。
+
+B. $\frac{\pi}{3}$。
+
+C. $\frac{\pi}{4}$。
+
+D. $\frac{\pi}{6}$。
+
+参考解答：A $\frac{\pi}{2}$。
+
+$x^2-1$ 在 $x=1$ 处为零，故 $f'(1)=2\arctan\frac{1+2}{1+1+1}=2\cdot\frac{\pi}{4}=\frac{\pi}{2}$。
+
+### 6
+
+设连续函数 $f(x)$ 满足 $f(x)=\frac{x}{\pi}\int_0^{\pi/2}f(t)\,\mathrm dt+\sin^8x$，则 $\int_0^{\pi/2}f(x)\,\mathrm dx=$（    ）。
+
+A. $\frac{5\pi}{32}$。
+
+B. $\frac{\pi}{8}$。
+
+C. $\frac{5}{16}$。
+
+D. $\frac{5}{32}$。
+
+参考解答：A $\frac{5\pi}{32}$。
+
+记 $A=\int_0^{\pi/2}f$，按印出题干得 $A=\frac{\pi}{8}A+\frac{35\pi}{256}$，即 $A=\frac{35\pi}{32(8-\pi)}$，不在选项中；标注答案 $\frac{5\pi}{32}$ 仅在系数为 $x/\pi^2$ 时成立。
+
+**暂缓收录：按印出题干（系数 x/π）计算得 35π/(32(8−π))，不在选项中；标注答案 A 5π/32 仅在系数为 x/π² 时成立。疑为原卷印误，保留原文归档，暂不进入计分题库。**
+
+### 7
+
+设 $\begin{cases}x=t-\ln(1+t)\\y=t^3+t^2\end{cases}$，则（    ）。
+
+A. $\frac{\mathrm d^2y}{\mathrm dx^2}=\frac{(6t+5)(1+t)}{t}$。
+
+B. $\frac{\mathrm d^2y}{\mathrm dx^2}=6t+5$。
+
+C. $\frac{\mathrm d^2y}{\mathrm dx^2}=(6t+2)(1+t)^2$。
+
+D. $\frac{\mathrm d^2y}{\mathrm dx^2}=-(6t+2)(1+t)^2$。
+
+参考解答：A $\frac{\mathrm d^2y}{\mathrm dx^2}=\frac{(6t+5)(1+t)}{t}$。
+
+$\frac{\mathrm dy}{\mathrm dx}=(3t+2)(1+t)$，故 $\frac{\mathrm d^2y}{\mathrm dx^2}=\frac{(6t+5)(1+t)}{t}$。
+
+### 8
+
+设 $D$ 是由曲线 $y=x^2$ 和直线 $y=1$ 所围成的平面图形，则 $D$ 绕直线 $y=1$ 旋转一周所成的旋转体的体积 $V=$（    ）。
+
+A. $\frac{16\pi}{15}$。
+
+B. $\frac{4\pi}{3}$。
+
+C. $\frac{2\pi}{5}$。
+
+D. $\frac{8\pi}{15}$。
+
+参考解答：A $\frac{16\pi}{15}$。
+
+垫圈法：$V=\int_{-1}^1\pi(1-x^2)^2\,\mathrm dx=\pi(2-\frac43+\frac25)=\frac{16\pi}{15}$。
+
+### 9
+
+在以下命题中，错误的是（    ）。
+
+A. 函数 $\sin^{2022}x$ 的所有原函数都是周期函数，并且也以 $\pi$ 为周期。
+
+B. 函数 $\frac{\cos x}{1+x^2}$ 有且仅有一个原函数是奇函数。
+
+C. 函数 $\ln(x+\sqrt{1+x^2})$ 的所有原函数都是偶函数。
+
+D. 函数 $f(x)=\begin{cases}1,&x\ne0\\0,&x=0\end{cases}$ 在区间 $[-1,1]$ 上可积，但是在 $[-1,1]$ 上没有原函数。
+
+参考解答：A 函数 $\sin^{2022}x$ 的所有原函数都是周期函数，并且也以 $\pi$ 为周期。
+
+A 错误：$\sin^{2022}x$ 的平均值非零，原函数含一次项，不可能是周期函数。B、C、D 均为真。
+
+### 10
+
+$\lim_{n\to\infty}\left(\frac{\sqrt{n^2-1^2}}{n^2}+\frac{\sqrt{n^2-2^2}}{n^2}+\cdots+\frac{\sqrt{n^2-n^2}}{n^2}\right)=$（    ）。
+
+A. $\frac{\pi}{4}$。
+
+B. $\frac12\ln2$。
+
+C. $0$。
+
+D. $1$。
+
+参考解答：A $\frac{\pi}{4}$。
+
+原式 $=\frac1n\sum_{k=1}^n\sqrt{1-(k/n)^2}\to\int_0^1\sqrt{1-x^2}\,\mathrm dx=\frac{\pi}{4}$。
+
+### 11
+
+设 $f(x)$ 有二阶连续导数，且 $\lim_{x\to1}\frac{f(x)}{(x-1)^2}=1$，$\lim_{x\to1}\frac{f''(x)}{(x-1)^2}=1$，则（    ）。
+
+A. $x=1$ 为 $f(x)$ 的极小值点。
+
+B. $x=1$ 为 $f(x)$ 的极大值点。
+
+C. $(1,f(1))$ 为曲线 $y=f(x)$ 的拐点。
+
+D. 其它选项均不对。
+
+参考解答：A $x=1$ 为 $f(x)$ 的极小值点。
+
+由第一式得 $f(1)=f'(1)=0$ 且 $f''(1)=2$；由第二式及 $f''$ 连续得 $f''(1)=0$。两条件互斥，不存在满足题设的函数。
+
+**暂缓收录：两条件互斥：由第一式得 f(1)=f'(1)=0 且 f''(1)=2，由第二式得 f''(1)=0，不存在满足题设的函数。保留原文归档，暂不进入计分题库。**
+
+### 12
+
+曲线 $y=\frac{x^3e^{\frac{1}{x^2}}}{(x-1)^2}$ 的渐近线的条数为（    ）。
+
+A. $3$。
+
+B. $2$。
+
+C. $1$。
+
+D. $4$。
+
+参考解答：A $3$。
+
+$x=0$ 与 $x=1$ 均为垂直渐近线；$x\to\pm\infty$ 时 $y=x+2+o(1)$，斜渐近线 $y=x+2$；无水平渐近线。共 $3$ 条。
+
+### 13
+
+在以下反常积分中，发散的是（    ）。
+
+A. $\int_0^{+\infty}\frac{1}{x^2}\,\mathrm dx$。
+
+B. $\int_0^1\frac{1}{\sqrt{1-x^2}}\,\mathrm dx$。
+
+C. $\int_0^{+\infty}xe^{-x}\,\mathrm dx$。
+
+D. $\int_{-\infty}^{+\infty}\frac{1}{1+x^2}\,\mathrm dx$。
+
+参考解答：A $\int_0^{+\infty}\frac{1}{x^2}\,\mathrm dx$。
+
+A 在 $0$ 处 $p=2>1$ 发散；B、C、D 均收敛。
+
+### 14
+
+设函数 $g(x)$ 连续，且 $g(x)>0$，$f(x)=\int_1^{x^2}(x^2-t)g(t^2)\,\mathrm dt$。（1）求 $f(x)$ 的单调区间；（2）求 $f(x)$ 的极小值。
+
+
+
+参考解答： 单调减区间 $(-\infty,-1)$、$(0,1)$；单调增区间 $[-1,0]$、$[1,+\infty)$；极小值 $f(-1)=f(1)=0$。
+
+$f'=2x\int_1^{x^2}g(t^2)\,\mathrm dt$，驻点 $-1,0,1$。由 $g>0$，$\int_1^{x^2}g$ 与 $x^2-1$ 同号，列表得单调性；$f(\pm1)=0$ 为极小值。
+
+### 15
+
+设函数 $g(x)$ 有一阶连续导数，$g(0)=1$，$g'(0)=2$，$g''(0)=3$，令 $f(x)=\begin{cases}\frac{g(x)-\cos x}{x},&x\ne0\\2,&x=0\end{cases}$。（1）求 $f'(x)$；（2）讨论 $f'(x)$ 在 $x=0$ 的连续性。
+
+
+
+参考解答： $x\ne0$ 时 $f'(x)=\frac{x(g'(x)+\sin x)-(g(x)-\cos x)}{x^2}$，$f'(0)=2$；$f'(x)$ 在 $x=0$ 处连续。
+
+$x\ne0$ 直接求导。$f'(0)=\lim_{x\to0}\frac{g-\cos x-2x}{x^2}=\frac12(g''(0)+1)=2$。$\lim_{x\to0}f'(x)=g''(0)-\frac12g''(0)+1-\frac12=2=f'(0)$，故连续。
+
+### 16
+
+设 $a_1=\sqrt6$，$a_{n+1}=\sqrt{6+a_n}$（$n=1,2,\cdots$）。证明：数列 $\{a_n\}$ 收敛，并求其极限。
+
+
+
+参考解答： 数列收敛，$\lim_{n\to\infty}a_n=3$。
+
+归纳法：$a_2>a_1$ 且 $a_k>a_{k-1}\Rightarrow a_{k+1}>a_k$，故单调增；$a_1<3$ 且 $a_k<3\Rightarrow a_{k+1}<3$，故有上界。设极限为 $A$，则 $A=\sqrt{6+A}$，得 $A=3$（舍 $-2$）。
+
+### 17
+
+设函数 $f(x)$ 在 $[a,b]$ 上具有二阶连续导数，证明：存在 $\xi\in[a,b]$，使得 $\int_a^bf(x)\,\mathrm dx=(b-a)f\left(\frac{a+b}{2}\right)+\frac{(b-a)^3}{24}f''(\xi)$。
+
+
+
+参考解答： 等式成立（见解析）。
+
+在中点处泰勒展开：$f(x)=f(m)+f'(m)(x-m)+\frac{f''(\xi_x)}{2}(x-m)^2$。积分后一次项为零；余项夹在 $\frac{(b-a)^3}{24}m$ 与 $\frac{(b-a)^3}{24}M$ 之间，由介值定理得结论。
+
+### 18
+
+设函数 $f(x)$ 在 $[0,2\pi]$ 上具有二阶连续导数，且 $f''(x)\ge0$。证明：$\int_0^{2\pi}f(x)\cdot\cos x\,\mathrm dx\ge0$。
+
+
+
+参考解答： 不等式成立（见解析）。
+
+两次分部积分：原式 $=(f'(2\pi)-f'(0))-\int_0^{2\pi}\cos x\cdot f''(x)\,\mathrm dx=\int_0^{2\pi}(1-\cos x)f''(x)\,\mathrm dx\ge0$。
+
+## 2022年期末（缓补考）
+
+### 1
+
+$\lim_{x\to0}\frac{(e^x-1-x)(\sqrt{1+x}-1)}{x^2\ln(1-x)}=$（    ）。
+
+A. $-\frac14$。
+
+B. $\frac14$。
+
+C. $-\frac12$。
+
+D. $\frac12$。
+
+参考解答：A $-\frac14$。
+
+分子 $\sim\frac{x^2}{2}\cdot\frac{x}{2}=\frac{x^3}{4}$，分母 $\sim x^2\cdot(-x)=-x^3$，故极限为 $-\frac14$。
+
+### 2
+
+若 $\lim_{x\to+\infty}(x-\sqrt{ax^2-bx})=-1$，则两个常数（    ）。
+
+A. $a=1$，$b=2$。
+
+B. $a=1$，$b=-2$。
+
+C. $a=4$，$b=2$。
+
+D. $a=4$，$b=-2$。
+
+参考解答：B $a=1$，$b=-2$。
+
+极限有限须 $a=1$；此时原式 $=\frac{bx}{x+\sqrt{x^2-bx}}\to\frac{b}{2}=-1$，得 $b=-2$。
+
+### 3
+
+$\lim_{n\to\infty}\left(\frac{n}{n^2+1}+\frac{n}{n^2+2}+\cdots+\frac{n}{n^2+n}\right)=$（    ）。
+
+A. $\frac{\pi}{4}$。
+
+B. $0$。
+
+C. $1$。
+
+D. $+\infty$。
+
+参考解答：C $1$。
+
+夹逼：$\frac{n^2}{n^2+n}\le S_n\le\frac{n^2}{n^2+1}$，两端均趋于 $1$。
+
+### 4
+
+$\lim_{x\to0}\frac{\tan(\tan x)-x}{x^3}=$（    ）。
+
+A. $-\frac23$。
+
+B. $\frac13$。
+
+C. $-\frac13$。
+
+D. $\frac23$。
+
+参考解答：D $\frac23$。
+
+$\tan(\tan x)=\tan x+\frac{\tan^3x}{3}+o(x^3)=x+\frac{2}{3}x^3+o(x^3)$，故极限为 $\frac23$。
+
+### 5
+
+设 $f(x)=\begin{cases}e^{-\frac{1}{x^2}},&x\ne0\\0,&x=0\end{cases}$，则点 $x=0$ 是 $f(x)$ 的（    ）。
+
+A. 无穷间断点。
+
+B. 连续但不可导的点。
+
+C. 可去间断点。
+
+D. 可导点。
+
+参考解答：D 可导点。
+
+$\lim_{x\to0}e^{-1/x^2}=0=f(0)$，连续；且 $f'(0)=\lim_{x\to0}\frac{e^{-1/x^2}}{x}=0$，故为可导点。
+
+### 6
+
+设 $y=y(x)$ 是由方程 $x+y=\ln\sqrt{x^2+y^2}$ 所确定的隐函数，则 $\frac{\mathrm dy}{\mathrm dx}=$（    ）。
+
+A. $\frac{x^2+y^2-x}{x^2+y^2-y}$。
+
+B. $\frac{\sqrt{x^2+y^2}-x}{\sqrt{x^2+y^2}-y}$。
+
+C. $\frac{x-x^2-y^2}{x^2+y^2-y}$。
+
+D. $\frac{x-\sqrt{x^2+y^2}}{\sqrt{x^2+y^2}-y}$。
+
+参考解答：C $\frac{x-x^2-y^2}{x^2+y^2-y}$。
+
+两边求导：$1+y'=\frac{x+yy'}{x^2+y^2}$，解得 $y'=\frac{x-x^2-y^2}{x^2+y^2-y}$。
+
+### 7
+
+设 $f(x)=\cos^2x$，则当 $n\ge1$ 时，$f^{(n)}(x)=$（    ）。
+
+A. $2^n\cos\left(2x+n\cdot\frac{\pi}{2}\right)$。
+
+B. $2^{n-1}\cos\left(2x+n\cdot\frac{\pi}{2}\right)$。
+
+C. $2^n\cos(2x+n\cdot\pi)$。
+
+D. $2^{n-1}\cos(2x+n\cdot\pi)$。
+
+参考解答：B $2^{n-1}\cos\left(2x+n\cdot\frac{\pi}{2}\right)$。
+
+$\cos^2x=\frac{1+\cos2x}{2}$，$n$ 阶导数为 $\frac12\cdot2^n\cos\left(2x+\frac{n\pi}{2}\right)$。
+
+### 8
+
+以下四个反常积分之中，发散的是（    ）。
+
+A. $\int_{-\infty}^{+\infty}\sin^3x\,\mathrm dx$。
+
+B. $\int_{-\infty}^{+\infty}x^3e^{-x^4}\,\mathrm dx$。
+
+C. $\int_0^{+\infty}x^2e^{-x}\,\mathrm dx$。
+
+D. $\int_0^{+\infty}\frac{x}{1+x^3}\,\mathrm dx$。
+
+参考解答：A $\int_{-\infty}^{+\infty}\sin^3x\,\mathrm dx$。
+
+A 的两尾摆动无极限，发散；B 绝对收敛，C、D 均收敛。
+
+### 9
+
+设 $a_n=\frac32\int_0^{\frac{n}{n+1}}x^{n-1}\sqrt{1+x^n}\,\mathrm dx$（$n\in\mathbf N^+$），则 $\lim_{n\to\infty}(na_n)=$（    ）。
+
+A. $(1+e^{-1})^{3/2}-1$。
+
+B. $(1+e^{-1})^{3/2}+1$。
+
+C. $(1+e)^{3/2}-1$。
+
+D. $(1+e)^{3/2}+1$。
+
+参考解答：A $(1+e^{-1})^{3/2}-1$。
+
+令 $u=x^n$，得 $na_n=\frac32\int_0^{(n/(n+1))^n}\sqrt{1+u}\,\mathrm du$；上限趋于 $e^{-1}$，故极限为 $(1+e^{-1})^{3/2}-1$。
+
+### 10
+
+设 $f(x)$ 在 $(-\infty,+\infty)$ 上连续，$F(x)=\int_0^xf(x-t)\,\mathrm dt$，则 $F'(x)=$（    ）。
+
+A. $-f(x)$。
+
+B. $f(x)$。
+
+C. $-f(0)$。
+
+D. $f(0)$。
+
+参考解答：B $f(x)$。
+
+换元 $u=x-t$ 得 $F(x)=\int_0^xf(u)\,\mathrm du$，故 $F'(x)=f(x)$。
+
+### 11
+
+$\int_0^1x^4\sqrt{1-x^2}\,\mathrm dx=$（    ）。
+
+A. $\frac{1}{16}$。
+
+B. $\frac{\pi}{16}$。
+
+C. $\frac{\pi}{32}$。
+
+D. $\frac{1}{32}$。
+
+参考解答：C $\frac{\pi}{32}$。
+
+令 $x=\sin\theta$，原式 $=\int_0^{\pi/2}\sin^4\theta\cos^2\theta\,\mathrm d\theta=\frac{\pi}{2}\cdot\frac{1}{16}=\frac{\pi}{32}$。
+
+### 12
+
+设 $\frac{\ln x}{x}$ 是 $f(x)$ 的一个原函数，则 $\int xf(x)\,\mathrm dx=$（    ）。
+
+A. $\ln x-\ln(\ln x)+C$。
+
+B. $\frac14(x^2\ln^2x-x^2\ln x+2x)+C$。
+
+C. $x\ln x-x+C$。
+
+D. $\ln x-\frac12\ln^2x+C$。
+
+参考解答：D $\ln x-\frac12\ln^2x+C$。
+
+$f(x)=\left(\frac{\ln x}{x}\right)'=\frac{1-\ln x}{x^2}$，故 $\int xf(x)\,\mathrm dx=\int\frac{1-\ln x}{x}\,\mathrm dx=\ln x-\frac12\ln^2x+C$。
+
+### 13
+
+设 $D$ 是由曲线 $y=x^2$（$0\le x\le1$）和直线 $x=1$ 及 $y=0$ 围成的平面图形，则 $D$ 绕直线 $x=-1$ 旋转一周所成的旋转体的体积 $V=$（    ）。
+
+A. $\frac{7\pi}{2}$。
+
+B. $\frac{5\pi}{3}$。
+
+C. $\frac{7\pi}{6}$。
+
+D. $\frac{5\pi}{6}$。
+
+参考解答：C $\frac{7\pi}{6}$。
+
+柱壳法：$V=2\pi\int_0^1(x+1)x^2\,\mathrm dx=2\pi(\frac14+\frac13)=\frac{7\pi}{6}$。
+
+### 14
+
+（高数，微积分）求微分方程 $\frac{\mathrm dy}{\mathrm dx}=\frac{x-y}{x+y}$ 满足 $y|_{x=2}=1$ 的特解。
+
+
+
+参考解答： $x^2-2xy-y^2=-1$。
+
+令 $u=y/x$，得 $x\frac{\mathrm du}{\mathrm dx}=\frac{1-2u-u^2}{1+u}$。分离变量积分得 $x^2(1-2u-u^2)=c$，即通解 $x^2-2xy-y^2=c$；由 $y(2)=1$ 得 $c=-1$。
+
+### 15
+
+求 $\lim_{x\to0}\frac{1}{(e^{\sin x}-1)\sin x}\cdot\ln\frac{\sin x}{x}$。
+
+
+
+参考解答： $-\frac16$。
+
+$(e^{\sin x}-1)\sin x\sim x^2$，$\ln\frac{\sin x}{x}=\ln\left(1+\frac{\sin x-x}{x}\right)\sim\frac{\sin x-x}{x}$，故原式 $=\lim_{x\to0}\frac{\sin x-x}{x^3}=-\frac16$。
+
+### 16
+
+证明：当 $x>0$ 时有 $x^2>(1+x)\ln^2(1+x)$。
+
+
+
+参考解答： 不等式成立（见解析）。
+
+令 $f(x)=x^2-(1+x)\ln^2(1+x)$，则 $f''=\frac{2(x-\ln(1+x))}{1+x}>0$（$x>0$）。故 $f'$ 单调增，$f'>f'(0)=0$；$f$ 单调增，$f>f(0)=0$。
+
+### 17
+
+设函数 $f(x)$ 在 $[-a,a]$ 上具有二阶连续导数，其中常数 $a>0$，证明：（1）若 $f(0)=0$，则存在 $\xi\in(-a,a)$，使得 $f''(\xi)=\frac{1}{a^2}(f(a)+f(-a))$；（2）若 $f(x)$ 在 $(-a,a)$ 内取得极值，则存在 $\eta\in(-a,a)$，使得 $|f''(\eta)|\ge\frac{1}{2a^2}|f(a)-f(-a)|$。
+
+
+
+参考解答： 两项结论均成立（见解析）。
+
+（1）在 $0$ 处泰勒展开到二阶后相加，由介值定理得 $f''(\xi)=\frac{f(a)+f(-a)}{a^2}$。（2）在极值点 $c$ 处展开后相减，$|f(a)-f(-a)|\le\frac{|f''(\eta)|}{2}((a-c)^2+(a+c)^2)\le2a^2|f''(\eta)|$。
+
+### 18
+
+（1）设函数 $f(x)$ 在 $[-a,a]$ 上连续，其中常数 $a>0$，证明：$\int_{-a}^af(x)\,\mathrm dx=\int_0^a(f(x)+f(-x))\,\mathrm dx$；（2）计算 $\int_{-\pi/2}^{\pi/2}\frac{\cos^2x}{e^x+1}\,\mathrm dx$。
+
+
+
+参考解答： （1）等式成立；（2）$\frac{\pi}{4}$。
+
+（1）$\int_{-a}^0f(x)\,\mathrm dx$ 换元 $x=-t$ 即得。（2）配对得 $\int_{-\pi/2}^{\pi/2}\frac{\cos^2x}{e^x+1}\,\mathrm dx=\int_0^{\pi/2}\cos^2x\,\mathrm dx=\frac{\pi}{4}$。
+
+## 2022年期末（工数差异）
+
+### 14
+
+（工数）设函数 $f(x)$ 和 $g(x)$ 在 $[a,b]$ 上连续，在 $(a,b)$ 内可导，证明：存在 $\xi\in(a,b)$，使 $(f(b)-f(a))g'(\xi)=(g(b)-g(a))f'(\xi)$。
+
+
+
+参考解答： 等式成立（见解析）。
+
+令 $F(x)=(f(b)-f(a))g(x)-(g(b)-g(a))f(x)$，则 $F(a)=F(b)$，罗尔定理得 $F'(\xi)=0$，即结论。
+
+校对记录：工数版与高数、微积分版不同的题目，单独收录。
+
+## 2023年期末（2023级）
+
+### 1
+
+设 $f(x)=\log_3(5^x+1)$，则 $f'(0)=$（    ）。
+
+A. $\frac{\ln5}{\ln9}$。
+
+B. $\frac{\ln3}{\ln25}$。
+
+C. $\frac{1}{\ln9\cdot\ln5}$。
+
+D. $\ln5\cdot\ln\sqrt3$。
+
+参考解答：A $\frac{\ln5}{\ln9}$。
+
+$f'(x)=\frac{5^x\ln5}{(5^x+1)\ln3}$，代入 $x=0$ 得 $\frac{\ln5}{2\ln3}=\frac{\ln5}{\ln9}$。
+
+### 2
+
+设曲线 $L:y=(x+1)e^{\frac1x}$，则（    ）。
+
+A. 当 $x\to-\infty$ 时，曲线 $L$ 没有斜渐近线。
+
+B. 当 $x\to+\infty$ 时，曲线 $L$ 没有斜渐近线。
+
+C. 当 $x\to-\infty$ 时，曲线 $L$ 有斜渐近线 $y=x+1$。
+
+D. 当 $x\to+\infty$ 时，曲线 $L$ 有斜渐近线 $y=x+2$。
+
+参考解答：D 当 $x\to+\infty$ 时，曲线 $L$ 有斜渐近线 $y=x+2$。
+
+$x\to+\infty$ 时 $y=(x+1)(1+1/x+o(1/x))=x+2+o(1)$，故斜渐近线为 $y=x+2$。
+
+### 3
+
+设 $f(x)$ 连续，$F(x)=\int_0^{2x}f(x-t)\,\mathrm dt$，则 $F'(x)=$（    ）。
+
+A. $f(-x)-f(x)$。
+
+B. $f(x)-f(-x)$。
+
+C. $f(-x)+f(x)$。
+
+D. $2f(-x)-f(x)$。
+
+参考解答：C $f(-x)+f(x)$。
+
+换元 $u=x-t$ 得 $F(x)=\int_{-x}^xf(u)\,\mathrm du$，求导得 $F'(x)=f(x)+f(-x)$。
+
+### 4
+
+设 $f(x)=\begin{cases}a+bx,&x<0\\\frac{1}{1+x},&x\ge0\end{cases}$ 在点 $x=0$ 处可导，则两个常数（    ）。
+
+A. $a=1$，$b=1$。
+
+B. $a=1$，$b=-1$。
+
+C. $a=-1$，$b=1$。
+
+D. $a=-1$，$b=-1$。
+
+参考解答：B $a=1$，$b=-1$。
+
+连续得 $a=1$；左右导数相等得 $b=-1$。
+
+### 5
+
+设 $f(x)=\lim_{n\to\infty}\sqrt[n]{x^n+\sin^nx+\tan^nx}$（$0\le x<\frac{\pi}{2}$），则 $\int_0^{\pi/4}f(x)\,\mathrm dx=$（    ）。
+
+A. $\ln\sqrt2$。
+
+B. $\ln\frac{1}{\sqrt2}$。
+
+C. $\frac{\pi^2}{32}$。
+
+D. $1-\frac{1}{\sqrt2}$。
+
+参考解答：A $\ln\sqrt2$。
+
+$f(x)=\max(x,\sin x,\tan x)$，在 $[0,\pi/4]$ 上 $f\equiv\tan x$，故积分 $=\int_0^{\pi/4}\tan x\,\mathrm dx=\ln\sqrt2$。
+
+### 6
+
+方程 $x^3+x+\cos x=0$ 的实根个数为（    ）。
+
+A. $0$。
+
+B. $1$。
+
+C. $2$。
+
+D. $3$。
+
+参考解答：B $1$。
+
+$f'=3x^2+1-\sin x>0$ 恒成立，函数严格单调增，故恰有 $1$ 个实根。
+
+### 7
+
+$\int_{\pi/2}^{9\pi/2}\sin^4x\,\mathrm dx=$（    ）。
+
+A. $\frac{3\pi}{4}$。
+
+B. $3\pi$。
+
+C. $\frac{3\pi}{2}$。
+
+D. $3$。
+
+参考解答：C $\frac{3\pi}{2}$。
+
+区间长度为 $4\pi$，被积函数以 $\pi$ 为周期，原式 $=4\cdot\frac{3\pi}{8}=\frac{3\pi}{2}$。
+
+### 8
+
+（微、高）设 $y=y(x)$ 是微分方程初值问题 $\begin{cases}\frac{\mathrm dy}{\mathrm dx}=\frac{y}{1+x^2}\\y(0)=\pi\end{cases}$ 的解，则 $y(1)=$（    ）。
+
+A. $\pi$。
+
+B. $2\pi$。
+
+C. $e^{\pi/4}$。
+
+D. $\pi e^{\pi/4}$。
+
+参考解答：D $\pi e^{\pi/4}$。
+
+分离变量得 $\ln|y|=\arctan x+C$，由初值得 $y=\pi e^{\arctan x}$，故 $y(1)=\pi e^{\pi/4}$。
+
+### 9
+
+设 $f(x)=x^2\sin x$，则（    ）。
+
+A. $f^{(5)}(0)=-20$，$f^{(6)}(0)=0$。
+
+B. $f^{(5)}(0)=20$，$f^{(6)}(0)=0$。
+
+C. $f^{(5)}(0)=0$，$f^{(6)}(0)=-30$。
+
+D. $f^{(5)}(0)=0$，$f^{(6)}(0)=30$。
+
+参考解答：A $f^{(5)}(0)=-20$，$f^{(6)}(0)=0$。
+
+莱布尼茨公式：$f^{(5)}=x^2\cos x+10x\sin x-20\cos x$，在 $0$ 处为 $-20$；$f^{(6)}(0)=0$。
+
+### 10
+
+$\lim_{n\to\infty}\left(\frac{n^2+n-1}{n^2+1}\right)^n=$（    ）。
+
+A. $+\infty$。
+
+B. $e$。
+
+C. $\frac1e$。
+
+D. $1$。
+
+参考解答：B $e$。
+
+$n\ln\frac{n^2+n-1}{n^2+1}=n\ln\left(1+\frac{n-2}{n^2+1}\right)\to1$，故极限为 $e$。
+
+### 11
+
+求极限 $\lim_{x\to0}\frac{\ln\frac{1+\tan x}{1+\sin x}}{\ln(1+x)\ln(1+\sin x)\ln(1+\tan x)}$。
+
+
+
+参考解答： $\frac12$。
+
+分母 $\sim x^3$，分子 $\ln\frac{1+\tan x}{1+\sin x}\sim\tan x-\sin x$，故原式 $=\lim_{x\to0}\frac{\tan x}{x}\cdot\frac{1-\cos x}{x^2}=\frac12$。
+
+### 12
+
+（高数、微积分）求微分方程 $y''-y'-2y=xe^x$ 的通解。
+
+
+
+参考解答： $y=\left(-\frac12x-\frac14\right)e^x+c_1e^{-x}+c_2e^{2x}$。
+
+特征方程 $r^2-r-2=0$，特征根 $-1,2$。设特解 $y^*=(ax+b)e^x$，代入得 $-2ax+(a-2b)=x$，故 $a=-\frac12$，$b=-\frac14$。
+
+### 13
+
+设函数 $f(x)$ 在 $[0,1]$ 上连续。（1）证明 $\int_0^{\pi/2}f(\sin x)\,\mathrm dx=\int_0^{\pi/2}f(\cos x)\,\mathrm dx$；（2）求 $\int_0^1\frac{1-x^2}{x+\sqrt{1-x^2}}\,\mathrm dx$。
+
+
+
+参考解答： （1）得证；（2）$\frac{\pi-1}{4}$。
+
+（1）令 $x=\frac{\pi}{2}-t$ 即得。（2）令 $x=\sin t$，原式 $=\int_0^{\pi/2}\frac{\cos^3t}{\sin t+\cos t}\,\mathrm dt$；由对称性亦等于正弦形式，两者平均得 $\frac12\int_0^{\pi/2}(1-\sin t\cos t)\,\mathrm dt=\frac{\pi-1}{4}$。
+
+### 14
+
+设函数 $f(x)=\begin{cases}xe^x+1,&x\le0\\x^{2x},&x>0\end{cases}$。（1）讨论 $f(x)$ 在点 $x=0$ 处的连续性；（2）求导函数 $f'(x)$；（3）求 $f(x)$ 的极值。
+
+
+
+参考解答： （1）连续；（2）$x<0$ 时 $f'=(x+1)e^x$，$x>0$ 时 $f'=2x^{2x}(\ln x+1)$，$x=0$ 处不可导；（3）极小值 $f(-1)=1-e^{-1}$、$f(e^{-1})=e^{-2/e}$，极大值 $f(0)=1$。
+
+（1）左右极限均为 $1$，连续。（2）分段求导；右差商 $\lim_{x\to0^+}\frac{e^{2x\ln x}-1}{x}=\infty$，故 $0$ 处不可导。（3）驻点 $-1$、$e^{-1}$ 及不可导点 $0$，列表得两个极小值与一个极大值。
+
+### 15
+
+设函数 $f(x)$ 在 $[1,2]$ 上连续，在 $(1,2)$ 内可导，$f(1)>0$，$f(2)>0$，且 $\int_1^2f(x)\,\mathrm dx=0$。证明：（1）在 $(1,2)$ 内至少存在两个互异点 $\xi_1$ 和 $\xi_2$，使得 $f(\xi_1)=f(\xi_2)=0$；（2）在 $(1,2)$ 内至少存在一个点 $\xi$，使得 $\xi f'(\xi)+2f(\xi)=0$。
+
+
+
+参考解答： 两项结论均成立（见解析）。
+
+（1）若 $(1,2)$ 内 $f\ge0$，则积分大于零，矛盾；故存在 $f(c)<0$，在 $(1,c)$ 与 $(c,2)$ 内各得一零点。（2）$g=x^2f$ 在两零点处为零，罗尔定理得 $g'=0$，即 $\xi f'+2f=0$。
+
+## 2023年期末（工数差异）
+
+### 8
+
+（工）设 $y=y(x)$ 是由方程 $xe^y+y=1$ 确定的隐函数，则曲线 $y=y(x)$ 在点 $(0,y(0))$ 处的切线方程为（    ）。
+
+A. $y-\frac{x}{e}=1$。
+
+B. $\frac{x}{e}+y=1$。
+
+C. $y-ex=1$。
+
+D. $ex+y=1$。
+
+参考解答：D $ex+y=1$。
+
+$x=0$ 时 $y=1$。求导得 $e^y+xe^yy'+y'=0$，代入得 $y'(0)=-e$，切线为 $y-1=-ex$。
+
+校对记录：工数版与高数、微积分版不同的题目，单独收录。
+
+### 12
+
+（工数）求由曲线 $y=\frac{\sqrt{\arctan x}}{x}$（$1\le x<+\infty$）、直线 $x=1$ 和 $x$ 轴所围平面图形绕 $x$ 轴旋转一周所得旋转体的体积。
+
+
+
+参考解答： $\frac{\pi^2}{4}+\frac{\pi\ln2}{2}$。
+
+$V=\int_1^{+\infty}\pi\frac{\arctan x}{x^2}\,\mathrm dx$，分部积分得 $\frac{\pi^2}{4}+\pi\int_1^{+\infty}\frac{\mathrm dx}{x(1+x^2)}=\frac{\pi^2}{4}+\frac{\pi\ln2}{2}$。
+
+校对记录：工数版与高数、微积分版不同的题目，单独收录。
+
+## 2024年期末（2024级）
+
+### 1
+
+设 $\lim_{x\to0}\frac{xf(x)+\ln(1+x)}{x^2}=\frac12$，则 $\lim_{x\to0}\frac{f(x)+1}{x}=$（    ）。
+
+A. $\frac32$。
+
+B. $0$。
+
+C. $\frac12$。
+
+D. $1$。
+
+参考解答：D $1$。
+
+$\frac{xf(x)+\ln(1+x)}{x^2}=\frac{f(x)+1}{x}+\frac{\ln(1+x)-x}{x^2}$，第二项趋于 $-\frac12$，故 $\lim\frac{f(x)+1}{x}=\frac12+\frac12=1$。
+
+### 2
+
+设函数 $f(x)=\begin{cases}e^{-x},&x\le0\\a+bx,&x>0\end{cases}$ 在点 $x=0$ 处可导，则常数（    ）。
+
+A. $a=1$，$b=-1$。
+
+B. $a=-1$，$b=-1$。
+
+C. $a=-1$，$b=1$。
+
+D. $a=1$，$b=1$。
+
+参考解答：A $a=1$，$b=-1$。
+
+连续得 $a=1$；左导数 $-1$ 等于右导数 $b$，得 $b=-1$。
+
+### 3
+
+设 $y=y(x)$ 是由方程 $x^3+y^3-\sin3x+6y=0$ 确定的隐函数，则 $\left.\mathrm dy\right|_{x=0}=$（    ）。
+
+A. $-\frac12\mathrm dx$。
+
+B. $\frac12\mathrm dx$。
+
+C. $-\frac18\mathrm dx$。
+
+D. $\frac18\mathrm dx$。
+
+参考解答：B $\frac12\mathrm dx$。
+
+$x=0$ 时 $y=0$。求导得 $3x^2+3y^2y'-3\cos3x+6y'=0$，代入得 $y'(0)=\frac12$。
+
+### 4
+
+设有一个球体，其半径以 $0.01\,\mathrm{m/s}$ 的速率增加，则当其半径为 $2\,\mathrm m$ 时，体积的增加速率为（    ）。
+
+A. $0.04\pi\,(\mathrm m^3/\mathrm s)$。
+
+B. $0.01\,(\mathrm m^3/\mathrm s)$。
+
+C. $0.16\pi\,(\mathrm m^3/\mathrm s)$。
+
+D. $10^{-6}\,(\mathrm m^3/\mathrm s)$。
+
+参考解答：C $0.16\pi\,(\mathrm m^3/\mathrm s)$。
+
+$\frac{\mathrm dV}{\mathrm dt}=4\pi r^2\frac{\mathrm dr}{\mathrm dt}=4\pi\cdot4\cdot0.01=0.16\pi$。
+
+### 5
+
+$\lim_{x\to0}\frac{\arcsin x-\arctan x}{x^3}=$（    ）。
+
+A. $\frac12$。
+
+B. $-\frac12$。
+
+C. $\frac16$。
+
+D. $-\frac16$。
+
+参考解答：A $\frac12$。
+
+$\arcsin x-\arctan x=(x+\frac{x^3}{6})-(x-\frac{x^3}{3})+o(x^3)=\frac{x^3}{2}+o(x^3)$，故极限为 $\frac12$。
+
+### 6
+
+设函数 $f(x)$ 具有三阶连续导数，且 $\lim_{x\to0}\frac{f(x)}{x^3}=1$，则（    ）。
+
+A. $f(0)$ 是 $f(x)$ 的极值，点 $(0,f(0))$ 是曲线 $y=f(x)$ 的拐点。
+
+B. $f(0)$ 是 $f(x)$ 的极值，点 $(0,f(0))$ 不是曲线 $y=f(x)$ 的拐点。
+
+C. $f(0)$ 不是 $f(x)$ 的极值，点 $(0,f(0))$ 是曲线 $y=f(x)$ 的拐点。
+
+D. $f(0)$ 不是 $f(x)$ 的极值，点 $(0,f(0))$ 不是曲线 $y=f(x)$ 的拐点。
+
+参考解答：C $f(0)$ 不是 $f(x)$ 的极值，点 $(0,f(0))$ 是曲线 $y=f(x)$ 的拐点。
+
+由极限得 $f(0)=f'(0)=f''(0)=0$，$f'''(0)=6\ne0$，故非极值、为拐点。
+
+### 7
+
+$\lim_{n\to\infty}\frac1n\left(\cos\frac1n+\cos\frac2n+\cdots+\cos\frac{n}{n}\right)=$（    ）。
+
+A. $\cos\frac12$。
+
+B. $\cos1$。
+
+C. $\sin\frac12$。
+
+D. $\sin1$。
+
+参考解答：D $\sin1$。
+
+原式 $=\frac1n\sum_{k=1}^n\cos\frac{k}{n}\to\int_0^1\cos x\,\mathrm dx=\sin1$。
+
+### 8
+
+反常积分 $\int_3^{+\infty}\frac{\mathrm dx}{(x-1)\sqrt{x-2}}=$（    ）。
+
+A. $\pi$。
+
+B. $\frac{\pi}{2}$。
+
+C. $\frac{\pi}{3}$。
+
+D. $\frac{2\pi}{3}$。
+
+参考解答：B $\frac{\pi}{2}$。
+
+令 $t=\sqrt{x-2}$，原式 $=2\int_1^{+\infty}\frac{\mathrm dt}{t^2+1}=2(\frac{\pi}{2}-\frac{\pi}{4})=\frac{\pi}{2}$。
+
+### 9
+
+设 $f(x)$ 连续，且 $\int_x^{2x}f(2x-t)\,\mathrm dt=\lim_{n\to\infty}\left(1+\frac{x}{n}\right)^n$，则 $\int_1^2f(x)\,\mathrm dx=$（    ）。
+
+A. $e^2-e$。
+
+B. $\sqrt e-e$。
+
+C. $e-e^2$。
+
+D. $e-\sqrt e$。
+
+参考解答：A $e^2-e$。
+
+左边 $=\int_0^xf(u)\,\mathrm du$，右边 $=e^x$，故 $f(x)=e^x$，$\int_1^2f=e^2-e$。
+
+### 10
+
+设 $y=y(x)$ 是微分方程初值问题 $\begin{cases}y'+\frac{y}{x}=\frac{y^2}{x^2}\\y(1)=1\end{cases}$ 的解，则 $\int_1^3y(x)\,\mathrm dx=$（    ）。
+
+A. $\ln2$。
+
+B. $\ln3$。
+
+C. $\ln5$。
+
+D. $\ln7$。
+
+参考解答：C $\ln5$。
+
+令 $z=1/y$ 得线性方程 $z'-z/x=-1/x^2$，解得 $z=(1+x^2)/(2x)$，即 $y=2x/(1+x^2)$；积分得 $\ln10-\ln2=\ln5$。
+
+### 11
+
+求微分方程 $y''+y'-2y=(4x+9)e^{2x}$ 的通解。
+
+
+
+参考解答： $y=(x+1)e^{2x}+c_1e^x+c_2e^{-2x}$。
+
+特征方程 $\lambda^2+\lambda-2=0$，特征根 $1,-2$。设特解 $y^*=(ax+b)e^{2x}$，代入得 $4ax+(5a+4b)=4x+9$，故 $a=b=1$。
+
+### 12
+
+计算 $\lim_{x\to0}\frac{(1+x)^{\frac1x}-e}{\tan x+x^2\sin\frac1x}$。
+
+
+
+参考解答： $-\frac{e}{2}$。
+
+分母 $\sim x$（$x^2\sin\frac1x=o(x)$），分子 $=(1+x)^{1/x}-e\sim e\cdot\frac{\ln(1+x)-x}{x}\sim-\frac{ex}{2}$，故极限为 $-\frac{e}{2}$。
+
+### 13
+
+在曲线 $L:y=\ln x$（$2\le x\le4$）上求一条切线，使得该切线与 $L$，直线 $x=2$ 和 $x=4$ 所围的平面图形的面积最小，并求此最小面积。
+
+
+
+参考解答： 切点 $(3,\ln3)$，切线 $y=\frac13x+\ln3-1$，最小面积 $2+\ln\frac{9}{64}$。
+
+设切点 $(t,\ln t)$，面积 $S(t)=\frac{6}{t}+2\ln t-6\ln2$。$S'(t)=-\frac{6}{t^2}+\frac2t=0$ 得 $t=3$，即最小值点；代入得切线与最小面积。
+
+### 14
+
+解答以下两个问题：（1）设 $f(x)$ 在 $[a,b]$ 上连续，证明：存在 $\xi\in(a,b)$，使得 $\int_a^bf(x)\,\mathrm dx=f(\xi)(b-a)$。（2）设 $f(x)$ 为 $[0,+\infty)$ 上单调减少的连续函数，证明：当 $x>0$ 时，$\int_0^x(x^2-3t^2)f(t)\,\mathrm dt>0$。
+
+
+
+参考解答： 两项结论均成立（见解析）。
+
+（1）$\phi(t)=\int_a^tf$，拉格朗日中值定理即得。（2）$F'=2x\int_0^xf-2x^2f(x)=2x^2(f(\xi)-f(x))>0$（$f$ 单调减，$\xi<x$），故 $F$ 单调增，$F(x)>F(0)=0$。
+
+### 15
+
+解答以下两个问题：（1）设 $f(x)$ 连续，证明 $\int_0^{\pi}xf(\sin x)\,\mathrm dx=\frac{\pi}{2}\int_0^{\pi}f(\sin x)\,\mathrm dx$。（2）计算定积分 $I=\int_{-\pi}^{\pi}\frac{x\sin x}{(1+e^x)(1+\cos^2x)}\,\mathrm dx$。
+
+
+
+参考解答： （1）得证；（2）$\frac{\pi^2}{4}$。
+
+（1）令 $x=\pi-t$ 对称即得。（2）$x\to-x$ 配对得 $I=\int_0^{\pi}\frac{x\sin x}{1+\cos^2x}\,\mathrm dx$；再对称得 $I=\frac{\pi}{2}\int_0^{\pi}\frac{\sin x}{1+\cos^2x}\,\mathrm dx=\frac{\pi}{2}[-\arctan(\cos x)]_0^{\pi}=\frac{\pi^2}{4}$。
+
+## 2025年期末（2025级）
+
+### 1
+
+当 $x\to0$ 时，以下四个无穷小之中，最高阶无穷小是（    ）。
+
+A. $x^2\cos x$。
+
+B. $\sqrt[3]{1+x^2\tan x}-1$。
+
+C. $x^3+x^5\sin\frac1x$。
+
+D. $\ln(1+x^2)-x^2$。
+
+参考解答：D $\ln(1+x^2)-x^2$。
+
+A 为 $2$ 阶，B、C 为 $3$ 阶，D $\sim-\frac{x^4}{2}$ 为 $4$ 阶，阶数最高。
+
+### 2
+
+设 $n$ 为正整数，由曲线 $y=\frac{x^n}{1+x^2}$（$x\ge0$）、直线 $x=1$ 与直线 $y=0$ 所围平面图形的面积为 $A_n$，则 $\lim_{n\to\infty}A_n=$（    ）。
+
+A. $\frac12$。
+
+B. $\frac13$。
+
+C. $0$。
+
+D. $\sqrt e$。
+
+参考解答：C $0$。
+
+$0\le A_n=\int_0^1\frac{x^n}{1+x^2}\,\mathrm dx\le\int_0^1x^n\,\mathrm dx=\frac{1}{n+1}\to0$。
+
+### 3
+
+$\int_0^{4\pi}(\sin^3x+\cos^4x)\,\mathrm dx=$（    ）。
+
+A. $\frac{3\pi}{2}$。
+
+B. $\frac{3\pi}{4}$。
+
+C. $\frac{2\pi}{3}$。
+
+D. $\frac{\pi}{16}$。
+
+参考解答：A $\frac{3\pi}{2}$。
+
+$\sin^3x$ 在整周期上积分为零；$\cos^4x$ 的周期平均值为 $\frac38$，故原式 $=4\pi\cdot\frac38=\frac{3\pi}{2}$。
+
+### 4
+
+设函数 $y=f(x)=\int_1^{x^3}e^{-t^2}\,\mathrm dt$，其反函数记为 $x=g(y)$，则（    ）。
+
+A. $g'(0)$ 不存在。
+
+B. $g'(0)=\frac{e}{3}$。
+
+C. $g'(0)=\frac1e$。
+
+D. $g'(0)=e$。
+
+参考解答：B $g'(0)=\frac{e}{3}$。
+
+$y=0$ 对应 $x=1$，$g'(0)=\frac{1}{f'(1)}=\frac{1}{3\cdot e^{-1}}=\frac{e}{3}$。
+
+### 5
+
+$\int_0^{\pi/3}\frac{\mathrm dx}{\cos^4x}=$（    ）。
+
+A. $\frac{\sqrt3}{4}$。
+
+B. $\frac{\sqrt3}{2}$。
+
+C. $\sqrt3$。
+
+D. $2\sqrt3$。
+
+参考解答：D $2\sqrt3$。
+
+$\int\sec^4x\,\mathrm dx=\tan x+\frac{\tan^3x}{3}$，代入得 $\sqrt3+\sqrt3=2\sqrt3$。
+
+### 6
+
+已知函数 $y=f(x)$ 满足 $y''-xy'-y=0$，若 $f(c)>0$，$f'(c)=0$，则（    ）。
+
+A. $f(c)$ 为 $f(x)$ 的一个极大值。
+
+B. $f(c)$ 为 $f(x)$ 的一个极小值。
+
+C. $f(x)$ 在 $c$ 的某邻域内单增。
+
+D. $f(x)$ 在 $c$ 的某邻域内单减。
+
+参考解答：B $f(c)$ 为 $f(x)$ 的一个极小值。
+
+代入得 $f''(c)=cf'(c)+f(c)=f(c)>0$，且 $f'(c)=0$，故为极小值。
+
+### 7
+
+曲线 $y=\frac{x^2+\sin x}{x+1}$ 的斜渐近线方程是（    ）。
+
+A. $y=x+1$。
+
+B. $y=1-x$。
+
+C. $y=x-2$。
+
+D. $y=x-1$。
+
+参考解答：D $y=x-1$。
+
+$y=\frac{x^2+\sin x}{x+1}=x-1+\frac{1+\sin x}{x+1}$，余项趋于零，故斜渐近线为 $y=x-1$。
+
+### 8
+
+设 $y=y(x)$ 是由方程 $xy+\ln y=0$ 确定的隐函数，则 $y''(0)=$（    ）。
+
+A. $1$。
+
+B. $2$。
+
+C. $3$。
+
+D. $0$。
+
+参考解答：C $3$。
+
+$x=0$ 时 $y=1$。求导得 $y+xy'+y'/y=0$，故 $y'(0)=-1$；再求导得 $2y'+xy''+y''/y-(y')^2/y^2=0$，代入得 $y''(0)=3$。
+
+### 9
+
+反常积分 $\int_2^{+\infty}\frac{\mathrm dx}{x\sqrt{x^2-1}}=$（    ）。
+
+A. $\frac{\pi}{3}$。
+
+B. $\frac{\pi}{4}$。
+
+C. $\frac{\pi}{6}$。
+
+D. $+\infty$。
+
+参考解答：C $\frac{\pi}{6}$。
+
+令 $x=\sec t$，原式 $=\int_{\pi/3}^{\pi/2}\mathrm dt=\frac{\pi}{6}$。
+
+### 10
+
+设 $y=y(x)$ 是微分方程初值问题 $\begin{cases}x\frac{\mathrm dy}{\mathrm dx}+y=x^2\\y(1)=1\end{cases}$ 的解，则 $y(2)=$（    ）。
+
+A. $\frac53$。
+
+B. $\frac43$。
+
+C. $\frac23$。
+
+D. $\frac13$。
+
+参考解答：A $\frac53$。
+
+$(xy)'=x^2$，故 $xy=\frac{x^3}{3}+C$；由 $y(1)=1$ 得 $C=\frac23$，$y(2)=\frac{8/3+2/3}{2}=\frac53$。
+
+### 11
+
+计算极限 $\lim_{x\to0}\frac{\sin x+x\arctan\frac{1}{x^2}}{e^2-(1+x)^{\frac{2}{x}}}$。
+
+
+
+参考解答： $\frac{2+\pi}{2e^2}$。
+
+分子 $=x(\frac{\sin x}{x}+\arctan\frac{1}{x^2})\sim(1+\frac{\pi}{2})x$；分母 $=e^2(1-e^{2(\ln(1+x)-x)/x})\sim e^2x$，故极限为 $\frac{2+\pi}{2e^2}$。
+
+### 12
+
+求微分方程 $\frac{\mathrm d^2y}{\mathrm dx^2}-2\frac{\mathrm dy}{\mathrm dx}+y=2e^x$ 的通解。
+
+
+
+参考解答： $y=c_1e^x+c_2xe^x+x^2e^x$。
+
+特征方程 $\lambda^2-2\lambda+1=0$，二重根 $1$。设特解 $y^*=Ax^2e^x$，代入得 $2A=2$，故 $A=1$。
+
+### 13
+
+设函数 $f(x)=\int_0^x(t-t^2)\sin^{2n}t\,\mathrm dt$（$x\ge0$），其中 $n$ 为正整数。证明：$f(x)\le\frac{1}{(2n+2)(2n+3)}$。
+
+
+
+参考解答： 不等式成立（见解析）。
+
+$f'(x)=(x-x^2)\sin^{2n}x$，在 $[0,1]$ 上非负、$x>1$ 后非正，故 $f(1)$ 为最大值；$f(1)\le\int_0^1(t-t^2)t^{2n}\,\mathrm dt=\frac{1}{(2n+2)(2n+3)}$。
+
+### 14
+
+解答下列两个问题：（1）设 $f(x)$ 在 $[-a,a]$ 上连续，证明 $\int_{-a}^af(x)\,\mathrm dx=\int_0^a(f(x)+f(-x))\,\mathrm dx$；（2）计算定积分 $\int_{-1}^1x^2\arctan e^x\,\mathrm dx$。
+
+
+
+参考解答： （1）得证；（2）$\frac{\pi}{6}$。
+
+（1）$\int_{-a}^0f$ 换元 $x=-t$ 即得。（2）配对得原式 $=\int_0^1x^2(\arctan e^x+\arctan e^{-x})\,\mathrm dx$；括号内恒为 $\pi/2$，故 $=\frac{\pi}{2}\cdot\frac13=\frac{\pi}{6}$。
+
+### 15
+
+证明方程 $2^x-x^2-1=0$ 有且仅有三个实根。
+
+
+
+参考解答： 方程恰有三个实根（见解析）。
+
+$f(0)=f(1)=0$，$f(4)<0<f(5)$ 给出第三个零点；若有四个零点，罗尔定理将给出 $f'''$ 的零点，与 $f'''=2^x(\ln2)^3\ne0$ 矛盾。
+
+## 2019年期中（工数差异）
+
+### 2
+
+设 $f(x)$，$g(x)$ 都在 $\mathbf R$ 上一致连续，则 $f(g(x))$ 在 $\mathbf R$ 上（    ）。
+
+A. 连续且一致连续。
+
+B. 连续但不一致连续。
+
+C. 一致连续但不连续。
+
+D. 无法判别。
+
+参考解答：A 连续且一致连续。
+
+连续函数复合仍连续；一致连续性在复合下保持（$\varepsilon$-$\delta$ 传递），故 $f(g(x))$ 在 $\mathbf R$ 上连续且一致连续。
+
+校对记录：与已收录2019年高数、微积分A卷逐题比对，仅收录不同的题目。
+
+### 12
+
+设 $f(x)$ 在 $[0,+\infty)$ 上连续，$\lim_{x\to+\infty}f(x)$ 存在，则 $f(x)$ 在 $[0,+\infty)$ 上（    ）。
+
+A. 存在最大值。
+
+B. 存在最小值。
+
+C. 最大值和最小值至少存在一个。
+
+D. 可能最大值和最小值均不存在。
+
+参考解答：C 最大值和最小值至少存在一个。
+
+若有 $f(x_0)$ 大于极限值，则在充分大的紧区间上取到全局最大值；若 $f$ 恒不超过极限值而某点严格小，对称地得到全局最小值；极限为无穷时同样至少一端成立。
+
+校对记录：与已收录2019年高数、微积分A卷逐题比对，仅收录不同的题目。
+
+### 21
+
+设 $f(x)$ 在 $[a,b]$ 上连续，$f(a)<0<f(b)$。证明：存在 $\xi\in(a,b)$，使得 $f(\xi)=0$，且 $f(x)>0$，当 $x\in(\xi,b]$ 时。
+
+
+
+参考解答： 这样的 $\xi$ 存在（见解析）。
+
+记 $E=\{x\in[a,b]:f(x)\le0\}$，$\xi=\sup E$。连续性得 $f(\xi)\le0$；若 $f(\xi)<0$，零点定理在右侧给出新零点，矛盾，故 $f(\xi)=0$；$(\xi,b]$ 上若有 $f\le0$ 同理矛盾。
+
+校对记录：与已收录2019年高数、微积分A卷逐题比对，仅收录不同的题目。
+
+## 2018年期中（微积分）
+
+### 1
+
+设 $z=x^3f(xy,\frac{y}{x})$，且 $f$ 具有二阶连续偏导数，则 $\frac{\partial z}{\partial y}=$＿＿＿，$\frac{\partial^2z}{\partial x\partial y}=$＿＿＿。
+
+
+
+参考解答： $\frac{\partial z}{\partial y}=x^4f_1'+x^2f_2'$；$\frac{\partial^2z}{\partial x\partial y}=4x^3f_1'+2xf_2'+x^4yf_{11}''-yf_{22}''$。
+
+$\frac{\partial z}{\partial y}=x^3(xf_1'+\frac1xf_2')$；再对 $x$ 求导，混合偏导项相消即得。
+
+### 2
+
+极限 $\lim_{x\to\infty,y\to1}\left(1+\frac{1}{xy}\right)^{\frac{x^3y}{x^2+y^2}}=$＿＿＿，级数 $\sum_{n=0}^{\infty}\frac{1}{2^n(n+1)}$ 的和为＿＿＿。
+
+
+
+参考解答： $e$；$2\ln2$。
+
+指数部分 $\sim\frac{x^3y}{x^2}\cdot\frac{1}{xy}=1$，故极限为 $e$。$\sum_{n=0}^{\infty}\frac{(1/2)^{n+1}}{n+1}=-\ln\frac12=\ln2$，乘 $2$ 得 $2\ln2$。
+
+### 3
+
+曲线 $\Gamma:\begin{cases}x^2+y^2+z^2=6\\x+y+z=0\end{cases}$ 在点 $M(1,-2,1)$ 处的切线方程为＿＿＿，法平面方程为＿＿＿。
+
+
+
+参考解答： 切线 $\frac{x-1}{1}=\frac{y+2}{0}=\frac{z-1}{-1}$；法平面 $x-z=0$。
+
+两曲面梯度为 $(2,-4,2)$ 与 $(1,1,1)$，切向量为其叉积，平行于 $(1,0,-1)$，即得切线与法平面。
+
+### 4
+
+函数 $u=\ln(x+\sqrt{y^2+z^2})$ 在 $A(1,0,1)$ 点处的梯度 $\mathrm{grad}\,u|_A=$＿＿＿，沿 $A$ 点指向 $B(3,-2,2)$ 点方向的方向导数为＿＿＿。
+
+
+
+参考解答： $\mathrm{grad}\,u|_A=(\frac12,0,\frac12)$；方向导数 $\frac12$。
+
+$u_x=\frac{1}{x+\sqrt{y^2+z^2}}$，$u_y,u_z$ 类似，在 $A$ 处得 $(\frac12,0,\frac12)$；与单位方向 $(\frac23,-\frac23,\frac13)$ 点乘得 $\frac12$。
+
+### 5
+
+设函数 $f(x)=\begin{cases}x,&0\le x\le\frac12\\2(1-x),&\frac12<x\le1\end{cases}$，而 $S(x)=\frac{a_0}{2}+\sum_{n=1}^{\infty}a_n\cos n\pi x$，其中 $a_n=2\int_0^1f(x)\cos n\pi x\,\mathrm dx$（$n=0,1,2,\cdots$），则 $S(-\frac52)=$＿＿＿，$S(9)=$＿＿＿。
+
+
+
+参考解答： $S(-\frac52)=\frac34$，$S(9)=0$。
+
+余弦级数对应偶延拓、周期 $2$。$f$ 在 $\frac12$ 处跳跃，级数收敛于中点值 $\frac34$；$-\frac52$ 与 $\frac12$ 等价。$9$ 与 $1$ 等价，$f(1)=0$ 且连续，故 $S(9)=0$。
+
+### 6
+
+级数 $\sum_{n=1}^{\infty}\left(\frac{1}{\sqrt n}-\frac{1}{\sqrt{n+1}}\right)\sin(n+k)$（$k$ 为常数）的敛散性为（    ）。
+
+A. 发散。
+
+B. 敛散性与 $k$ 有关。
+
+C. 绝对收敛。
+
+D. 条件收敛。
+
+参考解答：C 绝对收敛。
+
+$\frac{1}{\sqrt n}-\frac{1}{\sqrt{n+1}}\sim\frac{1}{2n^{3/2}}$，通项绝对值可和，故绝对收敛，与 $k$ 无关。
+
+### 7
+
+设 $z=\begin{cases}xy\sin\frac{1}{\sqrt{x^2+y^2}},&(x,y)\ne(0,0)\\0,&(x,y)=(0,0)\end{cases}$，则该函数在 $(0,0)$ 点（    ）。
+
+A. 不连续。
+
+B. 连续但偏导数不存在。
+
+C. 连续且偏导数存在但不可微。
+
+D. 可微。
+
+参考解答：D 可微。
+
+$|z|\le\frac{\rho^2}{2}$ 得连续；两偏导在原点为 $0$，且 $|z|/\rho\le\rho/2\to0$，故可微。
+
+### 8
+
+二元函数 $f(x,y)$ 在点 $(0,0)$ 处可微的一个充分条件是（    ）。
+
+A. $\lim_{x\to0,y\to0}[f(x,y)-f(0,0)]=0$。
+
+B. $\lim_{x\to0}\frac{f(x,0)-f(0,0)}{x}=0$，且 $\lim_{y\to0}\frac{f(0,y)-f(0,0)}{y}=0$。
+
+C. $\lim_{x\to0,y\to0}\frac{f(x,y)-f(0,0)}{\sqrt{x^2+y^2}}=0$。
+
+D. $\lim_{x\to0}[f'_x(x,0)-f'_x(0,0)]=0$，且 $\lim_{y\to0}[f'_y(0,y)-f'_y(0,0)]=0$。
+
+参考解答：C $\lim_{x\to0,y\to0}\frac{f(x,y)-f(0,0)}{\sqrt{x^2+y^2}}=0$。
+
+C 即 $f-f(0,0)=o(\rho)$，是可微定义（零线性部分）的情形，充分。A、B 均不充分；D 仅沿坐标轴连续，不充分。
+
+### 9
+
+设有命题（1）若 $\sum_{n=1}^{\infty}a_n$ 收敛，则 $\sum_{n=1}^{\infty}\frac{(-1)^n}{\sqrt n}a_n$ 收敛。（2）若正项级数 $\sum_{n=1}^{\infty}a_n$ 满足 $\frac{a_{n+1}}{a_n}<1$（$n=1,2,\cdots$），则 $\sum_{n=1}^{\infty}a_n$ 收敛。（3）若 $\lim_{n\to\infty}\frac{a_n}{b_n}=1$，则级数 $\sum_{n=1}^{\infty}a_n$ 与 $\sum_{n=1}^{\infty}b_n$ 同敛散。（4）若 $a_n\le b_n\le c_n$（$n=1,2,\cdots$）且 $\sum_{n=1}^{\infty}a_n$ 与 $\sum_{n=1}^{\infty}c_n$ 都收敛，则 $\sum_{n=1}^{\infty}b_n$ 收敛。则上述命题中正确的个数为（    ）。
+
+A. $0$。
+
+B. $1$。
+
+C. $2$。
+
+D. $3$。
+
+参考解答：B $1$。
+
+仅（4）正确（夹逼：$0\le b_n-a_n\le c_n-a_n$）。（1）反例 $a_n=(-1)^n/\sqrt n$；（2）调和级数；（3）反例 $a_n=(-1)^n/\sqrt n$，$b_n=a_n+1/n$。
+
+### 10
+
+幂级数 $\sum_{n=1}^{\infty}\frac{x^n}{n(3^n+(-2)^n)}$ 的收敛域为（    ）。
+
+A. $[-3,3)$。
+
+B. $(-3,3]$。
+
+C. $(-2,2)$。
+
+D. $[-2,2]$。
+
+参考解答：A $[-3,3)$。
+
+通项 $\sim\frac{x^n}{n3^n}$，收敛半径 $R=3$。$x=3$ 处通项 $\sim1/n$ 发散；$x=-3$ 处为交错级数，收敛。
+
+### 11
+
+设 $z=f(x,y)=\begin{cases}\frac{xy}{(x^2+y^2)^k},&x^2+y^2\ne0\\0,&x^2+y^2=0\end{cases}$，其中 $k\ge0$。$k$ 为何值时，$f(x,y)$ 在 $(0,0)$ 可微；$k$ 为何值时，$f(x,y)$ 在 $(0,0)$ 不可微？
+
+
+
+参考解答： $0\le k<\frac12$ 时可微；$k\ge\frac12$ 时不可微。
+
+偏导在原点均为 $0$。$0\le k<\frac12$ 时 $|\Delta z|/\rho\le\frac12\rho^{1-2(k+1/2)+1}\to0$，可微；$k\ge\frac12$ 时沿 $\Delta y=\Delta x$ 比值不趋于零，不可微。
+
+### 12
+
+求二元函数 $z=f(x,y)=x^2y(4-x-y)$ 在由直线 $x+y=6$，$x$ 轴和 $y$ 轴所围成的闭区域 $D$ 上的极值、最大值和最小值。
+
+
+
+参考解答： 极大值 $f(2,1)=4$；最大值 $4$；最小值 $f(4,2)=-64$。
+
+内部唯一可能极值点 $(2,1)$，$AC-B^2>0$ 且 $A<0$，为极大值点，$f=4$。边界 $x=0$、$y=0$ 上 $f=0$；$x+y=6$ 上拉格朗日乘子得 $(0,6)$、$(4,2)$，$f(4,2)=-64$ 最小。
+
+### 13
+
+设函数 $z=z(x,y)$ 具有二阶连续偏导数，变换 $\begin{cases}u=x+ay\\v=x+by\end{cases}$ 可把方程 $3\frac{\partial^2z}{\partial x^2}-2\frac{\partial^2z}{\partial x\partial y}-\frac{\partial^2z}{\partial y^2}=0$ 简化为 $\frac{\partial^2z}{\partial u\partial v}=0$，求常数 $a,b$。
+
+
+
+参考解答： $\{a,b\}=\{1,-3\}$（即 $a=1$，$b=-3$ 或 $a=-3$，$b=1$）。
+
+代入得 $(3-2a-a^2)z_{uu}+2(3-a-b-ab)z_{uv}+(3-2b-b^2)z_{vv}=0$。令 $z_{uu}$、$z_{vv}$ 系数为零得 $a,b\in\{1,-3\}$，且 $a\ne b$（否则 $z_{uv}$ 系数亦为零）。
+
+### 14
+
+将函数 $F(x)=x^2$，$x\in[-1,1]$ 展开为以 $2$ 为周期的傅里叶级数，并由此求级数 $\sum_{n=1}^{\infty}\frac{(-1)^n}{n^2}$ 的和。
+
+
+
+参考解答： $x^2=\frac13+\sum_{n=1}^{\infty}\frac{4(-1)^n}{n^2\pi^2}\cos n\pi x$；$\sum_{n=1}^{\infty}\frac{(-1)^n}{n^2}=-\frac{\pi^2}{12}$。
+
+偶函数，$b_n=0$，$a_0=\frac23$，$a_n=\frac{4(-1)^n}{n^2\pi^2}$。令 $x=0$ 得 $\frac13+\sum\frac{4(-1)^n}{n^2\pi^2}=0$，即 $\sum\frac{(-1)^n}{n^2}=-\frac{\pi^2}{12}$。
+
+### 15
+
+将函数 $f(x)=\arctan\frac{1-2x}{1+2x}$ 展开成 $x$ 的幂级数，并求级数 $\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}$ 的和。
+
+
+
+参考解答： $f(x)=\frac{\pi}{4}-2\sum_{n=0}^{\infty}\frac{(-1)^n4^n}{2n+1}x^{2n+1}$；$\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}=\frac{\pi}{4}$。
+
+$f'(x)=\frac{-2}{1+4x^2}=-2\sum(-1)^n4^nx^{2n}$，逐项积分并由 $f(0)=\frac{\pi}{4}$ 得展开式；由阿贝尔定理延拓到 $x=\frac12$，$f(\frac12)=0$ 给出级数和 $\frac{\pi}{4}$。
+
+## 2018年期中（工数差异）
+
+### 6
+
+（工数）设线性无关的函数 $y_1,y_2,y_3$ 都是方程 $y''+p(x)y'+q(x)y=f(x)$ 的解，$C_1,C_2$ 为任意常数，则该非齐次方程的通解是（    ）。
+
+A. $C_1y_1+C_2y_2+y_3$。
+
+B. $C_1y_1+C_2y_2-(C_1+C_2)y_3$。
+
+C. $C_1y_1+C_2y_2+(1-C_1-C_2)y_3$。
+
+D. $C_1y_1+C_2y_2-(1-C_1-C_2)y_3$。
+
+参考解答：C $C_1y_1+C_2y_2+(1-C_1-C_2)y_3$。
+
+参考答案未收录该题，独立求解：设 $Y=C_1y_1+C_2y_2+Ky_3$，代入得 $(C_1+C_2+K)f(x)=f(x)$，故 $K=1-C_1-C_2$；线性无关保证 $y_1-y_3$、$y_2-y_3$ 为齐次通解基。
+
+校对记录：工数版与微积分版不同的题目，单独收录；参考答案未收录该题，独立求解。
+
+### 11
+
+（工数）求微分方程 $y''-3y'+2y=2xe^x$ 的通解。
+
+
+
+参考解答： $y=C_1e^x+C_2e^{2x}-x(x+2)e^x$。
+
+特征方程 $\lambda^2-3\lambda+2=0$，特征根 $1,2$。设特解 $y^*=x(ax+b)e^x$，代入得 $a=-1$，$b=-2$。
+
+校对记录：工数版与微积分版不同的题目，单独收录。
+
+## 2018年期中（高数差异）
+
+### 6
+
+（高数）设 $\mathbf a,\mathbf b,\mathbf c$ 均为非零向量，则肯定与 $\mathbf a$ 不垂直的向量是（    ）。
+
+A. $\mathbf a\times\mathbf b$。
+
+B. $(\mathbf a\cdot\mathbf c)\mathbf b$。
+
+C. $\mathbf a+(\mathbf a\times\mathbf c)\times\mathbf a$。
+
+D. $\mathbf b-\frac{\mathbf a\cdot\mathbf b}{\|\mathbf a\|^2}\mathbf a$。
+
+参考解答：C $\mathbf a+(\mathbf a\times\mathbf c)\times\mathbf a$。
+
+参考答案未收录该题，独立求解：C 与 $\mathbf a$ 的点积恒为 $|\mathbf a|^2\ne0$，故肯定不垂直；A、D 恒垂直，B 不确定。
+
+校对记录：高数版与微积分版不同的题目，单独收录；参考答案未收录该题，独立求解。
+
+### 11
+
+（高数）在经过直线 $\begin{cases}2x+y-3z+2=0\\5x+5y-4z+3=0\end{cases}$ 的平面中，求两个互相垂直的平面，其中一个经过点 $(4,-3,1)$。
+
+
+
+参考解答： $3x+4y-z+1=0$ 与 $x-2y-5z+3=0$。
+
+平面束 $(2+5\lambda)x+(1+5\lambda)y+(-3-4\lambda)z+(2+3\lambda)=0$。过 $(4,-3,1)$ 得 $\lambda=-1$，即 $3x+4y-z+1=0$；与其垂直得 $\lambda=-\frac13$，即 $x-2y-5z+3=0$。
+
+校对记录：高数版与微积分版不同的题目，单独收录。
+
+## 2024年期中
+
+### 1
+
+若函数 $f(x,y)$ 满足 $\lim_{t\to0}\frac{f(1,1-\sin3t)-f(1,1)}{\arcsin2t}=2$，则 $\frac{\partial f(1,1)}{\partial y}=$（    ）。
+
+A. $\frac43$。
+
+B. $\frac23$。
+
+C. $-\frac23$。
+
+D. $-\frac43$。
+
+参考解答：D $-\frac43$。
+
+分子 $\sim\frac{\partial f}{\partial y}(1,1)\cdot(-3t)$，分母 $\sim2t$，故 $-\frac32\frac{\partial f}{\partial y}=2$，得 $-\frac43$。
+
+### 2
+
+求函数 $f(x,y,z)=x^2y+z^2$ 在点 $(1,2,3)$ 处沿方向 $\mathbf n=(1,2,2)$ 的方向导数为（    ）。
+
+A. $4$。
+
+B. $6$。
+
+C. $12$。
+
+D. $18$。
+
+参考解答：B $6$。
+
+梯度为 $(4,1,6)$，与单位方向 $(\frac13,\frac23,\frac23)$ 点乘得 $6$。
+
+### 3
+
+设 $f(x)$ 是最小正周期为 $2\pi$ 的周期函数，且当 $x\in[0,2\pi)$ 时，$f(x)=x$，记 $f(x)$ 的傅里叶级数为 $\frac{a_0}{2}+\sum_{n=1}^{\infty}(a_n\cos nx+b_n\sin nx)$，其和函数为 $S(x)$，则（    ）。
+
+A. $b_1=-2$，$S(0)=\pi$。
+
+B. $b_1=-2$，$S(0)=2\pi$。
+
+C. $b_1=2$，$S(0)=\pi$。
+
+D. $b_1=2$，$S(0)=2\pi$。
+
+参考解答：A $b_1=-2$，$S(0)=\pi$。
+
+$b_1=\frac1\pi\int_0^{2\pi}x\sin x\,\mathrm dx=-2$；$S(0)=\frac{f(0^+)+f(0^-)}{2}=\frac{0+2\pi}{2}=\pi$。
+
+### 4
+
+已知函数 $f(x,y)$ 具有一阶偏导数，若任意点 $(x,y)$ 处，$\frac{\partial f(x,y)}{\partial x}<0$，$\frac{\partial f(x,y)}{\partial y}>0$，则（    ）。
+
+A. $f(1,1)>f(0,0)$。
+
+B. $f(1,1)<f(0,0)$。
+
+C. $f(0,1)>f(1,0)$。
+
+D. $f(0,1)<f(1,0)$。
+
+参考解答：C $f(0,1)>f(1,0)$。
+
+$f(0,1)-f(1,0)=\int_0^1f_y(0,y)\,\mathrm dy-\int_0^1f_x(x,0)\,\mathrm dx>0$。
+
+### 5
+
+若级数 $\sum_{n=0}^{\infty}a_nx^n$ 在 $x=4$ 处发散，在 $x=-4$ 处收敛，则级数 $\sum_{n=0}^{\infty}a_nx^{2n+1}$ 的收敛域为（    ）。
+
+A. $[-4,4)$。
+
+B. $(-4,4)$。
+
+C. $[-2,2)$。
+
+D. $(-2,2)$。
+
+参考解答：D $(-2,2)$。
+
+$\sum a_nx^n$ 的收敛半径 $R=4$。$\sum a_nx^{2n+1}=x\sum a_n(x^2)^n$，$|x^2|<4$ 时收敛；端点处通项不趋于零，发散。
+
+### 6
+
+已知曲线 $\begin{cases}x^2+y^2-z^2=6\\x-y-z=0\end{cases}$ 在点 $(3,1,2)$ 处的切向量为 $\tau$，则下列向量中与 $\tau$ 平行的是（    ）。
+
+A. $3\mathbf i-\mathbf j+4\mathbf k$。
+
+B. $3\mathbf i+\mathbf j+4\mathbf k$。
+
+C. $-9\mathbf i-\mathbf j-4\mathbf k$。
+
+D. $-9\mathbf i+\mathbf j-4\mathbf k$。
+
+参考解答：A $3\mathbf i-\mathbf j+4\mathbf k$。
+
+两曲面梯度为 $(6,2,-4)$ 与 $(1,-1,-1)$，叉积 $(-6,2,-8)$ 平行于 $(3,-1,4)$。
+
+### 7
+
+已知级数 $\sum_{n=1}^{\infty}(e^{\frac{k}{n}}-\cos\frac{1}{n^p})$ 收敛，则（    ）。
+
+A. $k=-\frac12$，$p=1$。
+
+B. $k=-\frac12$，$p=\frac12$。
+
+C. $k=\frac12$，$p=1$。
+
+D. $k=\frac12$，$p=\frac12$。
+
+参考解答：B $k=-\frac12$，$p=\frac12$。
+
+$e^{k/n}-\cos\frac{1}{n^p}\sim\frac{k}{n}+\frac{1}{2n^{2p}}$。仅当 $2p=1$ 且 $k+\frac12=0$，即 $k=-\frac12$、$p=\frac12$ 时通项为 $O(1/n^2)$，级数收敛。
+
+### 8
+
+已知函数 $f(x,y)$ 在点 $(0,0)$ 处连续，且 $\lim_{(x,y)\to(0,0)}\frac{f(x,y)-1}{\sqrt{x^2+y^2}}=0$，记 $l=(\frac{\sqrt2}{2},\frac{\sqrt2}{2})$，则下列结论错误的是（    ）。
+
+A. $f(0,0)=1$。
+
+B. $\mathrm df(0,0)=0\mathrm dx+0\mathrm dy$。
+
+C. $\frac{\partial f(0,0)}{\partial l}=0$。
+
+D. $f(x,y)$ 在点 $(0,0)$ 处不可微。
+
+参考解答：D $f(x,y)$ 在点 $(0,0)$ 处不可微。
+
+由连续及极限得 $f(0,0)=1$ 且 $f-1=o(\rho)$，故可微、全微分与方向导数均为零；A、B、C 皆真，D 错误。
+
+### 9
+
+求极限 $\lim_{(x,y)\to(0,0)}(2^{x^2+y^2}+xy^2)^{\frac{2}{x^2+y^2}}=$（    ）。
+
+A. $1$。
+
+B. $2$。
+
+C. $4$。
+
+D. $8$。
+
+参考解答：C $4$。
+
+记 $t=x^2+y^2$，底数 $=1+t\ln2+o(t)$，取对数得 $\frac{2}{t}(t\ln2+o(t))\to2\ln2$，故极限为 $4$。
+
+### 10
+
+设 $\{a_n\}$，$\{b_n\}$ 为两个数列，且 $\lim_{n\to\infty}\frac{a_n}{b_n}=1$，下列命题中正确的是（    ）。
+
+A. 若 $\sum_{n=1}^{\infty}a_n$ 收敛，则 $\sum_{n=1}^{\infty}b_n$ 收敛。
+
+B. 若 $\sum_{n=1}^{\infty}a_n$ 条件收敛，则 $\sum_{n=1}^{\infty}b_n$ 条件收敛。
+
+C. 若 $\sum_{n=1}^{\infty}a_n$ 发散，则 $\sum_{n=1}^{\infty}b_n$ 发散。
+
+D. 若 $\sum_{n=1}^{\infty}a_n$ 绝对收敛，则 $\sum_{n=1}^{\infty}b_n$ 绝对收敛。
+
+参考解答：D 若 $\sum_{n=1}^{\infty}a_n$ 绝对收敛，则 $\sum_{n=1}^{\infty}b_n$ 绝对收敛。
+
+$|b_n|/|a_n|\to1$，比较判别法知绝对收敛可传递。A、B、C 皆错，反例：$a_n=(-1)^n/\sqrt n$，$b_n=a_n+1/n$。
+
+### 11
+
+求函数 $f(x,y)=(y+\frac{x^3}{3})e^{x+y}$ 的极值。
+
+
+
+参考解答： 极小值 $f(1,-\frac43)=-e^{-1/3}$；$(-1,-\frac23)$ 不是极值点。
+
+驻点 $(-1,-\frac23)$、$(1,-\frac43)$。前者 $AC-B^2<0$，为鞍点；后者 $A>0$ 且 $AC-B^2>0$，为极小值点，极小值 $-e^{-1/3}$。
+
+### 12
+
+设函数 $f(u,v)$ 可微，且 $\frac{\partial f(u,v)}{\partial u}-2\frac{\partial f(u,v)}{\partial v}=\cos(u+v)$，设函数 $g(x,y)=f(x,y-2x)$。（1）求 $\frac{\partial g(x,y)}{\partial x}$；（2）若 $g(0,y)=y^2-\sin y$，求 $g(x,y)$ 与 $f(u,v)$ 的表达式。
+
+
+
+参考解答： （1）$\cos(x-y)$；（2）$g(x,y)=\sin(x-y)+y^2$，$f(u,v)=(2u+v)^2-\sin(u+v)$。
+
+（1）链式法则得 $g_x=f_u-2f_v=\cos(y-x)$。（2）积分得 $g=\sin(x-y)+F(y)$，由初值得 $F(y)=y^2$；换回 $u,v$ 得 $f$。
+
+### 13
+
+设函数 $z=z(x,y)$ 由方程 $xe^z+yz=x^2y$ 所确定，求 $\frac{\partial^2z}{\partial x\partial y}(1,1)$。
+
+
+
+参考解答： $\frac38$。
+
+$(1,1)$ 处 $z=0$，$z_x=z_y=\frac12$。对 $x$ 方向方程再求 $y$ 偏导，代入得 $2\frac{\partial^2z}{\partial x\partial y}=\frac34$，故为 $\frac38$。
+
+### 14
+
+求幂级数 $\sum_{n=0}^{\infty}\frac{n^2+2n+2}{n+1}x^n$ 的收敛域和函数。
+
+
+
+参考解答： 收敛域 $(-1,1)$；和函数 $\frac{1}{(1-x)^2}-\frac{1}{x}\ln(1-x)$（$0<|x|<1$），$x=0$ 处为 $2$。
+
+系数 $\sim n$，收敛半径 $1$，端点发散。拆分 $(n+1)+\frac{1}{n+1}$：前者求和 $\frac{1}{(1-x)^2}$，后者积分得 $-\frac{1}{x}\ln(1-x)$。
+
+### 15
+
+已知数列 $\{a_n\}$ 满足 $a_1>0$，$a_{n+1}=\frac{a_n}{\ln(1+a_n)}-1$。证明：（1）$0<a_{n+1}<a_n$；（2）$\sum_{n=1}^{\infty}(-1)^na_n$ 收敛；（3）$\sum_{n=1}^{\infty}a_n$ 收敛。
+
+
+
+参考解答： 三项结论均成立（见解析）。
+
+（1）归纳得正值；$\ln(1+a_n)>\frac{a_n}{1+a_n}$ 得递减。（2）单调有界极限 $A$ 满足 $\ln(1+A)=\frac{A}{1+A}$，故 $A=0$，莱布尼茨得交错级数收敛。（3）$\frac{a_{n+1}}{a_n}\to\frac12$，比值判别法得正项级数收敛。
+
+## 2015年期末（工数下）
+
+### 1
+
+曲面 $x^2+2y^2+3z=9$ 在点 $(1,1,2)$ 处的切平面方程是＿＿＿，法线方程是＿＿＿。
+
+
+
+参考解答： 切平面 $2x+4y+3z=12$；法线 $\frac{x-1}{2}=\frac{y-1}{4}=\frac{z-2}{3}$。
+
+无参考答案，独立求解：梯度 $(2,4,3)$ 为法向量，即得切平面与法线方程。
+
+校对记录：无参考答案，独立求解。
+
+### 2
+
+曲面 $x^2+2y^2+3z^2=6$ 在点 $P_0(1,1,1)$ 处指向外侧的单位法向量 $\vec n=$＿＿＿，函数 $u(x,y,z)=x^2+2y^2+3z^2$ 在点 $P_0$ 沿方向 $\vec n$ 的方向导数 $\left.\frac{\partial u}{\partial n}\right|_{P_0}=$＿＿＿。
+
+
+
+参考解答： $\vec n=\frac{1}{\sqrt{14}}(1,2,3)$；方向导数 $2\sqrt{14}$。
+
+无参考答案，独立求解：梯度 $(2,4,6)$ 单位化（取外侧）得法向量；方向导数为梯度与该单位向量点积 $\frac{28}{\sqrt{14}}=2\sqrt{14}$。
+
+校对记录：无参考答案，独立求解。
+
+### 3
+
+函数 $f(x)=\frac{1}{1+x}$ 在点 $x=1$ 处的幂级数为＿＿＿，收敛域为＿＿＿。
+
+
+
+参考解答： $\sum_{n=0}^{\infty}\frac{(-1)^n}{2^{n+1}}(x-1)^n$；收敛域 $(-1,3)$。
+
+无参考答案，独立求解：$\frac{1}{1+x}=\frac{1}{2+(x-1)}=\frac12\sum_{n=0}^{\infty}(-\frac{x-1}{2})^n$，$|x-1|<2$。
+
+校对记录：无参考答案，独立求解。
+
+### 4
+
+设函数 $f(x)=\begin{cases}x^2,&0\le x\le\frac12\\1-x,&\frac12<x<1\end{cases}$，函数 $f(x)$ 的正弦级数是 $\sum_{n=1}^{\infty}b_n\sin n\pi x$，$x\in(-\infty,+\infty)$，其和函数是 $S(x)$，其中 $b_n=2\int_0^1f(x)\sin n\pi x\,\mathrm dx$（$n=1,2,\cdots$），则 $S(-\frac12)=$＿＿＿，$S(9)=$＿＿＿。
+
+
+
+参考解答： $S(-\frac12)=-\frac38$，$S(9)=0$。
+
+无参考答案，独立求解：正弦级数对应奇延拓、周期 $2$。$f$ 在 $\frac12$ 处跳跃，级数收敛于中点值 $\frac38$；奇性给出 $S(-\frac12)=-\frac38$。$9$ 与 $1$ 等价，$S(1)=0$。
+
+校对记录：无参考答案，独立求解。
+
+### 5
+
+二次积分 $I=\int_0^1\mathrm dy\int_y^1\cos x^2\,\mathrm dx=$＿＿＿；曲线积分 $I=\oint_L(x^2+\sin y+\sqrt{x^2+y^2})\,\mathrm ds=$＿＿＿，其中 $L$ 为圆周 $x^2+y^2=a^2$。
+
+
+
+参考解答： $\frac{\sin1}{2}$；$\pi a^3+2\pi a^2$。
+
+无参考答案，独立求解：交换积分次序得 $\int_0^1x\cos x^2\,\mathrm dx=\frac{\sin1}{2}$。对称性得 $\oint x^2\,\mathrm ds=\pi a^3$，$\oint\sin y\,\mathrm ds=0$，$\oint a\,\mathrm ds=2\pi a^2$。
+
+校对记录：无参考答案，独立求解。
+
+### 6
+
+微分方程组 $\begin{cases}y_1'=3y_1+4y_2\\y_2'=5y_1+2y_2\end{cases}$ 的通解为（    ）。
+
+A. $\begin{pmatrix}y_1\\y_2\end{pmatrix}=c_1\begin{pmatrix}1\\1\end{pmatrix}e^{7x}+c_2\begin{pmatrix}4\\-5\end{pmatrix}e^{-2x}$。
+
+B. $\begin{pmatrix}y_1\\y_2\end{pmatrix}=c_1\begin{pmatrix}1\\-1\end{pmatrix}e^{7x}+c_2\begin{pmatrix}4\\-5\end{pmatrix}e^{-2x}$。
+
+C. $\begin{pmatrix}y_1\\y_2\end{pmatrix}=c_1\begin{pmatrix}1\\-1\end{pmatrix}e^{7x}+c_2\begin{pmatrix}4\\5\end{pmatrix}e^{-2x}$。
+
+D. $\begin{pmatrix}y_1\\y_2\end{pmatrix}=c_1\begin{pmatrix}1\\1\end{pmatrix}e^{7x}+c_2\begin{pmatrix}4\\5\end{pmatrix}e^{-2x}$。
+
+参考解答：A $\begin{pmatrix}y_1\\y_2\end{pmatrix}=c_1\begin{pmatrix}1\\1\end{pmatrix}e^{7x}+c_2\begin{pmatrix}4\\-5\end{pmatrix}e^{-2x}$。
+
+无参考答案，独立求解：系数矩阵特征值为 $7,-2$，特征向量分别为 $(1,1)$ 与 $(4,-5)$，即得 A。
+
+校对记录：无参考答案，独立求解。
+
+### 7
+
+设 $z=f(xy,\frac12(x^2-y^2))$，其中 $f$ 具有二阶连续偏导数，则 $\frac{\partial^2z}{\partial x\partial y}=$（    ）。
+
+A. $xy(f_{11}''-f_{22}'')+f_1'+(x^2-y^2)f_{12}''$。
+
+B. $xy(f_{11}''+f_{22}'')+f_1'+(x^2-y^2)f_{12}''$。
+
+C. $xy(f_{11}''+f_{22}'')+f_1'+(x^2+y^2)f_{12}''$。
+
+D. $xy(f_{11}''-f_{22}'')+f_1'+(x^2+y^2)f_{12}''$。
+
+参考解答：A $xy(f_{11}''-f_{22}'')+f_1'+(x^2-y^2)f_{12}''$。
+
+无参考答案，独立求解：$z_x=yf_1'+xf_2'$，再对 $y$ 求导并合并 $f_{12}''=f_{21}''$ 项即得 A。
+
+校对记录：无参考答案，独立求解。
+
+### 8
+
+向量场 $\vec A(x,y,z)=(2x+y,2x-y,y-z)$（    ）。
+
+A. 既是无源场又是无旋场。
+
+B. 是无源场但不是无旋场。
+
+C. 是无旋场但不是无源场。
+
+D. 既不是无源场又不是无旋场。
+
+参考解答：B 是无源场但不是无旋场。
+
+无参考答案，独立求解：散度 $2-1-1=0$，故无源；旋度 $(1,0,1)\ne0$，故不是无旋场。
+
+校对记录：无参考答案，独立求解。
+
+### 9
+
+均匀锥面 $\Sigma:z^2=x^2+y^2$，$0\le z\le1$ 的质心坐标是 $(0,0,\bar z)$，则 $\bar z=$（    ）。
+
+A. $\frac13$。
+
+B. $\frac12$。
+
+C. $\frac23$。
+
+D. $\frac34$。
+
+参考解答：C $\frac23$。
+
+无参考答案，独立求解：锥面面积元素 $\mathrm dS=\sqrt2\,\mathrm dx\mathrm dy$，$\bar z=\frac{\iint z\,\mathrm dS}{\iint\,\mathrm dS}=\frac{2\sqrt2\pi/3}{\sqrt2\pi}=\frac23$。
+
+校对记录：无参考答案，独立求解。
+
+### 10
+
+设交错级数 $\sum_{n=1}^{\infty}(-1)^{n+1}u_n$ 条件收敛，其中 $u_n>0$，$n=1,2,\cdots$，以下命题中正确的是（    ）。
+
+A. $\sum_{n=1}^{\infty}u_{2n-1}$ 收敛，$\sum_{n=1}^{\infty}u_{2n}$ 发散。
+
+B. $\sum_{n=1}^{\infty}u_{2n-1}$ 发散，$\sum_{n=1}^{\infty}u_{2n}$ 收敛。
+
+C. $\sum_{n=1}^{\infty}u_{2n-1}$ 和 $\sum_{n=1}^{\infty}u_{2n}$ 均收敛。
+
+D. $\sum_{n=1}^{\infty}u_{2n-1}$ 和 $\sum_{n=1}^{\infty}u_{2n}$ 均发散。
+
+参考解答：D $\sum_{n=1}^{\infty}u_{2n-1}$ 和 $\sum_{n=1}^{\infty}u_{2n}$ 均发散。
+
+无参考答案，独立求解：若其中之一收敛，由 $\sum(u_{2n-1}-u_{2n})$ 收敛推出另一个也收敛，进而绝对收敛，矛盾。故两者皆发散。
+
+校对记录：无参考答案，独立求解。
+
+### 11
+
+求微分方程 $y''-5y'+6y=e^{2x}$ 的通解。
+
+
+
+参考解答： $y=c_1e^{2x}+c_2e^{3x}-xe^{2x}$。
+
+无参考答案，独立求解：特征根 $2,3$；$2$ 为单根，设特解 $y^*=Axe^{2x}$，代入得 $A=-1$。
+
+校对记录：无参考答案，独立求解。
+
+### 12
+
+已知幂级数 $\sum_{n=2}^{\infty}(n^2-n)x^n$，求：1、收敛域；2、和函数。
+
+
+
+参考解答： 收敛域 $(-1,1)$；和函数 $\frac{2x^2}{(1-x)^3}$。
+
+无参考答案，独立求解：通项 $\sim n^2x^n$，收敛半径 $1$，端点发散。和函数 $=x^2\sum_{n=2}^{\infty}n(n-1)x^{n-2}=\frac{2x^2}{(1-x)^3}$。
+
+校对记录：无参考答案，独立求解。
+
+### 13
+
+求曲面积分 $I=\iint_\Sigma\frac{(xy^2+2xy)\,\mathrm dydz+(yz^2+xy)\,\mathrm dzdx+(x^2z+y)\,\mathrm dxdy}{x^2+y^2+z^2}$，其中 $\Sigma$ 是下半球面 $z=-\sqrt{1-x^2-y^2}$，取下侧。
+
+
+
+参考解答： $\frac{2\pi}{5}$。
+
+无参考答案，独立求解：在 $\Sigma$ 上分母恒为 $1$。补圆盘 $z=0$ 用高斯公式：散度 $x^2+y^2+z^2+x+2y$ 在下半球积分为 $\frac{2\pi}{5}$，圆盘上积分为零。
+
+校对记录：无参考答案，独立求解。
+
+### 14
+
+计算曲线积分 $I=\oint_L\frac{x\,\mathrm dy-y\,\mathrm dx}{a^2x^2+b^2y^2}$（$a,b>0$，$a\ne b$），其中 $L$ 是以点 $(1,1)$ 为中心，$R$（$R>\sqrt2$）为半径的圆周，取逆时针方向。
+
+
+
+参考解答： $\frac{2\pi}{ab}$。
+
+无参考答案，独立求解：原点在曲线内部，被积式在穿孔平面上满足格林条件，化为小椭圆 $a^2x^2+b^2y^2=\varepsilon^2$ 上的积分，参数计算得 $\frac{2\pi}{ab}$。
+
+校对记录：无参考答案，独立求解。
+
+### 15
+
+求函数 $f(x,y)=x^3+y^3+3x^2+3y^2$ 在 $x^2+y^2\le1$ 上的最大值。
+
+
+
+参考解答： 最大值为 $4$（在 $(1,0)$ 与 $(0,1)$ 处取得）。
+
+无参考答案，独立求解：内部唯一驻点 $(0,0)$，$f=0$。边界 $x^2+y^2=1$ 上拉格朗日乘子得候选点 $(\pm1,0)$、$(0,\pm1)$、$\pm(\frac{1}{\sqrt2},\frac{1}{\sqrt2})$，最大值为 $f(1,0)=f(0,1)=4$。
+
+校对记录：无参考答案，独立求解。
+
+## 2024年期末
+
+### 1
+
+在点 $(1,0,-1)$ 的小邻域内，由方程 $xyz+\sqrt{x^2+y^2+z^2}=\sqrt2$ 所确定的隐函数记为 $z=z(x,y)$，则全微分 $\mathrm dz(1,0)=$（    ）。
+
+A. $\mathrm dx-\sqrt2\,\mathrm dy$。
+
+B. $\mathrm dx+\sqrt2\,\mathrm dy$。
+
+C. $\sqrt2\,\mathrm dx-\mathrm dy$。
+
+D. $\sqrt2\,\mathrm dx+\mathrm dy$。
+
+参考解答：A $\mathrm dx-\sqrt2\,\mathrm dy$。
+
+隐函数求导：$F_x=\frac{1}{\sqrt2}$，$F_y=-1$，$F_z=-\frac{1}{\sqrt2}$，$z_x=1$，$z_y=-\sqrt2$。
+
+### 2
+
+已知曲面 $z=4-x^2-y^2$ 在点 $M$ 处的切平面平行于平面 $2x+2y+z=1$，则 $M$ 的坐标为（    ）。
+
+A. $(-1,1,2)$。
+
+B. $(1,1,2)$。
+
+C. $(-1,-1,2)$。
+
+D. $(1,-1,2)$。
+
+参考解答：B $(1,1,2)$。
+
+法向量 $(-2x,-2y,-1)$ 平行于 $(2,2,1)$，得 $x=1$，$y=1$，$z=2$。
+
+### 3
+
+设 $f(u,v)$ 具有二阶连续偏导数，$z=f(xy,y^2)$，则 $\frac{\partial^2z}{\partial x\partial y}=$（    ）。
+
+A. $f_1'$。
+
+B. $xyf_{11}''+2y^2f_{12}''$。
+
+C. $f_1'+xf_{11}''+2yf_{12}''$。
+
+D. $f_1'+xyf_{11}''+2y^2f_{12}''$。
+
+参考解答：D $f_1'+xyf_{11}''+2y^2f_{12}''$。
+
+$z_x=yf_1'$，再对 $y$ 求导得 $f_1'+xyf_{11}''+2y^2f_{12}''$。
+
+### 4
+
+将函数 $f(x)=x$（$0\le x\le\pi$）展成正弦级数 $\sum_{n=1}^{\infty}b_n\sin nx$，和函数记为 $S(x)$，则（    ）。
+
+A. $b_1=1$，$S(\frac{3\pi}{2})=-\frac{\pi}{2}$。
+
+B. $b_1=-1$，$S(\frac{3\pi}{2})=\frac{\pi}{2}$。
+
+C. $b_1=2$，$S(\frac{3\pi}{2})=-\frac{\pi}{2}$。
+
+D. $b_1=-2$，$S(\frac{3\pi}{2})=\frac{\pi}{2}$。
+
+参考解答：C $b_1=2$，$S(\frac{3\pi}{2})=-\frac{\pi}{2}$。
+
+$b_1=\frac{2}{\pi}\int_0^{\pi}x\sin x\,\mathrm dx=2$。奇延拓周期 $2\pi$，$S(\frac{3\pi}{2})=-S(\frac{\pi}{2})=-\frac{\pi}{2}$。
+
+### 5
+
+在以下四个变号级数之中，条件收敛的是（    ）。
+
+A. $\sum_{n=1}^{\infty}\frac{(-1)^n}{n\ln(n+1)}$。
+
+B. $\sum_{n=1}^{\infty}\frac{\sin n}{n^2}$。
+
+C. $\sum_{n=1}^{\infty}\frac{(-3)^n+n}{5^n}$。
+
+D. $\sum_{n=1}^{\infty}\frac{(-1)^n}{e^{\sqrt n}}$。
+
+参考解答：A $\sum_{n=1}^{\infty}\frac{(-1)^n}{n\ln(n+1)}$。
+
+A 满足莱布尼茨条件但绝对值级数发散，为条件收敛；B、D 绝对收敛，C 通项 $\sim(3/5)^n$ 绝对收敛。
+
+### 6
+
+二次积分 $\int_0^1\mathrm dx\int_x^1x^2e^{-y^2}\,\mathrm dy=$（    ）。
+
+A. $-\frac16$。
+
+B. $\frac{1}{3e}-\frac16$。
+
+C. $\frac16-\frac{1}{3e}$。
+
+D. $\frac13-\frac{2}{3e}$。
+
+参考解答：C $\frac16-\frac{1}{3e}$。
+
+交换积分次序得 $\int_0^1\frac{y^3}{3}e^{-y^2}\,\mathrm dy=\frac16(1-\frac{2}{e})$。
+
+### 7
+
+设 $I=\iiint_V(x+x^2+y^2)z\,\mathrm dV$，其中 $V$ 是由曲面 $z=x^2+y^2$ 和平面 $z=1$ 所围成的空间有界闭区域，则（    ）。
+
+A. $I=\iiint_V2x^2z\,\mathrm dV$。
+
+B. $I=\iiint_V(x^2+y^2)^2\,\mathrm dV$。
+
+C. $I=\iiint_V(x^2+y^2)\,\mathrm dV$。
+
+D. $I=0$。
+
+参考解答：A $I=\iiint_V2x^2z\,\mathrm dV$。
+
+$xz$ 为奇函数积分为零；由对称性 $\iiint_Vx^2z\,\mathrm dV=\iiint_Vy^2z\,\mathrm dV$，故 $I=\iiint_V2x^2z\,\mathrm dV$。
+
+### 8
+
+设曲线 $L:\frac{x^2}{4}+\frac{y^2}{9}=1$，取顺时针方向，则（    ）。
+
+A. $\oint_L2x\,\mathrm dx+y\,\mathrm dy=-6\pi$。
+
+B. $\oint_L2x\,\mathrm dx+y\,\mathrm dy=6\pi$。
+
+C. $\oint_Ly\,\mathrm dx+2x\,\mathrm dy=-6\pi$。
+
+D. $\oint_Ly\,\mathrm dx+2x\,\mathrm dy=6\pi$。
+
+参考解答：C $\oint_Ly\,\mathrm dx+2x\,\mathrm dy=-6\pi$。
+
+格林公式（顺时针取负）：$\oint_Ly\,\mathrm dx+2x\,\mathrm dy=-\iint_D(2-1)\,\mathrm dx\mathrm dy=-6\pi$。
+
+### 9
+
+设曲面 $S:z=\sqrt{x^2+y^2}$（$1\le z\le3$），则 $\iint_Sz\sqrt{x^2+y^2}\,\mathrm dS=$（    ）。
+
+A. $40\pi$。
+
+B. $40\sqrt2\pi$。
+
+C. $\frac{52\pi}{3}$。
+
+D. $\frac{52\sqrt2\pi}{3}$。
+
+参考解答：B $40\sqrt2\pi$。
+
+锥面上 $\mathrm dS=\sqrt2\,\mathrm dx\mathrm dy$，化为极坐标 $\sqrt2\cdot2\pi\int_1^3r^3\,\mathrm dr=40\sqrt2\pi$。
+
+### 10
+
+设平面曲线 $L:(x-1)^2+y^2=1$，函数 $f(x,y)$ 在 $L$ 上连续，且 $f(x,y)=x^2+y^2-\frac{x}{2\pi}\oint_Lf(x,y)\,\mathrm ds$，则 $\oint_Lf(x,y)\,\mathrm ds=$（    ）。
+
+A. $-\pi$。
+
+B. $\pi$。
+
+C. $-2\pi$。
+
+D. $2\pi$。
+
+参考解答：D $2\pi$。
+
+记 $A=\oint_Lf\,\mathrm ds$。在 $L$ 上 $x^2+y^2=2x$，$\oint_Lx\,\mathrm ds=2\pi$，得 $A=4\pi-A$，故 $A=2\pi$。
+
+### 11
+
+计算曲面积分 $I=\iint_S\frac{(6x^2y+z)\,\mathrm dzdx+(x+2y^2+z^3)\,\mathrm dxdy}{x^2+y^2+z^2}$，其中 $S$ 为上半球面 $z=\sqrt{1-x^2-y^2}$，取上侧。
+
+
+
+参考解答： $\frac{17\pi}{10}$。
+
+在 $S$ 上分母恒为 $1$。补圆盘 $z=0$ 用高斯公式：体积分为 $\frac{6\pi}{5}$，圆盘上积分为 $-\frac{\pi}{2}$，合计 $\frac{17\pi}{10}$。
+
+### 12
+
+计算曲线积分 $\int_L\frac{y\,\mathrm dx-x\,\mathrm dy}{(y-x)^2}$，其中 $L$ 是平面曲线 $y=\sqrt{4-x^2}$ 上从点 $A(0,2)$ 到点 $B(-2,0)$ 的有向弧段。
+
+
+
+参考解答： $-1$。
+
+在 $y\ne x$ 区域满足与路径无关条件，取直线路径 $y=x+2$（$x:0\to-2$）计算得 $-1$。
+
+### 13
+
+在椭球面 $2x^2+2y^2+z^2=1$ 上求一点，使得函数 $f(x,y,z)=x^2+y^2+z^2$ 在该点沿方向 $\boldsymbol l=(1,-1,0)$ 的方向导数最大，并求此最大方向导数。
+
+
+
+参考解答： 点 $(\frac12,-\frac12,0)$，最大方向导数 $\sqrt2$。
+
+方向导数为 $\sqrt2x-\sqrt2y$，拉格朗日乘子得驻点 $(\pm\frac12,\mp\frac12,0)$，比较得最大值 $\sqrt2$。
+
+### 14
+
+解答以下三个问题：（1）将 $f(x)=\frac{1}{1-x}$ 展成 $x$ 的幂级数（直接写出结果即可，不须推导）；（2）将 $g(x)=\frac{1+x}{(1-x)^3}$ 展成 $x$ 的幂级数；（3）求数项级数 $\sum_{n=0}^{\infty}\frac{(n+1)^2}{2^n}$ 之和。
+
+
+
+参考解答： （1）$\frac{1}{1-x}=\sum_{n=0}^{\infty}x^n$；（2）$g(x)=\sum_{n=0}^{\infty}(n+1)^2x^n$；（3）和为 $12$。
+
+逐项求导得 $\frac{1}{(1-x)^2}$ 与 $\frac{2}{(1-x)^3}$ 的展开式，分解 $g=\frac{2}{(1-x)^3}-\frac{1}{(1-x)^2}$ 得（2）；令 $x=\frac12$ 得（3）为 $g(\frac12)=12$。
+
+### 15
+
+设数列 $a_n=\int_{n\pi}^{(n+1)\pi}\frac{\sin x}{x}\,\mathrm dx$，$n$ 为正整数。证明：（1）$|a_{n+1}|<|a_n|$；（2）$\lim_{n\to\infty}a_n=0$；（3）$\sum_{n=1}^{\infty}a_n$ 收敛；（4）$\sum_{n=1}^{\infty}|a_n|$ 发散。
+
+
+
+参考解答： 四项结论均成立（见解析）。
+
+换元 $x=n\pi+t$ 得 $a_n=(-1)^n\int_0^{\pi}\frac{\sin t}{n\pi+t}\,\mathrm dt$。（1）分母比较；（2）$|a_n|<\frac{2}{n\pi}$ 夹逼；（3）莱布尼茨判别法；（4）$|a_n|>\frac{2}{(n+1)\pi}$ 比较发散。
+
+## 习题课精选
+
+### 1
+
+以下四个函数中，在点 $O(0,0)$ 处连续的是（    ）。
+
+A. $f(x,y)=\begin{cases}\frac{x^2-y^2}{x^2+y^2},&x^2+y^2\ne0\\0,&x^2+y^2=0\end{cases}$。
+
+B. $f(x,y)=\begin{cases}\frac{x^2y}{x^4+y^2},&x^2+y^2\ne0\\0,&x^2+y^2=0\end{cases}$。
+
+C. $f(x,y)=\begin{cases}\frac{\sin(xy)}{\sqrt{x^2+y^2}},&x^2+y^2\ne0\\0,&x^2+y^2=0\end{cases}$。
+
+D. $f(x,y)=\begin{cases}\frac{\ln(1+x^2+y^2)}{x^2+y^2},&x^2+y^2\ne0\\0,&x^2+y^2=0\end{cases}$。
+
+参考解答：C $f(x,y)=\begin{cases}\frac{\sin(xy)}{\sqrt{x^2+y^2}},&x^2+y^2\ne0\\0,&x^2+y^2=0\end{cases}$。
+
+无参考答案，独立求解：A 沿 $y=x$ 与 $y=0$ 极限不同；B 沿 $y=x^2$ 极限为 $\frac12$；D 极限为 $1$；C 满足 $|f|\le\frac{\rho}{2}\to0$，连续。
+
+校对记录：无参考答案，独立求解。
+
+### 2
+
+设 $k$ 为常数，则极限 $\lim_{(x,y)\to(0,0)}\frac{x^2\sin ky}{x^4+y^2}$（    ）。
+
+A. 等于 $0$。
+
+B. 等于 $\frac12$。
+
+C. 不存在。
+
+D. 存在与否与 $k$ 的取值有关。
+
+参考解答：D 存在与否与 $k$ 的取值有关。
+
+无参考答案，独立求解：$k=0$ 时极限为 $0$；$k\ne0$ 时沿 $y=0$ 极限为 $0$，沿 $y=x^2$ 极限为 $\frac{k}{2}\ne0$，极限不存在。
+
+校对记录：无参考答案，独立求解。
+
+### 3
+
+设函数 $z=f(x,y)$ 在点 $(x_0,y_0)$ 处可偏导，则 $f_x'(x_0,y_0)=$（    ）。
+
+A. $\lim_{\Delta x\to0}\frac{f(x_0-2\Delta x,y_0)-f(x_0,y_0)}{\Delta x}$。
+
+B. $\lim_{\Delta x\to0}\frac{f(x_0,y_0)-f(x_0-\Delta x,y_0)}{\Delta x}$。
+
+C. $\lim_{\Delta x\to0}\frac{f(x_0+\Delta x,y_0)-f(x_0-\Delta x,y_0)}{\Delta x}$。
+
+D. $\lim_{x\to x_0}\frac{f(x,y)-f(x_0,y_0)}{x-x_0}$。
+
+参考解答：B $\lim_{\Delta x\to0}\frac{f(x_0,y_0)-f(x_0-\Delta x,y_0)}{\Delta x}$。
+
+无参考答案，独立求解：B 即偏导数定义；A 等于 $-2f_x'$，C 等于 $2f_x'$，D 为二元极限，均不正确。
+
+校对记录：无参考答案，独立求解。
+
+### 4
+
+设函数 $f(x,y)=\begin{cases}\frac{xy}{x^2+y^2},&x^2+y^2\ne0\\0,&x^2+y^2=0\end{cases}$，则 $f(x,y)$ 在 $(0,0)$ 点（    ）。
+
+A. 连续。
+
+B. 不连续，且偏导数不存在。
+
+C. 偏导数存在但不可微。
+
+D. 可微。
+
+参考解答：C 偏导数存在但不可微。
+
+无参考答案，独立求解：沿 $y=x$ 极限为 $\frac12\ne0$，不连续故不可微；两偏导在原点均为 $0$，存在。
+
+校对记录：无参考答案，独立求解。
+
+### 5
+
+设函数 $f(x,y)=\begin{cases}\frac{xy}{\sqrt{x^2+y^2}},&x^2+y^2\ne0\\0,&x^2+y^2=0\end{cases}$，则 $f(x,y)$ 在 $(0,0)$ 点（    ）。
+
+A. 不连续，可偏导。
+
+B. 连续，不可偏导。
+
+C. 连续，可偏导，不可微。
+
+D. 可微，但偏导数不连续。
+
+参考解答：C 连续，可偏导，不可微。
+
+无参考答案，独立求解：$|f|\le\frac{\rho}{2}\to0$ 连续；两偏导在原点均为 $0$；$\Delta z/\rho=xy/\rho^2$ 沿 $y=x$ 趋于 $\frac12$，不可微。
+
+校对记录：无参考答案，独立求解。
+
+### 6
+
+下列条件成立时能够推出“$z=f(x,y)$ 在 $(x_0,y_0)$ 点可微，且 $\mathrm dz=0$”的是（    ）。
+
+A. 在点 $(x_0,y_0)$ 处的两个偏导数 $f_x'=0$，$f_y'=0$。
+
+B. $f(x,y)$ 在点 $(x_0,y_0)$ 处的全增量 $\Delta z=\frac{\Delta x\Delta y}{\sqrt{(\Delta x)^2+(\Delta y)^2}}$。
+
+C. $f(x,y)$ 在点 $(x_0,y_0)$ 处的全增量 $\Delta z=\frac{\sin((\Delta x)^2+(\Delta y)^2)}{\sqrt{(\Delta x)^2+(\Delta y)^2}}$。
+
+D. $f(x,y)$ 在点 $(x_0,y_0)$ 处的全增量 $\Delta z=((\Delta x)^2+(\Delta y)^2)\sin\frac{1}{(\Delta x)^2+(\Delta y)^2}$。
+
+参考解答：D $f(x,y)$ 在点 $(x_0,y_0)$ 处的全增量 $\Delta z=((\Delta x)^2+(\Delta y)^2)\sin\frac{1}{(\Delta x)^2+(\Delta y)^2}$。
+
+无参考答案，独立求解：A 偏导为零推不出可微；B 中 $\Delta z/\rho$ 沿对角线趋于 $\frac12$；C 中 $\Delta z/\rho\to1$；D 中 $\Delta z/\rho=\rho\sin\frac{1}{\rho^2}\to0$，可微且 $\mathrm dz=0$。
+
+校对记录：无参考答案，独立求解。
+
+### 7
+
+如果函数 $f(x,y)$ 在点 $(0,0)$ 处连续，那么下列命题正确的是（    ）。
+
+A. 若极限 $\lim_{(x,y)\to(0,0)}\frac{f(x,y)}{|x|+|y|}$ 存在，则 $f(x,y)$ 在点 $(0,0)$ 处可微。
+
+B. 若极限 $\lim_{(x,y)\to(0,0)}\frac{f(x,y)}{x^2+y^2}$ 存在，则 $f(x,y)$ 在点 $(0,0)$ 处可微。
+
+C. 若 $f(x,y)$ 在点 $(0,0)$ 处可微，则极限 $\lim_{(x,y)\to(0,0)}\frac{f(x,y)}{|x|+|y|}$ 存在。
+
+D. 若 $f(x,y)$ 在点 $(0,0)$ 处可微，则极限 $\lim_{(x,y)\to(0,0)}\frac{f(x,y)}{x^2+y^2}$ 存在。
+
+参考解答：B 若极限 $\lim_{(x,y)\to(0,0)}\frac{f(x,y)}{x^2+y^2}$ 存在，则 $f(x,y)$ 在点 $(0,0)$ 处可微。
+
+无参考答案，独立求解：B 中 $f=L\rho^2+o(\rho^2)=o(\rho)$，可微；A 中极限存在但未必为零时（如锥面）不可微；C、D 中可微推不出相应极限存在。
+
+校对记录：无参考答案，独立求解。
+
+### 8
+
+设函数 $f(x,y)$ 可微，且对任意的 $x$、$y$ 都有 $\frac{\partial f(x,y)}{\partial x}>0$，$\frac{\partial f(x,y)}{\partial y}<0$，则使不等式 $f(x_1,y_1)<f(x_2,y_2)$ 成立的一个充分条件是（    ）。
+
+A. $x_1>x_2$，$y_1>y_2$。
+
+B. $x_1>x_2$，$y_1<y_2$。
+
+C. $x_1<x_2$，$y_1>y_2$。
+
+D. $x_1<x_2$，$y_1<y_2$。
+
+参考解答：C $x_1<x_2$，$y_1>y_2$。
+
+无参考答案，独立求解：$f(x_2,y_2)-f(x_1,y_1)=[f(x_2,y_2)-f(x_1,y_2)]+[f(x_1,y_2)-f(x_1,y_1)]$，$x_1<x_2$ 使第一项为正（$f_x>0$），$y_1>y_2$ 使第二项为正（$f_y<0$）。
+
+校对记录：无参考答案，独立求解。
+
+### 9
+
+讨论 $\sum_{n=1}^{\infty}\ln(n(n+1)^a(n+2)^b)$ 的敛散性，其中 $a,b$ 为常数。
+
+
+
+参考解答： $a=-2$ 且 $b=1$ 时绝对收敛，否则发散。
+
+$u_n=(a+b+1)\ln n+a\ln(1+\frac1n)+b\ln(1+\frac2n)$。$a+b+1\ne0$ 时通项不趋于零；$a+b+1=0$ 时 $u_n\sim\frac{a+2b}{n}$；仅当 $a+2b=0$ 即 $a=-2$、$b=1$ 时 $u_n\sim-\frac{1}{n^2}$，绝对收敛。
+
+### 10
+
+设 $k$ 为常数，判别 $\sum_{n=2}^{\infty}(-1)^n\frac{1}{n^k(\ln n)^2}$ 的敛散性。
+
+
+
+参考解答： $k\ge1$ 时绝对收敛；$0\le k<1$ 时条件收敛；$k<0$ 时发散。
+
+$k>1$ 时比较 $\sum\frac{1}{n^k}$ 绝对收敛；$k=1$ 时积分判别法绝对收敛；$0\le k<1$ 时莱布尼茨收敛但绝对值级数发散；$k<0$ 时通项不趋于零。
+
+### 11
+
+证明：$\sum_{n=2}^{\infty}\frac{\ln n}{n^p}$ 当 $p>1$ 时收敛；$p\le1$ 时发散。
+
+
+
+参考解答： 结论成立（见解析）。
+
+$p>1$ 时取 $1<q<p$，$\frac{\ln n}{n^p}/\frac{1}{n^q}\to0$，比较收敛；$p\le1$ 时 $\frac{\ln n}{n^p}\ge\frac{1}{n^p}$（$n\ge3$），比较发散。
+
+### 12
+
+判别级数 $\sum_{n=1}^{\infty}(\frac1n-\ln\frac{n+1}{n})$ 的敛散性。
+
+
+
+参考解答： 收敛。
+
+$u_n=\frac1n-\ln(1+\frac1n)=\frac{1}{2n^2}+o(\frac{1}{n^2})\sim\frac{1}{2n^2}$，比较判别法知收敛。
+
+### 13
+
+判别级数 $\sum_{n=1}^{\infty}\frac{1}{1+a^n}$（$a>0$）的敛散性。
+
+
+
+参考解答： $a>1$ 时收敛；$0<a\le1$ 时发散。
+
+$0<a<1$ 时通项趋于 $1$；$a=1$ 时通项恒为 $\frac12$；$a>1$ 时 $0<\frac{1}{1+a^n}<\frac{1}{a^n}$，比较收敛。
+
+### 14
+
+判别级数 $\sum_{n=1}^{\infty}\frac{\sqrt{n+1}-\sqrt{n-1}}{n^p}$（$p>0$）的敛散性。
+
+
+
+参考解答： $p>\frac12$ 时收敛；$p\le\frac12$ 时发散。
+
+有理化得通项 $\sim\frac{1}{n^{p+1/2}}$，由 $p$ 级数敛散性得结论。
+
+### 15
+
+判别级数 $\sum_{n=1}^{\infty}\frac{(a+1)(2a+1)\cdots(na+1)}{(b+1)(2b+1)\cdots(nb+1)}$（$a,b>0$）的敛散性。
+
+
+
+参考解答： $a<b$ 时收敛；$a\ge b$ 时发散。
+
+比值 $\frac{u_n}{u_{n-1}}\to\frac{a}{b}$：$a<b$ 收敛，$a>b$ 发散；$a=b$ 时 $u_n\equiv1$，通项不趋于零，发散。
+
+### 16
+
+若级数 $\sum_{n=1}^{\infty}u_n^2$ 和 $\sum_{n=1}^{\infty}v_n^2$ 都收敛，证明级数 $\sum_{n=1}^{\infty}|u_nv_n|$ 与 $\sum_{n=1}^{\infty}(u_n+v_n)^2$ 均收敛。
+
+
+
+参考解答： 结论成立（见解析）。
+
+$0\le|u_nv_n|\le\frac12(u_n^2+v_n^2)$，比较得 $\sum|u_nv_n|$ 收敛；$0\le(u_n+v_n)^2\le2(u_n^2+v_n^2)$，比较得 $\sum(u_n+v_n)^2$ 收敛。
+
+### 17
+
+命题是否正确？若正确请证明，若不正确请举反例：若级数 $\sum_{n=1}^{\infty}u_n$ 发散，则级数 $\sum_{n=1}^{\infty}u_n^2$ 也发散。
+
+
+
+参考解答： 错误，反例：$u_n=\frac1n$。
+
+$\sum\frac1n$ 发散，但 $\sum\frac{1}{n^2}$ 收敛。
+
+### 18
+
+命题是否正确？若正确请证明，若不正确请举反例：设 $u_n>0$ 且数列 $\{nu_n\}$ 有界，则级数 $\sum_{n=1}^{\infty}u_n^2$ 必收敛。
+
+
+
+参考解答： 正确（见解析）。
+
+$0\le nu_n\le M$ 得 $0\le u_n^2\le(\frac{M}{n})^2$，比较判别法知 $\sum u_n^2$ 收敛。
+
+### 19
+
+命题是否正确？若正确请证明，若不正确请举反例：若正项级数 $\sum_{n=1}^{\infty}u_n$ 和 $\sum_{n=1}^{\infty}v_n$ 都发散，则级数 $\sum_{n=1}^{\infty}\max\{u_n,v_n\}$ 和 $\sum_{n=1}^{\infty}\min\{u_n,v_n\}$ 都发散。
+
+
+
+参考解答： $\max$ 部分正确，$\min$ 部分错误（见解析）。
+
+$\max\{u_n,v_n\}\ge u_n\ge0$，比较得 $\sum\max$ 发散，正确。$\min$ 部分错误，反例（独立补充）：奇偶项交错取 $\frac1n$ 与 $\frac{1}{n^2}$ 的两级数皆发散，但 $\min$ 恒为 $\frac{1}{n^2}$，级数收敛。
+
+校对记录：选解只给出不等式，min 反例独立补充。
+
+### 20
+
+判别级数 $\sum_{n=2}^{\infty}(\sqrt[n]{e}-1)$ 的敛散性。
+
+
+
+参考解答： 发散。
+
+$\sqrt[n]{e}-1=e^{1/n}-1\sim\frac1n$，比较判别法知发散。
+
+### 21
+
+判别级数 $\sum_{n=1}^{\infty}\int_0^{\pi/n}\frac{\sin x}{1+x}\,\mathrm dx$ 的敛散性。
+
+
+
+参考解答： 收敛。
+
+$0<\int_0^{\pi/n}\frac{\sin x}{1+x}\,\mathrm dx<\int_0^{\pi/n}x\,\mathrm dx=\frac{\pi^2}{2n^2}$，比较判别法知收敛。
+
+### 22
+
+设 $a_n=\int_0^{\pi/4}\tan^nx\,\mathrm dx$，证明对任意的常数 $\lambda>0$，级数 $\sum_{n=1}^{\infty}\frac{a_n}{n^\lambda}$ 收敛。
+
+
+
+参考解答： 结论成立（见解析）。
+
+$a_n+a_{n+2}=\int_0^{\pi/4}\tan^nx(1+\tan^2x)\,\mathrm dx=\frac{1}{n+1}$，故 $0<\frac{a_n}{n^\lambda}<\frac{1}{n^{\lambda+1}}$，比较收敛。
+
+### 23
+
+设 $a_1=2$，$a_{n+1}=\frac12(a_n+\frac{1}{a_n})$（$n=1,2,\cdots$），证明（1）$\lim_{n\to\infty}a_n$ 存在；（2）级数 $\sum_{n=1}^{\infty}(\frac{a_n}{a_{n+1}}-1)$ 收敛。
+
+
+
+参考解答： 两结论均成立（见解析）。
+
+（1）$a_{n+1}\ge1$ 且 $a_{n+1}-a_n=\frac12(\frac{1}{a_n}-a_n)\le0$，单调有界收敛于 $1$。（2）$0\le\frac{a_n}{a_{n+1}}-1=\frac{a_n-a_{n+1}}{a_{n+1}}\le a_n-a_{n+1}$，比较收敛。
+
+### 24
+
+（考研题）设 $0<a_n<\frac{\pi}{2}$，$0<b_n<\frac{\pi}{2}$，$\sum_{n=1}^{\infty}b_n$ 收敛，$\cos a_n-a_n=\cos b_n$，证明：（1）$\lim_{n\to\infty}a_n=0$；（2）$\sum_{n=1}^{\infty}\frac{a_n}{b_n}$ 收敛。
+
+
+
+参考解答： 两结论均成立（见解析）。
+
+（1）$a_n=\cos a_n-\cos b_n>0$ 得 $0<a_n<b_n$，夹逼得极限为零。（2）和差化积得 $a_n< b_n^2$，故 $0<\frac{a_n}{b_n}<b_n$，比较收敛。
+
+### 25
+
+判断命题是否正确：若正项级数 $\sum_{n=1}^{\infty}a_n$ 收敛，则级数 $\sum_{n=1}^{\infty}\frac{a_n}{n}$ 和 $\sum_{n=1}^{\infty}(-1)^n\frac{\sqrt{a_{2n}}}{\sqrt[3]{n^2+1}}$ 收敛。
+
+
+
+参考解答： 正确（见解析）。
+
+$0\le\frac{a_n}{n}\le a_n$，比较得 $\sum\frac{a_n}{n}$ 收敛；$|(-1)^n\frac{\sqrt{a_{2n}}}{\sqrt[3]{n^2+1}}|\le\frac12(a_{2n}+\frac{1}{(n^2+1)^{2/3}})$，比较得绝对收敛。
+
+### 26
+
+判断命题是否正确：若 $a_n\sim\frac1n$（$n\to\infty$），则交错级数 $\sum_{n=1}^{\infty}(-1)^na_n$ 收敛。
+
+
+
+参考解答： 错误，反例：$a_n=\frac1n+(-1)^n\frac{1}{n\ln n}$（$n\ge3$）。
+
+此时 $(-1)^na_n=\frac{(-1)^n}{n}+\frac{1}{n\ln n}$，前者收敛而后者发散，故交错级数发散。不变号级数的比较法对变号级数不成立。
+
+### 27
+
+判断命题是否正确：若 $\sum_{n=1}^{\infty}u_n$ 收敛，则 $\sum_{n=1}^{\infty}(-1)^n\frac{u_n}{n}$ 收敛。
+
+
+
+参考解答： 错误，反例：$u_n=\frac{(-1)^n}{\ln n}$（$n\ge2$）。
+
+$\sum u_n$ 由莱布尼茨判别法收敛，但 $\sum(-1)^n\frac{u_n}{n}=\sum\frac{1}{n\ln n}$ 发散。
+
+### 28
+
+求无穷级数 $\sum_{n=1}^{\infty}\frac{1}{n!(n+2)}$ 之和。
+
+
+
+参考解答： $\frac12$。
+
+$\frac{1}{n!(n+2)}=\frac{1}{(n+1)!}-\frac{1}{(n+2)!}$，裂项求和得 $\frac{1}{2!}=\frac12$。
+
+### 29
+
+求 $\sum_{n=1}^{\infty}\arctan\frac{1}{n^2+n+1}$ 之和。
+
+
+
+参考解答： $\frac{\pi}{4}$。
+
+$\arctan\frac{1}{n^2+n+1}=\arctan(n+1)-\arctan n$，裂项求和得 $\frac{\pi}{2}-\frac{\pi}{4}=\frac{\pi}{4}$。
+
+### 30
+
+判别级数 $\sum_{n=1}^{\infty}\frac{1}{a^{\ln n}}$（$a>0$）的敛散性。
+
+
+
+参考解答： $0<a\le e$ 时发散，$a>e$ 时收敛。
+
+$a^{\ln n}=n^{\ln a}$，$u_n=\frac{1}{n^{\ln a}}$，由 $p$ 级数敛散性（$\ln a>1$ 即 $a>e$）得结论。
+
+### 31
+
+判别级数 $\sum_{n=1}^{\infty}\frac{1}{n^{\ln n}}$ 的敛散性。
+
+
+
+参考解答： 收敛。
+
+$n\ge3$ 时 $\ln n\ge\ln3>1$，$0<u_n<\frac{1}{n^{\ln3}}$，比较收敛。
+
+### 32
+
+判别级数 $\sum_{n=2}^{\infty}\frac{n^{\ln n}}{\ln^nn}$ 的敛散性。
+
+
+
+参考解答： 收敛。
+
+$\sqrt[n]{u_n}=\frac{1}{\ln n}\exp\{\frac{\ln^2n}{n}\}\to0<1$，根值判别法知收敛。
+
+### 33
+
+设正项数列 $\{u_n\}$ 单减，且 $\sum_{n=1}^{\infty}(-1)^nu_n$ 发散，证明：$\sum_{n=1}^{\infty}(\frac{1}{u_n+1})^n$ 收敛。
+
+
+
+参考解答： 结论成立（见解析）。
+
+$\{u_n\}$ 单调递减有下界，极限 $u\ge0$；若 $u=0$ 则交错级数收敛，矛盾，故 $u>0$，根值 $\frac{1}{u+1}<1$，级数收敛。
+
+## 慕课单元测验
+
+### 1
+
+设 $f(x)=x^2$（$0\le x<1$），而正弦级数 $S(x)=\sum_{n=1}^{\infty}b_n\sin n\pi x$，其中 $b_n=2\int_0^1f(x)\sin n\pi x\,\mathrm dx$（$n=1,2,\cdots$），则 $S(-\frac12)=$（    ）。
+
+A. $\frac14$。
+
+B. $-\frac14$。
+
+C. $\frac12$。
+
+D. $-\frac12$。
+
+参考解答：B $-\frac14$。
+
+正弦级数对应奇延拓，$S(-\frac12)=-S(\frac12)=-\frac14$。
+
+### 2
+
+函数项级数 $\sum_{n=1}^{\infty}\frac{\sqrt n}{(x-2)^n}$ 的收敛区间是（    ）。
+
+A. $1<x<3$。
+
+B. $x<1$ 或 $x>3$。
+
+C. $x>1$。
+
+D. $x<1$。
+
+参考解答：B $x<1$ 或 $x>3$。
+
+根值判别：$|x-2|>1$ 时收敛；端点处通项不趋于零，发散。
+
+### 3
+
+设 $p_n=\frac{a_n+|a_n|}{2}$，$q_n=\frac{a_n-|a_n|}{2}$，$n=1,2,\cdots$，则下列命题中正确的是（    ）。
+
+A. 若 $\sum_{n=1}^{\infty}a_n$ 条件收敛，则 $\sum_{n=1}^{\infty}p_n$ 与 $\sum_{n=1}^{\infty}q_n$ 的敛散性都不定。
+
+B. 若 $\sum_{n=1}^{\infty}a_n$ 绝对收敛，则 $\sum_{n=1}^{\infty}p_n$ 与 $\sum_{n=1}^{\infty}q_n$ 的敛散性都不定。
+
+C. 若 $\sum_{n=1}^{\infty}a_n$ 条件收敛，则 $\sum_{n=1}^{\infty}p_n$ 与 $\sum_{n=1}^{\infty}q_n$ 都收敛。
+
+D. 若 $\sum_{n=1}^{\infty}a_n$ 绝对收敛，则 $\sum_{n=1}^{\infty}p_n$ 与 $\sum_{n=1}^{\infty}q_n$ 都收敛。
+
+参考解答：D 若 $\sum_{n=1}^{\infty}a_n$ 绝对收敛，则 $\sum_{n=1}^{\infty}p_n$ 与 $\sum_{n=1}^{\infty}q_n$ 都收敛。
+
+$0\le p_n\le|a_n|$，$0\le-q_n\le|a_n|$，绝对收敛时比较得两者皆收敛；条件收敛时两者皆发散。
+
+### 4
+
+已知 $2+|x|=\frac52-\frac{4}{\pi^2}\sum_{n=1}^{\infty}\frac{1}{(2n-1)^2}\cos(2n-1)\pi x$（$-1\le x\le1$），则数项级数 $\sum_{n=1}^{\infty}\frac{1}{n^2}$ 的和等于（    ）。
+
+A. $\frac{\pi^2}{2}$。
+
+B. $\frac{\pi^2}{6}$。
+
+C. $\frac{\pi^2}{3}$。
+
+D. $\frac{\pi^2}{4}$。
+
+参考解答：B $\frac{\pi^2}{6}$。
+
+令 $x=1$ 得奇数项和 $\frac{\pi^2}{8}$；偶数项和为总和的 $\frac14$，解得 $\sum\frac{1}{n^2}=\frac{\pi^2}{6}$。
+
+### 5
+
+函数 $z=\arcsin\frac{1}{x^2+y^2}+\sqrt{1-x^2-y^2}$ 的定义域为（    ）。
+
+A. 圆周。
+
+B. 圆域。
+
+C. 一个点。
+
+D. 空集。
+
+参考解答：A 圆周。
+
+反正弦要求 $x^2+y^2\ge1$，根式要求 $x^2+y^2\le1$，故定义域为圆周 $x^2+y^2=1$。
+
+### 6
+
+设函数 $f(x,y)$ 在点 $(0,0)$ 附近有定义，且 $f_x'(0,0)=2$，$f_y'(0,0)=1$，则（    ）。
+
+A. 曲线 $\begin{cases}z=f(x,y)\\y=0\end{cases}$ 在点 $(0,0,f(0,0))$ 的切向量为 $(1,0,2)$。
+
+B. 曲线 $\begin{cases}z=f(x,y)\\y=0\end{cases}$ 在点 $(0,0,f(0,0))$ 的切向量为 $(2,0,1)$。
+
+C. $\mathrm df(0,0)=2\mathrm dx+\mathrm dy$。
+
+D. 曲面 $z=f(x,y)$ 在点 $(0,0,f(0,0))$ 的法向量为 $(2,1,1)$。
+
+参考解答：A 曲线 $\begin{cases}z=f(x,y)\\y=0\end{cases}$ 在点 $(0,0,f(0,0))$ 的切向量为 $(1,0,2)$。
+
+曲线以 $x$ 为参数，切向量为 $(1,0,f_x'(0,0))=(1,0,2)$。仅偏导存在不能断言可微，C 错；D 法向量应为 $(2,1,-1)$ 方向，错。
+
+### 7
+
+设 $\lim_{(x,y)\to(0,0)}\frac{f(x,y)-f(0,0)+2x-y}{\sqrt{x^2+y^2}}=0$，则 $f(x,y)$ 在点 $(0,0)$ 处（    ）。
+
+A. 可微。
+
+B. 不连续。
+
+C. 两个偏导数存在但不可微。
+
+D. 连续但两个偏导数不存在。
+
+参考解答：A 可微。
+
+$\Delta f=-2x+y+o(\rho)$，符合可微定义。
+
+### 8
+
+设 $f(x,y,z)$ 是 $k$ 次齐次函数，即 $f(tx,ty,tz)=t^kf(x,y,z)$，$t$ 为某一常数，则结论正确的是（    ）。
+
+A. $x\cdot\frac{\partial f}{\partial x}+y\cdot\frac{\partial f}{\partial y}+z\cdot\frac{\partial f}{\partial z}=kf(x,y,z)$。
+
+B. $x\cdot\frac{\partial f}{\partial x}+y\cdot\frac{\partial f}{\partial y}+z\cdot\frac{\partial f}{\partial z}=k^\lambda f(x,y,z)$。
+
+C. $x\cdot\frac{\partial f}{\partial x}+y\cdot\frac{\partial f}{\partial y}+z\cdot\frac{\partial f}{\partial z}=f(x,y,z)$。
+
+D. $x\cdot\frac{\partial f}{\partial x}+y\cdot\frac{\partial f}{\partial y}+z\cdot\frac{\partial f}{\partial z}=\lambda^kf(x,y,z)$。
+
+参考解答：A $x\cdot\frac{\partial f}{\partial x}+y\cdot\frac{\partial f}{\partial y}+z\cdot\frac{\partial f}{\partial z}=kf(x,y,z)$。
+
+齐次函数欧拉定理：对 $f(tx,ty,tz)=t^kf(x,y,z)$ 两边对 $t$ 求导并令 $t=1$ 即得。
+
+### 9
+
+设 $D$ 是由 $x+y=\frac12$，$x+y=1$ 及 $x=0$，$y=0$ 围成的平面区域，$I_1=\iint_D\ln^3(x+y)\,\mathrm dx\mathrm dy$，$I_2=\iint_D(x+y)^3\,\mathrm dx\mathrm dy$，$I_3=\iint_D\sin^3(x+y)\,\mathrm dx\mathrm dy$，则 $I_1$、$I_2$、$I_3$ 的大小顺序是（    ）。
+
+A. $I_3<I_1<I_2$。
+
+B. $I_1<I_3<I_2$。
+
+C. $I_3<I_2<I_1$。
+
+D. $I_1<I_2<I_3$。
+
+参考解答：B $I_1<I_3<I_2$。
+
+在 $D$ 上 $t=x+y\in[\frac12,1]$，$\ln^3t<0<\sin^3t<t^3$，积分保序得 $I_1<I_3<I_2$。
+
+### 10
+
+设区域 $\Omega_1=\{(x,y,z)|x^2+y^2+z^2\le a^2,z\ge0\}$，$\Omega_2=\{(x,y,z)|x^2+y^2+z^2\le a^2,x\ge0,y\ge0,z\ge0\}$，则（    ）。
+
+A. $\iiint_{\Omega_1}x\,\mathrm dV=4\iiint_{\Omega_2}x\,\mathrm dV$。
+
+B. $\iiint_{\Omega_1}y\,\mathrm dV=4\iiint_{\Omega_2}y\,\mathrm dV$。
+
+C. $\iiint_{\Omega_1}z\,\mathrm dV=4\iiint_{\Omega_2}z\,\mathrm dV$。
+
+D. $\iiint_{\Omega_1}xyz\,\mathrm dV=4\iiint_{\Omega_2}xyz\,\mathrm dV$。
+
+参考解答：C $\iiint_{\Omega_1}z\,\mathrm dV=4\iiint_{\Omega_2}z\,\mathrm dV$。
+
+$z$ 关于 $x,y$ 为偶函数，$\Omega_1$ 为 $\Omega_2$ 的 $4$ 倍，故 C 成立；A、B、D 左端均为零而右端非零。
+
+### 11
+
+设 $f(x)=\int_1^{x^2}\frac{\sin y}{y}\,\mathrm dy$，则 $\int_0^1x^3f(x)\,\mathrm dx$ 的值是（    ）。
+
+A. $(\sin1+\cos1)/4$。
+
+B. $(\cos1)/4$。
+
+C. $(\cos1-\sin1)/4$。
+
+D. $(\sin1)/4$。
+
+参考解答：C $(\cos1-\sin1)/4$。
+
+分部积分：$[\frac{x^4}{4}f]_0^1=0$，余项 $-\frac12\int_0^1x^3\sin x^2\,\mathrm dx=-\frac14\int_0^1t\sin t\,\mathrm dt=\frac{\cos1-\sin1}{4}$。
+
+### 12
+
+设 $f(x)$ 为连续函数，则累次积分 $\int_0^a\mathrm dx\int_0^xf(x)f(y)\,\mathrm dy$ 可化为（    ）。
+
+A. $(\int_0^af(x)\,\mathrm dx)^2$。
+
+B. $\frac12\int_0^af^2(x)\,\mathrm dx$。
+
+C. $\frac12(\int_0^af(x)\,\mathrm dx)^2$。
+
+D. $\int_0^af^2(x)\,\mathrm dx$。
+
+参考解答：C $\frac12(\int_0^af(x)\,\mathrm dx)^2$。
+
+积分区域为正方形一半，由对称性得正方形上积分的一半。
+
+### 13
+
+设 $f(x)$ 是连续奇函数，$g(x)$ 是连续偶函数，区域 $D=\{(x,y)|0\le x\le1,-\sqrt x\le y\le\sqrt x\}$，则正确的（    ）。
+
+A. $\iint_Df(x)g(y)\,\mathrm dx\mathrm dy=0$。
+
+B. $\iint_D[f(x)+g(y)]\,\mathrm dx\mathrm dy=0$。
+
+C. $\iint_Df(y)g(x)\,\mathrm dx\mathrm dy=0$。
+
+D. $\iint_D[f(y)+g(x)]\,\mathrm dx\mathrm dy=0$。
+
+参考解答：C $\iint_Df(y)g(x)\,\mathrm dx\mathrm dy=0$。
+
+$D$ 关于 $x$ 轴对称，$f(y)$ 关于 $y$ 为奇函数，$g(x)$ 关于 $y$ 为偶函数，故乘积积分为零。
+
+校对记录：原题选项前有多余的字母前缀（录入错误），转写时已去掉。
+
+### 14
+
+设有向曲线 $L:y=1-x^3$ 以 $(-1,2)$ 为起点，以 $(2,-7)$ 为终点，求曲线积分 $\int_L2y\,\mathrm dx+(1-x)\,\mathrm dy=$（    ）。
+
+A. $1/2$。
+
+B. $1/4$。
+
+C. $3/4$。
+
+D. $1/3$。
+
+参考解答：C $3/4$。
+
+代入 $y=1-x^3$，$\mathrm dy=-3x^2\,\mathrm dx$，化为 $\int_{-1}^2(2-3x^2+x^3)\,\mathrm dx=\frac34$。
+
+### 15
+
+设圆周 $L$ 以 $(0,4,0)$ 为圆心，半径为 $2$，平行于 $xOz$ 平面，求第一型曲线积分 $\int_Lx^2y^2\,\mathrm ds=$（    ）。
+
+A. $48\pi$。
+
+B. $108\pi$。
+
+C. $8\pi$。
+
+D. $128\pi$。
+
+参考解答：D $128\pi$。
+
+在 $L$ 上 $y=4$，$x=2\cos t$，$\int_L16x^2\,\mathrm ds=16\int_0^{2\pi}4\cos^2t\cdot2\,\mathrm dt=128\pi$。
+
+校对记录：原题含有方向描述，出题注记说明第一型积分应去掉方向，按注记转写。
+
+### 16
+
+计算曲线积分 $\int_L(x^3+\sin y)\,\mathrm dx+(x\cos y+y^2)\,\mathrm dy$，其中有向曲线 $L$ 从原点沿曲线 $y=x^{3/2}$ 到点 $(1,1)$。
+
+A. $-\sin1-\frac{7}{12}$。
+
+B. $\sin1-\frac{7}{12}$。
+
+C. $\sin1+\frac{7}{12}$。
+
+D. $-\sin1+\frac{7}{12}$。
+
+参考解答：C $\sin1+\frac{7}{12}$。
+
+全微分式，原函数 $u=\frac{x^4}{4}+x\sin y+\frac{y^3}{3}$，代入端点得 $\sin1+\frac{7}{12}$。
+
+### 17
+
+求如下微分方程的通解 $(5x^4+3xy^2-y^3)\,\mathrm dx+(3x^2y-3xy^2+y^2)\,\mathrm dy=0$。
+
+A. $x^5+\frac32x^2y^2+xy^3+\frac13y^3=c$。
+
+B. $x^5+\frac32x^2y^2-xy^3-\frac13y^3=c$。
+
+C. $x^5-\frac32x^2y^2-xy^3+\frac13y^3=c$。
+
+D. $x^5+\frac32x^2y^2-xy^3+\frac13y^3=c$。
+
+参考解答：D $x^5+\frac32x^2y^2-xy^3+\frac13y^3=c$。
+
+全微分方程，原函数 $u=x^5+\frac32x^2y^2-xy^3+\frac13y^3$，验证 $u_x$、$u_y$ 与方程一致。
+
+### 18
+
+计算曲线积分 $\int_L(x^2-y)\,\mathrm dx-(x+\sin^2y)\,\mathrm dy$，其中有向曲线 $L$ 从原点沿曲线 $y=\sqrt{2x-x^2}$ 到点 $(1,1)$。
+
+A. $-\frac{\sin2}{4}-\frac76$。
+
+B. $\frac{\sin2}{4}+\frac76$。
+
+C. $-\frac{\sin2}{4}+\frac76$。
+
+D. $\frac{\sin2}{4}-\frac76$。
+
+参考解答：D $\frac{\sin2}{4}-\frac76$。
+
+$Q_x-P_y=0$ 为全微分式，原函数 $u=\frac{x^3}{3}-xy-\frac{y}{2}+\frac{\sin2y}{4}$，代入端点得 $\frac{\sin2}{4}-\frac76$。
+
+校对记录：原题中间为加号，出题注记订正为减号，按订正版转写。
+
+### 19
+
+计算曲面积分 $\iint_\Sigma(x^2+2xy)\,\mathrm dydz+yz\,\mathrm dzdx+(x^2+\sin y)\,\mathrm dxdy$，其中 $\Sigma$ 是 $x^2+y^2+\frac{z^2}{4}=1$（$z\ge0$）的上侧。
+
+A. $\pi/4$。
+
+B. $5\pi/4$。
+
+C. $\pi/5$。
+
+D. $-4\pi/5$。
+
+参考解答：B $5\pi/4$。
+
+散度 $2x+2y+z$，半椭球体积 $\frac{4\pi}{3}$，$\iiint z=\pi$；补底盘（下侧）贡献 $-\frac{\pi}{4}$，故结果为 $\frac{5\pi}{4}$。
+
+### 20
+
+计算曲面积分 $\iint_\Sigma xy\,\mathrm dydz-z\,\mathrm dzdx+y\,\mathrm dxdy$，其中 $\Sigma$ 是球面 $x^2+y^2+z^2=4$ 在第一卦限部分的内侧。
+
+A. $-16\pi/3$。
+
+B. $4\pi/3$。
+
+C. $16\pi/3$。
+
+D. $-4\pi/3$。
+
+参考解答：D $-4\pi/3$。
+
+散度 $y-z+1$，第一卦限 $\iiint y=\iiint z$ 相消，体积分为 $\frac{4\pi}{3}$；三坐标平面贡献相消为零；内侧取负得 $-\frac{4\pi}{3}$。
+
+### 21
+
+求曲面 $\mathbf r(u,v)=u\,\mathbf i+2v^2\,\mathbf j+(u^2+v)\,\mathbf k$ 在点 $(2,2,3)$ 处的切平面。
+
+A. $16x+y+4z=18$。
+
+B. $16x+y-4z=18$。
+
+C. $16x-y-4z=18$。
+
+D. $16x-y+4z=18$。
+
+参考解答：C $16x-y-4z=18$。
+
+点 $(2,2,3)$ 对应 $(u,v)=(2,-1)$，$\mathbf r_u=(1,0,4)$，$\mathbf r_v=(0,-4,1)$，法向量 $(16,-1,-4)$，即得切平面。
+
+### 22
+
+设向量场 $\mathbf F(x,y,z)=8x^2yz\,\mathbf i+5z\,\mathbf j-4xy\,\mathbf k$，有向曲线 $L$ 为 $\mathbf r(t)=t\,\mathbf i+t^2\,\mathbf j+t^3\,\mathbf k$，其中 $0\le t\le1$，求曲线积分 $\int_L\mathbf F\cdot\mathrm d\mathbf r=$（    ）。
+
+A. $1$。
+
+B. $3$。
+
+C. $4$。
+
+D. $2$。
+
+参考解答：A $1$。
+
+代入参数得 $\int_0^1(8t^7+10t^4-12t^5)\,\mathrm dt=1+2-2=1$。
+
+### 23
+
+设向量场 $\mathbf F(x,y,z)=xz\,\mathbf i-yz\,\mathbf k$，线段 $L$ 以 $(-1,2,0)$ 为起点，以 $(3,0,1)$ 为终点，求曲线积分 $\int_L\mathbf F\cdot\mathrm d\mathbf r=$（    ）。
+
+A. $4$。
+
+B. $2$。
+
+C. $1$。
+
+D. $3$。
+
+参考解答：D $3$。
+
+线段参数 $x=-1+4t$，$y=2-2t$，$z=t$，积分 $\int_0^1(18t^2-6t)\,\mathrm dt=3$。

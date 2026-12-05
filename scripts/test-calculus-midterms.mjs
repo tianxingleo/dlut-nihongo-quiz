@@ -14,12 +14,12 @@ const question = (year, n) =>
   papers.find((p) => p.year === year).questions.find((q) => q.number === n)
 
 test('source coverage and withholding are explicit; no omitted years or answer-only fragments', () => {
-  assert.equal(papers.length, 12)
+  assert.equal(papers.length, 34)
   assert.equal(
     papers.reduce((n, p) => n + p.questions.length, 0),
-    187,
+    465,
   )
-  assert.equal(banks.length, 186)
+  assert.equal(banks.length, 462)
   assert.equal(new Set(banks.map((q) => q.id)).size, banks.length)
   assert.ok(!banks.some((q) => q.id === question(2019, 11).id))
   for (const year of [2010, 2011, 2012, 2013, 2014, 2015, 2017, 2018, 2024, 2025])

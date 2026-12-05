@@ -71,4 +71,237 @@
     "ocrSnapshotSha256": "cf4dae5e1e7bddb429ec5b914a525c3eb0c91391552bc00b83e45f2d3dd6018f",
     "note": "PDF 原文件与 OCR 处理中间文件哈希不同；页图及文字须对照，禁止把 OCR 快照哈希标为原文件哈希。"
   }
+,
+    {
+      "bank": "c1f20dev-q",
+      "file": "2020级工科数学分析基础1-开发区A卷 (1).pdf",
+      "sha256": "e89e1d5a385b8bc0c7d0a763b6e26e0e9ab110a5171ea4c581b2f3de9588c714",
+      "pages": 3,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c1f20dev-a",
+      "file": "2020级工科数学分析基础1答案-开发区 (1).pdf",
+      "sha256": "408908430ce66b3f2d372c2f4dd666cf768787b06c2890252c055a7814f21022",
+      "pages": 2,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c1f20",
+      "file": "2020级上学期期末考试试题与答案.pdf",
+      "sha256": "6c24b8e75b90d86d6b94d3c3326646c83708468c9fd397101515dc20216a7678",
+      "pages": 5,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c1f21",
+      "file": "2021级上学期期末考试试题与答案.pdf",
+      "sha256": "d0680d90afddae4811cba52680e5a517c8db66dcdb3dbbacbc9400ab8e61ce57",
+      "pages": 5,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c1f22",
+      "file": "2022级上学期期末考试试题与答案.pdf",
+      "sha256": "4689c361fd8f94482b7a5486b4cd75de804c77c01a04c9279c2f0e8daee9a23b",
+      "pages": 7,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c1f22m",
+      "file": "2022级上学期期末考试试题与答案(缓补考).pdf",
+      "sha256": "6a8fe936caa870fb162a96717829481b3c1d8189378f2277935a3cba7ec9f285",
+      "pages": 6,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c1f23",
+      "file": "2023级上学期期末考试试题与答案.pdf",
+      "sha256": "613e73f23cc52dda41600e748256ae4df30926f642f4721769902159b90f51ee",
+      "pages": 7,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c1f24",
+      "file": "2024级上学期期末考试试题与答案.pdf",
+      "sha256": "e52ca661fca2d173230f270fb15867baac80fd85b3c477a949bf4c6167035b1d",
+      "pages": 6,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c1f25",
+      "file": "2025级上学期期末考试试题与答案.pdf",
+      "sha256": "ec091891e4e14588e114831520ef47df53ac9ab01e9842ae1586d543e69d8f57",
+      "pages": 6,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c1m19g-q",
+      "file": "2019期中工数A试题.pdf",
+      "sha256": "1981f7c3b4cf1d10ea68f48f3cf76a499a1afabc08af043d3c6aca9993d5e5c0",
+      "pages": 5,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c1m19g-a",
+      "file": "2019工数期中考试A答案.pdf",
+      "sha256": "466e224a7631da879573a80408f67192cc0427d7daf791e1343d84bd92c14433",
+      "pages": 5,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c2m18-q",
+      "file": "18-19-2期中微积分试题A.pdf",
+      "sha256": "d92e2fb589a90e9515a1088b2ecf705039eaeec5cd971159e800027ff2292bbb",
+      "pages": 6,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c2m18-a",
+      "file": "18-19-2期中答案.pdf",
+      "sha256": "27fb24a303d06ffe52963a2fb693ed1e5d49086123156556d462d3ca12841607",
+      "pages": 6,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c2m18g-q",
+      "file": "18-19-2期中工数试题A.pdf",
+      "sha256": "ea2734ed25bf7aa0b19cded1bf50841f849d1eb37faad66560511a021ed39941",
+      "pages": 6,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c2m18h-q",
+      "file": "18-19-2期中高数试题A.pdf",
+      "sha256": "4323fb811bb9514ae1f6d7f0b5e42fa870ec677fe76336fa34d78123d8bab3dd",
+      "pages": 6,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c2m24",
+      "file": "期中24-25-2.pdf",
+      "sha256": "6c76c57dcc29804ba41ad6277a2408604302d9fc19f3fc04503f134a4dc2cc65",
+      "pages": 7,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c2m25",
+      "file": "2025-2026-2-微积分2-期中试题A（含答案）.pdf",
+      "sha256": "f17987215674f7fc0682d40a00803c7e721a54ce0910f91bfe4ac68de947d803",
+      "pages": 7,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c2f15",
+      "file": "15-16工数试卷(下).pdf",
+      "sha256": "542bdd726f070e846a7671d3cdae47688549aa5b0a4ad080f2e967808053e797",
+      "pages": 6,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "c2f24",
+      "file": "24-25-2微积分+期末试题A卷-答案.pdf",
+      "sha256": "4c5c0b9c436f0ae7133660a42005791551b66d9f2df62a0c50621b5abc8933cc",
+      "pages": 6,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "ex0419",
+      "file": "7. 练习题0419.pdf",
+      "sha256": "a117eafc85db927725823f6bd9d206b0f803783093c893f37b0a60d85b34d9a1",
+      "pages": 2,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "exref",
+      "file": "5.习题课课件中练习题参考答案.pdf",
+      "sha256": "98efc08737bfd247f78d33b371b148fd3e9c29f52991b8a702def1c72224ebea",
+      "pages": 2,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "ex2b",
+      "file": "5.2B习题选解.pdf",
+      "sha256": "c3e11ed2766eea80f4cb2579dfd8a9a76ae5b386f99e6c3493f37afe0abb7263",
+      "pages": 4,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "exs1",
+      "file": "5.级数习题课_1.pdf",
+      "sha256": "ae330b2c03e8572a59bc4ac4ad9900266daf75b2a0113a0965987adbf9b113fb",
+      "pages": 3,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；人工对照页图转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "mooc5",
+      "file": "第五章-2.png",
+      "sha256": "9182183248fb6542365ccea61a51a0dc12ebb5f40138e58bf5494f1d143204d4",
+      "pages": 1,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；单元测验长截图人工转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "mooc7",
+      "file": "第七章-2.png",
+      "sha256": "3f4391ee452264d2065cda8693f89400a5a4598e107a32912ee2189164ec9322",
+      "pages": 1,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；单元测验长截图人工转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "mooc81",
+      "file": "第八章-1.png",
+      "sha256": "ac0736136d1a5cb420cdf2f691792f79af863c0260adb42918c07fc1cb078605",
+      "pages": 1,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；单元测验长截图人工转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "mooc82",
+      "file": "第八章-2.png",
+      "sha256": "e086b9267cfa3e2406cc18be09d2e657ba46143c7351cb01e55aaa5604016f09",
+      "pages": 1,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；单元测验长截图人工转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "mooc91",
+      "file": "第九章-1.png",
+      "sha256": "ccb1d2928ca6201f943e5b0b227745f683661d9f6dc80dddb5267328bafd4c66",
+      "pages": 1,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；单元测验长截图人工转写，无 OCR 中间文件。"
+    },
+    {
+      "bank": "mooc92",
+      "file": "第九章-2.png",
+      "sha256": "882fb9ec440b43d5977242473f82339d5644fd61b4f21236cb2148f31a5676cc",
+      "pages": 1,
+      "ocrSnapshotSha256": "",
+      "note": "网盘补充卷来源；单元测验长截图人工转写，无 OCR 中间文件。"
+    }
 ]

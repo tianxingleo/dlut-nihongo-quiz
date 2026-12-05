@@ -17,9 +17,13 @@ const report = {
   papers: [],
 }
 let markdown =
-  '# 微积分1期中试卷校对归档\n\n依据试题与参考答案配对整理。以下为 AI 复核稿；更正和暂缓题均保留记录。\n'
+  '# 微积分试卷校对归档\n\n依据试题与参考答案配对整理。以下为 AI 复核稿；更正和暂缓题均保留记录。\n'
 for (const paper of papers) {
-  const title = `${paper.year}年期中${paper.year === 2016 ? '（含原文件中的替换题）' : ''}`
+  // 老卷只有 year：沿用原来的「某年期中」标题与分组；新卷自带 groupTitle/groupId
+  //（期末/习题/慕课不能再叫期中，同年多卷也不能再并进同一组）。
+  const title =
+    paper.groupTitle || `${paper.year}年期中${paper.year === 2016 ? '（含原文件中的替换题）' : ''}`
+  const groupId = paper.groupId || `${paper.category}-${paper.year}`
   const published = []
   markdown += `\n## ${title}\n`
   for (const q of paper.questions) {
@@ -48,7 +52,7 @@ for (const paper of papers) {
     published.push({
       id: q.id,
       category: paper.category,
-      groupId: `${paper.category}-${paper.year}`,
+      groupId: groupId,
       groupTitle: title,
       numberInGroup: q.number,
       stem: q.stem,
