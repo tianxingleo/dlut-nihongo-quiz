@@ -182,7 +182,14 @@ describe('ENTRIES config', () => {
     expect(math.papers).not.toContain('math-1')
     expect(math.papers).not.toContain('math-2')
     const calculus2 = findEntry('calculus2')!
-    expect(calculus2.papers).toEqual(['math-1', 'math-2'])
+    expect(calculus2.papers).toEqual([
+      'math-1',
+      'math-2',
+      'calculus2-midterm',
+      'calculus2-final',
+      'calculus2-exercise',
+      'calculus2-mooc',
+    ])
     expect(calculus2.notes?.map((n) => n.route)).toContain('/calculus-notes')
     expect(entryOfCategory('sophomore-arch-ruanguo')?.key).toBe('computer-organization')
     // 人工智能基础在云盘 03 大三下；军事理论在 00 与 01 下各有一份，归大一
@@ -208,6 +215,16 @@ describe('ENTRIES config', () => {
       'freshman-circuit': '01',
       'freshman-discrete-1': '01',
       'freshman-linear-algebra': '01',
+      'freshman-complex-function': '01',
+      'freshman-ai-intro': '01',
+      'freshman-smart-hardware': '01',
+      'freshman-analog-digital': '01',
+      'freshman-chemistry': '01',
+      'freshman-english-1': '01',
+      'freshman-english-2': '01',
+      'freshman-thermology': '01',
+      'freshman-ic-intro': '01',
+      'freshman-c-programming': '01',
       // 02 大二基础必修课程
       'sophomore-os': '02',
       'sophomore-network': '02',
@@ -239,14 +256,44 @@ describe('ENTRIES config', () => {
       'junior-adv-stats': '03',
       'junior-xi-thought': '03',
       'junior-ic-packaging': '03',
+      'junior-protocol-stack': '03',
+      'junior-semiconductor-device': '03',
       // 00 公共基础通识课程
       party: '00',
       creativity: '00',
       'general-video': '00',
       'general-econ': '00',
+      'general-cosmos': '00',
+      'general-pop-music': '00',
+      'general-art-philosophy': '00',
+      // 04/06/08 专业选修与凌水课程：站上无对应年级，归选修与通识课（general）
+      'general-software-testing': '04',
+      'general-analog-ic': '06',
+      'general-digital-ic': '06',
+      'general-power-device': '06',
+      'general-ai': '08',
+      'general-computational-intelligence': '08',
+      'general-advanced-ds': '08',
+      'general-distributed-system': '08',
+      'general-lingshui-circuit-analog': '凌水',
+      'general-lingshui-integral-field': '凌水',
+      'general-lingshui-discrete': '凌水',
+      'general-lingshui-ds': '凌水',
+      'general-lingshui-logic': '凌水',
+      'general-lingshui-compiler': '凌水',
+      'general-lingshui-network': '凌水',
+      'general-lingshui-arch': '凌水',
+      'general-lingshui-physics-exp': '凌水',
     }
     // 阶段声明的网盘目录（stages.ts 的 source）以两位编号开头，如 01大一基础必修课程
-    const stageOfDir = Object.fromEntries(STAGES.map((s) => [s.source.slice(0, 2), s.key]))
+    const stageOfDir: Record<string, string> = {
+      ...Object.fromEntries(STAGES.map((s) => [s.source.slice(0, 2), s.key])),
+      // 选修分区与凌水校区在站上都归 general
+      '04': 'general',
+      '06': 'general',
+      '08': 'general',
+      凌水: 'general',
+    }
     for (const entry of ENTRIES) {
       // 云盘里没有的课（下面单独点名）没有目录可对
       if (!(entry.key in cloudDir)) continue
@@ -268,7 +315,7 @@ describe('ENTRIES config', () => {
     })
     expect(entryTarget(findEntry('jp-3')!)).toBe('/jp-3')
     expect(entryTarget(findEntry('physics1')!)).toBe('/physics1')
-    expect(entryTarget(findEntry('digital-circuit')!)).toBe('/digital-circuit-notes')
+    expect(entryTarget(findEntry('digital-circuit')!)).toBe('/digital-circuit')
     const japanese2 = findEntry('japanese2-exams')!
     expect(visibleNotes(japanese2, false)).toHaveLength(0)
     expect(visibleNotes(japanese2, true)).toHaveLength(1)

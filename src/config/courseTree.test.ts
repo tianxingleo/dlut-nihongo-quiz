@@ -51,6 +51,26 @@ describe('COURSE_TREE config', () => {
       ['creativity', '创造性思维与创新方法'],
       ['general-video', '影视鉴赏'],
       ['general-econ', '经济学原理'],
+      ['general-cosmos', '从爱因斯坦到霍金的宇宙'],
+      ['general-pop-music', '从草根到殿堂：流行音乐导论'],
+      ['general-art-philosophy', '艺术哲学_美是如何诞生的'],
+      ['general-software-testing', '软件测试与质量保证'],
+      ['general-analog-ic', '模拟集成电路设计'],
+      ['general-digital-ic', '数字集成电路设计'],
+      ['general-power-device', '半导体功率器件'],
+      ['general-ai', '人工智能'],
+      ['general-computational-intelligence', '计算智能'],
+      ['general-advanced-ds', '高级数据结构与算法'],
+      ['general-distributed-system', '分布式系统'],
+      ['general-lingshui-integral-field', '积分变换与场论（凌水）'],
+      ['general-lingshui-discrete', '离散数学（凌水）'],
+      ['general-lingshui-ds', '数据结构与算法（凌水）'],
+      ['general-lingshui-logic', '数字逻辑（凌水）'],
+      ['general-lingshui-compiler', '编译原理（凌水）'],
+      ['general-lingshui-network', '计算机网络（凌水）'],
+      ['general-lingshui-arch', '计算机组成原理（凌水）'],
+      ['general-lingshui-physics-exp', '大学物理实验2（凌水）'],
+      ['general-lingshui-circuit-analog', '电路与模拟电子技术（凌水）'],
     ])
     expect(outline(['freshman'])).toEqual([
       ['freshman/major', '专业课'],
@@ -65,7 +85,10 @@ describe('COURSE_TREE config', () => {
       ['sophomore/major/hardware', '硬件'],
     ])
     const courses = (path: string) => dirNode(path.split('/'))?.children?.map((n) => n.key)
-    expect(courses('freshman/major/hardware')).toEqual(['digital-circuit'])
+    expect(courses('freshman/major/hardware')).toEqual([
+      'digital-circuit',
+      'freshman-analog-digital',
+    ])
     expect(courses('sophomore/major/software')).toEqual([
       'sophomore-os',
       'sophomore-network',
@@ -110,10 +133,14 @@ describe('COURSE_TREE config', () => {
       'junior-se',
       'junior-compiler',
       'junior-adv-stats',
+      'junior-protocol-stack',
     ])
-    expect(courses('junior/major/hardware')).toEqual(['junior-ic-packaging'])
+    expect(courses('junior/major/hardware')).toEqual([
+      'junior-ic-packaging',
+      'junior-semiconductor-device',
+    ])
     expect(courses('junior/ideology')).toEqual(['junior-xi-thought'])
-    // 大一基础课：新入库的电路、离散1、线代排在原有三门之后
+    // 大一基础课：新入库的排在原有三门之后
     expect(courses('freshman/basic')).toEqual([
       'math',
       'calculus2',
@@ -121,6 +148,21 @@ describe('COURSE_TREE config', () => {
       'freshman-circuit',
       'freshman-discrete-1',
       'freshman-linear-algebra',
+      'freshman-complex-function',
+      'freshman-ai-intro',
+      'freshman-smart-hardware',
+      'freshman-chemistry',
+      'freshman-thermology',
+      'freshman-ic-intro',
+      'freshman-c-programming',
+    ])
+    // 大一语言课：综日1/综日2/听说之后是大学英语1/2
+    expect(courses('freshman/language')).toEqual([
+      'japanese1',
+      'japanese2-exams',
+      'listening-speaking',
+      'freshman-english-1',
+      'freshman-english-2',
     ])
   })
 
@@ -243,7 +285,15 @@ describe('COURSE_TREE config', () => {
     expect(folder?.key).toBe('words')
     expect(folder?.type).toBe('group')
     expect(folder?.label).toBe('单词')
-    expect(folder?.children?.map((n) => n.category)).toEqual(entry.papers)
+    expect(folder?.children?.map((n) => n.category)).toEqual([
+      'japanese1-midterm',
+      'japanese1-final',
+    ])
+    // 标准习题集另起一个文件夹，不跟单词混在一起
+    const workbook = course?.children?.[1]
+    expect(workbook?.key).toBe('workbook')
+    expect(workbook?.label).toBe('习题集')
+    expect(workbook?.children?.map((n) => n.category)).toEqual(['japanese1-workbook'])
   })
 
   it('japanese2-exams splits japanese2 into word and grammar leaves', () => {

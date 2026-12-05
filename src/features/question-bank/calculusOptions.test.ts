@@ -10,6 +10,7 @@ it('preserves printed option letters when loading every calculus paper', async (
     (category) =>
       category.key.startsWith('math-') ||
       category.key.startsWith('calculus1-') ||
+      category.key.startsWith('calculus2-') ||
       category.key === '2019-a-7',
   )
   for (const paper of papers) {
