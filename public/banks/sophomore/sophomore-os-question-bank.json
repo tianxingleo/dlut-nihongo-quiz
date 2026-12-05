@@ -722,7 +722,7 @@
     "groupId": "sophomore-os-exam-2024",
     "groupTitle": "2024年期末B卷（软件）",
     "numberInGroup": 3,
-    "stem": "下图所示的为文件分配磁盘块的方法是（ ）[原卷附图：目录项指向索引块，索引块中登记了9、16、1、10、25、28等磁盘块号，另有两个空闲项]",
+    "stem": "下图所示的为文件分配磁盘块的方法是（ ）[原卷附图：目录项指向索引块，索引块中登记了9、16、1、10、25、28等磁盘块号，另有两个空闲项]\n![原卷附图](./banks/sophomore/img/sophomore-os/exam-2024-01.webp)",
     "options": [
       {
         "key": "A",
@@ -763,7 +763,7 @@
     "groupId": "sophomore-os-exam-2024",
     "groupTitle": "2024年期末B卷（软件）",
     "numberInGroup": 4,
-    "stem": "下图所示的目录结构为（ ）[原卷附图：根目录下有两个子目录，两个子目录共享同一个子目录和同一个文件，即存在指向同一节点的多条路径]",
+    "stem": "下图所示的目录结构为（ ）[原卷附图：根目录下有两个子目录，两个子目录共享同一个子目录和同一个文件，即存在指向同一节点的多条路径]\n![原卷附图](./banks/sophomore/img/sophomore-os/exam-2024-02.webp)",
     "options": [
       {
         "key": "A",
@@ -804,7 +804,7 @@
     "groupId": "sophomore-os-exam-2024",
     "groupTitle": "2024年期末B卷（软件）",
     "numberInGroup": 5,
-    "stem": "下图中的页引用表（page reference table）的工作集是（ ）[原卷附图：引用序列…26157775162341，t1指向其中的2，窗口Δ覆盖t1之前共10次引用]",
+    "stem": "下图中的页引用表（page reference table）的工作集是（ ）[原卷附图：引用序列…26157775162341，t1指向其中的2，窗口Δ覆盖t1之前共10次引用]\n![原卷附图](./banks/sophomore/img/sophomore-os/exam-2024-03.webp)",
     "options": [
       {
         "key": "A",
@@ -1912,7 +1912,7 @@
     "groupId": "sophomore-os-exam-2025",
     "groupTitle": "2025年期末B卷（软件）",
     "numberInGroup": 15,
-    "stem": "三、（10分）系统某时刻的资源分配图如下：[原卷附图：E78403988F0256F19BACA65CF9383DE9.png，图中R1至R5各有1个资源实例；分配关系为R1分配给P2、R2分配给P4、R3分配给P3、R4分配给P5、R5分配给P1；请求关系为P1请求R1、P2请求R2和R3、P3请求R4、P5请求R5，P4无未满足请求]\n（1）请构造资源分配情况的矩阵表示（计算Allocation，Request，Available）\n（2）请给出死锁检测的步骤，并确定是否有死锁。如果存在死锁，请指出参与死锁的进程集合。\n注意：需要给出详细分析过程，否则有丢分风险。",
+    "stem": "三、（10分）系统某时刻的资源分配图如下：[原卷附图：E78403988F0256F19BACA65CF9383DE9.png，图中R1至R5各有1个资源实例；分配关系为R1分配给P2、R2分配给P4、R3分配给P3、R4分配给P5、R5分配给P1；请求关系为P1请求R1、P2请求R2和R3、P3请求R4、P5请求R5，P4无未满足请求]\n![原卷附图](./banks/sophomore/img/sophomore-os/exam-2025-01.webp)\n（1）请构造资源分配情况的矩阵表示（计算Allocation，Request，Available）\n（2）请给出死锁检测的步骤，并确定是否有死锁。如果存在死锁，请指出参与死锁的进程集合。\n注意：需要给出详细分析过程，否则有丢分风险。",
     "options": [],
     "answerKey": "",
     "answerText": "（1）分配矩阵中P1至P5各占有一个资源，请求矩阵中P1请求R1、P2请求R2和R3、P3请求R4、P5请求R5，可用向量全零。（2）存在死锁，参与死锁的进程集合为{P1,P2,P3,P5}，P4可以顺利完成。",

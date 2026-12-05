@@ -30,7 +30,7 @@
     "groupId": "sophomore-discrete-2-set-01",
     "groupTitle": "习题集试卷一",
     "numberInGroup": 2,
-    "stem": "集合 $A$，$B$，$C$ 的文氏图中，阴影部分为仅属于 $B$ 的区域与仅属于 $C$ 的区域（两处均不含 $A$ 的部分）[原卷附图：试卷一文氏图]。阴影部分的集合表达式为＿＿＿。",
+    "stem": "集合 $A$，$B$，$C$ 的文氏图中，阴影部分为仅属于 $B$ 的区域与仅属于 $C$ 的区域（两处均不含 $A$ 的部分）[原卷附图：试卷一文氏图]。阴影部分的集合表达式为＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-01.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$(B \\oplus C) - A$",
@@ -130,7 +130,7 @@
     "groupId": "sophomore-discrete-2-set-01",
     "groupTitle": "习题集试卷一",
     "numberInGroup": 6,
-    "stem": "设 $A = \\{1,2,3,4\\}$，$A$ 上关系 $R = \\{\\langle 1,2 \\rangle, \\langle 2,1 \\rangle, \\langle 2,3 \\rangle, \\langle 3,4 \\rangle\\}$（由原卷关系图读出，图中有边 $1 \\to 2$，$2 \\to 1$，$2 \\to 3$，$3 \\to 4$）[原卷附图：试卷一关系图]，则 $R^2 =$＿＿＿。",
+    "stem": "设 $A = \\{1,2,3,4\\}$，$A$ 上关系 $R = \\{\\langle 1,2 \\rangle, \\langle 2,1 \\rangle, \\langle 2,3 \\rangle, \\langle 3,4 \\rangle\\}$（由原卷关系图读出，图中有边 $1 \\to 2$，$2 \\to 1$，$2 \\to 3$，$3 \\to 4$）[原卷附图：试卷一关系图]，则 $R^2 =$＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-02.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$\\{\\langle 1,1 \\rangle, \\langle 1,3 \\rangle, \\langle 2,2 \\rangle, \\langle 2,4 \\rangle\\}$",
@@ -155,7 +155,7 @@
     "groupId": "sophomore-discrete-2-set-01",
     "groupTitle": "习题集试卷一",
     "numberInGroup": 7,
-    "stem": "设 $A = \\{a,b,c,d\\}$，其上偏序关系 $R$ 的哈斯图为菱形：$a$ 在最下，$b$ 与 $c$ 在中间层，$d$ 在最上[原卷附图：试卷一哈斯图]，则 $R =$＿＿＿。",
+    "stem": "设 $A = \\{a,b,c,d\\}$，其上偏序关系 $R$ 的哈斯图为菱形：$a$ 在最下，$b$ 与 $c$ 在中间层，$d$ 在最上[原卷附图：试卷一哈斯图]，则 $R =$＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-03.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$\\{\\langle a,b \\rangle, \\langle a,c \\rangle, \\langle a,d \\rangle, \\langle b,d \\rangle, \\langle c,d \\rangle\\} \\cup I_A$",
@@ -180,7 +180,7 @@
     "groupId": "sophomore-discrete-2-set-01",
     "groupTitle": "习题集试卷一",
     "numberInGroup": 8,
-    "stem": "无向图 $G$ 的顶点为 $a, b, c, d, e$，边为 $ac, ad, bc, cd, de$（$a$ 在顶部连 $c, d$；$b$ 在左侧连 $c$；$c, d$ 在底部相连；$e$ 在右侧连 $d$）[原卷附图：试卷一无向图]，则 $G$ 的补图为＿＿＿。",
+    "stem": "无向图 $G$ 的顶点为 $a, b, c, d, e$，边为 $ac, ad, bc, cd, de$（$a$ 在顶部连 $c, d$；$b$ 在左侧连 $c$；$c, d$ 在底部相连；$e$ 在右侧连 $d$）[原卷附图：试卷一无向图]，则 $G$ 的补图为＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-04.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "补图顶点仍为 $a,b,c,d,e$，边为 $ab, ae, bd, be, ce$",
@@ -230,7 +230,7 @@
     "groupId": "sophomore-discrete-2-set-01",
     "groupTitle": "习题集试卷一",
     "numberInGroup": 10,
-    "stem": "下图所示的三个偏序集(a)(b)(c)中：(a)为菱形下方再悬挂一个与左右两结点都相连的底结点；(b)为顶部带三分支、中部菱形、底部两结点交叉连接的复杂偏序集；(c)为立方体形八元偏序集[原卷附图：试卷一格判断三图]。其中是格的为＿＿＿。",
+    "stem": "下图所示的三个偏序集(a)(b)(c)中：(a)为菱形下方再悬挂一个与左右两结点都相连的底结点；(b)为顶部带三分支、中部菱形、底部两结点交叉连接的复杂偏序集；(c)为立方体形八元偏序集[原卷附图：试卷一格判断三图]。其中是格的为＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-05.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$c$",
@@ -462,7 +462,7 @@
     "groupId": "sophomore-discrete-2-set-01",
     "groupTitle": "习题集试卷一",
     "numberInGroup": 16,
-    "stem": "设 $A = \\{\\Phi, \\{1\\}, \\{1,3\\}, \\{1,2,3\\}\\}$，则 $A$ 上包含关系\"$\\subseteq$\"的哈斯图为（ ）。四个选项的图形分别为：A 为菱形；B 为带水平交叉边的菱形；C 为四结点垂直链；D 为带垂直连线的菱形[原卷附图：试卷一选择6哈斯图]。",
+    "stem": "设 $A = \\{\\Phi, \\{1\\}, \\{1,3\\}, \\{1,2,3\\}\\}$，则 $A$ 上包含关系\"$\\subseteq$\"的哈斯图为（ ）。四个选项的图形分别为：A 为菱形；B 为带水平交叉边的菱形；C 为四结点垂直链；D 为带垂直连线的菱形[原卷附图：试卷一选择6哈斯图]。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-06.webp)",
     "options": [
       {
         "key": "A",
@@ -544,7 +544,7 @@
     "groupId": "sophomore-discrete-2-set-01",
     "groupTitle": "习题集试卷一",
     "numberInGroup": 18,
-    "stem": "有向图顶点为 $v_1, v_2, v_3, v_4$，边为：$v_1$ 上的环，$v_1 \\to v_3$，$v_1 \\to v_4$，$v_2 \\to v_1$，$v_3 \\to v_2$，$v_4 \\to v_1$，$v_4 \\to v_3$[原卷附图：试卷一有向图]。图中从 $v_1$ 到 $v_3$ 长度为 $3$ 的通路有（ ）条。",
+    "stem": "有向图顶点为 $v_1, v_2, v_3, v_4$，边为：$v_1$ 上的环，$v_1 \\to v_3$，$v_1 \\to v_4$，$v_2 \\to v_1$，$v_3 \\to v_2$，$v_4 \\to v_1$，$v_4 \\to v_3$[原卷附图：试卷一有向图]。图中从 $v_1$ 到 $v_3$ 长度为 $3$ 的通路有（ ）条。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-07.webp)",
     "options": [
       {
         "key": "A",
@@ -585,7 +585,7 @@
     "groupId": "sophomore-discrete-2-set-01",
     "groupTitle": "习题集试卷一",
     "numberInGroup": 19,
-    "stem": "下图中既不是 Eular 图，也不是 Hamilton 图的图是（ ）。四个选项分别为：A 为三角形；B 为三角形与菱形共用一个顶点连接而成的图；C 为蝴蝶形图（左右两个三角形共用中间顶点）；D 为正方形加两条对角线（对角线交点为第五个顶点）[原卷附图：试卷一欧拉哈密顿四图]。",
+    "stem": "下图中既不是 Eular 图，也不是 Hamilton 图的图是（ ）。四个选项分别为：A 为三角形；B 为三角形与菱形共用一个顶点连接而成的图；C 为蝴蝶形图（左右两个三角形共用中间顶点）；D 为正方形加两条对角线（对角线交点为第五个顶点）[原卷附图：试卷一欧拉哈密顿四图]。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-08.webp)",
     "options": [
       {
         "key": "A",
@@ -817,7 +817,7 @@
     "groupId": "sophomore-discrete-2-set-01",
     "groupTitle": "习题集试卷一",
     "numberInGroup": 27,
-    "stem": "赋权无向图表示七个城市 $v_1, v_2, \\cdots, v_7$ 及它们之间直接通信线路造价，边权为：$v_1v_2 = 20$，$v_2v_3 = 15$，$v_3v_4 = 3$，$v_4v_5 = 17$，$v_5v_6 = 28$，$v_1v_6 = 23$，$v_1v_7 = 1$，$v_2v_7 = 4$，$v_3v_7 = 9$，$v_4v_7 = 16$，$v_5v_7 = 25$，$v_6v_7 = 36$[原卷附图：试卷一赋权图]。试给出一个设计方案，使得各城市之间能够通信而且总造价最小。（9分）",
+    "stem": "赋权无向图表示七个城市 $v_1, v_2, \\cdots, v_7$ 及它们之间直接通信线路造价，边权为：$v_1v_2 = 20$，$v_2v_3 = 15$，$v_3v_4 = 3$，$v_4v_5 = 17$，$v_5v_6 = 28$，$v_1v_6 = 23$，$v_1v_7 = 1$，$v_2v_7 = 4$，$v_3v_7 = 9$，$v_4v_7 = 16$，$v_5v_7 = 25$，$v_6v_7 = 36$[原卷附图：试卷一赋权图]。试给出一个设计方案，使得各城市之间能够通信而且总造价最小。（9分）\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-01-09.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "最小生成树取边 $v_1v_7, v_3v_4, v_2v_7, v_3v_7, v_4v_5, v_1v_6$，总造价 $C(T) = 1 + 3 + 4 + 9 + 17 + 23 = 57$",
@@ -1017,7 +1017,7 @@
     "groupId": "sophomore-discrete-2-set-02",
     "groupTitle": "习题集试卷二",
     "numberInGroup": 8,
-    "stem": "下面三个偏序格中：(A)为六结点非分配格（含五元子格）；(B)为菱形上方再加一个顶点的五结点格；(C)为菱形下方带三角底座的复杂格[原卷附图：试卷二分配格三图]。其中是分配格的是＿＿＿。",
+    "stem": "下面三个偏序格中：(A)为六结点非分配格（含五元子格）；(B)为菱形上方再加一个顶点的五结点格；(C)为菱形下方带三角底座的复杂格[原卷附图：试卷二分配格三图]。其中是分配格的是＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-02-01.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$B$",
@@ -1257,7 +1257,7 @@
     "groupId": "sophomore-discrete-2-set-02",
     "groupTitle": "习题集试卷二",
     "numberInGroup": 15,
-    "stem": "设 $S = \\{1,2,3\\}$，$S$ 上关系 $R$ 的关系图为：三个结点各有自环，另有边 $1 \\to 2$，$2 \\to 1$，$3 \\to 1$，$2 \\to 3$[原卷附图：试卷二关系图]。则 $R$ 具有（ ）性质。",
+    "stem": "设 $S = \\{1,2,3\\}$，$S$ 上关系 $R$ 的关系图为：三个结点各有自环，另有边 $1 \\to 2$，$2 \\to 1$，$3 \\to 1$，$2 \\to 3$[原卷附图：试卷二关系图]。则 $R$ 具有（ ）性质。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-02-02.webp)",
     "options": [
       {
         "key": "A",
@@ -1339,7 +1339,7 @@
     "groupId": "sophomore-discrete-2-set-02",
     "groupTitle": "习题集试卷二",
     "numberInGroup": 17,
-    "stem": "下面四个偏序集中：(A)为上下各两分支的对称树形（顶部两元无上界）；(B)为立方体形八元偏序集；(C)为菱形中部另有一个与左右两元相连但和底元不可比的中点；(D)为六元偏序集且上层两元经交叉边有两个极大下界[原卷附图：试卷二格判断四图]。其中（ ）能构成格。",
+    "stem": "下面四个偏序集中：(A)为上下各两分支的对称树形（顶部两元无上界）；(B)为立方体形八元偏序集；(C)为菱形中部另有一个与左右两元相连但和底元不可比的中点；(D)为六元偏序集且上层两元经交叉边有两个极大下界[原卷附图：试卷二格判断四图]。其中（ ）能构成格。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-02-03.webp)",
     "options": [
       {
         "key": "A",
@@ -1380,7 +1380,7 @@
     "groupId": "sophomore-discrete-2-set-02",
     "groupTitle": "习题集试卷二",
     "numberInGroup": 18,
-    "stem": "有向图顶点为 $V_1, V_2, V_3, V_4$，边为：$V_1 \\to V_3$，$V_1 \\to V_2$，$V_2 \\to V_1$，$V_1 \\to V_4$，$V_2 \\to V_4$，$V_4 \\to V_3$[原卷附图：试卷二有向图]。从 $V_1$ 到 $V_4$ 长度为 $3$ 的道路有（ ）条。",
+    "stem": "有向图顶点为 $V_1, V_2, V_3, V_4$，边为：$V_1 \\to V_3$，$V_1 \\to V_2$，$V_2 \\to V_1$，$V_1 \\to V_4$，$V_2 \\to V_4$，$V_4 \\to V_3$[原卷附图：试卷二有向图]。从 $V_1$ 到 $V_4$ 长度为 $3$ 的道路有（ ）条。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-02-04.webp)",
     "options": [
       {
         "key": "A",
@@ -1421,7 +1421,7 @@
     "groupId": "sophomore-discrete-2-set-02",
     "groupTitle": "习题集试卷二",
     "numberInGroup": 19,
-    "stem": "在如下各图中（ ）是欧拉图。四个选项分别为：(A)外方框套内方框且角角相连的立方体图；(B)三方块横向拼接、上下各带三角顶点的全偶度图；(C)菱形加中线及两条重边曲线的多重图；(D)正方形加一条对角线（对角线中点为第五个顶点）[原卷附图：试卷二欧拉图四图]。",
+    "stem": "在如下各图中（ ）是欧拉图。四个选项分别为：(A)外方框套内方框且角角相连的立方体图；(B)三方块横向拼接、上下各带三角顶点的全偶度图；(C)菱形加中线及两条重边曲线的多重图；(D)正方形加一条对角线（对角线中点为第五个顶点）[原卷附图：试卷二欧拉图四图]。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-02-05.webp)",
     "options": [
       {
         "key": "A",
@@ -1730,7 +1730,7 @@
     "answerKey": "",
     "answerText": "$T = \\{\\langle 2,1 \\rangle, \\langle 3,1 \\rangle, \\langle 5,1 \\rangle, \\langle 4,2 \\rangle, \\langle 6,2 \\rangle, \\langle 6,3 \\rangle\\}$；关系图为 $6$ 个结点带上述 $6$ 条有向边（$2 \\to 1$，$3 \\to 1$，$5 \\to 1$，$4 \\to 2$，$6 \\to 2$，$6 \\to 3$）[原卷附图：试卷三关系图]；$T$ 具有反自反性与反对称性",
     "translation": "",
-    "explanation": "$x/y$ 为素数要求 $y$ 整除 $x$ 且商为素数：$2/1, 3/1, 5/1, 4/2, 6/2, 6/3$ 满足，其余皆不满足。$T$ 无自环故反自反；无互逆边对故反对称；$\\langle 6,3 \\rangle, \\langle 3,1 \\rangle \\in T$ 但 $\\langle 6,1 \\rangle \\notin T$（$6$ 非素数），故不传递。",
+    "explanation": "![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-03-01.webp)\n\n$x/y$ 为素数要求 $y$ 整除 $x$ 且商为素数：$2/1, 3/1, 5/1, 4/2, 6/2, 6/3$ 满足，其余皆不满足。$T$ 无自环故反自反；无互逆边对故反对称；$\\langle 6,3 \\rangle, \\langle 3,1 \\rangle \\in T$ 但 $\\langle 6,1 \\rangle \\notin T$（$6$ 非素数），故不传递。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2130,7 +2130,7 @@
     "groupId": "sophomore-discrete-2-set-03",
     "groupTitle": "习题集试卷三",
     "numberInGroup": 15,
-    "stem": "设 $S = \\{1,2,3\\}$，$R$ 为 $S$ 上的关系，其关系图为三个结点各带一个自环且无其他边[原卷附图：试卷三关系图]。则 $R$ 具有（ ）的性质。",
+    "stem": "设 $S = \\{1,2,3\\}$，$R$ 为 $S$ 上的关系，其关系图为三个结点各带一个自环且无其他边[原卷附图：试卷三关系图]。则 $R$ 具有（ ）的性质。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-03-02.webp)",
     "options": [
       {
         "key": "A",
@@ -3264,7 +3264,7 @@
     "groupId": "sophomore-discrete-2-set-05",
     "groupTitle": "习题集试卷五",
     "numberInGroup": 3,
-    "stem": "有向图顶点为 $v_1, v_2, v_3, v_4$（$v_1$ 左上，$v_4$ 右上，$v_2$ 左下，$v_3$ 右下），边为：$v_1 \\to v_4$，$v_1 \\to v_2$，$v_2 \\to v_1$，$v_1 \\to v_3$，$v_2 \\to v_3$，$v_3 \\to v_4$[原卷附图：试卷五有向图]。其中从 $v_1$ 到 $v_2$ 长度为 $2$ 的通路有＿＿＿条。",
+    "stem": "有向图顶点为 $v_1, v_2, v_3, v_4$（$v_1$ 左上，$v_4$ 右上，$v_2$ 左下，$v_3$ 右下），边为：$v_1 \\to v_4$，$v_1 \\to v_2$，$v_2 \\to v_1$，$v_1 \\to v_3$，$v_2 \\to v_3$，$v_3 \\to v_4$[原卷附图：试卷五有向图]。其中从 $v_1$ 到 $v_2$ 长度为 $2$ 的通路有＿＿＿条。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-05-01.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$0$",
@@ -3381,7 +3381,7 @@
     "groupId": "sophomore-discrete-2-set-05",
     "groupTitle": "习题集试卷五",
     "numberInGroup": 7,
-    "stem": "下图中是哈密顿图的为（多选）（ ）。四个选项分别为：(A) $3 \\times 3$ 网格加四条斜边（上中连左中、上中连右中、左中连下中、中连右下）；(B)屋形稠密图（顶部顶点连左、中、右及左下，底部交叉连接）；(C)大菱形格点图（上下左右四顶点加内部 $3 \\times 3$ 斜网格，共 $11$ 顶点）；(D)三方块横向拼接、上下各带三角顶点的十顶点图[原卷附图：试卷五哈密顿四图]。",
+    "stem": "下图中是哈密顿图的为（多选）（ ）。四个选项分别为：(A) $3 \\times 3$ 网格加四条斜边（上中连左中、上中连右中、左中连下中、中连右下）；(B)屋形稠密图（顶部顶点连左、中、右及左下，底部交叉连接）；(C)大菱形格点图（上下左右四顶点加内部 $3 \\times 3$ 斜网格，共 $11$ 顶点）；(D)三方块横向拼接、上下各带三角顶点的十顶点图[原卷附图：试卷五哈密顿四图]。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-05-02.webp)",
     "options": [
       {
         "key": "A",
@@ -3456,7 +3456,7 @@
     "groupId": "sophomore-discrete-2-set-05",
     "groupTitle": "习题集试卷五",
     "numberInGroup": 9,
-    "stem": "下列偏序集（ ）能构成格。四个选项分别为：(A)上下各两分支的对称树形；(B)菱形中部另有一个与左右两元相连但和底元不可比的中点；(C)四元菱形；(D)六元偏序集且上层两元经交叉边有两个极大下界[原卷附图：试卷五格判断四图]。",
+    "stem": "下列偏序集（ ）能构成格。四个选项分别为：(A)上下各两分支的对称树形；(B)菱形中部另有一个与左右两元相连但和底元不可比的中点；(C)四元菱形；(D)六元偏序集且上层两元经交叉边有两个极大下界[原卷附图：试卷五格判断四图]。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-05-03.webp)",
     "options": [
       {
         "key": "A",
@@ -3688,7 +3688,7 @@
     "groupId": "sophomore-discrete-2-set-05",
     "groupTitle": "习题集试卷五",
     "numberInGroup": 17,
-    "stem": "下图所示带权无向图顶点为 $A, B, C, D, E, F, G$，边权为：$AB = 30$，$AC = 50$，$BC = 19$，$BF = 40$，$BD = 6$，$CD = 12$，$CE = 10$，$DE = 23$，$DF = 35$，$EG = 20$，$FG = 8$[原卷附图：试卷五邮递员图]。求其中最优投递路线并求出投递路线长度（邮局在 $D$ 点）。",
+    "stem": "下图所示带权无向图顶点为 $A, B, C, D, E, F, G$，边权为：$AB = 30$，$AC = 50$，$BC = 19$，$BF = 40$，$BD = 6$，$CD = 12$，$CE = 10$，$DE = 23$，$DF = 35$，$EG = 20$，$FG = 8$[原卷附图：试卷五邮递员图]。求其中最优投递路线并求出投递路线长度（邮局在 $D$ 点）。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-05-04.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "奇度点为 $E$、$F$，加倍最短路 $EGF$（长 $28$），最优投递路线长 $281$，路线如下",
@@ -3788,7 +3788,7 @@
     "groupId": "sophomore-discrete-2-set-06",
     "groupTitle": "习题集试卷六",
     "numberInGroup": 4,
-    "stem": "格 $L$ 的哈斯图为：$e$ 在最上（最大元），$b, c, d$ 在中间层，$a$ 在中下层，$f$ 在最下（最小元）[原卷附图：试卷六格图]。则 $e$ 的补元是＿＿＿。",
+    "stem": "格 $L$ 的哈斯图为：$e$ 在最上（最大元），$b, c, d$ 在中间层，$a$ 在中下层，$f$ 在最下（最小元）[原卷附图：试卷六格图]。则 $e$ 的补元是＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-06-01.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$0$（即最小元 $f$）",
@@ -4127,7 +4127,7 @@
     "groupId": "sophomore-discrete-2-set-06",
     "groupTitle": "习题集试卷六",
     "numberInGroup": 15,
-    "stem": "赋权无向图表示七个城市 $v_1, v_2, \\cdots, v_7$ 及直接通信线路造价（单位：万元），边权为：$v_1v_2 = 20$，$v_2v_3 = 15$，$v_3v_4 = 3$，$v_4v_5 = 17$，$v_5v_6 = 28$，$v_1v_6 = 23$，$v_1v_7 = 1$，$v_2v_7 = 4$，$v_3v_7 = 9$，$v_4v_7 = 16$，$v_5v_7 = 25$，$v_6v_7 = 36$[原卷附图：试卷六赋权图]。试给出设计方案使各城市连通且总造价最小。（10分）",
+    "stem": "赋权无向图表示七个城市 $v_1, v_2, \\cdots, v_7$ 及直接通信线路造价（单位：万元），边权为：$v_1v_2 = 20$，$v_2v_3 = 15$，$v_3v_4 = 3$，$v_4v_5 = 17$，$v_5v_6 = 28$，$v_1v_6 = 23$，$v_1v_7 = 1$，$v_2v_7 = 4$，$v_3v_7 = 9$，$v_4v_7 = 16$，$v_5v_7 = 25$，$v_6v_7 = 36$[原卷附图：试卷六赋权图]。试给出设计方案使各城市连通且总造价最小。（10分）\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-06-02.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "最小生成树取边 $v_1v_7, v_2v_7, v_3v_7, v_3v_4, v_4v_5, v_1v_6$，总造价 $C(T) = 57$ 万元",
@@ -4359,7 +4359,7 @@
     "groupId": "sophomore-discrete-2-set-07",
     "groupTitle": "习题集试卷七",
     "numberInGroup": 8,
-    "stem": "下列图中是欧拉图的有（ ）。四个选项分别为：(A)左右两个菱形共用一个顶点连接而成的图；(B)左顶点连右侧三顶点、右侧三顶点间另有两组平行边的多重图；(C)外三角形套内三角形且对应顶点相连的图；(D)正方形加一条对角线[原卷附图：试卷七欧拉图四图]。",
+    "stem": "下列图中是欧拉图的有（ ）。四个选项分别为：(A)左右两个菱形共用一个顶点连接而成的图；(B)左顶点连右侧三顶点、右侧三顶点间另有两组平行边的多重图；(C)外三角形套内三角形且对应顶点相连的图；(D)正方形加一条对角线[原卷附图：试卷七欧拉图四图]。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-07-01.webp)",
     "options": [
       {
         "key": "A",
@@ -4541,7 +4541,7 @@
     "groupId": "sophomore-discrete-2-set-07",
     "groupTitle": "习题集试卷七",
     "numberInGroup": 14,
-    "stem": "带权无向图顶点为 $v_1, \\cdots, v_7$，边及权为：$v_1v_2 = 3$，$v_1v_7 = 3$，$v_1v_5 = 7$，$v_2v_3 = 2$，$v_2v_7 = 3$，$v_2v_6 = 1$，$v_2v_4 = 6$，$v_3v_7 = 3$，$v_3v_5 = 5$，$v_4v_5 = 1$，$v_5v_6 = 2$，$v_5v_7 = 1$[原卷附图：试卷七邮递员图]。求其中最优投递路线（邮局在 $v_1$ 点）。",
+    "stem": "带权无向图顶点为 $v_1, \\cdots, v_7$，边及权为：$v_1v_2 = 3$，$v_1v_7 = 3$，$v_1v_5 = 7$，$v_2v_3 = 2$，$v_2v_7 = 3$，$v_2v_6 = 1$，$v_2v_4 = 6$，$v_3v_7 = 3$，$v_3v_5 = 5$，$v_4v_5 = 1$，$v_5v_6 = 2$，$v_5v_7 = 1$[原卷附图：试卷七邮递员图]。求其中最优投递路线（邮局在 $v_1$ 点）。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-07-02.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "奇度点为 $v_1, v_2, v3, v_5$，最优配对加倍 $v_1v_7v_5$ 与 $v_2v_3$（增重 $6$），最优投递路线长 $43$，路线如下",
@@ -4641,7 +4641,7 @@
     "groupId": "sophomore-discrete-2-set-08",
     "groupTitle": "习题集试卷八",
     "numberInGroup": 2,
-    "stem": "有向图顶点为 $v_1, v_2, v_3, v_4$（$v_1$ 在上，$v_2$ 在左，$v_4$ 在右，$v_3$ 在下），边为：$v_1 \\to v_2$，$v_1 \\to v_4$，$v_2 \\to v_3$，$v_3 \\to v_2$，$v_2 \\to v_4$，$v_4 \\to v_2$，$v_4 \\to v_3$[原卷附图：试卷八有向图]。则其邻接矩阵 $A =$＿＿＿。",
+    "stem": "有向图顶点为 $v_1, v_2, v_3, v_4$（$v_1$ 在上，$v_2$ 在左，$v_4$ 在右，$v_3$ 在下），边为：$v_1 \\to v_2$，$v_1 \\to v_4$，$v_2 \\to v_3$，$v_3 \\to v_2$，$v_2 \\to v_4$，$v_4 \\to v_2$，$v_4 \\to v_3$[原卷附图：试卷八有向图]。则其邻接矩阵 $A =$＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-08-01.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$A = \\begin{pmatrix} 0 & 1 & 0 & 1 \\\\ 0 & 0 & 1 & 1 \\\\ 0 & 1 & 0 & 0 \\\\ 0 & 1 & 1 & 0 \\end{pmatrix}$",
@@ -4666,7 +4666,7 @@
     "groupId": "sophomore-discrete-2-set-08",
     "groupTitle": "习题集试卷八",
     "numberInGroup": 3,
-    "stem": "平面图 $G$ 为正方形加两条对角线（对角线交点不是顶点，即 $K_4$ 的平面画法）[原卷附图：试卷八平面图]。则 $G$ 的对偶图为＿＿＿。",
+    "stem": "平面图 $G$ 为正方形加两条对角线（对角线交点不是顶点，即 $K_4$ 的平面画法）[原卷附图：试卷八平面图]。则 $G$ 的对偶图为＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-08-02.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "对偶图为 $K_4$（$4$ 个顶点 $6$ 条边，每两个顶点相邻）",
@@ -4741,7 +4741,7 @@
     "groupId": "sophomore-discrete-2-set-08",
     "groupTitle": "习题集试卷八",
     "numberInGroup": 6,
-    "stem": "对图 $G$（左右两方块共用一条垂直边，右方块另有一条对角线，共 $6$ 顶点 $8$ 条边）[原卷附图：试卷八连通度图]，则连通度 $\\kappa(G)$、边连通度 $\\lambda(G)$、最小度 $\\delta(G)$ 分别为（ ）。",
+    "stem": "对图 $G$（左右两方块共用一条垂直边，右方块另有一条对角线，共 $6$ 顶点 $8$ 条边）[原卷附图：试卷八连通度图]，则连通度 $\\kappa(G)$、边连通度 $\\lambda(G)$、最小度 $\\delta(G)$ 分别为（ ）。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-08-03.webp)",
     "options": [
       {
         "key": "A",
@@ -5006,7 +5006,7 @@
     "groupId": "sophomore-discrete-2-set-08",
     "groupTitle": "习题集试卷八",
     "numberInGroup": 14,
-    "stem": "赋权无向图表示七个城市 $v_1, v_2, \\cdots, v_7$ 及直接通信线路造价，边权为：$v_1v_2 = 20$，$v_2v_3 = 15$，$v_3v_4 = 3$，$v_4v_5 = 17$，$v_5v_6 = 28$，$v_1v_6 = 23$，$v_1v_7 = 1$，$v_2v_7 = 4$，$v_3v_7 = 9$，$v_4v_7 = 16$，$v_5v_7 = 25$，$v_6v_7 = 36$[原卷附图：试卷八赋权图]。试给出设计方案使各城市连通且总造价最小。（10分）",
+    "stem": "赋权无向图表示七个城市 $v_1, v_2, \\cdots, v_7$ 及直接通信线路造价，边权为：$v_1v_2 = 20$，$v_2v_3 = 15$，$v_3v_4 = 3$，$v_4v_5 = 17$，$v_5v_6 = 28$，$v_1v_6 = 23$，$v_1v_7 = 1$，$v_2v_7 = 4$，$v_3v_7 = 9$，$v_4v_7 = 16$，$v_5v_7 = 25$，$v_6v_7 = 36$[原卷附图：试卷八赋权图]。试给出设计方案使各城市连通且总造价最小。（10分）\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-08-04.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "最小生成树取边 $v_1v_7, v_2v_7, v_3v_7, v_3v_4, v_4v_5, v_1v_6$，总造价 $C(T) = 57$",
@@ -5231,7 +5231,7 @@
     "groupId": "sophomore-discrete-2-set-09",
     "groupTitle": "习题集试卷九",
     "numberInGroup": 7,
-    "stem": "偏序集 $\\langle A, R_{\\le} \\rangle$ 的哈斯图为：$a$ 在最下；$b, c$ 在 $a$ 上层；$d, e$ 在 $b$ 上层；$f, g$ 在 $c$ 上层[原卷附图：试卷九哈斯图]。则 $R_{\\le} =$＿＿＿。",
+    "stem": "偏序集 $\\langle A, R_{\\le} \\rangle$ 的哈斯图为：$a$ 在最下；$b, c$ 在 $a$ 上层；$d, e$ 在 $b$ 上层；$f, g$ 在 $c$ 上层[原卷附图：试卷九哈斯图]。则 $R_{\\le} =$＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-09-01.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$\\{\\langle a,b \\rangle, \\langle a,d \\rangle, \\langle a,e \\rangle, \\langle b,d \\rangle, \\langle b,e \\rangle, \\langle a,c \\rangle, \\langle a,f \\rangle, \\langle a,g \\rangle, \\langle c,f \\rangle, \\langle c,g \\rangle\\}$（另含 $7$ 个自反对）",
@@ -5638,7 +5638,7 @@
     "groupId": "sophomore-discrete-2-set-09",
     "groupTitle": "习题集试卷九",
     "numberInGroup": 19,
-    "stem": "设 $r$ 为集合 $A$ 上的相容关系，其简化关系图为：左三角形 $x_1x_2x_3$、右三角形 $x_2x_4x_5$ 共用顶点 $x_2$，另有边 $x_3x_4$[原卷附图：试卷九相容图]。[I] $r$ 产生的最大相容类为（多选）（ ）。",
+    "stem": "设 $r$ 为集合 $A$ 上的相容关系，其简化关系图为：左三角形 $x_1x_2x_3$、右三角形 $x_2x_4x_5$ 共用顶点 $x_2$，另有边 $x_3x_4$[原卷附图：试卷九相容图]。[I] $r$ 产生的最大相容类为（多选）（ ）。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-09-02.webp)",
     "options": [
       {
         "key": "A",
@@ -5721,7 +5721,7 @@
     "groupId": "sophomore-discrete-2-set-09",
     "groupTitle": "习题集试卷九",
     "numberInGroup": 21,
-    "stem": "集合 $A = \\{1,2,3,4\\}$ 上的偏序关系图为：四结点各有自环，另有边 $1 \\to 2$，$3 \\to 1$，$3 \\to 2$，$3 \\to 4$，$1 \\to 4$[原卷附图：试卷九偏序图]。则它的哈斯图为（ ）。四个选项分别为：A 为 $3$ 在下、$1$ 居中、$2$ 与 $4$ 在上的 Y 形；B 为交叉形；C 为 $3$-$1$-$4$-$2$ 垂直链；D 为 $4$ 在下的 V 形[原卷附图：试卷九哈斯图选项]。",
+    "stem": "集合 $A = \\{1,2,3,4\\}$ 上的偏序关系图为：四结点各有自环，另有边 $1 \\to 2$，$3 \\to 1$，$3 \\to 2$，$3 \\to 4$，$1 \\to 4$[原卷附图：试卷九偏序图]。则它的哈斯图为（ ）。四个选项分别为：A 为 $3$ 在下、$1$ 居中、$2$ 与 $4$ 在上的 Y 形；B 为交叉形；C 为 $3$-$1$-$4$-$2$ 垂直链；D 为 $4$ 在下的 V 形[原卷附图：试卷九哈斯图选项]。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-09-03a.webp)\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-09-03b.webp)",
     "options": [
       {
         "key": "A",
@@ -7201,7 +7201,7 @@
     "groupId": "sophomore-discrete-2-set-11",
     "groupTitle": "习题集试卷十一",
     "numberInGroup": 18,
-    "stem": "集合 $A = \\{1,2,3,4\\}$ 上的偏序关系图为：四结点各有自环，另有边 $3 \\to 1$，$1 \\to 4$，$4 \\to 2$，$3 \\to 4$，$3 \\to 2$，$1 \\to 2$（全序 $3 < 1 < 4 < 2$）[原卷附图：卷十一偏序图]。则它的 Hass 图为（ ）。四个选项均为四结点垂直链：A 自下而上 $1,3,4,2$；B 自下而上 $2,1,4,3$；C 自下而上 $3,1,4,2$；D 自下而上 $4,3,2,1$。",
+    "stem": "集合 $A = \\{1,2,3,4\\}$ 上的偏序关系图为：四结点各有自环，另有边 $3 \\to 1$，$1 \\to 4$，$4 \\to 2$，$3 \\to 4$，$3 \\to 2$，$1 \\to 2$（全序 $3 < 1 < 4 < 2$）[原卷附图：卷十一偏序图]。则它的 Hass 图为（ ）。四个选项均为四结点垂直链：A 自下而上 $1,3,4,2$；B 自下而上 $2,1,4,3$；C 自下而上 $3,1,4,2$；D 自下而上 $4,3,2,1$。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-11-01.webp)",
     "options": [
       {
         "key": "A",
@@ -7242,7 +7242,7 @@
     "groupId": "sophomore-discrete-2-set-11",
     "groupTitle": "习题集试卷十一",
     "numberInGroup": 19,
-    "stem": "设集合 $A = \\{1,2,3,4,5\\}$ 上偏序关系的 Hass 图为：$1$ 在顶，$2, 3$ 在中层，$4$ 在 $2, 3$ 之下，$5$ 在 $3$ 之下（即 $4 < 2 < 1$，$4 < 3 < 1$，$5 < 3 < 1$）[原卷附图：卷十一哈斯图]。则子集 $B = \\{2,3,4\\}$ 的最大元（ ）；最小元（ ）；极大元（ ）；极小元（ ）；上界（ ）；上确界（ ）；下界（ ）；下确界（ ）。",
+    "stem": "设集合 $A = \\{1,2,3,4,5\\}$ 上偏序关系的 Hass 图为：$1$ 在顶，$2, 3$ 在中层，$4$ 在 $2, 3$ 之下，$5$ 在 $3$ 之下（即 $4 < 2 < 1$，$4 < 3 < 1$，$5 < 3 < 1$）[原卷附图：卷十一哈斯图]。则子集 $B = \\{2,3,4\\}$ 的最大元（ ）；最小元（ ）；极大元（ ）；极小元（ ）；上界（ ）；上确界（ ）；下界（ ）；下确界（ ）。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-11-02.webp)",
     "options": [
       {
         "key": "A",
@@ -8340,7 +8340,7 @@
     "answerKey": "",
     "answerText": "先证 $\\langle K, \\mid \\rangle$ 是分配格（Hass 图为八元布尔格，不含 $M_3$、$N_5$ 子格），再证每元有补元，证明如下",
     "translation": "",
-    "explanation": "（1）$\\langle K, \\mathrm{LCM}, \\mathrm{GCD}, ' \\rangle$ 是由格 $\\langle K, \\mid \\rangle$ 诱导的。$110 = 2 \\times 5 \\times 11$ 无平方因子，Hass 图为八元立方体（底层 $1$，中层 $2, 5, 11$ 与 $10, 22, 55$，顶层 $110$）[原卷附图：卷十二哈斯图]，不含与五元格 $M_3$、$N_5$ 同构的子格，故 $\\langle K, \\mid \\rangle$ 是分配格。（2）$\\forall x \\in K$，取 $x' = 110/x$，则 $\\mathrm{LCM}(x,x') = 110$，$\\mathrm{GCD}(x,x') = 1$（如 $22' = 5$，$\\mathrm{LCM}(22,5) = 110$，$\\mathrm{GCD}(22,5) = 1$），即每元有补元。故 $\\langle K, \\mathrm{LCM}, \\mathrm{GCD}, ' \\rangle$ 是有补分配格，即布尔代数。",
+    "explanation": "![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-12-01.webp)\n\n（1）$\\langle K, \\mathrm{LCM}, \\mathrm{GCD}, ' \\rangle$ 是由格 $\\langle K, \\mid \\rangle$ 诱导的。$110 = 2 \\times 5 \\times 11$ 无平方因子，Hass 图为八元立方体（底层 $1$，中层 $2, 5, 11$ 与 $10, 22, 55$，顶层 $110$）[原卷附图：卷十二哈斯图]，不含与五元格 $M_3$、$N_5$ 同构的子格，故 $\\langle K, \\mid \\rangle$ 是分配格。（2）$\\forall x \\in K$，取 $x' = 110/x$，则 $\\mathrm{LCM}(x,x') = 110$，$\\mathrm{GCD}(x,x') = 1$（如 $22' = 5$，$\\mathrm{LCM}(22,5) = 110$，$\\mathrm{GCD}(22,5) = 1$），即每元有补元。故 $\\langle K, \\mathrm{LCM}, \\mathrm{GCD}, ' \\rangle$ 是有补分配格，即布尔代数。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8460,7 +8460,7 @@
     "groupId": "sophomore-discrete-2-set-13",
     "groupTitle": "习题集试卷十三",
     "numberInGroup": 4,
-    "stem": "有向图顶点为 $v_1, v_2, v_3, v_4$，边为：$e_1: v_1 \\to v_2$，$e_2: v_1 \\to v_3$，$e_3: v_1 \\to v_4$，$e_4: v_3 \\to v_4$，$e_5: v_2 \\to v_3$[原卷附图：试卷十三有向图]。图的完全关联矩阵为＿＿＿。",
+    "stem": "有向图顶点为 $v_1, v_2, v_3, v_4$，边为：$e_1: v_1 \\to v_2$，$e_2: v_1 \\to v_3$，$e_3: v_1 \\to v_4$，$e_4: v_3 \\to v_4$，$e_5: v_2 \\to v_3$[原卷附图：试卷十三有向图]。图的完全关联矩阵为＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-13-01.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$\\begin{pmatrix} 1 & 1 & 1 & 0 & 0 \\\\ -1 & 0 & 0 & 0 & 1 \\\\ 0 & -1 & 0 & 1 & -1 \\\\ 0 & 0 & -1 & -1 & 0 \\end{pmatrix}$（行依次为 $v_1, v_2, v_3, v_4$，列依次为 $e_1, e_2, e_3, e_4, e_5$；起点记 $1$，终点记 $-1$）",
@@ -8981,7 +8981,7 @@
     "groupId": "sophomore-discrete-2-set-13",
     "groupTitle": "习题集试卷十三",
     "numberInGroup": 20,
-    "stem": "某年级共有 $9$ 门选修课程，期末考试前必须提前将这 $9$ 门课程考完，每人每天只在下午考一门课。若以课程表示结点，有一人同时选两门课程则这两点间有边（其图如下：顶点 $v_1, \\cdots, v_9$，边为 $v_1v_2, v_1v_3, v_1v_8, v_2v_3, v_2v_9, v_3v_4, v_3v_9, v_4v_5, v_4v_7, v_5v_6, v_5v_9, v_6v_7, v_7v_8, v_7v_9, v_8v_9$）[原卷附图：试卷十三考试冲突图]。问至少需几天？（8分）",
+    "stem": "某年级共有 $9$ 门选修课程，期末考试前必须提前将这 $9$ 门课程考完，每人每天只在下午考一门课。若以课程表示结点，有一人同时选两门课程则这两点间有边（其图如下：顶点 $v_1, \\cdots, v_9$，边为 $v_1v_2, v_1v_3, v_1v_8, v_2v_3, v_2v_9, v_3v_4, v_3v_9, v_4v_5, v_4v_7, v_5v_6, v_5v_9, v_6v_7, v_7v_8, v_7v_9, v_8v_9$）[原卷附图：试卷十三考试冲突图]。问至少需几天？（8分）\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-13-02.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "色数 $\\chi(G) = 3$，三天下午即可考完，推证如下",
@@ -9006,7 +9006,7 @@
     "groupId": "sophomore-discrete-2-set-13",
     "groupTitle": "习题集试卷十三",
     "numberInGroup": 21,
-    "stem": "用 Warshall 方法求有向图 $G$（顶点 $v_1, v_2, v_3, v_4$，边为 $v_1 \\to v_3$，$v_1 \\to v_4$，$v_2 \\to v_1$，$v_2 \\to v_3$，$v_3 \\to v_4$，$v_4 \\to v_2$）[原卷附图：试卷十三有向图]的可达矩阵，并判断图的连通性。（8分）",
+    "stem": "用 Warshall 方法求有向图 $G$（顶点 $v_1, v_2, v_3, v_4$，边为 $v_1 \\to v_3$，$v_1 \\to v_4$，$v_2 \\to v_1$，$v_2 \\to v_3$，$v_3 \\to v_4$，$v_4 \\to v_2$）[原卷附图：试卷十三有向图]的可达矩阵，并判断图的连通性。（8分）\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-13-03.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "可达矩阵为全 $1$ 矩阵，故 $G$ 强连通（从而单向连通、弱连通），计算如下",
@@ -9288,7 +9288,7 @@
     "groupId": "sophomore-discrete-2-set-14",
     "groupTitle": "习题集试卷十四",
     "numberInGroup": 8,
-    "stem": "图给出一个格 $L$（$1$ 在顶，$b, c, d$ 居中，$a$ 在 $b, c, d$ 之下，$0$ 在底）[原卷附图：试卷十四格图]，则 $L$ 是（ ）。",
+    "stem": "图给出一个格 $L$（$1$ 在顶，$b, c, d$ 居中，$a$ 在 $b, c, d$ 之下，$0$ 在底）[原卷附图：试卷十四格图]，则 $L$ 是（ ）。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-14-01.webp)",
     "options": [
       {
         "key": "A",
@@ -9329,7 +9329,7 @@
     "groupId": "sophomore-discrete-2-set-14",
     "groupTitle": "习题集试卷十四",
     "numberInGroup": 9,
-    "stem": "有向图 $D = \\langle V, E \\rangle$（顶点 $V_1$ 左上，$V_4$ 右上，$V_2$ 左下，$V_3$ 右下；边为 $V_1 \\to V_4$，$V_1 \\to V_2$，$V_2 \\to V_1$，$V_1 \\to V_3$，$V_2 \\to V_3$，$V_3 \\to V_4$）[原卷附图：试卷十四有向图]，则 $V_1$ 到 $V_4$ 长度为 $2$ 的通路有（ ）条。",
+    "stem": "有向图 $D = \\langle V, E \\rangle$（顶点 $V_1$ 左上，$V_4$ 右上，$V_2$ 左下，$V_3$ 右下；边为 $V_1 \\to V_4$，$V_1 \\to V_2$，$V_2 \\to V_1$，$V_1 \\to V_3$，$V_2 \\to V_3$，$V_3 \\to V_4$）[原卷附图：试卷十四有向图]，则 $V_1$ 到 $V_4$ 长度为 $2$ 的通路有（ ）条。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-14-02.webp)",
     "options": [
       {
         "key": "A",
@@ -9370,7 +9370,7 @@
     "groupId": "sophomore-discrete-2-set-14",
     "groupTitle": "习题集试卷十四",
     "numberInGroup": 10,
-    "stem": "在 Peterson 图中，至少填加（ ）条边才能构成 Euler 图。",
+    "stem": "在 Peterson 图中，至少填加（ ）条边才能构成 Euler 图。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-14-leak01.webp)",
     "options": [
       {
         "key": "A",
@@ -9731,7 +9731,7 @@
     "answerKey": "",
     "answerText": "如双三角形共点图（$v = 5$，$e = 6$，各点度数 $4, 2, 2, 2, 2$），连通且全偶度故为欧拉图，$v$ 奇 $e$ 偶奇偶性相反",
     "translation": "",
-    "explanation": "取两个三角形共用一个顶点：共用点度数 $4$，其余四点度数 $2$，连通且无奇度点，是欧拉图。结点数 $v = 5$（奇），边数 $e = 6$（偶），奇偶性相反，满足要求。（另一例：$6$ 结点 $7$ 条边的全偶度连通图，$v$ 偶 $e$ 奇。）[原卷附图：试卷十四欧拉图例]",
+    "explanation": "![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-14-03.webp)\n\n取两个三角形共用一个顶点：共用点度数 $4$，其余四点度数 $2$，连通且无奇度点，是欧拉图。结点数 $v = 5$（奇），边数 $e = 6$（偶），奇偶性相反，满足要求。（另一例：$6$ 结点 $7$ 条边的全偶度连通图，$v$ 偶 $e$ 奇。）[原卷附图：试卷十四欧拉图例]",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10261,7 +10261,7 @@
     "groupId": "sophomore-discrete-2-set-15",
     "groupTitle": "习题集试卷十五",
     "numberInGroup": 17,
-    "stem": "设 $A = \\{1,2,3,4,5\\}$，$A$ 上的偏序关系的 Hass 图为：$1$ 在顶，$2, 3$ 在中层，$4$ 在 $2, 3$ 之下，$5$ 在 $3$ 之下（即 $4 < 2 < 1$，$4 < 3 < 1$，$5 < 3 < 1$）[原卷附图：试卷十五哈斯图]。求 $A$ 的子集 $\\{3,4,5\\}$ 和 $\\{1,2,3\\}$ 的上界，下界，上确界和下确界。（6分）",
+    "stem": "设 $A = \\{1,2,3,4,5\\}$，$A$ 上的偏序关系的 Hass 图为：$1$ 在顶，$2, 3$ 在中层，$4$ 在 $2, 3$ 之下，$5$ 在 $3$ 之下（即 $4 < 2 < 1$，$4 < 3 < 1$，$5 < 3 < 1$）[原卷附图：试卷十五哈斯图]。求 $A$ 的子集 $\\{3,4,5\\}$ 和 $\\{1,2,3\\}$ 的上界，下界，上确界和下确界。（6分）\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-15-01.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$\\{3,4,5\\}$：上界 $1, 3$，上确界 $3$，下界无，下确界无；$\\{1,2,3\\}$：上界 $1$，上确界 $1$，下界 $4$，下确界 $4$",
@@ -10511,7 +10511,7 @@
     "groupId": "sophomore-discrete-2-final-2016",
     "groupTitle": "2016年期末A卷（手写卷）",
     "numberInGroup": 8,
-    "stem": "格 $L$ 的哈斯图为：$e$ 在最上（最大元），$b, c, d$ 在中间层，$a$ 在中下层，$f$ 在最下（最小元）[原卷附图：2016格图]。则 $e$ 的补元是＿＿＿。",
+    "stem": "格 $L$ 的哈斯图为：$e$ 在最上（最大元），$b, c, d$ 在中间层，$a$ 在中下层，$f$ 在最下（最小元）[原卷附图：2016格图]。则 $e$ 的补元是＿＿＿。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/final-2016-01.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "$f$（最小元）",
@@ -10620,7 +10620,7 @@
     "groupId": "sophomore-discrete-2-final-2016",
     "groupTitle": "2016年期末A卷（手写卷）",
     "numberInGroup": 11,
-    "stem": "下图中是哈密顿图的为（多选）（ ）。四个选项分别为：A 为 $3 \\times 3$ 网格加四条斜边的九顶点图；B 为屋形稠密七顶点图；C 为大菱形格点十一顶点图；D 为三方块拼接、上下带三角顶点的十顶点图[原卷附图：2016哈密顿四图]。",
+    "stem": "下图中是哈密顿图的为（多选）（ ）。四个选项分别为：A 为 $3 \\times 3$ 网格加四条斜边的九顶点图；B 为屋形稠密七顶点图；C 为大菱形格点十一顶点图；D 为三方块拼接、上下带三角顶点的十顶点图[原卷附图：2016哈密顿四图]。\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/final-2016-02.webp)",
     "options": [
       {
         "key": "A",
@@ -10975,12 +10975,12 @@
     "groupId": "sophomore-discrete-2-final-2016",
     "groupTitle": "2016年期末A卷（手写卷）",
     "numberInGroup": 20,
-    "stem": "有向图 $G$ 顶点为 $V_1, V_2, V_3, V_4$，边为：$V_2 \\to V_1$，$V_1 \\to V_4$，$V_2 \\to V_3$，$V_3 \\to V_2$，$V_2 \\to V_4$，$V_3 \\to V_4$[原卷附图：2016有向图]。试求出图中有向图 $G$ 的邻接矩阵 $A$，试求出从 $V_4$ 到 $V_1$ 长度为 $2$ 和 $4$ 的通路（仅用顶点序列表示），用计算 $A^2$，$A^4$ 来验证得到的结论。（10分）",
+    "stem": "有向图 $G$ 顶点为 $V_1, V_2, V_3, V_4$，边为：$V_2 \\to V_1$，$V_1 \\to V_4$，$V_2 \\to V_3$，$V_3 \\to V_2$，$V_2 \\to V_4$，$V_3 \\to V_4$，$V_4 \\to V_2$[原卷附图：2016有向图]。试求出图中有向图 $G$ 的邻接矩阵 $A$，试求出从 $V_4$ 到 $V_1$ 长度为 $2$ 和 $4$ 的通路（仅用顶点序列表示），用计算 $A^2$，$A^4$ 来验证得到的结论。（10分）\n![原卷附图](./banks/sophomore/img/sophomore-discrete-2/final-2016-03.webp)",
     "options": [],
     "answerKey": "",
-    "answerText": "邻接矩阵如右；从 $V_4$ 出发无任何通路（$V_4$ 为汇点），长度 $2$ 和 $4$ 的 $V_4 \\to V_1$ 通路各 $0$ 条；$A^2[4,1] = A^4[4,1] = 0$ 验证了结论",
+    "answerText": "邻接矩阵如右；长度 $2$ 的 $V_4 \\to V_1$ 通路 $1$ 条（$V_4 \\to V_2 \\to V_1$），长度 $4$ 的 $2$ 条（$V_4 \\to V_2 \\to V_3 \\to V_2 \\to V_1$、$V_4 \\to V_2 \\to V_4 \\to V_2 \\to V_1$）；$A^2[4,1] = 1$、$A^4[4,1] = 2$ 验证了结论",
     "translation": "",
-    "explanation": "邻接矩阵（行列依次为 $V_1, V_2, V_3, V_4$）：$A = \\begin{pmatrix} 0 & 0 & 0 & 1 \\\\ 1 & 0 & 1 & 1 \\\\ 0 & 1 & 0 & 1 \\\\ 0 & 0 & 0 & 0 \\end{pmatrix}$。$V_4$ 的三条关联边（$V_1 \\to V_4$，$V_2 \\to V_4$，$V_3 \\to V_4$）方向都指向 $V_4$，$V_4$ 无出边，是汇点，故从 $V_4$ 出发的任何长度通路都不存在，长度 $2$ 和 $4$ 的 $V_4 \\to V_1$ 通路各 $0$ 条。计算得 $A^2 = \\begin{pmatrix} 0 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 1 \\\\ 1 & 0 & 1 & 1 \\\\ 0 & 0 & 0 & 0 \\end{pmatrix}$，$A^2[4,1] = 0$；$A^4 = \\begin{pmatrix} 0 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 1 \\\\ 1 & 0 & 1 & 1 \\\\ 0 & 0 & 0 & 0 \\end{pmatrix}$，$A^4[4,1] = 0$，与枚举结论一致。",
+    "explanation": "邻接矩阵（行列依次为 $V_1, V_2, V_3, V_4$）：$A = \\begin{pmatrix} 0 & 0 & 0 & 1 \\\\ 1 & 0 & 1 & 1 \\\\ 0 & 1 & 0 & 1 \\\\ 0 & 1 & 0 & 0 \\end{pmatrix}$。注意 $V_4$ 有出边 $V_4 \\to V_2$，不是汇点。从 $V_4$ 出发经 $2$ 条边到 $V_1$ 只有 $V_4 \\to V_2 \\to V_1$；经 $4$ 条边到 $V_1$ 的有 $V_4 \\to V_2 \\to V_3 \\to V_2 \\to V_1$ 与 $V_4 \\to V_2 \\to V_4 \\to V_2 \\to V_1$（$V_4 \\to V_2 \\to V_1 \\to V_4 \\to V_2$ 终点是 $V_2$ 不计入）。计算得 $A^2 = \\begin{pmatrix} 0 & 1 & 0 & 0 \\\\ 0 & 2 & 0 & 2 \\\\ 1 & 1 & 1 & 1 \\\\ 1 & 0 & 1 & 1 \\end{pmatrix}$，$A^2[4,1] = 1$；$A^4 = \\begin{pmatrix} 0 & 2 & 0 & 2 \\\\ 2 & 4 & 2 & 6 \\\\ 2 & 4 & 2 & 4 \\\\ 2 & 2 & 2 & 2 \\end{pmatrix}$，$A^4[4,1] = 2$，与枚举结论一致。",
     "grammarPoints": [],
     "tags": [],
     "source": {

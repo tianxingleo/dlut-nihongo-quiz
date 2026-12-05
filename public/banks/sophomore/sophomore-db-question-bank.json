@@ -2978,7 +2978,7 @@
     "groupId": "sophomore-db-exam-2020",
     "groupTitle": "2020 年双语班线上期末",
     "numberInGroup": 10,
-    "stem": "对于某ER 模型中的矩形对象R，说法正确的是（）：[原卷附图：R -1..1—P—0..*—S，其中R与S为矩形，P为菱形]",
+    "stem": "对于某ER 模型中的矩形对象R，说法正确的是（）：[原卷附图：R -1..1—P—0..*—S，其中R与S为矩形，P为菱形]\n![原卷附图](./banks/sophomore/img/sophomore-db/exam-2020-01.webp)",
     "options": [
       {
         "key": "A",

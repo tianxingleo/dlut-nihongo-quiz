@@ -3863,7 +3863,7 @@
     "groupId": "sophomore-os-ruanguo-exam-2023",
     "groupTitle": "2023年期末真题A卷",
     "numberInGroup": 31,
-    "stem": "What is the layer between kernel and device drivers? [原卷附图：内核、问号层与各类设备驱动的层次结构图]",
+    "stem": "What is the layer between kernel and device drivers? [原卷附图：内核、问号层与各类设备驱动的层次结构图]\n![原卷附图](./banks/sophomore/img/sophomore-os-ruanguo/exam-2023-01.webp)",
     "options": [
       {
         "key": "A",
@@ -3945,7 +3945,7 @@
     "groupId": "sophomore-os-ruanguo-exam-2023",
     "groupTitle": "2023年期末真题A卷",
     "numberInGroup": 33,
-    "stem": "The following figure shows ____ [原卷附图：请求进程等待、设备驱动、中断处理、硬件数据传输的时间线]",
+    "stem": "The following figure shows ____ [原卷附图：请求进程等待、设备驱动、中断处理、硬件数据传输的时间线]\n![原卷附图](./banks/sophomore/img/sophomore-os-ruanguo/exam-2023-02.webp)",
     "options": [
       {
         "key": "A",
@@ -4068,7 +4068,7 @@
     "groupId": "sophomore-os-ruanguo-exam-2023",
     "groupTitle": "2023年期末真题A卷",
     "numberInGroup": 36,
-    "stem": "The following method that disk blocks are allocated for files is ____ [原卷附图：目录指向索引块，索引块指向若干数据块的分配示意图]",
+    "stem": "The following method that disk blocks are allocated for files is ____ [原卷附图：目录指向索引块，索引块指向若干数据块的分配示意图]\n![原卷附图](./banks/sophomore/img/sophomore-os-ruanguo/exam-2023-03.webp)",
     "options": [
       {
         "key": "A",
@@ -4109,7 +4109,7 @@
     "groupId": "sophomore-os-ruanguo-exam-2023",
     "groupTitle": "2023年期末真题A卷",
     "numberInGroup": 37,
-    "stem": "The following directory organization is ____ [原卷附图：根目录下字典与拼写检查目录共享文件和子目录的组织图]",
+    "stem": "The following directory organization is ____ [原卷附图：根目录下字典与拼写检查目录共享文件和子目录的组织图]\n![原卷附图](./banks/sophomore/img/sophomore-os-ruanguo/exam-2023-04.webp)",
     "options": [
       {
         "key": "A",
@@ -4150,7 +4150,7 @@
     "groupId": "sophomore-os-ruanguo-exam-2023",
     "groupTitle": "2023年期末真题A卷",
     "numberInGroup": 38,
-    "stem": "The working-set of the following page reference table is ____ [原卷附图：引用序列省略号后为 2 6 1 5 7 7 7 7 5 1，时刻 t1 位于其中的 1 处，窗口覆盖该 1 及其之前的引用]",
+    "stem": "The working-set of the following page reference table is ____ [原卷附图：引用序列省略号后为 2 6 1 5 7 7 7 7 5 1，时刻 t1 位于其中的 1 处，窗口覆盖该 1 及其之前的引用]\n![原卷附图](./banks/sophomore/img/sophomore-os-ruanguo/exam-2023-05.webp)",
     "options": [
       {
         "key": "A",
@@ -4191,7 +4191,7 @@
     "groupId": "sophomore-os-ruanguo-exam-2023",
     "groupTitle": "2023年期末真题A卷",
     "numberInGroup": 39,
-    "stem": "The following structure of page table is ____ [原卷附图：处理器给出进程号与页号，在倒排页表中搜索得到帧号，再与偏移组成物理地址]",
+    "stem": "The following structure of page table is ____ [原卷附图：处理器给出进程号与页号，在倒排页表中搜索得到帧号，再与偏移组成物理地址]\n![原卷附图](./banks/sophomore/img/sophomore-os-ruanguo/exam-2023-06.webp)",
     "options": [
       {
         "key": "A",
@@ -4880,7 +4880,7 @@
     "groupId": "sophomore-os-ruanguo-exam-2023",
     "groupTitle": "2023年期末真题A卷",
     "numberInGroup": 56,
-    "stem": "In the textbook, we have learnt that processes have five states. Please write down the other three states in the circles A, B, and C, respectively. (3 points) [原卷附图：新建经接纳到 A，中断由 B 回到 A，退出由 B 到终止，输入输出等待由 B 到 C，输入输出完成由 C 回到 A，调度分派由 A 到 B]",
+    "stem": "In the textbook, we have learnt that processes have five states. Please write down the other three states in the circles A, B, and C, respectively. (3 points) [原卷附图：新建经接纳到 A，中断由 B 回到 A，退出由 B 到终止，输入输出等待由 B 到 C，输入输出完成由 C 回到 A，调度分派由 A 到 B]\n![原卷附图](./banks/sophomore/img/sophomore-os-ruanguo/exam-2023-07.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "A为就绪态，B 为运行态，C 为等待态",
@@ -5829,7 +5829,7 @@
     "groupId": "sophomore-os-ruanguo-exercise-2021",
     "groupTitle": "2021年各章小练习",
     "numberInGroup": 21,
-    "stem": "Please answer the layer between user interfaces and operating systems. [原卷附图：用户接口与操作系统服务之间的层次结构图]",
+    "stem": "Please answer the layer between user interfaces and operating systems. [原卷附图：用户接口与操作系统服务之间的层次结构图]\n![原卷附图](./banks/sophomore/img/sophomore-os-ruanguo/exercise-2021-01.webp)",
     "options": [],
     "answerKey": "",
     "answerText": "system calls（系统调用）",
