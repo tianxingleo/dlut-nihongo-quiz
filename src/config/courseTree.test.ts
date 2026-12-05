@@ -40,7 +40,7 @@ describe('COURSE_TREE config', () => {
   })
 
   it('single-paper courses are leaves named after the course', () => {
-    for (const key of ['sophomore-os-ruanguo', 'history']) {
+    for (const key of ['sophomore-java', 'history']) {
       const entry = findEntry(key)!
       const node = findNodeByKey(key)
       expect(node, `${key} node must exist`).toBeDefined()

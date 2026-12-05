@@ -106,7 +106,12 @@ function courseNode(entry: EntryMeta): TreeNode {
     key: entry.key,
     label: entry.name,
     icon: entry.icon,
-    children: [...leaves, ...notes],
+    children: [
+      ...leaves.map((leaf) =>
+        leaf.key === entry.key ? { ...leaf, key: 'paper-' + leaf.key } : leaf,
+      ),
+      ...notes,
+    ],
   }
 }
 
