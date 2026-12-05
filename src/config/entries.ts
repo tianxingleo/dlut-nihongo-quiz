@@ -89,7 +89,13 @@ export const ENTRIES: EntryMeta[] = [
     desc: '单词 · 期中与期末范围',
     stage: 'freshman',
     papers: ['japanese1-midterm', 'japanese1-final'],
-    groups: [{ key: 'words', name: '单词', papers: ['japanese1-midterm', 'japanese1-final'] }],
+    groups: [
+      {
+        key: 'words',
+        name: '单词',
+        papers: ['japanese1-midterm', 'japanese1-final'],
+      },
+    ],
   },
   {
     key: 'japanese2-exams',
@@ -187,6 +193,7 @@ export const ENTRIES: EntryMeta[] = [
     desc: '单词 · 期末单词 · 习题集 · 学习通作业与测试 · 2022/2024 期末',
     stage: 'sophomore',
     papers: [
+      'sophomore-japanese-ruanguo',
       'japanese3',
       'japanese3-final-vocabulary',
       'jp-3-2022',
@@ -200,19 +207,13 @@ export const ENTRIES: EntryMeta[] = [
     ],
   },
   {
-    key: 'sophomore-japanese-ruanguo',
-    name: '日语（软国）',
-    icon: '日',
-    stage: 'sophomore',
-    papers: ['sophomore-japanese-ruanguo'],
-  },
-  {
     key: 'computer-organization',
     name: '计算机组成与结构（软国）',
     icon: '组',
     desc: '2021/2024 期末 · C 卷 · 期中合集 · 历年真题与习题集',
     stage: 'sophomore',
     papers: [
+      'sophomore-arch',
       'computer-2021-final',
       'computer-2024-final',
       'computer-c-exam',
@@ -222,53 +223,25 @@ export const ENTRIES: EntryMeta[] = [
     ],
   },
   {
-    key: 'sophomore-arch',
-    name: '计算机组织与结构',
-    icon: '组',
-    stage: 'sophomore',
-    papers: ['sophomore-arch'],
-  },
-  {
-    key: 'sophomore-os-ruanguo',
-    name: '操作系统（软国）',
-    icon: '操',
-    stage: 'sophomore',
-    papers: ['sophomore-os-ruanguo'],
-  },
-  {
     key: 'sophomore-os',
     name: '操作系统',
     icon: '操',
     stage: 'sophomore',
-    papers: ['sophomore-os'],
-  },
-  {
-    key: 'sophomore-network-ruanguo',
-    name: '计算机网络（软国）',
-    icon: '网',
-    stage: 'sophomore',
-    papers: ['sophomore-network-ruanguo'],
+    papers: ['sophomore-os-ruanguo', 'sophomore-os'],
   },
   {
     key: 'sophomore-network',
     name: '计算机网络',
     icon: '网',
     stage: 'sophomore',
-    papers: ['sophomore-network'],
-  },
-  {
-    key: 'sophomore-db-ruanguo',
-    name: '数据库系统（软国）',
-    icon: '库',
-    stage: 'sophomore',
-    papers: ['sophomore-db-ruanguo'],
+    papers: ['sophomore-network-ruanguo', 'sophomore-network'],
   },
   {
     key: 'sophomore-db',
     name: '数据库系统',
     icon: '库',
     stage: 'sophomore',
-    papers: ['sophomore-db'],
+    papers: ['sophomore-db-ruanguo', 'sophomore-db'],
   },
   {
     key: 'sophomore-ds',
@@ -292,32 +265,18 @@ export const ENTRIES: EntryMeta[] = [
     papers: ['sophomore-java'],
   },
   {
-    key: 'sophomore-discrete-ruanguo',
-    name: '离散数学（软国）',
-    icon: '离',
-    stage: 'sophomore',
-    papers: ['sophomore-discrete-ruanguo'],
-  },
-  {
     key: 'sophomore-discrete-2',
     name: '离散数学2',
     icon: '离',
     stage: 'sophomore',
-    papers: ['sophomore-discrete-2'],
-  },
-  {
-    key: 'sophomore-prob-ruanguo',
-    name: '概率与统计（软国）',
-    icon: '概',
-    stage: 'sophomore',
-    papers: ['sophomore-prob-ruanguo'],
+    papers: ['sophomore-discrete-ruanguo', 'sophomore-discrete-2'],
   },
   {
     key: 'sophomore-prob',
     name: '概率论与数理统计',
     icon: '概',
     stage: 'sophomore',
-    papers: ['sophomore-prob'],
+    papers: ['sophomore-prob-ruanguo', 'sophomore-prob'],
   },
   {
     key: 'sophomore-numerical-ruanguo',
@@ -341,18 +300,11 @@ export const ENTRIES: EntryMeta[] = [
     papers: ['sophomore-math-cs'],
   },
   {
-    key: 'sophomore-physics-ruanguo',
-    name: '大学物理（软国）',
-    icon: '物',
-    stage: 'sophomore',
-    papers: ['sophomore-physics-ruanguo'],
-  },
-  {
     key: 'sophomore-physics-a2',
     name: '大学物理A2',
     icon: '物',
     stage: 'sophomore',
-    papers: ['sophomore-physics-a2'],
+    papers: ['sophomore-physics-ruanguo', 'sophomore-physics-a2'],
   },
   {
     key: 'sophomore-analog',
@@ -437,9 +389,19 @@ export const ENTRIES: EntryMeta[] = [
 ]
 
 /** 按 key（路由参数）找课程。 */
+const courseAliases: Record<string, string> = {
+  'sophomore-japanese-ruanguo': 'jp-3',
+  'sophomore-arch': 'computer-organization',
+  'sophomore-os-ruanguo': 'sophomore-os',
+  'sophomore-network-ruanguo': 'sophomore-network',
+  'sophomore-db-ruanguo': 'sophomore-db',
+  'sophomore-discrete-ruanguo': 'sophomore-discrete-2',
+  'sophomore-prob-ruanguo': 'sophomore-prob',
+  'sophomore-physics-ruanguo': 'sophomore-physics-a2',
+}
 export function findEntry(key: string | undefined | null): EntryMeta | undefined {
   if (!key) return undefined
-  return ENTRIES.find((entry) => entry.key === key)
+  return ENTRIES.find((entry) => entry.key === (courseAliases[key ?? ''] ?? key))
 }
 
 /** 这个分类（题库）属于哪门课程。 */

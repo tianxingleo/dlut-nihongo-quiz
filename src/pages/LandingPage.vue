@@ -103,11 +103,36 @@ function autoDesc(entry: { papers: Category[]; notes?: EntryNote[] }): string {
   return getCategoryMeta(entry.papers[0])?.desc.replace(/ · \d+ 题(?= ·|$)/, '') ?? ''
 }
 
-/** 跳到某个阶段的分区。路由是 hash 模式，不能靠改 location.hash，直接滚动到那个元素 */
-function jumpToStage(key: string) {
-  document.getElementById(`stage-${key}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+const general = '选修与通识课'
+const levels = ['大一', '大二', general]
+const types = ['专业课', '基础课', '语言课', '思政课']
+function coursePath(key: string, stage: string) {
+  if (['party', 'creativity'].includes(key)) return [general]
+  const grade = stage === 'freshman' || ['military', 'ai-basics'].includes(key) ? '大一' : '大二'
+  if (['military', 'history', 'marxism', 'sophomore-mao'].includes(key)) return [grade, '思政课']
+  if (/japanese|listening|^jp-/.test(key)) return [grade, '语言课']
+  if (/^math$|calculus|physics|numerical|discrete|prob|math-cs|solid|thermo|mathphys/.test(key))
+    return [grade, '基础课']
+  const hardware = /digital|analog|microfab|semiconductor|ic-env|computer-organization/.test(key)
+  return [grade, '专业课', hardware ? '硬件' : '软件']
 }
-
+const selection = computed(() =>
+  typeof route.query.dir === 'string' ? route.query.dir.split('/') : [],
+)
+const choices = computed(() => {
+  const [level, type, track] = selection.value
+  if (!level) return levels
+  if (level !== general && !type) return types
+  if (type === '专业课' && !track) return ['软件', '硬件']
+  return []
+})
+const visibleCourses = computed(() =>
+  stageSections.value.flatMap((stage) =>
+    stage.courses.filter(
+      (course) => coursePath(course.key, stage.key).join('/') === selection.value.join('/'),
+    ),
+  ),
+)
 const counts = ref<Record<Category, number>>({} as Record<Category, number>)
 const categoryProgress = ref<Partial<Record<Category, ReturnType<typeof summarizeProgress>>>>({})
 function aggregateProgress(papers: Category[]) {
@@ -263,7 +288,11 @@ watch(isUnlocked, refresh)
           class="btn btn-accent btn-lg"
           :to="{
             path: '/quiz',
-            query: { resume: '1', category: recent.category, paper: recent.key },
+            query: {
+              resume: '1',
+              category: recent.category,
+              paper: recent.key,
+            },
           }"
           >继续上次</RouterLink
         >
@@ -282,40 +311,34 @@ watch(isUnlocked, refresh)
               ? entryPapers.length
                 ? '选择试卷'
                 : '笔记'
-              : '课程列表'
+              : selection.join(' · ') || '选择年级或通识课程'
         }}
       </h2>
 
       <!-- 首页：培养阶段 → 课程。清单与顺序都由 src/config/entries.ts 决定 -->
       <template v-if="!currentEntry">
-        <nav v-if="stageSections.length > 1" class="stage-jump" aria-label="按培养阶段跳转">
-          <button
-            v-for="stage in stageSections"
-            :key="stage.key"
-            type="button"
-            class="stage-jump-btn"
-            @click="jumpToStage(stage.key)"
-          >
-            <span class="stage-jump-icon" aria-hidden="true">{{ stage.icon }}</span>
-            <span>{{ stage.name }}</span>
-            <span class="stage-jump-count">{{ stage.courses.length }}</span>
-          </button>
-        </nav>
-        <section
-          v-for="stage in stageSections"
-          :id="`stage-${stage.key}`"
-          :key="stage.key"
-          class="stage"
-          :aria-label="stage.name"
+        <RouterLink
+          v-if="selection.length"
+          :to="{
+            path: '/',
+            query: { dir: selection.slice(0, -1).join('/') || undefined },
+          }"
+          >← 返回上一级</RouterLink
         >
-          <h3 class="stage-title">
-            <span class="stage-icon" aria-hidden="true">{{ stage.icon }}</span>
-            <span class="stage-name">{{ stage.name }}</span>
-            <span class="stage-count">{{ stage.courses.length }} 门课程</span>
-          </h3>
+        <div v-if="choices.length" class="subject-grid">
+          <RouterLink
+            v-for="label in choices"
+            :key="label"
+            class="subject-card subject-link"
+            :to="{ path: '/', query: { dir: [...selection, label].join('/') } }"
+            >{{ label }}</RouterLink
+          >
+        </div>
+        <section v-else>
+          <p v-if="!visibleCourses.length">该分类暂无题库。</p>
           <div class="subject-grid">
             <RouterLink
-              v-for="c in stage.courses"
+              v-for="c in visibleCourses"
               :key="c.key"
               class="subject-card subject-link"
               :to="c.to"
@@ -417,7 +440,8 @@ watch(isUnlocked, refresh)
       <p v-if="paperExportError" role="alert">{{ paperExportError }}</p>
       <p v-if="loading" role="status">正在读取题库目录…</p>
       <div v-else-if="error" role="status">
-        {{ error }} <button class="btn btn-outline" @click="refresh">重试</button>
+        {{ error }}
+        <button class="btn btn-outline" @click="refresh">重试</button>
       </div>
     </section>
 
