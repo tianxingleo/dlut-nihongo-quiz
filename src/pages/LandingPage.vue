@@ -4,9 +4,10 @@ import { useRoute } from 'vue-router'
 import { pruneInactiveSessions, sessionActivityMs } from '../features/quiz/sessionResume'
 import { loadCatalog, summarizeProgress } from '../features/question-bank/questionCatalog'
 import { useHiddenSite } from '../composables/useHiddenSite'
-import { CATEGORIES } from '../config/categories'
+import { CATEGORIES, getCategoryMeta } from '../config/categories'
 import { findScopeFilter } from '../config/scopeFilters'
-import { ENTRIES, findEntry, entryOfCategory } from '../config/entries'
+import { ENTRIES, entryHasContent, entryTarget, findEntry, visibleNotes } from '../config/entries'
+import { STAGES, stageOf } from '../config/stages'
 import { db } from '../db/database'
 import {
   filterVisibleQuestions,
@@ -15,20 +16,25 @@ import {
 import type { PaperExportSource } from '../features/quiz/paperExport'
 import type { Category } from '../types/question'
 import type { CategoryMeta } from '../config/categories'
+import type { EntryNote } from '../config/entries'
 
 const route = useRoute()
 const PaperExportDialog = defineAsyncComponent(
   () => import('../components/quiz/PaperExportDialog.vue'),
 )
 const { isUnlocked } = useHiddenSite()
-/** 当前是不是某个入口的二级页（路由 `/<入口 key>`，入口清单在 src/config/entries.ts） */
+/** 当前是不是某门课的课程页（路由 `/<入口 key>`，课程清单在 src/config/entries.ts） */
 const currentEntry = computed(() => findEntry(route.params.entryKey as string | undefined))
-/** 该入口下的试卷，顺序就是 entries.ts 里 `papers` 的顺序 */
+/** 该课程下的某个文件夹分组，顺序就是 entries.ts 里 `papers` 的顺序 */
 const currentGroup = computed(() =>
   currentEntry.value?.groups?.find((g) => g.key === route.query.group),
 )
 const showingFolders = computed(() =>
   Boolean(currentEntry.value?.groups?.length && !currentGroup.value),
+)
+/** 这门课当前看得到的笔记（标了 requireUnlock 的只在暗阁解锁后出现） */
+const entryNotes = computed(() =>
+  currentEntry.value ? visibleNotes(currentEntry.value, isUnlocked.value) : [],
 )
 const folderCards = computed(() =>
   (currentEntry.value?.groups ?? []).map((g) => ({
@@ -39,23 +45,68 @@ const folderCards = computed(() =>
 )
 const entryPapers = computed(() =>
   (currentGroup.value?.papers ?? currentEntry.value?.papers ?? [])
-    .map((key) => CATEGORIES.find((c) => c.key === key))
+    .map((key) => getCategoryMeta(key))
     .filter((c): c is CategoryMeta => Boolean(c)),
 )
 const entryQuestionCount = computed(() =>
   entryPapers.value.reduce((sum, c) => sum + (counts.value[c.key] || 0), 0),
 )
-/** 第一层的入口卡（题数实时汇总各入口下的试卷） */
-const entryCards = computed(() =>
-  ENTRIES.map((entry) => ({
-    key: entry.key,
-    name: entry.name,
-    icon: entry.icon,
-    desc: entry.desc || `${entry.papers.length} 份试卷 · 按卷选择题单 · 答案解析`,
-    questions: entry.papers.reduce((sum, key) => sum + (counts.value[key] || 0), 0),
-    progress: aggregateProgress(entry.papers),
-  })),
+const entrySummary = computed(() => {
+  const entry = currentEntry.value
+  if (!entry) return ''
+  const parts = [stageOf(entry.stage).name]
+  if (entry.papers.length) {
+    parts.push(
+      `${entry.papers.length} 份试卷 · ${loading.value || error.value ? '—' : entryQuestionCount.value} 题`,
+    )
+  }
+  if (entryNotes.value.length) parts.push(`${entryNotes.value.length} 篇笔记`)
+  return parts.join(' · ')
+})
+
+/**
+ * 首页：按培养阶段分区，每行是一门课。
+ * 只有一份题库的课程点进去直达题库，其余进课程页再选（规则见 entries.ts 的 entryTarget）。
+ */
+const stageSections = computed(() =>
+  STAGES.map((stage) => ({
+    key: stage.key,
+    name: stage.name,
+    icon: stage.icon,
+    courses: ENTRIES.filter(
+      (entry) => entry.stage === stage.key && entryHasContent(entry, isUnlocked.value),
+    ).map((entry) => ({
+      key: entry.key,
+      name: entry.name,
+      icon: entry.icon,
+      desc: entry.desc || autoDesc(entry),
+      notes: visibleNotes(entry, isUnlocked.value),
+      to: entryTarget(entry, isUnlocked.value),
+      // 行尾的规模：有题库写题数；只有笔记的课程写「笔记」
+      count:
+        entry.papers.length > 0
+          ? `${entry.papers.reduce((sum, key) => sum + (counts.value[key] || 0), 0)} 题`
+          : '笔记',
+      progress: aggregateProgress(entry.papers),
+    })),
+  })).filter((stage) => stage.courses.length > 0),
 )
+/** 第一层的课程数 */
+const subjectCount = computed(() =>
+  stageSections.value.reduce((sum, stage) => sum + stage.courses.length, 0),
+)
+
+/** 没手写副标题的课程：多份题库写份数；只有一份时用该题库自己的说明（题数在行尾已有，不重复） */
+function autoDesc(entry: { papers: Category[]; notes?: EntryNote[] }): string {
+  if (entry.papers.length === 0) return '笔记整理'
+  if (entry.papers.length !== 1) return `${entry.papers.length} 份试卷 · 按卷选择题单 · 答案解析`
+  return getCategoryMeta(entry.papers[0])?.desc.replace(/ · \d+ 题(?= ·|$)/, '') ?? ''
+}
+
+/** 跳到某个阶段的分区。路由是 hash 模式，不能靠改 location.hash，直接滚动到那个元素 */
+function jumpToStage(key: string) {
+  document.getElementById(`stage-${key}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
 
 const counts = ref<Record<Category, number>>({} as Record<Category, number>)
 const categoryProgress = ref<Partial<Record<Category, ReturnType<typeof summarizeProgress>>>>({})
@@ -179,40 +230,31 @@ async function refresh() {
 
 onMounted(refresh)
 watch(isUnlocked, refresh)
-
-const subjects = computed(() =>
-  (showingFolders.value
-    ? []
-    : currentEntry.value
-      ? entryPapers.value
-      : CATEGORIES.filter((c) => !entryOfCategory(c.key))
-  ).map((c) => ({
-    key: c.key,
-    title: currentEntry.value ? c.short : c.long,
-    desc: c.desc,
-    icon: c.icon,
-  })),
-)
-
-// 第一层的卡片数：不归属任何入口的学科 + 各入口 + 微积分笔记
-const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + ENTRIES.length + 1
 </script>
 
 <template>
   <div class="landing">
     <PaperExportDialog v-if="paperExport" :source="paperExport" @close="paperExport = null" />
-    <!-- Hero -->
+
+    <!-- 课程页：某门课的题库与笔记 -->
     <header v-if="currentEntry" class="paper-header">
       <RouterLink class="btn btn-ghost" :to="currentGroup ? '/' + currentEntry.key : '/'">{{
-        currentGroup ? '← 返回' + currentEntry.name : '← 返回学科首页'
+        currentGroup ? '← 返回' + currentEntry.name : '← 返回课程首页'
       }}</RouterLink>
       <h1>{{ currentEntry.name }}{{ currentGroup ? ' · ' + currentGroup.name : '' }}</h1>
       <p>
-        {{ entryPapers.length }} 份试卷 · {{ loading || error ? '—' : entryQuestionCount }} 题，{{
-          showingFolders ? '选择分类后查看试卷。' : '选择试卷后进入题单。'
+        {{ entrySummary
+        }}{{
+          showingFolders
+            ? '，选择分类后查看试卷。'
+            : entryPapers.length
+              ? '，选择试卷后进入题单。'
+              : ''
         }}
       </p>
     </header>
+
+    <!-- 首页 -->
     <section v-else class="hero">
       <h1 class="hero-title">期末复习题库</h1>
       <p class="hero-sub">大连理工大学国际信息与软件学院</p>
@@ -231,13 +273,75 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
       </p>
     </section>
 
-    <!-- Subject cards -->
     <section class="subjects" :class="{ 'subjects-index': !currentEntry }">
       <h2>
-        {{ showingFolders ? '选择分类' : currentEntry ? '选择试卷' : '课程列表' }}
+        {{
+          showingFolders
+            ? '选择分类'
+            : currentEntry
+              ? entryPapers.length
+                ? '选择试卷'
+                : '笔记'
+              : '课程列表'
+        }}
       </h2>
-      <div class="subject-grid">
-        <template v-if="showingFolders && currentEntry">
+
+      <!-- 首页：培养阶段 → 课程。清单与顺序都由 src/config/entries.ts 决定 -->
+      <template v-if="!currentEntry">
+        <nav v-if="stageSections.length > 1" class="stage-jump" aria-label="按培养阶段跳转">
+          <button
+            v-for="stage in stageSections"
+            :key="stage.key"
+            type="button"
+            class="stage-jump-btn"
+            @click="jumpToStage(stage.key)"
+          >
+            <span class="stage-jump-icon" aria-hidden="true">{{ stage.icon }}</span>
+            <span>{{ stage.name }}</span>
+            <span class="stage-jump-count">{{ stage.courses.length }}</span>
+          </button>
+        </nav>
+        <section
+          v-for="stage in stageSections"
+          :id="`stage-${stage.key}`"
+          :key="stage.key"
+          class="stage"
+          :aria-label="stage.name"
+        >
+          <h3 class="stage-title">
+            <span class="stage-icon" aria-hidden="true">{{ stage.icon }}</span>
+            <span class="stage-name">{{ stage.name }}</span>
+            <span class="stage-count">{{ stage.courses.length }} 门课程</span>
+          </h3>
+          <div class="subject-grid">
+            <RouterLink
+              v-for="c in stage.courses"
+              :key="c.key"
+              class="subject-card subject-link"
+              :to="c.to"
+            >
+              <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
+              <div class="sc-body">
+                <h4 class="sc-title">
+                  <span class="sc-title-text">{{ c.name }}</span>
+                  <span v-if="c.notes.length" class="sc-tag">笔记</span>
+                </h4>
+                <p class="sc-desc">{{ c.desc }}</p>
+                <p v-if="c.progress.done" class="sc-progress-text">
+                  已做 {{ c.progress.done }} 题 · 正确率 {{ c.progress.rate }}%
+                </p>
+              </div>
+              <div class="sc-count">
+                {{ loading || error ? '—' : c.count }}
+              </div>
+            </RouterLink>
+          </div>
+        </section>
+      </template>
+
+      <!-- 课程页 -->
+      <div v-else class="subject-grid">
+        <template v-if="showingFolders">
           <RouterLink
             v-for="folder in folderCards"
             :key="folder.key"
@@ -254,31 +358,13 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
             <div class="sc-count">{{ loading || error ? '—' : folder.count }} 题</div>
           </RouterLink>
         </template>
-        <!-- 入口卡：清单与顺序都由 src/config/entries.ts 决定 -->
-        <template v-if="!currentEntry">
-          <RouterLink
-            v-for="e in entryCards"
-            :key="e.key"
-            class="subject-card subject-link"
-            :to="`/${e.key}`"
-          >
-            <div class="sc-body">
-              <h3 class="sc-title">{{ e.name }}</h3>
-              <p class="sc-desc">{{ e.desc }}</p>
-              <p v-if="e.progress.done" class="sc-progress-text">
-                已做 {{ e.progress.done }} 题 · 正确率 {{ e.progress.rate }}%
-              </p>
-            </div>
-            <div class="sc-count">{{ loading || error ? '—' : e.questions }} 题</div>
-          </RouterLink>
-        </template>
-        <div v-for="s in subjects" :key="s.key" :class="{ 'paper-row': currentEntry }">
+        <div v-for="s in entryPapers" :key="s.key" class="paper-row">
           <RouterLink
             class="subject-card subject-link"
             :to="{ path: '/home', query: { category: s.key } }"
           >
             <div class="sc-body">
-              <h3 class="sc-title">{{ s.title }}</h3>
+              <h3 class="sc-title">{{ s.short }}</h3>
               <p class="sc-desc">{{ s.desc }}</p>
               <div class="sc-progress" v-if="categoryProgress[s.key]?.done">
                 <div class="sc-progress-bar">
@@ -302,24 +388,32 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
             <div class="sc-count">{{ counts[s.key] || '—' }} 题</div>
           </RouterLink>
           <button
-            v-if="currentEntry"
             type="button"
             class="btn btn-outline btn-sm"
             :disabled="loadingPaper !== null"
-            :aria-label="'导出试卷：' + s.title"
-            @click="openPaperExport(s.key, s.title)"
+            :aria-label="'导出试卷：' + s.short"
+            @click="openPaperExport(s.key, s.short)"
           >
             {{ loadingPaper === s.key ? '正在加载…' : '导出试卷' }}
           </button>
         </div>
-        <RouterLink v-if="!currentEntry" class="subject-card subject-link" to="/calculus-notes">
-          <div class="sc-body">
-            <h3 class="sc-title">微积分2</h3>
-            <p class="sc-desc">第1–18课 · 级数至高斯公式 · 笔记整理</p>
-          </div>
-          <div class="sc-count">18 课</div>
-        </RouterLink>
+        <section v-if="entryNotes.length" class="entry-notes" aria-label="笔记">
+          <h3 class="entry-notes-title">笔记</h3>
+          <RouterLink
+            v-for="note in entryNotes"
+            :key="note.route"
+            class="subject-card subject-link"
+            :to="note.route"
+          >
+            <span class="sc-icon" aria-hidden="true">{{ note.icon || '文' }}</span>
+            <div class="sc-body">
+              <h4 class="sc-title">{{ note.label }}</h4>
+            </div>
+            <span class="sc-count">笔记</span>
+          </RouterLink>
+        </section>
       </div>
+
       <p v-if="paperExportError" role="alert">{{ paperExportError }}</p>
       <p v-if="loading" role="status">正在读取题库目录…</p>
       <div v-else-if="error" role="status">
@@ -340,7 +434,7 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
       <div class="strip-divider" />
       <div class="strip-item">
         <span class="strip-num">{{ subjectCount }}</span>
-        <span class="strip-label">课程入口</span>
+        <span class="strip-label">门课程</span>
       </div>
     </section>
 
@@ -558,22 +652,142 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
   flex-shrink: 0;
   font-variant-numeric: tabular-nums;
 }
+
+/* 首页：培养阶段 → 课程 */
 .subjects-index {
   margin-bottom: clamp(32px, 5vw, 56px);
 }
 .subjects-index h2 {
   margin-bottom: 8px;
 }
+.stage-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.stage-jump-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition:
+    border-color 0.18s var(--ease-ink),
+    color 0.18s var(--ease-ink);
+}
+.stage-jump-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.stage-jump-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.stage-jump-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  font-size: 11px;
+  color: var(--text-muted);
+  background: var(--bg-hover);
+}
+.stage-jump-count {
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.stage {
+  margin-top: 20px;
+  /* 顶栏是 sticky 的 44px，跳转过来时给标题留出位置 */
+  scroll-margin-top: 60px;
+}
+.stage-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--border);
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+}
+.stage-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  background: var(--bg-hover);
+}
+.stage-count {
+  margin-left: auto;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
 .subjects-index .subject-card {
-  padding-block: 16px;
+  align-items: center;
+  padding-block: 14px;
+}
+.sc-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  font-family: var(--font-display);
+  font-size: 13px;
+  color: var(--text-secondary);
+  background: var(--bg-hover);
+}
+.sc-title-text {
+  line-height: 1.4;
+}
+.sc-tag {
+  margin-left: 8px;
+  padding: 1px 6px;
+  border: 1px solid var(--border);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--text-muted);
+  vertical-align: middle;
+  white-space: nowrap;
 }
 .subjects-index .sc-title {
-  line-height: 1.4;
   margin-bottom: 4px;
 }
 .subjects-index .sc-desc {
   line-height: 1.5;
   text-wrap: pretty;
+}
+
+/* 课程页里的笔记 */
+.entry-notes {
+  margin-top: 28px;
+}
+.entry-notes-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.entry-notes .subject-card {
+  align-items: center;
+}
+.entry-notes .sc-title {
+  margin-bottom: 0;
 }
 
 /* Features */
@@ -655,6 +869,10 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
   .hero {
     padding: 16px 0 20px;
   }
+  /* 窄屏去掉阶段跳转按钮里的图标，四个按钮能排成两行 */
+  .stage-jump-icon {
+    display: none;
+  }
   .stats-strip {
     flex-wrap: wrap;
     gap: 12px;
@@ -672,7 +890,10 @@ const subjectCount = CATEGORIES.filter((c) => !entryOfCategory(c.key)).length + 
   }
   .subjects-index .subject-card {
     padding-block: 12px;
-    gap: 12px;
+    gap: 10px;
+  }
+  .stage {
+    margin-top: 16px;
   }
   .feature-grid {
     grid-template-columns: 1fr;

@@ -23,12 +23,14 @@ cp .env.example .env                   # 填 STEPFUN_API_KEY 与 DEEPSEEK_API_KE
 python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\马" --dry-run
 
 # 3) 正式跑：一个文件夹 = 一个入口，文件夹里每份 PDF = 一张试卷卡
-python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\马" --entry "马克思主义原理" --entry-key marxism --entry-icon 马
+#    （marxism 入口已存在，只给 --entry-key 就能挂进去；新建入口还要加 --entry-stage）
+python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\马" --entry-key marxism
 ```
 
 跑完去 `npm run dev` 打开首页：入口卡 → 试卷卡 → 进 `/home` 刷题。
 
-**一句话规则**：入口名默认就是**文件夹名**；`--entry-key` 是路由（`/<key>`，只能 `a-z0-9-`，中文名必须显式给）。
+**一句话规则**：入口名默认就是**文件夹名**；`--entry-key` 是路由（`/<key>`，只能 `a-z0-9-`，中文名必须显式给）；
+新建入口时必须带培养阶段（`--entry-stage`，见 §4），入口已存在时只要 `--entry-key` 就能挂进去。
 
 ---
 
@@ -93,37 +95,38 @@ python pdf-ocr/1_render.py "试卷.pdf" --category my-paper --dpi 200
 python pdf-ocr/1_render.py .\扫描件\ --category my-paper --max-side 2600   # 一叠扫描图当一份卷
 python pdf-ocr/4_build_md.py --category my-paper --force        # 只重做 md
 python pdf-ocr/5_check.py --category my-paper                   # 看门禁结论
-python pdf-ocr/6_publish.py --category my-paper --entry "某个入口" --entry-key some-entry --paper "试卷卡名" --position 3
+python pdf-ocr/6_publish.py --category my-paper --entry "某门课" --entry-key some-course --entry-stage sophomore --paper "试卷卡名" --position 3
 ```
 
 ---
 
 ## 4. 批量导入（`7_import.py`）全部参数
 
-| 参数                         | 说明                                                                                  |
-| ---------------------------- | ------------------------------------------------------------------------------------- |
-| `--folder <目录>`            | **必填**，装着 PDF / 图片的文件夹（不递归子目录）                                     |
-| `--entry <名字>`             | 入口名，默认 = 文件夹名                                                               |
-| `--entry-key <key>`          | 路由 key（`/<key>`）。中文入口名推不出 key，**必须显式给**                            |
-| `--entry-icon <字>`          | 入口图标，1 个字（如 `马`）                                                           |
-| `--entry-desc <文字>`        | 入口卡副标题，默认自动「N 份试卷 · M 题」                                             |
-| `--paper-prefix <前缀>`      | 卡片标题前缀（默认空 = 就用文件名）                                                   |
-| `--category-prefix <前缀>`   | 分类名前缀，默认 = `--entry-key`                                                      |
-| `--dpi <数字>`               | S1 的 PDF 渲染分辨率，默认 200（图片按原始像素）                                      |
-| `--max-side <像素>`          | 图片最长边超过它就按 2 的幂缩小，默认 0 = 不缩（手机拍照 / 扫描件常用 2600 省 token） |
-| `--images one\|each`         | 图片怎么分组：`one`（默认）整夹图片当一份卷的连续页；`each` 一张图一份卷              |
-| `--only <子串>[,<子串>…]`    | **只跑名字含这些子串的卷**（补跑单卷用）。分类名与卡片序号仍按全量计划算，不会错位    |
-| `--answers paper\|ai\|auto`  | 答案从哪来，默认 `auto`：卷面答案覆盖率 <50% 时自动用 AI 解题（见 §5.5）              |
-| `--solve-passes 1\|2`        | AI 解题跑几路，默认 2 = 两路交叉校验；`1` 省钱但没人验证                              |
-| `--refresh-answers`          | 重跑 AI 解题（默认复用 `work/<分类>/ai-answers.json`，重跑不重复花钱）                |
-| `--allow-ai-answers`         | 允许发布「AI 推得的答案 > 1/2」的卷子（默认拒发，见 §7）                              |
-| `--from-step <1-6>`          | 从第几步开始（断点续跑）                                                              |
-| `--only-step <1-6>`          | 只跑这一步                                                                            |
-| `--force`                    | 让 S1 覆盖已有页图 / 让 S4 覆盖已有 md                                                |
-| `--stop-on-error`            | 某份失败就停下（**默认是继续跑下一份**）                                              |
-| `--no-build` / `--no-verify` | S6 跳过 `vite build` / 跳过 `vue-tsc` + 题库审计                                      |
-| `--dry-run`                  | 只列计划，不执行                                                                      |
-| `--quiet`                    | 只打印每份卷的完成行                                                                  |
+| 参数                         | 说明                                                                                                          |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `--folder <目录>`            | **必填**，装着 PDF / 图片的文件夹（不递归子目录）                                                             |
+| `--entry <名字>`             | 入口名，默认 = 文件夹名                                                                                       |
+| `--entry-key <key>`          | 路由 key（`/<key>`）。中文入口名推不出 key，**必须显式给**                                                    |
+| `--entry-icon <字>`          | 入口图标，1 个字（如 `马`）                                                                                   |
+| `--entry-desc <文字>`        | 入口卡副标题，默认自动「N 份试卷 · M 题」                                                                     |
+| `--entry-stage <阶段>`       | 新建入口时的培养阶段，**必填**：接受阶段 key 或中文名（如 `sophomore`、「大二基础必修」）；入口已存在时不需要 |
+| `--paper-prefix <前缀>`      | 卡片标题前缀（默认空 = 就用文件名）                                                                           |
+| `--category-prefix <前缀>`   | 分类名前缀，默认 = `--entry-key`                                                                              |
+| `--dpi <数字>`               | S1 的 PDF 渲染分辨率，默认 200（图片按原始像素）                                                              |
+| `--max-side <像素>`          | 图片最长边超过它就按 2 的幂缩小，默认 0 = 不缩（手机拍照 / 扫描件常用 2600 省 token）                         |
+| `--images one\|each`         | 图片怎么分组：`one`（默认）整夹图片当一份卷的连续页；`each` 一张图一份卷                                      |
+| `--only <子串>[,<子串>…]`    | **只跑名字含这些子串的卷**（补跑单卷用）。分类名与卡片序号仍按全量计划算，不会错位                            |
+| `--answers paper\|ai\|auto`  | 答案从哪来，默认 `auto`：卷面答案覆盖率 <50% 时自动用 AI 解题（见 §5.5）                                      |
+| `--solve-passes 1\|2`        | AI 解题跑几路，默认 2 = 两路交叉校验；`1` 省钱但没人验证                                                      |
+| `--refresh-answers`          | 重跑 AI 解题（默认复用 `work/<分类>/ai-answers.json`，重跑不重复花钱）                                        |
+| `--allow-ai-answers`         | 允许发布「AI 推得的答案 > 1/2」的卷子（默认拒发，见 §7）                                                      |
+| `--from-step <1-6>`          | 从第几步开始（断点续跑）                                                                                      |
+| `--only-step <1-6>`          | 只跑这一步                                                                                                    |
+| `--force`                    | 让 S1 覆盖已有页图 / 让 S4 覆盖已有 md                                                                        |
+| `--stop-on-error`            | 某份失败就停下（**默认是继续跑下一份**）                                                                      |
+| `--no-build` / `--no-verify` | S6 跳过 `vite build` / 跳过 `vue-tsc` + 题库审计                                                              |
+| `--dry-run`                  | 只列计划，不执行                                                                                              |
+| `--quiet`                    | 只打印每份卷的完成行                                                                                          |
 
 ### 图片输入（扫描件 / 手机拍照 / 截图）
 
@@ -131,13 +134,13 @@ python pdf-ocr/6_publish.py --category my-paper --entry "某个入口" --entry-k
 
 ```bash
 # 一个文件夹的扫描图 = 一份卷的连续页（最常见：扫描 App 一次导出一叠 IMG_*.jpg）
-python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\扫描件" --entry "某门课" --entry-key some-course
+python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\扫描件" --entry "某门课" --entry-key some-course --entry-stage sophomore
 
 # 手机拍的照偏大 → 最长边缩到 2600 再 OCR（省 token；按 2 的幂缩，不会拉花）
-python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\照片" --entry "某门课" --entry-key some-course --max-side 2600
+python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\照片" --entry "某门课" --entry-key some-course --entry-stage sophomore --max-side 2600
 
 # 一张图就是一份卷
-python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\单页卷" --entry "某门课" --entry-key some-course --images each
+python pdf-ocr/7_import.py --folder "C:\Users\me\Desktop\单页卷" --entry "某门课" --entry-key some-course --entry-stage sophomore --images each
 
 # 只调 S1（比如先看看页序对不对）
 python pdf-ocr/1_render.py .\扫描件\ --category my-paper --max-side 2600
@@ -160,16 +163,16 @@ python pdf-ocr/1_render.py .\扫描件\ --category my-paper --max-side 2600
 
 ```bash
 # 先看计划：每份 PDF 会得到哪个分类名、哪张卡片
-python pdf-ocr/7_import.py --folder .\inbox --entry "英语四级" --entry-key english-cet4 --dry-run
+python pdf-ocr/7_import.py --folder .\inbox --entry "英语四级" --entry-key english-cet4 --entry-stage general --dry-run
 
-# 只补跑第 5、7 卷（前面几步有产物会自动跳过）
-python pdf-ocr/7_import.py --folder .\inbox --entry "马克思主义原理" --entry-key marxism --only 试卷5,试卷7
+# 只补跑第 5、7 卷（前面几步有产物会自动跳过；挂到已有入口「马克思主义基本原理」）
+python pdf-ocr/7_import.py --folder .\inbox --entry-key marxism --only 试卷5,试卷7
 
 # 整条重做某两份（覆盖已有产物）
-python pdf-ocr/7_import.py --folder .\inbox --entry "马克思主义原理" --entry-key marxism --only 试卷7 --force
+python pdf-ocr/7_import.py --folder .\inbox --entry-key marxism --only 试卷7 --force
 
 # 从第 3 步开始（S1/S2 不用重跑）
-python pdf-ocr/7_import.py --folder .\inbox --entry "马克思主义原理" --entry-key marxism --from-step 3
+python pdf-ocr/7_import.py --folder .\inbox --entry-key marxism --from-step 3
 ```
 
 ### 没有答案的卷子：让 AI 把答案解出来（`--answers ai`）
@@ -180,10 +183,10 @@ python pdf-ocr/7_import.py --folder .\inbox --entry "马克思主义原理" --en
 
 ```bash
 # 一个文件夹全是没有答案的卷子（auto 会自动判定：覆盖率 <50% 就走 AI 解题）
-python pdf-ocr/7_import.py --folder .\无答案的卷子 --entry "某门课" --entry-key some-course
+python pdf-ocr/7_import.py --folder .\无答案的卷子 --entry "某门课" --entry-key some-course --entry-stage sophomore
 
 # 强制每一份都用 AI 解（卷面有答案的题一律不动）
-python pdf-ocr/7_import.py --folder .\inbox --entry "某门课" --entry-key some-course --answers ai
+python pdf-ocr/7_import.py --folder .\inbox --entry "某门课" --entry-key some-course --entry-stage sophomore --answers ai
 
 # 只想先看 AI 解得对不对（不花钱重跑别的）：单独跑 S4
 python pdf-ocr/4_build_md.py --category some-course-1 --answers ai --force
@@ -257,8 +260,8 @@ python pdf-ocr/4_build_md.py --category some-course-1 --answers ai --force
 ## 8. 发布与下架
 
 ```bash
-# 发布（S7 的最后一步就是它；也可以单跑）
-python pdf-ocr/6_publish.py --category marxism-7 --entry "马克思主义原理" --entry-key marxism --paper "马原试卷7" --position 7
+# 发布（S7 的最后一步就是它；也可以单跑；挂在已有入口「马克思主义基本原理」下）
+python pdf-ocr/6_publish.py --category marxism-7 --entry-key marxism --paper "马原试卷7" --position 7
 
 # 下架一套卷（站点源码 + 题库 + 清单一起摘掉）
 python pdf-ocr/6_publish.py --unpublish --category marxism-4
@@ -312,7 +315,7 @@ python pdf-ocr/tests/run_all.py --quiet         # 只打印每行结果
 | `test_markdown_build.py`         | md 渲染与格式契约（跨页拼接、题组、字段完整性）                 |
 | `test_answer_matching.py`        | 答案表 / 评分标准贴回题目（含不印题号的答案页）                 |
 | `test_dedupe_and_ai_review.py`   | 页内判重 + 全卷 AI 终审 / 判型 / 答案护栏                       |
-| `test_publish.py`                | 发布与下架：课程树分组、7 处注册点                              |
+| `test_publish.py`                | 发布与下架：入口带培养阶段、入口 + 5 处注册点                   |
 | `test_batch_import.py`           | 批量导入计划、退出码三桶、`--only`、失败后自动继续              |
 
 改哪一步就跑对应的那个文件；`tests/prepare_real_parser.py` 是拿真实 TS 解析端验收 md 的辅助工具（见 [`tests/README.md`](../pdf-ocr/tests/README.md)）。站点侧另有 `npm test`（vitest + `node --test`）。

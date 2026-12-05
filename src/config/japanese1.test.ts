@@ -10,9 +10,9 @@ describe('Japanese 1 integration', () => {
       { key: 'words', name: '单词', papers: ['japanese1-midterm', 'japanese1-final'] },
     ])
     expect(
-      COURSE_TREE.find((n) => n.key === 'japanese1')?.children?.[0]?.children?.map(
-        (n) => n.category,
-      ),
+      COURSE_TREE.find((n) => n.key === 'freshman')
+        ?.children?.find((n) => n.key === 'japanese1')
+        ?.children?.[0]?.children?.map((n) => n.category),
     ).toEqual(entry.papers)
     for (const category of entry.papers)
       expect(getCategoryMeta(category).bankFile).toBe(`${category}-question-bank.json`)

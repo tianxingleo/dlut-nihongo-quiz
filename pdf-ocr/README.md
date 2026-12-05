@@ -3,9 +3,9 @@
 把一堆 PDF（或扫描图片）变成站点上能刷的题库卡。**用法看 [`../docs/pdf-ocr-import-guide.md`](../docs/pdf-ocr-import-guide.md)**。
 
 ```bash
-python pdf-ocr/7_import.py --folder "C:\path\to\试卷" --entry "入口名" --entry-key entry-key --dry-run   # 先看计划
-python pdf-ocr/7_import.py --folder "C:\path\to\试卷" --entry "入口名" --entry-key entry-key            # 正式跑
-python pdf-ocr/7_import.py --folder "C:\path\to\扫描件" --entry "入口名" --entry-key entry-key           # 图片输入（扫描件/拍照）
+python pdf-ocr/7_import.py --folder "C:\path\to\试卷" --entry "入口名" --entry-key entry-key --entry-stage sophomore --dry-run   # 先看计划（新建入口必须带培养阶段）
+python pdf-ocr/7_import.py --folder "C:\path\to\试卷" --entry "入口名" --entry-key entry-key --entry-stage sophomore            # 正式跑
+python pdf-ocr/7_import.py --folder "C:\path\to\扫描件" --entry "入口名" --entry-key entry-key --entry-stage sophomore           # 图片输入（扫描件/拍照）
 ```
 
 输入**按文件头识别**（PDF / 图片 / 装着图片的文件夹，后缀不可靠也认得出）：
@@ -57,7 +57,7 @@ python pdf-ocr/tests/test_ocr_concurrency.py           # 也可以单个跑
 | `test_answer_matching.py`        | 答案表 / 评分标准贴回题目（含不印题号的答案页）                 |
 | `test_dedupe_and_ai_review.py`   | 页内判重 + 全卷 AI 终审 / 判型 / 答案护栏                       |
 | `test_ai_answer_solving.py`      | 卷面无答案时 AI 两路解题：来源标记、交叉校验、缓存、S5 门禁     |
-| `test_publish.py`                | 发布与下架：课程树分组、7 处注册点                              |
+| `test_publish.py`                | 发布与下架：入口带培养阶段、入口 + 5 处注册点                   |
 | `test_batch_import.py`           | 批量导入计划、图片分组、退出码三桶、`--only`、失败后自动继续    |
 
 `prepare_real_parser.py` 不是测试，是**辅助工具**：生成一份打补丁的 TS 解析器副本，

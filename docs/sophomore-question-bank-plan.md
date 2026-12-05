@@ -79,43 +79,14 @@ scripts/pan/                               # 网盘同步工具（入库）
 
 ## 4. 页面编排
 
-### 4.1 首页入口（一卡三组）
+### 4.1 首页入口与侧栏课程树（方案已更新）
 
-`src/config/entries.ts` 新增一个入口，不占满首页：
+本节原先设计的「首页一张大二卡、先选方向再选课程」与「侧栏方向分组」已被
+[课程分类表](course-classification.md) 取代：现在是一门课一个入口、带培养阶段，
+大二不再分「软件核心 / 物理电子 / 语言思政」方向分组，侧栏课程树由课程清单
+（`src/config/entries.ts`）自动生成，不再手工维护。落地后的逐门课对照见课程分类表第 2 节。
 
-```ts
-{
-  key: 'sophomore',
-  name: '大二基础必修',
-  icon: '二',
-  papers: [ /* 40 个课程键，按优先级与方向排序 */ ],
-  groups: [
-    { key: 'software', name: '软件核心', papers: [/* 22 门 */] },
-    { key: 'physics',  name: '物理电子', papers: [/* 12 门 */] },
-    { key: 'general',  name: '语言思政', papers: [/* 6 门 */] },
-  ],
-}
-```
-
-首页只多一张卡；点进后先选方向，再选课程，再选题单，共三层。
-
-### 4.2 侧边课程树（与入口同构）
-
-`src/config/courseTree.ts` 新增：
-
-```
-大二基础必修（二）
-├─ 软件核心
-│  ├─ 数据结构与算法（软国）
-│  ├─ 操作系统（软国）
-│  └─ …
-├─ 物理电子
-│  └─ …
-└─ 语言思政
-   └─ …
-```
-
-### 4.3 去重与合并
+### 4.2 去重与合并
 
 - 计算机组成与结构（软国）/计算机组织与结构：与现有 `computer-*` 5 卷比对去重
 - 马克思基本原理：与现有 `marxism-*` 7 卷比对去重
@@ -133,7 +104,7 @@ scripts/pan/                               # 网盘同步工具（入库）
   → 子代理转写 papers/*.md + papers.json        # 一课一代理，见转写规范
   → python pdf-ocr/5_check.py --md …            # 离线契约校验（0/2 通过）
   → npx tsx scripts/pan/build-course.ts         # 多卷合并为一课一库（组=卷）
-  → python scripts/pan/register-course.py       # 注册 7 处（入口/课程树/审计/元数据）
+  → python scripts/pan/register-course.py       # 注册 6 处（入口/分类/测试/元数据/审计）
 ```
 
 - Word（doc/docx）：docx 技能或 antiword 提取文字后转写，不进 OCR
@@ -181,7 +152,7 @@ scripts/pan/                               # 网盘同步工具（入库）
 - `scripts/pan/download.py`：精选下载（跳过被拦）
 - `scripts/pan/probe.py`：逐文件试读探测
 - `scripts/pan/build-course.ts`：多卷合并为一课一库
-- `scripts/pan/register-course.py`：课程注册 7 处
+- `scripts/pan/register-course.py`：课程注册 6 处（入口 + 分类、测试、元数据、审计）
 - `data/raw/pan/file-tree.json`：49 门完整树
 - `data/raw/pan/quiz-candidates.json`：题目候选初筛
 - `data/raw/pan/download-status.json`：157 可下 / 710 被拦逐文件结论

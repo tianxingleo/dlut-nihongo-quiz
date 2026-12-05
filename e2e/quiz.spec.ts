@@ -199,12 +199,14 @@ test('手机首屏可以直接进入课程，窄屏首页无横向溢出', async
   await page.setViewportSize({ width: 320, height: 844 })
   await page.goto('./')
   await expect(page.getByRole('heading', { name: '课程列表' })).toBeInViewport({ ratio: 1 })
+  // 第一行是「公共基础通识」的第一门课；只有一份题库的课程点卡片直达题库
   const course = page.locator('.subject-card').first()
+  await expect(course).toContainText('军事理论')
   await expect(course).toBeInViewport({ ratio: 1 })
   await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
   await course.focus()
   await page.keyboard.press('Enter')
-  await expect(page.getByRole('heading', { name: '综合日语1', exact: true })).toBeVisible()
+  await expect(page).toHaveURL(/#\/home\?category=military$/)
 })
 
 test('窄屏课程先显示题单，且可直接开始指定题单', async ({ page }) => {
@@ -239,4 +241,50 @@ test('答题后先显示反馈，展开时解析位于下一题之前', async ({
     .toBe(true)
   await next.click()
   await expect(page.locator('.q-stem')).not.toHaveText(firstStem)
+})
+
+test('首页按培养阶段分区，侧栏课程树与课程清单是同一套结构', async ({ page }) => {
+  await page.goto('./')
+  await expect(page.getByRole('heading', { name: '课程列表' })).toBeVisible()
+
+  // 四个培养阶段依次成段，每段标明课程数
+  const stages = page.locator('.stage-title')
+  await expect(stages).toHaveCount(4)
+  await expect(stages.nth(0)).toContainText('公共基础通识')
+  await expect(stages.nth(1)).toContainText('大一基础必修')
+  await expect(stages.nth(2)).toContainText('大二基础必修')
+  await expect(stages.nth(3)).toContainText('大三基础必修')
+  await expect(page.locator('#stage-junior .subject-card')).toHaveCount(1)
+
+  // 阶段跳转：点一下滚到对应分区（标题停在吸顶导航栏下方）
+  await page.locator('.stage-jump-btn', { hasText: '大三基础必修' }).click()
+  const stageTop = () =>
+    page.evaluate(() => document.getElementById('stage-junior')!.getBoundingClientRect().top)
+  await expect.poll(async () => Math.round(await stageTop())).toBeLessThan(120)
+  await expect.poll(async () => Math.round(await stageTop())).toBeGreaterThanOrEqual(44)
+
+  // 侧栏：阶段 → 课程 → 题库 / 笔记，微积分2 下面挂着过程考两套卷和核心笔记。
+  // 当前题库所在的分支会被自动展开，所以先看展开状态再决定点不点
+  await page.locator('.nav-drawer-btn').click()
+  const drawer = page.locator('.drawer-panel')
+  const expand = async (text: string) => {
+    const row = drawer.locator('.tree-group', { hasText: text })
+    if ((await row.getAttribute('aria-expanded')) !== 'true') await row.click()
+  }
+  await expand('大一基础必修')
+  await expand('微积分2')
+  const calculus = drawer.locator('.tree-group', { hasText: '微积分2' }).locator('..')
+  await expect(calculus.locator('.tree-leaf')).toHaveText([
+    '春季过程考 · 卷一',
+    '春季过程考 · 卷二',
+    /核心笔记/,
+  ])
+  await page.locator('.drawer-close').click()
+
+  // 从列表靠下的位置点进课程，新页面从顶部开始（不停在上一个页面的滚动位置）
+  expect(await page.evaluate(() => window.scrollY)).toBeGreaterThan(0)
+  await page.locator('.subject-card', { hasText: '人工智能基础' }).click()
+  await expect(page).toHaveURL(/#\/home\?category=ai-basics$/)
+  await expect(page.locator('.home-header')).toBeInViewport()
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0)
 })

@@ -154,7 +154,7 @@ git commit -m "content: add 3 history questions to T0 list"
 2. **写 parser**：复制 `scripts/parse-history-markdown.ts` 改名 `parse-english-markdown.ts`，调整正则和分类常量
 3. **注册脚本**：在 `package.json` 的 `scripts` 里加 `"parse:english": "tsx scripts/parse-english-markdown.ts"`
 4. **扩展类型**：在 [`src/types/question.ts`](../src/types/question.ts) 的 `Category` 联合类型里加 `'english'`
-5. **接前端**：在 `src/config/categories.ts` 注册题库，在 `entries.ts` 和 `courseTree.ts` 配置课程入口，并确认计数及审计脚本已纳入该题库
+5. **接前端**：在 `src/config/categories.ts` 注册题库，在 `entries.ts` 里把题库挂到所属课程（带培养阶段），课程树自动生成，并确认计数及审计脚本已纳入该题库
 6. **跑 parser、提交**：`npm run parse:english && git add ...`
 
 > 如果新分类只有单选题、没有判断/多选，可以直接复用 `parse-markdown.ts` 的逻辑，但**不要共用 JSON 输出**——每个分类一个独立文件，避免分类切换时全量重载。

@@ -82,6 +82,8 @@ watch(
 
 function shouldRender(n: TreeNode): boolean {
   if (n.requireUnlock && !props.isUnlocked) return false
+  // 子节点全都不可见的分组（比如只挂着一篇未解锁的笔记）也不显示，免得点开是空的
+  if (n.type === 'group') return n.children?.some(shouldRender) ?? false
   return true
 }
 </script>

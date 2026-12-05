@@ -12,6 +12,9 @@
     # 用一个文件夹批量导入到**指定入口**（文件夹里多份 PDF 都挂到同一入口下）
     python pdf-ocr/7_import.py --folder .\\inbox --entry "英语四级" --entry-key english-cet4 --entry-icon 英
 
+    # 新建入口（一门新课）时必须给培养阶段；--entry-stage 接受阶段 key 或中文显示名：
+    python pdf-ocr/7_import.py --folder .\\inbox --entry "大学英语3" --entry-key sophomore-english-3 --entry-stage sophomore
+
     # 先看计划不跑（打印每个 PDF 的分类名与要执行的步骤）
     python pdf-ocr/7_import.py --folder .\\inbox --dry-run
 
@@ -30,6 +33,8 @@
 规则：
   * 入口名默认 = **文件夹名**；`--entry` 可覆盖。
   * `--entry-key` 不填时由入口名推（只用 a-z 0-9 -；中文名推不出来时必须显式给）。
+  * 入口还不存在（新课）时必须给 `--entry-stage`（培养阶段，见 `src/config/stages.ts`）；
+    入口已存在时可不给（阶段跟着入口走）。
   * 每个 PDF 一张试卷：卡片标题默认 = **PDF 文件名**（去扩展名）；`--paper-prefix` 可加前缀。
   * 分类名（= `data/raw/<分类名>/` + `public/<分类名>-question-bank.json` 的 key）默认
     `<entry-key>-<序号>`，可用 `--category-prefix` 换前缀。
@@ -232,6 +237,8 @@ def import_one(row: dict, opts: argparse.Namespace, first: bool) -> int:
                 argv += ["--entry-icon", opts.entry_icon]
             if opts.entry_desc:
                 argv += ["--entry-desc", opts.entry_desc]
+            if opts.entry_stage:
+                argv += ["--entry-stage", opts.entry_stage]
             if opts.no_build:
                 argv.append("--no-build")
             if opts.no_verify:
@@ -309,6 +316,11 @@ def main() -> int:
     parser.add_argument("--entry-key", help="入口 key（路由 /<key>；默认由入口名推，推不出必须显式给）")
     parser.add_argument("--entry-icon", help="入口图标（1 个字，如「马」）")
     parser.add_argument("--entry-desc", help="入口描述")
+    parser.add_argument(
+        "--entry-stage",
+        help="新入口所属的培养阶段（新建入口时必填，入口已存在可不给）。"
+        "接受阶段 key 或中文显示名，如 sophomore / 大二基础必修",
+    )
     parser.add_argument("--paper-prefix", default="", help="卡片标题前缀（默认空，标题就是文件名）")
     parser.add_argument(
         "--only",

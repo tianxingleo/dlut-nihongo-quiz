@@ -39,6 +39,7 @@ import {
   useActiveSubBankKey,
 } from '../stores/categoryStore'
 import { CATEGORIES, GROUPED_CATEGORIES, getCategoryMeta } from '../config/categories'
+import { entryOfCategory } from '../config/entries'
 import { getScopeFilters } from '../config/scopeFilters'
 import { STORAGE_KEYS } from '../constants'
 import { computeStreak } from '../utils/streak'
@@ -456,6 +457,13 @@ function handleResetGroup(groupId: string) {
 
 const meta = computed(() => getCategoryMeta(activeCategory.value))
 
+/** 这份题库所属的课程页。课程里有多份题库、分组或笔记时才需要「回去再选」；单题库课程就是它自己 */
+const courseEntry = computed(() => {
+  const entry = entryOfCategory(activeCategory.value)
+  if (!entry || entry.papers.length <= 0) return undefined
+  return entry.papers.length > 1 || entry.groups?.length || entry.notes?.length ? entry : undefined
+})
+
 const scopeFilters = computed(() => getScopeFilters(activeCategory.value))
 const bankScopeFilters = computed(() => scopeFilters.value.filter((scope) => !scope.groupOnly))
 const groupScopes = computed(() => {
@@ -649,12 +657,9 @@ const groupViewHint = computed(() => {
   </div>
   <div v-else class="home">
     <PaperExportDialog v-if="paperExport" :source="paperExport" @close="paperExport = null" />
-    <!-- 计算机组成各套卷的返回入口：贴在 main 左上角（见 App.vue 的 .main 定位上下文），不占文档流 -->
-    <RouterLink
-      v-if="activeCategory.startsWith('computer-')"
-      class="btn btn-ghost corner-back"
-      to="/computer-organization"
-      >← 计算机组成（软国际） · 选择试卷</RouterLink
+    <!-- 题库所属课程的返回入口：贴在 main 左上角（见 App.vue 的 .main 定位上下文），不占文档流 -->
+    <RouterLink v-if="courseEntry" class="btn btn-ghost corner-back" :to="'/' + courseEntry.key"
+      >← {{ courseEntry.name }} · 选择试卷</RouterLink
     >
     <header class="home-header">
       <div class="title-row">
@@ -1060,6 +1065,18 @@ const groupViewHint = computed(() => {
   line-height: 1.2;
   white-space: nowrap;
   background: transparent;
+}
+
+/* 窄屏（手机、竖屏平板）内容区贴着左边，贴角的链接会盖住页面标题：
+   改成排在标题上方、随页面一起滚动 */
+@media (max-width: 768px) {
+  .home .btn.corner-back {
+    position: static;
+    display: inline-flex;
+    margin-bottom: 12px;
+    padding: 6px 12px;
+    font-size: 13px;
+  }
 }
 
 .home-header {

@@ -3,6 +3,8 @@
 用法：
   python pdf-ocr/6_publish.py --category computer-2026-midterm
   python pdf-ocr/6_publish.py --category X --short "2026期中（软国）" --long "计算机组成 · 2026期中" --dry-run
+  # 新建入口（一门新课）时必须给培养阶段；--entry-stage 接受阶段 key 或中文显示名：
+  python pdf-ocr/6_publish.py --category X --entry "大学英语3" --entry-key sophomore-english-3 --entry-stage sophomore
 
 **下架**（把一套卷 / 一个入口从站点撤掉，改动量与发布对称）：
   python pdf-ocr/6_publish.py --unpublish --category marxism-4            # 只下架这一套卷
@@ -13,16 +15,20 @@
 
   1. **生成题目卡片的数据**：调 `scripts/parse-computer-paper.ts`（复用与日语 2024 同一套解析器）
      → `public/<分类名>-question-bank.json` + `data/processed/<分类名>-validation-report.json`
-  2. **把新分类"拼接"进站点源码**，共 6 处（少一处卡片就不出现 / 或不被审计覆盖）：
+  2. **把新分类"拼接"进站点源码**，共 5 处（少一处卡片就不出现 / 或不被审计覆盖）：
 
      | 文件 | 拼什么 |
      |---|---|
      | `src/types/question.ts` | `Category` 联合类型 |
      | `src/config/categories.ts` | `CATEGORIES` 条目（短名/长名/描述/图标/bankFile/题单视图） |
-     | `src/config/courseTree.ts` | `computer-organization` 组下的叶子（侧栏/课程树入口） |
      | `src/config/categories.test.ts` | 硬编码的 key 列表 |
      | `scripts/generate-meta.mjs` | `banks` 列表 → `public/_meta.json`（首页题数） |
      | `scripts/audit-banks.mjs` | `BANKS` 列表（否则新库不在审计范围内） |
+
+     入口（`src/config/entries.ts`）在这 5 处之前先处理：试卷挂进所属入口的 `papers[]`
+     （**顺序即课程页卡片顺序**），入口不存在就新建 —— 新入口必须带培养阶段
+     （`--entry-stage`，插到同阶段最后一个入口之后）。侧栏课程树（`src/config/courseTree.ts`）
+     由 entries 自动生成，不需要也不应该在这里拼接。
 
      > 试卷清单本身**不需要登记**：`parse-computer-paper.ts` 从 `data/processed/*-check.json`
      > （S5 写的结论）自动发现所有已通过校验的试卷。
@@ -57,7 +63,6 @@ STEPS = 6
 TOUCHED_SOURCE_FILES = (
     "src/config/entries.ts",
     "src/config/categories.ts",
-    "src/config/courseTree.ts",
     "src/types/question.ts",
     "src/config/categories.test.ts",
     "scripts/generate-meta.mjs",
@@ -205,119 +210,6 @@ def patch_categories_array(text: str, key: str, meta: dict, order: dict) -> tupl
     return text[:end] + block + text[end:], f"short='{meta['short']}'"
 
 
-def patch_course_tree(text: str, key: str, meta: dict, order: dict) -> tuple[str, str]:
-    """`src/config/courseTree.ts`：把试卷作为叶子挂进课程树（侧栏入口）。
-
-    分组的选用规则（**通用，不再只认 computer-***）：
-      1. `--course-group <组key>` 指定 → 挂进那个已有分组（不存在就报错并列出可用分组）；
-      2. 分类名以 `computer-` 开头 → 挂进「计算机组成（软国际）」（老行为不变）；
-      3. 其它分类名 → **自动新建一个分组**（组名 = 入口名，图标 = 入口图标）。
-
-    以前第 3 种情况直接报错"请手动往 courseTree.ts 加叶子" —— 那是把工具该干的活推给人。
-    位置规则与 CATEGORIES 一致，**保证侧栏顺序和「选择试卷」区顺序相同**。
-
-    只支持顶层分组：`--course-group` 不要指向嵌套子分组（children 结尾按顶层
-    缩进锚定，嵌套分组的叶子会被挂错层；嵌套树由调用方整体重建）。
-    """
-    leaf_re = re.compile(r"(?m)^      \{\n        type: 'leaf',\n        key: '([^']+)',")
-    remove_re = re.compile(
-        rf"(?m)^      \{{\n        type: 'leaf',\n        key: '{re.escape(key)}',\n(?:.*\n)*?      \}},\n"
-    )
-    label = str(meta["short"]).replace("\\", "\\\\").replace("'", "\\'")
-    leaf = (
-        "      {\n"
-        "        type: 'leaf',\n"
-        f"        key: '{key}',\n"
-        f"        label: '{label}',\n"
-        f"        category: '{key}',\n"
-        "      },\n"
-    )
-
-    group_key = str(meta.get("courseGroup") or "").strip()
-    if not group_key:
-        group_key = "computer-organization" if key.startswith("computer-") else ""
-
-    if group_key and f"key: '{group_key}'," not in text:
-        available = re.findall(r"(?m)^    key: '([^']+)',$", text)
-        c.fail(
-            f"--course-group 指定的分组 `{group_key}` 在 src/config/courseTree.ts 里不存在。\n"
-            f"        现有分组：{'、'.join(available) if available else '（无）'}\n"
-            f"        不指定 --course-group 时，非 computer-* 的试卷会**自动新建分组**（组名=入口名）",
-            1,
-        )
-
-    if not group_key:
-        # 自动分组：**先找同名分组并进去**。早期版本每份卷都新建一个 `<分类>-group`，
-        # 结果侧栏里并排出现 5 个一模一样的「马克思主义原理」，每组只挂 1 份卷。
-        group_label = str(meta.get("entryName") or meta["short"]).replace("\\", "\\\\").replace("'", "\\'")
-        same = re.search(
-            rf"(?m)^    key: '([^']+)',\n    label: '{re.escape(group_label)}',$", text
-        )
-        if same:
-            group_key = same.group(1)
-        else:
-            group_key = f"{key}-group"
-            if f"key: '{group_key}'," in text:
-                return text, "分组与叶子已存在（位置不变）"
-            icon = str(meta.get("entryIcon") or "书").replace("\\", "\\\\").replace("'", "\\'")
-            block = (
-                "  {\n"
-                "    type: 'group',\n"
-                f"    key: '{group_key}',\n"
-                f"    label: '{group_label}',\n"
-                f"    icon: '{icon}',\n"
-                "    children: [\n"
-                f"{leaf}"
-                "    ],\n"
-                "  },\n"
-            )
-            # 找到 **COURSE_TREE 数组字面量**的结尾（不能 rindex("]") —— 文件后面还有别的 `]`）
-            anchor = text.index("export const COURSE_TREE")
-            end = text.index("\n]", anchor) + 1
-            return text[:end] + block + text[end:], f"已新建分组「{group_label}」（{group_key}）并挂上叶子"
-
-    group = text.index(f"key: '{group_key}',")
-    children_start = text.index("children: [", group) + len("children: [")
-    children_end = text.index("\n    ],", children_start)
-
-    exists = any(m.group(1) == key for m in leaf_re.finditer(text, children_start, children_end))
-    explicit = (order or {}).get("mode", "last") != "last" or bool((order or {}).get("explicit"))
-    if exists and not explicit:
-        # 叶子已在（位置不动），但**标题可能变了** —— 实测文件名带下载后缀 `马原试卷1(1)`，
-        # 后来名字改干净了，侧栏却还挂着旧标题（和「选择试卷」卡片的名字对不上）。
-        # 这里只刷新 label 那一行（类别/位置一概不动，避免把手工写过的叶子改坏）。
-        current = re.search(
-            rf"(?m)^      \{{\n        type: 'leaf',\n        key: '{re.escape(key)}',\n"
-            rf"        label: '([^']*)',$",
-            text[children_start:children_end],
-        )
-        if current and current.group(1) != label:
-            start = children_start + current.start(1)
-            return (
-                text[:start] + label + text[start + len(current.group(1)) :],
-                f"标题刷新为「{meta['short']}」（位置不变）",
-            )
-        return text, "已存在（位置不变）"
-    before = text
-    if exists:
-        text = remove_re.sub("", text, count=1)
-        group = text.index(f"key: '{group_key}',")
-        children_start = text.index("children: [", group) + len("children: [")
-        children_end = text.index("\n    ],", children_start)
-
-    spans = [
-        (m.start(), m.group(1)) for m in leaf_re.finditer(text, children_start, children_end)
-    ]
-    siblings = [k for _, k in spans]
-    index = insertion_index(siblings, order)
-    offset = spans[index][0] if index < len(spans) else children_end + 1
-    result = text[:offset] + leaf + text[offset:]
-    if result == before:
-        return before, f"已在该位置（{_describe_position(siblings, index)}）"
-    detail = f"{'移动' if exists else '插入'}到{_describe_position(siblings, index)}"
-    return result, detail
-
-
 def patch_test_key_list(text: str, key: str, meta: dict, order: dict) -> tuple[str, str]:
     """`src/config/categories.test.ts` 里硬编码的 key 列表（不改测试会红）。"""
     if f"'{key}'," in text:
@@ -389,12 +281,44 @@ def write_source(path: Path, text: str, crlf: bool) -> None:
 PATCHERS = [
     ("src/types/question.ts", patch_category_union),
     ("src/config/categories.ts", patch_categories_array),
-    ("src/config/courseTree.ts", patch_course_tree),
     ("src/config/categories.test.ts", patch_test_key_list),
     ("scripts/generate-meta.mjs", patch_meta_keys),
     ("scripts/audit-banks.mjs", patch_audit_banks),
 ]
 ENTRIES_RELATIVE = "src/config/entries.ts"
+
+# 培养阶段（首页分区 = 侧栏课程树的顶层分组），与 src/config/stages.ts 保持一致：
+# 顺序即显示顺序；值为 (站上显示名, 图标字, 对应的云盘目录名)。
+STAGES = {
+    "general": ("公共基础通识", "通", "00公共基础通识课程"),
+    "freshman": ("大一基础必修", "一", "01大一基础必修课程"),
+    "sophomore": ("大二基础必修", "二", "02大二基础必修课程"),
+    "junior": ("大三基础必修", "三", "03大三基础必修课程"),
+}
+
+
+def normalize_stage(value: str | None) -> str:
+    """`--entry-stage` 规范化：接受阶段 key（sophomore）或中文显示名（「大二基础必修」）。"""
+    text = str(value or "").strip()
+    if not text:
+        return ""
+    stage = stage_key(text)
+    if not stage:
+        names = "、".join(stage_meta[0] for stage_meta in STAGES.values())
+        c.fail(
+            f"--entry-stage「{text}」不是有效的培养阶段（新课程要带培养阶段，否则首页没有分区可放）。"
+            f"可用：{'/'.join(STAGES)}，或中文显示名：{names}",
+            1,
+        )
+    return stage
+
+
+def stage_key(value: str | None) -> str:
+    """阶段 key 或中文显示名 → 阶段 key；认不出来返回空串（不报错，由调用方决定）。"""
+    text = str(value or "").strip()
+    if text in STAGES:
+        return text
+    return next((key for key, meta in STAGES.items() if meta[0] == text), "")
 
 
 # ── 入口卡（src/config/entries.ts）：先建入口，再挂试卷 ──────────────────
@@ -405,7 +329,9 @@ def parse_entries(text: str) -> tuple[str, list[dict], str]:
     """把 `src/config/entries.ts` 拆成 (前文, 入口列表, 后文)。
 
     这个文件是**我们生成的**（格式固定），所以直接解析结构比正则手术稳。
-    人类在数组里加的注释会在重写时丢掉 —— 注释请写在文件头的文档串里。
+    分节注释（`// ── 大二基础必修（云盘 …）`）不属于任何入口块，重写时按 `stage`
+    重新生成。每个入口 = 一门课程：`stage` 是所属培养阶段，`notes` 是挂在课程下的
+    笔记页，两者都要原样往返（丢了会让课程从首页分区里掉出去）。
     """
     start = text.index(ENTRIES_MARKER) + len(ENTRIES_MARKER)
     end = text.index("\n]\n", start)
@@ -416,11 +342,14 @@ def parse_entries(text: str) -> tuple[str, list[dict], str]:
         name = re.search(r"name: '([^']*)'", chunk)
         icon = re.search(r"icon: '([^']*)'", chunk)
         desc = re.search(r"desc: '([^']*)'", chunk)
+        stage = re.search(r"(?m)^    stage: '([^']+)',", chunk)
         papers_block = re.search(r"papers: \[(.*?)\]", chunk, re.S)
         if not key:
             continue
         groups: list[dict] = []
-        groups_block = re.search(r"groups: \[(.*)\]", chunk, re.S)
+        # 收在第一个 `],` 上（它可能就是入口块的最后一行，后面没有换行）：
+        # 分组对象都是单行（`papers: [...] }`），不会提前撞上
+        groups_block = re.search(r"groups: \[(.*?)\],(?:\n|$)", chunk, re.S)
         if groups_block:
             for gm in re.findall(r"\{(.*?)\}", groups_block.group(1), re.S):
                 gk = re.search(r"key: '([^']+)'", gm)
@@ -432,27 +361,90 @@ def parse_entries(text: str) -> tuple[str, list[dict], str]:
                         "name": gn.group(1) if gn else gk.group(1),
                         "papers": re.findall(r"'([^']+)'", gp.group(1)) if gp else [],
                     })
+        notes: list[dict] = []
+        # 笔记对象一律多行写（prettier 不会把它折回单行），这里也只认多行
+        notes_block = re.search(r"    notes: \[\n(.*?)\n    \],", chunk, re.S)
+        if notes_block:
+            for nm in re.findall(r"      \{\n(.*?)\n      \},", notes_block.group(1), re.S):
+                nl = re.search(r"label: '([^']*)'", nm)
+                nr = re.search(r"route: '([^']*)'", nm)
+                if not (nl and nr):
+                    continue
+                ni = re.search(r"icon: '([^']*)'", nm)
+                notes.append({
+                    "label": nl.group(1),
+                    "route": nr.group(1),
+                    "icon": ni.group(1) if ni else "",
+                    "requireUnlock": bool(re.search(r"requireUnlock: true", nm)),
+                })
         entries.append(
             {
                 "key": key.group(1),
                 "name": name.group(1) if name else key.group(1),
                 "icon": icon.group(1) if icon else "组",
                 "desc": desc.group(1) if desc else "",
+                "stage": stage.group(1) if stage else "",
                 "papers": re.findall(r"'([^']+)'", papers_block.group(1)) if papers_block else [],
                 "groups": groups,
+                "notes": notes,
             }
         )
     return text[:start], entries, text[end:]
 
 
+PRINT_WIDTH = 100  # 与 .prettierrc 的 printWidth 一致
+
+
+def _text_width(text: str) -> int:
+    """prettier 量列宽的口径：全角字符（中日韩、全角标点、表情）算 2 列。"""
+    width = 0
+    for char in text:
+        code = ord(char)
+        wide = (
+            0x1100 <= code <= 0x115F
+            or code in (0x2329, 0x232A)
+            or 0x2E80 <= code <= 0xA4CF
+            and code != 0x303F
+            or 0xAC00 <= code <= 0xD7A3
+            or 0xF900 <= code <= 0xFAFF
+            or 0xFE10 <= code <= 0xFE19
+            or 0xFE30 <= code <= 0xFE6F
+            or 0xFF00 <= code <= 0xFF60
+            or 0xFFE0 <= code <= 0xFFE6
+            or 0x1F300 <= code <= 0x1F64F
+            or 0x1F900 <= code <= 0x1F9FF
+            or 0x20000 <= code <= 0x3FFFD
+        )
+        width += 2 if wide else 1
+    return width
+
+
+def _fits(line: str) -> bool:
+    return _text_width(line) <= PRINT_WIDTH
+
+
+def _group_line(group: dict) -> str:
+    papers_text = ", ".join(f"'{paper}'" for paper in group["papers"])
+    return f"{{ key: '{group['key']}', name: '{group['name']}', papers: [{papers_text}] }}"
+
+
 def render_entries(entries: list[dict]) -> str:
     """渲染 ENTRIES 数组的**内部文本**：以 `\\n` 开头、结尾**不带**换行。
 
-    这样 `head`（到 `[` 为止）+ 本函数结果 + `tail`（从 `\\n]` 开始）拼起来才刚好，
+    这样 `head`（到 `[` 为止）+ 本函数结果 + `tail`（从 `\\n` 开始）拼起来才刚好，
     不会多出空行（实测：边界差一个换行会直接让解析器数出 0 个入口）。
+    `papers` / `groups` 的折行对齐 prettier（放得下一行就写一行）：对 prettier 格式化过的
+    文件，重渲染能逐字复原，不会跟格式化工具来回改格式。
     """
     blocks: list[str] = []
+    last_stage = None
     for entry in entries:
+        # 每个阶段的第一门课前留一行分节注释：文件按阶段成段，人读起来和首页分区对得上
+        stage = entry.get("stage") or ""
+        if stage and stage != last_stage:
+            name, _, source = STAGES.get(stage) or (stage, "", "")
+            blocks.append(f"  // ── {name}（云盘 {source}）" if source else f"  // ── {name}")
+        last_stage = stage
         lines = [
             "  {",
             f"    key: '{entry['key']}',",
@@ -461,14 +453,36 @@ def render_entries(entries: list[dict]) -> str:
         ]
         if entry.get("desc"):
             lines.append(f"    desc: '{entry['desc']}',")
-        lines.append("    papers: [")
-        lines.extend(f"      '{paper}'," for paper in entry["papers"])
-        lines.append("    ],")
+        if entry.get("stage"):
+            lines.append(f"    stage: '{entry['stage']}',")
+        # 短数组写在一行、放不下才逐行 —— 与 prettier 的折行规则一致，
+        # 这样重渲染能逐字复原盘上文件（见 render_entries 的说明）
+        papers_text = ", ".join(f"'{paper}'" for paper in entry["papers"])
+        if _fits(f"    papers: [{papers_text}],"):
+            lines.append(f"    papers: [{papers_text}],")
+        else:
+            lines.append("    papers: [")
+            lines.extend(f"      '{paper}'," for paper in entry["papers"])
+            lines.append("    ],")
         if entry.get("groups"):
-            lines.append("    groups: [")
-            for group in entry["groups"]:
-                papers = ", ".join(f"'{p}'" for p in group["papers"])
-                lines.append(f"      {{ key: '{group['key']}', name: '{group['name']}', papers: [{papers}] }},")
+            groups_text = ", ".join(_group_line(group) for group in entry["groups"])
+            if _fits(f"    groups: [{groups_text}],"):
+                lines.append(f"    groups: [{groups_text}],")
+            else:
+                lines.append("    groups: [")
+                lines.extend(f"      {_group_line(group)}," for group in entry["groups"])
+                lines.append("    ],")
+        if entry.get("notes"):
+            lines.append("    notes: [")
+            for note in entry["notes"]:
+                lines.append("      {")
+                lines.append(f"        label: '{note['label']}',")
+                lines.append(f"        route: '{note['route']}',")
+                if note.get("icon"):
+                    lines.append(f"        icon: '{note['icon']}',")
+                if note.get("requireUnlock"):
+                    lines.append("        requireUnlock: true,")
+                lines.append("      },")
             lines.append("    ],")
         lines.append("  },")
         blocks.append("\n".join(lines))
@@ -480,21 +494,21 @@ def resolve_entry(text: str, category: str, meta: dict, want_name: str, want_key
 
     返回 (入口 key, 入口名, 图标, 副标题, 是否新建)。
     匹配顺序：`--entry-key` 精确 → `--entry` 名字精确 → 这份试卷当前所在入口 → 新建。
+    入口已存在时把它现有的培养阶段回填进 `meta['entryStage']`（阶段跟着入口走，
+    不因为这次调用而搬动已有入口）。
     """
     _, entries, _ = parse_entries(text)
     by_key = {e["key"]: e for e in entries}
     by_name = {e["name"]: e for e in entries}
 
-    if want_key and want_key in by_key:
-        e = by_key[want_key]
-        return e["key"], e["name"], e["icon"], e["desc"], False
-    if want_name and want_name in by_name:
-        e = by_name[want_name]
-        return e["key"], e["name"], e["icon"], e["desc"], False
-    if not want_key and not want_name:
-        current = next((e for e in entries if category in e["papers"]), None)
-        if current:
-            return current["key"], current["name"], current["icon"], current["desc"], False
+    found = by_key.get(want_key) if want_key else None
+    if found is None and want_name:
+        found = by_name.get(want_name)
+    if found is None and not want_key and not want_name:
+        found = next((e for e in entries if category in e["papers"]), None)
+    if found is not None:
+        meta["entryStage"] = found.get("stage") or meta.get("entryStage") or ""
+        return found["key"], found["name"], found["icon"], found["desc"], False
 
     # 新建：key 优先用 --entry-key，否则从名字里抽 ASCII（中文名抽不出来就必须显式给）
     new_key = re.sub(r"[^a-z0-9-]+", "-", (want_key or "").lower()).strip("-")
@@ -512,9 +526,10 @@ def resolve_entry(text: str, category: str, meta: dict, want_name: str, want_key
 
 
 def patch_entries(text: str, key: str, meta: dict, order: dict) -> tuple[str, str]:
-    """把这份试卷挂进目标入口的 `papers[]`（**顺序即「选择试卷」区卡片顺序**）。
+    """把这份试卷挂进目标入口的 `papers[]`（**顺序即课程页的卡片顺序**）。
 
-    - 入口已存在 → 只加试卷；不存在 → 先新建入口再挂。
+    - 入口已存在 → 只加试卷；不存在 → 先新建入口再挂（新入口必须给 `meta['entryStage']`，
+      插到同阶段最后一个入口之后 —— 文件按阶段成段，首页与侧栏的顺序才一致）。
     - 一份试卷只能属于一个入口：会先从其它入口的 `papers` 里摘掉它。
     - 已经在目标入口里时，位置参数会把它**移动**到新位置（默认追加到最后）。
     """
@@ -528,24 +543,40 @@ def patch_entries(text: str, key: str, meta: dict, order: dict) -> tuple[str, st
     target = target_before
     created = target is None
     if created:
+        stage = stage_key(meta.get("entryStage"))
+        if stage not in STAGES:
+            c.fail(
+                f"新建入口「{target_key}」必须指定培养阶段（{'/'.join(STAGES)}，"
+                f"收到的是「{stage or '未指定'}」）。新课程要带培养阶段："
+                f"用 --entry-stage 给阶段 key 或中文显示名（如 sophomore / 大二基础必修）",
+                1,
+            )
         target = {
             "key": target_key,
             "name": meta["entryName"],
             "icon": meta.get("entryIcon") or "组",
             "desc": meta.get("entryDesc") or "",
+            "stage": stage,
             "papers": [],
+            "groups": [],
+            "notes": [],
         }
-        entries.append(target)
+        # 新入口排在同阶段最后一个入口之后；这个阶段还没有入口时排到全表末尾
+        same_stage = [i for i, e in enumerate(entries) if e.get("stage") == stage]
+        entries.insert(same_stage[-1] + 1 if same_stage else len(entries), target)
 
     assert target is not None
     siblings = list(target["papers"])
     index = insertion_index(siblings, order)
     target["papers"].insert(index, key)
     result = head + render_entries(entries) + tail
-    if result == text:
+    # 语义幂等：盘上文件经过 prettier（papers 空/单项会折成单行），重渲染的文本可能
+    # 和盘上逐字不同，但入口列表（语义）相同。按文本比较会误报「有改动」、每次都重写盘，
+    # 所以这里按**解析结果**比较；语义没变就原样返回（格式化交给 prettier）。
+    if parse_entries(result)[1] == parse_entries(text)[1]:
         return text, f"已在第 {index + 1} 张（无改动）"
     if created:
-        detail = f"新建入口「{target['name']}」（/{target_key}）并把试卷挂到第 {index + 1} 张"
+        detail = f"新建入口「{target['name']}」（/{target_key}，阶段 {target['stage']}）并把试卷挂到第 {index + 1} 张"
     elif present_here:
         detail = f"入口「{target['name']}」：试卷移动到{_describe_position(siblings, index)}"
     else:
@@ -553,19 +584,26 @@ def patch_entries(text: str, key: str, meta: dict, order: dict) -> tuple[str, st
     return result, detail
 
 
-def category_order() -> list[str]:
-    """「选择试卷」区的**实际顺序**（读 entries.ts 里第一个入口的 papers，给用户看结果）。"""
+def category_order(entry_key: str = "") -> list[str]:
+    """目标入口「选择试卷」区的**实际顺序**（读 entries.ts 里该入口的 papers，给用户看结果）。
+
+    以前读第一个入口的 papers —— 入口就几个时凑合能用，40 多个入口以后打印出来的
+    就是别的课了，所以改成按本次目标入口（`meta['entryKey']`）取。
+    """
     path = c.REPO_ROOT / "src" / "config" / "entries.ts"
     if not path.exists():
         return []
     text, _ = read_source(path)
     _, entries, _ = parse_entries(text)
-    return list(entries[0]["papers"]) if entries else []
+    for entry in entries:
+        if entry["key"] == entry_key:
+            return list(entry["papers"])
+    return []
 
 
-def paper_labels() -> list[str]:
+def paper_labels(entry_key: str = "") -> list[str]:
     """把 `category_order()` 的 key 换成卡片上真正显示的 `short` 名。"""
-    order = category_order()
+    order = category_order(entry_key)
     path = c.REPO_ROOT / "src" / "config" / "categories.ts"
     if not path.exists():
         return order
@@ -610,9 +648,10 @@ def default_meta(category: str) -> dict:
 # 以前这是一次性脚本（`_unpublish_marx.py`：手工改 7 个文件 + 删 3 个文件），
 # 改哪儿、删哪儿这套知识只该有一份 —— 现在收进发布器，脚本已删。
 def remove_entries(text: str, category: str | None, entry_key: str | None) -> tuple[str, str]:
-    """`src/config/entries.ts`：摘掉一套卷；某个入口被摘空就整个删掉。
+    """`src/config/entries.ts`：摘掉一套卷；入口被摘空（没有题库也没有笔记）才整个删掉。
 
     `entry_key` 给了就整个入口下架（它下面的试卷一起摘）。
+    只剩笔记页的入口要留着 —— 那门课还能从首页/侧栏进（如「日语听说进阶」）。
     """
     head, entries, tail = parse_entries(text)
     before = sum(len(entry["papers"]) for entry in entries)
@@ -624,7 +663,7 @@ def remove_entries(text: str, category: str | None, entry_key: str | None) -> tu
             continue
         if category and category in entry["papers"]:
             entry["papers"] = [p for p in entry["papers"] if p != category]
-        if entry["papers"]:
+        if entry["papers"] or entry.get("notes"):
             kept.append(entry)
         else:
             dropped += 1
@@ -633,25 +672,6 @@ def remove_entries(text: str, category: str | None, entry_key: str | None) -> tu
     if dropped:
         detail += f"、删掉 {dropped} 个空入口"
     return head + render_entries(kept) + tail, detail
-
-
-def remove_course_tree_leaf(text: str, key: str) -> tuple[str, str]:
-    """`src/config/courseTree.ts`：删掉这份卷的叶子；分组空了连分组一起删。"""
-    leaf_re = re.compile(
-        rf"(?m)^      \{{\n        type: 'leaf',\n        key: '{re.escape(key)}',\n(?:.*\n)*?      \}},\n"
-    )
-    match = leaf_re.search(text)
-    if not match:
-        return text, "课程树里没有这份卷（可能本来就没上过站）"
-    removed = text[: match.start()] + text[match.end() :]
-    # 空分组：type/label/icon 之后直接是空的 children。用负向先行断言卡住"别跨到下一个分组"
-    group_re = re.compile(
-        r"(?m)^  \{\n    type: 'group',\n(?:(?!^  \{\n).*\n)*?    children: \[\n    \],\n  \},\n"
-    )
-    empty = group_re.search(removed)
-    if empty:
-        return removed[: empty.start()] + removed[empty.end() :], "删掉叶子（分组已空 → 连分组一起删）"
-    return removed, "删掉叶子"
 
 
 def remove_category_union(text: str, key: str) -> tuple[str, str]:
@@ -699,7 +719,6 @@ def remove_audit_bank(text: str, key: str) -> tuple[str, str]:
 UNPUBLISH_PATCHERS = [
     ("src/types/question.ts", remove_category_union),
     ("src/config/categories.ts", remove_categories_block),
-    ("src/config/courseTree.ts", remove_course_tree_leaf),
     ("src/config/categories.test.ts", remove_test_key),
     ("scripts/generate-meta.mjs", remove_meta_key),
     ("scripts/audit-banks.mjs", remove_audit_bank),
@@ -879,15 +898,15 @@ def main() -> int:
     parser.add_argument("--entry-key", help="新入口的 key（路由路径，只能 a-z0-9-；中文入口名必须给）")
     parser.add_argument("--entry-icon", help="新入口的图标字（默认「组」）")
     parser.add_argument("--entry-desc", help="新入口卡的副标题（默认自动「N 份试卷 · M 题」）")
+    parser.add_argument(
+        "--entry-stage",
+        help="新入口所属的培养阶段（新建入口时必填，入口已存在可不给）。"
+        "接受阶段 key 或中文显示名，如 sophomore / 大二基础必修",
+    )
     parser.add_argument("--paper", help="试卷名 = 卡片标题（等价于 --short）")
     # 卡片位置（同类卡片之间，默认追加到最后一张）
     parser.add_argument("--position", type=int, help="放在同类卡片的第几张（1 = 最前）")
     parser.add_argument("--before", help="放在这份试卷之前（填分类名，如 computer-2021-final）")
-    parser.add_argument(
-        "--course-group",
-        help="挂进哪个课程树分组（src/config/courseTree.ts 里的 group key）。"
-        "不填时：computer-* 挂「计算机组成（软国际）」，其它分类名**自动新建一个分组**（组名=入口名）",
-    )
     parser.add_argument("--after", help="放在这份试卷之后（填分类名）")
     parser.add_argument("--last", action="store_true", help="挪回同类卡片的最后一张")
     parser.add_argument("--dry-run", action="store_true", help="只打印将要做的改动，不写盘")
@@ -955,7 +974,7 @@ def main() -> int:
             c.fail(f"tsx 说成功了但没看到 {bank.relative_to(c.REPO_ROOT)}", 3)
         step(2, "✓", c.human_ms(t0), f"{bank.relative_to(c.REPO_ROOT)} ✓ {bank.stat().st_size} 字节")
 
-    # ③ 拼接进站点源码（入口卡 + 6 处注册；`--position/--before/--after/--last` 控制试卷位置）
+    # ③ 拼接进站点源码（入口 + 5 处注册；`--position/--before/--after/--last` 控制试卷位置）
     t0 = time.perf_counter()
     meta = default_meta(category)
     if args.paper:  # 试卷名 = 卡片标题
@@ -972,7 +991,7 @@ def main() -> int:
             meta[name] = value
     meta["entryIcon"] = args.entry_icon
     meta["entryDesc"] = args.entry_desc
-    meta["courseGroup"] = getattr(args, "course_group", None)
+    meta["entryStage"] = normalize_stage(args.entry_stage)
 
     picked = [
         x
@@ -997,7 +1016,7 @@ def main() -> int:
     else:
         order = {"mode": "last"}
 
-    # ③-1 入口卡：存在就把试卷加进去，不存在就新建入口（entries.ts）
+    # ③-1 入口（entries.ts）：存在就把试卷加进去，不存在就新建入口（带培养阶段）
     entries_path = c.REPO_ROOT / ENTRIES_RELATIVE
     if not entries_path.exists():
         c.fail(f"找不到 {ENTRIES_RELATIVE}", 1)
@@ -1011,9 +1030,10 @@ def main() -> int:
         entryIcon=args.entry_icon or entry_icon,
         entryDesc=args.entry_desc or entry_desc,
     )
+    stage_note = f"，阶段 {meta['entryStage']}" if meta.get("entryStage") else ""
     c.info(
         f"    入口：{'新建 ' if created else '已有 '}「{entry_name}」（/{entry_key}）"
-        f"{'，图标 ' + meta['entryIcon'] if created else ''}"
+        f"{'，图标 ' + meta['entryIcon'] if created else ''}{stage_note}"
     )
     updated, detail = patch_entries(original, category, meta, order)
     if updated == original:
@@ -1049,8 +1069,8 @@ def main() -> int:
         f"站点源码 {len(PATCHERS) + 1} 处：改动 {len(changed)} 处"
         + (f" → {', '.join(changed)}" if changed else "（都已在位）"),
     )
-    # 打印「选择试卷」区的实际顺序（= entries.ts 第一个入口的 papers）
-    order_line = paper_labels()
+    # 打印目标入口「选择试卷」区的实际顺序（= entries.ts 里该入口的 papers）
+    order_line = paper_labels(meta["entryKey"])
     if order_line:
         c.info(f"    「选择试卷」区顺序：{' → '.join(order_line)}")
 

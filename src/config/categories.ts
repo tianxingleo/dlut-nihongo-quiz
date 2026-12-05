@@ -265,7 +265,7 @@ export const CATEGORIES: CategoryMeta[] = [
   },
   {
     key: 'computer-2026-midterm',
-    short: '计算机组织与结构（软国）2026年',
+    short: '2026年试卷',
     long: '计算机组织与结构（软国）2026年',
     desc: '41题 · 双路 OCR 校对 · AI 解析 39 题',
     icon: '组',
@@ -559,7 +559,7 @@ export const CATEGORIES: CategoryMeta[] = [
   },
   {
     key: 'sophomore-arch-ruanguo',
-    short: '计算机组成与结构（软国）',
+    short: '历年真题与习题集',
     long: '大二 · 计算机组成与结构（软国）',
     desc: '6 套题 · 366 题 · 按卷选题单',
     icon: '组',

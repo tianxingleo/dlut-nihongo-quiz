@@ -61,6 +61,12 @@ const router = createRouter({
       component: () => import('../pages/NotFoundPage.vue'),
     },
   ],
+  // 课程列表很长（首页按阶段排了几十门课）：从列表靠下的位置点进去时，新页面要从顶部开始看，
+  // 不能停在上一个页面的滚动位置。同一页面内换参数（如课程页切换文件夹）不动滚动。
+  scrollBehavior(to, from, savedPosition) {
+    if (savedPosition) return savedPosition
+    return to.path === from.path ? undefined : { top: 0 }
+  },
 })
 
 export default router
