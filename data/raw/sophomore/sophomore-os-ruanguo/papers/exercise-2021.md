@@ -319,6 +319,7 @@ The dual-mode of OS to protect itself and other system components are user mode 
 #### 题目
 
 Please answer the layer between user interfaces and operating systems. [原卷附图：用户接口与操作系统服务之间的层次结构图]
+![原卷附图](./banks/sophomore/img/sophomore-os-ruanguo/exercise-2021-01.webp)
 
 #### 答案与解析
 

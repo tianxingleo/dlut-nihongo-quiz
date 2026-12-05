@@ -643,6 +643,7 @@ G. 256
 #### 题目
 
 （原卷第(33)问）［原卷附图：TCP连接建立过程示意图］图中客户端为发起连接而发送的第一个数据包的名称是（ ）。
+![原卷附图](./banks/sophomore/img/sophomore-network-ruanguo/midterm-2024-01.webp)
 
 #### 答案与解析
 
@@ -655,6 +656,7 @@ G. 256
 #### 题目
 
 （原卷第(34)问）［原卷附图：TCP连接建立过程示意图］图中通信发起方最后发送的、用于确认连接的数据包名称是（ ）。
+![原卷附图](./banks/sophomore/img/sophomore-network-ruanguo/midterm-2024-01.webp)
 
 #### 答案与解析
 
@@ -667,6 +669,7 @@ G. 256
 #### 题目
 
 （原卷第(35)问）［原卷附图：TCP连接建立过程示意图］这个TCP连接建立过程被称为（ ）。
+![原卷附图](./banks/sophomore/img/sophomore-network-ruanguo/midterm-2024-01.webp)
 
 #### 答案与解析
 

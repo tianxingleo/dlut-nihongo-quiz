@@ -292,6 +292,10 @@ CW117 输出端与调整端之间电压恒为 $U_{12}$，故 $u_o=U_{12}(R_1+R_2
 
 （原卷第 9 大题，5%）回滞比较器，$R_1=10\mathrm{k}\Omega$，$R_2=20\mathrm{k}\Omega$，$U_Z=6\mathrm{V}$，画 $u_o$。[原卷附图：2015模电期中.pdf 第 6 页，输入 $u_i$ 接反相端，同相端经 $R_1$ 接地、经 $R_2$ 接输出，输出端经限流电阻与双向稳压管 $D_Z(\pm U_Z)$ 接地；输入为峰值约 $5\mathrm{V}$ 的起伏波形，多次穿越门限电压]
 
+![原卷附图](./banks/sophomore/img/sophomore-analog/midterm-2015-08a.webp)
+
+![原卷附图](./banks/sophomore/img/sophomore-analog/midterm-2015-08b.webp)
+
 #### 答案与解析
 
 **正确答案：门限电压 $U_{T+}=+2\mathrm{V}$、$U_{T-}=-2\mathrm{V}$，输出高低电平为 $\pm 6\mathrm{V}$；$u_i$ 上升超过 $+2\mathrm{V}$ 时 $u_o$ 由 $+6\mathrm{V}$ 跳变为 $-6\mathrm{V}$，$u_i$ 下降低于 $-2\mathrm{V}$ 时 $u_o$ 由 $-6\mathrm{V}$ 跳变为 $+6\mathrm{V}$**

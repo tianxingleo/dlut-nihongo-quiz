@@ -6,6 +6,9 @@
 
 **文章：**
 本题组为数据定义（DDL），共用表结构如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01a.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01b.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01c.webp)
 
 ### 第1题
 
@@ -58,6 +61,9 @@ CREATE TABLE EMP (
 
 **文章：**
 本题组为数据操作（DML），共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01a.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01b.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01c.webp)
 
 ### 第2题
 
@@ -120,6 +126,9 @@ SELECT ENAME, SAL, COMM FROM EMP;
 
 **文章：**
 本题组为单表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01a.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01b.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01c.webp)
 
 ### 第4题
 
@@ -333,6 +342,9 @@ COUNT(列名)只统计非空行，COUNT(*)统计所有行，两者相除即有�
 
 **文章：**
 本题组为聚合查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01a.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01b.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01c.webp)
 
 ### 第17题
 
@@ -409,6 +421,9 @@ ORDER BY AVG(SAL) ASC;
 
 **文章：**
 本题组为多表查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01a.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01b.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01c.webp)
 
 ### 第21题
 
@@ -502,6 +517,9 @@ FROM DEPT LEFT OUTER JOIN EMP ON DEPT.DEPTNO = EMP.DEPTNO;
 
 **文章：**
 本题组为子查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01a.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01b.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01c.webp)
 
 ### 第26题
 
@@ -577,6 +595,9 @@ WHERE SAL > ALL (SELECT SAL FROM EMP WHERE DEPTNO = 30);
 
 **文章：**
 本题组为集合查询，共用表结构与数据说明如下：DEPT(DEPTNO INT, DNAME VARCHAR(14), LOC VARCHAR(13))；EMP(EMPNO INT, ENAME VARCHAR(10), JOB VARCHAR(9), MGR INT, HIREDATE DATE, SAL FLOAT, COMM FLOAT, DEPTNO INT)；BONUS(ENAME VARCHAR(10), JOB VARCHAR(9), SAL INT, COMM INT)；SALGRADE(GRADE INT, LOSAL INT, HISAL INT)。其中EMP.SAL为工资（月薪），EMP.COMM为补助。[原卷附图：Exercise.doc中的DEPT表、EMP表、SALGRADE表数据截图；BONUS表无数据]
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01a.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01b.webp)
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exercise-01c.webp)
 
 ### 第30题
 

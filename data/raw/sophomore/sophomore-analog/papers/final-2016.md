@@ -34,6 +34,8 @@
 
 （原卷第一大题第 3 小题）下图稳压电路中，已知 $U_Z=6\mathrm{V}$，则 $U_O\approx$\_\_\_\_。[原卷附图：2016模电期末.pdf 第 1 页，W7815 三端稳压器公共端经稳压管 $D_Z$ 接地，电阻 $R$ 跨接于输出端与公共端之间]
 
+![原卷附图](./banks/sophomore/img/sophomore-analog/final-2016-01.webp)
+
 #### 答案与解析
 
 **正确答案：$21\mathrm{V}$**
@@ -142,6 +144,8 @@ D. 扩展通频带
 
 （原卷第三大题第 1 小题，15'，$V_{cc}=12\mathrm{V}$，$R_s=500\Omega$，$R_b=300\mathrm{k}\Omega$，$R_e=R_L=1\mathrm{k}\Omega$，$U_{BE}=0.7\mathrm{V}$，$\beta=100$）估算静态工作点 Q（$I_B$、$I_C$、$U_{CE}$）。[原卷附图：2016模电期末.pdf 第 1 页，集电极直接接 $V_{cc}$、发射极经 $R_e$ 接地的共集电极放大电路（射极跟随器），基极经 $R_b$ 接 $V_{cc}$，输出由发射极经电容接 $R_L$]
 
+![原卷附图](./banks/sophomore/img/sophomore-analog/final-2016-02.webp)
+
 #### 答案与解析
 
 **正确答案：$I_B\approx 28.2\mu\mathrm{A}$，$I_C\approx 2.85\mathrm{mA}$，$U_{CE}\approx 9.15\mathrm{V}$**
@@ -192,6 +196,8 @@ $r_{be}=200+(1+\beta)\times 26/I_E=200+101\times 26/2.85=1123\Omega\approx 1.12\
 
 （原卷第四大题，10'）已知 $U_I=16\mathrm{V}$，波动范围为 $\pm 10\%$，稳压管的稳定电压 $U_Z=6\mathrm{V}$，最小稳定电流 $I_{Zmin}=5\mathrm{mA}$，最大稳定电流 $I_{Zmax}=40\mathrm{mA}$，负载电阻 $R_L=200\sim 400\Omega$，试选择限流电阻 $R$。[原卷附图：2016模电期末.pdf 第 2 页，变压器、桥式整流、电容滤波后接 $R$ 与稳压管、负载组成的稳压电路]
 
+![原卷附图](./banks/sophomore/img/sophomore-analog/final-2016-03.webp)
+
 #### 答案与解析
 
 **正确答案：$R$ 应取 $210.9\sim 240\Omega$ 之间，实际可选用标称值 $220\Omega$**
@@ -205,6 +211,8 @@ $r_{be}=200+(1+\beta)\times 26/I_E=200+101\times 26/2.85=1123\Omega\approx 1.12\
 #### 题目
 
 （原卷第五大题）用戴维宁定理求下图所示电路中的电流 $I_1$。[原卷附图：2016模电期末.pdf 第 2 页，左侧支路为 $U_S=10\mathrm{V}$（上正下负）与 $R_1=2\Omega$ 串联、电流 $I_1$ 参考方向向右，中间支路为 $2\mathrm{A}$ 向上电流源，右侧支路为 $R_2=1\Omega$ 与 $2I_1$ 受控电压源（上正下负）串联，下方为公共线]
+
+![原卷附图](./banks/sophomore/img/sophomore-analog/final-2016-04.webp)
 
 #### 答案与解析
 
@@ -259,6 +267,8 @@ $r_{be}=200+(1+\beta)\times 26/I_E=200+101\times 26/2.85=1123\Omega\approx 1.12\
 #### 题目
 
 （原卷第八大题第 1 小题，4'，$R_1=R_2=4\mathrm{k}\Omega$，$R_F=R_3=20\mathrm{k}\Omega$，$u_{i1}=1.5\mathrm{V}$，$u_{i2}=1\mathrm{V}$）找出反馈元件，判断反馈形态。[原卷附图：2016模电期末.pdf 第 2 页，$u_{i1}$ 经 $R_1$ 接反相端，$u_{i2}$ 经 $R_2$ 接同相端，$R_3$ 由同相端接地，$R_F$ 跨接于输出与反相端之间]
+
+![原卷附图](./banks/sophomore/img/sophomore-analog/final-2016-05.webp)
 
 #### 答案与解析
 

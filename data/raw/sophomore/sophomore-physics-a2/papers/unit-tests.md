@@ -69,6 +69,7 @@ B. 错误
 #### 题目
 
 （恒定磁场 判断题 5）如图所示，在磁感应强度为 $\vec{B}$ 的均匀磁场中，穿过以半径为 $R$ 的圆周为边界的任意曲面 $S_1$ 和 $S_2$ 的磁通量相等。 [原卷附图：恒定磁场单元测验第 5 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-05.webp)
 
 A. 正确
 B. 错误
@@ -249,6 +250,7 @@ B. 错误
 #### 题目
 
 （恒定磁场 单选题 17）如图所示，平行放置在同一平面内的三条载流长直导线（左右两条电流 $I$ 向上，中间 AB 导线电流 $I$ 向下，左右间距 $a$，中间线距左线 $x$），要使导线 AB 所受的安培力等于零，则 $x$ 等于______。 [原卷附图：恒定磁场单元测验第 17 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-17.webp)
 
 A. $a/3$。
 B. $a/2$。
@@ -282,6 +284,7 @@ D. $1/4$。
 #### 题目
 
 （恒定磁场 单选题 19）如图所示四条平行的无限长直导线，垂直通过边长 $a = 20\ \mathrm{cm}$ 正方形，每条线中的电流均为 $I = 20\ \mathrm{A}$（上两条向外、下两条向里），这四条线在正方形中心 $O$ 点产生的磁感应强度为（ ）。 [原卷附图：恒定磁场单元测验第 19 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-19.webp)
 
 A. $0.8\times10^{-4}\ \mathrm{T}$。
 B. $1.6\times10^{-4}\ \mathrm{T}$。
@@ -316,6 +319,7 @@ D. 比真空的磁导率略小。
 #### 题目
 
 （恒定磁场 单选题 21）一个半导体样品置于如图所示磁场中，通有电流 $I$，由此推断（测得 $V_a > V_b$），则此半导体材料的载流子种类和电势关系为（ ）。 [原卷附图：恒定磁场单元测验第 21 题图，霍尔效应，$V_a > V_b$]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-21.webp)
 
 A. 电子导电，$V_a < V_b$。
 B. 空穴导电，$V_a > V_b$。
@@ -434,6 +438,7 @@ D. 顺磁质 $\mu_r > 0$，抗磁质 $\mu_r < 0$，铁磁质 $\mu_r >> 1$。
 #### 题目
 
 （恒定磁场 单选题 28）如图所示，无限长直导线与半径为 $R$ 的圆环相切（圆心 $O$ 到导线距离为 $R$），通以电流 $I$，则 $O$ 点的磁感应强度大小为（ ）。 [原卷附图：恒定磁场单元测验第 28 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-28.webp)
 
 A. $\dfrac{\mu_0 I}{4R}(1+\dfrac{1}{\pi})$。
 B. $\dfrac{\mu_0 I}{2\pi R}$。
@@ -519,6 +524,7 @@ D. 沿电流方向螺旋。
 #### 题目
 
 （恒定磁场 单选题 33）如图所示的载流矩形线圈中通有电流 $I$，测得两侧 M、N 的电势差 $V_M-V_N = 0.3\times10^{-3}\ \mathrm{V}$，则图示霍尔效应中磁感应强度的方向为（ ）。 [原卷附图：恒定磁场单元测验第 33 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-33.webp)
 
 A. 水平向右。
 B. 水平向左。
@@ -603,6 +609,7 @@ D. 匀减速直线运动。
 #### 题目
 
 （恒定磁场 单选题 38）如图所示，在某长直流导线附近作一球形闭合曲面，当场区电流成倍增加时，穿过该球形包络曲面内表面上的磁感应强度的通量和各点的磁感应强度如何变化？（ ） [原卷附图：恒定磁场单元测验第 38 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-38.webp)
 
 A. $\Phi$ 增大，$B$ 不变。
 B. $\Phi$ 不变，$B$ 也不变。
@@ -671,6 +678,7 @@ D. $\oint_{L_1}\vec{B}\cdot\mathrm{d}\vec{l} \ne \oint_{L_2}\vec{B}\cdot\mathrm{
 #### 题目
 
 （恒定磁场 单选题 42）在真空中，比较两个半径相同的圆形回路 $L_1$、$L_2$，圆圈内有电流 $I_1$、$I_2$，其分布相同；但在右图中 $L_2$ 圆圈外还有电流 $I_3$，$P_1$、$P_2$ 为两圆环回路上的对应点，则（ ）。 [原卷附图：恒定磁场单元测验第 42 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-42.webp)
 
 A. $\oint_{L_1}\vec{B}\cdot\mathrm{d}\vec{l} = \oint_{L_2}\vec{B}\cdot\mathrm{d}\vec{l}$，$B_{P_1}\ne B_{P_2}$。
 B. $\oint_{L_1}\vec{B}\cdot\mathrm{d}\vec{l} = \oint_{L_2}\vec{B}\cdot\mathrm{d}\vec{l}$，$B_{P_1} = B_{P_2}$。
@@ -688,6 +696,7 @@ D. $\oint_{L_1}\vec{B}\cdot\mathrm{d}\vec{l} \ne \oint_{L_2}\vec{B}\cdot\mathrm{
 #### 题目
 
 （恒定磁场 单选题 43）如图所示，两根长导线沿半径方向引到铁环上的 A、B 两点上，两导线的夹角为 $\alpha$，环的半径 $R$，将两根导线在很远处与电源相连，从而在导线中形成电流 $I$，则环中心 $O$ 点的磁感应强度为（ ）。 [原卷附图：恒定磁场单元测验第 43 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-43.webp)
 
 A. 0。
 B. $\dfrac{\mu_0 I}{2R}\sin\alpha$。
@@ -722,6 +731,7 @@ D. $\sqrt{2}\mu_0 I/2R$。
 #### 题目
 
 （恒定磁场 单选题 45）若电子以速度 $v$ 沿 $y$ 方向进入电场强度 $E_0$ 沿 $x$ 方向、磁感应强度 $B_0$ 沿 $z$ 方向的正交场区，且电子无偏转地通过，则 $v$ 等于（ ）。 [原卷附图：恒定磁场单元测验第 45 题图，速度选择器]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-45.webp)
 
 A. $v = E/B$。
 B. $v = R/E$。
@@ -772,6 +782,7 @@ $m = IS$，磁通量 $\Phi_m = BS = Bm/I$；$\vec{m}$ 与 $\vec{B}$ 同向时夹
 #### 题目
 
 （恒定磁场 单选题 48）如图所示，一载流金属薄片处于磁感应强度为 $\vec{B}$ 的均匀磁场中，在其中 M、N 两端形成霍尔电势差，则 M 和 N 哪一点为高电势端的判断依据是（ ）。 [原卷附图：恒定磁场单元测验第 48 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-48.webp)
 
 A. N。
 B. M。
@@ -787,6 +798,7 @@ B. M。
 #### 题目
 
 （恒定磁场 单选题 49）如图所示，在一圆形电流所在平面内，放一个同心圆形闭合回路，则（ ）。 [原卷附图：恒定磁场单元测验第 49 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-49.webp)
 
 A. $\oint\vec{B}\cdot\mathrm{d}\vec{l} = 0$ 且环路上任一点 $B\ne0$。
 B. $\oint\vec{B}\cdot\mathrm{d}\vec{l}\ne0$ 且环路上任一点 $B\ne0$。
@@ -960,6 +972,7 @@ D. $-LI_m(1-e^{-t/\tau})/\tau$。
 #### 题目
 
 （电磁感应 单选题 10）如图，一长为 $l$ 的直导体棒 MN 在垂直纸面向外的均匀磁场中以速度 $v$ 向右移动，则（ ）。 [原卷附图：电磁感应单元测验第 11 题图，棒倾斜放置，M 在下，N 在上]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-60.webp)
 
 A. 无动生电动势，M、N 两端等电势。
 B. 棒的 M 端电势高。
@@ -1011,6 +1024,7 @@ $L = \mu n^2 V = \mu N^2 S/l$，$N$ 加倍则 $L$ 变为 $2^2 = 4$ 倍。
 #### 题目
 
 （电磁感应 单选题 13）如图，磁棒（S 极在上、N 极在下）向下运动靠近一静止的导体圆环，则（ ）。 [原卷附图：电磁感应单元测验第 16 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-63.webp)
 
 A. 从上往下看，导体环中的感应电流一定是顺时针方向。
 B. 磁棒靠近导体环时受到向下的磁力作用。
@@ -1028,6 +1042,7 @@ D. 运动的磁棒周围存在有感应电场。
 #### 题目
 
 （电磁感应 单选题 14）如图所示，垂直于纸面的均匀磁场 $\vec{B}$ 被限制在半径为 $R$ 的圆柱形空间，且 $\mathrm{d}B/\mathrm{d}t = k > 0$，一长度为 $R$ 的直导线 AB 放置在磁场中（A、B 在圆周上，三角形 OAB 为等边三角形），导线上的感生电动势为（ ）。 [原卷附图：电磁感应单元测验第 17 题图]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-64.webp)
 
 A. $kR^2/2$。
 B. 0。
@@ -1385,6 +1400,7 @@ o 光和 e 光的振动方向一般不垂直，只有入射面与主截面重合
 #### 题目
 
 （光的偏振 判断题 20）判断：下图利用惠更斯作图法绘制的自然光入射到方解石切割成三角形截面的棱镜的光路图是否正确？ [原卷附图：光的偏振单元测验第 20 题图，棱镜内 o、e 光标注]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/unit-tests-85.webp)
 
 A. 正确
 B. 错误

@@ -123,6 +123,10 @@ B. 白色
 #### 题目
 
 （一、单选题 10）以实线表示确定频率的单色光照射某金属，产生光电效应的伏安曲线，虚线表示采用频率更高的单色光，但是保持光强不变进行光电效应实验的伏安曲线。问：下图中哪个正确？（ ）[原卷附图：单选第 10 题选项 $i$-$U$ 曲线图，横轴为电压 $U$，纵轴为光电流 $i$，红色实线为原频率曲线，蓝色点虚线为更高频率曲线]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-quantum-01a.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-quantum-01b.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-quantum-01c.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-quantum-01d.webp)
 
 A. 虚线的起始点（遏止电压）在实线左侧，虚线的饱和电流小于实线。
 
@@ -327,6 +331,7 @@ D. 本征半导体的载流子以空穴为主。
 #### 题目
 
 （三、填空题 1）粒子 $a$、$b$ 的波函数分别如图所示，若用位置和动量描述它们的运动状态，则粒子______的动量不确定量较大（$a/b$）。[原卷附图：填空第 1 题波函数分布图，粒子 $a$ 的波包在 $x$ 方向延展较宽，粒子 $b$ 的波包较窄]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-quantum-02.webp)
 
 #### 答案与解析
 
@@ -435,6 +440,7 @@ $3p$ 态角量子数 $l = 1$，轨道角动量大小 $L = \sqrt{l(l+1)}\hbar = \
 #### 题目
 
 （三、填空题 11）激光工作物质的原子能级如图所示，$N_i$ 表示相应 $E_i$ 能级的粒子数，已知 $N_1>N_2>N_4>N_3>N_5$，可能产生的激光的频率为______。[原卷附图：填空第 11 题五能级示意图，能级自上而下为 $E_5$、$E_4$、$E_3$、$E_2$、$E_1$]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-quantum-03.webp)
 
 #### 答案与解析
 
@@ -563,6 +569,7 @@ $$\Delta v \ge \frac{h}{m\Delta x} = 7.28\times10^5\ \mathrm{m/s}$$
 #### 答案与解析
 
 **正确答案：第四激发态 $n=5$ 向下跃迁时可以发射四个线系，共 10 条谱线。**
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-quantum-04.webp)
 
 第四激发态即 $n = 5$ 能级。向下跃迁的全部可能为：$5\to4$、$5\to3$、$5\to2$、$5\to1$，$4\to3$、$4\to2$、$4\to1$，$3\to2$、$3\to1$，$2\to1$，共 $4+3+2+1 = 10$ 条谱线。按末态 $n = 1,2,3,4$ 分属赖曼系、巴耳末系、帕邢系、布拉开系四个线系。
 
@@ -595,6 +602,7 @@ $$\lambda = \frac{h}{p} \approx \frac{hc}{\sqrt{2E_km_0c^2}} = \frac{h}{\sqrt{2m
 #### 题目
 
 （五、简答题 4）纯净半导体与绝缘体的能带结构主要区别是什么？请在附图中定性画出 N 型半导体的杂质能级的位置，并标明是施主能级或是受主能级。[原卷附图：简答第 4 题能带结构图，能量 $E$ 向上，自上而下为导带（空带）、禁带、满带]
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-quantum-05.webp)
 
 #### 答案与解析
 

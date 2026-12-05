@@ -145,6 +145,7 @@ D. DELETE FROM student where stu_no=100
 #### 题目
 
 （原卷一、第10题）对于下图的ER模型中，菱形对象sec_course，说法正确的是（ ）。[原卷附图：1.png中的ER图]图中左侧为实体集course（属性course_id、title、credits），右侧为实体集section（属性sec_id、semester、year），中间菱形sec_course连接两者。
+![原卷附图](./banks/sophomore/img/sophomore-db-ruanguo/exam-01.webp)
 
 A. sec_course代表一个弱实体集
 B. sec_course代表一个联系实例

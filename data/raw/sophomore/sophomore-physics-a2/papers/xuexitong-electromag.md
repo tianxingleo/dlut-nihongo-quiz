@@ -44,6 +44,8 @@ D. $Bq/(Em)$
 
 （单选题 3）电流分布如图所示，电流 $I$ 自 $a$ 经 $b$ 沿圆弧流至 $c$ 后沿 $cd$ 流出，$bO=cO=R$，$\angle bOc=120^{\circ}$，圆弧以 $O$ 为圆心。请写出 $bc$ 段电流在 $O$ 处激发的磁感应强度的大小。[原卷附图：电磁学.pdf 单选题第3题图]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-01.webp)
+
 A. $\mu_0 I/R$
 B. $\mu_0 I/(3R)$
 C. $\mu_0 I/(6R)$
@@ -111,6 +113,8 @@ D. 电荷与质量的比值
 #### 题目
 
 （单选题 8）请确定 $\vec{c}$ 的方向。$\vec{a}\times\vec{b}=\vec{c}$。图中矢量 $\vec{a}$ 竖直向下，$\vec{b}$ 垂直纸面向里（⊗）。[原卷附图：电磁学.pdf 单选题第8题图]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-02.webp)
 
 A. 向上
 B. 向下
@@ -197,6 +201,8 @@ D. 为排斥力，大小相等。
 
 （单选题 13）细长密绕真实螺线管，通有电流 $I$，对套在螺线管轴线外的环路做积分，$\oint_L \vec{B}\cdot d\vec{l}=($ $)$。图中环路 $L$ 环绕螺线管管体。[原卷附图：电磁学.pdf 单选题第13题图]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-03.webp)
+
 A. $0$
 B. $\mu_0 I$
 C. $-\mu_0 I$
@@ -213,6 +219,8 @@ D. 无法确定
 #### 题目
 
 （单选题 14）如图所示，载流线圈在均匀磁场中所受的磁力矩方向是。图中三角形线圈 $PQR$：$PQ$ 边竖直（长 $0.600\text{m}$）、$PR$ 边水平（长 $0.800\text{m}$），电流 $I$ 沿 $P\to Q\to R\to P$ 方向，均匀磁场 $\vec{B}$ 方向竖直向上。[原卷附图：电磁学.pdf 单选题第14题图]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-04.webp)
 
 A. 向上。
 B. 向下。
@@ -231,6 +239,8 @@ D. 向右。
 
 （单选题 15）设均匀磁场沿 $y$ 轴正方向，下面四个图中哪一个图中的载流线圈处于稳定平衡态。（a）线圈平面为 $xy$ 面（$y$ 轴向上，$x$ 轴向右），电流在图中沿顺时针方向；（b）线圈平面为 $zx$ 面（$z$ 轴向上，$x$ 轴向右），电流在图中沿顺时针方向；（c）线圈平面为 $xy$ 面，电流在图中沿逆时针方向；（d）线圈平面为 $zx$ 面，电流在图中沿逆时针方向。[原卷附图：电磁学.pdf 单选题第15题图]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-05.webp)
+
 A. (a)
 B. (b)
 C. (c)
@@ -247,6 +257,8 @@ D. (d)
 #### 题目
 
 （单选题 17）宽度为 $a$ 的无限长金属平板，均匀通有电流 $I$，求：图中 $P$ 点的磁感应强度。图中平板竖直放置（电流 $I$ 向上），$P$ 点在平板左侧，距平板左边缘距离为 $d$。[原卷附图：电磁学.pdf 单选题第17题图]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-06.webp)
 
 A. $\dfrac{\mu_0 I}{2\pi a}\ln\dfrac{a+d}{d}$
 B. $\dfrac{\mu_0 I}{2\pi d}\ln\dfrac{a+d}{d}$
@@ -265,6 +277,8 @@ D. $\dfrac{\mu_0 I}{2\pi(a/2+d)}$
 
 （单选题 18）均匀磁场被限制在半径为 $R$ 的圆柱形空间 $dB/dt>0$，其中M、N两点用直导线 $a$ 及圆弧导线 $b$ 相连。比较 $a$、$b$ 两端的电势差（）图中磁场垂直纸面向里（×），$N$ 在圆右端（$ON=R$），$M$ 在圆左下方，$a$ 为弦 $MN$（蓝色），$b$ 为圆弧 $MN$（红色）。[原卷附图：电磁学.pdf 单选题第18题图]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-07.webp)
+
 A. a两端较大
 B. b两端较大
 C. 一样大
@@ -282,6 +296,8 @@ D. 无法确定
 
 （单选题 19）无限长载流直导线通有电流 $I$，导线框 $abcd$ 和直导线位于同一平面内。导线框 $abcd$ 以速度 $v$ 向右匀速运动时，以下结论哪个正确（）图中矩形框 $a$ 左上、$b$ 左下、$c$ 右下、$d$ 右上，磁场垂直纸面向里（×），$A$ 为上边中点、$B$ 为下边中点，框以速度 $v$ 向右运动。[原卷附图：电磁学.pdf 单选题第19题图]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-08.webp)
+
 A. $abcd$四条边都不产生动生电动势，所以线框内感应电流为0
 B. $ab$与$cd$两条边内产生相等的动生电动势，而使$U_A=U_B$，所以线框内感应电流为0
 C. $ab$与$cd$两条边内产生相等的动生电动势，而使$U_A>U_B$，但框内感应电流为0
@@ -298,6 +314,8 @@ $ab$、$cd$ 两竖直边切割磁感线：$\varepsilon=Blv$，洛伦兹力使正
 #### 题目
 
 （单选题 20）在圆柱形空间区域内有一磁感应强度为 $B$ 的均匀磁场，其大小以速率 $dB/dt$ 变化，有一长度为 $L$ 的金属棒先后放在磁场的两个不同位置 $ab$ 和 $a'b'$，则金属棒在这两个位置的感应电动势的大小关系为（）图中磁场垂直纸面向里，$ab$ 与 $a'b'$ 为两条平行弦，$ab$ 距圆心较远（在下方），$a'b'$ 距圆心较近。[原卷附图：电磁学.pdf 单选题第20题图]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-09.webp)
 
 A. $\varepsilon_{ab}=\varepsilon_{a'b'}\ne0$
 B. $\varepsilon_{ab}<\varepsilon_{a'b'}$
@@ -333,6 +351,8 @@ D. 铜环中没有感应电流。
 
 （单选题 22）如图，一直导体棒 $MN$ 在均匀磁场中以速度 $v$ 向右移动。则图中磁场垂直纸面向外（点），棒 $MN$ 倾斜放置（$M$ 在左下方，$N$ 在上方，棒与水平方向夹角 $45^{\circ}$），以速度 $v$ 向右运动。[原卷附图：电磁学.pdf 单选题第22题图]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-10.webp)
+
 A. 棒的M端电势高。
 B. 棒的N端电势高。
 C. M、N等电势。
@@ -349,6 +369,8 @@ D. 无法确定M、N间电势差。
 #### 题目
 
 （单选题 24）一无限长载流直导线，通有电流 $I$，一半径为 $R$ 的半圆形导线与其共面，且直径与导线垂直。已知导线到 $A$ 点的距离为 $R$，则当半圆形导线以速度 $v$ 沿平行于长直导线方向匀速向下运动时，半圆形导线中产生的感应电动势的大小是多少？（）图中长直导线竖直（电流 $I$ 向上），半圆形导线的直径 $AB$ 水平（$A$ 距导线 $R$），圆弧在直径上方，整体以速度 $v$ 向下运动。[原卷附图：电磁学.pdf 单选题第24题图]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-11.webp)
 
 A. $\dfrac{\mu_0 Iv}{2\pi}\ln3$
 B. $\dfrac{\mu_0 Iv}{2\pi}$
@@ -384,6 +406,8 @@ D. $\Psi_{21}=2\Psi_{12}$
 
 （单选题 26）如图，一磁棒正在向一静止的导体圆环靠近。图中条形磁铁 $S$ 极在上、$N$ 极在下，以速度 $v$ 向下朝圆环运动。[原卷附图：电磁学.pdf 单选题第26题图]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-12.webp)
+
 A. 从上往下看，导体环中的感应电流一定是顺时针方向。
 B. 磁棒运动过程中，作用在导体环上的总磁力是向上的。
 C. 运动的磁棒周围存在有感应电场。
@@ -402,6 +426,8 @@ $N$ 极向下靠近，穿过圆环向下的磁通增大，感应电流的磁场�
 #### 题目
 
 （多选题 1）（多选）如图，若纸面内导体回路中存在顺时针方向的感应电流，则关于穿过回路的磁场的方向和变化情况，下面哪些项是正确的？图中圆形回路中电流 $i$ 沿顺时针方向，磁场 $\vec{B}$ 的方向与变化未知。[原卷附图：电磁学.pdf 多选题第1题图]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-13.webp)
 
 A. 磁场穿入纸面且随时间增大。
 B. 磁场穿入纸面且随时间减小。
@@ -422,6 +448,13 @@ F. 磁场穿出纸面且不随时间变化。
 
 （多选题 2）（多选）下图中的电流和磁场均不随时间变化，能产生感应电动势的有。各选项均为示意图：A. 长直导线电流 $I$ 向右，下方矩形线框以速度 $v$ 向右平移；B. 同A，但线框以速度 $v$ 向下（远离导线）运动；C. 同A，但线框绕穿过自身的水平虚线轴以角速度 $\omega$ 转动；D. 均匀磁场垂直纸面向里（×），竖直金属棒以速度 $v$ 向右运动；E. 均匀磁场垂直纸面向里，竖直金属棒绕顶端在纸面内以角速度 $\omega$ 转动；F. 均匀磁场垂直纸面向里，竖直金属棒绕中点在纸面内以角速度 $\omega$ 转动。[原卷附图：电磁学.pdf 多选题第2题图]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14a.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14b.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14c.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14d.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14e.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14f.webp)
+
 A. 长直电流 $I$ 向右，下方线框以速度 $v$ 向右平移。
 B. 长直电流 $I$ 向右，下方线框以速度 $v$ 向下（远离导线）运动。
 C. 长直电流 $I$ 向右，下方线框绕水平轴以角速度 $\omega$ 转动。
@@ -440,6 +473,13 @@ A：线框沿平行于导线方向平移，各边处磁场不变，穿过线框�
 #### 题目
 
 （多选题 4）下图回路中能产生感应电动势的有（多选）。各选项均为示意图，图中电流和磁场均不随时间变化：A. 长直导线电流 $I$ 向右，下方矩形线框以速度 $v$ 向右平移；B. 同A，但线框以速度 $v$ 向下（远离导线）运动；C. 同A，但线框绕穿过自身的水平虚线轴以角速度 $\omega$ 转动；D. 均匀磁场垂直纸面向里（×），竖直金属棒以速度 $v$ 向右运动；E. 均匀磁场垂直纸面向里，竖直金属棒绕顶端在纸面内以角速度 $\omega$ 转动；F. 均匀磁场垂直纸面向里，竖直金属棒绕通过中点的水平轴以角速度 $\omega$ 转动。[原卷附图：电磁学.pdf 多选题第4题图]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14a.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14b.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14c.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14d.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14e.webp)
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-14f.webp)
 
 A. 长直电流 $I$ 向右，下方线框以速度 $v$ 向右平移。
 B. 长直电流 $I$ 向右，下方线框以速度 $v$ 向下（远离导线）运动。
@@ -503,6 +543,8 @@ A错：位移电流密度 $\vec{j}_d=\partial\vec{D}/\partial t$，位移电流�
 
 （填空题 4）在一均匀磁场中，有两个面积相等，通有相同电流的线圈，一个是三角形，一个是圆形。答案请选择“是/否/不一定”填写。1、这两个线圈所受的磁力矩是否相等？（ ）2、所受的最大磁力矩是否相等？（ ）3、所受磁力的合力是否相等？（ ）4、两线圈的磁矩是否相等？（ ）5、当两个线圈在磁场中处于稳定平衡状态时，由线圈中电流在其所围平面区域上各点激发的磁场的方向与外磁场的方向是否相同？（ ）[原卷附图：电磁学.pdf 填空题第4题图，三角形线圈与圆形线圈示意图，箭头示电流绕向]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-15.webp)
+
 #### 答案与解析
 
 **正确答案：(1)不一定 (2)是 (3)是 (4)不一定 (5)是**
@@ -551,6 +593,8 @@ A错：位移电流密度 $\vec{j}_d=\partial\vec{D}/\partial t$，位移电流�
 
 （填空题 10）如图所示，四条平行长直导线，均通有 $I_0=2\text{A}$ 的电流，分别垂直通过边长为 $L$ 的正方形顶点。$L_1$ 是正方形平面内的一个圆，一条导线通过圆心；$L_2$ 是一矩形。磁感应强度沿图中回路 $L_1$ 和 $L_2$ 的线积分分别等于__ $\mu_0$、__ $\mu_0$（SI）。图中正方形左上顶点电流穿入纸面（⊗）、右上顶点电流穿出纸面（⊙，标 $I_0$）、左下顶点电流穿出纸面（⊙）、右下顶点（$P$ 点）电流穿入纸面（⊗），虚线为正方形对角线交于中心 $O$；$L_1$ 是圆心在右上顶点导线处、顺时针绕向的圆，只包围圆心处一根导线；$L_2$ 是包围左下、右下两根导线的矩形。[原卷附图：电磁学.pdf 填空题第10题图]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-16.webp)
+
 #### 答案与解析
 
 **正确答案：-2、0**
@@ -574,6 +618,8 @@ A错：位移电流密度 $\vec{j}_d=\partial\vec{D}/\partial t$，位移电流�
 #### 题目
 
 （填空题 13）如图，当直导线中的电流随时间增加时，圆环中的互感电动势的方向是__。（顺时针/逆时针）图中直导线水平放置，电流 $I$ 向左，圆环位于直导线下方。[原卷附图：电磁学.pdf 填空题第13题图]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-17.webp)
 
 #### 答案与解析
 
@@ -771,6 +817,8 @@ B. 错误
 
 （简答题 4）用银行卡在收银台支付时，需要将卡片在读卡机上“刷”一下，卡片背面磁条中编码的信息被传递至所持卡片的银行。为什么必须要“刷”卡而不能将卡片静止放置在读卡机卡槽内完成支付？[原卷附图：电磁学.pdf 简答题第4题图，手持银行卡在读卡机上刷过的照片]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-18.webp)
+
 #### 答案与解析
 
 **正确答案：读卡机磁头内有线圈，磁条划过时线圈中磁通变化产生感应电动势从而读出编码信息；卡片静止时磁通不变、无感应信号，无法读出信息**
@@ -797,6 +845,8 @@ B. 错误
 
 （计算题 1）（15分）一半径 $R=0.1\text{m}$ 的半圆形闭合线圈，载有电流 $I=10\text{A}$，放在均匀外磁场 $B$ 中，磁场方向与线圈平面平行，如图所示，已知 $B=0.5\text{T}$，求：(1)线圈的磁矩 $\vec{m}$；(2)线圈所受力矩的大小和方向。图中半圆形线圈直径边竖直在左（电流 $I$ 向下）、圆弧在右，磁场 $\vec{B}$ 水平向右。[原卷附图：电磁学.pdf 计算题第1题图]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-19.webp)
+
 #### 答案与解析
 
 **正确答案：(1)$|\vec{m}|=\frac{1}{2}\pi R^2I=0.157\text{A}\cdot\text{m}^2$，方向垂直纸面向内；(2)$|\vec{M}|=|\vec{m}\times\vec{B}|=mB=7.85\times10^{-2}\text{N}\cdot\text{m}$，方向竖直向下**
@@ -809,6 +859,8 @@ B. 错误
 
 （计算题 2）（本题10分）载流为 $I$ 的无限长空心导体柱，内外半径分别为 $R_1$ 和 $R_2$（$R_1<R_2$），导体的横截面上电流均匀分布，设导体柱处于磁导率为 $\mu$ 的无限大均匀磁介质中。求空间各处磁感应强度的分布（设导体及空腔区域的磁导率均为 $\mu_0$）。[原卷附图：电磁学.pdf 计算题第2题图，无限长空心导体柱横截面与纵剖面示意图，导体柱置于磁介质中]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-20.webp)
+
 #### 答案与解析
 
 **正确答案：$r<R_1$ 时 $B=0$；$R_1<r<R_2$ 时 $B=\mu_0I(r^2-R_1^2)/[2\pi r(R_2^2-R_1^2)]$；$r>R_2$ 时 $H=I/(2\pi r)$，$B=\mu I/(2\pi r)$**
@@ -820,6 +872,8 @@ B. 错误
 #### 题目
 
 （计算题 3）（本题10分）一宽为 $a$ 的无限长薄金属板，均匀通有电流 $I_1$，旁边有一长为 $l$、宽为 $c$ 的矩形线圈，通有电流 $I_2$，线圈与金属板共面，且AB与CD边平行于金属板（如图所示）。求：(1)由无限长薄金属板在P点处产生的磁感应强度（P点处坐标为 $L$）；(2)电流 $I_1$ 的磁场对线圈的作用力；(3)电流 $I_1$ 的磁场对线圈的力矩。图中金属板占 $x=0$ 到 $x=a$、电流 $I_1$ 向上，$P$ 点在 $x=L$ 处；矩形线圈ABCD中A左下、B左上、C右上、D右下，AB边距板右缘距离 $b$、线圈宽 $c$、长 $l$，电流 $I_2$ 沿 $A\to B\to C\to D\to A$（AB边向上）。[原卷附图：电磁学.pdf 计算题第3题图]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-21.webp)
 
 #### 答案与解析
 
@@ -844,6 +898,8 @@ B. 错误
 #### 题目
 
 （计算题 5）（本题5分）如图所示，在与均匀磁场垂直的平面内有一固定的折成 $\alpha$ 角的V型导轨，导线MN可以在该导轨上自由无摩擦地滑动，并保持与其两边接触，且MN⊥ON。当 $t=0$ 时MN由O点出发，以匀速度 $v$ 向右滑动，已知磁场大小随时间的变化规律为 $B(t)=t^2/2$，求任一瞬时由导轨及导线构成的导线框OMN中的感应电动势。图中V型导轨顶点O在左、ON边水平，MN竖直以速度 $v$ 向右滑动，磁场垂直纸面向里（⊗）。[原卷附图：电磁学.pdf 计算题第5题图]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-a2/xuexitong-electromag-22.webp)
 
 #### 答案与解析
 

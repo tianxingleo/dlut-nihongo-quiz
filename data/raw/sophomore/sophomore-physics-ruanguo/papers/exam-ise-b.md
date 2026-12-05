@@ -61,6 +61,8 @@ D. 20.6
 
 (I Multichoice 4) Consider velocity vs. time dependence for a 1-D motion of a body. What is the coordinate of a body at $t = 2.0\ \mathrm{s}$ if it starts moving from the position $x = 0\ \mathrm{m}$? (Graph: $v_x$ falls linearly from $3.0\ \mathrm{m/s}$ at $t = 0$ to zero at $t = 3.0\ \mathrm{s}$; $v_x = 1.0\ \mathrm{m/s}$ at $t = 2.0\ \mathrm{s}$.) [原卷附图：大物3.JPG]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/exam-ise-b-01.webp)
+
 A. 2.0 m
 B. 8.0 m
 C. 4.0 m
@@ -146,6 +148,8 @@ D. be only at rest
 
 (I Multichoice 9) What is the equivalent resistance of the following junction? (Circuit: three $3\ \Omega$ resistors connected in parallel between the same two nodes.) [原卷附图：大物1.jpg]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/exam-ise-b-02.webp)
+
 A. $0.5\ \Omega$
 B. $1\ \Omega$
 C. $4\ \Omega$
@@ -180,6 +184,8 @@ D. $\dfrac{1}{2}\dfrac{1}{\varepsilon_0 E^2}$
 
 (I Multichoice 11) What is the current in the circuit? (Circuit: a battery of emf $\mathcal{E}$ with internal resistance $r$ connected to an external resistor $R$ in a single loop; current $i$ flows clockwise.) [原卷附图：大物1.jpg]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/exam-ise-b-03.webp)
+
 A. $\dfrac{\mathcal{E}R}{R + r}$
 B. $\dfrac{\mathcal{E}}{(R + r)^2}$
 C. $\dfrac{\mathcal{E}^2}{R + r}$
@@ -196,6 +202,8 @@ D. $\dfrac{\mathcal{E}}{R + r}$
 #### 题目
 
 (I Multichoice 13) What is the direction of the magnetic field produced by the long straight wire with current at $P$ point? (Diagram: vertical wire with current flowing downward; point $P$ is to the right of the wire.) [原卷附图：大物2.jpg]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/exam-ise-b-04.webp)
 
 A. ←（to the left）
 B. →（to the right）
@@ -272,6 +280,8 @@ $v(t) = 36t - 6t^2$，$a(t) = 36 - 12t$。(a)(b)(c) $t = 3.0\ \mathrm{s}$：$x =
 
 (II Problem 3) Calculate the potential $V$ produced at $P$ point (on the central axis of a circle) by a uniformly charged circle with net positive charge $Q$ and a point particle carrying the negative charge $-q$. Consider the case when $z = d = R$ (radius of the circle). (Diagram: charged ring of radius $R$ in a horizontal plane; $P$ is on the central axis at height $z$ above the ring center; the point charge $-q$ is at horizontal distance $d$ from $P$.) [原卷附图：大物5.jpg]
 
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/exam-ise-b-05.webp)
+
 #### 答案与解析
 
 **正确答案：$V = (Q/\sqrt{2} - q)/(4\pi\varepsilon_0 R)$。**
@@ -283,6 +293,8 @@ $v(t) = 36t - 6t^2$，$a(t) = 36 - 12t$。(a)(b)(c) $t = 3.0\ \mathrm{s}$：$x =
 #### 题目
 
 (II Problem 4) A current is set up in a wire loop consisting of a semicircle of radius 6.00 cm, a smaller concentric semicircle of radius 3.00 cm, and two radial straight lengths, all in the same plane. Calculate the magnetic field produced by the current of 2.00 A at $P$ point. (Diagram: outer upper semicircle and inner lower semicircle sharing center $P$; current flows clockwise in both arcs.) [原卷附图：大物4.jpg]
+
+![原卷附图](./banks/sophomore/img/sophomore-physics-ruanguo/exam-ise-b-06.webp)
 
 #### 答案与解析
 

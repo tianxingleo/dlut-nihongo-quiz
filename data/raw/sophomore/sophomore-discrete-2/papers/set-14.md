@@ -144,6 +144,8 @@ D. $3$
 
 在 Peterson 图中，至少填加（ ）条边才能构成 Euler 图。
 
+![原卷附图](./banks/sophomore/img/sophomore-discrete-2/set-14-leak01.webp)
+
 A. $1$
 B. $2$
 C. $4$
