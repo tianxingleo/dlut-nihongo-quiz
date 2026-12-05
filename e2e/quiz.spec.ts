@@ -80,6 +80,8 @@ test('全库搜索按需加载索引和题库，首页与仪表盘统计一致',
   await correctHistoryAnswer(page)
   await page.getByRole('button', { name: '完成', exact: true }).click()
   await page.getByRole('link', { name: '首页', exact: true }).click()
+  await page.getByRole('link', { name: '大一', exact: true }).click()
+  await page.getByRole('link', { name: '思政课', exact: true }).click()
   const card = page.locator('.subject-card').filter({ hasText: '中国近现代史' }).first()
   await expect(card).toContainText('已做 1 题 · 正确率 100%')
   await card.focus()
@@ -144,6 +146,7 @@ test('断网硬刷新后恢复已访问课程，未缓存课程给出返回入�
   await expect(page.getByText('索引暂不可用，仅搜索已缓存内容')).toBeVisible()
   await expect(page.getByRole('button', { name: new RegExp(firstStem) }).first()).toBeVisible()
   await page.keyboard.press('Escape')
+  await page.getByRole('link', { name: '选修与通识课', exact: true }).click()
   await page.locator('a.subject-card[href="#/home?category=party"]').click()
   await expect(page.getByText(/该题库尚未缓存/)).toBeVisible()
   await expect(page.getByRole('link', { name: '返回课程列表' })).toBeVisible()
@@ -198,14 +201,16 @@ test('新版等待用户确认，接管后保留旧题库和续刷进度', async
 test('手机首屏可以直接进入课程，窄屏首页无横向溢出', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 844 })
   await page.goto('./')
-  await expect(page.getByRole('heading', { name: '课程列表' })).toBeInViewport({ ratio: 1 })
-  // 第一行是「公共基础通识」的第一门课；只有一份题库的课程点卡片直达题库
-  const course = page.locator('.subject-card').first()
-  await expect(course).toContainText('军事理论')
-  await expect(course).toBeInViewport({ ratio: 1 })
+  await expect(page.getByRole('heading', { name: '选择年级或通识课程' })).toBeInViewport({
+    ratio: 1,
+  })
+  const grade = page.getByRole('link', { name: '大一', exact: true })
+  await expect(grade).toBeInViewport({ ratio: 1 })
   await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
-  await course.focus()
+  await grade.focus()
   await page.keyboard.press('Enter')
+  await page.getByRole('link', { name: '思政课', exact: true }).click()
+  await page.locator('.subject-card').filter({ hasText: '军事理论' }).click()
   await expect(page).toHaveURL(/#\/home\?category=military$/)
 })
 
@@ -243,26 +248,14 @@ test('答题后先显示反馈，展开时解析位于下一题之前', async ({
   await expect(page.locator('.q-stem')).not.toHaveText(firstStem)
 })
 
-test('首页按培养阶段分区，侧栏课程树与课程清单是同一套结构', async ({ page }) => {
+test('首页按年级与通识分类，专业方向与侧栏均可导航', async ({ page }) => {
   await page.goto('./')
-  await expect(page.getByRole('heading', { name: '课程列表' })).toBeVisible()
-
-  // 四个培养阶段依次成段，每段标明课程数
-  const stages = page.locator('.stage-title')
-  await expect(stages).toHaveCount(4)
-  await expect(stages.nth(0)).toContainText('公共基础通识')
-  await expect(stages.nth(1)).toContainText('大一基础必修')
-  await expect(stages.nth(2)).toContainText('大二基础必修')
-  await expect(stages.nth(3)).toContainText('大三基础必修')
-  await expect(page.locator('#stage-junior .subject-card')).toHaveCount(1)
-
-  // 阶段跳转：点一下滚到对应分区（标题停在吸顶导航栏下方）
-  await page.locator('.stage-jump-btn', { hasText: '大三基础必修' }).click()
-  const stageTop = () =>
-    page.evaluate(() => document.getElementById('stage-junior')!.getBoundingClientRect().top)
-  await expect.poll(async () => Math.round(await stageTop())).toBeLessThan(120)
-  await expect.poll(async () => Math.round(await stageTop())).toBeGreaterThanOrEqual(44)
-
+  const cards = page.locator('.subject-card')
+  await expect(cards).toHaveText(['大一', '大二', '选修与通识课'])
+  await page.getByRole('link', { name: '大一', exact: true }).click()
+  await page.getByRole('link', { name: '专业课', exact: true }).click()
+  await page.getByRole('link', { name: '软件', exact: true }).click()
+  await expect(cards.filter({ hasText: '人工智能基础' })).toBeVisible()
   // 侧栏：阶段 → 课程 → 题库 / 笔记，微积分2 下面挂着过程考两套卷和核心笔记。
   // 当前题库所在的分支会被自动展开，所以先看展开状态再决定点不点
   await page.locator('.nav-drawer-btn').click()
