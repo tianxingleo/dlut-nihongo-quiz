@@ -1,0 +1,294 @@
+{
+ "course": "模拟集成电路设计",
+ "key": "general-analog-ic",
+ "files": [
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/2021期末题.pdf",
+   "name": "2021期末题.pdf",
+   "id": "96dazke983ui",
+   "size": 5673454,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\exam\\2021期末题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末/1 (1).png",
+   "name": "1 (1).png",
+   "id": "94dknre9c276",
+   "size": 37169,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\exam\\期末\\1 (1).png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末/2 (1).png",
+   "name": "2 (1).png",
+   "id": "94xna5e9cayd",
+   "size": 66519,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\exam\\期末\\2 (1).png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末/3.png",
+   "name": "3.png",
+   "id": "9wfyyee9cjrj",
+   "size": 34715,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\exam\\期末\\3.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末/4.png",
+   "name": "4.png",
+   "id": "9ws7jze9cshr",
+   "size": 27060,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\exam\\期末\\4.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/期末/5.png",
+   "name": "5.png",
+   "id": "92agzfe9a1t3",
+   "size": 77118,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\exam\\期末\\5.png",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam/模拟集成电路设计试卷.pdf",
+   "name": "模拟集成电路设计试卷.pdf",
+   "id": "98e5jee994vv",
+   "size": 3386156,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\exam\\模拟集成电路设计试卷.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/exam_2024/2024模集A.pdf",
+   "name": "2024模集A.pdf",
+   "id": "nqcwh8ecge97",
+   "size": 327608,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\exam_2024\\2024模集A.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2022/2022第一次作业_1122.pdf",
+   "name": "2022第一次作业_1122.pdf",
+   "id": "9tc17pe9f1ce",
+   "size": 1258812,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2022\\2022第一次作业_1122.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2022/2022第二次作业.pdf",
+   "name": "2022第二次作业.pdf",
+   "id": "9n2nvde9gjui",
+   "size": 1558263,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2022\\2022第二次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2022/2022第二次作业答案.pdf",
+   "name": "2022第二次作业答案.pdf",
+   "id": "9nwz63e9gs3q",
+   "size": 4587465,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2022\\2022第二次作业答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2023/1_第一次习题.pdf",
+   "name": "1_第一次习题.pdf",
+   "id": "erx8usye5vsa",
+   "size": 1961417,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2023\\1_第一次习题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2023/第一次作业答案.pdf",
+   "name": "第一次作业答案.pdf",
+   "id": "evwnk9ye7tts",
+   "size": 4790572,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2023\\第一次作业答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2023/第二次作业.pdf",
+   "name": "第二次作业.pdf",
+   "id": "er8q7gye69a5",
+   "size": 168693,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2023\\第二次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2023/第二次作业答案.pdf",
+   "name": "第二次作业答案.pdf",
+   "id": "eq9kexye6iku",
+   "size": 129725,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2023\\第二次作业答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2024/2024第二次作业.pdf",
+   "name": "2024第二次作业.pdf",
+   "id": "32yp9mydea2p",
+   "size": 269520,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2024\\2024第二次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2024/第一次作业.pdf",
+   "name": "第一次作业.pdf",
+   "id": "hf4dksv13zkk",
+   "size": 228015,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2024\\第一次作业.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2024/第一次作业参考答案.pdf",
+   "name": "第一次作业参考答案.pdf",
+   "id": "hhkm7yv138us",
+   "size": 18683828,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2024\\第一次作业参考答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2024/第二次作业参考答案.pdf",
+   "name": "第二次作业参考答案.pdf",
+   "id": "9tx9ine9f9jx",
+   "size": 2002311,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2024\\第二次作业参考答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/2025第一次作业.pdf",
+   "name": "2025第一次作业.pdf",
+   "id": "5inxej1upnwf",
+   "size": 322712,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2025\\2025第一次作业.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/2025第一次作业答案.pdf",
+   "name": "2025第一次作业答案.pdf",
+   "id": "5j3sxd1upi19",
+   "size": 1393781,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2025\\2025第一次作业答案.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/2025第一次作业答案2.pdf",
+   "name": "2025第一次作业答案2.pdf",
+   "id": "5maugr1une5r",
+   "size": 8790038,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2025\\2025第一次作业答案2.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/2025第二次作业.pdf",
+   "name": "2025第二次作业.pdf",
+   "id": "5i5ndv1upwmx",
+   "size": 342946,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2025\\2025第二次作业.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/2025第二次作业答案.pdf",
+   "name": "2025第二次作业答案.pdf",
+   "id": "5iejyc1upss7",
+   "size": 9611524,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2025\\2025第二次作业答案.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/练习题.pdf",
+   "name": "练习题.pdf",
+   "id": "5mj71j1un99k",
+   "size": 365824,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2025\\练习题.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/hw_2025/练习题答案.pdf",
+   "name": "练习题答案.pdf",
+   "id": "5mt4uq1un5ej",
+   "size": 692011,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\hw_2025\\练习题答案.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模拟集成电路生肉.pdf",
+   "name": "模拟集成电路生肉.pdf",
+   "id": "95g1vfe97pqi",
+   "size": 78364837,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\note_2024\\模拟集成电路生肉.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模拟集成电路设计 (2).pdf(2).pdf",
+   "name": "模拟集成电路设计 (2).pdf(2).pdf",
+   "id": "97awyte98jad",
+   "size": 26402034,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\note_2024\\模拟集成电路设计 (2).pdf(2).pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模拟集成电路设计笔记.pdf",
+   "name": "模拟集成电路设计笔记.pdf",
+   "id": "9774dqe98t4z",
+   "size": 29392602,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\note_2024\\模拟集成电路设计笔记.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模拟集成电路设计笔记_1.pdf",
+   "name": "模拟集成电路设计笔记_1.pdf",
+   "id": "9djqgge97fzg",
+   "size": 79922933,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\note_2024\\模拟集成电路设计笔记_1.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模拟集成电路设计笔记_2.pdf",
+   "name": "模拟集成电路设计笔记_2.pdf",
+   "id": "96vhnse98cpg",
+   "size": 86872426,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\note_2024\\模拟集成电路设计笔记_2.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/模集带题目.pdf",
+   "name": "模集带题目.pdf",
+   "id": "f23eceg5s54a",
+   "size": 13618436,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\note_2024\\模集带题目.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/note_2024/（b站韸耶哦）模拟cmos笔记.pdf",
+   "name": "（b站韸耶哦）模拟cmos笔记.pdf",
+   "id": "f5vpyiyexx6m",
+   "size": 191430254,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\note_2024\\（b站韸耶哦）模拟cmos笔记.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/拉扎维模拟CMOS集成电路第二版最新答案.pdf",
+   "name": "拉扎维模拟CMOS集成电路第二版最新答案.pdf",
+   "id": "tvhf5whfj4av",
+   "size": 71770176,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\拉扎维模拟CMOS集成电路第二版最新答案.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/模拟cmos集成电路设计 （美）毕查德·拉扎维（behzad razavi）著-ai.pdf",
+   "name": "模拟cmos集成电路设计 （美）毕查德·拉扎维（behzad razavi）著-ai.pdf",
+   "id": "tvsgu5hfj8py",
+   "size": 255763466,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\模拟cmos集成电路设计 （美）毕查德·拉扎维（behzad razavi）著-ai.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/模拟集成电路设计/芯片设计——cmos模拟集成电路设计与仿真实例：基于cadence ic 617 (李潇然 王兴华 陈志铭 张蕾) (z-library).pdf",
+   "name": "芯片设计——cmos模拟集成电路设计与仿真实例：基于cadence ic 617 (李潇然 王兴华 陈志铭 张蕾) (z-library).pdf",
+   "id": "tuipiyhfivjp",
+   "size": 31650438,
+   "local": "data\\downloads\\general\\模拟集成电路设计\\芯片设计——cmos模拟集成电路设计与仿真实例：基于cadence ic 617 (李潇然 王兴华 陈志铭 张蕾) (z-library).pdf",
+   "status": "blocked-skipped"
+  }
+ ]
+}

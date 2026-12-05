@@ -1,0 +1,23 @@
+{
+ "course": "计算机网络",
+ "key": "sophomore-network",
+ "files": [
+  {
+   "path": "/00课程资料/凌水计算机专业课程/计算机网络/平时作业答案与大作业资料/计算机网络课程作业汇编.pdf",
+   "name": "计算机网络课程作业汇编.pdf",
+   "id": "tgia43istg21",
+   "size": 830434,
+   "local": "data\\downloads\\lingshui\\计算机网络\\平时作业答案与大作业资料\\计算机网络课程作业汇编.pdf",
+   "status": "downloaded"
+  },
+  {
+   "path": "/00课程资料/凌水计算机专业课程/计算机网络/计算机网络A补考试卷.pdf",
+   "name": "计算机网络A补考试卷.pdf",
+   "id": "sj5qe5mm3m1m",
+   "size": 204484,
+   "local": "data\\downloads\\lingshui\\计算机网络\\计算机网络A补考试卷.pdf",
+   "status": "downloaded"
+  }
+ ],
+ "note": "manifest relocated from data/raw/general/sophomore-network/sources-manifest.json"
+}

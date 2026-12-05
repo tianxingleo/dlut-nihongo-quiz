@@ -1,0 +1,30 @@
+{
+ "course": "数字集成电路设计",
+ "key": "general-digital-ic",
+ "files": [
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/exam_2020/2020年试题.pdf",
+   "name": "2020年试题.pdf",
+   "id": "455rx3iaff5m",
+   "size": 1913089,
+   "local": "data\\downloads\\general\\数字集成电路设计\\exam_2020\\2020年试题.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/exam_2025/2025数集A.pdf",
+   "name": "2025数集A.pdf",
+   "id": "amqx2q4ku24k",
+   "size": 276357,
+   "local": "data\\downloads\\general\\数字集成电路设计\\exam_2025\\2025数集A.pdf",
+   "status": "blocked-skipped"
+  },
+  {
+   "path": "/00课程资料/06集成电路设计与集成系统专业选修课/数字集成电路设计/exam_2026/2026年数字集成电路期末考试.pdf",
+   "name": "2026年数字集成电路期末考试.pdf",
+   "id": "idei22gtvsa3",
+   "size": 455891,
+   "local": "data\\downloads\\general\\数字集成电路设计\\exam_2026\\2026年数字集成电路期末考试.pdf",
+   "status": "downloaded"
+  }
+ ]
+}

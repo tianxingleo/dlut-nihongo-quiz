@@ -1,0 +1,17 @@
+[
+  {
+    "slug": "exam-2020",
+    "title": "2020年真题（A卷）",
+    "sources": ["exam/2020人工智能期末真题答案.pdf", "exam/人工智能2020-A卷 2 21.08.38.pdf"]
+  },
+  {
+    "slug": "exam-2022-06",
+    "title": "2022年6月真题",
+    "sources": ["exam/2022-6.pdf"]
+  },
+  {
+    "slug": "exam-2022-12",
+    "title": "2022年12月真题",
+    "sources": ["exam/2022-12.pdf"]
+  }
+]
