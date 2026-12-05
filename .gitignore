@@ -168,6 +168,8 @@ scripts/debug/_*.txt
 # Temporary files
 /tmp/
 .tmp*/
+# 本地回收站：废弃的临时脚本与中间文件统一挪到这里，不入库
+/.trash/
 
 /test-results/
 /playwright-report/
