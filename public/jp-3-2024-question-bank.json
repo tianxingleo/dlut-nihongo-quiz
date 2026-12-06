@@ -39,8 +39,8 @@
       "position": 1
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -83,8 +83,8 @@
       "position": 2
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -127,8 +127,8 @@
       "position": 3
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -171,8 +171,8 @@
       "position": 4
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -217,7 +217,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -262,7 +262,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -307,7 +307,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -351,12 +351,12 @@
       "position": 8
     },
     "answerProvenance": "printed",
-    "status": "ready",
-    "explanationSource": "generated",
-    "questionType": "single",
+    "status": "needs_review",
     "reviewNotes": [
       "选项B“よかったち”两路识别一致但日语无此词，疑卷面印刷异常；正解C明确，不影响作答，建议对照原卷复核B项原文"
-    ]
+    ],
+    "explanationSource": "printed",
+    "questionType": "single"
   },
   {
     "id": "jp-3-2024-q009",
@@ -400,7 +400,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -445,7 +445,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -490,7 +490,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -534,8 +534,8 @@
       "position": 12
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -580,7 +580,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -625,7 +625,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -670,7 +670,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -714,8 +714,8 @@
       "position": 16
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -759,8 +759,8 @@
       "position": 17
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -804,8 +804,8 @@
       "position": 18
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -849,8 +849,8 @@
       "position": 19
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -894,8 +894,8 @@
       "position": 20
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -939,8 +939,8 @@
       "position": 21
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -983,8 +983,8 @@
       "position": 22
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1027,8 +1027,8 @@
       "position": 23
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1072,7 +1072,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1119,7 +1119,7 @@
     "reviewNotes": [
       "题干首词“怪しい”与保证书搭配欠通顺，疑为识别错误，但目标词读音明确（ほしょうしょ→B保証書），正解不受影响；建议对照原卷复核首词"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1162,8 +1162,8 @@
       "position": 26
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1206,8 +1206,8 @@
       "position": 27
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1250,8 +1250,8 @@
       "position": 28
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1294,8 +1294,8 @@
       "position": 29
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1338,8 +1338,8 @@
       "position": 30
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1383,7 +1383,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1430,7 +1430,7 @@
     "reviewNotes": [
       "题干据答案与选项还原（「置いてで」→「慌てて」、「つかった」→「うっかり」等），建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1477,7 +1477,7 @@
     "reviewNotes": [
       "题干缺划线词，据答案补为「津波」，原「注意をうながす」疑为识别串入，建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1525,7 +1525,7 @@
       "选项A与D同为「そそぐ」，疑似重复（另一路识别将D作「そぐ」），卷面答案为A，正解不受影响，建议与卷图核对。",
       "题干「注ぐもの」据文意改为「注ぐには」，建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1568,8 +1568,8 @@
       "position": 35
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1616,7 +1616,7 @@
     "reviewNotes": [
       "本句与第39题共用同一设问句（据配对答案还原），「吸収」→「呼吸」、「湿度」→「湿気」据读音答案修正，建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1663,7 +1663,7 @@
     "reviewNotes": [
       "题干缺失，与第38题共用同一设问句（据配对答案还原），建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1710,7 +1710,7 @@
     "reviewNotes": [
       "题干首句「会費はあとでに」不通，据文意改为「会議にはあとで」，建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1753,8 +1753,8 @@
       "position": 39
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1797,8 +1797,8 @@
       "position": 40
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1841,8 +1841,8 @@
       "position": 41
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1889,7 +1889,7 @@
     "reviewNotes": [
       "本句与第47题共用同一设问句；后半「都合で」据第47题答案读音（ぐあい）改为「具合が悪くて」，建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1936,7 +1936,7 @@
     "reviewNotes": [
       "题干缺失，与第46题共用同一设问句（据配对答案还原），建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1979,8 +1979,8 @@
       "position": 44
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2027,7 +2027,7 @@
     "reviewNotes": [
       "题干缺失，与第48题共用同一设问句，划线词为「開発」，建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2070,8 +2070,8 @@
       "position": 46
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2119,7 +2119,7 @@
       "题干缺失，与第50题共用同一设问句，划线词为「営業」。",
       "选项B与D同为「えいぎょう」，疑似重复（另一路识别将B作「えいぎゅう」，若属实则正解应为D），卷面答案为B，暂予保留，建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2162,8 +2162,8 @@
       "position": 48
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2210,7 +2210,7 @@
     "reviewNotes": [
       "题干「一番らいのは」据文意补为「一番つらいのは」，建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2254,7 +2254,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2301,7 +2301,7 @@
     "reviewNotes": [
       "题干「相手に割るとき」据文意改为「相手に会うとき」，建议与卷图核对。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2344,8 +2344,8 @@
       "position": 52
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2391,7 +2391,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2436,7 +2436,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2481,7 +2481,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2527,7 +2527,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2572,7 +2572,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2620,7 +2620,7 @@
     "reviewNotes": [
       "首句'首検選くまで'为OCR乱码（A/B两路均无法辨认，疑为'遅くまで'类时间状语），须对照原卷修复；不影响本题作答（答案由第二句'医者になるために'决定）。"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2666,7 +2666,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2712,7 +2712,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2756,8 +2756,8 @@
       "position": 61
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2803,7 +2803,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2849,8 +2849,8 @@
       "position": 63
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2896,7 +2896,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2941,7 +2941,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2987,7 +2987,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3032,8 +3032,8 @@
       "position": 67
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3077,8 +3077,8 @@
       "position": 68
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3122,12 +3122,12 @@
       "position": 69
     },
     "answerProvenance": "printed",
-    "status": "ready",
-    "explanationSource": "generated",
-    "questionType": "single",
+    "status": "needs_review",
     "reviewNotes": [
       "选项D'プレ'疑似OCR截断（原词不全），须对照原卷补全；不影响正解A。"
-    ]
+    ],
+    "explanationSource": "printed",
+    "questionType": "single"
   },
   {
     "id": "jp-3-2024-q079",
@@ -3171,7 +3171,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3214,12 +3214,12 @@
       "position": 71
     },
     "answerProvenance": "printed",
-    "status": "ready",
-    "explanationSource": "generated",
-    "questionType": "single",
+    "status": "needs_review",
     "reviewNotes": [
       "选项D'評'仅剩一字，疑似OCR截断，须对照原卷补全；正解B（printed）维持。"
-    ]
+    ],
+    "explanationSource": "printed",
+    "questionType": "single"
   },
   {
     "id": "jp-3-2024-q081",
@@ -3262,12 +3262,12 @@
       "position": 72
     },
     "answerProvenance": "printed",
-    "status": "ready",
-    "explanationSource": "generated",
-    "questionType": "single",
+    "status": "needs_review",
     "reviewNotes": [
       "选项D'気'仅剩一字，疑似OCR截断（或为'気になって'等），须对照原卷补全；正解B（printed）维持。"
-    ]
+    ],
+    "explanationSource": "printed",
+    "questionType": "single"
   },
   {
     "id": "jp-3-2024-q082",
@@ -3311,7 +3311,7 @@
       "句末'燃えているよう'后疑缺结句（です/だ等），须核对原卷",
       "大题分值'（1×5=6）'算式不成立，疑OCR误识或卷面印错，须核对原卷"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3355,7 +3355,7 @@
     "reviewNotes": [
       "选项缺D项（卷面/OCR缺失，勿编造，须核对原卷）"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3394,7 +3394,7 @@
     "reviewNotes": [
       "题干疑有缺字（'励む'的对象缺失，如'勉強に'等），且选项仅A/B两项（C/D缺失），须核对原卷补全；现有两项内B为定解"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3438,8 +3438,8 @@
       "position": 76
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3487,7 +3487,7 @@
     "reviewNotes": [
       "B路'日付を一日先に進めることになりました'与A路'～ようになりました'两可（本文采用A路），不影响97题作答，待核对原卷"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3530,8 +3530,8 @@
       "position": 78
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3575,8 +3575,8 @@
       "position": 79
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3620,8 +3620,8 @@
       "position": 80
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   }
 ]

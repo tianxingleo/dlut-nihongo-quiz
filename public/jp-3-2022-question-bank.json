@@ -40,7 +40,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -84,7 +84,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -128,7 +128,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -172,7 +172,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -216,7 +216,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -260,7 +260,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -304,7 +304,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -348,7 +348,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -392,7 +392,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -436,7 +436,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -480,7 +480,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -524,7 +524,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -567,8 +567,8 @@
       "position": 13
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -612,7 +612,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -655,7 +655,7 @@
       "position": 15
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
+    "status": "ready",
     "explanationSource": "printed",
     "questionType": "single"
   },
@@ -700,7 +700,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -744,7 +744,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -788,7 +788,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -832,7 +832,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -876,7 +876,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -920,7 +920,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -964,7 +964,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1008,7 +1008,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1052,7 +1052,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1096,7 +1096,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1140,7 +1140,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1187,7 +1187,7 @@
     "reviewNotes": [
       "C项与A项同为けっか，疑为原卷印刷重复，无法确定C项原貌，暂保持原样；A/C读音相同，答案A有效"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1231,7 +1231,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1275,7 +1275,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1319,7 +1319,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1363,8 +1363,8 @@
       "position": 31
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1408,8 +1408,8 @@
       "position": 32
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1453,8 +1453,8 @@
       "position": 33
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1498,8 +1498,8 @@
       "position": 34
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1543,8 +1543,8 @@
       "position": 35
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1588,8 +1588,8 @@
       "position": 36
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1633,8 +1633,8 @@
       "position": 37
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1678,8 +1678,8 @@
       "position": 38
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1723,8 +1723,8 @@
       "position": 39
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1768,8 +1768,8 @@
       "position": 40
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1813,8 +1813,8 @@
       "position": 41
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1858,8 +1858,8 @@
       "position": 42
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1903,8 +1903,8 @@
       "position": 43
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1948,8 +1948,8 @@
       "position": 44
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1993,8 +1993,8 @@
       "position": 45
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2038,8 +2038,8 @@
       "position": 46
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2083,8 +2083,8 @@
       "position": 47
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2128,8 +2128,8 @@
       "position": 48
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2173,8 +2173,8 @@
       "position": 49
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2218,8 +2218,8 @@
       "position": 50
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2263,8 +2263,8 @@
       "position": 51
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2308,8 +2308,8 @@
       "position": 52
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2353,8 +2353,8 @@
       "position": 53
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2398,8 +2398,8 @@
       "position": 54
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2443,8 +2443,8 @@
       "position": 55
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2489,7 +2489,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2534,7 +2534,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2579,7 +2579,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2623,8 +2623,8 @@
       "position": 59
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2669,7 +2669,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2714,7 +2714,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2759,7 +2759,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2804,7 +2804,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2849,7 +2849,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2894,7 +2894,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2937,8 +2937,8 @@
       "position": 66
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -2981,8 +2981,8 @@
       "position": 67
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3025,8 +3025,8 @@
       "position": 68
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3069,8 +3069,8 @@
       "position": 69
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3113,8 +3113,8 @@
       "position": 70
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3157,8 +3157,8 @@
       "position": 71
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3202,7 +3202,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3245,8 +3245,8 @@
       "position": 73
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3294,7 +3294,7 @@
       "stem「咳を押えて」疑为「抑えて」之误（固定搭配为咳を抑える），但两路OCR均为「押えて」，暂保持原样，待对照原卷确认",
       "选项D「風邪を引きてしまう」疑为「引いて」之误（或为原卷即如此的干扰项），两路OCR一致，暂保持原样"
     ],
-    "explanationSource": "generated",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3337,8 +3337,8 @@
       "position": 75
     },
     "answerProvenance": "printed",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3381,8 +3381,8 @@
       "position": 76
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3425,8 +3425,8 @@
       "position": 77
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3469,8 +3469,8 @@
       "position": 78
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -3513,8 +3513,8 @@
       "position": 79
     },
     "answerProvenance": "handwritten",
-    "status": "needs_review",
-    "explanationSource": "generated",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   }
 ]
