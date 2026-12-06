@@ -6,10 +6,13 @@ import { loadCatalog, summarizeProgress } from '../features/question-bank/questi
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { CATEGORIES, getCategoryMeta } from '../config/categories'
 import { findScopeFilter } from '../config/scopeFilters'
+import { storeToRefs } from 'pinia'
+import { useCategoryStore } from '../stores/category'
 import {
   ENTRIES,
   entryDir,
   entryHasContent,
+  entryOfCategory,
   entryTarget,
   findEntry,
   visibleNotes,
@@ -24,7 +27,7 @@ import {
 import type { PaperExportSource } from '../features/quiz/paperExport'
 import type { Category } from '../types/question'
 import type { CategoryMeta } from '../config/categories'
-import type { EntryNote } from '../config/entries'
+import type { EntryMeta, EntryNote, EntryTarget } from '../config/entries'
 
 const route = useRoute()
 const router = useRouter()
@@ -74,6 +77,23 @@ const entrySummary = computed(() => {
 })
 
 /**
+ * 新导航的课程去向：课程页统一走 /course/<key> 规范地址；
+ * 单题库直达与单笔记直达保持原样。旧的 /<key> 仍然可用。
+ */
+function courseTarget(entry: EntryMeta): EntryTarget {
+  const target = entryTarget(entry, isUnlocked.value)
+  if (typeof target === 'string' && ENTRIES.some((e) => target === `/${e.key}`)) {
+    return `/course/${entry.key}`
+  }
+  return target
+}
+
+/** 广场上回望当前上下文：点一下回到正在学的课程工作台 */
+const categoryStore = useCategoryStore()
+const { activeCategory } = storeToRefs(categoryStore)
+const currentCourseEntry = computed(() => entryOfCategory(activeCategory.value))
+
+/**
  * 首页的课程卡，每张一行；`dir` 是这门课所在的目录（见 entries.ts 的 entryDir）。
  * 只有一份题库的课程点进去直达题库，其余进课程页再选（规则见 entries.ts 的 entryTarget）。
  */
@@ -85,7 +105,7 @@ const courseCards = computed(() =>
     icon: entry.icon,
     desc: entry.desc || autoDesc(entry),
     notes: visibleNotes(entry, isUnlocked.value),
-    to: entryTarget(entry, isUnlocked.value),
+    to: courseTarget(entry),
     // 行尾的规模：有题库写题数；只有笔记的课程写「笔记」
     count:
       entry.papers.length > 0
@@ -204,9 +224,9 @@ async function refresh() {
       pruneInactiveSessions(),
     ])
     const statsById = new Map(stats.map((s) => [s.questionId, s]))
-    const share = banks.map(({ category, questions }) => ({
+    const share = banks.map(({ category, groups }) => ({
       category,
-      ids: questions.filter((q) => isUnlocked.value || !q.hidden).map((q) => q.id),
+      ids: groups.flatMap((g) => (isUnlocked.value || !g.hidden ? g.ids : [])),
     }))
     counts.value = Object.fromEntries(
       share.map(({ category, ids }) => [category, ids.length]),
@@ -233,7 +253,7 @@ async function refresh() {
       if (bank && course) {
         const [, scope] = key.split('|')
         const groups = new Set(scope.split(','))
-        const title = bank.questions.find((q) => groups.has(q.groupId))?.groupTitle
+        const title = bank.groups.find((g) => groups.has(g.groupId))?.groupTitle
         // paperKey 第四段可能是范围 key（如 final-44-50）或旧的题型标记，只认范围
         const scopeLabel = findScopeFilter(bank.category as Category, key.split('|')[3])?.label
         const label =
@@ -262,7 +282,10 @@ async function refresh() {
   }
 }
 
-onMounted(refresh)
+onMounted(async () => {
+  await categoryStore.loadActiveCategory()
+  await refresh()
+})
 watch(isUnlocked, refresh)
 </script>
 
@@ -273,7 +296,7 @@ watch(isUnlocked, refresh)
     <!-- 课程页：某门课的题库与笔记 -->
     <header v-if="currentEntry" class="paper-header">
       <RouterLink class="btn btn-ghost" :to="currentGroup ? '/' + currentEntry.key : '/'">{{
-        currentGroup ? '← 返回' + currentEntry.name : '← 返回课程首页'
+        currentGroup ? '← 返回' + currentEntry.name : '← 返回课程广场'
       }}</RouterLink>
       <h1>{{ currentEntry.name }}{{ currentGroup ? ' · ' + currentGroup.name : '' }}</h1>
       <p>
@@ -304,6 +327,10 @@ watch(isUnlocked, refresh)
       </div>
       <p v-if="recent" class="resume-detail">
         {{ recent.label }} · 第 {{ recent.index }}/{{ recent.total }} 题
+      </p>
+      <p v-if="currentCourseEntry" class="current-course">
+        当前课程：{{ currentCourseEntry.name }} ·
+        <RouterLink :to="courseTarget(currentCourseEntry)">进入工作台 →</RouterLink>
       </p>
     </section>
 
@@ -567,6 +594,14 @@ watch(isUnlocked, refresh)
   margin-top: 16px;
   color: var(--text-muted);
   font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.current-course {
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: 13px;
   line-height: 1.5;
   overflow-wrap: anywhere;
 }

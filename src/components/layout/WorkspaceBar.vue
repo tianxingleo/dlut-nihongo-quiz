@@ -1,0 +1,280 @@
+<script setup lang="ts">
+import { computed } from 'vue'
+import { RouterLink } from 'vue-router'
+import { ENTRIES } from '../../config/entries'
+import type { EntryMeta, EntryNote } from '../../config/entries'
+import { STAGES } from '../../config/stages'
+import type { Category } from '../../types/question'
+
+/** 工作台 Tab 的键：概览 / 刷题 / 错题 / 收藏 / 笔记 / 统计 */
+export type WorkspaceTabKey = 'overview' | 'quiz' | 'wrong' | 'bookmarks' | 'notes' | 'stats'
+
+const props = defineProps<{
+  /** 当前课程 */
+  entry: EntryMeta
+  /** 当前上下文试卷（Tab 跳转的目标试卷） */
+  category: Category
+  /** 面包屑里的阶段名（如「大二」） */
+  stageName: string
+  /** 面包屑第三段的试卷短名；单题库课程不传 */
+  paperLabel?: string
+  /** 当前命中的 Tab；课程页、历史页等不命中任何 Tab 时传空串 */
+  activeTab: WorkspaceTabKey | ''
+  /** 本课程可见的笔记（决定「笔记」Tab 是否可用） */
+  notes: EntryNote[]
+}>()
+
+const emit = defineEmits<{
+  (e: 'select-tab', tab: WorkspaceTabKey): void
+  (e: 'switch-course', entryKey: string): void
+}>()
+
+/** 快速切换器的选项：按阶段分组，组内按课程清单顺序 */
+const courseGroups = computed(() =>
+  STAGES.map((stage) => ({
+    ...stage,
+    courses: ENTRIES.filter((entry) => entry.stage === stage.key),
+  })).filter((group) => group.courses.length > 0),
+)
+
+const tabs: { key: WorkspaceTabKey; label: string }[] = [
+  { key: 'overview', label: '概览' },
+  { key: 'quiz', label: '刷题' },
+  { key: 'wrong', label: '错题' },
+  { key: 'bookmarks', label: '收藏' },
+  { key: 'notes', label: '笔记' },
+  { key: 'stats', label: '统计' },
+]
+
+/** 没有笔记的课程：笔记 Tab 置灰而不是藏起来，Tab 顺序保持稳定 */
+function isTabDisabled(tab: WorkspaceTabKey): boolean {
+  return tab === 'notes' && props.notes.length === 0
+}
+
+function onSwitchCourse(event: Event) {
+  const key = (event.target as HTMLSelectElement).value
+  if (key && key !== props.entry.key)
+    emit('switch-course', key)
+    // 切走之后把选择框弹回当前课程，避免框里停留的不是实际上下文
+  ;(event.target as HTMLSelectElement).value = props.entry.key
+}
+</script>
+
+<template>
+  <div class="workspace-bar">
+    <div class="workspace-top">
+      <nav class="workspace-crumbs" aria-label="课程面包屑">
+        <RouterLink class="crumb-link" to="/">课程广场</RouterLink>
+        <span class="crumb-sep" aria-hidden="true">/</span>
+        <span class="crumb-stage">{{ stageName }}</span>
+        <span class="crumb-sep" aria-hidden="true">/</span>
+        <RouterLink class="crumb-link crumb-course" :to="`/course/${entry.key}`">
+          {{ entry.name }}
+        </RouterLink>
+        <template v-if="paperLabel">
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <span class="crumb-paper" aria-current="page">{{ paperLabel }}</span>
+        </template>
+      </nav>
+      <label class="workspace-switcher">
+        <span class="switcher-label">切换课程</span>
+        <select
+          class="switcher-select"
+          :value="entry.key"
+          aria-label="快速切换课程"
+          @change="onSwitchCourse"
+        >
+          <optgroup v-for="group in courseGroups" :key="group.key" :label="group.name">
+            <option v-for="course in group.courses" :key="course.key" :value="course.key">
+              {{ course.name }}
+            </option>
+          </optgroup>
+        </select>
+      </label>
+    </div>
+    <nav class="workspace-tabs" aria-label="学科工作台">
+      <button
+        v-for="tab in tabs"
+        :key="tab.key"
+        type="button"
+        class="workspace-tab"
+        :class="{ active: tab.key === activeTab }"
+        :disabled="isTabDisabled(tab.key)"
+        :title="isTabDisabled(tab.key) ? '本课程暂无笔记' : undefined"
+        :aria-current="tab.key === activeTab ? 'page' : undefined"
+        @click="emit('select-tab', tab.key)"
+      >
+        {{ tab.label }}
+      </button>
+    </nav>
+  </div>
+</template>
+
+<style scoped>
+.workspace-bar {
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 44px;
+  z-index: 90;
+}
+
+.workspace-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 8px 24px 0;
+}
+
+.workspace-crumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  flex-wrap: wrap;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.crumb-link {
+  color: var(--text-secondary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.crumb-link:hover {
+  color: var(--accent);
+}
+
+.crumb-course {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.crumb-sep {
+  color: var(--border);
+  user-select: none;
+}
+
+.crumb-stage {
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.crumb-paper {
+  color: var(--accent);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.workspace-switcher {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.switcher-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.switcher-select {
+  max-width: min(280px, 52vw);
+  padding: 4px 8px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--text-primary);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.switcher-select:hover {
+  border-color: var(--accent);
+}
+
+.workspace-tabs {
+  display: flex;
+  gap: 2px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2px 24px 0;
+  overflow-x: auto;
+}
+
+.workspace-tab {
+  padding: 8px 12px 10px;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    color 0.18s var(--ease-ink),
+    border-color 0.22s var(--ease-brush);
+}
+
+.workspace-tab:hover:not(:disabled) {
+  color: var(--text-primary);
+  border-bottom-color: var(--border);
+}
+
+.workspace-tab.active {
+  color: var(--accent);
+  font-weight: 500;
+  border-bottom-color: var(--accent);
+}
+
+.workspace-tab:disabled {
+  color: var(--text-muted);
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 639px) {
+  .workspace-top {
+    padding: 8px 12px 0;
+  }
+
+  .workspace-tabs {
+    padding: 2px 12px 0;
+  }
+
+  .switcher-label {
+    display: none;
+  }
+
+  /* 窄屏压缩：切换器收进抽屉课程树，面包屑只留课程（+试卷），
+     把首屏让给题单（课程页第一张题单卡必须在首屏内）。 */
+  .workspace-switcher {
+    display: none;
+  }
+
+  .workspace-crumbs > .crumb-link:first-child,
+  .workspace-crumbs > .crumb-sep,
+  .workspace-crumbs > .crumb-stage {
+    display: none;
+  }
+
+  .workspace-crumbs > .crumb-paper::before {
+    content: '/';
+    margin-right: 6px;
+    color: var(--border);
+  }
+
+  .workspace-tab {
+    padding: 6px 10px 8px;
+  }
+}
+</style>

@@ -1,32 +1,31 @@
 <script setup lang="ts">
 import { ref, computed, nextTick, onMounted } from 'vue'
 import { useRouter, useRoute, RouterLink } from 'vue-router'
-import {
-  useActiveCategory,
-  loadActiveCategory,
-  setActiveCategory,
-  setActiveSubBankKey,
-  useActiveSubBankKey,
-} from './stores/categoryStore'
+import { storeToRefs } from 'pinia'
+import { useCategoryStore } from './stores/category'
 import { COURSE_TREE } from './config/courseTree'
 import { useHiddenSite } from './composables/useHiddenSite'
 import { useAI } from './composables/useAI'
 import { UI } from './constants'
+import { initSync, setSyncStoreAdapter } from './services/sync/syncService'
+import { dexieSyncAdapter } from './services/sync/dexieAdapter'
 import type { Category } from './types/question'
+import { CATEGORIES, getCategoryMeta } from './config/categories'
+import { ENTRIES, entryOfCategory, entryTarget, findEntry, visibleNotes } from './config/entries'
+import { getNoteConfig } from './config/notes'
+import { stageOf } from './config/stages'
 import SearchOverlay from './components/layout/SearchOverlay.vue'
 import TreeNav from './components/layout/TreeNav.vue'
+import WorkspaceBar from './components/layout/WorkspaceBar.vue'
+import type { WorkspaceTabKey } from './components/layout/WorkspaceBar.vue'
 import ToastContainer from './components/ui/ToastContainer.vue'
-import { routeEntryKey } from './utils/routeEntry'
 
 const router = useRouter()
 const route = useRoute()
-const routeKey = ref(0)
-// 同路径但入口参数变了（例如刷题页完成页的「只刷错题」再进 /quiz）必须重挂载页面组件，
-// 否则组件被复用、onMounted 不再执行，按钮点了没反应。
-// routeEntryKey 会把 fresh 排除掉，避免组件挂载后自己抹掉 fresh 时又触发一次重挂载。
-const routeEntry = computed(() => routeEntryKey(route.query))
-const activeCategory = useActiveCategory()
-const activeSubBank = useActiveSubBankKey()
+// 页面组件不再靠 :key 强行重挂载：切参时各页面自己监听 route.query / 订阅 store 来刷新，
+// 本地状态也在参数变化时手动重置（见各页面的 watch），避免复用组件留下脏状态。
+const categoryStore = useCategoryStore()
+const { activeCategory, activeSubBankKey: activeSubBank } = storeToRefs(categoryStore)
 const searchOpen = ref(false)
 const drawerOpen = ref(false)
 
@@ -72,28 +71,25 @@ function onPressEnd() {
   }
 }
 
-const navLinks = [
-  { to: '/', label: '首页' },
-  { to: '/home', label: '仪表盘' },
-  { to: '/quiz', label: '刷题' },
-  { to: '/wrong', label: '错题本' },
-  { to: '/bookmarks', label: '收藏' },
-  { to: '/history', label: '历史' },
-  { to: '/analysis', label: '分析' },
+// 两层导航的顶层：只保留「课程广场 / 全局搜索 / 设置」。
+// 刷题、错题、收藏、统计收进学科工作台 Tab（见 WorkspaceBar），历史页保留旧地址可用。
+// 全局搜索是打开检索浮层的按钮（类名 search-trigger 供端到端定位，勿改）。
+const topNavLinks = [
+  { to: '/', label: '课程广场' },
   { to: '/settings', label: '设置' },
 ] as const
 
 onMounted(async () => {
-  await loadActiveCategory()
+  await categoryStore.loadActiveCategory()
   // 初始化 AI 功能
   await initAI()
+  // 初始化云端同步：先注册本地库适配器，再恢复连接并在后台检查云端更新
+  setSyncStoreAdapter(dexieSyncAdapter)
+  initSync()
 })
 
 function navigateTo(path: string) {
   drawerOpen.value = false
-  if (route.path === path) {
-    routeKey.value++
-  }
   router.push(path)
 }
 
@@ -111,18 +107,14 @@ async function onSelectLeaf(payload: {
 }) {
   drawerOpen.value = false
   if (payload.route) {
-    if (route.path === payload.route) routeKey.value++
     router.push(payload.route)
     return
   }
   if (payload.category !== activeCategory.value) {
-    await setActiveCategory(payload.category)
+    await categoryStore.setActiveCategory(payload.category)
   }
   // 始终设置 subBank（包括 null），切换同 category 内的子题库
-  setActiveSubBankKey(payload.subBank)
-  if (route.path === '/home') {
-    routeKey.value++
-  }
+  categoryStore.setActiveSubBankKey(payload.subBank)
   router.push('/home')
 }
 
@@ -137,6 +129,133 @@ function closeSearch() {
 function handleSearchNavigate(questionId: string, category: Category) {
   closeSearch()
   router.push({ path: '/quiz', query: { category, ids: questionId } })
+}
+
+// ---- 学科工作台：当前课程上下文 ----
+function asCategory(value: unknown): Category | undefined {
+  return typeof value === 'string' && CATEGORIES.some((c) => c.key === value)
+    ? (value as Category)
+    : undefined
+}
+
+/** 地址栏里显式点的试卷（如 /home?category=history、搜索直达的单题） */
+const queryCategory = computed(() => asCategory(route.query.category))
+/** 续刷地址里带的试卷（paper 参数首段是学科 key） */
+const paperCategory = computed(() => asCategory(String(route.query.paper ?? '').split('|')[0]))
+
+/** 功能页（工作台 Tab 的去向）：一律归入当前学科上下文 */
+const WORKSPACE_ROUTE_NAMES = new Set(['home', 'quiz', 'wrong', 'bookmarks', 'history', 'analysis'])
+
+/** 笔记页所属的课程：按笔记配置的旧路由反查课程清单 */
+function entryOfNoteSlug(slug: unknown): (typeof ENTRIES)[number] | undefined {
+  if (typeof slug !== 'string') return undefined
+  const legacyPath = getNoteConfig(slug)?.legacyPath
+  if (!legacyPath) return undefined
+  return ENTRIES.find((entry) => (entry.notes ?? []).some((note) => note.route === legacyPath))
+}
+
+/** 当前课程：课程页参数 > 笔记归属 > 功能页的试卷（显式参数优先于激活学科） */
+const workspaceEntry = computed(() => {
+  const param = route.params.entryKey
+  if (typeof param === 'string' && param) return findEntry(param)
+  if (route.name === 'notes') return entryOfNoteSlug(route.params.slug)
+  if (typeof route.name === 'string' && WORKSPACE_ROUTE_NAMES.has(route.name)) {
+    const cat = queryCategory.value ?? paperCategory.value ?? activeCategory.value
+    return entryOfCategory(cat)
+  }
+  return undefined
+})
+
+/** 工作台 Tab 的目标试卷：课程内的显式选择优先，否则取该课程第一份题库 */
+const workspaceCategory = computed<Category>(() => {
+  const entry = workspaceEntry.value
+  if (!entry) return activeCategory.value
+  const preferred = queryCategory.value ?? paperCategory.value ?? activeCategory.value
+  if ((entry.papers as string[]).includes(preferred)) return preferred
+  return (entry.papers[0] as Category | undefined) ?? activeCategory.value
+})
+
+const workspaceNotes = computed(() =>
+  workspaceEntry.value ? visibleNotes(workspaceEntry.value, isUnlocked.value) : [],
+)
+const workspaceStageName = computed(() =>
+  workspaceEntry.value ? stageOf(workspaceEntry.value.stage).name : '',
+)
+/** 多份题库的课程才需要在面包屑里点出当前试卷 */
+const workspacePaperLabel = computed(() => {
+  const entry = workspaceEntry.value
+  if (!entry || entry.papers.length <= 1) return undefined
+  if (!(entry.papers as string[]).includes(workspaceCategory.value)) return undefined
+  return getCategoryMeta(workspaceCategory.value).short
+})
+
+/** 当前命中的工作台 Tab；课程页、历史页等不命中任何 Tab */
+const workspaceActiveTab = computed<WorkspaceTabKey | ''>(() => {
+  if (route.name === 'notes') return 'notes'
+  switch (route.path) {
+    case '/home':
+      return 'overview'
+    case '/quiz':
+      return 'quiz'
+    case '/wrong':
+      return 'wrong'
+    case '/bookmarks':
+      return 'bookmarks'
+    case '/analysis':
+      return 'stats'
+    default:
+      return ''
+  }
+})
+
+/** 在工作台内时顶层的「课程广场」保持高亮，明确当前所处的第一层 */
+const plazaActive = computed(
+  () => route.path === '/' || route.path === '/courses' || Boolean(workspaceEntry.value),
+)
+
+/** 课程页的新规范地址；旧的 /<key> 保留可用 */
+function coursePagePath(entryKey: string): string {
+  return `/course/${entryKey}`
+}
+
+async function selectWorkspaceTab(tab: WorkspaceTabKey) {
+  const entry = workspaceEntry.value
+  if (!entry) return
+  const category = workspaceCategory.value
+  // 错题、收藏、统计读的是激活学科，先对齐再跳转；同课程内不重置子题库选择
+  if (category !== activeCategory.value) await categoryStore.setActiveCategory(category)
+  drawerOpen.value = false
+  if (tab === 'notes') {
+    const notes = workspaceNotes.value
+    const target = notes.length === 1 ? notes[0].route : coursePagePath(entry.key)
+    router.push(target)
+    return
+  }
+  const query = { category }
+  const path =
+    tab === 'overview'
+      ? '/home'
+      : tab === 'quiz'
+        ? '/quiz'
+        : tab === 'wrong'
+          ? '/wrong'
+          : tab === 'bookmarks'
+            ? '/bookmarks'
+            : '/analysis'
+  router.push({ path, query })
+}
+
+function switchWorkspaceCourse(entryKey: string) {
+  const entry = findEntry(entryKey)
+  if (!entry || entry.key === workspaceEntry.value?.key) return
+  drawerOpen.value = false
+  const target = entryTarget(entry, isUnlocked.value)
+  // 课程页统一走新规范地址；直达题库与笔记的目标保持原样
+  const rewritten =
+    typeof target === 'string' && ENTRIES.some((e) => target === `/${e.key}`)
+      ? coursePagePath(entry.key)
+      : target
+  router.push(rewritten)
 }
 </script>
 <template>
@@ -159,10 +278,15 @@ function handleSearchNavigate(questionId: string, category: Category) {
         <div class="nav-brand" @click="router.push('/')">题库</div>
       </div>
       <div class="nav-desktop-links">
-        <RouterLink v-for="l in navLinks" :key="l.to" :to="l.to" @click="navigateTo(l.to)">{{
-          l.label
-        }}</RouterLink>
-        <button class="search-trigger" @click="openSearch">⌕ 搜索</button>
+        <RouterLink
+          v-for="l in topNavLinks"
+          :key="l.to"
+          :to="l.to"
+          :class="{ 'plaza-active': l.to === '/' && plazaActive }"
+          @click="navigateTo(l.to)"
+          >{{ l.label }}</RouterLink
+        >
+        <button class="search-trigger" @click="openSearch">⌕ 全局搜索</button>
         <a
           class="github-star-btn"
           href="https://github.com/tianxingleo/dlut-nihongo-quiz"
@@ -206,14 +330,9 @@ function handleSearchNavigate(questionId: string, category: Category) {
             <div class="drawer-section">
               <div class="drawer-section-title">主导航</div>
               <div class="drawer-nav-links">
-                <RouterLink
-                  v-for="l in navLinks"
-                  :key="l.to"
-                  :to="l.to"
-                  @click="navigateTo(l.to)"
-                  >{{ l.label }}</RouterLink
-                >
-                <button class="mobile-search-trigger" @click="openSearch">⌕ 搜索题目</button>
+                <RouterLink to="/" @click="navigateTo('/')">课程广场</RouterLink>
+                <button class="mobile-search-trigger" @click="openSearch">⌕ 全局搜索</button>
+                <RouterLink to="/settings" @click="navigateTo('/settings')">设置</RouterLink>
               </div>
             </div>
             <div class="drawer-section">
@@ -232,10 +351,22 @@ function handleSearchNavigate(questionId: string, category: Category) {
       </div>
     </Transition>
 
+    <WorkspaceBar
+      v-if="workspaceEntry"
+      :entry="workspaceEntry"
+      :category="workspaceCategory"
+      :stage-name="workspaceStageName"
+      :paper-label="workspacePaperLabel"
+      :active-tab="workspaceActiveTab"
+      :notes="workspaceNotes"
+      @select-tab="selectWorkspaceTab"
+      @switch-course="switchWorkspaceCourse"
+    />
+
     <main class="main" id="main-content">
       <router-view v-slot="{ Component }">
         <transition name="page-fade" mode="out-in">
-          <component :is="Component" :key="`${routeKey}:${routeEntry}`" />
+          <component :is="Component" />
         </transition>
       </router-view>
     </main>
@@ -402,11 +533,13 @@ function handleSearchNavigate(questionId: string, category: Category) {
   color: var(--text-primary);
   background: var(--bg-hover);
 }
-.nav-desktop-links a.router-link-exact-active {
+.nav-desktop-links a.router-link-exact-active,
+.nav-desktop-links a.plaza-active {
   color: var(--accent);
   font-weight: 500;
 }
-.nav-desktop-links a.router-link-exact-active::after {
+.nav-desktop-links a.router-link-exact-active::after,
+.nav-desktop-links a.plaza-active::after {
   transform: scaleX(1);
 }
 
