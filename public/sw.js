@@ -8,6 +8,8 @@ const scoped = (path) => new URL(path, scope).href
 // 静态资源的响应只取决于同源 URL，预缓存和模块加载的 Origin 请求头可能不同。
 const staticMatch = { ignoreVary: true }
 const isBank = (url) => new URL(url).pathname.endsWith('-question-bank.json')
+// 预缓存只留应用外壳与轻量目录元数据（question-catalog.json 为分组式瘦目录）。
+// 题库与搜索分片（search/*.json）严格按需运行时缓存：已访问过的内容离线仍可用。
 const assets = [
   'index.html',
   'manifest.json',
@@ -94,7 +96,7 @@ self.addEventListener('fetch', (event) => {
     )
   } else if (isBank(request.url)) {
     event.respondWith(fetchBank(request))
-  } else if (/\/question-(?:search|explanations)\.json$/.test(path)) {
+  } else if (/\/search\/[^/]+\.json$/.test(path)) {
     event.respondWith(cachedResource(request, indexName))
   } else if (path.startsWith(new URL('assets/', scope).pathname) || assets.includes(request.url)) {
     event.respondWith(cachedResource(request, shellName))
