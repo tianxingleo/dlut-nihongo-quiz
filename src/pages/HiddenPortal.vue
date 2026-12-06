@@ -2,12 +2,13 @@
 import { ref, computed, nextTick, onUnmounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useHiddenSite } from '../composables/useHiddenSite'
-import { setActiveCategory, setActiveSubBankKey } from '../stores/categoryStore'
+import { useCategoryStore } from '../stores/category'
 import GrammarToc from '../components/notes/GrammarToc.vue'
 import { markdownRenderer, sanitizeHtml } from '../utils/renderMarkdown'
 import rawNotes from '../content/grammar-notes.md?raw'
 
 const router = useRouter()
+const categoryStore = useCategoryStore()
 const { isUnlocked, lock } = useHiddenSite()
 
 if (!isUnlocked.value) {
@@ -122,8 +123,8 @@ function setupObserver() {
 }
 
 async function openQuiz(subBank: 'grammar-2021' | 'grammar-2024') {
-  await setActiveCategory('japanese2')
-  setActiveSubBankKey(subBank)
+  await categoryStore.setActiveCategory('japanese2')
+  categoryStore.setActiveSubBankKey(subBank)
   router.push('/quiz')
 }
 

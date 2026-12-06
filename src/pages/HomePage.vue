@@ -31,15 +31,9 @@ import {
   type ActiveSessionMap,
 } from '../features/quiz/sessionResume'
 import { getDailyAttemptCount, getSetting, resetQuestionStats } from '../db/database'
-import {
-  useActiveCategory,
-  loadActiveCategory,
-  setActiveCategory,
-  setActiveSubBankKey,
-  useActiveSubBankKey,
-} from '../stores/categoryStore'
+import { storeToRefs } from 'pinia'
+import { useCategoryStore } from '../stores/category'
 import { CATEGORIES, GROUPED_CATEGORIES, getCategoryMeta } from '../config/categories'
-import { entryOfCategory } from '../config/entries'
 import { getScopeFilters } from '../config/scopeFilters'
 import { STORAGE_KEYS } from '../constants'
 import { computeStreak } from '../utils/streak'
@@ -62,7 +56,8 @@ const PaperExportDialog = defineAsyncComponent(
   () => import('../components/quiz/PaperExportDialog.vue'),
 )
 const route = useRoute()
-const activeCategory = useActiveCategory()
+const categoryStore = useCategoryStore()
+const { activeCategory, activeSubBankKey } = storeToRefs(categoryStore)
 const { isUnlocked } = useHiddenSite()
 const loading = ref(true)
 const error = ref('')
@@ -308,14 +303,30 @@ async function refresh() {
 }
 
 onMounted(async () => {
-  await loadActiveCategory()
+  await categoryStore.loadActiveCategory()
   const category = CATEGORIES.find((item) => item.key === route.query.category)
-  if (category) await setActiveCategory(category.key)
+  if (category) await categoryStore.setActiveCategory(category.key)
   await refresh()
 })
 
+// 不再依赖重挂载：同页切参（?category=）时对齐激活学科，下面的学科监听负责刷新数据
+watch(
+  () => route.query.category,
+  async (category) => {
+    const found = CATEGORIES.find((item) => item.key === category)
+    if (found && found.key !== activeCategory.value) {
+      await categoryStore.setActiveCategory(found.key)
+    }
+  },
+)
+
+// --- 重置题单的二次确认状态：切学科时必须清掉，否则旧题单的确认态会带到新学科 ---
+const confirmingGroupId = ref<string | null>(null)
+let confirmTimeout: ReturnType<typeof setTimeout> | null = null
+
 watch([activeCategory, isUnlocked], () => {
   paperExport.value = null
+  confirmingGroupId.value = null
   refresh()
 })
 
@@ -427,9 +438,7 @@ const activeSessionPaper = computed(() => {
   return [title, scope?.label ?? '', tag].filter(Boolean).join(' · ')
 })
 
-// --- 重置题单 ---
-const confirmingGroupId = ref<string | null>(null)
-let confirmTimeout: ReturnType<typeof setTimeout> | null = null
+// --- 重置题单（确认态声明见上面的学科监听处） ---
 
 async function resetGroupStats(groupId: string) {
   const groupQs = questions.value.filter((q) => q.groupId === groupId)
@@ -456,13 +465,6 @@ function handleResetGroup(groupId: string) {
 }
 
 const meta = computed(() => getCategoryMeta(activeCategory.value))
-
-/** 这份题库所属的课程页。课程里有多份题库、分组或笔记时才需要「回去再选」；单题库课程就是它自己 */
-const courseEntry = computed(() => {
-  const entry = entryOfCategory(activeCategory.value)
-  if (!entry || entry.papers.length <= 0) return undefined
-  return entry.papers.length > 1 || entry.groups?.length || entry.notes?.length ? entry : undefined
-})
 
 const scopeFilters = computed(() => getScopeFilters(activeCategory.value))
 const bankScopeFilters = computed(() => scopeFilters.value.filter((scope) => !scope.groupOnly))
@@ -499,7 +501,6 @@ const scopeCounts = computed(() => {
 })
 
 const dailyGoalReached = computed(() => dailyGoal.value > 0 && dailyDone.value >= dailyGoal.value)
-const activeSubBankKey = useActiveSubBankKey()
 const hasSubBanks = computed(() => {
   const sb = meta.value.subBanks
   return Boolean(sb && sb.length > 0)
@@ -579,11 +580,11 @@ const visibleTags = computed(() => {
 const weakSectionTitle = computed(() => (isWordSubBank.value ? '薄弱课/标签' : '薄弱语法点'))
 
 function selectSubBank(key: string) {
-  setActiveSubBankKey(key)
+  categoryStore.setActiveSubBankKey(key)
 }
 
 function clearSubBank() {
-  setActiveSubBankKey(null)
+  categoryStore.setActiveSubBankKey(null)
 }
 
 function startSubBankFull(
@@ -657,10 +658,7 @@ const groupViewHint = computed(() => {
   </div>
   <div v-else class="home">
     <PaperExportDialog v-if="paperExport" :source="paperExport" @close="paperExport = null" />
-    <!-- 题库所属课程的返回入口：贴在 main 左上角（见 App.vue 的 .main 定位上下文），不占文档流 -->
-    <RouterLink v-if="courseEntry" class="btn btn-ghost corner-back" :to="'/' + courseEntry.key"
-      >← {{ courseEntry.name }} · 选择试卷</RouterLink
-    >
+    <!-- 返回课程页走工作台面包屑（见 App.vue 的 WorkspaceBar），这里不再重复放返回入口 -->
     <header class="home-header">
       <div class="title-row">
         <h1>{{ titleText }}</h1>
@@ -1050,33 +1048,6 @@ const groupViewHint = computed(() => {
 .home {
   max-width: 900px;
   margin: 0 auto;
-}
-
-/* 贴在页面主体（导航栏下方）的左上角，滚动时固定不动：
-   left 与导航栏、main 的水平内边距对齐；z-index 低于导航的 100。
-   边框与字色都不覆盖，沿用 .btn / .btn-ghost 的默认值；背景保持透明，尺寸为放大后的规格。 */
-.home .btn.corner-back {
-  position: fixed;
-  top: 56px;
-  left: 24px;
-  z-index: 90;
-  padding: 10px 16px;
-  font-size: 15px;
-  line-height: 1.2;
-  white-space: nowrap;
-  background: transparent;
-}
-
-/* 窄屏（手机、竖屏平板）内容区贴着左边，贴角的链接会盖住页面标题：
-   改成排在标题上方、随页面一起滚动 */
-@media (max-width: 768px) {
-  .home .btn.corner-back {
-    position: static;
-    display: inline-flex;
-    margin-bottom: 12px;
-    padding: 6px 12px;
-    font-size: 13px;
-  }
 }
 
 .home-header {
@@ -1576,5 +1547,22 @@ h1 {
   color: var(--text-secondary);
   margin-bottom: 24px;
   line-height: 1.6;
+}
+
+/* 窄屏收紧顶部留白：题单是课程页的首要操作，第一张题单卡必须落在首屏内 */
+@media (max-width: 639px) {
+  .home-header {
+    margin-bottom: 12px;
+  }
+  .resume-banner {
+    padding: 8px 14px;
+    margin-bottom: 16px;
+  }
+  .section {
+    margin-bottom: 20px;
+  }
+  .section h2 {
+    margin-bottom: 10px;
+  }
 }
 </style>

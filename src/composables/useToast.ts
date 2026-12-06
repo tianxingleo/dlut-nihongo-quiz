@@ -1,27 +1,15 @@
-import { ref } from 'vue'
+import { storeToRefs } from 'pinia'
+import { useToastStore } from '../stores/toast'
 
-export interface Toast {
-  id: number
-  message: string
-  type: 'info' | 'success' | 'error'
-  duration: number
-}
+export type { Toast } from '../stores/toast'
 
-const toasts = ref<Toast[]>([])
-let nextId = 0
-
+/**
+ * 兼容层：状态本体已收敛到 pinia（见 ../stores/toast.ts），
+ * 对外接口保持不变，既有调用方无需改动。
+ */
 export function useToast() {
-  function showToast(message: string, type: Toast['type'] = 'info', duration = 2500) {
-    const id = nextId++
-    toasts.value.push({ id, message, type, duration })
-    if (duration > 0) {
-      setTimeout(() => removeToast(id), duration)
-    }
-  }
+  const store = useToastStore()
+  const { toasts } = storeToRefs(store)
 
-  function removeToast(id: number) {
-    toasts.value = toasts.value.filter((t) => t.id !== id)
-  }
-
-  return { toasts, showToast, removeToast }
+  return { toasts, showToast: store.showToast, removeToast: store.removeToast }
 }

@@ -1,9 +1,12 @@
 import { createApp } from 'vue'
+import { createPinia } from 'pinia'
 import './style.css'
 import App from './App.vue'
 import router from './router'
 
 const app = createApp(App)
+// 跨页状态统一收敛到 pinia（见 src/stores/），替代原来的裸模块 ref
+app.use(createPinia())
 app.use(router)
 
 // 全局错误兜底：渲染/生命周期中的未捕获异常默认只打到控制台且可能白屏，

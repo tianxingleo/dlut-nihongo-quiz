@@ -11,7 +11,8 @@
  */
 import { ref, onMounted, watch } from 'vue'
 import type { Ref } from 'vue'
-import { useActiveCategory, loadActiveCategory } from '../stores/categoryStore'
+import { storeToRefs } from 'pinia'
+import { useCategoryStore } from '../stores/category'
 import { useHiddenSite } from './useHiddenSite'
 
 interface UsePageDataOptions {
@@ -28,7 +29,8 @@ export function usePageData<T>(loader: () => Promise<T>, options: UsePageDataOpt
   const loading = ref(true)
   const error = ref('')
 
-  const activeCategory = useActiveCategory()
+  const categoryStore = useCategoryStore()
+  const { activeCategory } = storeToRefs(categoryStore)
   const { isUnlocked } = useHiddenSite()
 
   async function refresh() {
@@ -44,7 +46,7 @@ export function usePageData<T>(loader: () => Promise<T>, options: UsePageDataOpt
   }
 
   onMounted(async () => {
-    await loadActiveCategory()
+    await categoryStore.loadActiveCategory()
     await refresh()
   })
 

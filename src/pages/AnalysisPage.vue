@@ -1,9 +1,11 @@
 <script setup lang="ts">
 import { ref, onMounted, computed, watch } from 'vue'
-import { useRouter } from 'vue-router'
+import { useRouter, useRoute } from 'vue-router'
+import { storeToRefs } from 'pinia'
+import { useCategoryStore } from '../stores/category'
 import { getRelevantData } from '../features/question-bank/questionAggregate'
 import { getQuestionById } from '../features/question-bank/questionRepository'
-import { useActiveCategory, loadActiveCategory, useActiveSubBankKey } from '../stores/categoryStore'
+import { CATEGORIES } from '../config/categories'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { db } from '../db/database'
 import { truncate } from '../utils/text'
@@ -13,8 +15,9 @@ import PageSkeleton from '../components/ui/PageSkeleton.vue'
 import type { QuestionStats, Question, Attempt } from '../types/question'
 
 const router = useRouter()
-const activeCategory = useActiveCategory()
-const activeSubBankKey = useActiveSubBankKey()
+const route = useRoute()
+const categoryStore = useCategoryStore()
+const { activeCategory, activeSubBankKey } = storeToRefs(categoryStore)
 const isWordSubBank = computed(() => activeSubBankKey.value === 'word')
 const { isUnlocked } = useHiddenSite()
 const questions = ref<Question[]>([])
@@ -54,9 +57,25 @@ async function refresh() {
 }
 
 onMounted(async () => {
-  await loadActiveCategory()
+  await categoryStore.loadActiveCategory()
+  // 直达链接（?category=）优先：先对齐激活学科再加载
+  const queried = CATEGORIES.find((item) => item.key === route.query.category)
+  if (queried && queried.key !== activeCategory.value) {
+    await categoryStore.setActiveCategory(queried.key)
+  }
   await refresh()
 })
+
+// 不再依赖重挂载：同页切参 / 前后退导致 ?category= 变化时对齐激活学科
+watch(
+  () => route.query.category,
+  async (category) => {
+    const found = CATEGORIES.find((item) => item.key === category)
+    if (found && found.key !== activeCategory.value) {
+      await categoryStore.setActiveCategory(found.key)
+    }
+  },
+)
 
 watch([activeCategory, isUnlocked], () => {
   refresh()

@@ -2,6 +2,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { createApp, nextTick, type App } from 'vue'
 import { createMemoryHistory, createRouter } from 'vue-router'
+import { createPinia, setActivePinia } from 'pinia'
 import { optionSignature } from '../features/quiz/sessionAnswers'
 import type { ActiveSession, Question } from '../types/question'
 
@@ -94,7 +95,10 @@ async function mountQuiz(extraQuery = 'fresh=1', empty = false) {
   await router.isReady()
   host = document.createElement('div')
   document.body.append(host)
-  app = createApp(QuizPage).use(router)
+  // 刷题会话读的是 pinia 学科状态，挂载时需要提供 pinia 实例
+  const pinia = createPinia()
+  setActivePinia(pinia)
+  app = createApp(QuizPage).use(router).use(pinia)
   app.mount(host)
   await vi.waitFor(() =>
     expect(host.querySelector(empty ? '[role="status"]' : '.question-card')).not.toBeNull(),

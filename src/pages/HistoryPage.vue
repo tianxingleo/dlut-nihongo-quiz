@@ -5,14 +5,16 @@ import { ref, computed, onMounted, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { db } from '../db/database'
 import { loadQuestionBank, getQuestionById } from '../features/question-bank/questionRepository'
-import { useActiveCategory, loadActiveCategory } from '../stores/categoryStore'
+import { storeToRefs } from 'pinia'
+import { useCategoryStore } from '../stores/category'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { truncate } from '../utils/text'
 import { stripMarkdown } from '../utils/renderMarkdown'
 import type { Attempt, Category } from '../types/question'
 
 const router = useRouter()
-const activeCategory = useActiveCategory()
+const categoryStore = useCategoryStore()
+const { activeCategory } = storeToRefs(categoryStore)
 const { isUnlocked } = useHiddenSite()
 
 const attempts = ref<Attempt[]>([])
@@ -70,7 +72,7 @@ async function refreshList() {
 }
 
 onMounted(async () => {
-  await loadActiveCategory()
+  await categoryStore.loadActiveCategory()
   await refreshList()
 })
 
@@ -123,7 +125,7 @@ function formatDate(dateStr: string): string {
 
 async function goReview(questionId: string) {
   const banks = await loadCatalog().catch(() => [])
-  const bank = banks.find(({ questions }) => questions.some((q) => q.id === questionId))
+  const bank = banks.find(({ groups }) => groups.some((g) => g.ids.includes(questionId)))
   router.push({
     path: '/quiz',
     query: {

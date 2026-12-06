@@ -1,53 +1,38 @@
-import { ref } from 'vue'
+import { storeToRefs } from 'pinia'
 import type { Ref } from 'vue'
-import { getSetting, setSetting } from '../db/database'
-import { STORAGE_KEYS } from '../constants/index'
+import { useCategoryStore } from './category'
 import type { Category } from '../types/question'
 
-const activeCategory: Ref<Category> = ref<Category>('japanese2')
-const activeSubBankKey: Ref<string | null> = ref<string | null>(null)
-let loadPromise: Promise<Category> | null = null
-
-// 旧值 word/grammar 在 v0.4 合并到 japanese2 后已废弃，自动迁移到 japanese2。
-function migrateLegacy(value: string | undefined): Category {
-  if (value === 'word' || value === 'grammar') return 'japanese2'
-  return (value as Category) || 'japanese2'
-}
+/**
+ * 兼容层：状态本体已收敛到 pinia（见 ./category.ts 的 useCategoryStore），
+ * 这里保留旧的函数式导出，保证既有调用方（尤其是不在本轮改造范围内的文件）无需改动。
+ * 新代码请直接使用 useCategoryStore。
+ */
 
 export async function loadActiveCategory(): Promise<Category> {
-  // 用 promise 缓存防止并发调用时重复读取 IndexedDB
-  if (!loadPromise) {
-    loadPromise = (async () => {
-      const stored = await getSetting(STORAGE_KEYS.ACTIVE_CATEGORY, 'japanese2' as Category)
-      activeCategory.value = migrateLegacy(stored)
-      return activeCategory.value
-    })()
-  }
-  return loadPromise
+  return useCategoryStore().loadActiveCategory()
 }
 
 export async function setActiveCategory(cat: Category): Promise<void> {
-  activeCategory.value = cat
-  activeSubBankKey.value = null
-  await setSetting(STORAGE_KEYS.ACTIVE_CATEGORY, cat)
+  return useCategoryStore().setActiveCategory(cat)
 }
 
 export function getActiveCategory(): Category {
-  return activeCategory.value
+  return useCategoryStore().activeCategory
 }
 
 export function useActiveCategory(): Ref<Category> {
-  return activeCategory
+  return storeToRefs(useCategoryStore()).activeCategory
 }
 
 export function getActiveSubBankKey(): string | null {
-  return activeSubBankKey.value
+  return useCategoryStore().activeSubBankKey
 }
 
 export function setActiveSubBankKey(key: string | null): void {
-  activeSubBankKey.value = key
+  useCategoryStore().setActiveSubBankKey(key)
 }
 
 export function useActiveSubBankKey(): Ref<string | null> {
-  return activeSubBankKey
+  return storeToRefs(useCategoryStore()).activeSubBankKey
 }

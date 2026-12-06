@@ -1,18 +1,22 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
-import { useRouter } from 'vue-router'
+import { useRouter, useRoute } from 'vue-router'
+import { storeToRefs } from 'pinia'
+import { useCategoryStore } from '../stores/category'
 import { getRelevantData } from '../features/question-bank/questionAggregate'
 import { getQuestionById } from '../features/question-bank/questionRepository'
 import { isWrong } from '../features/review/reviewScheduler'
-import { db } from '../db/database'
-import { useActiveCategory, loadActiveCategory } from '../stores/categoryStore'
+import { clearWrongCount } from '../db/database'
+import { CATEGORIES } from '../config/categories'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { truncate } from '../utils/text'
 import { stripMarkdown } from '../utils/renderMarkdown'
 import type { QuestionStats } from '../types/question'
 
 const router = useRouter()
-const activeCategory = useActiveCategory()
+const route = useRoute()
+const categoryStore = useCategoryStore()
+const { activeCategory } = storeToRefs(categoryStore)
 const { isUnlocked } = useHiddenSite()
 const wrongItems = ref<{ questionId: string; stats: QuestionStats; stem: string; group: string }[]>(
   [],
@@ -49,7 +53,12 @@ async function refreshList() {
 }
 
 onMounted(async () => {
-  await loadActiveCategory()
+  await categoryStore.loadActiveCategory()
+  // 直达链接（?category=）优先：与题库页保持一致，先对齐激活学科再加载
+  const queried = CATEGORIES.find((item) => item.key === route.query.category)
+  if (queried && queried.key !== activeCategory.value) {
+    await categoryStore.setActiveCategory(queried.key)
+  }
   await refreshList()
 })
 
@@ -60,7 +69,21 @@ onUnmounted(() => {
   }
 })
 
+// 不再依赖重挂载：同页切参 / 前后退导致 ?category= 变化时对齐激活学科
+watch(
+  () => route.query.category,
+  async (category) => {
+    const found = CATEGORIES.find((item) => item.key === category)
+    if (found && found.key !== activeCategory.value) {
+      await categoryStore.setActiveCategory(found.key)
+    }
+  },
+)
+
 watch([activeCategory, isUnlocked], () => {
+  // 切学科后页码与二次确认态必须重置，否则会落在新数据的空页上
+  currentPage.value = 1
+  confirmingId.value = null
   refreshList()
 })
 watch(filter, () => {
@@ -93,7 +116,7 @@ function goReview(ids: string[]) {
 }
 
 async function clearWrong(questionId: string) {
-  await db.questionStats.update(questionId, { wrongCount: 0, masteryLevel: 3 })
+  await clearWrongCount(questionId)
   await refreshList()
 }
 
