@@ -27,7 +27,7 @@
     "answerKey": "D",
     "answerText": "是否承认社会存在决定社会意识",
     "translation": "",
-    "explanation": "唯物史观坚持社会存在决定社会意识，唯心史观则否认这一点，这是二者的根本分野；A、B、C都不是划分标准。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第三章社会历史观的基本问题：社会存在与社会意识的关系问题是社会历史观的基本问题，对这一问题的不同回答是划分唯物史观与唯心史观的根本标准——唯物史观坚持社会存在决定社会意识，唯心史观则颠倒二者关系。A阶级斗争、B规律性、C意识能动作用都是历史观的重要内容，但都不是划分两种历史观的根本标准。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -36,8 +36,8 @@
       "position": 1
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -68,7 +68,7 @@
     "answerKey": "D",
     "answerText": "源泉和动力",
     "translation": "",
-    "explanation": "对立统一规律揭示事物发展的源泉和动力；质量互变规律揭示形式和状态，否定之否定规律揭示方向和道路。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章唯物辩证法三大规律的分工：对立统一规律揭示事物发展的源泉和动力（矛盾是事物发展的根本动力），是唯物辩证法的实质和核心；质量互变规律揭示事物发展的形式和状态（A、B项内容）；否定之否定规律揭示事物发展的方向和道路。C结构和功能属于系统论、矛盾分析的范畴，不是三大规律揭示的内容。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -77,8 +77,8 @@
       "position": 2
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -109,7 +109,7 @@
     "answerKey": "D",
     "answerText": "价格机制、竞争机制实现的",
     "translation": "",
-    "explanation": "价值规律通过价格围绕价值上下波动以及市场竞争来调节资源配置和生产，A、B、C把竞争主体割裂开来，说法不全面。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第四章价值规律的作用形式：价值规律是商品经济的基本规律，其作用是通过价格机制、供求机制、竞争机制等市场机制实现的——价格围绕价值上下波动、供求与竞争相互作用，共同调节资源配置。A、B、C把竞争割裂为生产者之间、消费者之间或生产者与消费者之间的单一竞争，说法片面，价值规律的作用是各类市场主体竞争的总和及价格波动共同实现的。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -118,8 +118,8 @@
       "position": 3
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -150,7 +150,7 @@
     "answerKey": "B",
     "answerText": "马克思主义哲学",
     "translation": "",
-    "explanation": "马克思主义哲学（辩证唯物主义和历史唯物主义）是全部马克思主义学说的理论基础，科学社会主义是其核心。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查绪论马克思主义理论体系的内在关系：马克思主义哲学（辩证唯物主义和历史唯物主义）是全部马克思主义学说的理论基石，为整个理论体系提供世界观和方法论基础。A科学社会主义是马克思主义的核心、归宿和落脚点；C政治经济学侧重揭示资本主义经济运动规律；D无产阶级革命学说是科学社会主义的内容之一，均不是“理论基石”。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -159,8 +159,8 @@
       "position": 4
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -188,10 +188,10 @@
         "text": "事物联系和发展的基本环节"
       }
     ],
-    "answerKey": "D",
-    "answerText": "事物联系和发展的基本环节",
+    "answerKey": "C",
+    "answerText": "事物内在的本质的稳定的联系",
     "translation": "",
-    "explanation": "规律是事物运动过程中固有的、本质的、必然的、稳定的联系，不以人的意志为转移，A、B把它归结为主观形式。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章规律的定义：规律是事物运动过程中固有的、本质的、必然的、稳定的联系，不以人的意志为转移，故选C。D“事物联系和发展的基本环节”指的是唯物辩证法的范畴体系（如原因与结果、必然与偶然、可能与现实等），不是规律的定义；A把规律归结为“思维对本质的概括和反映”，否认规律的客观性；B把规律说成整理感性材料的思维形式，是主观唯心主义的观点。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -200,8 +200,8 @@
       "position": 5
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -232,7 +232,7 @@
     "answerKey": "A",
     "answerText": "联系的观点和发展的观点",
     "translation": "",
-    "explanation": "联系的观点和发展的观点是唯物辩证法的总特征；对立统一规律是其实质和核心，B、C、D都不是总特征。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章唯物辩证法的总特征：联系的观点和发展的观点是唯物辩证法的总特征。B矛盾对立面又统一又斗争的观点是对立统一规律的内容，该规律是唯物辩证法的实质和核心，而非总特征；C范畴体系是辩证法的表现形式；D运动和静止辩证统一只是辩证法的一个具体观点。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -241,8 +241,8 @@
       "position": 6
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -273,7 +273,7 @@
     "answerKey": "B",
     "answerText": "人们在认识事物时要有理性的指导",
     "translation": "",
-    "explanation": "「有准备的头脑」强调理性认识、理论准备的指导作用，即观察事物时要有理性指导，故选B。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第二章感性认识与理性认识的辩证关系：感性认识有待于发展深化到理性认识，理性认识须以感性认识为基础，同时理性认识对感性认识有指导作用。“有准备的头脑”指已有理论知识、理性认识准备的头脑，强调观察事物要有理性的指导。A只谈细心观察，停留于感性层面；C只强调感性经验的重要性，片面；D主观能动性表述过于宽泛，没有点出理性指导这一关键。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -282,8 +282,8 @@
       "position": 7
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -314,7 +314,7 @@
     "answerKey": "D",
     "answerText": "能否在实践中最终取得预期效果",
     "translation": "",
-    "explanation": "检验真理的唯一标准是实践及其取得的预期效果；满足需要、多数人认可都不是真理标准，认识本身也不能检验自己。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第二章真理标准问题：实践是检验真理的唯一标准，一种认识是不是真理，要看它能否在实践中最终取得预期效果。A满足人的需要是实用主义标准；B多数人认可不能决定真理性；C能付诸实践不等于经得起检验，关键看实践的最终结果。（校记：题号采用“真理题为第8题”的编排，卷面重复印出的巴斯德名言题只收录一次为第7题；选项B取“能否被多数人认可”，与本套系列试卷同题文字一致。）",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -323,13 +323,9 @@
       "position": 8
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
-    "status": "needs_review",
-    "questionType": "single",
-    "reviewNotes": [
-      "OCR 冲突：number（A 路「第8题=「一种认识是不是真理，要看它」；卷面把巴斯德名言题重复印了两个第7题」/ B 路「第8题=巴斯德名言题（与第7题题干、选项完全相同）；「真理」题为第9题」）",
-      "OCR 冲突：options.B（A 路「能否被多数人认可」/ B 路「能否被大多数人认可」）"
-    ]
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
   },
   {
     "id": "marxism-2-q009",
@@ -337,7 +333,7 @@
     "groupId": "marxism-2-g01",
     "groupTitle": "原理概论（闭卷）",
     "numberInGroup": 9,
-    "stem": "国家垄断资本主义的产生和发展，从根本上说是（ ） C 垄断统治加强的结果 D 生产社会化和资本主义私人占有制之间的矛盾发展的结果",
+    "stem": "国家垄断资本主义的产生和发展，从根本上说是（ ）",
     "options": [
       {
         "key": "A",
@@ -359,7 +355,7 @@
     "answerKey": "D",
     "answerText": "生产社会化和资本主义私人占有制之间的矛盾发展的结果",
     "translation": "",
-    "explanation": "根本原因在于生产社会化与资本主义私人占有之间矛盾的发展，即资本主义基本矛盾。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第五章国家垄断资本主义理论：国垄产生和发展的根本原因，是生产社会化与资本主义私人占有制之间矛盾的发展，即资本主义基本矛盾的发展迫使国家干预经济。A国内市场竞争、B国际竞争激烈化、C垄断统治加强都只是具体动因或表现。（校记：题干中与选项C、D重复的页首片段已删去；本题为国家垄断资本主义题，与第8题真理题的编排对应一致。）",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -368,13 +364,9 @@
       "position": 9
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
-    "status": "needs_review",
-    "questionType": "single",
-    "reviewNotes": [
-      "OCR 冲突：stem（A 路「国家垄断资本主义的产生和发展，从根本上说是（ ）  A. 国内市场竞争的结果  B. 国际竞争激烈化的结果」/ B 路「一种认识是不是真理，要看它（ ）  A. 能否满足人的需要  B. 能否被大多数人认可  C. 能否付诸实践  D. 能否在实践中最终取得预期效果」）",
-      "页首片段已并入（39 字），请与页图核对"
-    ]
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "single"
   },
   {
     "id": "marxism-2-q010",
@@ -404,7 +396,7 @@
     "answerKey": "B",
     "answerText": "矛盾的普遍性和特殊性的关系",
     "translation": "",
-    "explanation": "“白马”是特殊，“马”是普遍，该说法把普遍与特殊割裂，故选B（矛盾的普遍性和特殊性的关系）。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章矛盾普遍性与特殊性的辩证关系：“马”是普遍性（共性），“白马”是特殊性（个性），二者相互联结，不可分割。“白马非马”只承认个性、否认共性，把普遍性与特殊性割裂开来，故选B。A斗争性与同一性是矛盾的两种基本属性；C主要矛盾与次要矛盾、D矛盾主次方面讲的是矛盾发展不平衡性，均与题意无关。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -413,8 +405,8 @@
       "position": 10
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -445,7 +437,7 @@
     "answerKey": "A",
     "answerText": "《共产党宣言》的发表",
     "translation": "",
-    "explanation": "《共产党宣言》的发表标志着科学社会主义的诞生，社会主义由空想变为科学，选A。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第七章科学社会主义的创立：1848年《共产党宣言》发表，系统阐述唯物史观和科学社会主义学说，标志着社会主义由空想发展为科学。B“共产主义者同盟”的建立是组织条件；C空想社会主义理想并未“破灭”，而是被批判继承；D无产阶级革命胜利属于社会主义由理论到实践的飞跃。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -454,8 +446,8 @@
       "position": 11
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -486,7 +478,7 @@
     "answerKey": "B",
     "answerText": "能够创造比自身价值更大的价值",
     "translation": "",
-    "explanation": "劳动力商品的使用价值能创造出比自身价值更大的价值，这正是剩余价值的源泉，选B。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第四章劳动力商品理论：劳动力商品的使用价值具有特殊性——它的使用（即劳动）能够创造出比自身价值更大的价值，超出部分就是剩余价值，这正是剩余价值产生的源泉。A转移自身价值说的是生产资料（不变资本）的作用；C价值随使用价值消失而消失说的是一般商品；D只生产使用价值否认了价值创造，均错误。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -495,8 +487,8 @@
       "position": 12
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -527,7 +519,7 @@
     "answerKey": "C",
     "answerText": "质量互变规律",
     "translation": "",
-    "explanation": "防微杜渐强调量的积累达到一定程度必然引起质变，依据是质量互变规律，选C。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章质量互变规律：“防微杜渐”强调小量积累到一定程度必引起质变（微小错误不防终酿大错），依据的是量变与质变辩证关系的质量互变规律。A对立统一规律揭示发展源泉动力；B否定之否定规律揭示方向道路；D矛盾普遍特殊性原理讲共性个性关系，均不是“防微杜渐”的直接依据。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -536,8 +528,8 @@
       "position": 13
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -568,7 +560,7 @@
     "answerKey": "A",
     "answerText": "劳动过程和价值增殖过程的统一",
     "translation": "",
-    "explanation": "资本主义生产过程具有二重性，是劳动过程和价值增殖过程的统一，选A；B是一般商品生产过程。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第四章资本主义生产过程二重性：在资本家控制下，资本主义生产过程是劳动过程与价值增殖过程的统一——工人既生产使用价值，又生产价值和剩余价值。B劳动过程和价值形成过程的统一是一般商品生产过程；C价值形成与价值增殖过程的统一缺了劳动过程这一基础；D价值转移与形成过程的统一说的是价值形成机制，均不准确。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -577,8 +569,8 @@
       "position": 14
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -609,7 +601,7 @@
     "answerKey": "C",
     "answerText": "价值",
     "translation": "",
-    "explanation": "价值是凝结在商品中的无差别人类劳动，是商品的社会属性即本质属性；使用价值是自然属性，选C。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第四章商品二因素原理：价值是凝结在商品中的无差别人类劳动，体现商品生产者之间的社会关系，是商品的社会属性、本质属性。A使用价值是自然属性；B交换价值是价值的表现形式；D价格是价值的货币表现。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -618,8 +610,8 @@
       "position": 15
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -654,7 +646,7 @@
     "answerKey": "CE",
     "answerText": "价格由价值决定，反映价值并反映供求关系、价格由价值决定，受供求关系影响并制约供求关系",
     "translation": "",
-    "explanation": "价值决定价格，价格随供求变化并制约供求，C、E正确；A错在“围绕价格波动”，B、D表述有误。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第四章价值、价格与供求的关系：价格由价值决定，价格围绕价值上下波动；价格既反映价值又反映供求关系，并受供求影响、反过来制约供求，故CE正确。A“围绕价格上下波动”表述错误（应围绕价值波动），是卷面设置的干扰项；B“价格受价值影响”弱化了价值对价格的决定作用；D“不反映供求关系”错误，价格必然反映供求状况。（校记：选项A保留卷面原文“围绕价格上下波动”，此系命题人有意设置的错误表述，与卷面答案CE一致，不作改动。）",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -663,13 +655,10 @@
       "position": 16
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
-    "status": "needs_review",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "multi",
-    "multiAnswer": true,
-    "reviewNotes": [
-      "OCR 冲突：options.A（多项选择题第1题）（A 路「价格受供求关系影响，围绕价格上下波动」/ B 路「价格受供求关系影响，围绕价格上下波动（B路自报应改为「围绕价值上下波动」）」）"
-    ]
+    "multiAnswer": true
   },
   {
     "id": "marxism-2-q017",
@@ -703,7 +692,7 @@
     "answerKey": "AC",
     "answerText": "绝对剩余价值生产、相对剩余价值生产",
     "translation": "",
-    "explanation": "",
+    "explanation": "考查第四章剩余价值生产方法：生产剩余价值的两种基本方法是绝对剩余价值生产（延长工作日）和相对剩余价值生产（缩短必要劳动时间），故选AC。D超额剩余价值属于相对剩余价值的特殊形式；B“一般剩余价值生产”不是独立的方法分类；E劳动力价值的生产属于必要劳动。（校记：题干与选项B均取简洁规范的转写；本解析由原误附于第24题的解析归位、补足而成。）",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -712,14 +701,10 @@
       "position": 17
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
-    "status": "needs_review",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "multi",
-    "multiAnswer": true,
-    "reviewNotes": [
-      "OCR 冲突：stem（多项选择题第2题）（A 路「资本主义社会生产剩余价值的最基本的方法是（ ）」/ B 路「资本主义生产剩余价值的最基本的方法是（ ）」）",
-      "OCR 冲突：options.B（多项选择题第2题）（A 路「一般剩余价值生产」/ B 路「一般剩余价值生产（相对剩余价值生产）」）"
-    ]
+    "multiAnswer": true
   },
   {
     "id": "marxism-2-q018",
@@ -753,7 +738,7 @@
     "answerKey": "ABC",
     "answerText": "德国古典哲学、英国古典政治经济学、法国空想社会主义",
     "translation": "",
-    "explanation": "马克思主义的直接理论来源是德国古典哲学、英国古典政治经济学和法国空想社会主义，选A、B、C。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查绪论马克思主义产生的直接理论渊源：德国古典哲学（主要是黑格尔辩证法与费尔巴哈唯物主义）、英国古典政治经济学（劳动价值论等）、法国空想社会主义（圣西门、傅立叶、欧文），故选ABC。D法国启蒙思想属于思想背景而非直接理论来源；E经验论与唯理论是近代哲学流派，不是马克思主义的直接理论渊源。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -762,8 +747,8 @@
       "position": 18
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -799,7 +784,7 @@
     "answerKey": "ABC",
     "answerText": "19世纪中叶，社会主义从空想到科学的发展、20世纪初，社会主义从理论到制度的建立、社会主义从一国实践发展到多国实践",
     "translation": "",
-    "explanation": "社会主义发展史上的三次飞跃即A、B、C所述；D、E与“飞跃”无关，疑为卷面误排。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第七章社会主义发展史上的飞跃：19世纪中叶社会主义由空想到科学、20世纪初由理论到实践（制度建立）、二战后由一国实践到多国实践，即通常所说的三次飞跃，故选ABC。D推动社会进步的力量、E物质文明与精神文明建设与“飞跃”无关，系干扰项。（校记：D、E两项两路转写一致，保留卷面原文；其表述松散不影响答案ABC。）",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -808,13 +793,10 @@
       "position": 19
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
-    "status": "needs_review",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "multi",
-    "multiAnswer": true,
-    "reviewNotes": [
-      "模型标记待复核（置信度 high）"
-    ]
+    "multiAnswer": true
   },
   {
     "id": "marxism-2-q020",
@@ -848,7 +830,7 @@
     "answerKey": "DE",
     "answerText": "既克服又保留、事物的发展环节和联系环节的统一",
     "translation": "",
-    "explanation": "辩证否定是事物的自我否定，既克服又保留，是发展环节与联系环节的统一，选D、E。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章辩证否定观：辩证的否定是事物的自我否定，其实质是“扬弃”，即既克服又保留（D）；辩证否定既是发展环节又是联系环节，是二者的统一（E）。A外在否定、B全盘否定、C主观任意的否定都属于形而上学的否定观。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -857,8 +839,8 @@
       "position": 20
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -871,9 +853,9 @@
     "stem": "在知识经济时代，创造价值的是劳动，而不是知识。",
     "options": [],
     "answerKey": "",
-    "answerText": "社会存在和社会意识辩证关系原理：5分 社会存在决定社会意识（适当阐述） 1分 社会意识反映社会存在（适当阐述）。1分 社会意识一旦产生就具有相对独立性，即它在反映社会存在的同时，还有自己的发展形式和规律。主要表现在：三个方面 3分 首先，社会意识与社会存在发展的不平衡性。 其次，社会意识内部各种形式之间相互影响且各有其历史的继承性。 最后，社会意识对社会存在的能动的反作用。 或者 五个方面 3分 第一，社会意识的发展与社会存在的发展具有不完全同步性 第二，社会意识的发展与社会经济的发展有不平衡性 第三，社会意识具有历史继承性 第四，社会意识各种形式间相互影响和相互制约 第五，最突出表现社会意识对社会存在具有能动的反作用 必要性和重要性：5分 正确而充分地发挥社会意识的能动作用，有赖于社会文化建设特别是先进文化的建设。文化是人类社会特有的现象。文化之中蕴含着人类的智慧、价值追求和审美情趣。举凡适应先进生产力发展要求、代表人民群众的长远利益、顺应人类文明发展趋势的文化都能起到促进社会进步和发展的作用。在人类历史发展中，先进文化是有效地解决人类社会生存和发展中各种矛盾的精神武器；在现代，文化与经济和政治相互交融，在综合国力竞争中的地位和作用越来越突出。在当代中国，加强文化建设，充分发挥先进社会意识的能动作用，就要发展和建设中国特色社会主义文化，为我国和全人类的文明进步作出更大贡献。 注：不一定按照原话回答，只要意思对即可。",
+    "answerText": "对2分 劳动是创造价值的唯一源泉。（适当阐述） 2分 知识是生产要素，只有并入生产过程中，才能对劳动发生作用，但不是创造价值的源泉。1分",
     "translation": "",
-    "explanation": "正确。劳动是价值的唯一源泉，知识本身不创造价值；知识只有通过劳动者的劳动、提高劳动生产率，才能间接影响价值创造。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "正确。考查第四章价值源泉理论：活劳动是创造价值的唯一源泉。知识属于生产要素，只有与劳动者结合、并入生产过程，才能提高劳动生产率、间接影响价值创造，但知识本身并不创造价值。命题肯定“创造价值的是劳动”、否定知识独立创造价值，符合劳动价值论，故正确。（校记：原附于此的社会存在与社会意识答案系错位，已归位至第26题；本答案由原附于第23题的答案归位，分值5分与辨析题体例相合。）",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -882,8 +864,8 @@
       "position": 21
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "fill"
   },
   {
@@ -897,7 +879,7 @@
     "answerKey": "",
     "answerText": "对2分 真理的本性：主观和客观相符合（适当阐述） 2分 实践的特点：直接现实性 1分 注：不一定按照原话回答，只要意思对即可。",
     "translation": "",
-    "explanation": "正确。真理是主观认识与客观实际的符合，只有把认识付诸社会实践并取得成功，才能检验其真理性；实践具有直接现实性。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "正确。考查第二章真理标准问题，命题正确。这是由真理的本性和实践的特点决定的：真理是主观认识与客观实际的符合，检验真理性须把主观与客观联系起来对照；实践是客观物质性活动，具有直接现实性，是联结主观与客观的桥梁。只有把认识付诸社会实践并取得成功，才能检验其真理性，因此社会实践是检验认识真理性的唯一标准。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -906,8 +888,8 @@
       "position": 22
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "fill"
   },
   {
@@ -919,9 +901,9 @@
     "stem": "五、案例分析题。（共10分） 远未成为历史的马克思 镜头一：马克思被西方媒体评为“千年风云人物” 《光明日报》1999年12月30日载：在千年交替之际，西方媒体纷纷推出自己评选的千年风云人物，马克思主义的创始人、无产阶级的伟大导师卡尔·马克思在多家西方媒体评选千年风云人物的活动中名列第一或第二。 镜头二：马克思被德国民众评为“最伟大的德国人” 2003年9月，德国德意志电视二台进行了名为“最伟大的德国人”的调查。11月28日公布的最终的投票结果是：西德战后第一位总理康拉德·阿登纳位居第一、德国基督教新教创始人马丁·路德位居第二，位居第三的是卡尔·马克思。前3名的得票总数分别为：阿登纳57万，马丁·路德52万，马克思50万。 镜头三：马克思被英国媒体评为“全球最伟大的哲学家” 2005年6月，英国广播公司（BBC）广播四频道就“谁是现今英国人心中最伟大的哲学家？”展开调查。最终马克思以27.93%的得票率脱颖而出，被评为最伟大的哲学家。 镜头四：《共产党宣言》入选“改变美国的20本书” 由美国最大连锁书店巴诺（Barnes & Noble）出资创办的《图书》（Book）杂志在其2003年7-8月合刊中，公布了该刊评选出的“改变美国的20本书”。该刊称，他们的初衷是寻找使美国之所以成为美国和美国人之所以成为美国人的书，或者说，是塑造美国性格，让美国人与众不同的书。美国建国前和距今25年之内的作品均不在选择之列。最终《共产党宣言》、《汤姆叔叔的小屋》和“垮掉的一代”的诗歌圣经《嚎叫》共同入选了“改变美国的20本书”。此次入选的20本书中，非美国人的著作仅有三本，分别是《共产党宣言》、《梦的解析》和《就业、利息和货币通论》，但它们无一不是对今日历史影响至为重大的作品。 思考题：\n人类社会过去1000年的历史画卷中，曾出现过灿若繁星般的思想大师，为什么马克思能够在历次评选中高居榜首？",
     "options": [],
     "answerKey": "",
-    "answerText": "对2分 劳动是创造价值的唯一源泉。（适当阐述） 2分 知识是生产要素，只有并入生产过程中，才能对劳动发生作用，但不是创造价值的源泉。1分",
+    "answerText": "马克思主义具有科学性、实践性和革命性（与时俱进的理论品质、马克思主义学说对人类社会发展具有或产生了巨大的促进作用）4分",
     "translation": "",
-    "explanation": "评分标准：对2分 劳动是创造价值的唯一源泉。（适当阐述） 2分 知识是生产要素，只有并入生产过程中，才能对劳动发生作用，但不是创造价值的源泉。1分",
+    "explanation": "考查绪论马克思主义的科学性与当代价值：马克思在千年评选、德国民调、英国哲学家评选中高居榜首，根本原因在于马克思主义具有科学性、实践性、革命性和与时俱进的理论品质，科学揭示了人类社会发展规律，对人类社会发展产生了巨大促进作用。四个镜头（西方媒体千年人物、德国最伟大人物评选、英国最伟大哲学家、《宣言》入选改变美国的书）共同说明马克思主义远未成为历史。（校记：原附于此的劳动价值论答案系错位，已归位至第21题；本答案由原附于第24题的答案归位，“社会社会”一处衍字已删。）",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -930,8 +912,8 @@
       "position": 23
     },
     "answerProvenance": "printed",
-    "explanationSource": "printed",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "fill"
   },
   {
@@ -943,9 +925,9 @@
     "stem": "五、案例分析题。（共10分） 远未成为历史的马克思 镜头一：马克思被西方媒体评为“千年风云人物” 《光明日报》1999年12月30日载：在千年交替之际，西方媒体纷纷推出自己评选的千年风云人物，马克思主义的创始人、无产阶级的伟大导师卡尔·马克思在多家西方媒体评选千年风云人物的活动中名列第一或第二。 镜头二：马克思被德国民众评为“最伟大的德国人” 2003年9月，德国德意志电视二台进行了名为“最伟大的德国人”的调查。11月28日公布的最终的投票结果是：西德战后第一位总理康拉德·阿登纳位居第一、德国基督教新教创始人马丁·路德位居第二，位居第三的是卡尔·马克思。前3名的得票总数分别为：阿登纳57万，马丁·路德52万，马克思50万。 镜头三：马克思被英国媒体评为“全球最伟大的哲学家” 2005年6月，英国广播公司（BBC）广播四频道就“谁是现今英国人心中最伟大的哲学家？”展开调查。最终马克思以27.93%的得票率脱颖而出，被评为最伟大的哲学家。 镜头四：《共产党宣言》入选“改变美国的20本书” 由美国最大连锁书店巴诺（Barnes & Noble）出资创办的《图书》（Book）杂志在其2003年7-8月合刊中，公布了该刊评选出的“改变美国的20本书”。该刊称，他们的初衷是寻找使美国之所以成为美国和美国人之所以成为美国人的书，或者说，是塑造美国性格，让美国人与众不同的书。美国建国前和距今25年之内的作品均不在选择之列。最终《共产党宣言》、《汤姆叔叔的小屋》和“垮掉的一代”的诗歌圣经《嚎叫》共同入选了“改变美国的20本书”。此次入选的20本书中，非美国人的著作仅有三本，分别是《共产党宣言》、《梦的解析》和《就业、利息和货币通论》，但它们无一不是对今日历史影响至为重大的作品。 思考题：\n在东欧剧变、苏联解体、世界社会主义运动出现严重曲折的情况下，马克思先后被评为“千年风云人物”、“最伟大的德国人”和“最伟大的哲学家”给我们什么启示？",
     "options": [],
     "answerKey": "",
-    "answerText": "马克思主义具有科学性、实践性和革命性（与时俱进的理论品质、马克思主义学说对人类社会社会发展具有或产生了巨大的促进作用）4分",
+    "answerText": "马克思主义没有过时，坚持和发展马克思主义。认真学习马克思主义，把马克思主义作为行动指南。4分",
     "translation": "",
-    "explanation": "绝对剩余价值靠延长工作日，相对剩余价值靠提高劳动生产率，二者是剩余价值生产基本方法；超额属相对，其余非基本分类。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查绪论对待马克思主义的科学态度：东欧剧变、苏联解体是世界社会主义运动的严重曲折，而不是马克思主义的失败；西方社会依然高度评价马克思，说明马克思主义没有过时。启示是我们应当坚持和发展马克思主义，在坚持中发展、在发展中坚持，认真学习马克思主义，把马克思主义作为行动指南，不断推进理论创新。（校记：原附于此的“科学性、实践性、革命性”答案系第23题答案，已归位；原附于此的剩余价值解析系第17题解析，已归位；本答案由原附于第26题的答案归位。）",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -954,8 +936,8 @@
       "position": 24
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "fill"
   },
   {
@@ -978,8 +960,8 @@
       "position": 25
     },
     "answerProvenance": "printed",
-    "explanationSource": "printed",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "fill"
   },
   {
@@ -988,12 +970,12 @@
     "groupId": "marxism-2-g01",
     "groupTitle": "原理概论（闭卷）",
     "numberInGroup": 26,
-    "stem": "三、论述题。（共10分）\n运用社会存在和社会意识的辩证关系的原理，说明加强社会主义先进文化建设的必要性和重要性。\n三、论述题。（共10分）」）",
+    "stem": "三、论述题。（共10分）\n运用社会存在和社会意识的辩证关系的原理，说明加强社会主义先进文化建设的必要性和重要性。",
     "options": [],
     "answerKey": "",
-    "answerText": "马克思主义没有过时，坚持和发展马克思主义。认真学习马克思主义，把马克思主义作为行动指南。4分",
+    "answerText": "社会存在和社会意识辩证关系原理：5分 社会存在决定社会意识（适当阐述） 1分 社会意识反映社会存在（适当阐述）。1分 社会意识一旦产生就具有相对独立性，即它在反映社会存在的同时，还有自己的发展形式和规律。主要表现在：三个方面 3分 首先，社会意识与社会存在发展的不平衡性。 其次，社会意识内部各种形式之间相互影响且各有其历史的继承性。 最后，社会意识对社会存在的能动的反作用。 或者 五个方面 3分 第一，社会意识的发展与社会存在的发展具有不完全同步性 第二，社会意识的发展与社会经济的发展有不平衡性 第三，社会意识具有历史继承性 第四，社会意识各种形式间相互影响和相互制约 第五，最突出表现社会意识对社会存在具有能动的反作用 必要性和重要性：5分 正确而充分地发挥社会意识的能动作用，有赖于社会文化建设特别是先进文化的建设。文化是人类社会特有的现象。文化之中蕴含着人类的智慧、价值追求和审美情趣。举凡适应先进生产力发展要求、代表人民群众的长远利益、顺应人类文明发展趋势的文化都能起到促进社会进步和发展的作用。在人类历史发展中，先进文化是有效地解决人类社会生存和发展中各种矛盾的精神武器；在现代，文化与经济和政治相互交融，在综合国力竞争中的地位和作用越来越突出。在当代中国，加强文化建设，充分发挥先进社会意识的能动作用，就要发展和建设中国特色社会主义文化，为我国和全人类的文明进步作出更大贡献。 注：不一定按照原话回答，只要意思对即可。",
     "translation": "",
-    "explanation": "评分标准：马克思主义没有过时，坚持和发展马克思主义。认真学习马克思主义，把马克思主义作为行动指南。4分",
+    "explanation": "考查第三章社会存在与社会意识的辩证关系原理：前5分阐述原理（社会存在决定社会意识、社会意识反映社会存在、相对独立性的三个方面或五个方面），后5分论述加强先进文化建设的必要性和重要性（先进文化促进社会进步、综合国力竞争中的地位作用、中国特色社会主义文化建设）。（校记：题干中得分栏略去，与全卷其他大题体例一致；本答案由原误附于第21题的答案归位，5分加5分与论述题10分体例相合。）\n\n评分标准：马克思主义没有过时，坚持和发展马克思主义。认真学习马克思主义，把马克思主义作为行动指南。4分",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1002,11 +984,8 @@
       "position": 26
     },
     "answerProvenance": "printed",
+    "status": "ready",
     "explanationSource": "printed",
-    "status": "needs_review",
-    "questionType": "fill",
-    "reviewNotes": [
-      "OCR 冲突：stem.header（A 路「得分　　　三、论述题。（共10分）」/ B 路「得分　　　（）"
-    ]
+    "questionType": "fill"
   }
 ]

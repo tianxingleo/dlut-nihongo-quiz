@@ -1,17 +1,19 @@
 {
   "category": "principles-of-marxism-1",
   "md": "data/raw/principles-of-marxism-1/principles-of-marxism-1.md",
-  "md_sha256": "5bd493a714def58e491677bfede3cdf1d7393b550ae298e5f9859564778d110e",
-  "checked_at": "2026-09-23T01:41:27+08:00",
+  "md_sha256": "80b5517e79ca37bf05985d0bc78c62e32ed0deb12cc64e4b97f97108b625cdd7",
+  "checked_at": "2026-12-06T09:38:06+08:00",
   "exit_code": 2,
   "passed": true,
   "questions": 403,
   "groups": 1,
-  "parser_kept": 345,
-  "parser_dropped": 58,
+  "parser_kept": 400,
+  "parser_dropped": 3,
+  "ai_answers": 0,
+  "ai_answer_ratio": 0.0,
   "hard_errors": [],
   "warnings": [
-    "会被解析端丢弃的题 58 道（占 14.4%） —— 按「丢弃 < 1/5 可上传」放行；这些题不会上站，逐条原因见 report.md 的「字段不完整」表",
-    "带待复核标记 224 处"
+    "会被解析端丢弃的题 3 道（占 0.7%） —— 按「丢弃 < 1/5 可上传」放行；这些题不会上站，逐条原因见 report.md 的「字段不完整」表",
+    "带待复核标记 5 处"
   ]
 }

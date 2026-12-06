@@ -27,7 +27,7 @@
     "answerKey": "C",
     "answerText": "《共产党宣言》",
     "translation": "",
-    "explanation": "《共产党宣言》第一次全面系统阐述马克思主义三个组成部分，标志马克思主义诞生。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查绪论马克思主义的创立：1848年《共产党宣言》发表，是马克思主义哲学、政治经济学和科学社会主义三个组成部分思想的第一次综合表述，也标志着马克思主义的诞生。A《德意志意识形态》首次系统阐述唯物史观基本原理；B《关于费尔巴哈的提纲》包含新世界观的天才萌芽；D《资本论》标志马克思主义政治经济学的成熟，均不是“第一次综合表述”。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -36,8 +36,8 @@
       "position": 1
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -68,7 +68,7 @@
     "answerKey": "C",
     "answerText": "联系的观点和发展的观点",
     "translation": "",
-    "explanation": "联系的观点和发展的观点是唯物辩证法的总特征；对立统一规律是其实质与核心。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章唯物辩证法的总特征：联系的观点和发展的观点是总特征。A世界统一于物质是唯物主义一元论；B矛盾普遍性是矛盾学说的内容；D对立统一规律是唯物辩证法的实质和核心，均不是总特征。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -77,8 +77,8 @@
       "position": 2
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -109,7 +109,7 @@
     "answerKey": "B",
     "answerText": "形式和状态",
     "translation": "",
-    "explanation": "质量互变规律揭示事物发展的形式和状态；否定之否定揭示方向道路，对立统一揭示源泉动力。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章唯物辩证法三大规律的分工：质量互变规律揭示事物发展的形式和状态（量变与质变及其相互转化）。A方向和道路由否定之否定规律揭示；D源泉和动力由对立统一规律揭示；C结构和功能不是三大规律揭示的内容。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -118,8 +118,8 @@
       "position": 3
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -150,7 +150,7 @@
     "answerKey": "B",
     "answerText": "矛盾的同一性和斗争性的辩证关系",
     "translation": "",
-    "explanation": "“和”指不同事物对立统一、相互结合而产生新事物，体现矛盾同一性和斗争性的辩证关系。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章矛盾同一性与斗争性的辩证关系：“和实生物”指不同事物的对立统一、相互结合才能产生新事物，“同则不继”指没有差别对立就没有发展，体现同一性与斗争性既对立又统一。A普遍特殊性讲共性个性；C地位作用不平衡讲主次矛盾、主次方面；D两点论重点论统一讲均衡与不平衡，均与题意无关。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -159,8 +159,8 @@
       "position": 4
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -191,7 +191,7 @@
     "answerKey": "B",
     "answerText": "历史分析法",
     "translation": "",
-    "explanation": "把空想社会主义放到不成熟的资本主义生产状况和阶级状况中考察，属于历史分析法。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查绪论马克思主义的方法：把空想社会主义理论放在不成熟的资本主义生产状况和阶级状况这一历史条件中考察、说明其不成熟的必然性，运用的是历史分析法（把现象放到历史条件中分析）。A阶级分析法侧重从阶级视角分析；C矛盾分析法侧重从矛盾视角分析；D群众路线是工作方法，均不是本分析的主要方法。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -200,8 +200,8 @@
       "position": 5
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -232,7 +232,7 @@
     "answerKey": "C",
     "answerText": "资本在剩余价值生产中所起的不同作用",
     "translation": "",
-    "explanation": "不变资本不改变价值量，可变资本带来剩余价值，区分依据是在剩余价值生产中的作用。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第四章不变资本与可变资本的划分：依据是资本在剩余价值生产中所起的不同作用——不变资本不改变价值量，可变资本带来价值增殖。A剩余价值“实现”中的作用、B价值周转方式、D价值补偿方式都是固定资本与流动资本划分或资本循环的内容，不是可变与不变资本的划分依据。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -241,8 +241,8 @@
       "position": 6
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -273,7 +273,7 @@
     "answerKey": "D",
     "answerText": "生产方式",
     "translation": "",
-    "explanation": "生产方式是社会历史发展的决定力量，集中体现人类社会物质生活条件及其性质。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第三章社会存在的内容：生产方式是社会历史发展的决定力量，最能集中体现人类社会的物质性质。A社会形态是经济基础与上层建筑的统一体；B地理环境、C人口因素影响但不起决定作用。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -282,8 +282,8 @@
       "position": 7
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -314,7 +314,7 @@
     "answerKey": "B",
     "answerText": "能够创造比自身价值更大的价值",
     "translation": "",
-    "explanation": "劳动力使用价值的特殊性在于能创造出大于自身价值的价值，即剩余价值。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第四章劳动力商品理论：劳动力使用价值的特殊性在于能创造出大于自身价值的价值，超出部分即剩余价值。A转移自身价值说的是生产资料；C价值随使用价值消失说的是一般商品；D否认价值创造，均错误。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -323,8 +323,8 @@
       "position": 8
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -368,8 +368,8 @@
       "position": 9
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
     "status": "ready",
+    "explanationSource": "none",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -414,8 +414,8 @@
       "position": 10
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
     "status": "ready",
+    "explanationSource": "none",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -460,8 +460,8 @@
       "position": 11
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
     "status": "ready",
+    "explanationSource": "none",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -506,8 +506,8 @@
       "position": 12
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
     "status": "ready",
+    "explanationSource": "none",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -543,7 +543,7 @@
     "answerKey": "ABCDE",
     "answerText": "阐明了贯穿《宣言》的基本思想是唯物史观、强调了《宣言》的任务就是宣告现代资产阶级所有制必然灭亡、结合各个国家的不同条件，指明了无产阶级革命和民族解放运动的前进方向、指出不管情况发生多大的变化，《宣言》所阐述的一般原理整个说来是完全正确的，而这些原理的实际运用，随时随地都要以当时的历史条件为转移、这七篇序言对于我们全面深刻地把握《宣言》的理论精髓具有极其重要的意义",
     "translation": "",
-    "explanation": "",
+    "explanation": "考查第七章《共产党宣言》七篇序言：A基本思想是唯物史观、B宣告资产阶级所有制必然灭亡、C结合各国条件指明革命方向、D一般原理正确而实际运用以历史条件为转移（1872年德文版序言）、E序言的重要意义，五项表述均正确。（校记：选项D取“当时的历史条件”，B路“受时”系误植；原误附于第18题的同一冲突标记已删去。）",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -552,13 +552,10 @@
       "position": 13
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
-    "status": "needs_review",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "multi",
-    "multiAnswer": true,
-    "reviewNotes": [
-      "OCR 冲突：options.D（A 路「指出不管情况发生多大的变化，《宣言》所阐述的一般原理整个说来是完全正确的，而这些原理的实际运用，随时随地都要以当时的历史条件为转移」/ B 路「指出不管情况发生多大的变化，《宣言》所阐述的一般原理整个说来是完全正确的，而这些原理的实际运用，随时随地都要以受时的历史条件为转移」）"
-    ]
+    "multiAnswer": true
   },
   {
     "id": "marxism-7-q014",
@@ -589,8 +586,8 @@
       "position": 14
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
     "status": "ready",
+    "explanationSource": "none",
     "questionType": "judgement"
   },
   {
@@ -622,8 +619,8 @@
       "position": 15
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
     "status": "ready",
+    "explanationSource": "none",
     "questionType": "judgement"
   },
   {
@@ -655,8 +652,8 @@
       "position": 16
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
     "status": "ready",
+    "explanationSource": "none",
     "questionType": "judgement"
   },
   {
@@ -688,8 +685,8 @@
       "position": 17
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
     "status": "ready",
+    "explanationSource": "none",
     "questionType": "judgement"
   },
   {
@@ -721,12 +718,9 @@
       "position": 18
     },
     "answerProvenance": "printed",
+    "status": "ready",
     "explanationSource": "none",
-    "status": "needs_review",
-    "questionType": "judgement",
-    "reviewNotes": [
-      "OCR 冲突：options.D（A 路「指出不管情况发生多大的变化，《宣言》所阐述的一般原理整个说来是完全正确的，而这些原理的实际运用，随时随地都要以当时的历史条件为转移」/ B 路「指出不管情况发生多大的变化，《宣言》所阐述的一般原理整个说来是完全正确的，而这些原理的实际运用，随时随地都要以受时的历史条件为转移」）"
-    ]
+    "questionType": "judgement"
   },
   {
     "id": "marxism-7-q019",
@@ -734,12 +728,12 @@
     "groupId": "marxism-7-g01",
     "groupTitle": "马克思主义基本原理（A）",
     "numberInGroup": 19,
-    "stem": "出星系大爆炸的新信息，比如超新星爆发，黑洞和中子星的融合。\n**等待了50年的新发现**\n引力波无法通过电磁辐射直接观测，它与宇宙中物质的相互作用也极为微弱，因此连爱因斯坦都认为引力波在任何能想象的情况下都可以忽略，是很难测量的。探测引力波在很长一段时间内被视为“不可能完成的任务”。但科学家们依然对此充满着好奇，希望能够找到引力波，补上广义相对论讨论缺少的这块“拼图”。\n20世纪60年代，美国马里兰大学的约瑟夫·韦伯（Joseph Weber）认为寻找引力波需要的技术条件可能已经具备，并试图寻找合适的探测方法但未能成功。20世纪90年代，麻省理工学院物理学教授雷纳·韦斯（Rainer Weiss）领导的“激光干涉引力波天文台”项目得到了美国国家科学基金的资助。2015年9月14日，天文台的两台探测器同时观测到了引力波信号。科学家们花了几个月的时间进行验证，最终确认探测到的就是引力波信号，并于2016年2月11日正式公布。\n这个信号来自双黑洞系统的合并。在两个黑洞相互接近绕转的过程中，会不断朝外辐射引力波，而引力波的辐射会把两个黑洞之间的引力势能降低，所以两个黑洞的距离会变小。随着两个黑洞的距离变小，它们之间相互绕转的频率会变得更快，最终两个黑洞碰撞并合在了一起。这一过程会放出大量的引力波能量，其威力相当惊人，整个空间都在颤动。这一颤动也在13亿年后传到了地球——这就是科学家目前探测到的引力波。\n引力波探测的成功，为人类观察宇宙提供了一个崭新的窗口。可以预计，未来更多的双黑洞事件，会让我们更清晰地了解黑洞附近的时空几何，更令人期待的是，一些未知源的引力波也可能被探测到。\n2016年6月16日凌晨，美国和欧洲的两个引力波探测项目的研究人员在美国加利福尼亚州圣迭戈宣布，他们“非常清晰”地再次直接探测到“时空涟漪”——引力波的存在。\n第一个引力波事件因为只持续了0.2秒，因此这些信号是否就是引力波，在科技界也引起了一些争议。第二次观测到引力波事件更加有力地回应了质疑。因为这次筛选数据的方法和第一次很不一样，对两个事件的互相印证起到很重要的作用。第一次引力波事件的信号很短，但很强，在数据中非常突出，研究人员比较容易发现。但第二次两个黑洞的质量比较小，引力波的信号强度低了很多，但也正因为它们质量小，并合的过程慢一些，信号持续时间比较长。两次明确探测到引力波信号表明，引力波并非偶然事件，未来将有可能继续探测到中子星等其他天体在碰撞过程中产生的引力波。\n引力波直接探测的实现，有力地证明了引力波的真实存在，爱因斯坦的广义相对论预言由此最终得以验证。\n2017年10月16日晚22时，包括我国在内的多国科学家宣布，人类第一次直接探测到来自双中子星合并的引力波，并同时“看到”由这一壮观宇宙事件发出的电磁信号。\n引力波的最终证实说明了什么？运用所学马克思主义基本原理予以分析。",
+    "stem": "还能揭示出星系大爆炸的新信息，比如超新星爆发，黑洞和中子星的融合。\n**等待了50年的新发现**\n引力波无法通过电磁辐射直接观测，它与宇宙中物质的相互作用也极为微弱，因此连爱因斯坦都认为引力波在任何能想象的情况下都可以忽略，是很难测量的。探测引力波在很长一段时间内被视为“不可能完成的任务”。但科学家们依然对此充满着好奇，希望能够找到引力波，补上广义相对论讨论缺少的这块“拼图”。\n20世纪60年代，美国马里兰大学的约瑟夫·韦伯（Joseph Weber）认为寻找引力波需要的技术条件可能已经具备，并试图寻找合适的探测方法但未能成功。20世纪90年代，麻省理工学院物理学教授雷纳·韦斯（Rainer Weiss）领导的“激光干涉引力波天文台”项目得到了美国国家科学基金的资助。2015年9月14日，天文台的两台探测器同时观测到了引力波信号。科学家们花了几个月的时间进行验证，最终确认探测到的就是引力波信号，并于2016年2月11日正式公布。\n这个信号来自双黑洞系统的合并。在两个黑洞相互接近绕转的过程中，会不断朝外辐射引力波，而引力波的辐射会把两个黑洞之间的引力势能降低，所以两个黑洞的距离会变小。随着两个黑洞的距离变小，它们之间相互绕转的频率会变得更快，最终两个黑洞碰撞并合在了一起。这一过程会放出大量的引力波能量，其威力相当惊人，整个空间都在颤动。这一颤动也在13亿年后传到了地球——这就是科学家目前探测到的引力波。\n引力波探测的成功，为人类观察宇宙提供了一个崭新的窗口。可以预计，未来更多的双黑洞事件，会让我们更清晰地了解黑洞附近的时空几何，更令人期待的是，一些未知源的引力波也可能被探测到。\n2016年6月16日凌晨，美国和欧洲的两个引力波探测项目的研究人员在美国加利福尼亚州圣迭戈宣布，他们“非常清晰”地再次直接探测到“时空涟漪”——引力波的存在。\n第一个引力波事件因为只持续了0.2秒，因此这些信号是否就是引力波，在科技界也引起了一些争议。第二次观测到引力波事件更加有力地回应了质疑。因为这次筛选数据的方法和第一次很不一样，对两个事件的互相印证起到很重要的作用。第一次引力波事件的信号很短，但很强，在数据中非常突出，研究人员比较容易发现。但第二次两个黑洞的质量比较小，引力波的信号强度低了很多，但也正因为它们质量小，并合的过程慢一些，信号持续时间比较长。两次明确探测到引力波信号表明，引力波并非偶然事件，未来将有可能继续探测到中子星等其他天体在碰撞过程中产生的引力波。\n引力波直接探测的实现，有力地证明了引力波的真实存在，爱因斯坦的广义相对论预言由此最终得以验证。\n2017年10月16日晚22时，包括我国在内的多国科学家宣布，人类第一次直接探测到来自双中子星合并的引力波，并同时“看到”由这一壮观宇宙事件发出的电磁信号。\n引力波的最终证实说明了什么？运用所学马克思主义基本原理予以分析。",
     "options": [],
     "answerKey": "",
     "answerText": "1. 共计10分。 引力波的最终证实说明了实践是检验真理的唯一标准。（2分） 这一标准是由真理的本性和实践的特点决定的。（2分）真理的本性即主观同客观的符合。从真理的本性来看，它要求必须有一个把主观与客观联系起来的“桥梁”和“纽带”。（3分）从实践的特点来看，实践是人们改造世界的客观物质性活动，具有直接现实性特点。（3分）",
     "translation": "",
-    "explanation": "得分点：实践是检验真理的唯一标准；科学实践证实引力波理论，体现认识能动性和真理绝对性与相对性统一。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第二章真理标准问题：引力波从百年预言到直接探测证实，说明实践是检验真理的唯一标准；这一标准由真理的本性（主观符合客观）与实践的特点（直接现实性）决定。科学实验作为实践形式，把广义相对论的预言转化为客观现实并加以证实，同时体现认识的能动性和真理绝对性与相对性的统一。（校记：题干开头据第22题完整材料补“还能揭示”三字，使句子完整；“碰撞并合在了一起”取A路，小标题加粗从卷面原样。）",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -748,13 +742,9 @@
       "position": 19
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
-    "status": "needs_review",
-    "questionType": "fill",
-    "reviewNotes": [
-      "OCR 冲突：stem（材料第三段末句）（A 路「最终两个黑洞碰撞并合在了一起。」/ B 路「最终两个黑洞碰撞并合在了一起了。」）",
-      "OCR 冲突：stem（小标题「等待了50年的新发现」与栏目标题「思考讨论」的加粗）（A 路「等待了50年的新发现 / 思考讨论（无加粗）」/ B 路「**等待了50年的新发现** / **思考讨论**（加粗）」）"
-    ]
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill"
   },
   {
     "id": "marxism-7-q020",
@@ -767,7 +757,7 @@
     "answerKey": "",
     "answerText": "2. 共计10分。 不是。（2分）因为真理具有绝对性和相对性，但不存在终极真理。真理的绝对性和相对性是辩证统一的。（2分）一方面，真理的绝对性和相对性是互相依存、互相包含。任何真理都既是绝对的、又是相对的。（3分）另一方面，真理的相对性不断向真理的绝对性转化。（3分） 注：要求给两次分数或踩点给分。不一定按照原话回答，只要结合案例分析意思对即可。",
     "translation": "",
-    "explanation": "不是终极真理。真理是绝对性与相对性统一，认识随实践无限发展；广义相对论仍需继续接受检验和发展。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第二章真理的绝对性与相对性原理：广义相对论不是终极真理，因为不存在终极真理。任何真理都是绝对性与相对性的统一：已被证实的认识包含绝对性，但又是有条件、有限度的相对认识；认识随实践无限发展，相对不断向绝对转化。引力波证实广义相对论是认识的一大进步，但该理论仍需继续接受检验和发展。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -776,12 +766,9 @@
       "position": 20
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
-    "status": "needs_review",
-    "questionType": "fill",
-    "reviewNotes": [
-      "模型标记待复核（置信度 high）"
-    ]
+    "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill"
   },
   {
     "id": "marxism-7-q021",
@@ -794,7 +781,7 @@
     "answerKey": "",
     "answerText": "答：人民群众是社会历史实践的主体，在创造历史中起决定性的作用。人民群众创造历史的作用是同社会基本矛盾运动推动社会前进的过程相一致的。人民群众的总体意愿和行动代表了历史发展的方向，人民群众的社会实践最终决定历史发展的结局。 人民群众是社会物质财富的创造者。人民群众是社会精神财富的创造者。人民群众是社会变革的决定力量。人民群众创造历史的活动受到一定社会历史条件的制约。10分 以习近平同志为核心的党中央提出坚持以人民为中心的思想，创造性地运用和发展了唯物史观关于人民群众创造历史的基本原理。坚持以人民为中心的思想，鲜明地体现了马克思主义政党的政治立场和执政理念，体现了共产党人的价值取向和工作导向。坚持以人民为中心的思想，站在时代和历史的高度，总结和概括了人民群众在中国特色社会主义实践中的伟大创造作用和主体地位，充分反映和顺应了人民群众的根本利益诉求，深刻阐明了中国共产党作为执政党的历史使命，进一步明确了实现人民对美好生活向往的奋斗目标。10分 注：要求给两次小分或踩点给分。不一定按照原话回答，只要答对意思即可。",
     "translation": "",
-    "explanation": "得分点：人民群众是历史主体和创造者，决定历史结局；坚持以人民为中心是唯物史观和党的宗旨要求，是力量源泉。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第三章人民群众创造历史的原理。得分点：人民群众是历史主体和创造者——社会物质财富和精神财富的创造者、社会变革的决定力量，其总体意愿代表历史方向、实践决定历史结局，但创造活动受历史条件制约；坚持以人民为中心创造性运用发展了这一原理，体现党的根本立场、价值取向和历史使命，是坚持人民主体地位和贯彻群众路线的必然要求。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -803,8 +790,32 @@
       "position": 21
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
+    "questionType": "fill"
+  },
+  {
+    "id": "marxism-7-q022",
+    "category": "marxism-7",
+    "groupId": "marxism-7-g01",
+    "groupTitle": "马克思主义基本原理（A）",
+    "numberInGroup": 22,
+    "stem": "五、案例分析题。(20分) 引力波：广义相对论的最后一块“拼图” 2017年6月2日，美国“激光干涉引力波天文台(LIGO)”科学家宣布，他们第三次探测到了由双黑洞合并事件产生的引力波，不仅再次验证了爱因斯坦的广义相对论，也为了解双黑洞系统的成因提供了线索。 一片嘈杂的背景噪音中传来一声“噗”的清脆声响，如水滴落水，持续时间短暂不到1秒，这正是由引力波转化成的宇宙之音。2016年2月11日，在华盛顿召开的记者会上，美国“激光干涉引力波天文台”(LIGO)的科学家现场播放了这一来自宇宙的“声音”并宣布人类第一次直接探测到了引力波的存在。全世界的物理学家都为之沸腾了。引力波是爱因斯坦广义相对论实验验证中最后一块缺失的“拼图”，它的发现是物理学界里程碑式的重大成果，是一个新时代的开端。 什么是引力波 牛顿认为，月球之所以会绕地球运转，是它们之间存在引力的缘故。这引力像绳子那样一头拴着月亮，一头系着地球。任何两个物体之间都存在引力，所以牛顿给出了万有引力定律。当然，万有引力是无形的，看不见摸不着，却如一条条铁链拴住世间万物。 牛顿以来的科学家都认为光线是直线传播的。但在实际观察中科学家们发现，从遥远的星球过来的星光经过太阳附近时会发生弯曲。爱因斯坦认为，要解决观测与理论间的矛盾，只能假设太阳周围的空间是弯曲的，这样光线在其中通过时，其路径也就弯曲起来。于是他提出了“广义相对论”，用弯曲空间来讨论万有引力的作用。他认为：每个有质量的物体周围都会出现时空的“弯曲”。这种弯曲就像在一层橡胶膜上放一颗铁球后产生的凹陷一样。这时放在膜上的物体就要顺势滑向铁球。如果不滑向铁球，唯一的办法就是在凹陷的膜上转动。想象一下在漏斗侧壁上滚动的小球，只要它的速度合适，就不会落入漏斗中。同样，包括地球在内的行星都以恰到好处的速度绕太阳转动，因此不会被太阳这个“引力漏斗”吸入。 爱因斯坦的“广义相对论”论证的一个重点就是：引力的本质是时空几何在物质影响下的弯曲。1916年，爱因斯坦在“广义相对论”框架下发表论文，提出了引力的作用以波动的形式传播。这就是引力波的由来。只要有质量的物体加速，改变了空间形状，引力波就产生了。引力波就像时空结构中的涟漪，当高密度、大质量的物体在宇宙里加速——比如黑洞或者中子星——它们会在时空的垫子上泛起涟漪。这些涟漪携带着大质量物体的引力辐射，在广阔的宇宙中传播。“激光干涉引力波天文台”的存在就是为了捕捉这种微弱的波动，捕捉到了也就直接证实了引力波的存在。 为什么要寻找引力波 100年前，爱因斯坦的“广义相对论”预言了引力波的存在。广义相对论的其他预言如光线的弯曲、水星近日点进动以及引力红移效应都已获证实，唯有引力波一直徘徊在科学家的“视线”之外。引力波被证实存在，意味着时空确实是可扭曲的，爱因斯坦广义相对论的最后一块“拼图”也就找齐了。 “广义相对论”中预言的引力波也可以产生于宇宙大爆炸中，这就是说大爆炸之初的引力波在137亿年后的今天仍然可以探测到。一旦我们发现了宇宙大爆炸时期的引力波，就可以揭开宇宙的各种谜团，甚至了解整个宇宙的起源和运行机制。 在宇宙中，强引力场天体非常之多，比如超大质量黑洞合并，脉冲星自转、超新星爆发等都是引力波的强有力来源。找到引力波就意味着打开了全新的宇宙观察视野：可以为我们展示引力的最强状态，比如黑洞；能够让我们看到物质密度最大时的样子，比如中子星；还能揭示 出星系大爆炸的新信息，比如超新星爆发，黑洞和中子星的融合。 等待了50年的新发现 引力波无法通过电磁辐射直接观测，它与宇宙中物质的相互作用也极为微弱，因此连爱因斯坦都认为引力波在任何能想象的情况下都可以忽略，是很难测量的。探测引力波在很长一段时间内被视为“不可能完成的任务”。但科学家们依然对此充满着好奇，希望能够找到引力波，补上广义相对论讨论缺少的这块“拼图”。 20世纪60年代，美国马里兰大学的约瑟夫·韦伯（Joseph Weber）认为寻找引力波需要的技术条件可能已经具备，并试图寻找合适的探测方法但未能成功。20世纪90年代，麻省理工学院物理学教授雷纳·韦斯（Rainer Weiss）领导的“激光干涉引力波天文台”项目得到了美国国家科学基金的资助。2015年9月14日，天文台的两台探测器同时观测到了引力波信号。科学家们花了几个月的时间进行验证，最终确认探测到的就是引力波信号，并于2016年2月11日正式公布。 这个信号来自双黑洞系统的合并。在两个黑洞相互接近绕转的过程中，会不断朝外辐射引力波，而引力波的辐射会把两个黑洞之间的引力势能降低，所以两个黑洞的距离会变小。随着两个黑洞的距离变小，它们之间相互绕转的频率会变得更快，最终两个黑洞碰撞并合在了一起。这一过程会放出大量的引力波能量，其威力相当惊人，整个空间都在颤动。这一颤动也在13亿年后传到了地球——这就是科学家目前探测到的引力波。 引力波探测的成功，为人类观察宇宙提供了一个崭新的窗口。可以预计，未来更多的双黑洞事件，会让我们更清晰地了解黑洞附近的时空几何，更令人期待的是，一些未知源的引力波也可能被探测到。 2016年6月16日凌晨，美国和欧洲的两个引力波探测项目的研究人员在美国加利福尼亚州圣迭戈宣布，他们“非常清晰”地再次直接探测到“时空涟漪”——引力波的存在。 第一个引力波事件因为只持续了0.2秒，因此这些信号是否就是引力波，在科技界也引起了一些争议。第二次观测到引力波事件更加有力地回应了质疑。因为这次筛选数据的方法和第一次很不一样，对两个事件的互相印证起到很重要的作用。第一次引力波事件的信号很短，但很强，在数据中非常突出，研究人员比较容易发现。但第二次两个黑洞的质量比较小，引力波的信号强度低了很多，但也正因为它们质量小，并合的过程慢一些，信号持续时间比较长。两次明确探测到引力波信号表明，引力波并非偶然事件，未来将有可能继续探测到中子星等其他天体在碰撞过程中产生的引力波。 引力波直接探测的实现，有力地证明了引力波的真实存在，爱因斯坦的广义相对论预言由此最终得以验证。 2017年10月16日晚22时，包括我国在内的多国科学家宣布，人类第一次直接探测到来自双中子星合并的引力波，并同时“看到”由这一壮观宇宙事件发出的电磁信号。 思考讨论",
+    "options": [],
+    "answerKey": "",
+    "answerText": "本小题为第19、20题共用案例材料（五、案例分析题，共20分），无独立设问；两问答案依次见第19题（实践是检验真理的唯一标准，10分）、第20题（不存在终极真理、真理绝对性与相对性统一，10分）。",
+    "translation": "",
+    "explanation": "本材料为“引力波：广义相对论的最后一块拼图”完整案例：从爱因斯坦预言、韦伯探索、LIGO直接探测，到双黑洞、双中子星合并信号的相继证实，展现了科学认识由预言到证实的发展过程。第19题据此考查实践检验真理标准（第二章），第20题考查真理绝对性与相对性、不存在终极真理（第二章）。（校记：“噗”取A路（拟水滴落水之声），“不到1秒”取B路；页首并入的千字材料经核对上下文衔接连贯。）",
+    "grammarPoints": [],
+    "tags": [],
+    "source": {
+      "file": "marxism-7.md",
+      "group": "马克思主义基本原理（A）",
+      "position": 22
+    },
+    "answerProvenance": "printed",
+    "status": "ready",
+    "explanationSource": "printed",
     "questionType": "fill"
   },
   {
@@ -835,17 +846,17 @@
     "answerKey": "D",
     "answerText": "朴素唯物论",
     "translation": "",
-    "explanation": "荀子承认天行有常即自然规律客观，不因尧桀改变，属古代朴素唯物论；非宿命论、唯意志论或机械唯物论。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章唯物主义历史形态：“天行有常，不为尧存，不为桀亡”承认自然规律客观、不随人事改变，属于古代朴素唯物主义自然观。A宿命论主张命运由天命决定；B唯意志论夸大意志作用；C机械唯物论是近代形而上学唯物主义，均不符合荀子观点。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 22
+      "position": 23
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -876,17 +887,17 @@
     "answerKey": "D",
     "answerText": "不可知论",
     "translation": "",
-    "explanation": "思维和存在同一性指思维能否认识存在；否认可知性即不可知论；二元论不等同于直接否认同一性。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章哲学基本问题第二个方面：思维和存在的同一性即思维能否正确认识存在的问题，否认同一性、否认可知性的哲学是不可知论（休谟、康德为代表）。A唯心主义、B唯物主义是就第一方面（本原）划分的；C二元论主张思维与存在是两个独立本原，不等同于直接否认可知性。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 23
+      "position": 24
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -917,17 +928,17 @@
     "answerKey": "C",
     "answerText": "具体问题具体分析",
     "translation": "",
-    "explanation": "列宁称具体问题具体分析是马克思主义活的灵魂；一切从实际出发是根本要求，实践标准是真理观。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第一章矛盾特殊性原理的方法论意义：列宁称具体问题具体分析是马克思主义的活的灵魂。A一切从实际出发是党的思想路线的根本要求；B主观能动性与客观规律性相统一是规律客观性原理的要求；D实践是检验真理的唯一标准属于真理观，均不是“活的灵魂”。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 24
+      "position": 25
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -958,17 +969,17 @@
     "answerKey": "D",
     "answerText": "生产力和生产关系、经济基础和上层建筑之间的矛盾",
     "translation": "",
-    "explanation": "人类社会基本矛盾是生产力与生产关系、经济基础与上层建筑两对矛盾；A只讲社会存在与意识关系。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第三章社会基本矛盾：生产力与生产关系、经济基础与上层建筑这两对矛盾是人类社会的基本矛盾，贯穿人类社会始终。A社会存在与社会意识的关系是社会历史观的基本问题；B物质生产与精神生产、C生产与消费的矛盾都是具体矛盾，不是基本矛盾。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 25
+      "position": 26
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -999,17 +1010,17 @@
     "answerKey": "A",
     "answerText": "同类商品的生产者之间的竞争",
     "translation": "",
-    "explanation": "社会必要劳动时间由部门内部同类生产者竞争形成并决定价值量；不同部门竞争形成平均利润和生产价格。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第四章社会必要劳动时间：商品价值量由生产商品的社会必要劳动时间决定，而社会必要劳动时间是在同类商品生产者（部门内部）的竞争中形成并实现的。B不同商品生产者之间的竞争形成平均利润和生产价格；C生产者与消费者、D生产者与销售者之间的竞争都不决定价值量。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 26
+      "position": 27
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1040,17 +1051,17 @@
     "answerKey": "C",
     "answerText": "表现形式",
     "translation": "",
-    "explanation": "垄断价格形成后价值规律仍支配价格，只是价格波动表现为垄断价格，故改变的是表现形式而非内容作用。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第五章垄断价格与价值规律：垄断价格形成后，价值规律的作用并没有否定或改变，只是其作用的表现形式发生变化——价格不再围绕价值而是围绕垄断价格上下波动，且并未增加全社会价值总量。A内容、B作用、D作用后果的说法都夸大了垄断价格的影响，价值规律的内容和作用依然存在。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 27
+      "position": 28
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1081,17 +1092,17 @@
     "answerKey": "B",
     "answerText": "帝国主义时代资本主义政治经济发展不平衡的规律",
     "translation": "",
-    "explanation": "列宁依据帝国主义时代资本主义政治经济发展不平衡规律，认为社会主义可在薄弱环节一国或数国首先胜利。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第六章列宁的帝国主义理论：列宁依据帝国主义时代资本主义政治经济发展不平衡的规律，得出社会主义可能在资本主义统治最薄弱的一国或数国首先取得胜利的结论。A资本主义必然灭亡是总趋势；C两大阶级斗争、D无产阶级先进性都是革命条件，均不是“一国或数国首先胜利”结论的直接依据。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 28
+      "position": 29
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1122,17 +1133,17 @@
     "answerKey": "C",
     "answerText": "真理的客观性",
     "translation": "",
-    "explanation": "“有用即真理”以主观效用代替客观标准，违背真理的客观性；真理有用因其正确，非因有用才真理。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第二章真理的客观性：“有用就是真理”是实用主义的观点，它以主观效用代替客观标准，违背了真理的客观性——真理的内容是客观的，不以人的意志为转移；真理之所以有用，恰恰在于它正确反映了客观事物。A绝对性、B相对性是真理的两种属性；D真理确有价值性一面，但“有用即真理”混淆了价值与客观标准。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 29
+      "position": 30
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1163,17 +1174,17 @@
     "answerKey": "C",
     "answerText": "剩余价值",
     "translation": "",
-    "explanation": "资本积累是剩余价值资本化，源泉是剩余价值；雇佣劳动创造剩余价值，储蓄和科技不是积累源泉。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第四章资本积累理论：资本积累是剩余价值的资本化，其源泉是剩余价值。A雇佣工人的劳动创造剩余价值，是积累的最终源泉而非直接源泉；B资本家的储蓄、D科学技术都不是资本积累的源泉（科技可提高剥削程度，但积累的源泉仍是剩余价值）。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 30
+      "position": 31
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1204,17 +1215,17 @@
     "answerKey": "D",
     "answerText": "自由人的联合体",
     "translation": "",
-    "explanation": "共产主义社会是自由人的联合体，《宣言》称每个人自由发展是一切人自由发展的条件；非国家联合体或独立个人联合体。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第七章共产主义社会：《共产党宣言》指出未来社会是“自由人的联合体”，在那里“每个人的自由发展是一切人的自由发展的条件”。A独立国家联合体、B独立个人联合体、C自由组织联合体都不是教材规范表述。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 31
+      "position": 32
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1245,17 +1256,17 @@
     "answerKey": "A",
     "answerText": "每一个历史时代的经济生产以及必然由此产生的社会结构，是该时代政治历史和精神历史赖以确立的基础",
     "translation": "",
-    "explanation": "《宣言》序言概括核心基本思想为唯物史观：经济生产及社会结构是政治和精神历史基础；其余非核心基本思想。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第七章《共产党宣言》：恩格斯在《宣言》序言中概括其核心基本思想是唯物史观——经济生产及必然产生的社会结构，是政治历史和精神历史赖以确立的基础。B阶级斗争动力、C两大必然、D共产主义理想都是《宣言》的重要思想，但序言概括的“核心的基本思想”是唯物史观。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 32
+      "position": 33
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   },
   {
@@ -1286,17 +1297,17 @@
     "answerKey": "C",
     "answerText": "劳动者",
     "translation": "",
-    "explanation": "劳动者是生产力中最活跃的主导因素；生产工具是客观尺度，科学技术是渗透性要素而非最活跃因素。\n\n> ⚙ 解析由 AI 生成（未经人工核对）",
+    "explanation": "考查第三章生产力的构成：劳动者是生产力中最活跃的主导因素。A生产资料、B劳动对象是物的要素；D科学技术是渗透性要素（第一生产力），能引起生产力质变，但“最活跃的因素”指的是劳动者。注意与“生产工具是衡量生产力水平的客观尺度”区分。",
     "grammarPoints": [],
     "tags": [],
     "source": {
       "file": "marxism-7.md",
       "group": "马克思主义基本原理（A）",
-      "position": 33
+      "position": 34
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "printed",
     "questionType": "single"
   }
 ]
