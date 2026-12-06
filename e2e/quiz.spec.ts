@@ -32,7 +32,7 @@ async function controlled(page: Page) {
 }
 
 test('习题集的两组复习各自提供第44–50课范围按钮', async ({ page }) => {
-  await page.goto('#/home?category=japanese3-workbook')
+  await page.goto('./home?category=japanese3-workbook')
   await expect(page.getByRole('heading', { name: '按范围练习' })).toHaveCount(0)
   const review43 = page.locator('.group-card').filter({ hasText: '复习（43～50课）' })
   const review26 = page.locator('.group-card').filter({ hasText: '复习（26～50课）' })
@@ -45,7 +45,7 @@ test('习题集的两组复习各自提供第44–50课范围按钮', async ({ p
 })
 
 test('学习通作业的復習L和総復習各自提供范围按钮并保留改编单选', async ({ page }) => {
-  await page.goto('#/home?category=japanese3-homework')
+  await page.goto('./home?category=japanese3-homework')
   await expect(page.getByRole('heading', { name: '按范围练习' })).toHaveCount(0)
   const reviewL = page.locator('.group-card').filter({ hasText: '復習L' })
   const final = page.locator('.group-card').filter({ hasText: '総復習' })
@@ -68,14 +68,14 @@ test('全库搜索按需加载索引和题库，首页与仪表盘统计一致',
   const result = page.getByRole('button', { name: new RegExp(firstStem) }).first()
   await expect(result).toBeVisible()
   expect(requests.some((url) => url.endsWith('-question-bank.json'))).toBe(false)
-  expect(requests.some((url) => url.endsWith('question-explanations.json'))).toBe(false)
+  expect(requests.some((url) => url.endsWith('.explanations.json'))).toBe(false)
   await page
     .getByRole('textbox', { name: '搜索题目' })
     .fill('鸦片战争的直接导火索，但并未改变中国社会性质')
   await expect(page.getByText('未找到相关题目')).toBeVisible()
   await page.getByRole('checkbox', { name: '同时搜索解析' }).check()
   await expect(result).toBeVisible()
-  expect(requests.some((url) => url.endsWith('question-explanations.json'))).toBe(true)
+  expect(requests.some((url) => url.endsWith('.explanations.json'))).toBe(true)
   await page.keyboard.press('Escape')
   await expect(page.locator('.search-trigger')).toBeFocused()
   await search(page, firstStem)
@@ -89,7 +89,7 @@ test('全库搜索按需加载索引和题库，首页与仪表盘统计一致',
   ).toEqual([historyBank])
   await correctHistoryAnswer(page)
   await page.getByRole('button', { name: '完成', exact: true }).click()
-  await page.getByRole('link', { name: '首页', exact: true }).click()
+  await page.getByRole('link', { name: '课程广场', exact: true }).first().click()
   await option(page, '大一').click()
   await option(page, '思政课').click()
   const card = page.locator('.subject-card').filter({ hasText: '中国近现代史' }).first()
@@ -103,7 +103,7 @@ test('全库搜索按需加载索引和题库，首页与仪表盘统计一致',
 })
 
 test('同科和跨科搜索单题不会覆盖整套进度', async ({ page }) => {
-  await page.goto('#/quiz?category=history&group=t0')
+  await page.goto('./quiz?category=history&group=t0')
   await expect(page.locator('.q-stem')).toContainText(firstStem)
   await correctHistoryAnswer(page)
   await page.getByRole('button', { name: '下一题', exact: true }).click()
@@ -126,7 +126,7 @@ test('同科和跨科搜索单题不会覆盖整套进度', async ({ page }) => 
   await firstOption.click()
   await page.getByRole('button', { name: '提交答案' }).click()
   await page.getByRole('button', { name: '完成', exact: true }).click()
-  await page.getByRole('link', { name: '首页', exact: true }).click()
+  await page.getByRole('link', { name: '课程广场', exact: true }).first().click()
   const resume = page.getByRole('link', { name: '继续上次' })
   await expect(page.locator('.resume-detail')).toContainText('第 2/')
   await resume.click()
@@ -136,12 +136,12 @@ test('同科和跨科搜索单题不会覆盖整套进度', async ({ page }) => 
 test('断网硬刷新后恢复已访问课程，未缓存课程给出返回入口', async ({ page, context }) => {
   await page.goto('./')
   await controlled(page)
-  await page.goto('#/quiz?category=history&group=t0')
+  await page.goto('./quiz?category=history&group=t0')
   await expect(page.locator('.q-stem')).toContainText(firstStem)
   await correctHistoryAnswer(page)
   await page.getByRole('button', { name: '下一题', exact: true }).click()
   const secondStem = await page.locator('.q-stem').textContent()
-  await page.getByRole('link', { name: '首页', exact: true }).click()
+  await page.getByRole('link', { name: '课程广场', exact: true }).first().click()
   await page.getByRole('button', { name: '确认离开' }).click()
   await expect(page.getByRole('link', { name: '继续上次' })).toBeVisible()
   await context.setOffline(true)
@@ -149,7 +149,7 @@ test('断网硬刷新后恢复已访问课程，未缓存课程给出返回入�
   await expect(page.getByRole('heading', { name: '期末复习题库' })).toBeVisible()
   await page.getByRole('link', { name: '继续上次' }).click()
   await expect(page.locator('.q-stem')).toHaveText(secondStem!)
-  await page.getByRole('link', { name: '首页', exact: true }).click()
+  await page.getByRole('link', { name: '课程广场', exact: true }).first().click()
   await page.getByRole('button', { name: '确认离开' }).click()
   await expect(page.getByRole('heading', { name: '期末复习题库' })).toBeVisible()
   await search(page, firstStem)
@@ -157,7 +157,7 @@ test('断网硬刷新后恢复已访问课程，未缓存课程给出返回入�
   await expect(page.getByRole('button', { name: new RegExp(firstStem) }).first()).toBeVisible()
   await page.keyboard.press('Escape')
   await option(page, '选修与通识课').click()
-  await page.locator('a.subject-card[href="#/home?category=party"]').click()
+  await page.locator('a.subject-card[href$="/home?category=party"]').click()
   await expect(page.getByText(/该题库尚未缓存/)).toBeVisible()
   await expect(page.getByRole('link', { name: '返回课程列表' })).toBeVisible()
 })
@@ -183,7 +183,7 @@ test('新版等待用户确认，接管后保留旧题库和续刷进度', async
       { bank: historyBank, legacy },
     )
     await controlled(page)
-    await page.goto('#/quiz?category=history&group=t0')
+    await page.goto('./quiz?category=history&group=t0')
     await expect(page.locator('.q-stem')).toContainText(firstStem)
     await correctHistoryAnswer(page)
     await page.getByRole('button', { name: '下一题', exact: true }).click()
@@ -221,12 +221,12 @@ test('手机首屏可以直接进入课程，窄屏首页无横向溢出', async
   await page.keyboard.press('Enter')
   await option(page, '思政课').click()
   await page.locator('.subject-card').filter({ hasText: '军事理论' }).click()
-  await expect(page).toHaveURL(/#\/home\?category=military$/)
+  await expect(page).toHaveURL(/\/home\?category=military$/)
 })
 
 test('窄屏课程先显示题单，且可直接开始指定题单', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 812 })
-  await page.goto('#/home?category=history')
+  await page.goto('./home?category=history')
   const card = page.locator('.group-card').filter({ hasText: '核心必刷' })
   await expect(card).toBeInViewport()
   await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
@@ -236,7 +236,7 @@ test('窄屏课程先显示题单，且可直接开始指定题单', async ({ pa
 
 test('答题后先显示反馈，展开时解析位于下一题之前', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 })
-  await page.goto('#/quiz?category=history&group=t0')
+  await page.goto('./quiz?category=history&group=t0')
   await expect(page.locator('.quiz-info')).toContainText('顺序练习')
   await page.getByRole('radio').last().click()
   await page.getByRole('button', { name: '提交答案' }).click()
@@ -315,7 +315,7 @@ test('首页按年级与通识分类，专业方向与侧栏均可导航', async
   await page.evaluate(() => window.scrollBy({ top: 300, behavior: 'instant' }))
   expect(await page.evaluate(() => window.scrollY)).toBeGreaterThan(0)
   await page.locator('.subject-card', { hasText: '人工智能基础' }).click()
-  await expect(page).toHaveURL(/#\/home\?category=ai-basics$/)
+  await expect(page).toHaveURL(/\/home\?category=ai-basics$/)
   await expect(page.locator('.home-header')).toBeInViewport()
   await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0)
 })
@@ -323,7 +323,7 @@ test('首页按年级与通识分类，专业方向与侧栏均可导航', async
 test('首页目录与侧栏课程树是同一套结构', async ({ page }) => {
   // 首页某一层的分组选项
   const homeLevel = async (dir: string, title: string) => {
-    await page.goto(dir ? `./#/?dir=${dir}` : './')
+    await page.goto(dir ? `./?dir=${dir}` : './')
     await expect(page.locator('.subjects h2')).toHaveText(title)
     return page.locator('.dir-option .sc-title').allTextContents()
   }
@@ -352,7 +352,7 @@ test('首页目录与侧栏课程树是同一套结构', async ({ page }) => {
 })
 
 test('首页目录每换一层都回到顶部，走不通的路径退到最近的一层', async ({ page }) => {
-  await page.goto('./#/?dir=sophomore')
+  await page.goto('./?dir=sophomore')
   await expect(page.getByRole('heading', { name: '大二', exact: true })).toBeVisible()
   // 滚到页面底部（功能一览那一带）再点下一层：换了一屏内容，要从顶部开始看
   const scrollY = () => page.evaluate(() => window.scrollY)
@@ -371,10 +371,10 @@ test('首页目录每换一层都回到顶部，走不通的路径退到最近�
   await expect(sophomore).toBeInViewport()
 
   // 手改的地址：类别下面没有「软件」这一层，就退到类别；一层都不对就回首页
-  await page.goto('./#/?dir=sophomore/basic/software')
+  await page.goto('./?dir=sophomore/basic/software')
   await expect(page.getByRole('heading', { name: '大二 · 基础课', exact: true })).toBeVisible()
-  await expect(page).toHaveURL(/#\/\?dir=sophomore\/basic$/)
-  await page.goto('./#/?dir=nope/more')
+  await expect(page).toHaveURL(/\/\?dir=sophomore\/basic$/)
+  await page.goto('./?dir=nope/more')
   await expect(page.getByRole('heading', { name: '选择年级或通识课程' })).toBeVisible()
-  await expect(page).toHaveURL(/#\/$/)
+  await expect(page).toHaveURL(/\/dlut-nihongo-quiz\/$/)
 })

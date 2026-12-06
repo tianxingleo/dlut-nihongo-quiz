@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises'
 import { expect, test } from '@playwright/test'
 
 test('从试卷列表导出，可切换版式、留白与参考内容', async ({ page }) => {
-  await page.goto('#/math')
+  await page.goto('./math')
   await page.getByRole('button', { name: '导出试卷：2018年期中 A卷' }).click()
 
   const dialog = page.getByRole('dialog', { name: '导出试卷' })
@@ -39,11 +39,11 @@ test('从试卷列表导出，可切换版式、留白与参考内容', async ({
   expect(markdown).not.toContain('\\_'.repeat(36))
   expect(markdown).toMatch(/## 第 1 题[\s\S]+\*\*参考答案\*\*[\s\S]+\*\*解析\*\*[\s\S]+## 第 2 题/)
   expect(markdown).toMatch(/\$[^$]+\$/)
-  await expect(page).toHaveURL(/#\/math$/)
+  await expect(page).toHaveURL(/\/math$/)
 })
 
 test('在题单中只导出对应题组', async ({ page }) => {
-  await page.goto('#/home?category=calculus1-1')
+  await page.goto('./home?category=calculus1-1')
   const group = page.locator('.group-card').filter({ hasText: '2010年期中' })
   const count = (await group.locator('.gc-count').innerText()).trim()
   await group.getByRole('button', { name: '导出试卷' }).click()

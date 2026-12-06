@@ -156,7 +156,7 @@ describe('ENTRIES config', () => {
   })
 
   it('old course routes kept as aliases land on the course that absorbed them', () => {
-    // 并进别的课程后，#/sophomore-os-ruanguo 这类收藏、分享出去的链接仍然打得开
+    // 并进别的课程后，/sophomore-os-ruanguo 这类收藏、分享出去的链接仍然打得开
     const categoryKeys = new Set(CATEGORIES.map((c) => c.key))
     for (const key of [
       'sophomore-japanese-ruanguo',

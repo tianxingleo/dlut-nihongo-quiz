@@ -7,7 +7,8 @@ const mocks = vi.hoisted(() => ({
   use: vi.fn(),
   app: { config: {} as Record<string, unknown> },
 }))
-vi.mock('vue', () => ({
+vi.mock('vue', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('vue')>()),
   createApp: () => ({ ...mocks.app, mount: mocks.mount, use: mocks.use }),
 }))
 vi.mock('./App.vue', () => ({ default: {} }))
@@ -38,7 +39,7 @@ beforeEach(() => {
   }
   reload = vi.fn()
   events = new Map()
-  const location = { href: `${scope}#/quiz`, origin: 'http://localhost:5173', reload }
+  const location = { href: `${scope}quiz`, origin: 'http://localhost:5173', reload }
   vi.stubGlobal('location', location)
   vi.stubGlobal('navigator', { serviceWorker })
   vi.stubGlobal('window', {

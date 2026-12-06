@@ -10,10 +10,10 @@
 
 ## 工作流
 
-| Workflow | 文件 | 触发 | 作用 |
-|---|---|---|---|
-| CI | [`.github/workflows/ci.yml`](../.github/workflows/ci.yml) | push 到 `main`、PR 到 `main` | `npm ci` + `npm run build`，验证构建通过 |
-| Deploy | [`.github/workflows/deploy.yml`](../.github/workflows/deploy.yml) | push 到 `main`、手动触发 | 构建 + 上传 Pages artifact + 发布 |
+| Workflow | 文件                                                              | 触发                         | 作用                                     |
+| -------- | ----------------------------------------------------------------- | ---------------------------- | ---------------------------------------- |
+| CI       | [`.github/workflows/ci.yml`](../.github/workflows/ci.yml)         | push 到 `main`、PR 到 `main` | `npm ci` + `npm run build`，验证构建通过 |
+| Deploy   | [`.github/workflows/deploy.yml`](../.github/workflows/deploy.yml) | push 到 `main`、手动触发     | 构建 + 上传 Pages artifact + 发布        |
 
 两者都使用 **Node 24**（见 `actions/setup-node@v4` 的 `node-version: 24`）。
 
@@ -22,7 +22,7 @@
 - `npm run build` 先跑 `vue-tsc -b` 做类型检查，再跑 `vite build`
 - 输出到 `dist/`
 - Vite `base` 在 production 下为 `/dlut-nihongo-quiz/`（dev 下为 `/`），见 [`vite.config.ts`](../vite.config.ts)
-- 路由使用 **hash history**（`/#/quiz`），刷新任意子页面都不会 404 —— 这是为了兼容 GitHub Pages 的静态文件服务
+- 路由使用 **history 模式**（`/quiz` 干净地址，利于收录）；`public/404.html` 做深链接回退（存档完整路径后回首页恢复），刷新任意子页面都不会 404 —— 这是为了兼容 GitHub Pages 的静态文件服务；旧 `#/…` 收藏链接由路由守卫自动兼容
 
 ## 手动触发部署
 

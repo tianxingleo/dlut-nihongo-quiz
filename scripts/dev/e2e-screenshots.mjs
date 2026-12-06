@@ -158,9 +158,9 @@ async function openQuiz(page) {
   }
 }
 
-/** 点顶部导航（比直接改 hash 可靠：SPA 的 hash-only goto 有时不重渲染，实测拍出过两张一样的图）。
+/** 点顶部导航（History 路由：优先点链接，点不中再整页 goto 干净地址兜底）。
  *  从答题页离开会弹「确认离开」，第一次点击可能被弹窗挡住 —— 所以短超时点一次、再确认离开。 */
-async function clickNav(page, label, expectHash) {
+async function clickNav(page, label, expectPath) {
   const link = page.getByRole('link', { name: label }).first()
   if (await link.isVisible().catch(() => false)) {
     await link.click({ timeout: 2500 }).catch(() => {})
@@ -170,19 +170,15 @@ async function clickNav(page, label, expectHash) {
     await confirm.click().catch(() => {})
     await page.waitForTimeout(500)
   }
-  if (!page.url().includes(expectHash)) {
-    await page
-      .evaluate((hash) => {
-        window.location.hash = hash
-      }, expectHash)
-      .catch(() => {})
+  if (!page.url().includes(expectPath)) {
+    await page.goto(`${BASE}${expectPath}`, { waitUntil: 'networkidle' }).catch(() => {})
   }
   await page
-    .waitForFunction((hash) => window.location.hash.startsWith(hash), expectHash, { timeout: 5000 })
-    .catch(() => problems.push(`导航到 ${expectHash} 超时`))
+    .waitForFunction((path) => window.location.href.includes(path), expectPath, { timeout: 5000 })
+    .catch(() => problems.push(`导航到 ${expectPath} 超时`))
   await page.waitForTimeout(1500)
-  if (!page.url().includes(expectHash))
-    problems.push(`导航后 URL 不是 ${expectHash}：${page.url()}`)
+  if (!page.url().includes(expectPath))
+    problems.push(`导航后 URL 不是 ${expectPath}：${page.url()}`)
 }
 
 /** 刷题页的导航：只有**提交后** N 才生效（未提交时按 N 不动），所以"提交 → 下一题"要成对做。 */
@@ -226,7 +222,7 @@ async function findQuestion(page, predicate, limit = 30) {
 async function desktopJourney() {
   const { context, page } = await newPage(VIEWPORT)
   // 先到课程页读出各试卷卡的链接与题数：待会儿回首页目录里找这门课的课程卡
-  await page.goto(`${BASE}/#/${ENTRY_KEY}`, { waitUntil: 'networkidle' })
+  await page.goto(`${BASE}/${ENTRY_KEY}`, { waitUntil: 'networkidle' })
   await page.waitForTimeout(1500)
   const entryText = await text(page)
   if (!entryText.includes('选择试卷')) problems.push('入口页没出现「选择试卷」')
@@ -235,7 +231,7 @@ async function desktopJourney() {
   }
   // 课程卡的落点：多份题库的课程卡去课程页；只有一份题库的直达题库（与课程页里的试卷卡同一个链接）
   const cardTargets = [
-    `#/${ENTRY_KEY}`,
+    `/${ENTRY_KEY}`,
     ...(await page
       .locator('a.subject-card[href*="category="]')
       .evaluateAll((links) => links.map((link) => link.getAttribute('href')))),
@@ -246,7 +242,7 @@ async function desktopJourney() {
   )
 
   // 落地页：首页目录的第一层（年级与通识课）
-  await page.goto(`${BASE}/#/`, { waitUntil: 'networkidle' })
+  await page.goto(`${BASE}/`, { waitUntil: 'networkidle' })
   await page.waitForTimeout(1500)
   await shot(page, 'e2e-01-landing', '落地页：首页目录的第一层（年级与通识课）')
 
@@ -285,7 +281,7 @@ async function desktopJourney() {
     `首页目录「${ENTRY_DIR}」里的课程卡（${card ? `${cardCount} 题` : '缺失'}）`,
   )
 
-  await page.goto(`${BASE}/#/${ENTRY_KEY}`, { waitUntil: 'networkidle' })
+  await page.goto(`${BASE}/${ENTRY_KEY}`, { waitUntil: 'networkidle' })
   await page.waitForTimeout(1500)
   await shot(page, 'e2e-02-entry-papers', '入口页：7 张试卷卡（机考真题 + 试卷1/2/3/5/6/7）')
 
@@ -358,12 +354,12 @@ async function desktopJourney() {
     )
   }
 
-  await clickNav(page, '错题本', '#/wrong')
+  await clickNav(page, '错题本', '/wrong')
   const wrongText = await text(page)
   if (!/错题|答错|收录/.test(wrongText)) problems.push('错题本页没看到错题相关内容')
   await shot(page, 'e2e-10-wrongbook', '错题本：刚答错的题被收录')
 
-  await clickNav(page, '分析', '#/analysis')
+  await clickNav(page, '分析', '/analysis')
   const analysisText = await text(page)
   if (!/正确率|掌握|分析/.test(analysisText)) problems.push('分析页没看到统计内容')
   await shot(page, 'e2e-11-analysis', '分析页：本次会话 33 题、已做 19，按题组统计正确率')
@@ -374,7 +370,7 @@ async function desktopJourney() {
 /** 手机视口：响应式 */
 async function mobileJourney() {
   const { context, page } = await newPage(MOBILE, 2)
-  await page.goto(`${BASE}/#/${ENTRY_KEY}`, { waitUntil: 'networkidle' })
+  await page.goto(`${BASE}/${ENTRY_KEY}`, { waitUntil: 'networkidle' })
   await page.waitForTimeout(1500)
   await shot(page, 'e2e-12-mobile-entry', '手机视口（390×844）：入口与试卷卡')
 

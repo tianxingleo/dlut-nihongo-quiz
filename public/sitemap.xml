@@ -35,6 +35,13 @@
     <priority>0.7</priority>
   </url>
 
+  <!-- 历史记录 -->
+  <url>
+    <loc>https://tianxingleo.top/dlut-nihongo-quiz/history</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
   <!-- 学习分析 -->
   <url>
     <loc>https://tianxingleo.top/dlut-nihongo-quiz/analysis</loc>
@@ -49,37 +56,37 @@
     <priority>0.5</priority>
   </url>
 
-  <!-- 日语语法笔记 -->
+  <!-- 日语语法笔记（规范地址，旧 /grammar-notes 重定向至此） -->
   <url>
-    <loc>https://tianxingleo.top/dlut-nihongo-quiz/grammar-notes</loc>
+    <loc>https://tianxingleo.top/dlut-nihongo-quiz/notes/grammar</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- 微积分笔记 -->
+  <!-- 微积分笔记（规范地址，旧 /calculus-notes 重定向至此） -->
   <url>
-    <loc>https://tianxingleo.top/dlut-nihongo-quiz/calculus-notes</loc>
+    <loc>https://tianxingleo.top/dlut-nihongo-quiz/notes/calculus</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- 数字电路笔记 -->
+  <!-- 数字电路笔记（规范地址，旧 /digital-circuit-notes 重定向至此） -->
   <url>
-    <loc>https://tianxingleo.top/dlut-nihongo-quiz/digital-circuit-notes</loc>
+    <loc>https://tianxingleo.top/dlut-nihongo-quiz/notes/digital-circuit</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- 物理笔记 -->
+  <!-- 物理笔记（规范地址，旧 /physics-notes 重定向至此） -->
   <url>
-    <loc>https://tianxingleo.top/dlut-nihongo-quiz/physics-notes</loc>
+    <loc>https://tianxingleo.top/dlut-nihongo-quiz/notes/physics</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- 听说笔记 -->
+  <!-- 听说笔记（规范地址，旧 /listening-speaking-notes 重定向至此） -->
   <url>
-    <loc>https://tianxingleo.top/dlut-nihongo-quiz/listening-speaking-notes</loc>
+    <loc>https://tianxingleo.top/dlut-nihongo-quiz/notes/listening-speaking</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
