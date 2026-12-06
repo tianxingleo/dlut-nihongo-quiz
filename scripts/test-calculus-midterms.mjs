@@ -101,6 +101,11 @@ test('generation is deterministic and does not depend on local OCR folders', () 
     'data/raw/calculus-midterms/reviewed-papers.md',
     'data/processed/calculus-midterms-validation-report.json',
   ]
+  // reviewed-papers.md 是解析器回写产物，不入库：新克隆里缺失时先跑一次生成，
+  // 再做"重跑字节一致"的确定性比对。
+  if (!fs.existsSync(path.join(root, 'data/raw/calculus-midterms/reviewed-papers.md'))) {
+    execFileSync(process.execPath, ['scripts/parse-calculus-midterms.mjs'], { cwd: root })
+  }
   const before = files.map((f) => fs.readFileSync(path.join(root, f), 'utf8'))
   execFileSync(process.execPath, ['scripts/parse-calculus-midterms.mjs'], { cwd: root })
   files.forEach((f, i) => assert.equal(fs.readFileSync(path.join(root, f), 'utf8'), before[i]))
