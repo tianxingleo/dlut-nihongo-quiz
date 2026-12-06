@@ -176,3 +176,22 @@ scripts/debug/_*.txt
 
 # 网盘原文件落盘（只留清单入库，原文件不入库）
 /data/downloads/
+
+# 一次性调试输出（根目录，防再生）
+/dup-check.txt
+/dup-verdict.txt
+/freshman-full.txt
+/prob26-dump.txt
+/prob26-dump2.txt
+/prob26-dump3.txt
+/prob26-dump4.txt
+/se-stats-full.txt
+
+# 解析器回写产物（源是同目录 reviewed-papers.json）
+data/raw/calculus-midterms/reviewed-papers.md
+
+# 云盘历史快照（当前的 file-tree.json、download-status.json、course-mapping.json、
+# quiz-candidates.json、download-overrides.json 仍入库，不在此列）
+data/raw/pan/file-tree-0*.json
+data/raw/pan/file-tree-0*.md
+data/raw/pan/download-status-0*.json

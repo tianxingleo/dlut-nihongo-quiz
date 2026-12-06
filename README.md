@@ -48,7 +48,7 @@
 
 **https://tianxingleo.top/dlut-nihongo-quiz/**
 
-无需安装。首次加载会拉题库（约 250 KB JSON），之后离线可用。
+无需安装。首页首次打开约加载应用外壳加 3.3 MB 索引，各课题库按需懒加载，之后离线可用。
 
 ## 截图
 
@@ -127,13 +127,14 @@ npm run dev          # http://localhost:5173/
 
 ## English Summary
 
-A Vue 3 + Vite + TypeScript + Dexie single-page quiz app built for final-exam review at Dalian University of Technology (DLUT). Originally a Japanese-review tool for lessons 26–36 of《大家的日语》(Minna no Nihongo), it now spans **five subjects and 6,513 questions**:
+A Vue 3 + Vite + TypeScript + Dexie single-page quiz app built for final-exam review at Dalian University of Technology (DLUT). Originally a Japanese-review tool for lessons 26–36 of《大家的日语》(Minna no Nihongo), it now spans **77 courses, 118 question banks and 26,636 questions**:
 
-- Comprehensive Japanese 2 (963, including 686 vocabulary and 277 grammar, split into 学习通 / 2021 / 2024 sub-banks)
-- Modern Chinese history (2,985, including 851 multi-answer, 755 judgement and 161 fill-in-the-blank)
-- CPC party history (1,613, including 515 multi-answer)
-- Military theory (753, including 116 multi-answer, 96 judgement and 224 fill-in-the-blank)
-- Computer organization (199 questions; answers and explanations generated with StepFun step-3.7-flash and reviewed, not official answer keys)
+- Freshman year (22 courses, 35 banks, 12,214 questions): digital circuits, calculus, physics, linear algebra, discrete math, C programming, Japanese, English and more
+- Sophomore year (23 courses, 51 banks, 9,026 questions): operating systems, networks, databases, data structures, computer architecture, analog/digital electronics, probability and more
+- Junior year (8 courses, 8 banks, 1,075 questions): AI basics, software engineering, compilers, IC packaging, semiconductor devices and more
+- Electives and general education (24 courses, 24 banks, 4,321 questions): party history, creative thinking, economics, cosmology, music, philosophy and more
+
+Answers and explanations for the computer-organization papers were generated with StepFun step-3.7-flash and reviewed, not official answer keys.
 
 **Features:** single/multi/judgement/fill-in-the-blank question types, per-question explanations with wrong-option annotations, wrong-answer book with spaced-repetition scheduling, statistics by subject/lesson/tag, offline-first via IndexedDB, mobile-friendly responsive UI.
 
