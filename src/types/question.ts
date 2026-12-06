@@ -1,122 +1,10 @@
-export type Category =
-  | 'japanese1-midterm'
-  | 'japanese1-final'
-  | 'japanese2'
-  | 'jp1-mid24'
-  | 'japanese3'
-  | 'japanese3-final-vocabulary'
-  | 'japanese3-homework'
-  | 'japanese3-workbook'
-  | 'japanese3-classroom-words'
-  | 'japanese3-classroom-grammar'
-  | 'history'
-  | 'party'
-  | 'military'
-  | 'computer-2021-final'
-  | 'computer-2024-final'
-  | 'computer-c-exam'
-  | 'computer-midterms'
-  | 'computer-2026-midterm'
-  | 'principles-of-marxism-1'
-  | 'marxism-1'
-  | 'marxism-2'
-  | 'marxism-3'
-  | 'marxism-6'
-  | 'marxism-5'
-  | 'marxism-7'
-  | 'jp-3'
-  | 'jp-3-2024'
-  | 'japanese3-n3'
-  | 'jp-3-2022'
-  | 'math-1'
-  | 'math-2'
-  | 'calculus1-1'
-  | 'math-2018-midterm'
-  | '2019-a-7'
-  | 'calculus1-8'
-  | 'calculus1-9'
-  | 'creativity'
-  | 'sophomore-network-ruanguo'
-  | 'sophomore-se-ruanguo'
-  | 'sophomore-mathphys-ruanguo'
-  | 'sophomore-numerical-ruanguo'
-  | 'sophomore-discrete-ruanguo'
-  | 'sophomore-db-ruanguo'
-  | 'sophomore-arch-ruanguo'
-  | 'sophomore-os-ruanguo'
-  | 'sophomore-prob-ruanguo'
-  | 'sophomore-ds'
-  | 'sophomore-db'
-  | 'sophomore-os'
-  | 'sophomore-java'
-  | 'sophomore-physics-ruanguo'
-  | 'sophomore-network'
-  | 'sophomore-arch'
-  | 'sophomore-math-cs'
-  | 'sophomore-ic-env'
-  | 'sophomore-japanese-ruanguo'
-  | 'sophomore-solid'
-  | 'sophomore-microfab'
-  | 'sophomore-mao'
-  | 'ai-basics'
-  | 'sophomore-digital'
-  | 'sophomore-analog'
-  | 'sophomore-semiconductor'
-  | 'sophomore-prob'
-  | 'sophomore-thermo'
-  | 'sophomore-discrete-2'
-  | 'sophomore-physics-a2'
-  | 'general-video'
-  | 'general-econ'
-  | 'junior-se'
-  | 'junior-compiler'
-  | 'junior-xi-thought'
-  | 'junior-ic-packaging'
-  | 'junior-adv-stats'
-  | 'freshman-physics-a1'
-  | 'freshman-circuit'
-  | 'freshman-discrete-1'
-  | 'freshman-linear-algebra'
-  | 'freshman-complex-function'
-  | 'freshman-ai-intro'
-  | 'freshman-smart-hardware'
-  | 'freshman-analog-digital'
-  | 'freshman-digital-ruanguo'
-  | 'freshman-chemistry'
-  | 'freshman-english-1'
-  | 'freshman-english-2'
-  | 'freshman-thermology'
-  | 'freshman-ic-intro'
-  | 'freshman-c-programming'
-  | 'junior-protocol-stack'
-  | 'junior-semiconductor-device'
-  | 'general-cosmos'
-  | 'general-pop-music'
-  | 'general-art-philosophy'
-  | 'general-software-testing'
-  | 'general-analog-ic'
-  | 'general-digital-ic'
-  | 'general-power-device'
-  | 'general-ai'
-  | 'general-computational-intelligence'
-  | 'general-advanced-ds'
-  | 'general-distributed-system'
-  | 'general-lingshui-integral-field'
-  | 'general-lingshui-discrete'
-  | 'general-lingshui-ds'
-  | 'general-lingshui-logic'
-  | 'general-lingshui-compiler'
-  | 'general-lingshui-network'
-  | 'general-lingshui-arch'
-  | 'general-lingshui-physics-exp'
-  | 'japanese1-workbook'
-  | 'calculus1-final'
-  | 'calculus1-midterm-supp'
-  | 'calculus2-midterm'
-  | 'calculus2-final'
-  | 'calculus2-exercise'
-  | 'calculus2-mooc'
-  | 'general-lingshui-circuit-analog'
+/**
+ * 题库分类标识。联合类型的成员由课程清单（src/config/manifest.json）生成，
+ * 不要在这里手加：往清单里加一份题库，再跑生成器即可。
+ * 本文件其余接口（题目、作答、统计等）与清单无关，照常手写维护。
+ */
+export type { Category } from '../config/generated/category-types.generated'
+import type { Category } from '../config/generated/category-types.generated'
 export interface SubBankMeta {
   key: string
   name: string
@@ -168,6 +56,10 @@ export interface Question {
 export interface Attempt {
   category?: Category
   id?: number
+  /** 跨设备唯一标识：v4 起新建记录自动生成，老数据由迁移补齐 */
+  uuid: string
+  /** 最近一次写入时间：同步合并的比较口径 */
+  updatedAt: string
   questionId: string
   sessionId: string
   selectedKey: string
@@ -180,6 +72,8 @@ export interface Attempt {
 
 export interface QuestionStats {
   questionId: string
+  /** 最近一次写入时间：同步合并的比较口径 */
+  updatedAt: string
   attemptCount: number
   correctCount: number
   wrongCount: number
@@ -193,6 +87,8 @@ export interface QuestionStats {
 
 export interface TagStats {
   tag: string
+  /** 最近一次写入时间：同步合并的比较口径 */
+  updatedAt: string
   attemptCount: number
   correctCount: number
   wrongCount: number
@@ -200,6 +96,10 @@ export interface TagStats {
 
 export interface Session {
   id?: number
+  /** 跨设备唯一标识：v4 起新建记录自动生成，老数据由迁移补齐 */
+  uuid: string
+  /** 最近一次写入时间：同步合并的比较口径 */
+  updatedAt: string
   mode: string
   totalQuestions: number
   correctCount: number

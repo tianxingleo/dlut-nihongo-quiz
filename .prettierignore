@@ -9,3 +9,6 @@ repomix-output.xml
 *.yml
 # 一次性调试脚本归档目录，不参与格式检查与 CI
 scripts/debug
+# 课程清单的构建产物：由 scripts/build/generate-config.ts 生成，不要手改，也不要格式化
+#（格式化会破坏 --check 的字节比对；改清单后跑生成器即可）
+src/config/generated/

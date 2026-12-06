@@ -1,0 +1,2513 @@
+{
+  "$schema": "./manifest.schema.json",
+  "$comment": "站上全部课程的唯一数据源：改这里，然后跑 npx tsx scripts/build/generate-config.ts。courses 顺序即展示顺序（按阶段分段，同阶段按类别成段）；papers 顺序即卡片顺序。范围筛选的收录规则：语法/助词题看答案考查的语法点（第44–50课新语法，或题面是第44–50课作业、习题集、课堂测试的原句、同型句），单词题看 headword 是否出自第44–50课单词表。",
+  "version": 1,
+  "idPrefixFallback": "japanese2",
+  "aliases": {
+    "sophomore-japanese-ruanguo": "jp-3",
+    "sophomore-arch": "computer-organization",
+    "sophomore-os-ruanguo": "sophomore-os",
+    "sophomore-network-ruanguo": "sophomore-network",
+    "sophomore-db-ruanguo": "sophomore-db",
+    "sophomore-discrete-ruanguo": "sophomore-discrete-2",
+    "sophomore-prob-ruanguo": "sophomore-prob",
+    "sophomore-physics-ruanguo": "sophomore-physics-a2"
+  },
+  "courses": [
+    {
+      "key": "digital-circuit",
+      "name": "数字电路（软国）",
+      "icon": "电",
+      "stage": "freshman",
+      "kind": "major",
+      "track": "hardware",
+      "papers": [
+        {
+          "key": "freshman-digital-ruanguo",
+          "short": "数字电路（软国）",
+          "long": "数字电路（软国）",
+          "desc": "2 套题 · 46 题 · 按卷选题单",
+          "icon": "电",
+          "bankFile": "banks/freshman/freshman-digital-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ],
+      "notes": [
+        {
+          "label": "英文术语整理",
+          "route": "/digital-circuit-notes",
+          "icon": "电"
+        }
+      ]
+    },
+    {
+      "key": "freshman-analog-digital",
+      "name": "模拟与数字电路（软院）",
+      "icon": "模",
+      "stage": "freshman",
+      "kind": "major",
+      "track": "hardware",
+      "papers": [
+        {
+          "key": "freshman-analog-digital",
+          "short": "模拟与数字电路（软院）",
+          "long": "模拟与数字电路（软院）",
+          "desc": "8 套题 · 96 题 · 按卷选题单",
+          "icon": "模",
+          "bankFile": "banks/freshman/freshman-analog-digital-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "math",
+      "name": "微积分1",
+      "icon": "微",
+      "desc": "2010–2017 期中合集 · 2018/2019/2024/2025 期中 · 2020–2025 期末",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "calculus1-1",
+          "short": "2010—2017年期中试卷合集",
+          "long": "微积分1 · 2010—2017年期中试卷合集",
+          "desc": "按原卷核对 · 含计算与证明题",
+          "icon": "微",
+          "bankFile": "calculus1-1-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按年份与原卷顺序整理；证明题请先独立作答，再对照解析。",
+          "noShuffle": true
+        },
+        {
+          "key": "math-2018-midterm",
+          "short": "2018年期中 A卷",
+          "long": "微积分1 · 2018年期中 A卷",
+          "desc": "按原卷核对 · 含计算与证明题",
+          "icon": "微",
+          "bankFile": "math-2018-midterm-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按年份与原卷顺序整理；证明题请先独立作答，再对照解析。",
+          "noShuffle": true
+        },
+        {
+          "key": "2019-a-7",
+          "short": "2019年期中 A卷",
+          "long": "微积分1 · 2019年期中 A卷",
+          "desc": "按原卷核对 · 含计算与证明题",
+          "icon": "微",
+          "bankFile": "2019-a-7-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按年份与原卷顺序整理；证明题请先独立作答，再对照解析。",
+          "noShuffle": true
+        },
+        {
+          "key": "calculus1-8",
+          "short": "2024年期中 A卷",
+          "long": "微积分1 · 2024年期中 A卷",
+          "desc": "按原卷核对 · 含计算与证明题",
+          "icon": "微",
+          "bankFile": "calculus1-8-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按年份与原卷顺序整理；证明题请先独立作答，再对照解析。",
+          "noShuffle": true
+        },
+        {
+          "key": "calculus1-9",
+          "short": "2025年期中 A卷",
+          "long": "微积分1 · 2025年期中 A卷",
+          "desc": "按原卷核对 · 含计算与证明题",
+          "icon": "微",
+          "bankFile": "calculus1-9-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按年份与原卷顺序整理；证明题请先独立作答，再对照解析。",
+          "noShuffle": true
+        },
+        {
+          "key": "calculus1-final",
+          "short": "2020–2025 年期末合集",
+          "long": "微积分1 · 2020–2025 年期末合集",
+          "desc": "按原卷核对 · 含计算与证明题",
+          "icon": "微",
+          "bankFile": "calculus1-final-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按年份与原卷顺序整理；证明题请先独立作答，再对照解析。",
+          "noShuffle": true
+        },
+        {
+          "key": "calculus1-midterm-supp",
+          "short": "期中差异补遗",
+          "long": "微积分1 · 期中差异补遗",
+          "desc": "2019 工数差异 3 题 · 按原卷核对",
+          "icon": "微",
+          "bankFile": "calculus1-midterm-supp-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按年份与原卷顺序整理；证明题请先独立作答，再对照解析。",
+          "noShuffle": true
+        }
+      ]
+    },
+    {
+      "key": "calculus2",
+      "name": "微积分2",
+      "icon": "积",
+      "desc": "2024 春过程考 2 套 · 期中/期末/习题/慕课 · 第 1–18 课核心笔记",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "math-1",
+          "short": "春季过程考 · 卷一",
+          "long": "春季过程考 · 卷一",
+          "desc": "16题 · 双路 OCR 校对 · AI 解析 16 题",
+          "icon": "组",
+          "bankFile": "math-1-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。",
+          "noShuffle": true
+        },
+        {
+          "key": "math-2",
+          "short": "春季过程考 · 卷二",
+          "long": "春季过程考 · 卷二",
+          "desc": "16题 · 双路 OCR 校对 · AI 解析 16 题",
+          "icon": "组",
+          "bankFile": "math-2-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。",
+          "noShuffle": true
+        },
+        {
+          "key": "calculus2-midterm",
+          "short": "历年期中",
+          "long": "微积分2 · 历年期中",
+          "desc": "按原卷核对 · 含计算与证明题",
+          "icon": "积",
+          "bankFile": "calculus2-midterm-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按年份与原卷顺序整理；证明题请先独立作答，再对照解析。",
+          "noShuffle": true
+        },
+        {
+          "key": "calculus2-final",
+          "short": "历年期末",
+          "long": "微积分2 · 历年期末",
+          "desc": "按原卷核对 · 含计算与证明题",
+          "icon": "积",
+          "bankFile": "calculus2-final-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按年份与原卷顺序整理；证明题请先独立作答，再对照解析。",
+          "noShuffle": true
+        },
+        {
+          "key": "calculus2-exercise",
+          "short": "习题课精选",
+          "long": "微积分2 · 习题课精选",
+          "desc": "习题课讲义精选 · 含计算题",
+          "icon": "积",
+          "bankFile": "calculus2-exercise-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按来源顺序整理；计算题请先独立作答，再对照解析。",
+          "noShuffle": true
+        },
+        {
+          "key": "calculus2-mooc",
+          "short": "慕课单元测验",
+          "long": "微积分2 · 慕课单元测验",
+          "desc": "慕课单元测验精选 · 含计算题",
+          "icon": "积",
+          "bankFile": "calculus2-mooc-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按来源顺序整理；计算题请先独立作答，再对照解析。",
+          "noShuffle": true
+        }
+      ],
+      "notes": [
+        {
+          "label": "核心笔记",
+          "route": "/calculus-notes",
+          "icon": "∫"
+        }
+      ]
+    },
+    {
+      "key": "physics1",
+      "name": "大学物理1",
+      "icon": "物",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "freshman-physics-a1",
+          "short": "期末真题（2023-2025）",
+          "long": "大学物理A1",
+          "desc": "10 套题 · 205 题 · 按卷选题单",
+          "icon": "物",
+          "bankFile": "banks/freshman/freshman-physics-a1-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ],
+      "notes": [
+        {
+          "label": "期末复习笔记",
+          "route": "/physics-notes",
+          "icon": "物"
+        }
+      ]
+    },
+    {
+      "key": "freshman-circuit",
+      "name": "电路理论",
+      "icon": "路",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "freshman-circuit",
+          "short": "电路理论",
+          "long": "电路理论",
+          "desc": "4 套题 · 80 题 · 待复核 7 · 按卷选题单",
+          "icon": "路",
+          "bankFile": "banks/freshman/freshman-circuit-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "freshman-discrete-1",
+      "name": "离散数学1",
+      "icon": "离",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "freshman-discrete-1",
+          "short": "离散数学1",
+          "long": "离散数学1",
+          "desc": "6 套题 · 189 题 · 待复核 45 · 按卷选题单",
+          "icon": "离",
+          "bankFile": "banks/freshman/freshman-discrete-1-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "freshman-linear-algebra",
+      "name": "线性代数与解析几何",
+      "icon": "线",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "freshman-linear-algebra",
+          "short": "线性代数与解析几何",
+          "long": "线性代数与解析几何",
+          "desc": "26 套题 · 1074 题 · 按卷选题单",
+          "icon": "线",
+          "bankFile": "banks/freshman/freshman-linear-algebra-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "freshman-complex-function",
+      "name": "复变函数与积分变换",
+      "icon": "复",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "freshman-complex-function",
+          "short": "复变函数与积分变换",
+          "long": "复变函数与积分变换",
+          "desc": "9 套题 · 181 题 · 按卷选题单",
+          "icon": "复",
+          "bankFile": "banks/freshman/freshman-complex-function-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "freshman-ai-intro",
+      "name": "人工智能概论",
+      "icon": "智",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "freshman-ai-intro",
+          "short": "人工智能概论",
+          "long": "人工智能概论",
+          "desc": "4 套题 · 400 题 · 按卷选题单",
+          "icon": "智",
+          "bankFile": "banks/freshman/freshman-ai-intro-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "freshman-smart-hardware",
+      "name": "智能硬件设计基础",
+      "icon": "硬",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "freshman-smart-hardware",
+          "short": "智能硬件设计基础",
+          "long": "智能硬件设计基础",
+          "desc": "6 套题 · 75 题 · 按卷选题单",
+          "icon": "硬",
+          "bankFile": "banks/freshman/freshman-smart-hardware-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "freshman-chemistry",
+      "name": "普通化学",
+      "icon": "化",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "freshman-chemistry",
+          "short": "普通化学",
+          "long": "普通化学",
+          "desc": "2 套题 · 81 题 · 按卷选题单",
+          "icon": "化",
+          "bankFile": "banks/freshman/freshman-chemistry-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "freshman-thermology",
+      "name": "热学",
+      "icon": "热",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "freshman-thermology",
+          "short": "热学",
+          "long": "热学",
+          "desc": "2 套题 · 28 题 · 按卷选题单",
+          "icon": "热",
+          "bankFile": "banks/freshman/freshman-thermology-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "freshman-ic-intro",
+      "name": "集成电路导论",
+      "icon": "芯",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "freshman-ic-intro",
+          "short": "集成电路导论",
+          "long": "集成电路导论",
+          "desc": "4 套题 · 348 题 · 按卷选题单",
+          "icon": "芯",
+          "bankFile": "banks/freshman/freshman-ic-intro-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "freshman-c-programming",
+      "name": "程序设计基础与C程序设计",
+      "icon": "C",
+      "stage": "freshman",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "freshman-c-programming",
+          "short": "C程序设计",
+          "long": "程序设计基础与C程序设计",
+          "desc": "2 套题 · 11 题 · 按卷选题单",
+          "icon": "C",
+          "bankFile": "banks/freshman/freshman-c-programming-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "japanese1",
+      "name": "综合日语1（软国）",
+      "icon": "日",
+      "desc": "单词 · 期中与期末范围 · 标准习题集",
+      "stage": "freshman",
+      "kind": "language",
+      "papers": [
+        {
+          "key": "japanese1-midterm",
+          "short": "期中范围（1—7课）",
+          "long": "综合日语1 · 期中单词",
+          "desc": "汉字与假名互选 · 日中互译",
+          "icon": "日",
+          "bankFile": "japanese1-midterm-question-bank.json",
+          "groupViewTitle": "词汇类型",
+          "groupViewHint": "按词汇类型整理；原资料未按课次排列。"
+        },
+        {
+          "key": "japanese1-final",
+          "short": "期末范围（7—15课）",
+          "long": "综合日语1 · 期末单词",
+          "desc": "汉字与假名互选 · 日中互译",
+          "icon": "日",
+          "bankFile": "japanese1-final-question-bank.json",
+          "groupViewTitle": "词汇类型",
+          "groupViewHint": "按词汇类型整理；原资料未按课次排列。"
+        },
+        {
+          "key": "japanese1-workbook",
+          "short": "标准习题集",
+          "long": "综合日语1（软国）习题集",
+          "desc": "2 套题 · 124 题 · 按卷选题单",
+          "icon": "日",
+          "bankFile": "banks/freshman/japanese1-workbook-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ],
+      "groups": [
+        {
+          "key": "words",
+          "name": "单词",
+          "papers": ["japanese1-midterm", "japanese1-final"]
+        },
+        {
+          "key": "workbook",
+          "name": "习题集",
+          "papers": ["japanese1-workbook"]
+        }
+      ]
+    },
+    {
+      "key": "japanese2-exams",
+      "name": "综合日语2（软国）",
+      "icon": "日",
+      "desc": "单词 · 语法（学习通99题 + 2021/2024 真题）",
+      "stage": "freshman",
+      "kind": "language",
+      "papers": [
+        {
+          "key": "japanese2",
+          "short": "日语",
+          "long": "综合日语2",
+          "desc": "单词 · 语法（学习通99题 + 2021/2024 真题）",
+          "icon": "日",
+          "bankFile": "japanese2-question-bank.json",
+          "subBanks": [
+            {
+              "key": "word",
+              "name": "单词",
+              "desc": "汉字 ↔ 假名互选 · 课次标签分组",
+              "groupOrder": ["w26", "w27", "w28", "w32", "w33", "w35", "w36"],
+              "groupViewTitle": "课次"
+            },
+            {
+              "key": "grammar-textbook",
+              "name": "学习通99题",
+              "desc": "大家的日语第26–36课 · 语法点辨析与填空",
+              "groupOrder": ["g01", "g02", "g03", "g04", "g05", "g06", "g07", "g08", "g09", "g10"],
+              "groupViewTitle": "学习通 · 题组"
+            },
+            {
+              "key": "grammar-2021",
+              "name": "2021年真题",
+              "desc": "79题 · 汉字读音/词汇/语法综合",
+              "groupOrder": ["g11"],
+              "requireUnlock": true,
+              "groupViewTitle": "2021真题"
+            },
+            {
+              "key": "grammar-2024",
+              "name": "2024年真题",
+              "desc": "8大题组 · 读音/汉字/词汇/语法/阅读",
+              "groupOrder": ["g21", "g22", "g23", "g24", "g25", "g26", "g27", "g28"],
+              "requireUnlock": true,
+              "groupViewTitle": "2024真题 · 题型"
+            }
+          ],
+          "sidebarLeaves": [
+            {
+              "key": "jp2-word",
+              "label": "单词",
+              "subBank": "word"
+            },
+            {
+              "key": "jp2-grammar",
+              "label": "语法",
+              "subBank": null
+            }
+          ]
+        },
+        {
+          "key": "jp1-mid24",
+          "short": "2024年期中",
+          "long": "综合日语2 · 2024年期中（A卷）",
+          "desc": "原卷95题 · 收录91题 · 4题待核对 · 非官方答案",
+          "icon": "日",
+          "bankFile": "jp1-mid24-question-bank.json",
+          "groupViewTitle": "整卷",
+          "groupViewHint": "按原卷题号排列；第3、4、78、88题暂不自动判分，见校对说明。",
+          "noShuffle": true
+        }
+      ],
+      "notes": [
+        {
+          "label": "核心语法整理",
+          "route": "/grammar-notes",
+          "icon": "文",
+          "requireUnlock": true
+        }
+      ]
+    },
+    {
+      "key": "listening-speaking",
+      "name": "日语听说进阶",
+      "icon": "听",
+      "stage": "freshman",
+      "kind": "language",
+      "papers": [],
+      "notes": [
+        {
+          "label": "单词表",
+          "route": "/listening-speaking-notes",
+          "icon": "听"
+        }
+      ]
+    },
+    {
+      "key": "freshman-english-1",
+      "name": "大学英语1",
+      "icon": "英",
+      "stage": "freshman",
+      "kind": "language",
+      "papers": [
+        {
+          "key": "freshman-english-1",
+          "short": "大学英语1",
+          "long": "大学英语1",
+          "desc": "2 套题 · 80 题 · 按卷选题单",
+          "icon": "英",
+          "bankFile": "banks/freshman/freshman-english-1-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "freshman-english-2",
+      "name": "大学英语2",
+      "icon": "语",
+      "stage": "freshman",
+      "kind": "language",
+      "papers": [
+        {
+          "key": "freshman-english-2",
+          "short": "大学英语2",
+          "long": "大学英语2",
+          "desc": "3 套题 · 90 题 · 按卷选题单",
+          "icon": "语",
+          "bankFile": "banks/freshman/freshman-english-2-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "military",
+      "name": "军事理论",
+      "icon": "军",
+      "stage": "freshman",
+      "kind": "ideology",
+      "papers": [
+        {
+          "key": "military",
+          "short": "军事理论",
+          "long": "军事理论",
+          "desc": "22个刷题单 · 按章节/按优先级 · 必考核心标注",
+          "icon": "军",
+          "bankFile": "military-question-bank.json",
+          "groupOrder": [
+            "military-ch1",
+            "military-ch2",
+            "military-ch3",
+            "military-ch4",
+            "military-ch5",
+            "military-ch6",
+            "military-ch7",
+            "military-ch8",
+            "military-ch9",
+            "military-ch10",
+            "military-ch11",
+            "military-ch12",
+            "military-ch13",
+            "military-ch14",
+            "military-ch15",
+            "military-ch16",
+            "military-ch17",
+            "military-ch18",
+            "military-p1",
+            "military-p2",
+            "military-p3",
+            "military-p4"
+          ],
+          "groupViewTitle": "刷题单（按章节 / 按优先级）",
+          "groupViewHint": "每单独立计分。「按章节」组与「按优先级」组共享同一批题目；P1 必考核心建议先刷。",
+          "noShuffle": true,
+          "idPrefixes": ["mil"]
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "name": "中国近现代史纲要",
+      "icon": "史",
+      "stage": "freshman",
+      "kind": "ideology",
+      "papers": [
+        {
+          "key": "history",
+          "short": "近代史",
+          "long": "中国近现代史",
+          "desc": "12个刷题单 · 单选/多选/判断 · 机考模拟",
+          "icon": "史",
+          "bankFile": "history-question-bank.json",
+          "groupOrder": [
+            "hist-d",
+            "t0",
+            "t1",
+            "t2",
+            "t3",
+            "t5-1",
+            "t5-2",
+            "t5-3",
+            "t5-4",
+            "hist-a",
+            "hist-b",
+            "hist-c"
+          ],
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "每单独立计分，互不影响。机考模拟按试卷拆成 4 个独立组。",
+          "noShuffle": true,
+          "idPrefixes": ["hist"]
+        }
+      ]
+    },
+    {
+      "key": "sophomore-os",
+      "name": "操作系统",
+      "icon": "操",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "software",
+      "papers": [
+        {
+          "key": "sophomore-os-ruanguo",
+          "short": "操作系统（软国）",
+          "long": "大二 · 操作系统（软国）",
+          "desc": "5 套题 · 292 题 · 按卷选题单",
+          "icon": "操",
+          "bankFile": "banks/sophomore/sophomore-os-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        },
+        {
+          "key": "sophomore-os",
+          "short": "操作系统",
+          "long": "大二 · 操作系统",
+          "desc": "4 套题 · 78 题 · 按卷选题单",
+          "icon": "操",
+          "bankFile": "banks/sophomore/sophomore-os-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-network",
+      "name": "计算机网络",
+      "icon": "网",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "software",
+      "papers": [
+        {
+          "key": "sophomore-network-ruanguo",
+          "short": "计算机网络（软国）",
+          "long": "大二 · 计算机网络（软国）",
+          "desc": "4 套题 · 169 题 · 按卷选题单",
+          "icon": "网",
+          "bankFile": "banks/sophomore/sophomore-network-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        },
+        {
+          "key": "sophomore-network",
+          "short": "计算机网络",
+          "long": "大二 · 计算机网络",
+          "desc": "1 套题 · 19 题 · 按卷选题单",
+          "icon": "网",
+          "bankFile": "banks/sophomore/sophomore-network-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-db",
+      "name": "数据库系统",
+      "icon": "库",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "software",
+      "papers": [
+        {
+          "key": "sophomore-db-ruanguo",
+          "short": "数据库系统（软国）",
+          "long": "大二 · 数据库系统（软国）",
+          "desc": "2 套题 · 50 题 · 按卷选题单",
+          "icon": "库",
+          "bankFile": "banks/sophomore/sophomore-db-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        },
+        {
+          "key": "sophomore-db",
+          "short": "数据库系统",
+          "long": "大二 · 数据库系统",
+          "desc": "8 套题 · 162 题 · 按卷选题单",
+          "icon": "库",
+          "bankFile": "banks/sophomore/sophomore-db-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-ds",
+      "name": "数据结构与算法",
+      "icon": "数",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "software",
+      "papers": [
+        {
+          "key": "sophomore-ds",
+          "short": "数据结构与算法",
+          "long": "大二 · 数据结构与算法",
+          "desc": "2 套题 · 39 题 · 按卷选题单",
+          "icon": "数",
+          "bankFile": "banks/sophomore/sophomore-ds-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-se-ruanguo",
+      "name": "软件工程（软国）",
+      "icon": "软",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "software",
+      "papers": [
+        {
+          "key": "sophomore-se-ruanguo",
+          "short": "软件工程（软国）",
+          "long": "大二 · 软件工程（软国）",
+          "desc": "4 套题 · 246 题 · 按卷选题单",
+          "icon": "软",
+          "bankFile": "banks/sophomore/sophomore-se-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-java",
+      "name": "Java高级编程与应用",
+      "icon": "J",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "software",
+      "papers": [
+        {
+          "key": "sophomore-java",
+          "short": "Java高级编程与应用",
+          "long": "大二 · Java高级编程与应用",
+          "desc": "4 套题 · 270 题 · 按卷选题单",
+          "icon": "J",
+          "bankFile": "banks/sophomore/sophomore-java-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "computer-organization",
+      "name": "计算机组成与结构（软国）",
+      "icon": "组",
+      "desc": "2021/2024 期末 · C 卷 · 期中合集 · 历年真题与习题集",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "hardware",
+      "papers": [
+        {
+          "key": "computer-2021-final",
+          "short": "2021期末",
+          "long": "计算机组成 · 2021期末",
+          "desc": "按原卷拆分题单 · 答案与解析",
+          "icon": "组",
+          "bankFile": "computer-2021-final-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "按原卷大题分组，支持顺序、随机与错题复习。",
+          "noShuffle": true
+        },
+        {
+          "key": "computer-2024-final",
+          "short": "2024期末（部分试卷）",
+          "long": "计算机组成 · 2024期末（部分试卷）",
+          "desc": "按原卷拆分题单 · 答案与解析",
+          "icon": "组",
+          "bankFile": "computer-2024-final-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "按原卷大题分组，支持顺序、随机与错题复习。",
+          "noShuffle": true
+        },
+        {
+          "key": "computer-c-exam",
+          "short": "C卷（日期待核对）",
+          "long": "计算机组成 · C卷（日期待核对）",
+          "desc": "按原卷拆分题单 · 答案与解析",
+          "icon": "组",
+          "bankFile": "computer-c-exam-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "按原卷大题分组，支持顺序、随机与错题复习。",
+          "noShuffle": true
+        },
+        {
+          "key": "computer-midterms",
+          "short": "期中三年合集",
+          "long": "计算机组成 · 期中三年合集",
+          "desc": "按原卷拆分题单 · 答案与解析",
+          "icon": "组",
+          "bankFile": "computer-midterms-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "按原卷大题分组，支持顺序、随机与错题复习。",
+          "noShuffle": true
+        },
+        {
+          "key": "computer-2026-midterm",
+          "short": "2026年试卷",
+          "long": "计算机组织与结构（软国）2026年",
+          "desc": "41题 · 双路 OCR 校对 · AI 解析 39 题",
+          "icon": "组",
+          "bankFile": "computer-2026-midterm-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。",
+          "noShuffle": true
+        },
+        {
+          "key": "sophomore-arch-ruanguo",
+          "short": "历年真题与习题集",
+          "long": "大二 · 计算机组成与结构（软国）",
+          "desc": "7 套题 · 443 题 · 按卷选题单",
+          "icon": "组",
+          "bankFile": "banks/sophomore/sophomore-arch-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        },
+        {
+          "key": "sophomore-arch",
+          "short": "计算机组织与结构",
+          "long": "大二 · 计算机组织与结构",
+          "desc": "4 套题 · 106 题 · 按卷选题单",
+          "icon": "组",
+          "bankFile": "banks/sophomore/sophomore-arch-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-analog",
+      "name": "模拟电路",
+      "icon": "模",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "hardware",
+      "papers": [
+        {
+          "key": "sophomore-analog",
+          "short": "模拟电路",
+          "long": "大二 · 模拟电路",
+          "desc": "5 套题 · 124 题 · 按卷选题单",
+          "icon": "模",
+          "bankFile": "banks/sophomore/sophomore-analog-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-digital",
+      "name": "数字电路与系统",
+      "icon": "数",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "hardware",
+      "papers": [
+        {
+          "key": "sophomore-digital",
+          "short": "数字电路与系统",
+          "long": "大二 · 数字电路与系统",
+          "desc": "4 套题 · 52 题 · 按卷选题单",
+          "icon": "数",
+          "bankFile": "banks/sophomore/sophomore-digital-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-semiconductor",
+      "name": "半导体物理",
+      "icon": "半",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "hardware",
+      "papers": [
+        {
+          "key": "sophomore-semiconductor",
+          "short": "半导体物理",
+          "long": "大二 · 半导体物理",
+          "desc": "10 套题 · 187 题 · 按卷选题单",
+          "icon": "半",
+          "bankFile": "banks/sophomore/sophomore-semiconductor-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-microfab",
+      "name": "微电子工艺",
+      "icon": "工",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "hardware",
+      "papers": [
+        {
+          "key": "sophomore-microfab",
+          "short": "微电子工艺",
+          "long": "大二 · 微电子工艺",
+          "desc": "1 套题 · 22 题 · 按卷选题单",
+          "icon": "工",
+          "bankFile": "banks/sophomore/sophomore-microfab-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-ic-env",
+      "name": "集成电路工艺与环境",
+      "icon": "集",
+      "stage": "sophomore",
+      "kind": "major",
+      "track": "hardware",
+      "papers": [
+        {
+          "key": "sophomore-ic-env",
+          "short": "集成电路工艺与环境",
+          "long": "大二 · 集成电路工艺与环境",
+          "desc": "1 套题 · 13 题 · 按卷选题单",
+          "icon": "集",
+          "bankFile": "banks/sophomore/sophomore-ic-env-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-discrete-2",
+      "name": "离散数学2",
+      "icon": "离",
+      "stage": "sophomore",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "sophomore-discrete-ruanguo",
+          "short": "离散数学（软国）",
+          "long": "大二 · 离散数学（软国）",
+          "desc": "3 套题 · 98 题 · 按卷选题单",
+          "icon": "离",
+          "bankFile": "banks/sophomore/sophomore-discrete-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        },
+        {
+          "key": "sophomore-discrete-2",
+          "short": "离散数学2",
+          "long": "大二 · 离散数学2",
+          "desc": "16 套题 · 358 题 · 按卷选题单",
+          "icon": "离",
+          "bankFile": "banks/sophomore/sophomore-discrete-2-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-prob",
+      "name": "概率论与数理统计",
+      "icon": "概",
+      "stage": "sophomore",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "sophomore-prob-ruanguo",
+          "short": "概率与统计（软国）",
+          "long": "大二 · 概率与统计（软国）",
+          "desc": "18 套题 · 169 题 · 按卷选题单",
+          "icon": "概",
+          "bankFile": "banks/sophomore/sophomore-prob-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        },
+        {
+          "key": "sophomore-prob",
+          "short": "概率论与数理统计",
+          "long": "大二 · 概率论与数理统计",
+          "desc": "17 套题 · 268 题 · 按卷选题单",
+          "icon": "概",
+          "bankFile": "banks/sophomore/sophomore-prob-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-numerical-ruanguo",
+      "name": "数值分析（软国）",
+      "icon": "值",
+      "stage": "sophomore",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "sophomore-numerical-ruanguo",
+          "short": "数值分析（软国）",
+          "long": "大二 · 数值分析（软国）",
+          "desc": "3 套题 · 41 题 · 按卷选题单",
+          "icon": "值",
+          "bankFile": "banks/sophomore/sophomore-numerical-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-mathphys-ruanguo",
+      "name": "数学物理方法（软国）",
+      "icon": "数",
+      "stage": "sophomore",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "sophomore-mathphys-ruanguo",
+          "short": "数学物理方法（软国）",
+          "long": "大二 · 数学物理方法（软国）",
+          "desc": "9 套题 · 78 题 · 按卷选题单",
+          "icon": "数",
+          "bankFile": "banks/sophomore/sophomore-mathphys-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-math-cs",
+      "name": "计算机数学基础",
+      "icon": "基",
+      "stage": "sophomore",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "sophomore-math-cs",
+          "short": "计算机数学基础",
+          "long": "大二 · 计算机数学基础",
+          "desc": "5 套题 · 108 题 · 按卷选题单",
+          "icon": "基",
+          "bankFile": "banks/sophomore/sophomore-math-cs-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-physics-a2",
+      "name": "大学物理A2",
+      "icon": "物",
+      "stage": "sophomore",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "sophomore-physics-ruanguo",
+          "short": "大学物理（软国）",
+          "long": "大二 · 大学物理（软国）",
+          "desc": "11 套题 · 144 题 · 按卷选题单",
+          "icon": "物",
+          "bankFile": "banks/sophomore/sophomore-physics-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        },
+        {
+          "key": "sophomore-physics-a2",
+          "short": "大学物理A2",
+          "long": "大二 · 大学物理A2",
+          "desc": "8 套题 · 699 题 · 按卷选题单",
+          "icon": "物",
+          "bankFile": "banks/sophomore/sophomore-physics-a2-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-solid",
+      "name": "固体物理",
+      "icon": "固",
+      "stage": "sophomore",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "sophomore-solid",
+          "short": "固体物理",
+          "long": "大二 · 固体物理",
+          "desc": "2 套题 · 50 题 · 按卷选题单",
+          "icon": "固",
+          "bankFile": "banks/sophomore/sophomore-solid-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-thermo",
+      "name": "热力学与统计物理",
+      "icon": "热",
+      "stage": "sophomore",
+      "kind": "basic",
+      "papers": [
+        {
+          "key": "sophomore-thermo",
+          "short": "热力学与统计物理",
+          "long": "大二 · 热力学与统计物理",
+          "desc": "8 套题 · 253 题 · 按卷选题单",
+          "icon": "热",
+          "bankFile": "banks/sophomore/sophomore-thermo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "jp-3",
+      "name": "综合日语3（软国）",
+      "icon": "日",
+      "desc": "单词 · 期末单词 · 习题集 · 学习通作业与测试 · 2022/2024 期末",
+      "stage": "sophomore",
+      "kind": "language",
+      "papers": [
+        {
+          "key": "japanese3",
+          "short": "单词（第37–43课）",
+          "long": "综合日语3",
+          "desc": "第37–43课单词 · 汉字与假名互选",
+          "icon": "日",
+          "bankFile": "japanese3-question-bank.json",
+          "groupOrder": ["w37", "w38", "w39", "w40", "w41", "w42", "w43"],
+          "groupViewTitle": "课次"
+        },
+        {
+          "key": "japanese3-final-vocabulary",
+          "short": "期末单词（第44–50课，自编）",
+          "long": "综合日语3 · 期末单词（第44–50课，自编）",
+          "desc": "168题 · 根据教材单词表自编 · 读音与汉字书写",
+          "icon": "词",
+          "bankFile": "japanese3-final-vocabulary-question-bank.json",
+          "groupOrder": [
+            "lesson-44",
+            "lesson-45",
+            "lesson-46",
+            "lesson-47",
+            "lesson-48",
+            "lesson-49",
+            "lesson-50"
+          ],
+          "groupViewTitle": "按课练习"
+        },
+        {
+          "key": "jp-3-2022",
+          "short": "期末 2022",
+          "long": "期末 2022",
+          "desc": "79题 · 人工校对 · 按原卷大题分10组",
+          "icon": "组",
+          "bankFile": "jp-3-2022-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "按原卷大题分题单；阅读文章已复制到每道小题的题干上方。",
+          "scopeFilters": [
+            {
+              "key": "final-44-50",
+              "label": "44–50课",
+              "desc": "考察期末范围的题目：语法看答案考点，单词看出自哪一课单词表",
+              "questionIds": [
+                "jp-3-2022-q017",
+                "jp-3-2022-q021",
+                "jp-3-2022-q022",
+                "jp-3-2022-q023",
+                "jp-3-2022-q024",
+                "jp-3-2022-q046",
+                "jp-3-2022-q047",
+                "jp-3-2022-q048",
+                "jp-3-2022-q049",
+                "jp-3-2022-q050",
+                "jp-3-2022-q053",
+                "jp-3-2022-q057",
+                "jp-3-2022-q060",
+                "jp-3-2022-q061",
+                "jp-3-2022-q066",
+                "jp-3-2022-q070",
+                "jp-3-2022-q073",
+                "jp-3-2022-q074",
+                "jp-3-2022-q076",
+                "jp-3-2022-q078",
+                "jp-3-2022-q079",
+                "jp-3-2022-q080",
+                "jp-3-2022-q086"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "jp-3-2024",
+          "short": "期末 2024",
+          "long": "期末 2024",
+          "desc": "80题 · 人工校对 · 按原卷大题分10组",
+          "icon": "组",
+          "bankFile": "jp-3-2024-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "按原卷大题分题单；阅读文章已复制到每道小题的题干上方。",
+          "scopeFilters": [
+            {
+              "key": "final-44-50",
+              "label": "44–50课",
+              "desc": "考察期末范围的题目：语法看答案考点，单词看出自哪一课单词表",
+              "questionIds": [
+                "jp-3-2024-q007",
+                "jp-3-2024-q008",
+                "jp-3-2024-q011",
+                "jp-3-2024-q014",
+                "jp-3-2024-q022",
+                "jp-3-2024-q023",
+                "jp-3-2024-q027",
+                "jp-3-2024-q049",
+                "jp-3-2024-q050",
+                "jp-3-2024-q051",
+                "jp-3-2024-q058",
+                "jp-3-2024-q060",
+                "jp-3-2024-q062",
+                "jp-3-2024-q063",
+                "jp-3-2024-q064",
+                "jp-3-2024-q065",
+                "jp-3-2024-q066",
+                "jp-3-2024-q067",
+                "jp-3-2024-q068",
+                "jp-3-2024-q069",
+                "jp-3-2024-q070",
+                "jp-3-2024-q071",
+                "jp-3-2024-q072",
+                "jp-3-2024-q074",
+                "jp-3-2024-q075",
+                "jp-3-2024-q076",
+                "jp-3-2024-q079",
+                "jp-3-2024-q082",
+                "jp-3-2024-q083",
+                "jp-3-2024-q084"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "jp-3",
+          "short": "学习通期中",
+          "long": "学习通期中",
+          "desc": "63题 · 双路 OCR 校对 · AI 解析 63 题",
+          "icon": "组",
+          "bankFile": "jp-3-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。"
+        },
+        {
+          "key": "japanese3-workbook",
+          "short": "习题集",
+          "long": "综合日语3 · 习题集",
+          "desc": "316题 · 第44–50课、复习（43～50课）、复习（26～50课）",
+          "icon": "文",
+          "bankFile": "japanese3-workbook-question-bank.json",
+          "groupOrder": [
+            "lesson-44",
+            "lesson-45",
+            "lesson-46",
+            "lesson-47",
+            "lesson-48",
+            "lesson-49",
+            "lesson-50",
+            "review-43",
+            "review-26"
+          ],
+          "groupViewTitle": "按课和复习单元练习",
+          "groupViewHint": "对应原书第45–66页，判分采用数字化整理稿中的参考答案。",
+          "noShuffle": true,
+          "scopeFilters": [
+            {
+              "key": "grammar-44-50",
+              "label": "第44–50课范围",
+              "desc": "按实际考点筛选分课题与复习题",
+              "questionIds": [
+                "japanese3-workbook-lesson-44-1-1",
+                "japanese3-workbook-lesson-44-1-2",
+                "japanese3-workbook-lesson-44-1-3",
+                "japanese3-workbook-lesson-44-1-4",
+                "japanese3-workbook-lesson-44-1-5",
+                "japanese3-workbook-lesson-44-1-6",
+                "japanese3-workbook-lesson-44-1-7",
+                "japanese3-workbook-lesson-44-1-8",
+                "japanese3-workbook-lesson-44-1-9",
+                "japanese3-workbook-lesson-44-3-1",
+                "japanese3-workbook-lesson-44-3-2",
+                "japanese3-workbook-lesson-44-3-3",
+                "japanese3-workbook-lesson-44-3-4",
+                "japanese3-workbook-lesson-44-3-5",
+                "japanese3-workbook-lesson-44-3-6",
+                "japanese3-workbook-lesson-44-3-7",
+                "japanese3-workbook-lesson-44-3-8",
+                "japanese3-workbook-lesson-44-5-a",
+                "japanese3-workbook-lesson-44-5-b",
+                "japanese3-workbook-lesson-44-5-c",
+                "japanese3-workbook-lesson-44-5-d",
+                "japanese3-workbook-lesson-44-5-e",
+                "japanese3-workbook-lesson-44-5-g",
+                "japanese3-workbook-lesson-45-1-1",
+                "japanese3-workbook-lesson-45-1-2",
+                "japanese3-workbook-lesson-45-1-3",
+                "japanese3-workbook-lesson-45-1-4",
+                "japanese3-workbook-lesson-45-1-5",
+                "japanese3-workbook-lesson-45-1-6",
+                "japanese3-workbook-lesson-45-1-7",
+                "japanese3-workbook-lesson-45-1-8",
+                "japanese3-workbook-lesson-45-4-1",
+                "japanese3-workbook-lesson-45-4-2",
+                "japanese3-workbook-lesson-45-4-3",
+                "japanese3-workbook-lesson-45-4-4",
+                "japanese3-workbook-lesson-45-4-5",
+                "japanese3-workbook-lesson-46-1-1",
+                "japanese3-workbook-lesson-46-1-2",
+                "japanese3-workbook-lesson-46-1-3",
+                "japanese3-workbook-lesson-46-1-4",
+                "japanese3-workbook-lesson-46-2-1",
+                "japanese3-workbook-lesson-46-2-2",
+                "japanese3-workbook-lesson-46-2-3",
+                "japanese3-workbook-lesson-46-2-4",
+                "japanese3-workbook-lesson-46-2-5",
+                "japanese3-workbook-lesson-46-2-6",
+                "japanese3-workbook-lesson-46-3-1",
+                "japanese3-workbook-lesson-46-3-2",
+                "japanese3-workbook-lesson-46-3-3",
+                "japanese3-workbook-lesson-46-3-4",
+                "japanese3-workbook-lesson-46-3-5",
+                "japanese3-workbook-lesson-46-3-6",
+                "japanese3-workbook-lesson-46-3-7",
+                "japanese3-workbook-lesson-46-4-1",
+                "japanese3-workbook-lesson-46-4-2",
+                "japanese3-workbook-lesson-46-4-3",
+                "japanese3-workbook-lesson-46-4-4",
+                "japanese3-workbook-lesson-46-4-5",
+                "japanese3-workbook-lesson-46-4-6",
+                "japanese3-workbook-lesson-46-4-7",
+                "japanese3-workbook-lesson-46-4-8",
+                "japanese3-workbook-lesson-46-5-1",
+                "japanese3-workbook-lesson-46-5-2",
+                "japanese3-workbook-lesson-46-5-3",
+                "japanese3-workbook-lesson-46-5-4",
+                "japanese3-workbook-lesson-46-5-5",
+                "japanese3-workbook-lesson-46-5-6",
+                "japanese3-workbook-lesson-47-1-1",
+                "japanese3-workbook-lesson-47-1-2",
+                "japanese3-workbook-lesson-47-2-1",
+                "japanese3-workbook-lesson-47-2-2",
+                "japanese3-workbook-lesson-47-2-3",
+                "japanese3-workbook-lesson-47-2-4",
+                "japanese3-workbook-lesson-47-2-5",
+                "japanese3-workbook-lesson-47-2-6",
+                "japanese3-workbook-lesson-47-2-7",
+                "japanese3-workbook-lesson-47-2-8",
+                "japanese3-workbook-lesson-47-3-1",
+                "japanese3-workbook-lesson-47-3-2",
+                "japanese3-workbook-lesson-47-3-3",
+                "japanese3-workbook-lesson-47-3-4",
+                "japanese3-workbook-lesson-47-4-1",
+                "japanese3-workbook-lesson-47-4-2",
+                "japanese3-workbook-lesson-47-4-3",
+                "japanese3-workbook-lesson-47-4-4",
+                "japanese3-workbook-lesson-47-4-5",
+                "japanese3-workbook-lesson-47-4-6",
+                "japanese3-workbook-lesson-47-4-7",
+                "japanese3-workbook-lesson-47-5-1",
+                "japanese3-workbook-lesson-47-5-2",
+                "japanese3-workbook-lesson-47-5-3",
+                "japanese3-workbook-lesson-47-6-1",
+                "japanese3-workbook-lesson-47-6-2",
+                "japanese3-workbook-lesson-47-6-3",
+                "japanese3-workbook-lesson-47-6-4",
+                "japanese3-workbook-lesson-47-6-5",
+                "japanese3-workbook-lesson-48-1-1",
+                "japanese3-workbook-lesson-48-1-2",
+                "japanese3-workbook-lesson-48-1-3",
+                "japanese3-workbook-lesson-48-1-4",
+                "japanese3-workbook-lesson-48-1-5",
+                "japanese3-workbook-lesson-48-1-6",
+                "japanese3-workbook-lesson-48-1-7",
+                "japanese3-workbook-lesson-48-1-8",
+                "japanese3-workbook-lesson-48-1-9",
+                "japanese3-workbook-lesson-48-1-10",
+                "japanese3-workbook-lesson-48-1-11",
+                "japanese3-workbook-lesson-48-2-1",
+                "japanese3-workbook-lesson-48-2-2",
+                "japanese3-workbook-lesson-48-2-3",
+                "japanese3-workbook-lesson-48-2-4",
+                "japanese3-workbook-lesson-48-2-5",
+                "japanese3-workbook-lesson-48-2-6",
+                "japanese3-workbook-lesson-48-2-7",
+                "japanese3-workbook-lesson-48-4-1",
+                "japanese3-workbook-lesson-48-4-2",
+                "japanese3-workbook-lesson-48-4-3",
+                "japanese3-workbook-lesson-48-5-1",
+                "japanese3-workbook-lesson-48-5-2",
+                "japanese3-workbook-lesson-48-5-3",
+                "japanese3-workbook-lesson-48-5-4",
+                "japanese3-workbook-lesson-48-5-5",
+                "japanese3-workbook-lesson-48-6-1",
+                "japanese3-workbook-lesson-48-6-2",
+                "japanese3-workbook-lesson-48-6-4",
+                "japanese3-workbook-lesson-49-1-1",
+                "japanese3-workbook-lesson-49-1-2",
+                "japanese3-workbook-lesson-49-1-3",
+                "japanese3-workbook-lesson-49-1-4",
+                "japanese3-workbook-lesson-49-1-5",
+                "japanese3-workbook-lesson-49-1-6",
+                "japanese3-workbook-lesson-49-2-1",
+                "japanese3-workbook-lesson-49-2-2",
+                "japanese3-workbook-lesson-49-2-3",
+                "japanese3-workbook-lesson-49-2-4",
+                "japanese3-workbook-lesson-49-2-5",
+                "japanese3-workbook-lesson-49-2-6",
+                "japanese3-workbook-lesson-49-2-7",
+                "japanese3-workbook-lesson-49-2-8",
+                "japanese3-workbook-lesson-49-2-9",
+                "japanese3-workbook-lesson-49-3-1",
+                "japanese3-workbook-lesson-49-3-2",
+                "japanese3-workbook-lesson-49-3-3",
+                "japanese3-workbook-lesson-49-3-4",
+                "japanese3-workbook-lesson-49-3-5",
+                "japanese3-workbook-lesson-49-3-6",
+                "japanese3-workbook-lesson-49-3-7",
+                "japanese3-workbook-lesson-50-1-1",
+                "japanese3-workbook-lesson-50-1-5",
+                "japanese3-workbook-lesson-50-1-6",
+                "japanese3-workbook-lesson-50-2-1",
+                "japanese3-workbook-lesson-50-2-2",
+                "japanese3-workbook-lesson-50-2-3",
+                "japanese3-workbook-lesson-50-2-4",
+                "japanese3-workbook-lesson-50-2-5",
+                "japanese3-workbook-lesson-50-2-6",
+                "japanese3-workbook-lesson-50-2-7",
+                "japanese3-workbook-lesson-50-2-8",
+                "japanese3-workbook-lesson-50-3-1",
+                "japanese3-workbook-lesson-50-3-2",
+                "japanese3-workbook-lesson-50-3-3",
+                "japanese3-workbook-lesson-50-3-4",
+                "japanese3-workbook-lesson-50-3-5",
+                "japanese3-workbook-lesson-50-3-6",
+                "japanese3-workbook-lesson-50-4-1",
+                "japanese3-workbook-lesson-50-4-2",
+                "japanese3-workbook-lesson-50-4-3",
+                "japanese3-workbook-lesson-50-4-4",
+                "japanese3-workbook-lesson-50-4-5",
+                "japanese3-workbook-lesson-50-4-6",
+                "japanese3-workbook-lesson-50-5-1",
+                "japanese3-workbook-lesson-50-5-2",
+                "japanese3-workbook-lesson-50-5-3",
+                "japanese3-workbook-lesson-50-5-4",
+                "japanese3-workbook-lesson-50-5-5",
+                "japanese3-workbook-lesson-50-5-6",
+                "japanese3-workbook-lesson-50-5-7",
+                "japanese3-workbook-lesson-50-6-a",
+                "japanese3-workbook-lesson-50-6-b",
+                "japanese3-workbook-lesson-50-6-c",
+                "japanese3-workbook-lesson-50-6-d",
+                "japanese3-workbook-lesson-50-6-e",
+                "japanese3-workbook-lesson-50-6-f",
+                "japanese3-workbook-review-43-1-1",
+                "japanese3-workbook-review-43-1-2",
+                "japanese3-workbook-review-43-1-3",
+                "japanese3-workbook-review-43-1-5",
+                "japanese3-workbook-review-43-1-6",
+                "japanese3-workbook-review-43-1-8",
+                "japanese3-workbook-review-43-1-9",
+                "japanese3-workbook-review-43-1-11",
+                "japanese3-workbook-review-43-1-12",
+                "japanese3-workbook-review-43-1-14",
+                "japanese3-workbook-review-43-3-1",
+                "japanese3-workbook-review-43-3-2",
+                "japanese3-workbook-review-43-3-3",
+                "japanese3-workbook-review-43-3-5",
+                "japanese3-workbook-review-43-3-6",
+                "japanese3-workbook-review-43-3-8",
+                "japanese3-workbook-review-43-3-9",
+                "japanese3-workbook-review-43-3-10",
+                "japanese3-workbook-review-43-3-11",
+                "japanese3-workbook-review-43-3-12",
+                "japanese3-workbook-review-43-3-13",
+                "japanese3-workbook-review-43-3-14",
+                "japanese3-workbook-review-43-4-1",
+                "japanese3-workbook-review-43-4-2",
+                "japanese3-workbook-review-43-4-3",
+                "japanese3-workbook-review-43-4-4",
+                "japanese3-workbook-review-43-4-5",
+                "japanese3-workbook-review-43-4-6",
+                "japanese3-workbook-review-43-4-7",
+                "japanese3-workbook-review-43-4-8",
+                "japanese3-workbook-review-43-5-1",
+                "japanese3-workbook-review-43-5-2",
+                "japanese3-workbook-review-43-5-3",
+                "japanese3-workbook-review-43-5-4",
+                "japanese3-workbook-review-43-5-5",
+                "japanese3-workbook-review-43-5-6",
+                "japanese3-workbook-review-43-5-7",
+                "japanese3-workbook-review-43-6-1",
+                "japanese3-workbook-review-43-6-3",
+                "japanese3-workbook-review-43-6-4",
+                "japanese3-workbook-review-43-6-5",
+                "japanese3-workbook-review-43-6-7",
+                "japanese3-workbook-review-43-6-8",
+                "japanese3-workbook-review-43-6-9",
+                "japanese3-workbook-review-43-6-10",
+                "japanese3-workbook-review-26-1-1",
+                "japanese3-workbook-review-26-1-2",
+                "japanese3-workbook-review-26-1-8",
+                "japanese3-workbook-review-26-1-9",
+                "japanese3-workbook-review-26-1-14",
+                "japanese3-workbook-review-26-3-3",
+                "japanese3-workbook-review-26-3-5",
+                "japanese3-workbook-review-26-3-10",
+                "japanese3-workbook-review-26-3-11",
+                "japanese3-workbook-review-26-3-13",
+                "japanese3-workbook-review-26-3-14",
+                "japanese3-workbook-review-26-3-15",
+                "japanese3-workbook-review-26-4-14",
+                "japanese3-workbook-review-26-4-18",
+                "japanese3-workbook-review-26-4-19",
+                "japanese3-workbook-review-26-6-6",
+                "japanese3-workbook-review-26-6-10",
+                "japanese3-workbook-review-26-7-5",
+                "japanese3-workbook-review-26-7-8"
+              ],
+              "groupOnly": true
+            }
+          ]
+        },
+        {
+          "key": "japanese3-homework",
+          "short": "学习通下半学期作业",
+          "long": "综合日语3 · 学习通下半学期作业",
+          "desc": "160题 · 第44–50课、復習K、復習L、総復習",
+          "icon": "日",
+          "bankFile": "japanese3-homework-question-bank.json",
+          "groupOrder": [
+            "lesson-44",
+            "lesson-45",
+            "lesson-46",
+            "lesson-47",
+            "lesson-48",
+            "lesson-49",
+            "lesson-50",
+            "review-k",
+            "review-l",
+            "final-review"
+          ],
+          "groupViewTitle": "按作业练习",
+          "groupViewHint": "保留学习通原题号。復習L和総復習的填空题已改成单选，多空题选择一组答案。第44–46课和復習K的答案已对照学习通核对，其余采用整理版参考答案。",
+          "noShuffle": true,
+          "scopeFilters": [
+            {
+              "key": "grammar-44-50",
+              "label": "第44–50课范围",
+              "desc": "按实际考点筛选分课题与复习题",
+              "questionIds": [
+                "japanese3-homework-lesson-44-3",
+                "japanese3-homework-lesson-44-4",
+                "japanese3-homework-lesson-44-5",
+                "japanese3-homework-lesson-45-3",
+                "japanese3-homework-lesson-46-1",
+                "japanese3-homework-lesson-46-3",
+                "japanese3-homework-review-k-8",
+                "japanese3-homework-review-k-9",
+                "japanese3-homework-review-k-14",
+                "japanese3-homework-review-k-19",
+                "japanese3-homework-review-k-20",
+                "japanese3-homework-review-k-21",
+                "japanese3-homework-review-k-22",
+                "japanese3-homework-review-k-23",
+                "japanese3-homework-review-k-25",
+                "japanese3-homework-review-k-26",
+                "japanese3-homework-review-k-27",
+                "japanese3-homework-review-k-46",
+                "japanese3-homework-lesson-47-1",
+                "japanese3-homework-lesson-48-1",
+                "japanese3-homework-lesson-48-2",
+                "japanese3-homework-lesson-48-3",
+                "japanese3-homework-lesson-49-1",
+                "japanese3-homework-lesson-49-4",
+                "japanese3-homework-lesson-49-6",
+                "japanese3-homework-lesson-50-2",
+                "japanese3-homework-lesson-50-6",
+                "japanese3-homework-lesson-50-7",
+                "japanese3-homework-review-l-1",
+                "japanese3-homework-review-l-3",
+                "japanese3-homework-review-l-4",
+                "japanese3-homework-review-l-5",
+                "japanese3-homework-review-l-6",
+                "japanese3-homework-review-l-7",
+                "japanese3-homework-review-l-8",
+                "japanese3-homework-review-l-9",
+                "japanese3-homework-review-l-10",
+                "japanese3-homework-review-l-11",
+                "japanese3-homework-review-l-12",
+                "japanese3-homework-review-l-13",
+                "japanese3-homework-review-l-14",
+                "japanese3-homework-review-l-16",
+                "japanese3-homework-review-l-17",
+                "japanese3-homework-review-l-18",
+                "japanese3-homework-review-l-19",
+                "japanese3-homework-review-l-20",
+                "japanese3-homework-review-l-21",
+                "japanese3-homework-review-l-25",
+                "japanese3-homework-review-l-26",
+                "japanese3-homework-review-l-27",
+                "japanese3-homework-review-l-28",
+                "japanese3-homework-review-l-29",
+                "japanese3-homework-review-l-30",
+                "japanese3-homework-review-l-31",
+                "japanese3-homework-review-l-32",
+                "japanese3-homework-final-review-2",
+                "japanese3-homework-final-review-7",
+                "japanese3-homework-final-review-8",
+                "japanese3-homework-final-review-9",
+                "japanese3-homework-final-review-10",
+                "japanese3-homework-final-review-14",
+                "japanese3-homework-final-review-39",
+                "japanese3-homework-final-review-43",
+                "japanese3-homework-final-review-44",
+                "japanese3-homework-final-review-45",
+                "japanese3-homework-final-review-46",
+                "japanese3-homework-final-review-48",
+                "japanese3-homework-final-review-50",
+                "japanese3-homework-final-review-55",
+                "japanese3-homework-final-review-56"
+              ],
+              "groupOnly": true
+            }
+          ]
+        },
+        {
+          "key": "japanese3-n3",
+          "short": "N3 完形与阅读",
+          "long": "综合日语3 · N3 完形填空与阅读",
+          "desc": "按考期练习文章填空、阅读理解和信息检索。",
+          "icon": "读",
+          "bankFile": "japanese3-n3-question-bank.json",
+          "groupViewTitle": "选择考期",
+          "groupViewHint": "按考期查看题目。",
+          "noShuffle": true
+        },
+        {
+          "key": "japanese3-classroom-words",
+          "short": "学习通下半学期课堂测试 · 单词",
+          "long": "综合日语3 · 学习通下半学期课堂测试 · 单词",
+          "desc": "67题 · 读音、汉字书写、词义与搭配",
+          "icon": "词",
+          "bankFile": "japanese3-classroom-words-question-bank.json",
+          "groupViewTitle": "按测试日期练习",
+          "groupViewHint": "保留原题号，判分采用整理稿中的参考答案。",
+          "noShuffle": true,
+          "sidebarLeaves": [
+            {
+              "label": "课堂测试 · 单词"
+            }
+          ]
+        },
+        {
+          "key": "japanese3-classroom-grammar",
+          "short": "学习通下半学期课堂测试 · 语法",
+          "long": "综合日语3 · 学习通下半学期课堂测试 · 语法",
+          "desc": "72题 · 44–46课语法与推量、使役、敬语",
+          "icon": "文",
+          "bankFile": "japanese3-classroom-grammar-question-bank.json",
+          "groupViewTitle": "按测试日期练习",
+          "groupViewHint": "保留原题号，判分采用整理稿中的参考答案。",
+          "noShuffle": true,
+          "sidebarLeaves": [
+            {
+              "label": "课堂测试 · 语法"
+            }
+          ]
+        },
+        {
+          "key": "sophomore-japanese-ruanguo",
+          "short": "日语（软国）",
+          "long": "大二 · 日语（软国）",
+          "desc": "8 套题 · 205 题 · 按卷选题单",
+          "icon": "日",
+          "bankFile": "banks/sophomore/sophomore-japanese-ruanguo-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "marxism",
+      "name": "马克思主义基本原理",
+      "icon": "马",
+      "desc": "机考真题 · 马原试卷 1/2/3/5/6/7",
+      "stage": "sophomore",
+      "kind": "ideology",
+      "papers": [
+        {
+          "key": "principles-of-marxism-1",
+          "short": "机考真题",
+          "long": "机考真题",
+          "desc": "345题 · 双路 OCR 校对 · AI 解析 104 题",
+          "icon": "组",
+          "bankFile": "principles-of-marxism-1-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。"
+        },
+        {
+          "key": "marxism-1",
+          "short": "马原试卷1",
+          "long": "马原试卷1",
+          "desc": "22题 · 双路 OCR 校对 · AI 解析 22 题",
+          "icon": "组",
+          "bankFile": "marxism-1-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。"
+        },
+        {
+          "key": "marxism-2",
+          "short": "马原试卷2",
+          "long": "马原试卷2",
+          "desc": "26题 · 双路 OCR 校对 · AI 解析 20 题",
+          "icon": "组",
+          "bankFile": "marxism-2-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。"
+        },
+        {
+          "key": "marxism-3",
+          "short": "马原试卷3",
+          "long": "马原试卷3",
+          "desc": "26题 · 双路 OCR 校对 · AI 解析 20 题",
+          "icon": "组",
+          "bankFile": "marxism-3-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。"
+        },
+        {
+          "key": "marxism-5",
+          "short": "马原试卷5",
+          "long": "马原试卷5",
+          "desc": "25题 · 双路 OCR 校对 · AI 解析 20 题",
+          "icon": "组",
+          "bankFile": "marxism-5-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。"
+        },
+        {
+          "key": "marxism-6",
+          "short": "马原试卷6",
+          "long": "马原试卷6",
+          "desc": "34题 · 双路 OCR 校对 · AI 解析 31 题",
+          "icon": "组",
+          "bankFile": "marxism-6-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。"
+        },
+        {
+          "key": "marxism-7",
+          "short": "马原试卷7",
+          "long": "马原试卷7",
+          "desc": "32题 · 双路 OCR 校对 · AI 解析 22 题",
+          "icon": "组",
+          "bankFile": "marxism-7-question-bank.json",
+          "groupViewTitle": "刷题单",
+          "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。"
+        }
+      ]
+    },
+    {
+      "key": "sophomore-mao",
+      "name": "毛泽东思想和中国特色社会主义理论体系概论",
+      "icon": "毛",
+      "stage": "sophomore",
+      "kind": "ideology",
+      "papers": [
+        {
+          "key": "sophomore-mao",
+          "short": "毛泽东思想和中国特色社会主义理论体系概论",
+          "long": "大二 · 毛泽东思想和中国特色社会主义理论体系概论",
+          "desc": "13 套题 · 1271 题 · 按卷选题单",
+          "icon": "毛",
+          "bankFile": "banks/sophomore/sophomore-mao-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "ai-basics",
+      "name": "人工智能基础",
+      "icon": "智",
+      "stage": "junior",
+      "kind": "major",
+      "track": "software",
+      "papers": [
+        {
+          "key": "ai-basics",
+          "short": "人工智能基础",
+          "long": "人工智能基础",
+          "desc": "3 套题 · 189 题 · 按卷选题单",
+          "icon": "智",
+          "bankFile": "ai-basics-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "junior-se",
+      "name": "软件工程",
+      "icon": "软",
+      "stage": "junior",
+      "kind": "major",
+      "track": "software",
+      "papers": [
+        {
+          "key": "junior-se",
+          "short": "软件工程",
+          "long": "软件工程",
+          "desc": "2 套题 · 92 题 · 按卷选题单",
+          "icon": "软",
+          "bankFile": "banks/junior/junior-se-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "junior-compiler",
+      "name": "编译原理",
+      "icon": "编",
+      "stage": "junior",
+      "kind": "major",
+      "track": "software",
+      "papers": [
+        {
+          "key": "junior-compiler",
+          "short": "编译原理",
+          "long": "编译原理",
+          "desc": "7 套题 · 67 题 · 按卷选题单",
+          "icon": "编",
+          "bankFile": "banks/junior/junior-compiler-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "junior-adv-stats",
+      "name": "高级统计方法",
+      "icon": "统",
+      "stage": "junior",
+      "kind": "major",
+      "track": "software",
+      "papers": [
+        {
+          "key": "junior-adv-stats",
+          "short": "高级统计方法",
+          "long": "高级统计方法",
+          "desc": "16 套题 · 195 题 · 按卷选题单",
+          "icon": "统",
+          "bankFile": "banks/junior/junior-adv-stats-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "junior-protocol-stack",
+      "name": "网络协议栈分析与设计",
+      "icon": "协",
+      "stage": "junior",
+      "kind": "major",
+      "track": "software",
+      "papers": [
+        {
+          "key": "junior-protocol-stack",
+          "short": "网络协议栈分析与设计",
+          "long": "网络协议栈分析与设计",
+          "desc": "4 套题 · 73 题 · 按卷选题单",
+          "icon": "协",
+          "bankFile": "banks/junior/junior-protocol-stack-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "junior-xi-thought",
+      "name": "习近平新时代中国特色社会主义思想概论",
+      "icon": "习",
+      "stage": "junior",
+      "kind": "ideology",
+      "papers": [
+        {
+          "key": "junior-xi-thought",
+          "short": "习思想概论",
+          "long": "习近平新时代中国特色社会主义思想概论",
+          "desc": "3 套题 · 270 题 · 按卷选题单",
+          "icon": "习",
+          "bankFile": "banks/junior/junior-xi-thought-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "junior-ic-packaging",
+      "name": "IC封装",
+      "icon": "封",
+      "stage": "junior",
+      "kind": "major",
+      "track": "hardware",
+      "papers": [
+        {
+          "key": "junior-ic-packaging",
+          "short": "IC封装",
+          "long": "IC封装",
+          "desc": "1 套题 · 146 题 · 按卷选题单",
+          "icon": "封",
+          "bankFile": "banks/junior/junior-ic-packaging-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "junior-semiconductor-device",
+      "name": "半导体器件物理",
+      "icon": "器",
+      "stage": "junior",
+      "kind": "major",
+      "track": "hardware",
+      "papers": [
+        {
+          "key": "junior-semiconductor-device",
+          "short": "半导体器件物理",
+          "long": "半导体器件物理",
+          "desc": "8 套题 · 43 题 · 按卷选题单",
+          "icon": "器",
+          "bankFile": "banks/junior/junior-semiconductor-device-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "party",
+      "name": "中共党史",
+      "icon": "党",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "party",
+          "short": "党史",
+          "long": "中国共产党党史",
+          "desc": "7个刷题单 · 单选/多选/判断 · 优先级分层",
+          "icon": "党",
+          "bankFile": "party-question-bank.json",
+          "groupOrder": [
+            "party-single",
+            "party-multi",
+            "party-judge",
+            "party-p1",
+            "party-p2",
+            "party-p3",
+            "party-p4"
+          ],
+          "groupViewTitle": "刷题单（按题型 / 按优先级）",
+          "groupViewHint": "每单独立计分。「按题型」组与「按优先级」组共享同一批题目，可任选节奏。",
+          "noShuffle": true,
+          "idPrefixes": ["party"]
+        }
+      ]
+    },
+    {
+      "key": "creativity",
+      "name": "创造性思维与创新方法",
+      "icon": "创",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "creativity",
+          "short": "创新思维",
+          "long": "创造性思维与创新方法",
+          "desc": "部分题库 · 持续更新 · 单选/多选/判断（含答案待核对标注）",
+          "icon": "创",
+          "bankFile": "creativity-question-bank.json",
+          "groupOrder": ["creativity-all"],
+          "groupViewTitle": "综合题库",
+          "groupViewHint": "部分题库（源自用户整理的题目分析文档），完整题库持续补充中。练习答案为文档「认定答案」，非官方核实；争议答案已标注待核对。",
+          "noShuffle": true,
+          "idPrefixes": ["creativity"]
+        }
+      ]
+    },
+    {
+      "key": "general-video",
+      "name": "影视鉴赏",
+      "icon": "影",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-video",
+          "short": "影视鉴赏",
+          "long": "影视鉴赏",
+          "desc": "2 套题 · 262 题 · 按卷选题单",
+          "icon": "影",
+          "bankFile": "banks/general/general-video-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-econ",
+      "name": "经济学原理",
+      "icon": "经",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-econ",
+          "short": "经济学原理",
+          "long": "经济学原理",
+          "desc": "1 套题 · 29 题 · 按卷选题单",
+          "icon": "经",
+          "bankFile": "banks/general/general-econ-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-cosmos",
+      "name": "从爱因斯坦到霍金的宇宙",
+      "icon": "宙",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-cosmos",
+          "short": "从爱因斯坦到霍金的宇宙",
+          "long": "从爱因斯坦到霍金的宇宙",
+          "desc": "2 套题 · 268 题 · 按卷选题单",
+          "icon": "宙",
+          "bankFile": "banks/general/general-cosmos-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-pop-music",
+      "name": "从草根到殿堂：流行音乐导论",
+      "icon": "乐",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-pop-music",
+          "short": "流行音乐导论",
+          "long": "从草根到殿堂：流行音乐导论",
+          "desc": "1 套题 · 344 题 · 按卷选题单",
+          "icon": "乐",
+          "bankFile": "banks/general/general-pop-music-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-art-philosophy",
+      "name": "艺术哲学_美是如何诞生的",
+      "icon": "美",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-art-philosophy",
+          "short": "艺术哲学",
+          "long": "艺术哲学_美是如何诞生的",
+          "desc": "1 套题 · 100 题 · 按卷选题单",
+          "icon": "美",
+          "bankFile": "banks/general/general-art-philosophy-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-software-testing",
+      "name": "软件测试与质量保证",
+      "icon": "测",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-software-testing",
+          "short": "软件测试与质量保证",
+          "long": "软件测试与质量保证",
+          "desc": "7 套题 · 26 题 · 按卷选题单",
+          "icon": "测",
+          "bankFile": "banks/general/general-software-testing-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-analog-ic",
+      "name": "模拟集成电路设计",
+      "icon": "集",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-analog-ic",
+          "short": "模拟集成电路设计",
+          "long": "模拟集成电路设计",
+          "desc": "3 套题 · 34 题 · 按卷选题单",
+          "icon": "集",
+          "bankFile": "banks/general/general-analog-ic-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-digital-ic",
+      "name": "数字集成电路设计",
+      "icon": "晶",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-digital-ic",
+          "short": "数字集成电路设计",
+          "long": "数字集成电路设计",
+          "desc": "1 套题 · 15 题 · 按卷选题单",
+          "icon": "晶",
+          "bankFile": "banks/general/general-digital-ic-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-power-device",
+      "name": "半导体功率器件",
+      "icon": "率",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-power-device",
+          "short": "半导体功率器件",
+          "long": "半导体功率器件",
+          "desc": "1 套题 · 3 题 · 按卷选题单",
+          "icon": "率",
+          "bankFile": "banks/general/general-power-device-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-ai",
+      "name": "人工智能",
+      "icon": "慧",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-ai",
+          "short": "人工智能",
+          "long": "人工智能",
+          "desc": "3 套题 · 30 题 · 按卷选题单",
+          "icon": "慧",
+          "bankFile": "banks/general/general-ai-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-computational-intelligence",
+      "name": "计算智能",
+      "icon": "算",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-computational-intelligence",
+          "short": "计算智能",
+          "long": "计算智能",
+          "desc": "2 套题 · 26 题 · 按卷选题单",
+          "icon": "算",
+          "bankFile": "banks/general/general-computational-intelligence-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-advanced-ds",
+      "name": "高级数据结构与算法",
+      "icon": "构",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-advanced-ds",
+          "short": "高级数据结构与算法",
+          "long": "高级数据结构与算法",
+          "desc": "3 套题 · 49 题 · 按卷选题单",
+          "icon": "构",
+          "bankFile": "banks/general/general-advanced-ds-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-distributed-system",
+      "name": "分布式系统",
+      "icon": "布",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-distributed-system",
+          "short": "分布式系统",
+          "long": "分布式系统",
+          "desc": "1 套题 · 45 题 · 按卷选题单",
+          "icon": "布",
+          "bankFile": "banks/general/general-distributed-system-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-lingshui-integral-field",
+      "name": "积分变换与场论（凌水）",
+      "icon": "积",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-lingshui-integral-field",
+          "short": "积分变换与场论",
+          "long": "积分变换与场论",
+          "desc": "11 套题 · 143 题 · 按卷选题单",
+          "icon": "积",
+          "bankFile": "banks/general/general-lingshui-integral-field-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-lingshui-discrete",
+      "name": "离散数学（凌水）",
+      "icon": "散",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-lingshui-discrete",
+          "short": "离散数学",
+          "long": "离散数学",
+          "desc": "12 套题 · 278 题 · 按卷选题单",
+          "icon": "散",
+          "bankFile": "banks/general/general-lingshui-discrete-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-lingshui-ds",
+      "name": "数据结构与算法（凌水）",
+      "icon": "结",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-lingshui-ds",
+          "short": "数据结构与算法（凌水）",
+          "long": "数据结构与算法（凌水）",
+          "desc": "1 套题 · 21 题 · 按卷选题单",
+          "icon": "结",
+          "bankFile": "banks/general/general-lingshui-ds-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-lingshui-logic",
+      "name": "数字逻辑（凌水）",
+      "icon": "逻",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-lingshui-logic",
+          "short": "数字逻辑",
+          "long": "数字逻辑",
+          "desc": "11 套题 · 266 题 · 按卷选题单",
+          "icon": "逻",
+          "bankFile": "banks/general/general-lingshui-logic-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-lingshui-compiler",
+      "name": "编译原理（凌水）",
+      "icon": "译",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-lingshui-compiler",
+          "short": "编译原理（凌水）",
+          "long": "编译原理（凌水）",
+          "desc": "5 套题 · 170 题 · 按卷选题单",
+          "icon": "译",
+          "bankFile": "banks/general/general-lingshui-compiler-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-lingshui-network",
+      "name": "计算机网络（凌水）",
+      "icon": "网",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-lingshui-network",
+          "short": "计算机网络（凌水）",
+          "long": "计算机网络（凌水）",
+          "desc": "2 套题 · 49 题 · 按卷选题单",
+          "icon": "网",
+          "bankFile": "banks/general/general-lingshui-network-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-lingshui-arch",
+      "name": "计算机组成原理（凌水）",
+      "icon": "组",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-lingshui-arch",
+          "short": "计算机组成原理",
+          "long": "计算机组成原理",
+          "desc": "1 套题 · 13 题 · 按卷选题单",
+          "icon": "组",
+          "bankFile": "banks/general/general-lingshui-arch-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-lingshui-physics-exp",
+      "name": "大学物理实验2（凌水）",
+      "icon": "验",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-lingshui-physics-exp",
+          "short": "大学物理实验2",
+          "long": "大学物理实验2",
+          "desc": "2 套题 · 94 题 · 按卷选题单",
+          "icon": "验",
+          "bankFile": "banks/general/general-lingshui-physics-exp-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    },
+    {
+      "key": "general-lingshui-circuit-analog",
+      "name": "电路与模拟电子技术（凌水）",
+      "icon": "电",
+      "stage": "general",
+      "papers": [
+        {
+          "key": "general-lingshui-circuit-analog",
+          "short": "电路与模拟电子技术",
+          "long": "电路与模拟电子技术",
+          "desc": "22 套题 · 315 题 · 按卷选题单",
+          "icon": "电",
+          "bankFile": "banks/general/general-lingshui-circuit-analog-question-bank.json",
+          "groupViewTitle": "选择题单",
+          "groupViewHint": "按试卷与作业分组；主观题请先独立作答，再对照解析自评。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tianxingleo.top/dlut-nihongo-quiz/manifest.schema.json",
+  "title": "课程清单",
+  "description": "站上全部课程的唯一数据源。新增一门课只需要在 courses 数组的对应位置加一项，然后跑 `npx tsx scripts/build/generate-config.ts` 重新生成运行时配置。不要手改 src/config/generated/ 下的任何文件。",
+  "type": "object",
+  "required": ["version", "idPrefixFallback", "aliases", "courses"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "本文件的格式声明，固定指向本 schema，编辑器可据此做补全与校验。"
+    },
+    "$comment": {
+      "type": "string",
+      "description": "给维护者看的自由备注，不参与生成。"
+    },
+    "version": {
+      "type": "integer",
+      "const": 1,
+      "description": "清单格式版本。改格式时同步升级生成器。"
+    },
+    "idPrefixFallback": {
+      "type": "string",
+      "description": "按题目 id 前缀推断归属时的兜底分类。历史原因：日语题库前缀不统一，未命中任何 idPrefixes 的题目都归这个分类（等价于旧 inferCategoryByIdPrefix 的默认分支）。"
+    },
+    "aliases": {
+      "type": "object",
+      "description": "并进别的课程后留下的旧课程路由：收藏、分享出去的旧链接仍然打得开，落到并进去的那门课上。键是旧路由，值是现存课程 key。别名不能和现有课程 key 撞名。",
+      "additionalProperties": { "type": "string" }
+    },
+    "courses": {
+      "type": "array",
+      "description": "课程数组。顺序即首页目录与侧栏里的展示顺序：按培养阶段分段，同阶段内按课程类别成段（发布脚本也把新课程插在同类别最后一门之后）。",
+      "items": { "$ref": "#/$defs/course" }
+    }
+  },
+  "$defs": {
+    "course": {
+      "title": "课程",
+      "description": "一门课 = 一个入口 = 一个路由 /<key>。课程名与云盘里的课程目录名保持一致；同一门课的软国版与通用版并成一个入口，软国版的题库排在前面。",
+      "type": "object",
+      "required": ["key", "name", "icon", "stage", "papers"],
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "description": "入口 key，同时就是路由路径 /<key>；只用小写字母、数字、连字符，全局唯一。"
+        },
+        "name": {
+          "type": "string",
+          "description": "课程名（与云盘里的课程目录名一致），全局唯一。"
+        },
+        "icon": {
+          "type": "string",
+          "description": "课程图标字，必填。"
+        },
+        "desc": {
+          "type": "string",
+          "description": "课程卡副标题；不填则由首页自动生成（多份题库写份数，单份题库用该题库的说明）。"
+        },
+        "stage": {
+          "type": "string",
+          "enum": ["freshman", "sophomore", "junior", "general"],
+          "description": "所属培养阶段（见 stages.ts）：freshman 大一 / sophomore 大二 / junior 大三 / general 选修与通识课。一门课只属于一个阶段。"
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["major", "basic", "language", "ideology"],
+          "description": "课程类别（见 courseKinds.ts）。通识课（stage general）不填，其余必填。"
+        },
+        "track": {
+          "type": "string",
+          "enum": ["software", "hardware"],
+          "description": "专业课的软件 / 硬件方向；只有 kind 为 major 的课要填，其余不填。"
+        },
+        "papers": {
+          "type": "array",
+          "description": "该课程下的题库，顺序即课程页与侧栏里的卡片顺序。每份题库全局只归属一门课。纯笔记课（如听说进阶）可以为空数组，但 papers 与 notes 至少要有一边有内容。",
+          "items": { "$ref": "#/$defs/paper" }
+        },
+        "groups": {
+          "type": "array",
+          "description": "课程页里的文件夹分组（题库多的时候按分组先选一层）。各分组的 papers 必须恰好划分本课全部 papers，不重不漏。",
+          "items": {
+            "type": "object",
+            "required": ["key", "name", "papers"],
+            "additionalProperties": false,
+            "properties": {
+              "key": { "type": "string", "description": "分组 key，本课内唯一。" },
+              "name": { "type": "string", "description": "分组展示名。" },
+              "papers": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "本分组包含的题库 key，必须都是本课 papers 的子集。"
+              }
+            }
+          }
+        },
+        "notes": {
+          "type": "array",
+          "description": "挂在课程下的笔记页（src/content/*.md 对应的静态路由）。",
+          "items": {
+            "type": "object",
+            "required": ["label", "route"],
+            "additionalProperties": false,
+            "properties": {
+              "label": { "type": "string", "description": "笔记标题。" },
+              "route": {
+                "type": "string",
+                "pattern": "^/",
+                "description": "笔记路由，以 / 开头，本课内唯一。"
+              },
+              "icon": { "type": "string", "description": "笔记图标字。" },
+              "requireUnlock": {
+                "type": "boolean",
+                "description": "只在暗阁解锁后出现（与题库的隐藏题组同一个开关）。"
+              }
+            }
+          }
+        }
+      }
+    },
+    "paper": {
+      "title": "题库",
+      "description": "一份题库 = 一个 Category = 一个 bankFile。key 全局唯一，short（侧栏与卡片标题）与 bankFile 也全局唯一。",
+      "type": "object",
+      "required": ["key", "short", "long", "desc", "icon", "bankFile"],
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "type": "string",
+          "description": "题库标识，同时就是 Category 联合类型的一员，全局唯一。"
+        },
+        "short": {
+          "type": "string",
+          "description": "短标题：课程页题库卡与侧栏叶子默认都用它，全局唯一。"
+        },
+        "long": {
+          "type": "string",
+          "description": "完整标题，显示在题库页头部。"
+        },
+        "desc": {
+          "type": "string",
+          "description": "题库说明（题量、来源、校对状态），显示在卡片与题库页。"
+        },
+        "icon": {
+          "type": "string",
+          "description": "题库图标字。"
+        },
+        "bankFile": {
+          "type": "string",
+          "description": "题库文件相对 public/ 的路径。旧扁平库直接放 public/ 根目录（如 history-question-bank.json），网盘转写库按阶段分子目录（如 banks/sophomore/xxx.json）。"
+        },
+        "groupOrder": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "题单（groupId）的展示顺序。不填则按题库文件里的自然顺序。"
+        },
+        "groupViewTitle": {
+          "type": "string",
+          "description": "有它才进分组视图（GROUPED_CATEGORIES 由生成器按此字段自动派生）：题库页先选一张题单再开刷。"
+        },
+        "groupViewHint": {
+          "type": "string",
+          "description": "分组视图下的提示文案。"
+        },
+        "subBanks": {
+          "type": "array",
+          "description": "子题库：同一份 bankFile 在题库页里拆成几个入口（如综合日语2拆单词 / 学习通 / 真题）。标 requireUnlock 的子题库，其题单只在暗阁解锁后出现。",
+          "items": {
+            "type": "object",
+            "required": ["key", "name", "desc", "groupOrder"],
+            "additionalProperties": false,
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "子题库标识，刷题页 URL 的 subBank 参数。"
+              },
+              "name": { "type": "string", "description": "子题库展示名。" },
+              "desc": { "type": "string", "description": "子题库说明。" },
+              "groupOrder": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "该子题库包含的题单。"
+              },
+              "requireUnlock": {
+                "type": "boolean",
+                "description": "隐藏子题库：只在暗阁解锁后出现。"
+              },
+              "groupViewTitle": { "type": "string", "description": "子题库分组视图标题。" },
+              "groupViewHint": { "type": "string", "description": "子题库分组视图提示。" }
+            }
+          }
+        },
+        "noShuffle": {
+          "type": "boolean",
+          "description": "选项是否免洗牌（默认 false）。卷面解析引用了原始选项字母的题库（真题卷、机考库）必须填 true。"
+        },
+        "idPrefixes": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "题目 id 前缀归属：旧库记录回填 category 时，id 以这些前缀开头的题目归本库。各库前缀互不相交；未命中的题目归 idPrefixFallback。只给历史遗留的前缀不统一的库填（史 / 党史 / 军理 / 创新思维）。"
+        },
+        "sidebarLeaves": {
+          "type": "array",
+          "description": "侧栏叶子覆盖。不填 = 一片叶子，标题取 short。需要拆成多片（如综合日语2拆单词 / 语法）或换短标题（如课堂测试）时才填。key 缺省时取题库 key；整棵树的叶子 key 必须唯一。",
+          "items": {
+            "type": "object",
+            "required": ["label"],
+            "additionalProperties": false,
+            "properties": {
+              "key": { "type": "string", "description": "叶子 key，缺省取题库 key。" },
+              "label": { "type": "string", "description": "叶子标题。" },
+              "subBank": {
+                "type": ["string", "null"],
+                "description": "叶子指向的子题库：字符串取该子题库入口，null 表示除单词子题库外的语法部分。不填则整份题库一个入口。"
+              }
+            }
+          }
+        },
+        "scopeFilters": {
+          "type": "array",
+          "description": "范围筛选：给横跨多个学期的试卷划子集（如综合日语3期末卷里划出 44–50 课范围）。收录规则：语法 / 助词题看答案考查的语法点，单词题看 headword 出自哪一课单词表。questionIds 按原卷题号顺序排列，测试会逐条核对真实存在。",
+          "items": {
+            "type": "object",
+            "required": ["key", "label", "desc", "questionIds"],
+            "additionalProperties": false,
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "范围标识，同时就是刷题页 URL 的 scope 参数。"
+              },
+              "label": { "type": "string", "description": "范围名称，显示在按钮和刷题页标题上。" },
+              "desc": { "type": "string", "description": "范围说明，显示在按钮旁边。" },
+              "questionIds": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "范围内的题目 id（原卷题号顺序），必须以 <题库key>- 开头。"
+              },
+              "groupOnly": {
+                "type": "boolean",
+                "description": "只在原题分组提供范围入口。"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

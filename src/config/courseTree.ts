@@ -17,6 +17,7 @@
 import { getCategoryMeta } from './categories'
 import { COURSE_KINDS, TRACKS, type CourseKindMeta, type TrackMeta } from './courseKinds'
 import { ENTRIES, entryHasContent, type EntryMeta, type EntryNote } from './entries'
+import { LEAF_OVERRIDES as GENERATED_LEAF_OVERRIDES } from './generated/leaf-overrides.generated'
 import { STAGES, type StageMeta } from './stages'
 import type { Category } from '../types/question'
 
@@ -34,32 +35,10 @@ export interface TreeNode {
 
 /**
  * 侧栏叶子的手工覆盖，按分类 key 索引。没列到的分类 = 一片叶子，标题取 `short`。
- * 这里的 key 在整棵树里必须唯一（课程节点的 key 是入口 key，别撞上）。
+ * 数据来自课程清单（`./manifest.json` 里各题库的 `sidebarLeaves`），
+ * 由 `scripts/build/generate-config.ts` 生成；这里只标注类型，其余逻辑不动。
  */
-const LEAF_OVERRIDES: Partial<Record<Category, TreeNode[]>> = {
-  // 综合日语2 的题库分「单词 / 语法」两个子题库，侧栏各给一个入口
-  japanese2: [
-    { type: 'leaf', key: 'jp2-word', label: '单词', category: 'japanese2', subBank: 'word' },
-    { type: 'leaf', key: 'jp2-grammar', label: '语法', category: 'japanese2', subBank: null },
-  ],
-  // 课堂测试两份题库的 short 太长，侧栏里用短标题
-  'japanese3-classroom-words': [
-    {
-      type: 'leaf',
-      key: 'japanese3-classroom-words',
-      label: '课堂测试 · 单词',
-      category: 'japanese3-classroom-words',
-    },
-  ],
-  'japanese3-classroom-grammar': [
-    {
-      type: 'leaf',
-      key: 'japanese3-classroom-grammar',
-      label: '课堂测试 · 语法',
-      category: 'japanese3-classroom-grammar',
-    },
-  ],
-}
+const LEAF_OVERRIDES: Partial<Record<Category, TreeNode[]>> = GENERATED_LEAF_OVERRIDES
 
 function paperLeaves(paper: Category): TreeNode[] {
   return (
