@@ -1,21 +1,17 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { exportData, importData, clearAllData } from '../db/database'
-import { getCategoryCounts } from '../features/question-bank/questionAggregate'
-import { CATEGORIES } from '../config/categories'
 import { UI } from '../constants'
 import { useToast } from '../composables/useToast'
 import { useSettings } from '../composables/useSettings'
 import { useAI } from '../composables/useAI'
 import { useSync } from '../composables/useSync'
 import { AI_DEFAULTS } from '../types/ai'
-import type { Category } from '../types/question'
 import type { AIConfig } from '../types/ai'
 
 const { showToast } = useToast()
 const { darkMode, dailyGoal, toggleDark, saveDailyGoal, applyTheme, loadSettings } = useSettings()
 const { aiEnabled, aiConfig, saveAIConfig, toggleAI, testConnection: testAIConnection } = useAI()
-const counts = ref<Record<Category, number>>({} as Record<Category, number>)
 const confirmClear = ref(false)
 let clearTimer: ReturnType<typeof setTimeout> | null = null
 const appVersion = import.meta.env.PACKAGE_VERSION || '0.0.0'
@@ -62,15 +58,13 @@ onMounted(async () => {
   try {
     await loadSettings()
     applyTheme()
-    // 5 个分类并发加载，不再串行 await 5 次
-    counts.value = await getCategoryCounts()
 
     // 加载 AI 配置
     if (aiConfig.value) {
       aiForm.value = { ...aiConfig.value }
     }
   } catch (e) {
-    // 设置页加载失败不阻断页面，题库计数会显示 "—"
+    // 设置页加载失败不阻断页面
     console.warn('设置页加载失败:', e)
     applyTheme()
   }
@@ -82,15 +76,6 @@ onUnmounted(() => {
     clearTimer = null
   }
 })
-
-async function refreshCounts() {
-  try {
-    counts.value = await getCategoryCounts()
-  } catch (e) {
-    // 刷新失败不阻断页面
-    console.warn('刷新题库计数失败:', e)
-  }
-}
 
 async function handleExport() {
   const data = await exportData()
@@ -130,8 +115,6 @@ function handleImport() {
         await importData(text, { merge: true })
         showToast('导入成功（合并模式）', 'success')
       }
-      // 刷新页面数据
-      await refreshCounts()
     } catch {
       showToast('导入失败，请检查文件格式', 'error')
     }
@@ -154,8 +137,6 @@ async function handleClear() {
   }
   await clearAllData()
   confirmClear.value = false
-  // 清空数据后刷新页面状态
-  counts.value = Object.fromEntries(CATEGORIES.map((c) => [c.key, 0])) as Record<Category, number>
   showToast('数据已清空', 'success')
 }
 
@@ -194,8 +175,6 @@ async function handleToggleAI(enabled: boolean) {
   await toggleAI(enabled)
   showToast(enabled ? 'AI 功能已启用' : 'AI 功能已禁用', 'success')
 }
-
-const totalCount = computed(() => Object.values(counts.value).reduce((a, b) => a + b, 0))
 
 // 云端同步：状态文案与操作
 const syncStatusText = computed(() => {
@@ -290,20 +269,6 @@ function handleAutoSyncToggle() {
     </header>
 
     <div class="section">
-      <h2>题库信息</h2>
-      <div v-for="c in CATEGORIES" :key="c.key" class="info-row">
-        <span>{{ c.long }}</span>
-        <span>{{ counts[c.key] || '—' }} 题</span>
-      </div>
-      <div class="info-row total">
-        <span>合计</span><span>{{ totalCount }} 题</span>
-      </div>
-      <div class="info-row">
-        <span>版本</span><span>v{{ appVersion }}</span>
-      </div>
-    </div>
-
-    <div class="section">
       <h2>外观</h2>
       <button class="toggle-row" role="switch" :aria-checked="darkMode" @click="toggleDark">
         <span>深色模式</span>
@@ -350,6 +315,25 @@ function handleAutoSyncToggle() {
       <p class="ai-description">
         经 GitHub 私有 Gist 在多设备间同步刷题记录，学习数据经同步密码加密后上传。
       </p>
+
+      <details class="sync-guide" :open="!syncConnected">
+        <summary>配置教程</summary>
+        <ol>
+          <li>
+            获取令牌：打开
+            <a href="https://github.com/settings/tokens" target="_blank" rel="noreferrer">令牌页</a>
+            新建 classic 令牌，只勾选 <code>gist</code> 权限，把
+            <code>ghp_</code> 开头的令牌粘贴到下方。
+          </li>
+          <li>设置同步密码：自己定一个密码，用于加密上传的数据；多台设备必须用同一个密码。</li>
+          <li>点「连接并同步」：应用会自动创建私有 Gist 并上传本机记录。</li>
+          <li>其他设备重复以上步骤（同一令牌、同一密码），多端记录即自动合并。</li>
+        </ol>
+        <p class="guide-flow">
+          同步流程：本机记录加密上传，同时拉取其他设备的记录解密合并，同题以最新时间为准；本地有新记录后约
+          1～2 分钟自动同步一轮，也可点「立即同步」手动触发。
+        </p>
+      </details>
 
       <div class="sync-status">
         <span class="status-dot" :class="syncStatusClass"></span>
@@ -466,11 +450,6 @@ function handleAutoSyncToggle() {
       </template>
 
       <div v-if="syncError" class="test-result error" role="alert">{{ syncError }}</div>
-
-      <p class="privacy-note">
-        说明：私有 Gist
-        只是链接不可猜，并非真正的私有存储；本应用在上传前已用同步密码加密全部学习数据。请妥善保管同步密码——忘记密码将无法解密云端数据。
-      </p>
     </div>
 
     <div class="section">
@@ -592,6 +571,8 @@ function handleAutoSyncToggle() {
         <a href="https://github.com/tianxingleo/dlut-nihongo-quiz" target="_blank">GitHub 仓库</a>
         <span class="sep">·</span>
         <span>Apache-2.0</span>
+        <span class="sep">·</span>
+        <span>v{{ appVersion }}</span>
       </p>
     </div>
   </div>
@@ -629,13 +610,6 @@ h1 {
   padding: 6px 0;
   font-size: 14px;
   color: var(--text-secondary);
-}
-.info-row.total {
-  border-top: 1px solid var(--border);
-  margin-top: 4px;
-  padding-top: 10px;
-  font-weight: 600;
-  color: var(--text-primary);
 }
 
 .toggle-row {
@@ -944,11 +918,41 @@ h1 {
 .resume-block {
   margin: 12px 0;
 }
-.privacy-note {
-  font-size: 12px;
+.sync-guide {
+  font-size: 13px;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  padding: 8px 14px;
+  margin-bottom: 14px;
+}
+.sync-guide summary {
+  cursor: pointer;
+  padding: 4px 0;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.sync-guide ol {
+  margin: 8px 0 8px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
   line-height: 1.7;
-  color: var(--text-muted);
-  margin-top: 12px;
+}
+.sync-guide a {
+  color: var(--accent);
+}
+.sync-guide code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  padding: 1px 5px;
+  background: var(--bg-hover);
+  border: 1px solid var(--border);
+}
+.guide-flow {
+  margin: 8px 0 6px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+  line-height: 1.7;
 }
 
 @media (max-width: 480px) {
