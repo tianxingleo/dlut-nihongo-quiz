@@ -22,6 +22,7 @@ import {
   SYNC_SETTINGS_FORBIDDEN_PATTERN,
   SYNC_SETTINGS_WHITELIST,
 } from '../../types/sync'
+import type { MyCourse } from '../../types/study'
 
 /** 空时间戳归一为空串，参与字符串比较（ISO 格式下字典序即时间序） */
 function tsOf(value: string | undefined): string {
@@ -182,6 +183,48 @@ export function isSettingSyncable(key: string): boolean {
   return (SYNC_SETTINGS_WHITELIST as readonly string[]).includes(key)
 }
 
+function parseMyCourses(value: string): MyCourse[] {
+  try {
+    const parsed = JSON.parse(value) as unknown
+    if (!Array.isArray(parsed)) return []
+    return parsed.filter(
+      (item): item is MyCourse =>
+        !!item && typeof item === 'object' && typeof (item as MyCourse).courseId === 'string',
+    )
+  } catch {
+    return []
+  }
+}
+
+/**
+ * 我的课程合并：按课程标识逐项最后写入胜出。
+ * 整数组覆盖会丢操作（电脑加一门、手机加另一门只能留一个），逐项合并则两边都保留。
+ * 删除标记同样参与合并并保留在输出中，保证第三台设备能收敛。
+ */
+export function mergeMyCourses(local: MyCourse[], remote: MyCourse[]): MyCourse[] {
+  const merged = new Map<string, MyCourse>()
+  for (const item of local) merged.set(item.courseId, item)
+  for (const item of remote) {
+    const current = merged.get(item.courseId)
+    if (!current || tsOf(item.updatedAt) > tsOf(current.updatedAt)) {
+      merged.set(item.courseId, item)
+    }
+  }
+  return [...merged.values()].sort((a, b) => (a.courseId < b.courseId ? -1 : 1))
+}
+
+function mergeMyCoursesEntries(
+  local: SyncSettingEntry,
+  remote: SyncSettingEntry,
+): SyncSettingEntry {
+  const merged = mergeMyCourses(parseMyCourses(local.value), parseMyCourses(remote.value))
+  return {
+    key: 'myCourses',
+    value: JSON.stringify(merged),
+    updatedAt: tsOf(remote.updatedAt) > tsOf(local.updatedAt) ? remote.updatedAt : local.updatedAt,
+  }
+}
+
 /** 设置合并：只处理白名单键，逐键最后写入胜出，时间戳持平时保留本地 */
 export function mergeSettings(
   local: SyncSettingEntry[],
@@ -196,7 +239,15 @@ export function mergeSettings(
   for (const item of remote) {
     if (!isSettingSyncable(item.key)) continue
     const current = merged.get(item.key)
-    if (!current || tsOf(item.updatedAt) > tsOf(current.updatedAt)) {
+    if (!current) {
+      merged.set(item.key, item)
+      continue
+    }
+    if (item.key === 'myCourses') {
+      merged.set(item.key, mergeMyCoursesEntries(current, item))
+      continue
+    }
+    if (tsOf(item.updatedAt) > tsOf(current.updatedAt)) {
       merged.set(item.key, item)
     }
   }

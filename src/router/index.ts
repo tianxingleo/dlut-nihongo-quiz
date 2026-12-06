@@ -15,7 +15,7 @@ const notesRoutes = [
 ]
 
 // 信息架构收束（两层导航）说明：
-//   顶层只有「课程广场 / 全局搜索 / 设置」；进入课程后由布局层叠加「学科工作台」
+//   顶层只有「课程广场 / 我的学习 / 全局搜索 / 设置」；进入课程后由布局层叠加「学科工作台」
 //  （面包屑 + 课程切换器 + Tab），工作台 Tab 直接复用下面的既有功能路由。
 //   为此新增两个规范地址（与旧地址同内容、可互换），旧地址全部保留可用：
 //   - /courses：课程广场的规范别名（内容同 /）
@@ -70,6 +70,7 @@ const router = createRouter({
     { path: '/history', name: 'history', component: () => import('../pages/HistoryPage.vue') },
     { path: '/analysis', name: 'analysis', component: () => import('../pages/AnalysisPage.vue') },
     { path: '/settings', name: 'settings', component: () => import('../pages/SettingsPage.vue') },
+    { path: '/study', name: 'study', component: () => import('../pages/StudyCenterPage.vue') },
     ...notesRoutes,
     {
       path: '/hidden-portal',

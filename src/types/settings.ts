@@ -6,6 +6,7 @@
  */
 import type { Category } from './question'
 import type { AIConfig } from './ai'
+import type { MyCourse, StudyPreferences, StudyProfile } from './study'
 
 export interface SettingsMap {
   activeCategory: Category
@@ -18,6 +19,12 @@ export interface SettingsMap {
   aiConfig: AIConfig | null
   aiEnabled: boolean
   furiganaEnabled: boolean
+  /** 个人学习中心：本地档案 */
+  studyProfile: StudyProfile
+  /** 个人学习中心：我的课程列表 */
+  myCourses: MyCourse[]
+  /** 个人学习中心：展示偏好 */
+  studyPreferences: StudyPreferences
 }
 
 /** 所有合法的设置键名 */

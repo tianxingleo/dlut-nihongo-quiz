@@ -8,6 +8,8 @@ import { CATEGORIES, getCategoryMeta } from '../config/categories'
 import { findScopeFilter } from '../config/scopeFilters'
 import { storeToRefs } from 'pinia'
 import { useCategoryStore } from '../stores/category'
+import { useStudyProfile } from '../composables/useStudyProfile'
+import { useToast } from '../composables/useToast'
 import {
   ENTRIES,
   entryDir,
@@ -92,6 +94,22 @@ function courseTarget(entry: EntryMeta): EntryTarget {
 const categoryStore = useCategoryStore()
 const { activeCategory } = storeToRefs(categoryStore)
 const currentCourseEntry = computed(() => entryOfCategory(activeCategory.value))
+const studyProfile = useStudyProfile()
+const { showToast } = useToast()
+
+async function toggleJoinCourse(courseId: string) {
+  try {
+    if (studyProfile.isJoined(courseId)) {
+      await studyProfile.leave(courseId)
+      showToast('已从我的课程移除', 'info')
+    } else {
+      await studyProfile.join(courseId)
+      showToast('已加入我的课程', 'success')
+    }
+  } catch {
+    showToast('操作失败，请重试', 'error')
+  }
+}
 
 /**
  * 首页的课程卡，每张一行；`dir` 是这门课所在的目录（见 entries.ts 的 entryDir）。
@@ -284,7 +302,7 @@ async function refresh() {
 
 onMounted(async () => {
   await categoryStore.loadActiveCategory()
-  await refresh()
+  await Promise.all([refresh(), studyProfile.refresh()])
 })
 watch(isUnlocked, refresh)
 </script>
@@ -295,9 +313,19 @@ watch(isUnlocked, refresh)
 
     <!-- 课程页：某门课的题库与笔记 -->
     <header v-if="currentEntry" class="paper-header">
-      <RouterLink class="btn btn-ghost" :to="currentGroup ? '/' + currentEntry.key : '/'">{{
-        currentGroup ? '← 返回' + currentEntry.name : '← 返回课程广场'
-      }}</RouterLink>
+      <div class="paper-header-top">
+        <RouterLink class="btn btn-ghost" :to="currentGroup ? '/' + currentEntry.key : '/'">{{
+          currentGroup ? '← 返回' + currentEntry.name : '← 返回课程广场'
+        }}</RouterLink>
+        <button
+          type="button"
+          class="btn btn-sm"
+          :class="studyProfile.isJoined(currentEntry.key) ? 'btn-ghost' : 'btn-outline'"
+          @click="toggleJoinCourse(currentEntry.key)"
+        >
+          {{ studyProfile.isJoined(currentEntry.key) ? '已加入我的课程' : '加入我的课程' }}
+        </button>
+      </div>
       <h1>{{ currentEntry.name }}{{ currentGroup ? ' · ' + currentGroup.name : '' }}</h1>
       <p>
         {{ entrySummary
@@ -373,27 +401,33 @@ watch(isUnlocked, refresh)
         <section v-else>
           <p v-if="!visibleCourses.length">该分类暂无题库。</p>
           <div v-else class="subject-grid">
-            <RouterLink
-              v-for="c in visibleCourses"
-              :key="c.key"
-              class="subject-card subject-link"
-              :to="c.to"
-            >
-              <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
-              <div class="sc-body">
-                <h4 class="sc-title">
-                  <span class="sc-title-text">{{ c.name }}</span>
-                  <span v-if="c.notes.length" class="sc-tag">笔记</span>
-                </h4>
-                <p class="sc-desc">{{ c.desc }}</p>
-                <p v-if="c.progress.done" class="sc-progress-text">
-                  已做 {{ c.progress.done }} 题 · 正确率 {{ c.progress.rate }}%
-                </p>
-              </div>
-              <div class="sc-count">
-                {{ loading || error ? '—' : c.count }}
-              </div>
-            </RouterLink>
+            <div v-for="c in visibleCourses" :key="c.key" class="course-row">
+              <RouterLink class="subject-card subject-link course-link" :to="c.to">
+                <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
+                <div class="sc-body">
+                  <h4 class="sc-title">
+                    <span class="sc-title-text">{{ c.name }}</span>
+                    <span v-if="c.notes.length" class="sc-tag">笔记</span>
+                  </h4>
+                  <p class="sc-desc">{{ c.desc }}</p>
+                  <p v-if="c.progress.done" class="sc-progress-text">
+                    已做 {{ c.progress.done }} 题 · 正确率 {{ c.progress.rate }}%
+                  </p>
+                </div>
+                <div class="sc-count">
+                  {{ loading || error ? '—' : c.count }}
+                </div>
+              </RouterLink>
+              <button
+                type="button"
+                class="btn btn-sm join-btn"
+                :class="studyProfile.isJoined(c.key) ? 'btn-ghost' : 'btn-outline'"
+                :aria-pressed="studyProfile.isJoined(c.key)"
+                @click="toggleJoinCourse(c.key)"
+              >
+                {{ studyProfile.isJoined(c.key) ? '已加入' : '加入' }}
+              </button>
+            </div>
           </div>
         </section>
       </template>
@@ -551,6 +585,13 @@ watch(isUnlocked, refresh)
 .paper-header {
   padding: 40px 0 28px;
 }
+.paper-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
 .paper-header h1 {
   margin: 20px 0 12px;
   font-family: var(--font-display);
@@ -677,6 +718,23 @@ watch(isUnlocked, refresh)
 }
 .paper-row .subject-card {
   border-bottom: 0;
+}
+.course-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.course-row .subject-card {
+  border-bottom: 0;
+}
+.course-link {
+  min-width: 0;
+}
+.join-btn {
+  flex-shrink: 0;
+  margin-right: 4px;
 }
 .sc-body {
   flex: 1;

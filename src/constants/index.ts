@@ -16,6 +16,9 @@ export const STORAGE_KEYS = {
   DAILY_GOAL: 'dailyGoal',
   ACTIVE_CATEGORY: 'activeCategory',
   FURIGANA_ENABLED: 'furiganaEnabled',
+  STUDY_PROFILE: 'studyProfile',
+  MY_COURSES: 'myCourses',
+  STUDY_PREFERENCES: 'studyPreferences',
 } as const
 
 // ─── 间隔重复 ──────────────────────────────────────────────

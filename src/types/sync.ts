@@ -124,7 +124,7 @@ export interface SyncImportResult {
 }
 
 /**
- * 允许同步的设置键白名单：只含展示偏好。
+ * 允许同步的设置键白名单：只含展示偏好与个人学习偏好。
  * 注意 aiConfig（含接口密钥）与任何凭据类键一律不在此列。
  */
 export const SYNC_SETTINGS_WHITELIST: readonly string[] = [
@@ -132,6 +132,9 @@ export const SYNC_SETTINGS_WHITELIST: readonly string[] = [
   'dailyGoal',
   'furiganaEnabled',
   'activeCategory',
+  'studyProfile',
+  'myCourses',
+  'studyPreferences',
 ]
 
 /** 显式禁同步的设置键：即使未来被误加入白名单也要拦截 */

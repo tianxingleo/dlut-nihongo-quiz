@@ -71,11 +71,12 @@ function onPressEnd() {
   }
 }
 
-// 两层导航的顶层：只保留「课程广场 / 全局搜索 / 设置」。
+// 两层导航的顶层：只保留「课程广场 / 我的学习 / 全局搜索 / 设置」。
 // 刷题、错题、收藏、统计收进学科工作台 Tab（见 WorkspaceBar），历史页保留旧地址可用。
 // 全局搜索是打开检索浮层的按钮（类名 search-trigger 供端到端定位，勿改）。
 const topNavLinks = [
   { to: '/', label: '课程广场' },
+  { to: '/study', label: '我的学习' },
   { to: '/settings', label: '设置' },
 ] as const
 
@@ -331,6 +332,7 @@ function switchWorkspaceCourse(entryKey: string) {
               <div class="drawer-section-title">主导航</div>
               <div class="drawer-nav-links">
                 <RouterLink to="/" @click="navigateTo('/')">课程广场</RouterLink>
+                <RouterLink to="/study" @click="navigateTo('/study')">我的学习</RouterLink>
                 <button class="mobile-search-trigger" @click="openSearch">⌕ 全局搜索</button>
                 <RouterLink to="/settings" @click="navigateTo('/settings')">设置</RouterLink>
               </div>
