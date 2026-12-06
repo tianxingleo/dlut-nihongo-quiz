@@ -31,6 +31,9 @@ jobs:
       - name: Audit question banks
         run: npm run audit:banks
 
+      - name: Lint
+        run: npm run lint
+
       - name: Build
         run: npm run build
 
