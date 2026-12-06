@@ -7,6 +7,7 @@ import { UI } from '../constants'
 import { useToast } from '../composables/useToast'
 import { useSettings } from '../composables/useSettings'
 import { useAI } from '../composables/useAI'
+import { useSync } from '../composables/useSync'
 import { AI_DEFAULTS } from '../types/ai'
 import type { Category } from '../types/question'
 import type { AIConfig } from '../types/ai'
@@ -30,6 +31,32 @@ const aiForm = ref<AIConfig>({
 const showApiKey = ref(false)
 const testingConnection = ref(false)
 const testResult = ref<{ success: boolean; message: string } | null>(null)
+
+// 云端同步
+const {
+  connected: syncConnected,
+  syncing,
+  pendingCount,
+  lastSyncText,
+  lastError: syncError,
+  deviceId,
+  deviceName,
+  autoSync,
+  recordCounts,
+  needsPassword,
+  connectAndSync,
+  disconnect: disconnectSync,
+  resumeWithPassword,
+  refreshNow,
+  setAutoSync,
+} = useSync()
+const syncTokenInput = ref('')
+const syncPasswordInput = ref('')
+const showSyncToken = ref(false)
+const rememberSyncToken = ref(false)
+const manualGistId = ref('')
+const connecting = ref(false)
+const resuming = ref(false)
 
 onMounted(async () => {
   try {
@@ -169,6 +196,92 @@ async function handleToggleAI(enabled: boolean) {
 }
 
 const totalCount = computed(() => Object.values(counts.value).reduce((a, b) => a + b, 0))
+
+// 云端同步：状态文案与操作
+const syncStatusText = computed(() => {
+  if (!syncConnected.value) return '未连接'
+  if (syncing.value) return '同步中…'
+  if (needsPassword.value) return '已连接，等待输入同步密码'
+  if (syncError.value) return '同步异常'
+  return '已连接'
+})
+
+const syncStatusClass = computed(() => {
+  if (!syncConnected.value) return ''
+  if (syncing.value || needsPassword.value) return 'warn'
+  if (syncError.value) return 'error'
+  return 'ok'
+})
+
+const syncRecordText = computed(() => {
+  if (!recordCounts.value) return '本地库第二阶段接入后展示'
+  const c = recordCounts.value
+  return `答题 ${c.attempts} 条 · 题目 ${c.questions} 题`
+})
+
+async function handleConnect() {
+  if (connecting.value) return
+  connecting.value = true
+  try {
+    const result = await connectAndSync({
+      token: syncTokenInput.value,
+      password: syncPasswordInput.value,
+      rememberToken: rememberSyncToken.value,
+      gistId: manualGistId.value.trim() || undefined,
+    })
+    if (result.status === 'error') {
+      showToast(result.message ?? '连接失败', 'error')
+    } else {
+      showToast('已连接并完成首次同步', 'success')
+      syncTokenInput.value = ''
+      syncPasswordInput.value = ''
+      manualGistId.value = ''
+    }
+  } finally {
+    connecting.value = false
+  }
+}
+
+async function handleResumeSync() {
+  if (resuming.value) return
+  resuming.value = true
+  try {
+    const result = await resumeWithPassword(syncPasswordInput.value)
+    if (result.status === 'error' || result.status === 'needs-password') {
+      showToast(result.message ?? '恢复失败', 'error')
+    } else {
+      showToast('同步已恢复', 'success')
+      syncPasswordInput.value = ''
+    }
+  } finally {
+    resuming.value = false
+  }
+}
+
+async function handleSyncNow() {
+  const result = await refreshNow()
+  if (result.status === 'ok') {
+    showToast('同步完成', 'success')
+  } else if (result.status === 'up-to-date') {
+    showToast('已是最新，无需同步', 'info')
+  } else if (result.status === 'busy') {
+    showToast('上一轮同步尚未结束', 'info')
+  } else if (result.status === 'offline') {
+    showToast('连不上云端，已保留本地数据', 'info')
+  } else if (result.message) {
+    showToast(result.message, 'error')
+  }
+}
+
+function handleDisconnectSync() {
+  if (!confirm('断开后本机不再自动同步，云端数据会保留。确定断开吗？')) return
+  disconnectSync()
+  showToast('已断开云端同步', 'success')
+}
+
+function handleAutoSyncToggle() {
+  setAutoSync(!autoSync.value)
+}
 </script>
 <template>
   <div class="settings-page">
@@ -230,6 +343,134 @@ const totalCount = computed(() => Object.values(counts.value).reduce((a, b) => a
           {{ confirmClear ? '再次点击确认清空' : '清空所有数据' }}
         </button>
       </div>
+    </div>
+
+    <div class="section">
+      <h2>云端同步</h2>
+      <p class="ai-description">
+        经 GitHub 私有 Gist 在多设备间同步刷题记录，学习数据经同步密码加密后上传。
+      </p>
+
+      <div class="sync-status">
+        <span class="status-dot" :class="syncStatusClass"></span>
+        <span>{{ syncStatusText }}</span>
+      </div>
+
+      <template v-if="!syncConnected">
+        <div class="ai-config-form">
+          <div class="form-group">
+            <label for="sync-token">GitHub Token</label>
+            <div class="api-key-input">
+              <input
+                id="sync-token"
+                v-model="syncTokenInput"
+                :type="showSyncToken ? 'text' : 'password'"
+                placeholder="ghp_ 开头的令牌，需勾选 gist 权限"
+                autocomplete="off"
+              />
+              <button class="toggle-visibility" @click="showSyncToken = !showSyncToken">
+                {{ showSyncToken ? '隐藏' : '显示' }}
+              </button>
+            </div>
+            <span class="form-hint">在 GitHub 个人设置中生成，仅需勾选 gist 权限</span>
+          </div>
+
+          <div class="form-group">
+            <label for="sync-password">同步密码</label>
+            <input
+              id="sync-password"
+              v-model="syncPasswordInput"
+              type="password"
+              placeholder="用于加密云端数据，请牢记"
+              autocomplete="off"
+            />
+            <span class="form-hint">只保存在内存中，刷新页面后需重新输入</span>
+          </div>
+
+          <label class="remember-row">
+            <input v-model="rememberSyncToken" type="checkbox" />
+            <span>记住 Token（保存在本机浏览器）</span>
+          </label>
+          <p v-if="rememberSyncToken" class="risk-hint">
+            风险提示：Token
+            将以明文存放在本机浏览器存储中，能接触这台设备的人可能看到。请勿在公共电脑上勾选。
+          </p>
+
+          <details class="advanced">
+            <summary>手动填写 gist 编号（找回老记录）</summary>
+            <div class="form-group">
+              <input
+                v-model="manualGistId"
+                type="text"
+                placeholder="留空则自动找回或新建"
+                autocomplete="off"
+              />
+            </div>
+          </details>
+
+          <div class="ai-actions">
+            <button class="btn btn-accent" :disabled="connecting" @click="handleConnect">
+              {{ connecting ? '连接中...' : '连接并同步' }}
+            </button>
+          </div>
+        </div>
+      </template>
+
+      <template v-else>
+        <div class="info-row">
+          <span>本机设备</span>
+          <span>{{ deviceName }}（{{ deviceId }}）</span>
+        </div>
+        <div class="info-row">
+          <span>学习记录</span>
+          <span>{{ syncRecordText }}</span>
+        </div>
+        <div class="info-row">
+          <span>上次同步</span>
+          <span>{{ lastSyncText || '尚未同步' }}</span>
+        </div>
+        <div v-if="pendingCount > 0" class="info-row">
+          <span>待同步</span>
+          <span>{{ pendingCount }} 条</span>
+        </div>
+
+        <div v-if="needsPassword" class="form-group resume-block">
+          <label for="sync-password-again">同步密码</label>
+          <div class="api-key-input">
+            <input
+              id="sync-password-again"
+              v-model="syncPasswordInput"
+              type="password"
+              placeholder="刷新后需重新输入密码"
+              autocomplete="off"
+            />
+            <button class="toggle-visibility" :disabled="resuming" @click="handleResumeSync">
+              {{ resuming ? '恢复中' : '恢复同步' }}
+            </button>
+          </div>
+        </div>
+
+        <div class="ai-toggle-row">
+          <span>自动同步</span>
+          <button class="toggle-btn" :class="{ active: autoSync }" @click="handleAutoSyncToggle">
+            {{ autoSync ? '已开启' : '已关闭' }}
+          </button>
+        </div>
+
+        <div class="ai-actions">
+          <button class="btn btn-accent" :disabled="syncing" @click="handleSyncNow">
+            {{ syncing ? '同步中...' : '立即同步' }}
+          </button>
+          <button class="btn btn-outline danger" @click="handleDisconnectSync">断开连接</button>
+        </div>
+      </template>
+
+      <div v-if="syncError" class="test-result error" role="alert">{{ syncError }}</div>
+
+      <p class="privacy-note">
+        说明：私有 Gist
+        只是链接不可猜，并非真正的私有存储；本应用在上传前已用同步密码加密全部学习数据。请妥善保管同步密码——忘记密码将无法解密云端数据。
+      </p>
     </div>
 
     <div class="section">
@@ -643,6 +884,71 @@ h1 {
   border-left-color: var(--wrong);
   background: color-mix(in srgb, var(--wrong) 8%, transparent);
   color: var(--wrong);
+}
+
+/* 云端同步样式（复用上方表单与按钮类，仅补充状态行等少量样式） */
+.sync-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  flex-shrink: 0;
+}
+.status-dot.ok {
+  background: var(--correct);
+}
+.status-dot.warn {
+  background: var(--accent);
+}
+.status-dot.error {
+  background: var(--wrong);
+}
+.remember-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+.remember-row input {
+  accent-color: var(--accent);
+}
+.risk-hint {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--wrong);
+  background: color-mix(in srgb, var(--wrong) 8%, transparent);
+  border-left: 3px solid var(--wrong);
+  padding: 8px 12px;
+}
+.advanced {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+.advanced summary {
+  cursor: pointer;
+  padding: 6px 0;
+}
+.advanced .form-group {
+  margin-top: 6px;
+}
+.resume-block {
+  margin: 12px 0;
+}
+.privacy-note {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-top: 12px;
 }
 
 @media (max-width: 480px) {
