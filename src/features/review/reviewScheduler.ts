@@ -18,59 +18,29 @@ export function isWrong(s: QuestionStats): boolean {
   return s.wrongCount > 0 && (s.wrongCount >= s.correctCount || s.masteryLevel <= 2)
 }
 
-// 间隔重复：按 masteryLevel 和历史正确率动态计算下次到期天数。
-// recordAttempt 会写入 reviewDueAt，此处优先使用数据库值，兜底派生计算（兼容旧数据）。
+// ─── 复习间隔：单一数据源 ────────────────────────────────────
+// 全应用唯一的间隔计算：recordAttempt() 写入 reviewDueAt 与
+// deriveReviewDueAt() 兜底派生都调用这里，保证写读一致。
+// 当前实现为固定查表（INTERVAL_DAYS），与历史写入行为兼容；
+// 更复杂的调度算法（如 FSRS）是后续事项，不在此处引入。
+
+/** 按掌握度查表得到复习间隔天数（纯函数）。未知掌握度兜底 1 天。 */
+export function calcIntervalDays(masteryLevel: number): number {
+  return INTERVAL_DAYS[masteryLevel] ?? 1
+}
+
+/** 由「上次作答时间 + 掌握度」推算下次到期时间（纯函数）。 */
+export function calcReviewDueAt(lastAttemptAt: string, masteryLevel: number): string {
+  if (!lastAttemptAt) return ''
+  const days = calcIntervalDays(masteryLevel)
+  return new Date(new Date(lastAttemptAt).getTime() + days * 86_400_000).toISOString()
+}
+
+// 间隔重复：优先使用数据库中已存储的值（recordAttempt 会写入），
+// 兜底派生计算（兼容 reviewDueAt 为空的旧数据）。
 export function deriveReviewDueAt(s: QuestionStats): string {
-  // 优先使用数据库中已存储的值（recordAttempt 会写入）
   if (s.reviewDueAt) return s.reviewDueAt
-  // 兜底：兼容旧数据（reviewDueAt 为空时派生计算）
-  if (!s.lastAttemptAt) return ''
-  const days = calcIntervalDays(s)
-  return new Date(new Date(s.lastAttemptAt).getTime() + days * 86_400_000).toISOString()
-}
-
-// 根据 masteryLevel 和历史正确率动态计算复习间隔天数（简化版 SM-2 算法）
-function calcIntervalDays(s: QuestionStats): number {
-  const base = INTERVAL_DAYS[s.masteryLevel] ?? 1
-  // 如果没有答题记录，使用基础间隔
-  if (s.attemptCount === 0) return base
-
-  // 计算简易因子（EF）- 类似 SM-2 算法
-  // EF 根据连续正确次数和正确率动态调整
-  const correctRate = s.correctCount / s.attemptCount
-  const consecutiveCorrect = estimateConsecutiveCorrect(s)
-
-  // 基础 EF 值（1.0 = 标准间隔，>1.0 延长，<1.0 缩短）
-  let ef = 1.0
-
-  // 根据正确率调整 EF
-  if (correctRate >= 0.9) {
-    ef *= 1.6 // 高正确率，显著延长间隔
-  } else if (correctRate >= 0.7) {
-    ef *= 1.3 // 中高正确率，适度延长
-  } else if (correctRate >= 0.5) {
-    ef *= 1.0 // 中等正确率，保持基础
-  } else {
-    ef *= 0.6 // 低正确率，缩短间隔
-  }
-
-  // 根据连续正确次数进一步调整
-  if (consecutiveCorrect >= 5) {
-    ef *= 1.2 // 连续正确多次，额外延长
-  } else if (consecutiveCorrect >= 3) {
-    ef *= 1.1
-  }
-
-  // 应用 EF 到基础间隔，上限 365 天避免失控
-  return Math.max(1, Math.min(365, Math.round(base * ef)))
-}
-
-// 估算连续正确次数（基于 lastCorrect 和 masteryLevel）
-function estimateConsecutiveCorrect(s: QuestionStats): number {
-  if (!s.lastCorrect) return 0
-  // 如果上次答对，根据 masteryLevel 估算连续正确次数
-  // masteryLevel 越高，连续正确次数越多
-  return Math.max(1, s.masteryLevel)
+  return calcReviewDueAt(s.lastAttemptAt, s.masteryLevel)
 }
 
 export function isReviewDue(s: QuestionStats, now: Date = new Date()): boolean {

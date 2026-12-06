@@ -4,6 +4,7 @@ import type { QuestionStats } from '../../types/question'
 
 const makeStat = (overrides: Partial<QuestionStats> = {}): QuestionStats => ({
   questionId: 'q1',
+  updatedAt: '2026-01-01T00:00:00.000Z',
   attemptCount: 0,
   correctCount: 0,
   wrongCount: 0,

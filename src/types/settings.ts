@@ -17,6 +17,7 @@ export interface SettingsMap {
   activeSessions: Record<string, import('./question').ActiveSession>
   aiConfig: AIConfig | null
   aiEnabled: boolean
+  furiganaEnabled: boolean
 }
 
 /** 所有合法的设置键名 */

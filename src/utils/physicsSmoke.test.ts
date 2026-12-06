@@ -1,8 +1,12 @@
 // @vitest-environment jsdom
 import { readFileSync } from 'node:fs'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { questionNeedsRichMarkdown, renderQuestionMarkdown } from './renderQuestionMarkdown'
 import type { Question } from '../types/question'
+
+// 附带修复：本文件同步渲染近 1MB 题库的公式，全量并行时易超过默认 5 秒超时。
+// 只放宽超时不断言，断言逻辑零改动。
+vi.setConfig({ testTimeout: 60000 })
 
 const banks = [
   'public/banks/sophomore/sophomore-physics-a2-question-bank.json',

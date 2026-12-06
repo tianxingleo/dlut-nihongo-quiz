@@ -15,6 +15,7 @@ export const STORAGE_KEYS = {
   DARK_MODE: 'darkMode',
   DAILY_GOAL: 'dailyGoal',
   ACTIVE_CATEGORY: 'activeCategory',
+  FURIGANA_ENABLED: 'furiganaEnabled',
 } as const
 
 // ─── 间隔重复 ──────────────────────────────────────────────
@@ -49,6 +50,8 @@ export const UI = {
   SEARCH_DEBOUNCE_MS: 300,
   /** 搜索结果最大数量 */
   MAX_SEARCH_RESULTS: 50,
+  /** 搜索排序 Worker 单次调用超时 (ms)，超时后回退到主线程排序 */
+  SEARCH_WORKER_TIMEOUT_MS: 5000,
   /** 长按手势移动取消阈值 (px) */
   LONG_PRESS_MOVE_THRESHOLD: 10,
   /** 每日目标最小值 */
