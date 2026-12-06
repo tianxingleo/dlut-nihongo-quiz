@@ -19,12 +19,15 @@ const props = withDefaults(
     subtitle?: string
     enableKatex?: boolean
     footerNote?: string
+    /** 是否启用假名注音（仅日语类笔记为 true） */
+    enableFurigana?: boolean
   }>(),
   {
     chip: '',
     subtitle: '',
     enableKatex: false,
     footerNote: '',
+    enableFurigana: true,
   },
 )
 
@@ -179,8 +182,8 @@ function onScroll() {
 
 onMounted(async () => {
   rawHtml.value = renderMarkdown(props.source)
-  // 如果假名注音已启用，立即应用
-  if (furiganaEnabled.value) {
+  // 如果假名注音已启用（且本笔记允许注音），立即应用
+  if (props.enableFurigana && furiganaEnabled.value) {
     html.value = await processHtml(rawHtml.value)
   } else {
     html.value = rawHtml.value
@@ -197,9 +200,9 @@ onMounted(async () => {
   })
 })
 
-// 监听注音开关变化，动态添加/移除注音
+// 监听注音开关变化，动态添加/移除注音（本笔记禁用注音时不执行）
 watch(furiganaEnabled, async (enabled) => {
-  if (enabled) {
+  if (enabled && props.enableFurigana) {
     html.value = await processHtml(rawHtml.value)
   } else {
     html.value = rawHtml.value
@@ -226,6 +229,7 @@ const computedSubtitle = computed(() => {
         <h1>{{ title }}</h1>
         <span v-if="chip" class="meta-chip">{{ chip }}</span>
         <button
+          v-if="enableFurigana"
           class="furigana-toggle"
           :class="{ active: furiganaEnabled, loading: isFuriganaLoading }"
           :disabled="isFuriganaLoading"

@@ -4,7 +4,7 @@
  * kuroshiro-browser 使用 Brotli 压缩字典，不会被 IDM 等下载管理器拦截
  */
 
-import { Kuroshiro } from 'kuroshiro-browser'
+import type { Kuroshiro } from 'kuroshiro-browser'
 
 let kuroshiro: Kuroshiro | null = null
 let initPromise: Promise<void> | null = null
@@ -25,6 +25,9 @@ export async function initFurigana(): Promise<void> {
   isInitializing = true
   initPromise = (async () => {
     try {
+      // 动态加载注音模块：只有用户真正触发注音时才下载解析代码，
+      // 首屏与普通阅读不背这个体积（打包时会切分为独立分块）
+      const { Kuroshiro } = await import('kuroshiro-browser')
       // IS_PROD = true 表示从 public/dict/ 加载字典
       kuroshiro = await Kuroshiro.buildAndInitWithKuromoji(true)
     } catch (error) {
