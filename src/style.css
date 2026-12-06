@@ -54,7 +54,7 @@
 }
 
 /* ── 宣纸纹理系统（轻量版） ──
-   before: SVG 噪声纹理（无 feDiffuseLighting，避免逐像素法线光照重绘）
+   before: 预渲染静态噪声 tile（64×64 灰度 PNG，约 1.4KB，无滤镜，移动端无 GPU 重绘开销）
    after:  边缘晕染 vignette
    暗色模式仅调 opacity
    ──────────────────────────────── */
@@ -65,9 +65,9 @@ body::before {
   z-index: 9999;
   pointer-events: none;
   opacity: 0.03;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' seed='11'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)'/%3E%3C/svg%3E");
+  background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAAAAACPAi4CAAAFUElEQVR42kWXC7IjMQgDuSSX5JKk6JYnW29TyXxsEELIVd01W1O13T3TPVzomurd+7ZV97k79R7Yqum5O/elZ2pqunixt3vn1uzq7fXb/U3PztT97+bV7a7t3bvfrH4b9Mxw7X7X1uzWsvJts3epLpi6sLtYuW7t27/utdmd74Jr7X1e8J1tbt3aYjmCvtcuz9p7g5cvldq9KO5z7lvdVnen95LoJiYRq3uyzfmeuP0OtZ7tcuG5HQ6HJYoB41tprESP2wK4cZXVoAqiBPzsd1+p2F6kI5ZLoLdB+8cNwL9gCqwvsRWcoiiGeHfvOm8cSBcogXHfHO7NVBYwKOCwZFHyixtqNbS6ZczfhCxLUeOlovcqNFqCHcoqUocy6fUI++UAbFSMS1cW0jOm24YCDC8Vq97TbXpTAeZ+gOSKwW3WcJQQDoXhzYaJ8vYWuWiB+L4mNgpNimtZvEJFb482ykuNfUmlrRRdc++Q7YDy1d28gGaowBJ+kg+raQaRGqhyANJTI5mt0xGo7KjraoCWPu09uvmePvZOKA55VzYWMDZ7eH1GQKDOUIcKUqNyhLDkV6AOHgS60rxIU30xMkqDNtzCJR5fM4HapDEHlbm85hGh00rhdtnNR5ayMX30IjnCsWKpIyzA5hNhm1ADoYDIKBPdMUhZy5zXLs0laY+Q8NH0b0pAGzeU7/xaIh1volIFqOis0gV30qFlB6UGLHVQFEpMa1sD5O/1KzctBbp+8KhrwF4AQsfKuv1KfzsMNQJpQLs79pLabD1B1DbZSBOUW5umAFYZtIhAlsr2Joorh6VAI0ttaUTTUbARz3QlQkinWkQSb1Xb3gL5MKc7c2PYxxGYOed9SEIXKA7Uejcq/STtaaAMSGfANyZUZd1QYcSgADPgQAS4Iv2hEYBOZldZ4t2KzM9La0L96Loz4q6z/joLL8FWkpkZbafNqi31yWPJGLRLDmx6DDkqaowc/gkzykMmLv/q9WFnRh/QIGLnLAbD9UQaZLlDEuukIpHJxHJ+Z1v9xGYOR0FGI8H8gRIqUmixWQOSMRwacJAYNYZ3nbV0DXtEjiaTjLJhF5zmhS1w0AsUAYNRR9AaIBSqe75UMmCjRIiXPZYuUSUgJiqgyCGnMKWt7iNDBXjkRW6OHo20PpJrjl6/fdFmmVEKLnOn1UyGPy2A3D8HwDpjE+VBEHlLgQxVZW86WXsBVF2ffC6QaCB1k04ewiJJzYihZ9rJbJWw8l1n0c7EsRcwY8KzEc6NXI5MK01KKAi9RXtVUiwCElxWatIOGZ4dmm/GMXx4jrQqpoNYMoqGjMS7HUrIsZYOKCYp9jdfNISxN9tmuNH4fwEn6L3qu6ClcLZqg9v2QpVhtIZBHVfaUe9WEphAz7pk4NNb0fkKMTMdJXWsxHzDnef6q3E5ldq4pcU6tiuHiwwYfa+HAK2vNlHXvQTH5FCQAkZHYFJKyOsjbmceg3CwJmu3pkQLlcczw8vCggRhM6Nf81vw52M7ujJ5R/GLimq5OhoiLXScYC8hJO5O7JiRaq7SRjnTRI52PEdx4HCCeJCpuP32hDabo9UbVKMx0MY/74Rmr7JZ/3GXFi1to6apdK8hCXrR9D3GKo5l3okJ9Dy52MGai8q5ywjsV0i4GfNth2nLItGalfLkMZIDSD3PKeyjj/PUODHgE5LZgJqtMNAThiVxojhKoa/Vila3B0HFcnR8OA7GDYfdfuYpPpfqa8n04zbiOqBfzBtqohJfVW1uDVv6w8b1XLA5NAFlAH0He12Gkxzt8EBF7QOfbt9ROZ4YtMGVA4JjTdPpKUNr8QPL+xK0ljwBkQAAAABJRU5ErkJggg==');
   background-repeat: repeat;
-  background-size: 200px 200px;
+  background-size: 64px 64px;
 }
 
 /* 边缘晕染 */
@@ -101,9 +101,6 @@ body::after {
 
 [data-theme='dark'] body::before {
   opacity: 0.05;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='grain-dark'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' seed='11'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain-dark)'/%3E%3C/svg%3E");
-  background-repeat: repeat;
-  background-size: 200px 200px;
 }
 
 /* 里站 (Hidden Site) — same light palette as surface site.
@@ -613,5 +610,9 @@ select {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+  /* 弱动效偏好下关闭纸纹噪声叠层，避免固定叠层重绘开销 */
+  body::before {
+    display: none;
   }
 }
