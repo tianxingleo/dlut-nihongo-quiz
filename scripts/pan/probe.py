@@ -6,8 +6,8 @@
 用法：
   python -I scripts/pan/probe.py                       # 探测全部精选文件
   python -I scripts/pan/probe.py --course 操作系统     # 只探某课
-  python -I scripts/pan/probe.py --tree data/raw/pan/file-tree-01.json \\
-      --status data/raw/pan/download-status-01.json --course 线性代数
+  python -I scripts/pan/probe.py --tree data/raw/pan/file-tree.json \\
+      --status data/raw/pan/download-status.json --course 线性代数
 
 产物：data/raw/pan/download-status.json（downloadable / blocked / errors）
 """

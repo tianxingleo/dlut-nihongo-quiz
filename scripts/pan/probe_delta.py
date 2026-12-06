@@ -1,8 +1,8 @@
 """补探：只探测某棵树里尚未有结论的新候选，并合并进探测结论文件。
 
 用法：
-  python -I scripts/pan/probe_delta.py --tree data/raw/pan/file-tree-01-full.json \\
-      --status data/raw/pan/download-status-01-full.json
+  python -I scripts/pan/probe_delta.py --tree data/raw/pan/file-tree.json \\
+      --status data/raw/pan/download-status.json
 """
 
 from __future__ import annotations

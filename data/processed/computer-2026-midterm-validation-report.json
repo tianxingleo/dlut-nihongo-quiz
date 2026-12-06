@@ -1,0 +1,61 @@
+{
+  "category": "computer-2026-midterm",
+  "source": "data/raw/computer-2026-midterm/computer-2026-midterm.md",
+  "questions": 41,
+  "groups": [
+    "计算机组织与结构（软国）2026年"
+  ],
+  "s5": {
+    "checkedAt": "2026-12-06T08:54:58+08:00",
+    "exitCode": 2,
+    "warnings": [
+      "带待复核标记 7 处"
+    ]
+  },
+  "explanationSource": {
+    "printed": 0,
+    "generated": 39,
+    "none": 2
+  },
+  "aiAnswers": 0,
+  "needsReview": [
+    {
+      "id": "computer-2026-midterm-q008",
+      "notes": [
+        "OCR 冲突：options.D（A 路「111111110010110」/ B 路「1111111100010110」）"
+      ]
+    },
+    {
+      "id": "computer-2026-midterm-q023",
+      "notes": [
+        "OCR 冲突：stem（A 路「MIPS の R 形形式令には、16 ビットの即値フィールドがある。」/ B 路「MIPS の R 形形式命令には、16 ビットの即値フィールドがある。」）"
+      ]
+    },
+    {
+      "id": "computer-2026-midterm-q025",
+      "notes": [
+        "OCR 冲突：groupTitle（A 路「四、数值转换题（共 5 题）」/ B 路「四、数値転換題（共 5 題）」）"
+      ]
+    },
+    {
+      "id": "computer-2026-midterm-q030",
+      "notes": [
+        "OCR 冲突：groupTitle（A 路「五、题组一」/ B 路「五、題組一」）",
+        "OCR 冲突：stem（A 路「アセンブリコード：（代码块不带行号）」/ B 路「アセンブリコード：（代码块带 1～5 行号）」）"
+      ]
+    },
+    {
+      "id": "computer-2026-midterm-q034",
+      "notes": [
+        "模型标记待复核（置信度 medium）"
+      ]
+    },
+    {
+      "id": "computer-2026-midterm-q035",
+      "notes": [
+        "模型标记待复核（置信度 medium）"
+      ]
+    }
+  ],
+  "numberGaps": []
+}

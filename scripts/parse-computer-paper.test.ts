@@ -7,7 +7,7 @@
 
 import { describe, expect, it } from 'vitest'
 
-import { aiAnswerNumbers, resolveQuestionMarkers } from './parse-computer-paper'
+import { aiAnswerNumbers, resolveQuestionMarkers, trueFalseVerdict } from './parse-computer-paper'
 
 const markdown = `# jp-9
 
@@ -96,4 +96,25 @@ describe('答案来源标记', () => {
     const markers = resolveQuestionMarkers(undefined, false, false)
     expect(markers).toEqual({ answerProvenance: 'printed', status: 'ready' })
   })
+})
+
+describe('无选项二值答案 → 判断题', () => {
+  it.each([
+    ['正确', 'A'],
+    ['对', 'A'],
+    ['√', 'A'],
+    ['错误', 'B'],
+    ['错', 'B'],
+    ['×', 'B'],
+    ['  正确  ', 'A'],
+  ])('纯文本 %s 判为 %s', (text, expected) => {
+    expect(trueFalseVerdict(text)).toBe(expected)
+  })
+
+  it.each([['正确 2分'], ['对，因为…'], ['不知道'], [''], ['AB']])(
+    '带多余文字的不认：%s',
+    (text) => {
+      expect(trueFalseVerdict(text)).toBeNull()
+    },
+  )
 })

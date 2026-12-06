@@ -1,0 +1,16 @@
+{
+  "category": "computer-2026-midterm",
+  "md": "data/raw/computer-2026-midterm/computer-2026-midterm.md",
+  "md_sha256": "44a3b19077ffddbfea8506038d0ee779153f798f6d893e26817b350d34ec98c9",
+  "checked_at": "2026-12-06T08:54:58+08:00",
+  "exit_code": 2,
+  "passed": true,
+  "questions": 41,
+  "groups": 1,
+  "parser_kept": 41,
+  "parser_dropped": 0,
+  "hard_errors": [],
+  "warnings": [
+    "带待复核标记 7 处"
+  ]
+}

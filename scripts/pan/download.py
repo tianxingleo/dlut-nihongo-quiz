@@ -5,7 +5,7 @@
   python -I scripts/pan/download.py --course 数据结构 --dry-run  # 单课试算
   python -I scripts/pan/download.py --course 数据结构与算法（软国）
   python -I scripts/pan/download.py --all                        # 全量下载（约 2GB，按课断点续传）
-  python -I scripts/pan/download.py --tree data/raw/pan/file-tree-01.json \\
+  python -I scripts/pan/download.py --tree data/raw/pan/file-tree.json \\
       --dest data/downloads/freshman --raw data/raw/freshman --course 线性代数 --dry-run
 
 产物：

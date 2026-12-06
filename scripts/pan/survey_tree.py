@@ -2,7 +2,7 @@
 
 用法：
   python -I scripts/pan/survey_tree.py --tree data/raw/pan/file-tree.json
-  python -I scripts/pan/survey_tree.py --tree data/raw/pan/file-tree-01-full.json --status data/raw/pan/download-status-01.json
+  python -I scripts/pan/survey_tree.py --tree data/raw/pan/file-tree.json --status data/raw/pan/download-status.json
 
 已入库口径：data/raw/*/*/sources-manifest.json 里 status 为 downloaded/exists 的网盘路径。
 被拦口径：--status 指定的探测结论里 blocked 的文件 id。

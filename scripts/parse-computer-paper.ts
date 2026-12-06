@@ -74,19 +74,12 @@ interface ParsedQuestion {
   questionType: 'single' | 'multi' | 'judgement' | 'fill'
 }
 
-/** 判断题的选项文本（`A. 正确 / B. 错误` 这类）。 */
-const TRUE_FALSE_TEXTS = new Set([
-  '正确',
-  '错误',
-  '对',
-  '错',
-  '是',
-  '否',
-  'true',
-  'false',
-  '√',
-  '×',
-])
+/** 判断题"肯定"侧的答案文本（`A. 正确` 这类，以及无选项判断题的纯文本答案）。 */
+const TRUE_TEXTS = new Set(['正确', '对', '是', 'true', 't', '√'])
+/** 判断题"否定"侧的答案文本。 */
+const FALSE_TEXTS = new Set(['错误', '错', '否', 'false', 'f', '×'])
+/** 判断题的选项文本（二值其一即可）。 */
+const TRUE_FALSE_TEXTS = new Set([...TRUE_TEXTS, ...FALSE_TEXTS])
 
 /**
  * 按"答案 + 选项"判题型 —— **md 里不写题型**，只能这么判。
@@ -104,6 +97,20 @@ export function inferQuestionType(q: {
   const texts = q.options.map((o) => o.text.trim().toLowerCase())
   if (texts.length === 2 && texts.every((t) => TRUE_FALSE_TEXTS.has(t))) return 'judgement'
   return 'single'
+}
+
+/**
+ * 无选项时，纯文本答案是不是二值对错（`正确/错误/对/错/√/×…`）。
+ *
+ * 判断题补答案时源 md 里没有选项可写，答案只能是纯文本；返回 `A`(肯定)/`B`(否定)，
+ * 调用方据此合成 `A.正确/B.错误` 选项，前端才能按判断题渲染与判分。
+ * 文本必须**整体**就是二值词之一才认，带多余文字的一律不认（宁可保持填空）。
+ */
+export function trueFalseVerdict(answerText: string): 'A' | 'B' | null {
+  const t = answerText.trim().toLowerCase()
+  if (TRUE_TEXTS.has(t)) return 'A'
+  if (FALSE_TEXTS.has(t)) return 'B'
+  return null
 }
 
 interface Paper {
@@ -251,7 +258,24 @@ function build(paper: Paper) {
 
     // 题组名：优先用 md 里 `## 题组X：<名字>` 的名字，没有就退回分类名
     const groupTitle = q.groupName || paper.key
-    const questionType = inferQuestionType(q)
+    // 无选项的二值对错答案是判断题：合成 A.正确/B.错误选项并映射答案，
+    // 否则会被判成填空题，站上渲染成文本输入框。
+    let options = q.options
+    let answerKey = q.answerKey
+    let answerText = q.answerText
+    let questionType = inferQuestionType(q)
+    if (questionType === 'fill' && options.length === 0) {
+      const verdict = trueFalseVerdict(answerText)
+      if (verdict) {
+        options = [
+          { key: 'A', text: '正确' },
+          { key: 'B', text: '错误' },
+        ]
+        answerKey = verdict
+        answerText = verdict === 'A' ? '正确' : '错误'
+        questionType = 'judgement'
+      }
+    }
     const isMulti = questionType === 'multi'
     const reviewNotes = notes.get(q.numberInGroup)
     // 解析端的 `explanation` 带着答案行 + CRLF，这里统一成"纯解析正文 + LF"
@@ -274,9 +298,9 @@ function build(paper: Paper) {
       groupTitle,
       numberInGroup: q.numberInGroup,
       stem: q.stem,
-      options: q.options,
-      answerKey: q.answerKey,
-      answerText: q.answerText,
+      options,
+      answerKey,
+      answerText,
       translation: q.translation,
       explanation: explanationText,
       grammarPoints: [],

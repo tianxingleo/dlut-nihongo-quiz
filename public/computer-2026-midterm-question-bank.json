@@ -36,8 +36,8 @@
       "position": 1
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -77,8 +77,8 @@
       "position": 2
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -118,8 +118,8 @@
       "position": 3
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -159,8 +159,8 @@
       "position": 4
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -200,8 +200,8 @@
       "position": 5
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -241,8 +241,8 @@
       "position": 6
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -282,8 +282,8 @@
       "position": 7
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -323,12 +323,12 @@
       "position": 8
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "needs_review",
-    "questionType": "single",
     "reviewNotes": [
       "OCR 冲突：options.D（A 路「111111110010110」/ B 路「1111111100010110」）"
-    ]
+    ],
+    "explanationSource": "generated",
+    "questionType": "single"
   },
   {
     "id": "computer-2026-midterm-q009",
@@ -367,8 +367,8 @@
       "position": 9
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -408,8 +408,8 @@
       "position": 10
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -449,8 +449,8 @@
       "position": 11
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -490,8 +490,8 @@
       "position": 12
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -531,8 +531,8 @@
       "position": 13
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -572,8 +572,8 @@
       "position": 14
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -613,8 +613,8 @@
       "position": 15
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -654,8 +654,8 @@
       "position": 16
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -695,8 +695,8 @@
       "position": 17
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -736,8 +736,8 @@
       "position": 18
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -777,8 +777,8 @@
       "position": 19
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -810,9 +810,9 @@
       "position": 20
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
-    "questionType": "single"
+    "explanationSource": "generated",
+    "questionType": "judgement"
   },
   {
     "id": "computer-2026-midterm-q021",
@@ -843,9 +843,9 @@
       "position": 21
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
-    "questionType": "single"
+    "explanationSource": "generated",
+    "questionType": "judgement"
   },
   {
     "id": "computer-2026-midterm-q022",
@@ -876,9 +876,9 @@
       "position": 22
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
-    "questionType": "single"
+    "explanationSource": "generated",
+    "questionType": "judgement"
   },
   {
     "id": "computer-2026-midterm-q023",
@@ -909,12 +909,12 @@
       "position": 23
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "needs_review",
-    "questionType": "single",
     "reviewNotes": [
       "OCR 冲突：stem（A 路「MIPS の R 形形式令には、16 ビットの即値フィールドがある。」/ B 路「MIPS の R 形形式命令には、16 ビットの即値フィールドがある。」）"
-    ]
+    ],
+    "explanationSource": "generated",
+    "questionType": "judgement"
   },
   {
     "id": "computer-2026-midterm-q024",
@@ -945,9 +945,9 @@
       "position": 24
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
-    "questionType": "single"
+    "explanationSource": "generated",
+    "questionType": "judgement"
   },
   {
     "id": "computer-2026-midterm-q025",
@@ -986,12 +986,12 @@
       "position": 25
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "needs_review",
-    "questionType": "single",
     "reviewNotes": [
       "OCR 冲突：groupTitle（A 路「四、数值转换题（共 5 题）」/ B 路「四、数値転換題（共 5 題）」）"
-    ]
+    ],
+    "explanationSource": "generated",
+    "questionType": "single"
   },
   {
     "id": "computer-2026-midterm-q026",
@@ -1030,8 +1030,8 @@
       "position": 26
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1071,8 +1071,8 @@
       "position": 27
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1112,8 +1112,8 @@
       "position": 28
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1153,8 +1153,8 @@
       "position": 29
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1194,13 +1194,13 @@
       "position": 30
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "needs_review",
-    "questionType": "single",
     "reviewNotes": [
       "OCR 冲突：groupTitle（A 路「五、题组一」/ B 路「五、題組一」）",
       "OCR 冲突：stem（A 路「アセンブリコード：（代码块不带行号）」/ B 路「アセンブリコード：（代码块带 1～5 行号）」）"
-    ]
+    ],
+    "explanationSource": "generated",
+    "questionType": "single"
   },
   {
     "id": "computer-2026-midterm-q031",
@@ -1239,8 +1239,8 @@
       "position": 31
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1280,8 +1280,8 @@
       "position": 32
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1321,8 +1321,8 @@
       "position": 33
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1362,12 +1362,12 @@
       "position": 34
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
     "status": "needs_review",
-    "questionType": "single",
     "reviewNotes": [
       "模型标记待复核（置信度 medium）"
-    ]
+    ],
+    "explanationSource": "none",
+    "questionType": "single"
   },
   {
     "id": "computer-2026-midterm-q035",
@@ -1406,12 +1406,12 @@
       "position": 35
     },
     "answerProvenance": "printed",
-    "explanationSource": "none",
     "status": "needs_review",
-    "questionType": "single",
     "reviewNotes": [
       "模型标记待复核（置信度 medium）"
-    ]
+    ],
+    "explanationSource": "none",
+    "questionType": "single"
   },
   {
     "id": "computer-2026-midterm-q036",
@@ -1450,8 +1450,8 @@
       "position": 36
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1491,8 +1491,8 @@
       "position": 37
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1528,8 +1528,8 @@
       "position": 38
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1565,8 +1565,8 @@
       "position": 39
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1602,8 +1602,8 @@
       "position": 40
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1639,8 +1639,8 @@
       "position": 41
     },
     "answerProvenance": "printed",
-    "explanationSource": "generated",
     "status": "ready",
+    "explanationSource": "generated",
     "questionType": "single"
   }
 ]

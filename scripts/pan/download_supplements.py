@@ -4,7 +4,7 @@
 走 download.py 会被当成暂缓课跳过，所以按探测结论里 downloadable 的文件直下。
 
 用法：
-  python -I scripts/pan/download_supplements.py --status data/raw/pan/download-status-01-full.json \\
+  python -I scripts/pan/download_supplements.py --status data/raw/pan/download-status.json \\
       --course 中国近现代史纲要 --dest data/downloads/supplements/history
 
 产物：<dest>/… 原文件 + <dest>/sources-manifest.json（转写代理的输入清单）。

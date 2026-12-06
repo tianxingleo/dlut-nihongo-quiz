@@ -89,7 +89,10 @@ function buildCourse(key: string, checkOnly: boolean) {
   const papersFile = path.join(dir, 'papers.json')
   if (!fs.existsSync(papersFile)) throw new Error(`缺少 ${path.relative(root, papersFile)}`)
   const papers: PaperEntry[] = JSON.parse(fs.readFileSync(papersFile, 'utf-8'))
-  if (!papers.length) throw new Error(`${key} 的 papers.json 为空`)
+  if (!papers.length) {
+    console.warn(`跳过空数据课程 ${key}：papers.json 为空（有映射无文件，本轮不建库）`)
+    return null
+  }
 
   const questions: Record<string, unknown>[] = []
   const usedIds = new Set<string>()
@@ -194,8 +197,13 @@ function main() {
       ? [key]
       : []
   if (!keys.length) throw new Error('请指定 --course <课程键> 或 --all')
+  let skipped = 0
   for (const k of keys) {
     const report = buildCourse(k, checkOnly)
+    if (!report) {
+      skipped += 1
+      continue
+    }
     console.log(
       `${k}: ${report.questions} 题 / ${report.papers.length} 卷 / 待复核 ${report.needsReview}` +
         ` / 题型 ${JSON.stringify(report.questionTypes)}` +
@@ -203,6 +211,7 @@ function main() {
         (checkOnly ? '（仅检查）' : ''),
     )
   }
+  if (skipped) console.warn(`跳过空数据课程 ${skipped} 门（papers.json 为空），其余课程已构建`)
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main()

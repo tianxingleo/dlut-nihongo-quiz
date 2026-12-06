@@ -5,7 +5,7 @@
   python -I scripts/pan/list_tree.py --only 数据结构     # 只列名称包含关键字的课程
   python -I scripts/pan/list_tree.py --max-depth 3        # 限制递归深度（默认 6）
   python -I scripts/pan/list_tree.py --base-path /00课程资料/01大一基础必修课程 \\
-      --json data/raw/pan/file-tree-01.json --md data/raw/pan/file-tree-01.md --only 线性代数
+      --json data/raw/pan/file-tree.json --md data/raw/pan/file-tree.md --only 线性代数
 
 产物（默认）：
   data/raw/pan/file-tree.json      # 完整树（含每文件 id、大小、是否目录）
