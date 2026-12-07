@@ -247,18 +247,24 @@ test('答题后先显示反馈，展开时解析位于下一题之前', async ({
   await page.getByRole('button', { name: '查看解析' }).click()
   const explanation = page.locator('#explanation-panel')
   await expect(explanation).toBeVisible()
+  // 解析在文档顺序上位于下一题之前（窄屏下按钮吸底，几何上可能重叠，只认文档顺序）
   await expect
-    .poll(async () => {
-      const panel = await explanation.boundingBox()
-      const button = await next.boundingBox()
-      return Boolean(panel && button && panel.y + panel.height <= button.y)
-    })
+    .poll(() =>
+      page.evaluate(() => {
+        const panel = document.querySelector('#explanation-panel')
+        const btn = [...document.querySelectorAll('button')].find(
+          (b) => b.textContent?.trim() === '下一题',
+        )
+        if (!panel || !btn) return false
+        return Boolean(panel.compareDocumentPosition(btn) & Node.DOCUMENT_POSITION_FOLLOWING)
+      }),
+    )
     .toBe(true)
   await next.click()
   await expect(page.locator('.q-stem')).not.toHaveText(firstStem)
 })
 
-test('首页按年级与通识分类，专业方向与侧栏均可导航', async ({ page }) => {
+test('首页目录最多两层，侧栏均可导航', async ({ page }) => {
   await page.goto('./')
   // 一级目录：年级在前、通识在后，每一项都带着这一层下有几门课
   const options = page.locator('.dir-option')
@@ -275,17 +281,16 @@ test('首页按年级与通识分类，专业方向与侧栏均可导航', async
     /语言课.*5 门课程/,
     /思政课.*2 门课程/,
   ])
-  // 人工智能基础在云盘 03 大三下：大三 → 专业课 → 软件
+  // 人工智能基础在云盘 03 大三下：大三 → 专业课直接是课程（方向只做角标）
   await page.getByRole('link', { name: '返回上一级' }).click()
   await option(page, '大三').click()
   await expect(options).toHaveText([/专业课.*7 门课程/, /思政课.*1 门课程/])
   await option(page, '专业课').click()
-  await expect(options).toHaveText([/软件.*5 门课程/, /硬件.*2 门课程/])
-  await option(page, '软件').click()
-  await expect(
-    page.getByRole('heading', { name: '大三 · 专业课 · 软件', exact: true }),
-  ).toBeVisible()
-  await expect(page.locator('.subject-card:not(.dir-option)').first()).toContainText('人工智能基础')
+  await expect(page.getByRole('heading', { name: '大三 · 专业课', exact: true })).toBeVisible()
+  await expect(options).toHaveCount(0)
+  const firstCourse = page.locator('.course-row').first()
+  await expect(firstCourse).toContainText('人工智能基础')
+  await expect(firstCourse.locator('.sc-tag').first()).toHaveText('软件')
 
   // 侧栏：年级 → 课程类别 → 课程 → 题库 / 笔记，微积分2 下面挂着过程考两套卷、
   // 历年期中/期末/习题/慕课和核心笔记。
@@ -329,10 +334,14 @@ test('首页目录与侧栏课程树是同一套结构', async ({ page }) => {
   }
   const homeTop = await homeLevel('', '选择年级或通识课程')
   const homeFreshman = await homeLevel('freshman', '大一')
-  const homeMajor = await homeLevel('freshman/major', '大一 · 专业课')
   const homeJunior = await homeLevel('junior', '大三')
+  // 目录最多两层：类别下直接是课程，不再有软件 / 硬件第三层
+  await page.goto('./?dir=freshman/major')
+  await expect(page.locator('.subjects h2')).toHaveText('大一 · 专业课')
+  await expect(page.locator('.dir-option')).toHaveCount(0)
+  const homeMajor = await page.locator('.course-row .sc-title-text').allTextContents()
 
-  // 侧栏里同一层：沿路径走到某个分组（每层先展开再往下），读它下面一层的分组
+  // 侧栏里同一层：沿路径走到某个分组（每层先展开再往下），读它下面一层的节点（分组或课程）
   await page.locator('.nav-drawer-btn').click()
   const topNodes = page.locator('.drawer-panel .drawer-section > .tree-nav > .tree-node')
   const sidebarLevel = async (path: string[]) => {
@@ -354,7 +363,7 @@ test('首页目录与侧栏课程树是同一套结构', async ({ page }) => {
 test('首页目录每换一层都回到顶部，走不通的路径退到最近的一层', async ({ page }) => {
   await page.goto('./?dir=sophomore')
   await expect(page.getByRole('heading', { name: '大二', exact: true })).toBeVisible()
-  // 滚到页面底部（功能一览那一带）再点下一层：换了一屏内容，要从顶部开始看
+  // 滚到页面底部（统计条那一带）再点下一层：换了一屏内容，要从顶部开始看
   const scrollY = () => page.evaluate(() => window.scrollY)
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
   expect(await scrollY()).toBeGreaterThan(0)
