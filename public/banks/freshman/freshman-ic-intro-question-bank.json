@@ -885,7 +885,7 @@
     "answerKey": "",
     "answerText": "有四个：物理电子学、微电子学与固体电子学、电磁场与微波技术、电路与系统。",
     "translation": "",
-    "explanation": "解析：记住四个子领域名称。",
+    "explanation": "电子科学与技术专业下设四个核心子研究领域：物理电子学研究电子、光子在器件中的物理过程；微电子学与固体电子学研究半导体材料与集成电路；电磁场与微波技术研究电磁波传输与天线射频；电路与系统研究电路设计与信号处理。四个名称缺一不可，答案为：物理电子学、微电子学与固体电子学、电磁场与微波技术、电路与系统。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -895,7 +895,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },

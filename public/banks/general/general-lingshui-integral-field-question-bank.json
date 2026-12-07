@@ -1715,7 +1715,7 @@
     "answerKey": "",
     "answerText": "$0$（零矢量）",
     "translation": "",
-    "explanation": "梯度场的旋度恒为零。",
+    "explanation": "梯度场必为无旋场。设$u$二阶连续可微，$\\mathrm{grad}\\,u=(u_x,u_y,u_z)$，其旋度各分量为混合偏导之差，如$\\partial_y u_z-\\partial_z u_y=u_{zy}-u_{yz}=0$，其余两式同理，故$\\mathrm{rot}\\,(\\mathrm{grad}\\,u)=0$（零矢量）。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1725,7 +1725,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -2715,7 +2715,7 @@
     "answerKey": "",
     "answerText": "$\\mathscr{L}[\\sin kt]=\\dfrac{k}{s^2+k^2}$，成立区域 $\\mathrm{Re}\\,s>0$（$k$ 为实数时）",
     "translation": "",
-    "explanation": "与A卷七相同。",
+    "explanation": "按定义$\\mathscr{L}[\\sin kt]=\\int_0^\\infty e^{-st}\\sin kt\\,dt$。用欧拉公式或分部积分两次，解出积分等于$k/(s^2+k^2)$。指数因子要求$\\mathrm{Re}\\,s>0$（$k$为实数时）以保证$e^{-st}\\sin kt$在无穷远处衰减而积分绝对收敛。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2725,7 +2725,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -3240,7 +3240,7 @@
     "answerKey": "",
     "answerText": "$\\dfrac{t^{n-1}}{(n-1)!}$（$t>0$）",
     "translation": "",
-    "explanation": "标准公式。",
+    "explanation": "由$\\mathscr{L}[t^{n-1}]=\\Gamma(n)/s^n=(n-1)!/s^n$（$n$为正整数），两边除以$(n-1)!$再取逆变换，即得$\\mathscr{L}^{-1}(1/s^n)=t^{n-1}/(n-1)!$（$t>0$）。也可由$1/s$对应单位阶跃函数经$n-1$次积分得到。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -3250,7 +3250,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -3465,7 +3465,7 @@
     "answerKey": "",
     "answerText": "$\\pi\\delta(\\omega)+\\dfrac{1}{i\\omega}$",
     "translation": "",
-    "explanation": "标准公式。",
+    "explanation": "单位阶跃函数可写成$H(t)=[1+\\mathrm{sgn}\\,t]/2$。常数$1$的广义傅里叶变换为$2\\pi\\delta(\\omega)$，符号函数的变换为$2/(i\\omega)$，按线性性质平均即得$\\pi\\delta(\\omega)+1/(i\\omega)$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -3475,7 +3475,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },

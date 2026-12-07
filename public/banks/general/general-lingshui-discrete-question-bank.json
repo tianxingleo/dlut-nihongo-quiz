@@ -6936,7 +6936,7 @@
     "answerKey": "",
     "answerText": "$P\\land Q$（$P$：王强身体很好；$Q$：王强成绩很好）",
     "translation": "",
-    "explanation": "“也”表示并列，取合取。",
+    "explanation": "“身体很好”与“成绩很好”是两个并列的原子命题，“也”表示两者同时成立。设$P$：王强身体很好，$Q$：王强成绩很好，则整句符号化为合取式$P\\land Q$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6946,7 +6946,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -6961,7 +6961,7 @@
     "answerKey": "",
     "answerText": "$P\\lor Q$（$P$：气候很好；$Q$：气候很热）",
     "translation": "",
-    "explanation": "“或”取相容析取。",
+    "explanation": "“或”在离散数学中默认取相容析取。设$P$：气候很好，$Q$：气候很热，则整句符号化为$P\\lor Q$。除非题面明确“非此即彼”，一般不写成异或。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6971,7 +6971,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -7011,7 +7011,7 @@
     "answerKey": "",
     "answerText": "$P\\leftrightarrow Q$（$P$：四边形 ABCD 是平行四边形；$Q$：它的对边平行）",
     "translation": "",
-    "explanation": "“当且仅当”取双条件。",
+    "explanation": "“当且仅当”表示互为充分必要条件，对应双条件联结词。设$P$：四边形ABCD是平行四边形，$Q$：它的对边平行，则整句符号化为$P\\leftrightarrow Q$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7021,7 +7021,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },

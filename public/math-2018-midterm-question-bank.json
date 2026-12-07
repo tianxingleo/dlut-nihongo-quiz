@@ -10,7 +10,7 @@
     "answerKey": "",
     "answerText": "$\\frac{1}{2(1+t)^2}$，$3+\\frac{\\ln 2}{8}$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$dx/dt=2t+2$，$dy/dt=1/(1+t)$，故$dy/dx=1/[2(t+1)^2]$。$x=3$即$t^2+2t=3$，结合$t>-1$得$t=1$，对应$y=\\ln2$，切线斜率$1/8$，法线斜率$-8$。法线方程$y-\\ln2=-8(x-3)$，令$y=0$得$x=3+\\ln2/8$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -48,7 +48,7 @@
     "answerKey": "",
     "answerText": "$\\frac{1}{3}$，3",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "第一空提取$n$：原式$=n[(1+1/n)^{1/6}-(1-1/n)^{1/6}]$。由$(1+u)^{1/6}=1+u/6+o(u)$，括号内$=(1/(6n))-(-1/(6n))+o(1/n)=1/(3n)+o(1/n)$，乘以$n$得$1/3$。第二空$\\lfloor3/x\\rfloor=3/x-\\{3/x\\}$，$0\\le\\{\\cdot\\}<1$，故$x\\lfloor3/x\\rfloor=3-x\\{3/x\\}\\to3$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -86,7 +86,7 @@
     "answerKey": "",
     "answerText": "$-\\frac{e^y}{xe^y+1}dx$，$2e^2$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$x=0$时$y=1$。求导$e^y+xe^yy'+y'=0$，得$y'=-e^y/(1+xe^y)$，故$dy=-e^y/(xe^y+1)dx$，且$y'(0)=-e$。再求导并代入$(0,1)$，或直接对分式求导，可得$y''(0)=2e^2$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -124,7 +124,7 @@
     "answerKey": "",
     "answerText": "$\\frac{3}{2}$，$\\frac{1}{4}$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "分子有理化得$(\\tan\\sqrt x-\\sin\\sqrt x)/(\\sqrt{1+\\tan\\sqrt x}+\\sqrt{1+\\sin\\sqrt x})$，分母趋于$2$。$\\tan u-\\sin u=(u+u^3/3)-(u-u^3/6)+o(u^3)=u^3/2+o(u^3)$，取$u=\\sqrt x$得$x^{3/2}/2$。整体$\\sim x^{3/2}/4$，故$k=3/2$，$c=1/4$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -162,7 +162,7 @@
     "answerKey": "",
     "answerText": "$2\\ln 2$，$\\frac{2019!}{2^{2017}2017}$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$f'=2x\\ln(2+x)+x^2/(2+x)$，$f''=2\\ln(2+x)+4x/(2+x)-2x^2/(2+x)^2+x^2\\cdot(-1)/(2+x)^2$，在$0$处仅首项保留，得$f''(0)=2\\ln2$。$\\ln(2+x)=\\ln2+\\sum_{n\\ge1}(-1)^{n-1}(x/2)^n/n$，乘以$x^2$后$x^{2019}$对应$n=2017$，系数为$1/(2017\\cdot2^{2017})$，故$f^{(2019)}(0)=2019!/(2^{2017}\\cdot2017)$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -217,7 +217,7 @@
     "answerKey": "B",
     "answerText": "无界函数",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "B正确：在$x\\to\\pi/2+k\\pi$时$\\tan x$无界，而$x e^{\\sin x}$趋于非零有限值，故$f$无界。A错误：$x\\tan x$为偶函数，但$e^{\\sin x}$非偶非奇，乘积不是偶函数。C错误：因子$x$破坏了周期性。D错误：函数有无穷多个间断点且在每段内非单调。故选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -271,7 +271,7 @@
     "answerKey": "D",
     "answerText": "$-\\frac{1}{3}$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$\\tan x=x+x^3/3+o(x^3)$，分子$=x+x^3/3+xf(x)+o(x^3)=x(1+f(x))+x^3/3+o(x^3)$。除以$x^3$得$(1+f(x))/x^2+1/3+o(1)$，已知极限为$0$，故$(1+f(x))/x^2\\to-1/3$，选D。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -324,7 +324,7 @@
     "answerKey": "C",
     "answerText": "2",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$x=0$处分母$1-e^{-x^2}\\sim x^2\\to0$，分子趋于$2$，故$x=0$是铅直渐近线。$x\\to\\pm\\infty$时$e^{-x^2}\\to0$，$y\\to1$，故$y=1$是水平渐近线。无斜渐近线，共$2$条，选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -377,7 +377,7 @@
     "answerKey": "B",
     "answerText": "第一类间断点",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$\\lim_{x\\to0}F(x)=\\lim f(x)/x=\\lim[f(x)-f(0)]/x=f'(0)\\ne0$，而$F(0)=f(0)=0$，极限存在但不等于函数值，为可去间断点，属于第一类，选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -430,7 +430,7 @@
     "answerKey": "C",
     "answerText": "$f''(0)=0$，且 $(0,f(0))$ 是 $y=f(x)$ 的拐点",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$1-\\cos x\\sim x^2/2$，故$x f''(x)/(x^2/2)=2f''(x)/x\\to1$，即$f''(x)/x\\to1/2$。由$f''$连续得$f''(0)=0$，且$f''(x)$与$x$同号，在$0$两侧变号，故$(0,f(0))$为拐点，选C。A、D中$f''(0)\\ne0$与上式矛盾，B把拐点误作极小值。",
     "grammarPoints": [],
     "tags": [],
     "source": {

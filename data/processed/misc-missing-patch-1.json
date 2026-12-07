@@ -1,0 +1,27 @@
+[
+  {
+    "file": "freshman-linear-algebra-question-bank.json",
+    "id": "freshman-linear-algebra-qimo-zhenti-q050",
+    "explanation": "(1)思路是用左乘$A$的幂次逐个消去待定系数，这是处理幂零型向量组无关性的常用方法。设$k_1\\alpha+k_2A\\alpha+k_3A^2\\alpha=0$，两边左乘$A^2$，由$A^3\\alpha=0$得$k_1A^2\\alpha=0$，而已知$A^2\\alpha\\ne 0$，故$k_1=0$；余式$k_2A\\alpha+k_3A^2\\alpha=0$两边左乘$A$得$k_2A^2\\alpha=0$，故$k_2=0$；进而$k_3A^2\\alpha=0$得$k_3=0$，于是$\\alpha,A\\alpha,A^2\\alpha$线性无关。(2)关键是把单个向量的关系提升为矩阵关系：由$A^3\\alpha=0$两边依次左乘$A$可得$A^3(A\\alpha)=0$、$A^3(A^2\\alpha)=0$，即三个线性无关的向量都是$A^3x=0$的解；三个无关的3元向量构成全空间的一组基，故$A^3x=0$的解空间是全空间，即$A^3=O$（等价写法：记$P=(\\alpha,A\\alpha,A^2\\alpha)$可逆，由$A^3P=O$右乘$P^{-1}$得$A^3=O$）。(3)由$A^3=O$知$A$的任一特征值$\\lambda$满足$\\lambda^3=0$，即特征值全为0，故$A+3E$的特征值全为3；行列式等于特征值之积，$|A+3E|=3^3=27$。"
+  },
+  {
+    "file": "freshman-linear-algebra-question-bank.json",
+    "id": "freshman-linear-algebra-qimo-zhenti-q074",
+    "explanation": "(1)思路是从行列式条件读出$A$的特征值，再利用互异特征值必可对角化的结论。由$|(k+1)A+kE|=0$提取系数得$(k+1)^n|A+\\frac{k}{k+1}E|=0$，即$|A-\\lambda_kE|=0$，其中$\\lambda_k=-\\frac{k}{k+1}$（$k=1,\\cdots,n$），故$A$有$n$个特征值$\\lambda_1,\\cdots,\\lambda_n$；$\\lambda_k$随$k$增大而严格递减趋向$-1$，$n$个特征值互不相同，因此$A$有$n$个线性无关的特征向量，可相似对角化，相似标准形为$\\Lambda=\\mathrm{diag}(-\\frac{1}{2},-\\frac{2}{3},\\cdots,-\\frac{n}{n+1})$。(2)思路是把交换关系搬到对角化后的坐标系下讨论，利用特征值互异迫使非对角元为零。设$P^{-1}AP=\\Lambda$，由$AB=BA$两边同时作相似变换得$\\Lambda(P^{-1}BP)=(P^{-1}BP)\\Lambda$；记$C=P^{-1}BP=(c_{ij})$，比较两边$(i,j)$位置的元素得$\\lambda_ic_{ij}=\\lambda_jc_{ij}$，当$i\\ne j$时$\\lambda_i\\ne\\lambda_j$，迫使$c_{ij}=0$，即$C$为对角阵，其对角元就是$B$的特征值，$B$相似于对角阵，故$B$可相似对角化。"
+  },
+  {
+    "file": "freshman-linear-algebra-question-bank.json",
+    "id": "freshman-linear-algebra-qimo-zhenti-q099",
+    "explanation": "(1)$r(E-A)=2$说明$\\dim\\ker(E-A)=5-2=3$，即1是$A$的特征值且有3个线性无关的特征向量；同理$-1$是$A$的特征值且有$5-3=2$个无关特征向量。不同特征值对应的特征向量合起来仍线性无关，$A$在5维空间中已有$3+2=5$个无关特征向量；若还有其他特征值，无关特征向量总数将超过5，不可能，故$A$的特征值只有$\\pm 1$，0不是特征值，$|A|\\ne 0$，$r(A)=5$。(2)由(1)知$A$有5个线性无关的特征向量，故可对角化，$P^{-1}AP=\\mathrm{diag}(1,1,1,-1,-1)$，两边平方得$P^{-1}A^2P=E$，即$A^2=E$。(3)$A$可逆，对任意非零实向量$x$有$x^T(A^TA)x=(Ax)^T(Ax)=\\|Ax\\|^2>0$，故$A^TA$正定；同理$AA^T$正定；两个正定阵之和仍正定，行列式大于零，即$|A^TA+AA^T|>0$。"
+  },
+  {
+    "file": "computer-2026-midterm-question-bank.json",
+    "id": "computer-2026-midterm-q034",
+    "explanation": "逐行看汇编：第一条sll把$s2$（即$i$）左移(31)=2位，得到$i×4$存入$t0$，其中左移2位等价于乘以4，正好把数组下标换算成字节偏移；第二条(30)=add把$t0$与首地址$s0$相加，得到$a[i]$的地址；第三条lw以(32)=$t0$为基址取出$a[i]$存入$t1$；第四条(33)=sub计算$b-a[i]$，即sub $t1$,(34),$t1$，其中被减数$b$存放在$s1$中，故(34)选B($s1$)；$s2$存的是下标$i$，$s0$是数组首地址，$zero$恒为0，都不符合被减数的要求。这与(33)空选择sub相互印证：只有被减数取$b$时整条指令才表示$b-a[i]$，最后一条sw再把$t1$存回目标单元。"
+  },
+  {
+    "file": "computer-2026-midterm-question-bank.json",
+    "id": "computer-2026-midterm-q035",
+    "explanation": "本题考查的(35)号空位就是源代码a[(35)]中的数组下标。汇编前四条已算出$t1=b-a[i]$：sll得到$i×4$，add得到$a[i]$的地址，lw取出$a[i]$，sub $t1$,$s1$,$t1$完成减法。最后一条sw $t1$,72($s0)以首地址$s0$为基址、偏移72字节把结果存回；每个int占4字节，故下标为72÷4=18，与选项C一致；反向验证$a[18]$的字节偏移正是18×4=72。结合其他空位一起看：(31)=2负责下标到字节偏移的换算，(33)(34)确定减法对象，整段代码的含义就完整了。"
+  }
+]

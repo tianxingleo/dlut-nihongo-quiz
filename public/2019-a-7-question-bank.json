@@ -27,7 +27,7 @@
     "answerKey": "C",
     "answerText": "在 $(-\\infty,+\\infty)$ 内无界，",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "取点列$x_n=2n\\pi+\\frac{\\pi}{2}$，则$f(x_n)=x_n\\to+\\infty$，故$f(x)$在$(-\\infty,+\\infty)$内无界，选项A错误。无界不等于无穷大：取$y_n=n\\pi$，则$f(y_n)=0$，函数值并不趋向无穷，因此B错误；$f(x)$在无穷远处振荡且有零点列，极限不存在，D错误。故选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -81,7 +81,7 @@
     "answerKey": "A",
     "answerText": "$f(x)$在 $x_0$ 点处连续，",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "单侧可导必单侧连续：左导数存在则左连续，右导数存在则右连续，因此$f(x)$在$x_0$处连续，极限存在，B、D错误。左右导数不相等说明导数定义式的左右极限不同，故在$x_0$处不可导，如$y=|x|$在$x=0$处的情形，C错误。故选A。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -134,7 +134,7 @@
     "answerKey": "B",
     "answerText": "$f(1)$是 $f(x)$的极小值",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "由$\\lim_{x\\to1}\\frac{f''(x)}{(x-1)^2}=\\frac{1}{2}>0$及分母非负，根据极限保号性，在$x=1$附近除$x=1$外$f''(x)>0$；又极限存在而分母趋于零，故$f''(1)=0$。于是$f'$在$x=1$两侧单调递增且$f'(1)=0$，即左减右增，$f(1)$为极小值。A把极小误判为极大；$f''$在$x=1$两侧不变号，故$(1,f(1))$不是拐点，C错误，D前半句错误。故选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -187,7 +187,7 @@
     "answerKey": "B",
     "answerText": "$2018\\times2019$；",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "用泰勒展开：$\\sin x=\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{(2n+1)!}x^{2n+1}$，故$f(x)=x^2\\sin x=\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{(2n+1)!}x^{2n+3}$。令$2n+3=2019$得$n=1008$，$x^{2019}$的系数为$\\frac{(-1)^{1008}}{2017!}=\\frac{1}{2017!}$。由$f^{(2019)}(0)=2019!$乘以该系数，得$2019!/2017!=2018\\times2019$。A漏乘系数，C、D符号或数值错误。故选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -240,7 +240,7 @@
     "answerKey": "C",
     "answerText": "$x=0$ 是 $f(x)$ 的第一类间断点，$x=1$ 是 $f(x)$ 的第二类间断点。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "函数在$x=0$处无定义，在$x=1$处分母$\\arctan\\frac{x-1}{x}=0$，亦无定义。当$x\\to0^+$时$\\frac{x-1}{x}\\to-\\infty$，$f\\to-\\frac{2}{\\pi}$；当$x\\to0^-$时$\\frac{x-1}{x}\\to+\\infty$，$f\\to\\frac{2}{\\pi}$，左右极限都存在但不相等，故$x=0$为跳跃间断点，属第一类。当$x\\to1$时$\\arctan\\frac{x-1}{x}\\to0$，$f(x)$趋向无穷，为无穷间断点，属第二类。故选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -293,7 +293,7 @@
     "answerKey": "C",
     "answerText": "恰有 2 个不可导点",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "先求极限函数：$|x|<1$时$|x|^{2n}\\to0$，$f(x)=1$；$|x|=1$时$f(x)=\\lim_{n\\to\\infty}\\sqrt[n]{2}=1$；$|x|>1$时$f(x)=\\lim_{n\\to\\infty}|x|^2\\sqrt[n]{1+|x|^{-2n}}=|x|^2=x^2$。即$|x|\\le1$时$f(x)=1$，$|x|>1$时$f(x)=x^2$，在$x=\\pm1$处连续但左导数$0$与右导数$\\pm2$不等，故恰在$x=1$和$x=-1$两处不可导，其余各点均可导。故选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -346,7 +346,7 @@
     "answerKey": "A",
     "answerText": "$0<dy<\\Delta y$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$dy=f'(x_0)\\Delta x$，由$f'(x_0)>0$、$\\Delta x>0$得$dy>0$，排除C、D。由泰勒公式$\\Delta y=f'(x_0)\\Delta x+\\frac{1}{2}f''(\\xi)(\\Delta x)^2=dy+\\frac{1}{2}f''(\\xi)(\\Delta x)^2$，而$f''>0$使余项为正，故$\\Delta y>dy$。几何上曲线上凹，函数增量大于切线增量即微分。故选A。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -399,7 +399,7 @@
     "answerKey": "D",
     "answerText": "只有垂直与斜渐近线.",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "分母$4(1-x)$在$x=1$处为零而分子为$4\\ne0$，故$x=1$是垂直渐近线。因分子二次、分母一次，$x\\to\\infty$时$y\\to\\infty$，不存在水平渐近线。$\\lim_{x\\to\\infty}\\frac{y}{x}=-\\frac{1}{4}=a$，$\\lim_{x\\to\\infty}(y-ax)=-\\frac{3}{4}=b$，即斜渐近线$y=-\\frac{x}{4}-\\frac{3}{4}$存在。故只有垂直与斜渐近线，排除含水平渐近线的A、C和缺少斜渐近线的B。故选D。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -452,7 +452,7 @@
     "answerKey": "C",
     "answerText": "3，1 和 2 阶，",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "第一个：$(1+x)^{x^2}-1=e^{x^2\\ln(1+x)}-1\\sim x^2\\cdot x=x^3$，为3阶。第二个：$e^{x^4-2x}-1\\sim x^4-2x\\sim-2x$，由最低次项决定，为1阶。第三个：$\\sqrt{1+2x}=1+x-\\frac{x^2}{2}+o(x^2)$，$\\sqrt[3]{1+3x}=1+x-x^2+o(x^2)$，相减得$\\frac{x^2}{2}+o(x^2)$，为2阶。故阶数依次为3、1、2。故选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -505,7 +505,7 @@
     "answerKey": "A",
     "answerText": "$a=-4, b=-4$.",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "设在$y=x^2$上的切点处横坐标为$x_1$，则$a=2x_1$，$b=x_1^2-ax_1=-x_1^2$；在$y=\\frac{1}{x}$上的切点处横坐标为$x_2$，则$a=-\\frac{1}{x_2^2}$，$b=\\frac{2}{x_2}$。联立得$x_1=-2$，进而$a=-4$，$b=-4$，此时$x_2=-\\frac{1}{2}$亦满足$a=-\\frac{1}{x_2^2}$。逐项代入验证可知B、C、D均不能同时满足两条曲线的相切条件。故选A。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -558,7 +558,7 @@
     "answerKey": "A",
     "answerText": "等于 $e^{-\\frac{1}{6}}$ .",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "属$1^\\infty$型。取对数：$\\ln L=\\lim_{x\\to0}\\frac{\\ln(\\sin x/x)}{x^2}$。$\\frac{\\sin x}{x}=1-\\frac{x^2}{6}+o(x^2)$，$\\ln(1-\\frac{x^2}{6}+o(x^2))=-\\frac{x^2}{6}+o(x^2)$，故$\\ln L=-\\frac{1}{6}$，$L=e^{-\\frac{1}{6}}$。B符号相反，C把指数误为$-6$，D错误。故选A。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -611,7 +611,7 @@
     "answerKey": "D",
     "answerText": "若 $f'(x_0)=0$，$f''(x_0)=0$，$f'''(x_0)\\ne 0$，则 $x_0$ 一定不是 $f(x)$ 的极值点.",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "A错：单调递增只保证$f'(x)\\ge0$，如$f(x)=x^3$在$x=0$处导数为零。B错：费马定理要求可导，如$f(x)=|x|$在$x=0$取极小值但不可导。C错：$f''(x_0)=0$是拐点的必要非充分条件，还需二阶导数变号，如$f(x)=x^4$在$x=0$处。D对：泰勒展开首个非零项为三次项$\\frac{f'''(x_0)}{6}(x-x_0)^3$，在$x_0$两侧变号，故$x_0$不是极值点。故选D。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -664,7 +664,7 @@
     "answerKey": "C",
     "answerText": "$\\dfrac{1}{2a}$ .",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "参数求导：$x'=a(1-\\cos t)$，$y'=a\\sin t$，$x''=a\\sin t$，$y''=a\\cos t$。曲率$K=\\frac{|x'y''-y'x''|}{(x'^2+y'^2)^{3/2}}=\\frac{1}{4a|\\sin\\frac{t}{2}|}$。代入$t=\\frac{\\pi}{3}$，$\\sin\\frac{\\pi}{6}=\\frac{1}{2}$，得$K=\\frac{1}{2a}$。A、B量纲为长度而非曲率，D对应$\\sin\\frac{t}{2}=1$的情形。故选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -718,7 +718,7 @@
     "answerKey": "D",
     "answerText": "$\\sqrt{1+9x^{4}}\\mathrm{d}x$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "弧微分公式为$\\mathrm{d}s=\\sqrt{1+y'^2}\\mathrm{d}x$。$y=x^3$求导得$y'=3x^2$，$y'^2=9x^4$，故$\\mathrm{d}s=\\sqrt{1+9x^4}\\mathrm{d}x$。A把$y'^2$误为$x^6$，B、C计算错误。故选D。",
     "grammarPoints": [],
     "tags": [],
     "source": {

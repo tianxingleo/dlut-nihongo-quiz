@@ -1353,7 +1353,7 @@
     "answerKey": "B",
     "answerText": "$s1",
     "translation": "",
-    "explanation": "",
+    "explanation": "逐行看汇编：第一条sll把$s2$（即$i$）左移(31)=2位，得到$i×4$存入$t0$，其中左移2位等价于乘以4，正好把数组下标换算成字节偏移；第二条(30)=add把$t0$与首地址$s0$相加，得到$a[i]$的地址；第三条lw以(32)=$t0$为基址取出$a[i]$存入$t1$；第四条(33)=sub计算$b-a[i]$，即sub $t1$,(34),$t1$，其中被减数$b$存放在$s1$中，故(34)选B($s1$)；$s2$存的是下标$i$，$s0$是数组首地址，$zero$恒为0，都不符合被减数的要求。这与(33)空选择sub相互印证：只有被减数取$b$时整条指令才表示$b-a[i]$，最后一条sw再把$t1$存回目标单元。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1366,7 +1366,7 @@
     "reviewNotes": [
       "模型标记待复核（置信度 medium）"
     ],
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1397,7 +1397,7 @@
     "answerKey": "C",
     "answerText": "18",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查的(35)号空位就是源代码a[(35)]中的数组下标。汇编前四条已算出$t1=b-a[i]$：sll得到$i×4$，add得到$a[i]$的地址，lw取出$a[i]$，sub $t1$,$s1$,$t1$完成减法。最后一条sw $t1$,72($s0)以首地址$s0$为基址、偏移72字节把结果存回；每个int占4字节，故下标为72÷4=18，与选项C一致；反向验证$a[18]$的字节偏移正是18×4=72。结合其他空位一起看：(31)=2负责下标到字节偏移的换算，(33)(34)确定减法对象，整段代码的含义就完整了。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1410,7 +1410,7 @@
     "reviewNotes": [
       "模型标记待复核（置信度 medium）"
     ],
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {

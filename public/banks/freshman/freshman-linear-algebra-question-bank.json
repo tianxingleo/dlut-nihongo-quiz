@@ -1555,7 +1555,7 @@
     "answerKey": "",
     "answerText": "（1）设 $k_1\\alpha+k_2A\\alpha+k_3A^2\\alpha=0$，左乘 $A^2$ 得 $k_1A^2\\alpha=0$，故 $k_1=0$；余式左乘 $A$ 得 $k_2A^2\\alpha=0$，故 $k_2=0$；进而 $k_3=0$，三向量无关。（2）$\\alpha,A\\alpha,A^2\\alpha$ 都是 $A^3x=0$ 的解且无关，故 $A^3$ 的零空间是全空间，即 $A^3=O$（或记 $P=(\\alpha,A\\alpha,A^2\\alpha)$ 可逆，由 $A^3P=O$ 得 $A^3=O$）。（3）$A^3=O$ 说明 $A$ 的特征值全为 0，故 $|A+3E|=27$。",
     "translation": "",
-    "explanation": "",
+    "explanation": "(1)思路是用左乘$A$的幂次逐个消去待定系数，这是处理幂零型向量组无关性的常用方法。设$k_1\\alpha+k_2A\\alpha+k_3A^2\\alpha=0$，两边左乘$A^2$，由$A^3\\alpha=0$得$k_1A^2\\alpha=0$，而已知$A^2\\alpha\\ne 0$，故$k_1=0$；余式$k_2A\\alpha+k_3A^2\\alpha=0$两边左乘$A$得$k_2A^2\\alpha=0$，故$k_2=0$；进而$k_3A^2\\alpha=0$得$k_3=0$，于是$\\alpha,A\\alpha,A^2\\alpha$线性无关。(2)关键是把单个向量的关系提升为矩阵关系：由$A^3\\alpha=0$两边依次左乘$A$可得$A^3(A\\alpha)=0$、$A^3(A^2\\alpha)=0$，即三个线性无关的向量都是$A^3x=0$的解；三个无关的3元向量构成全空间的一组基，故$A^3x=0$的解空间是全空间，即$A^3=O$（等价写法：记$P=(\\alpha,A\\alpha,A^2\\alpha)$可逆，由$A^3P=O$右乘$P^{-1}$得$A^3=O$）。(3)由$A^3=O$知$A$的任一特征值$\\lambda$满足$\\lambda^3=0$，即特征值全为0，故$A+3E$的特征值全为3；行列式等于特征值之积，$|A+3E|=3^3=27$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1565,7 +1565,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -2315,7 +2315,7 @@
     "answerKey": "",
     "answerText": "（1）$|(k+1)A+kE|=0$ 得 $|-kE/(k+1)-A|=0$，故 $\\lambda_k=-k/(k+1)$（$k=1,\\cdots,n$）都是 $A$ 的特征值。$n$ 个特征值互异，$A$ 可相似对角化，相似标准形为 $\\Lambda=\\mathrm{diag}(-1/2,-2/3,\\cdots,-n/(n+1))$。（2）设 $P^{-1}AP=\\Lambda$，由 $AB=BA$ 得 $\\Lambda(P^{-1}BP)=(P^{-1}BP)\\Lambda$。记 $C=P^{-1}BP$，则 $\\lambda_ic_{ij}=\\lambda_jc_{ij}$，$\\lambda_i$ 互异迫使 $i\\ne j$ 时 $c_{ij}=0$，即 $C$ 为对角阵，故 $B$ 可相似对角化。",
     "translation": "",
-    "explanation": "",
+    "explanation": "(1)思路是从行列式条件读出$A$的特征值，再利用互异特征值必可对角化的结论。由$|(k+1)A+kE|=0$提取系数得$(k+1)^n|A+\\frac{k}{k+1}E|=0$，即$|A-\\lambda_kE|=0$，其中$\\lambda_k=-\\frac{k}{k+1}$（$k=1,\\cdots,n$），故$A$有$n$个特征值$\\lambda_1,\\cdots,\\lambda_n$；$\\lambda_k$随$k$增大而严格递减趋向$-1$，$n$个特征值互不相同，因此$A$有$n$个线性无关的特征向量，可相似对角化，相似标准形为$\\Lambda=\\mathrm{diag}(-\\frac{1}{2},-\\frac{2}{3},\\cdots,-\\frac{n}{n+1})$。(2)思路是把交换关系搬到对角化后的坐标系下讨论，利用特征值互异迫使非对角元为零。设$P^{-1}AP=\\Lambda$，由$AB=BA$两边同时作相似变换得$\\Lambda(P^{-1}BP)=(P^{-1}BP)\\Lambda$；记$C=P^{-1}BP=(c_{ij})$，比较两边$(i,j)$位置的元素得$\\lambda_ic_{ij}=\\lambda_jc_{ij}$，当$i\\ne j$时$\\lambda_i\\ne\\lambda_j$，迫使$c_{ij}=0$，即$C$为对角阵，其对角元就是$B$的特征值，$B$相似于对角阵，故$B$可相似对角化。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2325,7 +2325,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -3100,7 +3100,7 @@
     "answerKey": "",
     "answerText": "（1）$r(E-A)=2$ 说明 1 是 $A$ 的特征值，几何重数为 3；$r(E+A)=3$ 说明 $-1$ 是特征值，几何重数为 2。$A$ 的特征值只有 $\\pm 1$（若有其他特征值则无关特征向量总数超过 5），故 $|A|\\ne 0$，$r(A)=5$。（2）不同特征值的无关特征向量合起来仍无关，$A$ 有 5 个无关特征向量，可对角化：$P^{-1}AP=\\mathrm{diag}(1,1,1,-1,-1)$，平方得 $A^2=PEP^{-1}=E$。（3）$A$ 可逆，故 $A^TA$ 与 $AA^T$ 都正定，相加仍正定，行列式大于零。",
     "translation": "",
-    "explanation": "",
+    "explanation": "(1)$r(E-A)=2$说明$\\dim\\ker(E-A)=5-2=3$，即1是$A$的特征值且有3个线性无关的特征向量；同理$-1$是$A$的特征值且有$5-3=2$个无关特征向量。不同特征值对应的特征向量合起来仍线性无关，$A$在5维空间中已有$3+2=5$个无关特征向量；若还有其他特征值，无关特征向量总数将超过5，不可能，故$A$的特征值只有$\\pm 1$，0不是特征值，$|A|\\ne 0$，$r(A)=5$。(2)由(1)知$A$有5个线性无关的特征向量，故可对角化，$P^{-1}AP=\\mathrm{diag}(1,1,1,-1,-1)$，两边平方得$P^{-1}A^2P=E$，即$A^2=E$。(3)$A$可逆，对任意非零实向量$x$有$x^T(A^TA)x=(Ax)^T(Ax)=\\|Ax\\|^2>0$，故$A^TA$正定；同理$AA^T$正定；两个正定阵之和仍正定，行列式大于零，即$|A^TA+AA^T|>0$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -3110,7 +3110,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -14540,7 +14540,7 @@
     "answerKey": "",
     "answerText": "存在正交阵 $Q$ 使 $Q^TAQ=Q^{-1}AQ=\\mathrm{diag}(\\lambda_1,\\cdots,\\lambda_n)$，作正交变换 $X=QY$ 得 $X^TAX=\\lambda_1y_1^2+\\cdots+\\lambda_ny_n^2$，则 $\\lambda_1\\|Y\\|^2\\le X^TAX\\le\\lambda_n\\|Y\\|^2$；$X$ 为单位向量时正交变换保长，$\\|Y\\|=1$，故 $\\lambda_1\\le X^TAX\\le\\lambda_n$",
     "translation": "",
-    "explanation": "（卷面证明如上，已核对。）",
+    "explanation": "关键知识点是实对称矩阵的正交对角化与正交变换的保长性。证明思路：实对称阵$A$必存在正交阵$Q$使$Q^TAQ=\\mathrm{diag}(\\lambda_1,\\cdots,\\lambda_n)$；作正交变换$X=QY$，则二次型化为$X^TAX=\\lambda_1y_1^2+\\cdots+\\lambda_ny_n^2$。用最小与最大特征值放缩得$\\lambda_1\\|Y\\|^2\\le X^TAX\\le\\lambda_n\\|Y\\|^2$；正交变换保持向量长度，$X$为单位向量时$\\|Y\\|=\\|X\\|=1$，即得$\\lambda_1\\le X^TAX\\le\\lambda_n$。这就是瑞利商的取值界。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14550,7 +14550,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -25071,7 +25071,7 @@
     "answerKey": "",
     "answerText": "2",
     "translation": "",
-    "explanation": "$6-4=2$。",
+    "explanation": "关键定理是齐次线性方程组基础解系所含向量个数等于未知数个数减去系数矩阵的秩，即$n-r(A)$。本题$A$为六阶方阵，未知数个数$n=6$，$r(A)=4$，故基础解系含$6-4=2$个解向量。答案为2。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -25081,7 +25081,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },

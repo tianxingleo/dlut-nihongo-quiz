@@ -7934,7 +7934,7 @@
     "answerKey": "",
     "answerText": "オペランド",
     "translation": "",
-    "explanation": "指令的运算对象称为操作数。",
+    "explanation": "指令由操作码与操作数组成：操作码指明做什么运算，操作数指明运算对象，可以是寄存器、内存地址或立即数。例如加法指令中参与相加的两个源寄存器与存放结果的目标寄存器都是操作数。题干所问命令の演算対象即操作数，日语术语为オペランド。答案为オペランド。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7944,7 +7944,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -7959,7 +7959,7 @@
     "answerKey": "",
     "answerText": "8",
     "translation": "",
-    "explanation": "1字节等于8比特。",
+    "explanation": "字节是计算机存储的基本编址单位，规定1字节由8个二进制位组成，即$1\\mathrm{B}=8\\mathrm{bit}$，这是存储容量换算的基础，例如$1\\mathrm{KB}=1024\\mathrm{B}$。答案为8。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7969,7 +7969,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -8834,7 +8834,7 @@
     "answerKey": "",
     "answerText": "add",
     "translation": "",
-    "explanation": "加法指令是add。",
+    "explanation": "MIPS基本算术指令中，加法助记符为add，格式为add rd,rs,rt，表示$rd=rs+rt$，三个操作数均为寄存器，属R型指令。注意与带立即数的addi、addiu区分。答案为add。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8844,7 +8844,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -8859,7 +8859,7 @@
     "answerKey": "",
     "answerText": "sub",
     "translation": "",
-    "explanation": "减法指令是sub。",
+    "explanation": "MIPS基本算术指令中，减法助记符为sub，格式为sub rd,rs,rt，表示$rd=rs-rt$，三个操作数均为寄存器，属R型指令。答案为sub。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8869,7 +8869,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -9109,7 +9109,7 @@
     "answerKey": "",
     "answerText": "R形式",
     "translation": "",
-    "explanation": "寄存器间加法属于R型。",
+    "explanation": "add指令的三个操作数都是寄存器（add rd,rs,rt），不含立即数字段，符合R型即寄存器型指令格式；R型指令操作码固定为0，靠功能码区分具体运算。答案为R形式。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9119,7 +9119,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -9134,7 +9134,7 @@
     "answerKey": "",
     "answerText": "I形式",
     "translation": "",
-    "explanation": "带立即数的加法属于I型。",
+    "explanation": "addi为带立即数的加法指令（addi rt,rs,imm），其中一个源操作数是16位立即数而非寄存器，这正是I型即立即数型指令的特征，指令中需留出立即数字段存放常数。答案为I形式。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9144,7 +9144,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -9159,7 +9159,7 @@
     "answerKey": "",
     "answerText": "I形式",
     "translation": "",
-    "explanation": "无符号立即数加法属于I型。",
+    "explanation": "addiu为无符号立即数加法指令（addiu rt,rs,imm），同样含16位立即数操作数，按指令格式划分属于I型；名称中的u表示不触发溢出异常，不改变指令格式类型。答案为I形式。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9169,7 +9169,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -9559,7 +9559,7 @@
     "answerKey": "",
     "answerText": "1",
     "translation": "",
-    "explanation": "i每次加1，立即数填1。",
+    "explanation": "循环体i=i+1对应立即数加法指令addi $s0,$s0,imm，其中$s0$存放变量i。每次递增1，故立即数字段填1，即完整指令为addi $s0,$s0,1。答案为1。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9569,7 +9569,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -10584,7 +10584,7 @@
     "answerKey": "",
     "answerText": "(f)テキスト・セグメント",
     "translation": "",
-    "explanation": "机器语程序代码保存在文本段。",
+    "explanation": "目标文件的文本段保存机器语言程序代码即指令序列，是程序执行时被载入运行的部分；静态数据段保存全局变量等数据，其余各项分别为文件头、重定位信息、符号表和调试信息，均不存放可执行代码。题面选项中文本段对应(f)。答案为(f)テキスト・セグメント。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10594,7 +10594,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -11159,7 +11159,7 @@
     "answerKey": "",
     "answerText": "1/2",
     "translation": "",
-    "explanation": "性能加倍意味着执行时间减半。",
+    "explanation": "计算机性能与执行时间成反比，即性能$=1/$执行时间。性能变为2倍意味着执行时间为原来的$1/2$，也就是执行时间减半。答案为1/2。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11169,7 +11169,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -11409,7 +11409,7 @@
     "answerKey": "",
     "answerText": "フェッチ",
     "translation": "",
-    "explanation": "从内存取出指令称为取指。",
+    "explanation": "指令执行周期包括取指、译码、执行等阶段，其中从内存取出指令送往处理器的步骤称为取指，对应术语为フェッチ（fetch）。答案为フェッチ。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11419,7 +11419,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },

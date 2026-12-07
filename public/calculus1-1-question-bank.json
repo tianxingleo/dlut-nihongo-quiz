@@ -48,7 +48,7 @@
     "answerKey": "",
     "answerText": "1/e，1/2",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "第一空是重要极限。$\\left(\\frac{x}{x+1}\\right)^x=\\frac{1}{\\left(1+\\frac1x\\right)^x}$，当$x\\to\\infty$时分母趋于$e$，故极限为$1/e$。第二空用夹逼定理。分母满足$n^2+n+1\\le n^2+n+k\\le n^2+2n$，分子之和$1+2+\\cdots+n=n(n+1)/2$，故和式介于$\\frac{n(n+1)}{2(n^2+2n)}$与$\\frac{n(n+1)}{2(n^2+n+1)}$之间，两端都趋于$1/2$，故极限为$1/2$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -85,7 +85,7 @@
     "answerKey": "",
     "answerText": "1/2，x−2y+2=0",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "点$(0,1)$对应$t=0$，因为$x(0)=0$，$y(0)=1$。由参数求导法，$dx/dt=e^t(\\sin2t+2\\cos2t)$，$dy/dt=e^t(\\cos t-\\sin t)$，故$dy/dx=(\\cos t-\\sin t)/(\\sin2t+2\\cos2t)$。代入$t=0$得$dx/dt=2$，$dy/dt=1$，切线斜率为$1/2$。切线方程为$y-1=\\frac12x$，即$x-2y+2=0$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -160,7 +160,7 @@
     "answerKey": "",
     "answerText": "4，−5",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "分母$x^2+x-2=(x+2)(x-1)$在$x\\to1$时趋于$0$，而极限为有限值$2$，故分子必趋于$0$，得$1+a+b=0$。此时为$0/0$型，用洛必达法则或约去$(x-1)$因子，极限等于$(2x+a)/(2x+1)$在$x=1$处的值$(2+a)/3$。令其等于$2$得$a=4$，再由$1+a+b=0$得$b=-5$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -214,7 +214,7 @@
     "answerKey": "C",
     "answerText": "$a=\\dfrac{3}{2}$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "用等价无穷小。当$x\\to0$时，$\\sqrt[3]{1+ax^2}-1=(1+ax^2)^{1/3}-1\\sim ax^2/3$，而$1-\\cos x\\sim x^2/2$。两者等价则系数相等，即$a/3=1/2$，得$a=3/2$，故选C。A、B、D的$a$值使两边比值不为$1$，予以排除。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -267,7 +267,7 @@
     "answerKey": "D",
     "answerText": "可导单调增加函数的导数一定是单调增加函数；",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "A正确：奇函数$f(-x)=-f(x)$两边求导得$-f'(-x)=-f'(x)$，即$f'(-x)=f'(x)$为偶函数。B同理可证。C正确：若$f(x+T)=f(x)$，求导得$f'(x+T)=f'(x)$。D不正确，反例$f(x)=x^3$在$\\mathbb R$上单调增加，但$f'(x)=3x^2$在$(-\\infty,0)$单调减少，并非单调增加。故不正确的结论是D。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -320,7 +320,7 @@
     "answerKey": "D",
     "answerText": "有三个可去间断点；",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "分母$\\sin\\pi x=0$当且仅当$x$为整数$k$。分子$x^3-x=x(x-1)(x+1)$仅在$k=0,\\pm1$处为零。在$k=0,\\pm1$处为$0/0$型，用洛必达法则极限存在有限，例如$x\\to0$时极限为$-1/\\pi$，故为可去间断点，共三处。在$|k|\\ge2$的整数处分子不为零而分母为零，极限为无穷大，属于第二类间断点。因此没有第一类间断点之外的第一类点，只有三个可去间断点，故选D。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -373,7 +373,7 @@
     "answerKey": "C",
     "answerText": "3",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "记$g(x)=x^3|x|$，则$x>0$时$g=x^4$，$x<0$时$g=-x^4$。逐阶求导：$g'(x)=4x^3$（$x>0$）或$-4x^3$（$x<0$），$g'(0)=0$；$g''(x)=12x^2$或$-12x^2$，$g''(0)=0$；$g'''(x)=24x$或$-24x$，左右导数在$0$处均为$0$，故$f'''(0)$存在；$g^{(4)}(x)=24$（$x>0$）或$-24$（$x<0$），左右极限不等，故四阶导数在$0$不存在。加上$x$的一次项不影响高阶导数存在性，最高阶数为$3$，选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -426,7 +426,7 @@
     "answerKey": "B",
     "answerText": "$\\dfrac{1}{6}$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "利用泰勒展开$\\sin x=x-x^3/6+o(x^3)$。分子$\\sin x+xf(x)=x-x^3/6+xf(x)+o(x^3)=x(1+f(x))-x^3/6+o(x^3)$。除以$x^3$得$(1+f(x))/x^2-1/6+o(1)$。已知整体极限为$0$，故$(1+f(x))/x^2$的极限必为$1/6$，选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -651,7 +651,7 @@
     "answerKey": "",
     "answerText": "e^2，2",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "第一空：$\\left(\\frac{n+1}{n-1}\\right)^n=\\left(1+\\frac{2}{n-1}\\right)^n=\\left(1+\\frac{2}{n-1}\\right)^{\\frac{n-1}{2}\\cdot\\frac{2n}{n-1}}$，内层趋于$e$，指数$2n/(n-1)\\to2$，故极限为$e^2$。第二空：$\\sin2x\\sim2x$，$\\tan x\\sim x$，且$|x\\sin(1/x)|\\le|x|\\to0$，故分母$(1+x\\sin(1/x))\\tan x\\sim x$，比值趋于$2x/x=2$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -688,7 +688,7 @@
     "answerKey": "",
     "answerText": "$-\\dfrac{y}{x+e^y}$，$y-1=-\\dfrac{1}{e}x$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "对方程$e^y+xy=e$两边对$x$求导得$e^yy'+y+xy'=0$，解得$dy/dx=-y/(x+e^y)$。点$(0,1)$满足原方程，代入得斜率$-1/e$。切线方程为$y-1=-x/e$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -725,7 +725,7 @@
     "answerKey": "",
     "answerText": "x>5 或 x<-3，x>1",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$dx/dt=3t^2+3>0$恒成立，故$x(t)$严格递增，$x$与$t$一一对应。$dy/dx=(dy/dt)/(dx/dt)=(t^2-1)/(t^2+1)$。单调增加要求$dy/dx>0$，即$|t|>1$。由$x=t^3+3t+1$，$t>1$对应$x>5$，$t<-1$对应$x<-3$。二阶导数$d^2y/dx^2=\\frac{d}{dt}(dy/dx)/(dx/dt)=\\frac{4t}{3(t^2+1)^3}$，大于$0$当且仅当$t>0$，即$x>x(0)=1$，故下凸区间为$x>1$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -762,7 +762,7 @@
     "answerKey": "",
     "answerText": "$a=\\dfrac{1}{2}$，$b=1$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "由$e^x=1+x+x^2/2+o(x^2)$，得$e^x-(ax^2+bx+1)=(1-b)x+(1/2-a)x^2+o(x^2)$。它是比$x^2$高阶的无穷小当且仅当$x$和$x^2$的系数均为$0$，故$b=1$，$a=1/2$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -799,7 +799,7 @@
     "answerKey": "",
     "answerText": "0，0",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$f(x)=x^3\\sin x=x^4-x^6/6+\\cdots$最低次项为$x^4$，故$f(0)=f'(0)=f''(0)=f'''(0)=0$，第一空为$0$。又$f$为偶函数（$x^3$与$\\sin x$均为奇函数），奇数阶导数在$0$处均为$0$，故$f^{(2011)}(0)=0$；也可由幂级数中$x^{2011}$系数为$0$得到。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -853,7 +853,7 @@
     "answerKey": "D",
     "answerText": "如果 $f(x)$ 可导，则 $f(x)$ 连续。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "D正确：可导必连续是基本定理。A错误，如$f(x)=|x|$在$0$连续但不可导。B错误，可导不能保证导数连续，如$x^2\\sin(1/x)$（$x\\ne0$）在$0$处可导但导数在$0$不连续。C错误，其逆否命题“连续则可导”不成立，不可导仍可能连续。故选D。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -907,7 +907,7 @@
     "answerKey": "C",
     "answerText": "对任意 $\\varepsilon>0$，至多有有限多个 $x_n$ 落在 $(a-\\varepsilon,a+\\varepsilon)$ 外",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "按定义$\\lim x_n=a$指对任意$\\varepsilon>0$，$N$之后所有$x_n$都落在$(a-\\varepsilon,a+\\varepsilon)$内，等价于落在邻域外的点至多有限多个，故C正确。A错误：仅有无穷多个点落在邻域内不够，还可能有无穷多个在外，如$0,1,0,1,\\cdots$。B把内外说反。D不成立。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -960,7 +960,7 @@
     "answerKey": "D",
     "answerText": "有两个可去间断点；",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "分母$\\sin\\pi x$零点为所有整数，分子$x^2-1$零点为$\\pm1$。在$x=\\pm1$处为$0/0$型，极限存在有限，为可去间断点，共两处。在其余整数处分子不为零，极限为无穷大，是第二类间断点。因此有两个可去间断点，选D。A把无穷间断点误作第一类，B、C个数与类型均不符。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1013,7 +1013,7 @@
     "answerKey": "B",
     "answerText": "2 条",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$x=0$处$e^{1/x^2}\\to+\\infty$，故$y\\to\\pm\\infty$，$x=0$是铅直渐近线。当$x\\to\\pm\\infty$时$y\\sim x\\to\\pm\\infty$，无水平渐近线。$k=\\lim y/x=\\lim e^{1/x^2}=1$，$b=\\lim(y-x)=\\lim x(e^{1/x^2}-1)=\\lim x\\cdot(1/x^2)=0$，故$y=x$是斜渐近线。共$2$条，选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1066,7 +1066,7 @@
     "answerKey": "C",
     "answerText": "$f(a)=0$ 且 $f'(a)\\neq 0$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "若$f(a)\\ne0$，则$|f|$在$a$附近恒等于$f$或$-f$，必可导，故A、B不是充分条件。若$f(a)=0$且$f'(a)\\ne0$，则$|f|$在$a$处左右导数分别为$|f'|$的相反数，即$\\pm f'(a)$，不相等，故不可导，C是充分条件。若$f(a)=f'(a)=0$，如$f(x)=x^2$在$0$处$|f|$仍可导，故D不是充分条件。选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1935,7 +1935,7 @@
     "answerKey": "",
     "answerText": "$e^2,\\ y=2x$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "第一空与2011年题相同，$\\left(1+\\frac{2}{n-1}\\right)^n\\to e^2$。第二空$y=\\frac{2x^3}{x^2+1}=2x-\\frac{2x}{x^2+1}$，当$x\\to\\pm\\infty$时余项趋于$0$，故斜渐近线为$y=2x$；分母恒不为零，无铅直渐近线，也无水平渐近线。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1972,7 +1972,7 @@
     "answerKey": "",
     "answerText": "0，$-\\dfrac{dx}{\\pi}$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$dy/dx=(dy/dt)/(dx/dt)=(-\\sin t)/(2t)$。当$t=\\pi$时$\\sin\\pi=0$，故切线斜率为$0$。当$t=\\pi/2$时$dy/dx=(-1)/\\pi$，故$dy=(-1/\\pi)dx$，即$-dx/\\pi$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2009,7 +2009,7 @@
     "answerKey": "",
     "answerText": "$a=b=3$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "拐点在曲线上，代入得$-1+a-b+1=0$，即$a=b$。$y''=6x+2a$，拐点处$y''=0$，即$-6+2a=0$，得$a=3$，故$b=3$。又$y'''=6\\ne0$，确为拐点。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2046,7 +2046,7 @@
     "answerKey": "",
     "answerText": "$3cm/s$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "设对角线为$l=\\sqrt{x^2+y^2}$，对时间求导得$dl/dt=(xx'+yy')/l$。代入$x=12$，$y=5$，$l=13$，$x'=2$，$y'=3$，得$(12\\times2+5\\times3)/13=39/13=3$，即$3cm/s$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2083,7 +2083,7 @@
     "answerKey": "",
     "answerText": "$0,0$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$f(x)=x^3\\sin x$为偶函数，幂级数最低次项为$x^4$，故$f''(0)=0$。奇数阶导数在$0$处均为$0$，$2013$为奇数，故$f^{(2013)}(0)=0$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2137,7 +2137,7 @@
     "answerKey": "B",
     "answerText": "1",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "定义域为$x\\ne0,\\pm1$。当$x\\ne0,1$时可约分得$f=\\frac{x}{x+1}\\sqrt{1+1/x^2}$。$x=1$处极限为$\\sqrt2/2$，为可去间断点。$x=0$处$\\frac{x^2-x}{x^2-1}\\sim x$，$\\sqrt{1+1/x^2}\\sim|1/x|$，乘积趋于$\\pm1$（左右极限分别为$-1$和$1$），为跳跃间断点而非无穷间断点。$x=-1$处分子趋于$2$，分母趋于$0$，根号趋于$\\sqrt2$，极限为无穷大，是唯一的无穷间断点。故个数为$1$，选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2190,7 +2190,7 @@
     "answerKey": "D",
     "answerText": "$a=-4,\\ b=5$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "分母在$x=1$处为$0$，极限有限则分子$1-a-b=0$。洛必达得极限为$(2-a)/3$，令其等于$2$得$a=-4$，进而$b=5$，对应D。A、B、C不满足该方程组。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2243,7 +2243,7 @@
     "answerKey": "C",
     "answerText": "$a=1,\\ b=1$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "可导必连续，左极限$e^0=1$等于右端$a$，故$a=1$。左导数为$e^0=1$，右导数为$b$，可导要求左右导数相等，故$b=1$，选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2296,7 +2296,7 @@
     "answerKey": "B",
     "answerText": "若 $\\{x_n\\}$ 单调，则 $\\{f(x_n)\\}$ 收敛",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "B正确：若$\\{x_n\\}$单调，$f$单调，则复合数列$\\{f(x_n)\\}$单调，又$f$有界，故由单调有界定理收敛。A错误：$\\{x_n\\}$收敛不能保证$\\{f(x_n)\\}$收敛，因为$f$未必连续，如$f$为跳跃函数。C错误：$f$未必单调可逆，$\\{f(x_n)\\}$收敛推不出$\\{x_n\\}$收敛。D错误：$\\{f(x_n)\\}$单调推不出$\\{x_n\\}$单调或有界。故选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2349,7 +2349,7 @@
     "answerKey": "C",
     "answerText": "$f(a)=0$ 且 $f'(a)\\ne 0$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "与2011年同类题相同。若$f(a)\\ne0$，则$|f|$局部等于$\\pm f$而可导，排除A、B。若$f(a)=0$且$f'(a)\\ne0$，则$|f|$左右导数为一对相反的非零数，不可导，C为充分条件。若$f(a)=f'(a)=0$，如$x^2$在$0$处$|f|$仍可导，D不是充分条件。故选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2575,7 +2575,7 @@
     "answerKey": "",
     "answerText": "$-e^{-1}$；$e^{-2}$。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "由方程得$y(0)=1$。一次求导$e^yy'+y+xy'=0$，得$y'=-y/(x+e^y)$，代入$(0,1)$得$y'(0)=-1/e$。再求导$e^y(y')^2+e^yy''+2y'+xy''=0$，代入$x=0$，$y=1$，$y'=-1/e$，得$1/e+ey''(0)-2/e=0$，解得$y''(0)=1/e^2$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2613,7 +2613,7 @@
     "answerKey": "",
     "answerText": "$-3<x<5$；$(1,1)$。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$dy/dx=(t^2-1)/(t^2+1)$，$d^2y/dx^2=4t/[3(t^2+1)^3]$，且$x=t^3+3t+1$严格递增。单调减少要求$dy/dx<0$，即$|t|<1$，对应$x(-1)=-3<x<x(1)=5$。二阶导数在$t=0$处变号，对应点$(1,1)$为拐点。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2651,7 +2651,7 @@
     "answerKey": "",
     "answerText": "$e^{1/3}$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "利用$\\tan u=u+u^3/3+o(u^3)$，取$u=1/n$得$n\\tan(1/n)=1+1/(3n^2)+o(1/n^2)$。取对数$n^2\\ln(n\\tan(1/n))=n^2[1/(3n^2)+o(1/n^2)]\\to1/3$，故原极限为$e^{1/3}$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2727,7 +2727,7 @@
     "answerKey": "",
     "answerText": "$6$；$-\\frac{2014!}{2012}$。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$\\ln(1+x)=x-x^2/2+x^3/3-\\cdots+(-1)^{n-1}x^n/n+\\cdots$，乘以$x^2$得$f=x^3-x^4/2+\\cdots+(-1)^{n-1}x^{n+2}/n+\\cdots$。$x^3$系数为$1$，故$f'''(0)=3!\\times1=6$。$x^{2014}$对应$n=2012$，系数为$(-1)^{2011}/2012=-1/2012$，故$f^{(2014)}(0)=2014!\\times(-1/2012)=-2014!/2012$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2782,7 +2782,7 @@
     "answerKey": "C",
     "answerText": "有三个可去间断点",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "与2010年同类题相同。分母零点为整数，分子零点为$0,\\pm1$。在$0,\\pm1$处$0/0$型极限有限，为三个可去间断点；在其余整数处为无穷大，属第二类。故选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2836,7 +2836,7 @@
     "answerKey": "B",
     "answerText": "即有铅直又有斜渐近线；",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$x=0$处函数趋于无穷，有铅直渐近线$x=0$。$y/x=e^{1/x^2}\\to1$，$y-x=x(e^{1/x^2}-1)\\sim1/x\\to0$，故有斜渐近线$y=x$。$x\\to\\infty$时$y\\to\\infty$，无水平渐近线。因此既有铅直又有斜渐近线，选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2890,7 +2890,7 @@
     "answerKey": "C",
     "answerText": "3",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "泰勒展开$\\arctan x=x-x^3/3+o(x^3)$，$\\ln\\frac{1+x}{1-x}=2(x+x^3/3+o(x^3))$。于是$2\\arctan x-\\ln\\frac{1+x}{1-x}=-4x^3/3+o(x^3)$，与$x^3$同阶，故为$3$阶无穷小，选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2944,7 +2944,7 @@
     "answerKey": "D",
     "answerText": "若 u_1<u_2，则 {u_n} 必发散",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$f''>0$即$f$严格下凸，$f'$递增。若$u_1<u_2$，则存在$\\xi\\in(1,2)$使$f'(\\xi)=u_2-u_1>0$，于是$n\\ge2$时增量$u_{n+1}-u_n=f'(\\eta_n)\\ge f'(\\xi)>0$，数列以正的固定步长增长而发散到$+\\infty$，故D正确。若$u_1>u_2$，如$f(x)=e^{-x}$则收敛于$0$，如$f(x)=(x-10)^2$则先减后增而发散，故A、B均不成立。C把D条件反用，不成立。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2998,7 +2998,7 @@
     "answerKey": "D",
     "answerText": "②④",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$dy=f'(x_0)h$。①错误：当$f'(x_0)=0$时$dy\\equiv0$，不是等价无穷小。②正确：$f'(x_0)\\ne0$时$\\Delta y/dy\\to1$。由可微定义$\\Delta y-dy=o(h)$，故④正确而③错误。于是正确的是②④，选D。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -3869,7 +3869,7 @@
     "answerKey": "",
     "answerText": "$k=3$，$C=\\frac13$。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$\\arctan x=x-x^3/3+o(x^3)$，故$x-\\arctan x=x^3/3+o(x^3)$。与$x^k$相比极限为非零常数当且仅当$k=3$，此时$C=1/3$。也可用三次洛必达法则得到同一结果。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -3907,7 +3907,7 @@
     "answerKey": "",
     "answerText": "$2\\,\\mathrm dx$；$4$。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "代入$x=0$得$y=e^0=1$，即$f(0)=1$。隐函数求导$y'-2=e^{x(1-y)}[(1-y)-xy']$，在$(0,1)$处右端为$0$，故$y'(0)=2$，$dy|_{x=0}=2dx$。第二空$n[f(2/n)-1]=2\\cdot[f(2/n)-f(0)]/(2/n)\\to2f'(0)=4$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -3945,7 +3945,7 @@
     "answerKey": "",
     "answerText": "0，-2",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$x=0$时$e^y-1=0$，得$y(0)=0$。求导$e^yy'+6y+6xy'+2x=0$，代入$(0,0)$得$y'(0)=0$。再求导$e^y(y')^2+e^yy''+12y'+6xy''+2=0$，代入得$y''(0)+2=0$，故$y''(0)=-2$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -3982,7 +3982,7 @@
     "answerKey": "",
     "answerText": "$\\frac{\\cos t-\\sin t}{\\sin2t+2\\cos2t}$；$y=1-2x$。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$dx/dt=e^t(\\sin2t+2\\cos2t)$，$dy/dt=e^t(\\cos t-\\sin t)$，相除约去$e^t$得$dy/dx=(\\cos t-\\sin t)/(\\sin2t+2\\cos2t)$。$(0,1)$对应$t=0$，斜率为$1/2$，法线斜率为$-2$，方程为$y=1-2x$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4020,7 +4020,7 @@
     "answerKey": "",
     "answerText": "5，0",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$e^{x^2}=1+x^2+\\cdots$，$\\sin x=x-x^3/6+\\cdots$，相乘得$f=x+5x^3/6+o(x^3)$，故$x^3$系数为$5/6$，$f'''(0)=3!\\times5/6=5$。$f$为奇函数，偶数阶导数在$0$处均为$0$，故$f^{(2016)}(0)=0$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4074,7 +4074,7 @@
     "answerKey": "C",
     "answerText": "完全相同；",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$y=f(x)$与其反函数$x=g(y)$描述的是同一组有序对$(x,y)$，在同一坐标系中图像完全重合，故选C。只有把反函数改写成$y=g(x)$（交换变量名）后，图像才与$y=f(x)$关于$y=x$对称，因此D的说法在此题的记号下不成立。A、B显然错误。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4127,7 +4127,7 @@
     "answerKey": "B",
     "answerText": "先给定 $\\varepsilon$，后确定 $\\delta$，但 $\\delta$ 的取值不唯一；",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "按定义任给$\\varepsilon>0$，存在$\\delta>0$使$0<|x-x_0|<\\delta$时$|f(x)-A|<\\varepsilon$。逻辑顺序是先给定$\\varepsilon$再找$\\delta$，且更小的正数仍可作$\\delta$，故不唯一，B正确。A忽视了$\\delta$一般依赖于$\\varepsilon$，C顺序颠倒，D错误地要求唯一。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4180,7 +4180,7 @@
     "answerKey": "D",
     "answerText": "$x\\neq a$，且 $\\lim\\limits_{t\\to a}\\dfrac{f(x)-f(t)}{(x-t)^2}\\leq 0$。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$f(a)$为极大值则附近$f(x)-f(a)\\le0$。由连续性，$\\lim_{t\\to a}[f(x)-f(t)]/(x-t)^2=[f(x)-f(a)]/(x-a)^2$，分子非正而分母为正，故极限$\\le0$，D成立，C不等号反了。A、B中$(x-a)$在$a$两侧变号，而$f(x)-f(a)\\le0$不变号，乘积符号不固定，故A、B不成立。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4234,7 +4234,7 @@
     "answerKey": "B",
     "answerText": "2条；",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "定义域为$x>1$或$x\\le0$（$x=0$处值为$0$）。$x\\to1^+$时$\\sqrt{x/(x-1)}\\to+\\infty$，故$x=1$是铅直渐近线。当$x\\to\\pm\\infty$时$\\sqrt{x/(x-1)}=\\sqrt{1+1/(x-1)}\\sim1+1/(2x)$，故$f=x+1/2+o(1)$，直线$y=x+1/2$是斜渐近线（正负无穷共用一条）。无水平渐近线。共$2$条，选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4287,7 +4287,7 @@
     "answerKey": "C",
     "answerText": "$\\sin x^2$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "导数有界则满足利普希茨条件而一致连续。$\\sin x$、$x+\\sin x$、$\\arctan x$的导数分别为$\\cos x$、$1+\\cos x$、$1/(1+x^2)$，均有界，故一致连续。$\\sin x^2$导数为$2x\\cos x^2$无界，取$x_n=\\sqrt{2n\\pi}$与$y_n=\\sqrt{2n\\pi+\\pi/2}$，差趋于$0$但函数值差恒为$1$，故不一致连续，选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4566,7 +4566,7 @@
     "answerKey": "",
     "answerText": "$\\alpha=-\\frac{2016}{2017}$，$\\beta=\\frac1{2017}$。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$(n+1)^\\beta-n^\\beta=n^\\beta[(1+1/n)^\\beta-1]\\sim n^\\beta\\cdot\\beta/n=\\beta n^{\\beta-1}$。于是比值$\\sim n^{\\alpha-\\beta+1}/\\beta$。极限为非零有限值$2017$，则指数为$0$且$1/\\beta=2017$，得$\\beta=1/2017$，$\\alpha=\\beta-1=-2016/2017$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4604,7 +4604,7 @@
     "answerKey": "",
     "answerText": "$\\mathrm dy=\\frac{2e^x+y}{e^y-x}\\,\\mathrm dx$；$y-\\ln2=(1+\\frac{\\ln2}{2})x$。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$x=0$时$e^y-2=0$，得$y=\\ln2$。求导$e^yy'-y-xy'-2e^x=0$，解得$y'=(2e^x+y)/(e^y-x)$，故$dy=(2e^x+y)/(e^y-x)dx$。在$x=0$处斜率为$(2+\\ln2)/2=1+(\\ln2)/2$，切线为$y-\\ln2=(1+(\\ln2)/2)x$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4642,7 +4642,7 @@
     "answerKey": "",
     "answerText": "$0$；$-1$。",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$\\cos x-1\\sim-x^2/2\\to0$，而比值为$1$，故分母$e^{f(x)}-1\\to0$，得$f(0)=0$且$f(x)\\sim\\cos x-1\\sim-x^2/2$。于是$f(x)=-x^2/2+o(x^2)$，一次项系数为$0$，二次项系数为$-1/2$，故$f'(0)=0$，$f''(0)=-1$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4718,7 +4718,7 @@
     "answerKey": "",
     "answerText": "3，∛6",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "第一空提取$3^n$：原式$=3\\sqrt[n]{(1/3)^n+(2/3)^n+1}$，根号内趋于$1$，故极限为$3$。第二空为$1^\\infty$型，取对数得$[\\ln(1+2^x+3^x)-\\ln3]/x$，洛必达得$(2^x\\ln2+3^x\\ln3)/(1+2^x+3^x)$，在$0$处为$(\\ln6)/3$，故原极限为$e^{(\\ln6)/3}=\\sqrt[3]{6}$。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4772,7 +4772,7 @@
     "answerKey": "A",
     "answerText": "可去间断点",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$x=1$处分子分母均为$0$。$x^x=e^{x\\ln x}$，$x\\ln x\\sim x-1$，故$x^x-1\\sim x\\ln x\\sim\\ln x$。分母$x(x+1)\\ln x\\sim2\\ln x$，比值趋于$1/2$，极限存在有限而函数在$1$处无定义，故为可去间断点，选A。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4825,7 +4825,7 @@
     "answerKey": "B",
     "answerText": "$a=\\dfrac{1}{6},\\ b=0$",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$\\arcsin x=x+x^3/6+o(x^3)$，故$x>0$时$f=(x^3/6+o(x^3))/x^2=x/6+o(x)\\to0$，连续性要求$b=0$，排除C、D。右导数$[f(h)-0]/h\\to1/6$，可导要求$a=1/6$，故选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4878,7 +4878,7 @@
     "answerKey": "A",
     "answerText": "3阶",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$e^{\\sin x}-e^x=e^x(e^{\\sin x-x}-1)\\sim\\sin x-x$，因为$e^x\\to1$且$e^u-1\\sim u$。而$\\sin x-x\\sim-x^3/6$，为$x$的$3$阶无穷小，选A。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4931,7 +4931,7 @@
     "answerKey": "D",
     "answerText": "若$\\{\\frac{1}{x_n}\\}$为无穷小，则$\\{y_n\\}$为无穷小",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "D正确：$y_n=(x_ny_n)(1/x_n)$，两个因子都趋于$0$，故$y_n\\to0$。A错误：如$x_n=n(-1)^n$发散，$y_n\\equiv0$，乘积为$0$但$\\{y_n\\}$收敛。B错误：$\\{x_n\\}$无界不能保证$\\{y_n\\}$有界，反例可让两数列在不同子列上交替取零。C错误：如$x_n\\equiv0$有界，$y_n$任意，乘积恒为$0$但$\\{y_n\\}$未必是无穷小。故选D。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4984,7 +4984,7 @@
     "answerKey": "B",
     "answerText": "2",
     "translation": "",
-    "explanation": "参考答案已与原卷对应项核对。",
+    "explanation": "$x=0$处$1/x$趋于无穷，为铅直渐近线。当$x\\to\\pm\\infty$时$1/x\\to0$，$\\arctan(1+x^2)\\to\\pi/2$，故$y=\\pi/2$为水平渐近线（两侧共用一条）。已有水平渐近线则同侧无斜渐近线，共$2$条，选B。",
     "grammarPoints": [],
     "tags": [],
     "source": {

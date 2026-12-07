@@ -4110,7 +4110,7 @@
     "answerKey": "",
     "answerText": "$V_i$ 的负脉冲宽度应小于暂稳态时间 $T_W$，否则暂稳态不能正常回到稳态；若过大，应在 $V_i$ 和 555 的 $TR$ 端之间加一级微分电路。",
     "translation": "",
-    "explanation": "原卷正确。",
+    "explanation": "555单稳态靠$TR$端负脉冲触发进入暂稳态，暂稳态靠电容充电到$2V_{CC}/3$再经$TH$端复位。若$V_i$负脉冲宽度超过暂稳时间$T_W$，则复位时刻$TR$仍为低，$\\bar R$端优先置位使电路无法回到稳态。解决办法是在$V_i$与$TR$端之间加微分电路，把过宽的负脉冲变为窄脉冲触发。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4120,7 +4120,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -4235,7 +4235,7 @@
     "answerKey": "",
     "answerText": "输入脉冲的宽度应远远小于暂稳态的持续时间 $T_W$，否则暂稳态不能回到稳定状态；若低电平持续时间过长，应在输入信号前增加微分电路，以缩短输入脉冲的低电平持续时间。",
     "translation": "",
-    "explanation": "原卷正确。",
+    "explanation": "单稳态要求输入低电平脉冲宽度远小于暂稳态持续时间$T_W$。若低电平持续过长，电容电压到达阈值时触发端仍有效，555内部比较器输出冲突，暂稳态不能正常结束。修改方法是在输入前加一级微分电路，缩短低电平持续时间，只保留前沿触发。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4245,7 +4245,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -4485,7 +4485,7 @@
     "answerKey": "",
     "answerText": "石英晶体多谐振荡器的振荡频率取决于石英晶体的固有谐振频率 $f_0$，而与外接电阻、电容无关；石英晶体的谐振频率由石英晶体的结晶方向和外形尺寸所决定；电路的特点是频率稳定性好，其频率稳定度（$\\Delta f_0/f_0$）可达 $10^{-11}\\sim 10^{-10}$。",
     "translation": "",
-    "explanation": "原卷正确。",
+    "explanation": "石英晶体多谐振荡器把晶体作为选频与正反馈元件，振荡频率由晶体固有谐振频率$f_0$决定，与外接电阻电容无关。$f_0$由晶体的切割方向和几何尺寸决定，稳定性极高，频率稳定度可达$10^{-11}\\sim10^{-10}$，远优于普通RC多谐振荡器。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4495,7 +4495,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -4535,7 +4535,7 @@
     "answerKey": "",
     "answerText": "（1）多谐振荡器，$T=2.39\\text{ms}$，$q=29.3\\%$；（2）555 定时器组成单稳态触发器，$T_W=2.2\\text{ms}$；（3）$V_R$ 保证 $\\overline{TR}$ 稳态时为高电平，$R_d$、$C_d$ 的作用是把 $V_{o1}$ 宽脉冲变为窄脉冲（微分电路）。",
     "translation": "",
-    "explanation": "原卷正确。",
+    "explanation": "（1）74LS14为施密特反相器，与$R_1$、$C_1$构成RC多谐振荡器。按施密特阈值充放电公式$T=R_1C_1[\\ln((V_{OH}-V_{T-})/(V_{OH}-V_{T+}))+\\ln((V_{T+}-V_{OL})/(V_{T-}-V_{OL}))]$，代入值得$T\\approx2.39ms$，占空比$q\\approx29.3\\%$。（2）555接成单稳态触发器，暂稳时间$T_W=1.1R_2C_2=1.1\\times10k\\Omega\\times0.2\\mu F=2.2ms$。（3）$V_R$经电阻给$\\overline{TR}$提供稳态高电平偏置，$R_d$、$C_d$组成微分电路，把$V_{o1}$的宽脉冲变为窄脉冲触发单稳态。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4545,7 +4545,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -4560,7 +4560,7 @@
     "answerKey": "",
     "answerText": "数字系统在逻辑上可以划分成控制器和数据处理器两部分，控制器是数字系统的核心。",
     "translation": "",
-    "explanation": "原卷正确。",
+    "explanation": "数字系统按逻辑功能分为控制器和数据处理器两部分。数据处理器在控制信号下完成数据的存储、运算与传送，控制器产生时序与控制信号并决定状态转移，是整个数字系统的核心。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4570,7 +4570,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -4585,7 +4585,7 @@
     "answerKey": "",
     "answerText": "算法状态机（ASM）是数字系统控制过程的算法流程图；ASM 图可表示事件的精确时间间隔序列，而一般的算法流程图只表示事件发生的先后序列，没有时间概念；ASM 块的时序意义是一个 ASM 块内的操作是在一个 CLK 脉冲作用下完成的。",
     "translation": "",
-    "explanation": "原卷正确。",
+    "explanation": "ASM即算法状态机，是描述数字系统控制算法的流程图。它与一般算法流程图的区别在于ASM图带有严格的时间含义，能表示事件的精确时间间隔序列，而普通流程图只表示先后顺序。一个ASM块对应一个时钟周期，其内部全部操作在一个CLK脉冲作用下完成。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -4595,7 +4595,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -5260,7 +5260,7 @@
     "answerKey": "",
     "answerText": "B。",
     "translation": "",
-    "explanation": "原卷正确。",
+    "explanation": "模拟信号转数字信号用模数转换器ADC，故选B。A的DAC是数字转模拟，方向相反；C译码器用于代码翻译，D多路选择器用于通道选择，都不实现模数转换。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5270,7 +5270,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
@@ -5285,7 +5285,7 @@
     "answerKey": "",
     "answerText": "A。",
     "translation": "",
-    "explanation": "原卷正确。",
+    "explanation": "ADC即模数转换器，功能是把模拟信号转换成数字信号，故选A。B是DAC的功能，C的二进制与十进制互换属于数制转换，D的BCD码与二进制互换属于编码转换，都不是ADC的功能。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5295,7 +5295,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "printed",
+    "explanationSource": "generated",
     "questionType": "fill",
     "selfAssessment": true
   },
