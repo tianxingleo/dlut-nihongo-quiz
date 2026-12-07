@@ -62,12 +62,16 @@ function handleSelect(key: string) {
       <span class="opt-key">{{ optionLabels[i] }}</span>
       <span v-if="technicalQuestion" class="opt-text" v-html="renderContent(opt.text)" />
       <span v-else class="opt-text">{{ opt.text }}</span>
-      <span v-if="isCorrectOption(opt.key)" class="opt-icon c" aria-hidden="true"
-        ><UiIcon name="check"
-      /></span>
-      <span v-if="isWrongOption(opt.key)" class="opt-icon w" aria-hidden="true"
-        ><UiIcon name="cross"
-      /></span>
+      <Transition name="pop">
+        <span v-if="isCorrectOption(opt.key)" class="opt-icon c" aria-hidden="true"
+          ><UiIcon name="check"
+        /></span>
+      </Transition>
+      <Transition name="pop">
+        <span v-if="isWrongOption(opt.key)" class="opt-icon w" aria-hidden="true"
+          ><UiIcon name="cross"
+        /></span>
+      </Transition>
     </button>
   </div>
 </template>
@@ -107,6 +111,8 @@ function handleSelect(key: string) {
 .opt-btn.selected {
   border-left-color: var(--accent);
   background: var(--bg-hover);
+  /* 选定时落印：类名加上去的那一刻播一次 */
+  animation: opt-stamp var(--dur-slow) var(--ease-stamp);
 }
 .opt-btn.correct {
   border-left-color: var(--correct);
@@ -115,6 +121,8 @@ function handleSelect(key: string) {
 .opt-btn.wrong {
   border-left-color: var(--wrong);
   background: color-mix(in srgb, var(--wrong) 8%, transparent);
+  /* 交卷才挂错选类，抖动只在判错那一刻播一次 */
+  animation: shake-x 0.3s var(--ease-ink);
 }
 .opt-key {
   width: 24px;

@@ -67,9 +67,11 @@ const emit = defineEmits<{
     <div class="quiz-info">
       <span>{{ practiceLabel }}</span>
       <span class="timer">{{ formattedTime }}</span>
-      <span v-if="isExamMode" class="exam-timer" :class="{ 'time-warning': remainingTime < 300 }">
-        剩余时间: {{ formattedRemainingTime }}
-      </span>
+      <Transition name="fade">
+        <span v-if="isExamMode" class="exam-timer" :class="{ 'time-warning': remainingTime < 300 }">
+          剩余时间: {{ formattedRemainingTime }}
+        </span>
+      </Transition>
       <span class="shortcut-hint">
         A–Z / 1–9 选择，Enter 提交或下一题，N 下一题，P 上一题，B 收藏，E 解析
       </span>
@@ -78,14 +80,18 @@ const emit = defineEmits<{
       </button>
     </div>
     <!-- Sticky exam timer for long questions -->
-    <div
-      v-if="isExamMode"
-      class="sticky-exam-timer"
-      :class="{ 'time-warning': remainingTime < 300 }"
-    >
-      剩余时间: {{ formattedRemainingTime }}
-    </div>
-    <p v-if="reselectNotice" role="status">原选项无法恢复，请重新选择。</p>
+    <Transition name="fade">
+      <div
+        v-if="isExamMode"
+        class="sticky-exam-timer"
+        :class="{ 'time-warning': remainingTime < 300 }"
+      >
+        剩余时间: {{ formattedRemainingTime }}
+      </div>
+    </Transition>
+    <Transition name="fade">
+      <p v-if="reselectNotice" role="status">原选项无法恢复，请重新选择。</p>
+    </Transition>
     <QuestionCard
       :key="question.id"
       :question="question"
@@ -186,6 +192,13 @@ const emit = defineEmits<{
   }
   .quiz-info .shortcut-hint {
     display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exam-timer.time-warning,
+  .sticky-exam-timer.time-warning {
+    animation: none;
   }
 }
 </style>

@@ -53,21 +53,28 @@ const emit = defineEmits<{
       </button>
     </div>
 
-    <!-- 错题回顾 -->
-    <div v-if="wrongQuestions.length > 0" class="wrong-review">
-      <h3>错题回顾</h3>
-      <div class="wrong-list">
-        <div v-for="wq in wrongQuestions" :key="wq.id" class="wrong-item">
-          <span class="wrong-id">{{ wq.id }}</span>
-          <span class="wrong-stem">{{ wq.stem }}</span>
-          <span class="wrong-keys">
-            <span class="wk-selected">{{ wq.selectedKey }}</span>
-            <span class="wk-arrow">→</span>
-            <span class="wk-correct">{{ wq.answerKey }}</span>
-          </span>
-        </div>
+    <!-- 错题回顾：整块上浮进入，条目逐级跟进 -->
+    <Transition name="rise">
+      <div v-if="wrongQuestions.length > 0" class="wrong-review">
+        <h3>错题回顾</h3>
+        <TransitionGroup name="x-list" tag="div" class="wrong-list">
+          <div
+            v-for="(wq, i) in wrongQuestions"
+            :key="wq.id"
+            class="wrong-item"
+            :style="{ transitionDelay: `${Math.min(i * 40, 400)}ms` }"
+          >
+            <span class="wrong-id">{{ wq.id }}</span>
+            <span class="wrong-stem">{{ wq.stem }}</span>
+            <span class="wrong-keys">
+              <span class="wk-selected">{{ wq.selectedKey }}</span>
+              <span class="wk-arrow">→</span>
+              <span class="wk-correct">{{ wq.answerKey }}</span>
+            </span>
+          </div>
+        </TransitionGroup>
       </div>
-    </div>
+    </Transition>
   </div>
 </template>
 
@@ -150,6 +157,8 @@ const emit = defineEmits<{
   gap: 6px;
   max-height: 320px;
   overflow-y: auto;
+  /* 列表过渡的离开项绝对定位，锚定在这个容器里 */
+  position: relative;
 }
 .wrong-item {
   display: flex;

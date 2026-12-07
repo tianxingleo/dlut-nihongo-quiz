@@ -240,4 +240,16 @@ defineProps<{
   display: flex;
   flex-direction: column;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .sk-line,
+  .sk-bar,
+  .sk-opt-label,
+  .sk-opt-text,
+  .sk-btn,
+  .sk-circle,
+  .sk-mode {
+    animation: none;
+  }
+}
 </style>

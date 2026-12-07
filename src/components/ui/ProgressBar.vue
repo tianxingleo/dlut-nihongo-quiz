@@ -81,7 +81,7 @@ function onPointerUp(_e: PointerEvent) {
       @pointerup="onPointerUp"
       @pointercancel="onPointerUp"
     >
-      <div class="fill" :style="{ width: pct + '%' }" />
+      <div class="fill" :style="{ transform: `scaleX(${pct / 100})` }" />
       <div class="thumb" :style="{ left: pct + '%' }" />
       <Transition name="tip">
         <div v-if="dragging" class="tooltip" :style="{ left: pct + '%' }">
@@ -96,7 +96,9 @@ function onPointerUp(_e: PointerEvent) {
       <span class="total">{{ total }}</span>
       <span class="sep sep-dot">·</span>
       <span class="correct">对 {{ correct }}</span>
-      <span v-if="accuracy !== null" class="accuracy">({{ accuracy }}%)</span>
+      <Transition name="fade">
+        <span v-if="accuracy !== null" class="accuracy">({{ accuracy }}%)</span>
+      </Transition>
     </span>
   </div>
 </template>
@@ -132,10 +134,13 @@ function onPointerUp(_e: PointerEvent) {
 .fill {
   position: absolute;
   left: 0;
+  width: 100%;
   height: 4px;
   background: var(--accent);
   border-radius: var(--radius-none);
-  transition: width 0.3s var(--ease-drawer);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s var(--ease-drawer);
   pointer-events: none;
 }
 .progress-bar.dragging .fill {
@@ -150,9 +155,8 @@ function onPointerUp(_e: PointerEvent) {
   border-radius: var(--radius-full);
   background: var(--accent);
   transform: translateY(-50%) scale(1);
-  transition:
-    transform 0.2s var(--ease-ink),
-    left 0.3s var(--ease-drawer);
+  /* 滑块横向走位用 left 直接定位（按题跳格，不做补间）；只有缩放做过渡 */
+  transition: transform 0.2s var(--ease-ink);
   box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 30%, transparent);
   pointer-events: none;
 }

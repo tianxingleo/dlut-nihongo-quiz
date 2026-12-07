@@ -7,6 +7,8 @@ const props = defineProps<{
   question: Question
   selectedKey: string
   submitted: boolean
+  /** 交卷后的整题判定：上层算好传下来，输入框据此上色 */
+  verdict?: 'correct' | 'wrong' | null
 }>()
 
 const emit = defineEmits<{
@@ -55,6 +57,7 @@ function submitFillOnEnter(event: KeyboardEvent) {
       <select
         v-if="slot.options"
         class="fill-input"
+        :class="props.verdict ? `verdict-${props.verdict}` : ''"
         :value="slotValues[index] ?? ''"
         :disabled="submitted"
         @change="updateFillSlot(index, $event)"
@@ -68,6 +71,7 @@ function submitFillOnEnter(event: KeyboardEvent) {
         v-else
         type="text"
         class="fill-input"
+        :class="props.verdict ? `verdict-${props.verdict}` : ''"
         :value="slotValues[index] ?? ''"
         :disabled="submitted"
         @input="updateFillSlot(index, $event)"
@@ -81,6 +85,7 @@ function submitFillOnEnter(event: KeyboardEvent) {
       v-model="fillAnswer"
       type="text"
       class="fill-input"
+      :class="props.verdict ? `verdict-${props.verdict}` : ''"
       placeholder="请输入答案..."
       aria-label="填空题答案输入"
       :disabled="submitted"
@@ -125,5 +130,15 @@ function submitFillOnEnter(event: KeyboardEvent) {
 }
 .fill-input::placeholder {
   color: var(--text-muted);
+}
+/* 交卷判定：答对绿描边，答错红描边 + 抖一下（类名只在交卷那一刻挂上） */
+.fill-input.verdict-correct {
+  border-color: var(--correct);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--correct) 18%, transparent);
+}
+.fill-input.verdict-wrong {
+  border-color: var(--wrong);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--wrong) 16%, transparent);
+  animation: shake-x 0.3s var(--ease-ink);
 }
 </style>

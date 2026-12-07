@@ -317,135 +317,149 @@ const dragOpacity = computed(() => {
     <!-- 题型作答区由上层按题型注入 -->
     <slot name="answer" />
 
-    <div v-if="!submitted" class="q-actions q-primary-actions">
-      <button v-if="questionIndex > 0" class="btn btn-ghost" @click="emit('prev')">上一题</button>
-      <button
-        v-if="!question.selfAssessment"
-        class="btn btn-accent btn-submit"
-        :disabled="!canSubmit"
-        @click="emit('submit')"
-      >
-        提交答案
-      </button>
-    </div>
-    <div v-if="submitted" class="q-result">
-      <div class="result-line" :class="isCorrectOverall ? 'correct' : 'wrong'">
-        <span class="result-badge">{{
-          question.selfAssessment
-            ? isCorrectOverall
-              ? '自评：答对了'
-              : '自评：还需练习'
-            : isCorrectOverall
-              ? '正确'
-              : '错误'
-        }}</span>
-        <template v-if="isFillQuestion">
-          答案：<strong v-if="technicalQuestion" v-html="renderedAnswer" />
-          <strong v-else>{{ question.answerText }}</strong>
-          <span v-if="!isCorrectOverall && !question.selfAssessment" class="your-answer"
-            >（你的答案：{{ selectedKey }}）</span
-          >
-        </template>
-        <template v-else>
-          答案：<strong
-            >{{ question.answerKey
-            }}<template v-if="question.answerText"
-              >.
-              <span v-if="technicalQuestion" v-html="renderedAnswer" />
-              <span v-else>{{ question.answerText }}</span>
-            </template></strong
-          >
-        </template>
+    <!-- 交卷前后主操作与成绩条在同一位置互换 -->
+    <Transition name="fade" mode="out-in">
+      <div v-if="!submitted" key="pre" class="q-actions q-primary-actions">
+        <button v-if="questionIndex > 0" class="btn btn-ghost" @click="emit('prev')">上一题</button>
+        <button
+          v-if="!question.selfAssessment"
+          class="btn btn-accent btn-submit"
+          :disabled="!canSubmit"
+          @click="emit('submit')"
+        >
+          提交答案
+        </button>
       </div>
-    </div>
-
-    <div v-if="submitted" class="q-actions q-explanation-toggle">
-      <button
-        class="btn btn-outline"
-        :aria-expanded="showExplanation"
-        aria-controls="explanation-panel"
-        @click="toggleExplanation"
-      >
-        {{ showExplanation ? '收起解析' : '查看解析' }}
-      </button>
-    </div>
-
-    <div
-      v-if="submitted && showExplanation"
-      id="explanation-panel"
-      class="q-explanation"
-      tabindex="0"
-    >
-      <div v-if="question.status === 'needs_review'" class="exp-section q-review-exp">
-        <h4>答案待核对</h4>
-        <p>
-          {{
-            question.answerNote ||
-            '本题答案存在争议，练习采用的答案来自题库文档的认定答案，请以课程或教师口径为准。'
-          }}
-        </p>
-      </div>
-      <div v-if="question.headword" class="exp-section">
-        <h4>词条</h4>
-        <p>{{ question.headword }}</p>
-      </div>
-      <div v-if="question.translation" class="exp-section">
-        <h4>中文翻译</h4>
-        <div v-if="technicalQuestion" class="exp-text" v-html="renderedTranslation" />
-        <p v-else>{{ question.translation }}</p>
-      </div>
-      <div class="exp-section">
-        <h4>解析</h4>
-        <div
-          class="exp-text"
-          v-html="
-            technicalQuestion
-              ? renderContent(question.explanation)
-              : renderExplanation(question.explanation)
-          "
-        />
-      </div>
-      <div v-if="question.tags.length > 0" class="exp-section">
-        <h4>{{ tagsSectionTitle }}</h4>
-        <div class="tag-list">
-          <TagBadge v-for="t in question.tags" :key="t" :tag="t" />
+      <div v-else key="post" class="q-result">
+        <div class="result-line" :class="isCorrectOverall ? 'correct' : 'wrong'">
+          <span class="result-badge">{{
+            question.selfAssessment
+              ? isCorrectOverall
+                ? '自评：答对了'
+                : '自评：还需练习'
+              : isCorrectOverall
+                ? '正确'
+                : '错误'
+          }}</span>
+          <template v-if="isFillQuestion">
+            答案：<strong v-if="technicalQuestion" v-html="renderedAnswer" />
+            <strong v-else>{{ question.answerText }}</strong>
+            <span v-if="!isCorrectOverall && !question.selfAssessment" class="your-answer"
+              >（你的答案：{{ selectedKey }}）</span
+            >
+          </template>
+          <template v-else>
+            答案：<strong
+              >{{ question.answerKey
+              }}<template v-if="question.answerText"
+                >.
+                <span v-if="technicalQuestion" v-html="renderedAnswer" />
+                <span v-else>{{ question.answerText }}</span>
+              </template></strong
+            >
+          </template>
         </div>
       </div>
-    </div>
+    </Transition>
 
-    <div v-if="submitted" class="q-actions q-primary-actions">
-      <button class="btn btn-accent btn-submit" @click="emit('next')">
-        {{ questionIndex >= totalQuestions - 1 ? '完成' : '下一题' }}
-      </button>
-      <button v-if="questionIndex > 0" class="btn btn-ghost" @click="emit('prev')">
-        上一题（可修改）
-      </button>
-    </div>
-    <div v-if="submitted" class="q-actions q-secondary-actions">
-      <button
-        class="btn btn-ghost"
-        :class="{ 'bookmark-active': bookmarked }"
-        @click="emit('bookmark')"
-      >
-        {{ bookmarked ? '已收藏' : '收藏' }}
-      </button>
-      <button class="btn btn-ghost" :title="`分享本题（复制链接）`" @click="handleShare">
-        {{
-          shareStatus === 'copied' ? '已复制' : shareStatus === 'unsupported' ? '不支持' : '分享'
-        }}
-      </button>
-      <button
-        v-if="aiEnabled"
-        class="btn btn-ghost ai-btn"
-        title="AI 详细解析"
-        @click="openAIExplanation"
-      >
-        AI 解析
-      </button>
-      <button v-if="aiEnabled" class="btn btn-ghost ai-btn" title="AI 问答" @click="openAIChat">
-        AI 问答
-      </button>
-    </div>
+    <Transition name="fade">
+      <div v-if="submitted" class="q-actions q-explanation-toggle">
+        <button
+          class="btn btn-outline"
+          :aria-expanded="showExplanation"
+          aria-controls="explanation-panel"
+          @click="toggleExplanation"
+        >
+          {{ showExplanation ? '收起解析' : '查看解析' }}
+        </button>
+      </div>
+    </Transition>
+
+    <Transition name="fold">
+      <div v-if="submitted && showExplanation">
+        <div id="explanation-panel" class="q-explanation" tabindex="0">
+          <div v-if="question.status === 'needs_review'" class="exp-section q-review-exp">
+            <h4>答案待核对</h4>
+            <p>
+              {{
+                question.answerNote ||
+                '本题答案存在争议，练习采用的答案来自题库文档的认定答案，请以课程或教师口径为准。'
+              }}
+            </p>
+          </div>
+          <div v-if="question.headword" class="exp-section">
+            <h4>词条</h4>
+            <p>{{ question.headword }}</p>
+          </div>
+          <div v-if="question.translation" class="exp-section">
+            <h4>中文翻译</h4>
+            <div v-if="technicalQuestion" class="exp-text" v-html="renderedTranslation" />
+            <p v-else>{{ question.translation }}</p>
+          </div>
+          <div class="exp-section">
+            <h4>解析</h4>
+            <div
+              class="exp-text"
+              v-html="
+                technicalQuestion
+                  ? renderContent(question.explanation)
+                  : renderExplanation(question.explanation)
+              "
+            />
+          </div>
+          <div v-if="question.tags.length > 0" class="exp-section">
+            <h4>{{ tagsSectionTitle }}</h4>
+            <div class="tag-list">
+              <TagBadge v-for="t in question.tags" :key="t" :tag="t" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </Transition>
+
+    <Transition name="fade">
+      <div v-if="submitted" class="q-actions q-primary-actions">
+        <button class="btn btn-accent btn-submit" @click="emit('next')">
+          {{ questionIndex >= totalQuestions - 1 ? '完成' : '下一题' }}
+        </button>
+        <button v-if="questionIndex > 0" class="btn btn-ghost" @click="emit('prev')">
+          上一题（可修改）
+        </button>
+      </div>
+    </Transition>
+    <Transition name="fade">
+      <div v-if="submitted" class="q-actions q-secondary-actions">
+        <button
+          class="btn btn-ghost"
+          :class="{ 'bookmark-active': bookmarked }"
+          @click="emit('bookmark')"
+        >
+          {{ bookmarked ? '已收藏' : '收藏' }}
+        </button>
+        <button class="btn btn-ghost" :title="`分享本题（复制链接）`" @click="handleShare">
+          <Transition name="fade" mode="out-in">
+            <span :key="shareStatus">{{
+              shareStatus === 'copied'
+                ? '已复制'
+                : shareStatus === 'unsupported'
+                  ? '不支持'
+                  : '分享'
+            }}</span>
+          </Transition>
+        </button>
+        <button
+          v-if="aiEnabled"
+          class="btn btn-ghost ai-btn"
+          title="AI 详细解析"
+          @click="openAIExplanation"
+        >
+          AI 解析
+        </button>
+        <button v-if="aiEnabled" class="btn btn-ghost ai-btn" title="AI 问答" @click="openAIChat">
+          AI 问答
+        </button>
+      </div>
+    </Transition>
 
     <div class="swipe-hint" aria-hidden="true">
       <span class="swipe-arrow prev">‹</span>
@@ -505,6 +519,18 @@ const dragOpacity = computed(() => {
   max-width: 720px;
   margin: 0 auto;
   touch-action: pan-y;
+  /* 拖拽松手后弹回原位；拖拽中由 .dragging 关掉过渡，保证跟手 */
+  transition:
+    transform 0.25s var(--ease-drawer),
+    opacity 0.18s var(--ease-ink);
+  /* 切题时整卡按键重挂，挂载播一次进入（backwards：播完不占位，不影响拖拽行内位移） */
+  animation: q-in 0.3s var(--ease-page) backwards;
+}
+@keyframes q-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
 }
 .question-card.dragging {
   transition: none;
@@ -689,6 +715,8 @@ const dragOpacity = computed(() => {
   font-size: var(--text-lg);
   padding: 10px 14px;
   border-left: 3px solid;
+  /* 交卷挂载时上浮进入 */
+  animation: fade-up 0.45s var(--ease-page) both;
 }
 .result-line.correct {
   border-left-color: var(--correct);
@@ -705,13 +733,11 @@ const dragOpacity = computed(() => {
   margin-right: 4px;
 }
 
-/* Explanation */
+/* Explanation — 收展走全局 fold 过渡 */
 .q-explanation {
   margin-top: 20px;
   padding-top: 20px;
   border-top: 1px solid var(--border);
-  animation: ink-reveal 0.35s var(--ease-page) both;
-  transform-origin: top center;
 }
 .exp-section {
   margin-bottom: 14px;

@@ -7,6 +7,7 @@ import QuestionMultiChoice from './QuestionMultiChoice.vue'
 import QuestionJudgement from './QuestionJudgement.vue'
 import QuestionFill from './QuestionFill.vue'
 import QuestionSelfAssessment from './QuestionSelfAssessment.vue'
+import { isFillAnswerCorrect } from '../../features/quiz/multiAnswer'
 
 // 对外接口与拆分前完全一致：调用方（QuizPage）零改动
 const props = defineProps<{
@@ -41,6 +42,14 @@ const answerKind = computed<AnswerKind>(() => {
   if (q.multiAnswer || q.questionType === 'multi') return 'multi'
   if (q.questionType === 'judgement') return 'judgement'
   return 'single'
+})
+
+/** 填空交卷判定：与底座的 isCorrectOverall 同口径，判定时输入框上色 */
+const fillVerdict = computed<'correct' | 'wrong' | null>(() => {
+  if (answerKind.value !== 'fill' || !props.submitted) return null
+  return isFillAnswerCorrect(props.selectedKey, props.question.answerText, props.question.fillSlots)
+    ? 'correct'
+    : 'wrong'
 })
 </script>
 
@@ -77,6 +86,7 @@ const answerKind = computed<AnswerKind>(() => {
         :question="question"
         :selected-key="selectedKey"
         :submitted="submitted"
+        :verdict="fillVerdict"
         @select="emit('select', $event)"
         @submit="emit('submit')"
       />

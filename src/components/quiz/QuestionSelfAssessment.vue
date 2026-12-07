@@ -40,34 +40,40 @@ function assess(correct: boolean) {
 
 <template>
   <div v-if="!submitted" class="self-assessment">
-    <button
-      v-if="!referenceVisible"
-      class="btn btn-accent btn-submit"
-      @click="referenceVisible = true"
-    >
-      查看参考解答
-    </button>
-    <template v-else>
-      <div
-        class="q-explanation"
-        v-html="renderContent(question.answerText + '\n\n' + question.explanation)"
-      />
-      <div class="q-actions">
-        <button class="btn btn-accent btn-submit" @click="assess(true)">自评：答对了</button>
-        <button class="btn btn-ghost" @click="assess(false)">自评：还需练习</button>
+    <Transition name="fade" mode="out-in">
+      <button
+        v-if="!referenceVisible"
+        key="cta"
+        class="btn btn-accent btn-submit"
+        @click="referenceVisible = true"
+      >
+        查看参考解答
+      </button>
+      <div v-else key="ref">
+        <Transition name="fold">
+          <div v-if="referenceVisible">
+            <div
+              class="q-explanation"
+              v-html="renderContent(question.answerText + '\n\n' + question.explanation)"
+            />
+          </div>
+        </Transition>
+        <div class="q-actions">
+          <button class="btn btn-accent btn-submit" @click="assess(true)">自评：答对了</button>
+          <button class="btn btn-ghost" @click="assess(false)">自评：还需练习</button>
+        </div>
       </div>
-    </template>
+    </Transition>
   </div>
 </template>
 
 <style scoped>
-/* 自评参考解答沿用题目卡片的解析容器样式，保证拆分前后视觉一致 */
+/* 自评参考解答沿用题目卡片的解析容器样式，保证拆分前后视觉一致。
+   收展走全局 fold 过渡 */
 .q-explanation {
   margin-top: 20px;
   padding-top: 20px;
   border-top: 1px solid var(--border);
-  animation: ink-reveal 0.35s var(--ease-page) both;
-  transform-origin: top center;
 }
 .q-explanation :deep(img) {
   max-width: 100%;
