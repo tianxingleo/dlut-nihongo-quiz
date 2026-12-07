@@ -270,8 +270,8 @@ describe('computer question bank uses the existing quiz flow', () => {
       expect.anything(),
     )
     button('完成').click()
-    await nextTick()
-    expect(host.querySelector('.finish-pct')?.textContent).toBe('100%')
+    // 答题/结算切换走 out-in 过渡，等离开播完结算才挂载
+    await vi.waitFor(() => expect(host.querySelector('.finish-pct')?.textContent).toBe('100%'))
   })
 
   it('uses the existing fill answer input for computer open-response questions', async () => {
@@ -289,7 +289,8 @@ describe('computer question bank uses the existing quiz flow', () => {
       expect.objectContaining({ isCorrect: true }),
       expect.anything(),
     )
-    expect(host.querySelector('.q-result')?.textContent).toContain('16 KB')
+    // 交卷前后主操作与成绩条走 out-in 互换，等离开播完成绩条才挂载
+    await vi.waitFor(() => expect(host.querySelector('.q-result')?.textContent).toContain('16 KB'))
   })
 
   it('records a mathematics self-assessment only after revealing the reference', async () => {
@@ -306,7 +307,14 @@ describe('computer question bank uses the existing quiz flow', () => {
     expect(host.querySelector('.fill-input')).toBeNull()
     expect(mocks.recordAttempt).not.toHaveBeenCalled()
     button('查看参考解答').click()
-    await nextTick()
+    // 查看按钮与参考解答走 out-in 互换，等自评按钮挂载再点
+    await vi.waitFor(() =>
+      expect(
+        Array.from(host.querySelectorAll('button')).find(
+          (el) => el.textContent?.trim() === '自评：答对了',
+        ),
+      ).toBeDefined(),
+    )
     button('自评：答对了').click()
     await vi.waitFor(() => expect(mocks.recordAttempt).toHaveBeenCalledOnce())
     expect(mocks.recordAttempt).toHaveBeenCalledWith(

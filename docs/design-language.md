@@ -1,7 +1,7 @@
 # 设计语言规范 · Design Language
 
 > 墨彩 (Sumi-sai) — Japanese Ink on Paper
-> 版本: v2.1 · 最后更新: 2026-12-07
+> 版本: v2.2 · 最后更新: 2026-12-07
 
 ---
 
@@ -259,10 +259,14 @@
 ### 过渡
 
 - 颜色/边框变化只过渡具名属性，禁用 `transition: all`
-- 页面切换: opacity + translateY(4px)，150ms
-- 进度条: `transition: width .3s ease`
-- 掌握度条分段: `transition: flex .4s ease`
-- 缓动曲线用 `--ease-ink / --ease-brush / --ease-page`，不手写贝塞尔
+- 只动 `opacity / transform`，不动画 `width / height / top / left / flex`（进度条、掌握度条、计数条一律用 `scaleX`）
+- 时长三档：`--dur-fast: 0.12s`（悬停、焦点）/`--dur-base: 0.18s`（常规）/`--dur-slow: 0.28s`（弹层、段落）
+- 缓动曲线用 `--ease-ink / --ease-brush / --ease-page / --ease-drawer / --ease-stamp`，不手写贝塞尔；无限循环动画（旋转、呼吸、闪光）可用 `linear / ease-in-out` 关键字
+- 通用过渡（`style.css`，各组件直接用 `name` 引用）：`fade`（骨架/文案切换）、`rise`（面板、状态块）、`x-list`（`<TransitionGroup>` 列表增删，容器需 `position: relative`）、`fold`（目录、解析折叠，直接子元素须是单层包裹）、`pop`（对错图标落印）
+- 关键帧：`fade-up / fade-down / ink-reveal / count-up / shake-x`（错选抖动）/`pop-in`（落印）/`opt-stamp`（选项落定）/`ui-spin`（载态旋转，各组件不自定 `spin`）
+- 载态圆圈：`<span class="ui-spinner" />`，跟随文字颜色；按钮内自动留间距
+- 页面切换：`opacity + translateY`，`mode="out-in"`；路由回顶走 `scroll-behavior: smooth`
+- 弱动效偏好：文末全局兜底 + 无限动画组件内本地熔断（`animation: none`）
 
 ### 弹层键盘行为
 

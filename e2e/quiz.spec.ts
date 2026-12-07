@@ -350,7 +350,8 @@ test('首页目录与侧栏课程树是同一套结构', async ({ page }) => {
       node = node.filter({ hasText: group }).first()
       const row = node.locator(':scope > .tree-row')
       if ((await row.getAttribute('aria-expanded')) !== 'true') await row.click()
-      node = node.locator(':scope > .tree-nav > .tree-node')
+      // 下级树经折叠过渡的包裹层挂载，直挂与包裹两种结构都认
+      node = node.locator(':scope > .tree-nav > .tree-node, :scope > div > .tree-nav > .tree-node')
     }
     return node.locator(':scope > .tree-row .tree-label').allTextContents()
   }
