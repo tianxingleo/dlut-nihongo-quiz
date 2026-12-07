@@ -14,11 +14,7 @@
             })
             .join('?')
           // hash history 使用 #/path 格式
-          window.history.replaceState(
-            null,
-            null,
-            l.pathname.slice(0, -1) + '#' + decoded + l.hash,
-          )
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + '#' + decoded + l.hash)
         }
       })(window.location)
     </script>
@@ -35,47 +31,39 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- 基础 SEO -->
-    <title>DLUT 期末复习平台 · 日语 · 近代史 · 党史 · 军理题库</title>
+    <!-- 基础 SEO（规模数字以 public/_meta.json 为准，加课后记得同步） -->
+    <title>DLUT 期末复习平台 · 77 门课程 · 118 个题库</title>
     <meta
       name="description"
-      content="大连理工大学期末复习一体化平台：综合日语2（单词+语法）、中国近现代史、党史、军事理论题库，5800+ 道真题，支持智能错题本、掌握度分析、间隔复习与多种刷题模式。"
+      content="大连理工大学期末复习一体化平台：77 门课程、118 个题库、26000+ 道真题，支持智能错题本、掌握度分析、间隔复习与多种刷题模式。"
     />
     <meta
       name="keywords"
-      content="DLUT,大连理工大学,期末复习,题库,日语,综合日语2,中国近现代史,党史,军事理论,刷题,错题本"
+      content="DLUT,大连理工大学,期末复习,题库,日语,综合日语,数学,物理,电路,刷题,错题本"
     />
     <meta name="author" content="tianxingleo" />
-    <meta name="theme-color" content="#fafaf5" />
-    <link
-      rel="canonical"
-      href="https://tianxingleo.top/dlut-nihongo-quiz/"
-    />
+    <meta name="theme-color" content="#fafaf5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://tianxingleo.top/dlut-nihongo-quiz/" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tianxingleo.top/dlut-nihongo-quiz/"
-    />
-    <meta property="og:title" content="DLUT 期末复习平台 · 日语 · 近代史 · 党史 · 军理题库" />
+    <meta property="og:url" content="https://tianxingleo.top/dlut-nihongo-quiz/" />
+    <meta property="og:title" content="DLUT 期末复习平台 · 77 门课程 · 118 个题库" />
     <meta
       property="og:description"
-      content="大连理工大学期末复习一体化平台：综合日语2（单词+语法）、中国近现代史、党史、军事理论题库，5800+ 道真题，支持智能错题本、掌握度分析、间隔复习与多种刷题模式。"
+      content="大连理工大学期末复习一体化平台：77 门课程、118 个题库、26000+ 道真题，支持智能错题本、掌握度分析、间隔复习与多种刷题模式。"
     />
     <meta property="og:locale" content="zh_CN" />
     <meta property="og:site_name" content="DLUT 期末复习平台" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary" />
-    <meta
-      name="twitter:url"
-      content="https://tianxingleo.top/dlut-nihongo-quiz/"
-    />
-    <meta name="twitter:title" content="DLUT 期末复习平台 · 日语 · 近代史 · 党史 · 军理题库" />
+    <meta name="twitter:url" content="https://tianxingleo.top/dlut-nihongo-quiz/" />
+    <meta name="twitter:title" content="DLUT 期末复习平台 · 77 门课程 · 118 个题库" />
     <meta
       name="twitter:description"
-      content="大连理工大学期末复习一体化平台：综合日语2（单词+语法）、中国近现代史、党史、军事理论题库，5800+ 道真题。"
+      content="大连理工大学期末复习一体化平台：77 门课程、118 个题库、26000+ 道真题。"
     />
 
     <!-- 结构化数据 (JSON-LD) -->
@@ -85,7 +73,7 @@
         "@type": "WebApplication",
         "name": "DLUT 期末复习平台",
         "url": "https://tianxingleo.top/dlut-nihongo-quiz/",
-        "description": "大连理工大学期末复习一体化平台：综合日语2（单词+语法）、中国近现代史、党史、军事理论题库，5800+ 道真题，支持智能错题本、掌握度分析、间隔复习与多种刷题模式。",
+        "description": "大连理工大学期末复习一体化平台：77 门课程、118 个题库、26000+ 道真题，支持智能错题本、掌握度分析、间隔复习与多种刷题模式。",
         "applicationCategory": "EducationalApplication",
         "operatingSystem": "Web Browser",
         "offers": {

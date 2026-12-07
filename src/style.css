@@ -26,9 +26,68 @@
   --wrong: #c44536;
   --warning: #b8860b;
 
+  /* 遮罩与头像字：在任何主题下都不变 */
+  --overlay: rgb(0 0 0 / 40%);
+  --text-on-image: #fafaf5;
+
+  /* 间距：4 刻度。新代码只用这些，老代码逐步迁 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* 字号：十级。全站 font-size 只许用这些（印品样式与注音的相对单位除外） */
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-base: 13px;
+  --text-md: 14px;
+  --text-lg: 16px;
+  --text-xl: 18px;
+  --text-2xl: 22px;
+  --text-stat: 28px;
+  --text-hero: clamp(26px, 5vw, 40px);
+  --text-giant: clamp(56px, 12vw, 80px);
+
+  /* 圆角：只许直角与正圆 */
+  --radius-none: 0;
+  --radius-full: 50%;
+
+  /* 浮层阴影：全站只此一种。描边是细线，阴影只给浮层 */
+  --shadow-float: 0 8px 24px rgb(0 0 0 / 12%);
+
+  /* 控件：输入框、下拉框统一高度；描边比装饰线深，保证 3:1 */
+  --control-height: 36px;
+  --border-strong: #8f8d88;
+
+  /* 版心：顶栏、工作台、各页共用（各页窄内容另行收敛，见阶段三） */
+  --container: 1100px;
+
+  /* 层级：数字越大越靠上。弹层一律走 --z-modal，不要自定数字 */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 20;
+  --z-float: 50;
+  --z-bar: 90;
+  --z-nav: 100;
+  --z-drawer: 200;
+  --z-search: 1000;
+  --z-popover: 9000;
+  --z-texture-edge: 9998;
+  --z-texture: 9999;
+  --z-modal: 10000;
+  --z-toast: 11000;
+  --z-skip: 12000;
+
   /* Typography */
   --font-display: 'Noto Serif SC', 'Songti SC', 'SimSun', 'Source Han Serif SC', serif;
   --font-body: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  /* 纯系统字体：题面在切题时用，避免生僻字触发远端字体下载导致换字形闪烁 */
+  --font-body-system: 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', 'Consolas', monospace;
 
   /* Animation curves — ink on washi paper */
@@ -44,7 +103,7 @@
   ); /* drawer/slide: existing curve, kept for consistency */
 
   font-family: var(--font-body);
-  font-size: 16px;
+  font-size: 16px; /* 根字号：全站相对单位的基准，不走令牌 */
   line-height: 1.6;
   font-weight: 400;
   color: var(--text-primary);
@@ -62,7 +121,7 @@ body::before {
   content: '';
   position: fixed;
   inset: 0;
-  z-index: 9999;
+  z-index: var(--z-texture);
   pointer-events: none;
   opacity: 0.03;
   background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAAAAACPAi4CAAAFUElEQVR42kWXC7IjMQgDuSSX5JKk6JYnW29TyXxsEELIVd01W1O13T3TPVzomurd+7ZV97k79R7Yqum5O/elZ2pqunixt3vn1uzq7fXb/U3PztT97+bV7a7t3bvfrH4b9Mxw7X7X1uzWsvJts3epLpi6sLtYuW7t27/utdmd74Jr7X1e8J1tbt3aYjmCvtcuz9p7g5cvldq9KO5z7lvdVnen95LoJiYRq3uyzfmeuP0OtZ7tcuG5HQ6HJYoB41tprESP2wK4cZXVoAqiBPzsd1+p2F6kI5ZLoLdB+8cNwL9gCqwvsRWcoiiGeHfvOm8cSBcogXHfHO7NVBYwKOCwZFHyixtqNbS6ZczfhCxLUeOlovcqNFqCHcoqUocy6fUI++UAbFSMS1cW0jOm24YCDC8Vq97TbXpTAeZ+gOSKwW3WcJQQDoXhzYaJ8vYWuWiB+L4mNgpNimtZvEJFb482ykuNfUmlrRRdc++Q7YDy1d28gGaowBJ+kg+raQaRGqhyANJTI5mt0xGo7KjraoCWPu09uvmePvZOKA55VzYWMDZ7eH1GQKDOUIcKUqNyhLDkV6AOHgS60rxIU30xMkqDNtzCJR5fM4HapDEHlbm85hGh00rhdtnNR5ayMX30IjnCsWKpIyzA5hNhm1ADoYDIKBPdMUhZy5zXLs0laY+Q8NH0b0pAGzeU7/xaIh1volIFqOis0gV30qFlB6UGLHVQFEpMa1sD5O/1KzctBbp+8KhrwF4AQsfKuv1KfzsMNQJpQLs79pLabD1B1DbZSBOUW5umAFYZtIhAlsr2Joorh6VAI0ttaUTTUbARz3QlQkinWkQSb1Xb3gL5MKc7c2PYxxGYOed9SEIXKA7Uejcq/STtaaAMSGfANyZUZd1QYcSgADPgQAS4Iv2hEYBOZldZ4t2KzM9La0L96Loz4q6z/joLL8FWkpkZbafNqi31yWPJGLRLDmx6DDkqaowc/gkzykMmLv/q9WFnRh/QIGLnLAbD9UQaZLlDEuukIpHJxHJ+Z1v9xGYOR0FGI8H8gRIqUmixWQOSMRwacJAYNYZ3nbV0DXtEjiaTjLJhF5zmhS1w0AsUAYNRR9AaIBSqe75UMmCjRIiXPZYuUSUgJiqgyCGnMKWt7iNDBXjkRW6OHo20PpJrjl6/fdFmmVEKLnOn1UyGPy2A3D8HwDpjE+VBEHlLgQxVZW86WXsBVF2ffC6QaCB1k04ewiJJzYihZ9rJbJWw8l1n0c7EsRcwY8KzEc6NXI5MK01KKAi9RXtVUiwCElxWatIOGZ4dmm/GMXx4jrQqpoNYMoqGjMS7HUrIsZYOKCYp9jdfNISxN9tmuNH4fwEn6L3qu6ClcLZqg9v2QpVhtIZBHVfaUe9WEphAz7pk4NNb0fkKMTMdJXWsxHzDnef6q3E5ldq4pcU6tiuHiwwYfa+HAK2vNlHXvQTH5FCQAkZHYFJKyOsjbmceg3CwJmu3pkQLlcczw8vCggRhM6Nf81vw52M7ujJ5R/GLimq5OhoiLXScYC8hJO5O7JiRaq7SRjnTRI52PEdx4HCCeJCpuP32hDabo9UbVKMx0MY/74Rmr7JZ/3GXFi1to6apdK8hCXrR9D3GKo5l3okJ9Dy52MGai8q5ywjsV0i4GfNth2nLItGalfLkMZIDSD3PKeyjj/PUODHgE5LZgJqtMNAThiVxojhKoa/Vila3B0HFcnR8OA7GDYfdfuYpPpfqa8n04zbiOqBfzBtqohJfVW1uDVv6w8b1XLA5NAFlAH0He12Gkxzt8EBF7QOfbt9ROZ4YtMGVA4JjTdPpKUNr8QPL+xK0ljwBkQAAAABJRU5ErkJggg==');
@@ -75,7 +134,7 @@ body::after {
   content: '';
   position: fixed;
   inset: 0;
-  z-index: 9998;
+  z-index: var(--z-texture-edge);
   pointer-events: none;
   background: radial-gradient(ellipse at 50% 40%, transparent 55%, var(--paper-edge));
 }
@@ -90,8 +149,9 @@ body::after {
   --bg-hover: #2e2e2a;
   --text-primary: #e8e7e3;
   --text-secondary: #a0a09a;
-  --text-muted: #a0a09a;
+  --text-muted: #7e7e78;
   --border: #3a3a34;
+  --border-strong: #6e6e68;
 
   /* semantic colors — lifted for readability on dark paper */
   --correct: #5aaf82;
@@ -275,7 +335,7 @@ select {
 .btn {
   padding: 10px 22px;
   border: 1px solid var(--border);
-  font-size: 14px;
+  font-size: var(--text-md);
   transition:
     background 0.18s var(--ease-ink),
     color 0.18s var(--ease-ink),
@@ -325,7 +385,7 @@ select {
 .btn-ghost {
   background: transparent;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: var(--text-base);
 }
 .btn-ghost:hover {
   background: var(--bg-hover);
@@ -335,15 +395,119 @@ select {
 }
 .btn-sm {
   padding: 5px 12px;
-  font-size: 12px;
+  font-size: var(--text-sm);
 }
 .btn-lg {
   padding: 12px 32px;
-  font-size: 15px;
+  font-size: var(--text-lg);
 }
 .btn:disabled {
   opacity: 0.35;
   cursor: not-allowed;
+}
+
+/* ── 基础组件：表单字段 / 标签页 / 空状态 / 卡片 ──
+   各页共用，不要在组件里再写一遍。 */
+
+/* 表单字段：文本框、搜索框、数字框、下拉框、多行文本统一高度与描边。
+   多选框、单选框、滑杆不走这里；需要无边框的（如搜索框）用 scoped 覆盖。 */
+input[type='text'],
+input[type='search'],
+input[type='number'],
+input[type='password'],
+input:not([type]),
+select,
+textarea {
+  min-height: var(--control-height);
+  padding: 6px 10px;
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  color: var(--text-primary);
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+}
+
+/* 标签页：统计、错题、收藏共用。窄屏自动换行，不断字。 */
+.ui-tabs {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.ui-tabs button {
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: var(--text-base);
+  white-space: nowrap;
+  transition:
+    background 0.18s var(--ease-ink),
+    color 0.18s var(--ease-ink),
+    border-color 0.18s var(--ease-ink);
+}
+.ui-tabs button:hover {
+  color: var(--text-primary);
+  border-color: var(--text-primary);
+}
+.ui-tabs button.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--text-on-accent);
+}
+
+/* 空状态：整页空（.ui-empty）与卡片内行内提示（.ui-empty-hint） */
+.ui-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-secondary);
+  font-size: var(--text-md);
+}
+.ui-empty-hint {
+  color: var(--text-secondary);
+  font-size: var(--text-md);
+}
+/* 卡片内的空状态：留白比整页小一号 */
+.ui-empty-compact {
+  text-align: center;
+  padding: 24px 12px;
+  color: var(--text-secondary);
+  font-size: var(--text-md);
+}
+
+/* 卡片：学习中心各区块共用。标题衬线，与全站一致。 */
+.ui-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 20px;
+}
+.ui-card-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.ui-card-header h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  margin: 0;
+}
+.ui-card-header .hint {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+@media (max-width: 480px) {
+  .ui-card {
+    padding: 16px;
+  }
+}
+
+/* 图标：行内与文字对齐，弹性布局里不被压缩 */
+.ui-icon {
+  vertical-align: -2px;
+  flex-shrink: 0;
 }
 
 /*
@@ -357,7 +521,7 @@ select {
 .markdown-body {
   color: var(--text-primary);
   font-family: var(--font-body);
-  font-size: 15px;
+  font-size: var(--text-lg);
   line-height: 1.75;
 }
 .markdown-body > :first-child {
@@ -376,14 +540,14 @@ select {
   scroll-margin-top: 60px; /* offset for sticky nav when jumping to anchor */
 }
 .markdown-body h1 {
-  font-size: 24px;
+  font-size: var(--text-stat);
   letter-spacing: 1px;
   margin: 0 0 24px;
   padding-bottom: 12px;
   border-bottom: 2px solid var(--text-primary);
 }
 .markdown-body h2 {
-  font-size: 19px;
+  font-size: var(--text-xl);
   letter-spacing: 0.8px;
   margin: 48px 0 20px;
   padding: 14px 0 14px 14px;
@@ -406,19 +570,19 @@ select {
   display: none;
 }
 .markdown-body h3 {
-  font-size: 16px;
+  font-size: var(--text-lg);
   margin: 24px 0 12px;
   color: var(--text-primary);
 }
 .markdown-body h3::before {
   content: '◆';
   color: var(--accent);
-  font-size: 11px;
+  font-size: var(--text-xs);
   margin-right: 8px;
   vertical-align: middle;
 }
 .markdown-body h4 {
-  font-size: 14px;
+  font-size: var(--text-md);
   margin: 18px 0 10px;
   color: var(--text-secondary);
   font-weight: 600;
@@ -472,7 +636,7 @@ select {
   border-left: 3px solid var(--border);
   background: var(--bg-hover);
   color: var(--text-primary);
-  font-size: 14.5px;
+  font-size: var(--text-md);
   line-height: 1.85;
 }
 .markdown-body blockquote p {
@@ -490,7 +654,7 @@ select {
   width: 100%;
   border-collapse: collapse;
   margin: 14px 0 20px;
-  font-size: 14px;
+  font-size: var(--text-md);
   overflow-x: auto;
   display: block;
 }
@@ -550,24 +714,24 @@ select {
   border-right-color: var(--border);
 }
 
-@media (max-width: 639px) {
+@media (max-width: 640px) {
   .markdown-body {
-    font-size: 14.5px;
+    font-size: var(--text-md);
     overflow-wrap: break-word;
     word-break: break-word;
   }
   .markdown-body h1 {
-    font-size: 21px;
+    font-size: var(--text-2xl);
   }
   .markdown-body h2 {
-    font-size: 17px;
+    font-size: var(--text-lg);
   }
   .markdown-body h3 {
-    font-size: 15px;
+    font-size: var(--text-lg);
   }
   .markdown-body blockquote {
     padding: 8px 12px;
-    font-size: 13.5px;
+    font-size: var(--text-base);
   }
   .markdown-body thead th,
   .markdown-body tbody td {
