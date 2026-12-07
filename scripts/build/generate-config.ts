@@ -352,13 +352,15 @@ export function findEntry(key: string | undefined | null): EntryMeta | undefined
 }
 
 /**
- * 这门课所在目录的位置：年级 / 课程类别 / 方向，每一段都是 key
- * （通识课只有年级一段，非专业课到类别为止）。首页目录靠它挑出某一层下的课程，
+ * 这门课所在目录的位置：年级 / 课程类别，每一段都是 key
+ * （通识课只有年级一段）。目录最多两层：专业课的软件 / 硬件方向
+ * 不再是独立的一层，只作为课程卡上的角标展示。
+ * 首页目录靠它挑出某一层下的课程，
  * 侧栏课程树（\`./courseTree.ts\`）里分组节点的 key 就是它用 \`/\` 连起来，
  * 所以两边永远是同一套结构。
  */
-export function entryDir(entry: Pick<EntryMeta, 'stage' | 'kind' | 'track'>): string[] {
-  return [entry.stage, entry.kind ?? '', entry.track ?? ''].filter(Boolean)
+export function entryDir(entry: Pick<EntryMeta, 'stage' | 'kind'>): string[] {
+  return [entry.stage, entry.kind ?? ''].filter(Boolean)
 }
 
 /** 这个分类（题库）属于哪门课程。 */

@@ -3,7 +3,7 @@ import { COURSE_TREE, dirNode, type TreeNode } from './courseTree'
 import { ENTRIES, entryDir, entryHasContent, findEntry } from './entries'
 import { STAGES } from './stages'
 import { CATEGORIES } from './categories'
-import { COURSE_KINDS, TRACKS } from './courseKinds'
+import { COURSE_KINDS } from './courseKinds'
 
 function walk(nodes: TreeNode[], visit: (n: TreeNode) => void): void {
   for (const n of nodes) {
@@ -37,7 +37,7 @@ describe('COURSE_TREE config', () => {
     })
   })
 
-  it('groups courses by year, kind and track', () => {
+  it('groups courses by year and kind (two levels max)', () => {
     // 年级在前、通识课放最后
     expect(outline([])).toEqual([
       ['freshman', '大一'],
@@ -78,33 +78,26 @@ describe('COURSE_TREE config', () => {
       ['freshman/language', '语言课'],
       ['freshman/ideology', '思政课'],
     ])
-    // 专业课再分软件 / 硬件，哪边有课哪边才出现
-    expect(outline(['freshman', 'major'])).toEqual([['freshman/major/hardware', '硬件']])
+    // 类别下直接挂课程：软件 / 硬件不再是第三层，只在课程卡上以角标展示
+    expect(outline(['freshman', 'major'])).toEqual([
+      ['digital-circuit', '数字电路（软国）'],
+      ['freshman-analog-digital', '模拟与数字电路（软院）'],
+    ])
     expect(outline(['sophomore', 'major'])).toEqual([
-      ['sophomore/major/software', '软件'],
-      ['sophomore/major/hardware', '硬件'],
+      ['sophomore-os', '操作系统'],
+      ['sophomore-network', '计算机网络'],
+      ['sophomore-db', '数据库系统'],
+      ['sophomore-ds', '数据结构与算法'],
+      ['sophomore-se-ruanguo', '软件工程（软国）'],
+      ['sophomore-java', 'Java高级编程与应用'],
+      ['computer-organization', '计算机组成与结构（软国）'],
+      ['sophomore-analog', '模拟电路'],
+      ['sophomore-digital', '数字电路与系统'],
+      ['sophomore-semiconductor', '半导体物理'],
+      ['sophomore-microfab', '微电子工艺'],
+      ['sophomore-ic-env', '集成电路工艺与环境'],
     ])
     const courses = (path: string) => dirNode(path.split('/'))?.children?.map((n) => n.key)
-    expect(courses('freshman/major/hardware')).toEqual([
-      'digital-circuit',
-      'freshman-analog-digital',
-    ])
-    expect(courses('sophomore/major/software')).toEqual([
-      'sophomore-os',
-      'sophomore-network',
-      'sophomore-db',
-      'sophomore-ds',
-      'sophomore-se-ruanguo',
-      'sophomore-java',
-    ])
-    expect(courses('sophomore/major/hardware')).toEqual([
-      'computer-organization',
-      'sophomore-analog',
-      'sophomore-digital',
-      'sophomore-semiconductor',
-      'sophomore-microfab',
-      'sophomore-ic-env',
-    ])
     expect(courses('sophomore/basic')).toEqual([
       'sophomore-discrete-2',
       'sophomore-prob',
@@ -125,19 +118,13 @@ describe('COURSE_TREE config', () => {
       ['junior/ideology', '思政课'],
     ])
     expect(outline(['junior', 'major'])).toEqual([
-      ['junior/major/software', '软件'],
-      ['junior/major/hardware', '硬件'],
-    ])
-    expect(courses('junior/major/software')).toEqual([
-      'ai-basics',
-      'junior-se',
-      'junior-compiler',
-      'junior-adv-stats',
-      'junior-protocol-stack',
-    ])
-    expect(courses('junior/major/hardware')).toEqual([
-      'junior-ic-packaging',
-      'junior-semiconductor-device',
+      ['ai-basics', '人工智能基础'],
+      ['junior-se', '软件工程'],
+      ['junior-compiler', '编译原理'],
+      ['junior-adv-stats', '高级统计方法'],
+      ['junior-protocol-stack', '网络协议栈分析与设计'],
+      ['junior-ic-packaging', 'IC封装'],
+      ['junior-semiconductor-device', '半导体器件物理'],
     ])
     expect(courses('junior/ideology')).toEqual(['junior-xi-thought'])
     // 大一基础课：新入库的排在原有三门之后
@@ -181,10 +168,10 @@ describe('COURSE_TREE config', () => {
       const courses = ENTRIES.filter(
         (entry) => entryHasContent(entry) && entryDir(entry).join('/') === dir,
       )
-      // 直接挂在这个目录下的课程：entryDir 到这里就结束了（通识课没有类别、非专业课没有方向）
+      // 直接挂在这个目录下的课程：entryDir 到这里就结束了（通识课没有类别）
       const loose = courses.filter((entry) => entryDir(entry).length === level.length)
-      // 子分组：阶段下是类别、类别下是方向，各按自己表里的顺序，没有课程的不出现
-      const groups = (level.length === 1 ? COURSE_KINDS : level.length === 2 ? TRACKS : [])
+      // 子分组：只有阶段下有类别这一层，各按自己表里的顺序，没有课程的不出现
+      const groups = (level.length === 1 ? COURSE_KINDS : [])
         .filter((meta) => courses.some((entry) => entryDir(entry)[level.length] === meta.key))
         .map((meta) => `${dir}/${meta.key}`)
       expect(
@@ -206,7 +193,9 @@ describe('COURSE_TREE config', () => {
     }
     expect(dirNode([])?.children).toBe(COURSE_TREE)
     expect(dirNode(['sophomore', 'nope'])).toBeUndefined()
+    // 旧的三层路径（类别 / 方向）已不存在，首页会退到最近的有效目录
     expect(dirNode(['freshman', 'basic', 'software'])).toBeUndefined()
+    expect(dirNode(['sophomore', 'major', 'software'])).toBeUndefined()
     expect(dirNode(['junior', 'basic'])).toBeUndefined()
   })
 
@@ -278,7 +267,6 @@ describe('COURSE_TREE config', () => {
   })
 
   it('japanese1 exposes its papers through a words folder', () => {
-    const entry = findEntry('japanese1')!
     const course = findNodeByKey('japanese1')
     expect(course?.type).toBe('group')
     const folder = course?.children?.[0]

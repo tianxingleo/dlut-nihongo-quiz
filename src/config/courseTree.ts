@@ -3,9 +3,10 @@
  *
  *   培养阶段（顶层分组，顺序见 `./stages.ts`）
  *     └ 课程类别（`./courseKinds.ts`；通识课没有这一层，直接挂在阶段下）
- *         └ 软件 / 硬件（只有专业课分方向）
- *             └ 课程（节点 key = 入口 key；只有一份题库又没有笔记的课程直接是一片叶子）
- *                 └ 题库叶子 / 文件夹分组 / 笔记叶子
+ *         └ 课程（节点 key = 入口 key；只有一份题库又没有笔记的课程直接是一片叶子）
+ *             └ 题库叶子 / 文件夹分组 / 笔记叶子
+ *
+ * 目录最多两层：专业课的软件 / 硬件方向（`track`）不做分组，只在课程卡上以角标展示。
  *
  * 首页目录（`LandingPage.vue`）走的就是这棵树：每往下一层，取的是当前节点的下一层分组，
  * 课程列表按 `entryDir` 从课程清单里挑。所以首页和侧栏永远是一套结构：
@@ -15,7 +16,7 @@
  */
 
 import { getCategoryMeta } from './categories'
-import { COURSE_KINDS, TRACKS, type CourseKindMeta, type TrackMeta } from './courseKinds'
+import { COURSE_KINDS, type CourseKindMeta } from './courseKinds'
 import { ENTRIES, entryHasContent, type EntryMeta, type EntryNote } from './entries'
 import { LEAF_OVERRIDES as GENERATED_LEAF_OVERRIDES } from './generated/leaf-overrides.generated'
 import { STAGES, type StageMeta } from './stages'
@@ -116,36 +117,20 @@ function groupBy(courses: EntryMeta[], keyOf: (entry: EntryMeta) => string | und
 }
 
 /**
- * 方向分组。年级、类别、方向这些分组节点的 key 就是它在目录里的路径：年级是 `sophomore`，
- * 类别是 `sophomore/major`，方向是 `sophomore/major/software`——同一层里全树唯一
- * （「大一」「大二」下面各有一个「专业课」），又正好等于课程 `entryDir` 用 `/` 连起来，
- * 首页目录按它一层层往下走。
+ * 类别分组。年级、类别这些分组节点的 key 就是它在目录里的路径：年级是 `sophomore`，
+ * 类别是 `sophomore/major`——同一层里全树唯一（「大一」「大二」下面各有一个「专业课」），
+ * 又正好等于课程 `entryDir` 用 `/` 连起来，首页目录按它一层层往下走。
+ * 目录最多两层：软件 / 硬件方向不再是独立的一层，只在课程卡上以角标展示。
  */
-function trackNode(dir: string, track: TrackMeta, courses: EntryMeta[]): TreeNode {
-  return {
-    type: 'group',
-    key: `${dir}/${track.key}`,
-    label: track.name,
-    icon: track.icon,
-    children: courses.map(courseNode),
-  }
-}
-
 function kindNode(stage: StageMeta, kind: CourseKindMeta, courses: EntryMeta[]): TreeNode {
   const dir = `${stage.key}/${kind.key}`
-  const byTrack = groupBy(courses, (entry) => entry.track)
   return {
     type: 'group',
     key: dir,
     label: kind.name,
     icon: kind.icon,
-    children: [
-      ...TRACKS.filter((track) => byTrack.has(track.key)).map((track) =>
-        trackNode(dir, track, byTrack.get(track.key)!),
-      ),
-      // 没有方向的专业课直接挂在类别下
-      ...courses.filter((entry) => !entry.track).map(courseNode),
-    ],
+    // 类别下直接挂课程（按清单顺序），不再按软件 / 硬件分第三层
+    children: courses.map(courseNode),
   }
 }
 
@@ -190,7 +175,7 @@ export function dirNode(path: string[]): TreeNode | undefined {
 }
 
 /**
- * 这个节点是不是目录分组（年级 / 课程类别 / 方向），而不是课程或课程里的文件夹：
+ * 这个节点是不是目录分组（年级 / 课程类别），而不是课程或课程里的文件夹：
  * 目录分组的 key 就是它的路径，按路径找回来的是它自己。
  */
 export function isDirectory(node: TreeNode): boolean {

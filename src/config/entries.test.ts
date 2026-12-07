@@ -96,7 +96,8 @@ describe('ENTRIES config', () => {
   })
 
   it('courses outside 通识 carry a kind, and only 专业课 carries a track', () => {
-    // 首页目录和侧栏课程树按 kind / track 分组：漏填的课在目录里没地方放
+    // 首页目录和侧栏按 kind 分组：漏填的课在目录里没地方放；
+    // track 只做专业课卡上的方向角标，不分组，但专业课必须填
     const kinds = new Set(COURSE_KINDS.map((k) => k.key))
     const tracks = new Set(TRACKS.map((t) => t.key))
     for (const entry of ENTRIES) {
@@ -110,7 +111,7 @@ describe('ENTRIES config', () => {
       } else {
         expect(entry.track, `${entry.key} is not 专业课 and must not carry a track`).toBeUndefined()
       }
-      expect(entryDir(entry).at(-1)).toBe(entry.track ?? entry.kind ?? entry.stage)
+      expect(entryDir(entry)).toEqual([entry.stage, entry.kind ?? ''].filter(Boolean))
     }
   })
 
