@@ -23302,10 +23302,10 @@
         "text": "错误"
       }
     ],
-    "answerKey": "B",
-    "answerText": "错误",
+    "answerKey": "A",
+    "answerText": "正确",
     "translation": "",
-    "explanation": "该说法错误。按本课程口径，精确制导武器通常被表述为克敌制胜的“杀手锏”武器和高效毁伤手段，题干中“力量倍增器”的定性表述不够准确，应以教材原文表述为准。",
+    "explanation": "精确制导武器大幅提高命中精度和作战效能，被誉为现代战场上的\"力量倍增器\"，这是军事理论教材的标准表述，故该说法正确。",
     "grammarPoints": [],
     "tags": [
       "判断题",
@@ -23319,7 +23319,8 @@
     "status": "ready",
     "multiAnswer": false,
     "questionType": "judgement",
-    "explanationSource": "generated"
+    "explanationSource": "generated",
+    "answerProvenance": "generated"
   },
   {
     "id": "military-pdf-judge-q00107",
@@ -27395,7 +27396,7 @@
     "answerKey": "B",
     "answerText": "错误",
     "translation": "",
-    "explanation": "该说法错误。题干对信息化武器装备系统核心技术与基础技术的表述与教材口径不符，核心与基础的关系表述颠倒，学习和答题应以教材原文表述为准。",
+    "explanation": "该说法错误。教材规范表述是：信息化的武器装备系统，是以计算机技术为核心、以信息技术为基础的一体化武器装备系统。题干把核心与基础颠倒了，故判错误。",
     "grammarPoints": [],
     "tags": [
       "判断题"
@@ -28469,7 +28470,7 @@
     "answerKey": "B",
     "answerText": "错误",
     "translation": "",
-    "explanation": "该说法错误。题干对综合国力构成要素的列举和基本要素的概括与教材规范表述不完全一致，学习和答题应以教材原文表述为准。",
+    "explanation": "该说法错误。教材规范表述中，经济实力、国防实力和民族凝聚力是综合国力的基本要素。题干把科技实力列入基本要素、遗漏了民族凝聚力，故判错误。",
     "grammarPoints": [],
     "tags": [
       "判断题",
@@ -34200,10 +34201,10 @@
         "text": "错误"
       }
     ],
-    "answerKey": "A",
-    "answerText": "正确",
+    "answerKey": "B",
+    "answerText": "错误",
     "translation": "",
-    "explanation": "该说法正确。党的十一届三中全会实现了伟大历史转折，党中央在这一时期对国际形势作出科学判断，提出和平与发展是当今世界两大主题的观点。故该说法正确。",
+    "explanation": "\"和平与发展是当今世界两大主题\"是邓小平在20世纪80年代中期（1985年）明确提出的，不是在1978年党的十一届三中全会上提出的，故该说法错误。",
     "grammarPoints": [],
     "tags": [
       "判断题"
@@ -34216,7 +34217,8 @@
     "status": "ready",
     "multiAnswer": false,
     "questionType": "judgement",
-    "explanationSource": "generated"
+    "explanationSource": "generated",
+    "answerProvenance": "generated"
   },
   {
     "id": "military-pdf-judge-q00413",
@@ -34666,10 +34668,10 @@
         "text": "错误"
       }
     ],
-    "answerKey": "B",
-    "answerText": "错误",
+    "answerKey": "A",
+    "answerText": "正确",
     "translation": "",
-    "explanation": "该说法错误。我国国防目的的规范表述是捍卫国家主权、统一和领土完整，维护国家安全与发展利益，题干“保卫国家自身的安全”表述不规范，与法定规范表述不符，故按规范口径判为错误。",
+    "explanation": "保卫国家安全、捍卫国家主权和统一正是我国国防的根本目的，我国国防的目的之一就是保卫国家自身的安全，故该说法正确。",
     "grammarPoints": [],
     "tags": [
       "判断题",
@@ -34683,7 +34685,8 @@
     "status": "ready",
     "multiAnswer": false,
     "questionType": "judgement",
-    "explanationSource": "generated"
+    "explanationSource": "generated",
+    "answerProvenance": "generated"
   },
   {
     "id": "military-pdf-judge-q00426",
@@ -34846,10 +34849,10 @@
         "text": "错误"
       }
     ],
-    "answerKey": "B",
-    "answerText": "错误",
+    "answerKey": "A",
+    "answerText": "正确",
     "translation": "",
-    "explanation": "该说法错误。长期以来陆军没有设置独立的领导机关，由总部代行领导职能，按课程命制时的体制口径，题干错误。",
+    "explanation": "2015年底军改组建了陆军领导机构，结束了陆军长期没有独立领导机关的历史，目前我国陆军设有独立的领导机关，故该说法正确。",
     "grammarPoints": [],
     "tags": [
       "判断题"
@@ -34862,7 +34865,8 @@
     "status": "ready",
     "multiAnswer": false,
     "questionType": "judgement",
-    "explanationSource": "generated"
+    "explanationSource": "generated",
+    "answerProvenance": "generated"
   },
   {
     "id": "military-pdf-judge-q00431",
@@ -37991,10 +37995,11 @@
       "group": "军理 PDF · 判断题",
       "position": 1033
     },
-    "status": "ready",
+    "status": "needs_review",
     "multiAnswer": false,
     "questionType": "judgement",
-    "explanationSource": "generated"
+    "explanationSource": "generated",
+    "answerNote": "本题判错依据存疑：题干方向与信息化战争体系对抗、多维一体特征一致，未检索到明确反证；暂维持原答案，请对照本课程教材原文复核后再定。"
   },
   {
     "id": "military-pdf-judge-q00519",
@@ -43319,10 +43324,10 @@
         "text": "错误"
       }
     ],
-    "answerKey": "B",
-    "answerText": "错误",
+    "answerKey": "A",
+    "answerText": "正确",
     "translation": "",
-    "explanation": "该说法错误。按本题口径，纵向连接的树状结构不是机械化战争作战指挥控制的规范概括，故判定题干不成立。具体辨析见复核意见。",
+    "explanation": "机械化战争的作战指挥控制是纵向连接的层级树状结构，与信息化战争扁平化的网络结构相对，这是军事理论教材的标准对比，故该说法正确。",
     "grammarPoints": [],
     "tags": [
       "判断题"
@@ -43335,7 +43340,8 @@
     "status": "ready",
     "multiAnswer": false,
     "questionType": "judgement",
-    "explanationSource": "generated"
+    "explanationSource": "generated",
+    "answerProvenance": "generated"
   },
   {
     "id": "military-pdf-judge-q00670",
@@ -62305,13 +62311,13 @@
       },
       {
         "key": "D",
-        "text": "14年"
+        "text": "14个"
       }
     ],
     "answerKey": "D",
-    "answerText": "14年",
+    "answerText": "14个",
     "translation": "",
-    "explanation": "我国陆地与14个国家接壤，数字14正确。但选项D文字14年中的年字系录入错误，规范表述应为14个。故选D。",
+    "explanation": "与我国陆地接壤的国家共14个（朝鲜、蒙古、俄罗斯、哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦、阿富汗、巴基斯坦、印度、尼泊尔、不丹、缅甸、老挝、越南），故选D。",
     "grammarPoints": [],
     "tags": [
       "单选题"
@@ -62324,7 +62330,8 @@
     "status": "ready",
     "multiAnswer": false,
     "questionType": "single",
-    "explanationSource": "generated"
+    "explanationSource": "generated",
+    "answerProvenance": "generated"
   },
   {
     "id": "military-new-single-q00317",
@@ -62418,7 +62425,7 @@
     "groupId": "military-new-single",
     "groupTitle": "军理 新单选题",
     "numberInGroup": 319,
-    "stem": "1994年11月16日生效的《联合国海洋法公约》约定,主权国可以划出（）公里的专属经济区。",
+    "stem": "1994年11月16日生效的《联合国海洋法公约》约定,主权国可以划出（）海里的专属经济区。",
     "options": [
       {
         "key": "A",
@@ -62440,7 +62447,7 @@
     "answerKey": "B",
     "answerText": "200",
     "translation": "",
-    "explanation": "《联合国海洋法公约》规定专属经济区宽度不超过200海里，数字200正确。但题干单位公里有误，应为海里。故选B。",
+    "explanation": "《联合国海洋法公约》规定专属经济区宽度为200海里，故选B。A100、C300、D400均不符合公约规定。",
     "grammarPoints": [],
     "tags": [
       "单选题"
@@ -62995,10 +63002,10 @@
         "text": "五颗"
       }
     ],
-    "answerKey": "B",
-    "answerText": "三颗",
+    "answerKey": "C",
+    "answerText": "四颗",
     "translation": "",
-    "explanation": "题库答案为三颗。按本课程口径，定位至少需三颗卫星信号，两颗无法定位。题干问至少需要几颗，四颗、五颗超出至少要求。故选B。",
+    "explanation": "GPS接收机需解算经度、纬度、高度三个坐标外加接收机钟差共四个未知数，因此三维精确定位至少需要四颗卫星，故选C。三颗卫星只能在高度已知时实现平面定位，不满足题干\"准确进行定位\"的要求。",
     "grammarPoints": [],
     "tags": [
       "单选题"
@@ -63011,7 +63018,8 @@
     "status": "ready",
     "multiAnswer": false,
     "questionType": "single",
-    "explanationSource": "generated"
+    "explanationSource": "generated",
+    "answerProvenance": "generated"
   },
   {
     "id": "military-new-single-q00333",
@@ -63801,10 +63809,10 @@
         "text": "航天飞机"
       }
     ],
-    "answerKey": "A",
-    "answerText": "载人飞船",
+    "answerKey": "C",
+    "answerText": "人造地球卫星",
     "translation": "",
-    "explanation": "题库答案为载人飞船。按题库口径，载人飞船被视为执行空间探测任务的航天器。航天器概念过宽，人造地球卫星、航天飞机亦不符合题库设定。故选A。",
+    "explanation": "空间探测器是探测地球以外天体和星际空间的无人航天器。A载人飞船与D航天飞机均属载人航天器，与\"无人\"定义直接矛盾；B航天器是包含探测器在内的总称，不能反说属于探测器。四选项中只有C人造地球卫星同属无人航天器，是排除法下唯一合理的选项，故选C。",
     "grammarPoints": [],
     "tags": [
       "单选题"
@@ -63817,7 +63825,8 @@
     "status": "ready",
     "multiAnswer": false,
     "questionType": "single",
-    "explanationSource": "generated"
+    "explanationSource": "generated",
+    "answerProvenance": "generated"
   },
   {
     "id": "military-new-single-q00352",
@@ -109514,10 +109523,10 @@
     "numberInGroup": 265,
     "stem": "毛泽东军事思想的形成和发展经历了哪几个阶段（）? 1927年“八一”南昌起义至1935年“遵义会议”前是毛泽东军事思想的初步形成阶段;1935年1月遵义会议至1945年8月抗日战争胜利是毛泽东军事思想科学体系的建立阶段;1945年抗日战争胜利后是毛泽东军事思想的丰富和发展阶段。",
     "options": [],
-    "answerKey": "含时间区分",
-    "answerText": "含时间区分",
+    "answerKey": "三个阶段",
+    "answerText": "三个阶段",
     "translation": "",
-    "explanation": "题库答案为含时间区分。毛泽东军事思想形成发展按时间划分为初步形成、体系建立、丰富发展三个阶段，各阶段以南昌起义、遵义会议、抗战胜利为节点。记忆点：三个阶段的划分依据就是时间节点。",
+    "explanation": "题干自述了毛泽东军事思想发展的三个阶段：初步形成阶段、科学体系建立阶段、丰富和发展阶段，故答案为三个阶段。",
     "grammarPoints": [],
     "tags": [
       "填空题",
@@ -109532,7 +109541,8 @@
     "status": "ready",
     "multiAnswer": false,
     "questionType": "fill",
-    "explanationSource": "generated"
+    "explanationSource": "generated",
+    "answerProvenance": "generated"
   },
   {
     "id": "military-fill-q00266",

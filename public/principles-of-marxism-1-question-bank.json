@@ -8023,10 +8023,10 @@
         "text": "人的自觉选择在社会发展中具有重要作用"
       }
     ],
-    "answerKey": "",
-    "answerText": "ACD人类社会的发展是合规律性与合目的性的统一、人的自觉选择在社会发展中具有重要作用",
+    "answerKey": "A",
+    "answerText": "人类社会的发展是合规律性与合目的性的统一",
     "translation": "",
-    "explanation": "引文出自《资本论》第一版序言，讲社会发展规律客观性与人的自觉活动相统一：规律不可跳过取消，体现人类社会发展合规律性与合目的性的统一（A）；人能认识规律从而缩短和减轻分娩的痛苦，体现人的自觉选择的重要作用（C）。B把社会历史与自然过程等同为纯自发过程，抹杀了人的自觉能动性，错误。按现有选项应选AC。",
+    "explanation": "引文前半句\"不能跳过也不能用法令取消\"体现社会规律的客观性，后半句\"能缩短和减轻分娩痛苦\"体现人的自觉能动性，两者统一即人类社会发展合规律性与合目的性的统一，故选A。B把社会历史等同于纯自发的自然过程，抹杀人的自觉选择，错误；C只讲了能动性一面，不如A全面。本题原D选项缺失，按现有单选选项以A为最佳答案。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8034,13 +8034,14 @@
       "group": "绪论",
       "position": 205
     },
-    "answerProvenance": "printed",
+    "answerProvenance": "generated",
     "status": "needs_review",
     "reviewNotes": [
       "D项缺失（跨页断裂），A、C可定、B可排除，卷面答案ACD因D项无从核对而存疑，整题暂不收录"
     ],
     "explanationSource": "generated",
-    "questionType": "single"
+    "questionType": "single",
+    "answerNote": "本题原D选项缺失（跨页断裂），卷面答案ACD无从核对；暂按单选题以A为最佳答案，如找到原卷D项请再核对。"
   },
   {
     "id": "principles-of-marxism-1-q207",
