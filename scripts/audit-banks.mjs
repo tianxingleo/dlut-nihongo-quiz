@@ -44,6 +44,7 @@ const BANKS = [
   'marxism-6-question-bank.json',
   'marxism-5-question-bank.json',
   'marxism-7-question-bank.json',
+  'marxism-chapters-question-bank.json',
   'jp-3-question-bank.json',
   'jp-3-2024-question-bank.json',
   'japanese3-n3-question-bank.json',

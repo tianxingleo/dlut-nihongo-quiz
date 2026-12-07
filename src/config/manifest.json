@@ -1809,7 +1809,7 @@
       "key": "marxism",
       "name": "马克思主义基本原理",
       "icon": "马",
-      "desc": "机考真题 · 马原试卷 1/2/3/5/6/7",
+      "desc": "机考真题 · 章节练习 · 马原试卷 1/2/3/5/6/7",
       "stage": "sophomore",
       "kind": "ideology",
       "papers": [
@@ -1822,6 +1822,26 @@
           "bankFile": "principles-of-marxism-1-question-bank.json",
           "groupViewTitle": "刷题单",
           "groupViewHint": "全卷 1 张题单；匹配题的公共题干已复制到每道小题的题干上方。"
+        },
+        {
+          "key": "marxism-chapters",
+          "short": "章节练习",
+          "long": "章节练习",
+          "desc": "476题 · 单选 284 · 多选 192 · 按章节分 8 单",
+          "icon": "组",
+          "bankFile": "marxism-chapters-question-bank.json",
+          "groupOrder": [
+            "marxism-chapters-g01",
+            "marxism-chapters-g02",
+            "marxism-chapters-g03",
+            "marxism-chapters-g04",
+            "marxism-chapters-g05",
+            "marxism-chapters-g06",
+            "marxism-chapters-g07",
+            "marxism-chapters-g08"
+          ],
+          "groupViewTitle": "选择章节",
+          "groupViewHint": "按绪论与第一至七章分组；每章单选在前、多选在后。"
         },
         {
           "key": "marxism-1",

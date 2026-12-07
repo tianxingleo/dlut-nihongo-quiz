@@ -83,6 +83,7 @@ export type Category =
   | 'japanese3-classroom-grammar'
   | 'sophomore-japanese-ruanguo'
   | 'principles-of-marxism-1'
+  | 'marxism-chapters'
   | 'marxism-1'
   | 'marxism-2'
   | 'marxism-3'

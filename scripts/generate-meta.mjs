@@ -211,6 +211,7 @@ const banks = [
     'marxism-5',
     'marxism-6',
     'marxism-7',
+    'marxism-chapters',
     'math-1',
     'math-2',
     'principles-of-marxism-1',

@@ -457,11 +457,12 @@ export const ENTRIES: EntryMeta[] = [
     key: 'marxism',
     name: '马克思主义基本原理',
     icon: '马',
-    desc: '机考真题 · 马原试卷 1/2/3/5/6/7',
+    desc: '机考真题 · 章节练习 · 马原试卷 1/2/3/5/6/7',
     stage: 'sophomore',
     kind: 'ideology',
     papers: [
       'principles-of-marxism-1',
+      'marxism-chapters',
       'marxism-1',
       'marxism-2',
       'marxism-3',
