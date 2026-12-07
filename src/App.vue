@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import UiIcon from './components/ui/UiIcon.vue'
 import { ref, computed, nextTick, onMounted } from 'vue'
 import { useRouter, useRoute, RouterLink } from 'vue-router'
 import { storeToRefs } from 'pinia'
@@ -19,6 +20,7 @@ import TreeNav from './components/layout/TreeNav.vue'
 import WorkspaceBar from './components/layout/WorkspaceBar.vue'
 import type { WorkspaceTabKey } from './components/layout/WorkspaceBar.vue'
 import ToastContainer from './components/ui/ToastContainer.vue'
+import { useOverlay } from './composables/useOverlay'
 
 const router = useRouter()
 const route = useRoute()
@@ -28,6 +30,16 @@ const categoryStore = useCategoryStore()
 const { activeCategory, activeSubBankKey: activeSubBank } = storeToRefs(categoryStore)
 const searchOpen = ref(false)
 const drawerOpen = ref(false)
+// 抽屉弹层行为（焦点移入 / 归还、Esc 关闭、背景滚动锁定）走通用逻辑
+const drawerPanel = ref<HTMLElement>()
+const drawerBtn = ref<HTMLElement | null>(null)
+useOverlay(drawerOpen, {
+  panel: drawerPanel,
+  trigger: drawerBtn,
+  onClose: () => {
+    drawerOpen.value = false
+  },
+})
 
 const { isUnlocked, unlockProgress, startLongPress, cancelLongPress, lock } = useHiddenSite()
 const { initAI } = useAI()
@@ -219,32 +231,8 @@ function coursePagePath(entryKey: string): string {
   return `/course/${entryKey}`
 }
 
-async function selectWorkspaceTab(tab: WorkspaceTabKey) {
-  const entry = workspaceEntry.value
-  if (!entry) return
-  const category = workspaceCategory.value
-  // 错题、收藏、统计读的是激活学科，先对齐再跳转；同课程内不重置子题库选择
-  if (category !== activeCategory.value) await categoryStore.setActiveCategory(category)
-  drawerOpen.value = false
-  if (tab === 'notes') {
-    const notes = workspaceNotes.value
-    const target = notes.length === 1 ? notes[0].route : coursePagePath(entry.key)
-    router.push(target)
-    return
-  }
-  const query = { category }
-  const path =
-    tab === 'overview'
-      ? '/home'
-      : tab === 'quiz'
-        ? '/quiz'
-        : tab === 'wrong'
-          ? '/wrong'
-          : tab === 'bookmarks'
-            ? '/bookmarks'
-            : '/analysis'
-  router.push({ path, query })
-}
+// 工作台 Tab 是真链接（WorkspaceBar 内直达），各目标页从 ?category 自行对齐激活学科，
+// 这里不再做"先切 store 再跳转"。
 
 function switchWorkspaceCourse(entryKey: string) {
   const entry = findEntry(entryKey)
@@ -264,68 +252,85 @@ function switchWorkspaceCourse(entryKey: string) {
     <!-- 跳过导航直达主内容 — 键盘用户快捷键 -->
     <a href="#main-content" class="skip-to-content">跳到主内容</a>
     <nav class="nav" aria-label="主导航">
-      <div class="nav-left">
-        <button
-          class="nav-drawer-btn"
-          @click="drawerOpen = !drawerOpen"
-          :aria-expanded="drawerOpen"
-          aria-controls="drawer-panel"
-          aria-label="课程菜单"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <div class="nav-brand" @click="router.push('/')">题库</div>
-      </div>
-      <div class="nav-desktop-links">
-        <RouterLink
-          v-for="l in topNavLinks"
-          :key="l.to"
-          :to="l.to"
-          :class="{ 'plaza-active': l.to === '/' && plazaActive }"
-          @click="navigateTo(l.to)"
-          >{{ l.label }}</RouterLink
-        >
-        <button class="search-trigger" @click="openSearch">⌕ 全局搜索</button>
-        <a
-          class="github-star-btn"
-          href="https://github.com/tianxingleo/dlut-nihongo-quiz"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
-            <path
-              d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"
-            />
-          </svg>
-          <span>Star</span>
-        </a>
-      </div>
-      <div class="nav-right-mobile">
-        <button class="nav-search-icon" @click="openSearch" aria-label="搜索">⌕</button>
-        <a
-          class="github-star-btn-mobile"
-          href="https://github.com/tianxingleo/dlut-nihongo-quiz"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="GitHub Star"
-        >
-          <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor">
-            <path
-              d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"
-            />
-          </svg>
-        </a>
+      <div class="nav-inner">
+        <div class="nav-left">
+          <button
+            ref="drawerBtn"
+            class="nav-drawer-btn"
+            @click="drawerOpen = !drawerOpen"
+            :aria-expanded="drawerOpen"
+            aria-controls="drawer-panel"
+            aria-label="课程菜单"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <RouterLink class="nav-brand" to="/">题库</RouterLink>
+        </div>
+        <div class="nav-desktop-links">
+          <RouterLink
+            v-for="l in topNavLinks"
+            :key="l.to"
+            :to="l.to"
+            :class="{ 'plaza-active': l.to === '/' && plazaActive }"
+            @click="navigateTo(l.to)"
+            >{{ l.label }}</RouterLink
+          >
+          <button class="search-trigger" @click="openSearch">
+            <UiIcon name="search" /> 全局搜索
+          </button>
+          <a
+            class="github-star-btn"
+            href="https://github.com/tianxingleo/dlut-nihongo-quiz"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+              <path
+                d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"
+              />
+            </svg>
+            <span>Star</span>
+          </a>
+        </div>
+        <div class="nav-right-mobile">
+          <button class="nav-search-icon" @click="openSearch" aria-label="搜索">
+            <UiIcon name="search" :size="18" />
+          </button>
+          <a
+            class="github-star-btn-mobile"
+            href="https://github.com/tianxingleo/dlut-nihongo-quiz"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub Star"
+          >
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor">
+              <path
+                d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"
+              />
+            </svg>
+          </a>
+        </div>
       </div>
     </nav>
 
     <Transition name="drawer">
       <div v-if="drawerOpen" class="drawer-backdrop" @click="drawerOpen = false">
-        <div class="drawer-panel" id="drawer-panel" @click.stop>
+        <div
+          ref="drawerPanel"
+          class="drawer-panel"
+          id="drawer-panel"
+          role="dialog"
+          aria-modal="true"
+          aria-label="课程导航"
+          @click.stop
+        >
           <div class="drawer-header">
             <span class="drawer-title">课程导航</span>
-            <button class="drawer-close" @click="drawerOpen = false" aria-label="关闭">✕</button>
+            <button class="drawer-close" @click="drawerOpen = false" aria-label="关闭">
+              <UiIcon name="close" :size="12" />
+            </button>
           </div>
           <div class="drawer-body">
             <div class="drawer-section">
@@ -333,7 +338,9 @@ function switchWorkspaceCourse(entryKey: string) {
               <div class="drawer-nav-links">
                 <RouterLink to="/" @click="navigateTo('/')">课程广场</RouterLink>
                 <RouterLink to="/study" @click="navigateTo('/study')">我的学习</RouterLink>
-                <button class="mobile-search-trigger" @click="openSearch">⌕ 全局搜索</button>
+                <button class="mobile-search-trigger" @click="openSearch">
+                  <UiIcon name="search" /> 全局搜索
+                </button>
                 <RouterLink to="/settings" @click="navigateTo('/settings')">设置</RouterLink>
               </div>
             </div>
@@ -361,7 +368,6 @@ function switchWorkspaceCourse(entryKey: string) {
       :paper-label="workspacePaperLabel"
       :active-tab="workspaceActiveTab"
       :notes="workspaceNotes"
-      @select-tab="selectWorkspaceTab"
       @switch-course="switchWorkspaceCourse"
     />
 
@@ -392,16 +398,11 @@ function switchWorkspaceCourse(entryKey: string) {
           <span class="press-ring" :style="{ width: unlockProgress + '%' }"></span>
           题库 &copy; 2025 tianxingleo
         </span>
-        <span class="footer-sep">·</span>
         <a href="https://github.com/tianxingleo/dlut-nihongo-quiz" target="_blank">GitHub</a>
-        <span class="footer-sep">·</span>
         <span>Apache-2.0</span>
-        <span class="footer-sep">·</span>
         <span>DLUT 国际信息与软件学院</span>
         <template v-if="isUnlocked">
-          <span class="footer-sep">·</span>
           <button class="footer-exit-btn" @click="router.push('/hidden-portal')">暗阁</button>
-          <span class="footer-sep">·</span>
           <button class="footer-exit-btn" @click="exitHidden">合上</button>
         </template>
       </div>
@@ -423,11 +424,11 @@ function switchWorkspaceCourse(entryKey: string) {
   position: absolute;
   top: -100%;
   left: 0;
-  z-index: 9999;
+  z-index: var(--z-skip);
   padding: 8px 16px;
   background: var(--accent);
-  color: #fff;
-  font-size: 14px;
+  color: var(--text-on-accent);
+  font-size: var(--text-md);
   font-weight: 600;
   text-decoration: none;
   transition: top 0.1s;
@@ -439,16 +440,22 @@ function switchWorkspaceCourse(entryKey: string) {
 }
 
 .nav {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 0 24px;
-  height: 44px;
   background: var(--bg-card);
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
-  z-index: 100;
+  z-index: var(--z-nav);
+}
+
+/* 顶栏内容收进版心，与工作台、主内容左右对齐 */
+.nav-inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 44px;
 }
 
 .nav-left {
@@ -474,7 +481,7 @@ function switchWorkspaceCourse(entryKey: string) {
   height: 2px;
   background: var(--text-primary);
   transition: background 0.18s var(--ease-ink);
-  border-radius: 1px;
+  border-radius: var(--radius-none);
 }
 .nav-drawer-btn:hover span {
   background: var(--accent);
@@ -482,14 +489,17 @@ function switchWorkspaceCourse(entryKey: string) {
 
 .nav-brand {
   font-family: var(--font-display);
-  font-size: 17px;
+  font-size: var(--text-lg);
   font-weight: 700;
-  cursor: pointer;
   color: var(--text-primary);
   white-space: nowrap;
   flex-shrink: 0;
   letter-spacing: 1px;
   user-select: none;
+  text-decoration: none;
+}
+.nav-brand:hover {
+  color: var(--accent);
 }
 
 .nav-desktop-links {
@@ -504,12 +514,12 @@ function switchWorkspaceCourse(entryKey: string) {
   padding: 4px 8px;
   text-decoration: none;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: var(--text-base);
   transition:
     color 0.18s var(--ease-ink),
     background 0.18s var(--ease-ink);
   white-space: nowrap;
-  border-radius: 2px;
+  border-radius: var(--radius-none);
   position: relative;
   background: transparent;
   border: none;
@@ -561,13 +571,17 @@ function switchWorkspaceCourse(entryKey: string) {
   gap: 6px;
   padding: 5px 12px;
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: var(--radius-none);
   background: var(--bg-card);
   color: var(--text-primary);
-  font-size: 13px;
+  font-size: var(--text-base);
   font-weight: 600;
   text-decoration: none;
-  transition: all 0.2s var(--ease-ink);
+  transition:
+    border-color 0.2s var(--ease-ink),
+    color 0.2s var(--ease-ink),
+    background 0.2s var(--ease-ink),
+    transform 0.2s var(--ease-ink);
   white-space: nowrap;
 }
 .github-star-btn:hover {
@@ -601,7 +615,7 @@ function switchWorkspaceCourse(entryKey: string) {
   background: none;
   border: none;
   color: var(--text-secondary);
-  font-size: 20px;
+  font-size: var(--text-xl);
   padding: 4px;
   cursor: pointer;
   line-height: 1;
@@ -617,8 +631,8 @@ function switchWorkspaceCourse(entryKey: string) {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0, 0, 0, 0.3);
-  z-index: 200;
+  background: var(--overlay);
+  z-index: var(--z-drawer);
 }
 .drawer-panel {
   position: absolute;
@@ -642,7 +656,7 @@ function switchWorkspaceCourse(entryKey: string) {
 }
 .drawer-title {
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: var(--text-md);
   font-weight: 600;
   letter-spacing: 2px;
   color: var(--text-primary);
@@ -651,7 +665,7 @@ function switchWorkspaceCourse(entryKey: string) {
   background: none;
   border: none;
   color: var(--text-muted);
-  font-size: 16px;
+  font-size: var(--text-lg);
   cursor: pointer;
   padding: 4px 8px;
   line-height: 1;
@@ -673,7 +687,7 @@ function switchWorkspaceCourse(entryKey: string) {
   padding-top: 12px;
 }
 .drawer-section-title {
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--text-muted);
   letter-spacing: 1px;
   margin-bottom: 8px;
@@ -692,14 +706,14 @@ function switchWorkspaceCourse(entryKey: string) {
   width: 100%;
   text-align: left;
   padding: 8px 10px;
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-primary);
   text-decoration: none;
   background: none;
   border: none;
   font-family: inherit;
   cursor: pointer;
-  border-radius: 3px;
+  border-radius: var(--radius-none);
   transition:
     background 0.15s var(--ease-ink),
     color 0.15s var(--ease-ink);
@@ -749,7 +763,7 @@ function switchWorkspaceCourse(entryKey: string) {
 .main {
   flex: 1;
   padding: 32px 24px;
-  max-width: 1100px;
+  max-width: var(--container);
   margin: 0 auto;
   width: 100%;
 }
@@ -795,9 +809,18 @@ function switchWorkspaceCourse(entryKey: string) {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-muted);
   flex-wrap: wrap;
+}
+/* 条目内部不断字；分隔点贴着后一个条目走，换行不断成孤点 */
+.footer-inner > * {
+  white-space: nowrap;
+}
+.footer-inner > :not(:first-child)::before {
+  content: '·';
+  margin-right: 10px;
+  color: var(--border);
 }
 .footer-inner a {
   color: var(--text-secondary);
@@ -806,15 +829,12 @@ function switchWorkspaceCourse(entryKey: string) {
   color: var(--accent);
   text-decoration: none;
 }
-.footer-sep {
-  color: var(--border);
-}
 .footer-exit-btn {
   background: none;
   border: 1px solid var(--border);
   color: var(--text-muted);
   font-family: var(--font-display);
-  font-size: 12px;
+  font-size: var(--text-sm);
   letter-spacing: 2px;
   padding: 2px 10px;
   cursor: pointer;
@@ -828,8 +848,8 @@ function switchWorkspaceCourse(entryKey: string) {
   border-color: var(--accent);
 }
 
-@media (max-width: 639px) {
-  .nav {
+@media (max-width: 640px) {
+  .nav-inner {
     gap: 8px;
     padding: 0 12px;
   }
@@ -840,31 +860,13 @@ function switchWorkspaceCourse(entryKey: string) {
     display: flex;
   }
   .nav-brand {
-    font-size: 15px;
+    font-size: var(--text-lg);
   }
   .main {
     padding: 20px 16px;
   }
   .footer-inner {
-    font-size: 12px;
-    gap: 6px;
-  }
-}
-
-@media (min-width: 640px) and (max-width: 768px) {
-  .nav {
-    gap: 8px;
-    padding: 0 14px;
-  }
-  .nav-desktop-links a {
-    padding: 3px 5px;
-    font-size: 12px;
-  }
-  .main {
-    padding: 20px 16px;
-  }
-  .footer-inner {
-    font-size: 12px;
+    font-size: var(--text-sm);
     gap: 6px;
   }
 }

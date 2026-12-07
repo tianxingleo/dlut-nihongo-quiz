@@ -25,7 +25,6 @@ const props = defineProps<{
 }>()
 
 const emit = defineEmits<{
-  (e: 'select-tab', tab: WorkspaceTabKey): void
   (e: 'switch-course', entryKey: string): void
 }>()
 
@@ -49,6 +48,27 @@ const tabs: { key: WorkspaceTabKey; label: string }[] = [
 /** 没有笔记的课程：笔记 Tab 置灰而不是藏起来，Tab 顺序保持稳定 */
 function isTabDisabled(tab: WorkspaceTabKey): boolean {
   return tab === 'notes' && props.notes.length === 0
+}
+
+/**
+ * Tab 的直达地址：各目标页都会从 ?category 对齐激活学科，
+ * 所以这里用真链接即可，不用先切 store 再跳转。
+ */
+function tabTarget(tab: WorkspaceTabKey): string | { path: string; query: { category: Category } } {
+  if (tab === 'notes') {
+    return props.notes.length === 1 ? props.notes[0].route : `/course/${props.entry.key}`
+  }
+  const path =
+    tab === 'overview'
+      ? '/home'
+      : tab === 'quiz'
+        ? '/quiz'
+        : tab === 'wrong'
+          ? '/wrong'
+          : tab === 'bookmarks'
+            ? '/bookmarks'
+            : '/analysis'
+  return { path, query: { category: props.category } }
 }
 
 function onSwitchCourse(event: Event) {
@@ -93,19 +113,25 @@ function onSwitchCourse(event: Event) {
       </label>
     </div>
     <nav class="workspace-tabs" aria-label="学科工作台">
-      <button
-        v-for="tab in tabs"
-        :key="tab.key"
-        type="button"
-        class="workspace-tab"
-        :class="{ active: tab.key === activeTab }"
-        :disabled="isTabDisabled(tab.key)"
-        :title="isTabDisabled(tab.key) ? '本课程暂无笔记' : undefined"
-        :aria-current="tab.key === activeTab ? 'page' : undefined"
-        @click="emit('select-tab', tab.key)"
-      >
-        {{ tab.label }}
-      </button>
+      <template v-for="tab in tabs" :key="tab.key">
+        <span
+          v-if="isTabDisabled(tab.key)"
+          class="workspace-tab"
+          aria-disabled="true"
+          title="本课程暂无笔记"
+        >
+          {{ tab.label }}
+        </span>
+        <RouterLink
+          v-else
+          class="workspace-tab"
+          :class="{ active: tab.key === activeTab }"
+          :to="tabTarget(tab.key)"
+          :aria-current="tab.key === activeTab ? 'page' : undefined"
+        >
+          {{ tab.label }}
+        </RouterLink>
+      </template>
     </nav>
   </div>
 </template>
@@ -116,7 +142,7 @@ function onSwitchCourse(event: Event) {
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 44px;
-  z-index: 90;
+  z-index: var(--z-bar);
 }
 
 .workspace-top {
@@ -125,7 +151,7 @@ function onSwitchCourse(event: Event) {
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
-  max-width: 1100px;
+  max-width: var(--container);
   margin: 0 auto;
   padding: 8px 24px 0;
 }
@@ -136,7 +162,7 @@ function onSwitchCourse(event: Event) {
   gap: 6px;
   min-width: 0;
   flex-wrap: wrap;
-  font-size: 13px;
+  font-size: var(--text-base);
   line-height: 1.6;
 }
 
@@ -153,7 +179,7 @@ function onSwitchCourse(event: Event) {
 .crumb-course {
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-primary);
 }
 
@@ -181,7 +207,7 @@ function onSwitchCourse(event: Event) {
 }
 
 .switcher-label {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   white-space: nowrap;
 }
@@ -190,7 +216,7 @@ function onSwitchCourse(event: Event) {
   max-width: min(280px, 52vw);
   padding: 4px 8px;
   font-family: var(--font-body);
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-primary);
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -204,7 +230,7 @@ function onSwitchCourse(event: Event) {
 .workspace-tabs {
   display: flex;
   gap: 2px;
-  max-width: 1100px;
+  max-width: var(--container);
   margin: 0 auto;
   padding: 2px 24px 0;
   overflow-x: auto;
@@ -213,19 +239,20 @@ function onSwitchCourse(event: Event) {
 .workspace-tab {
   padding: 8px 12px 10px;
   font-family: inherit;
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
   background: transparent;
   border: none;
   border-bottom: 2px solid transparent;
   cursor: pointer;
   white-space: nowrap;
+  text-decoration: none;
   transition:
     color 0.18s var(--ease-ink),
     border-color 0.22s var(--ease-brush);
 }
 
-.workspace-tab:hover:not(:disabled) {
+.workspace-tab:hover:not([aria-disabled='true']) {
   color: var(--text-primary);
   border-bottom-color: var(--border);
 }
@@ -236,13 +263,13 @@ function onSwitchCourse(event: Event) {
   border-bottom-color: var(--accent);
 }
 
-.workspace-tab:disabled {
+.workspace-tab[aria-disabled='true'] {
   color: var(--text-muted);
   opacity: 0.55;
   cursor: not-allowed;
 }
 
-@media (max-width: 639px) {
+@media (max-width: 640px) {
   .workspace-top {
     padding: 8px 12px 0;
   }
