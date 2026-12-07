@@ -112,7 +112,7 @@ const emit = defineEmits<{
 .quiz-info {
   display: flex;
   justify-content: space-between;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   margin: 8px 0 18px;
   flex-wrap: wrap;
@@ -137,17 +137,18 @@ const emit = defineEmits<{
 
 .sticky-exam-timer {
   position: fixed;
-  top: 50px;
+  /* 落在吸顶工作台条下方：工作台占顶栏下约 90px，50px 会被它盖住 */
+  top: 148px;
   right: 20px;
-  z-index: 50;
+  z-index: var(--z-float);
   font-family: var(--font-mono);
   font-weight: 600;
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--accent);
   padding: 6px 12px;
   border: 1px solid var(--accent);
   background: var(--bg-card);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow-float);
   display: none;
 }
 
@@ -157,9 +158,10 @@ const emit = defineEmits<{
   animation: pulse 1s ease-in-out infinite;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 640px) {
   .sticky-exam-timer {
     display: block;
+    right: 12px;
   }
 }
 
@@ -180,7 +182,7 @@ const emit = defineEmits<{
 
 @media (max-width: 480px) {
   .quiz-info {
-    font-size: 11px;
+    font-size: var(--text-xs);
   }
   .quiz-info .shortcut-hint {
     display: none;

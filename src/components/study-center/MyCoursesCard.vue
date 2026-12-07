@@ -48,12 +48,12 @@ function coverage(courseId: string): number {
 }
 </script>
 <template>
-  <section class="courses-card">
-    <header class="card-header">
+  <section class="ui-card">
+    <header class="ui-card-header">
       <h2>我的课程</h2>
       <RouterLink class="btn btn-ghost btn-sm" to="/">添加课程</RouterLink>
     </header>
-    <div v-if="!list.length" class="empty">
+    <div v-if="!list.length" class="ui-empty-compact">
       <p>还没有加入课程，去课程广场挑选本学期的课程吧。</p>
       <RouterLink class="btn btn-accent btn-sm" to="/">去课程广场</RouterLink>
     </div>
@@ -110,26 +110,7 @@ function coverage(courseId: string): number {
   </section>
 </template>
 <style scoped>
-.courses-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  padding: 20px;
-}
-.card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 12px;
-}
-.card-header h2 {
-  font-size: 16px;
-  margin: 0;
-}
-.empty {
-  text-align: center;
-  padding: 24px 12px;
-  color: var(--text-secondary);
-}
+/* 卡片、卡片头与空状态走全局 .ui-card / .ui-card-header / .ui-empty-compact */
 .course-list {
   display: flex;
   flex-direction: column;
@@ -149,11 +130,11 @@ function coverage(courseId: string): number {
 }
 .course-title h3 {
   margin: 0;
-  font-size: 15px;
+  font-size: var(--text-lg);
 }
 .exam {
   margin: 2px 0 0;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
 }
 .course-icon {
@@ -168,9 +149,9 @@ function coverage(courseId: string): number {
 }
 .tag {
   margin-left: auto;
-  font-size: 12px;
-  color: var(--accent);
-  border: 1px solid var(--accent);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-strong);
   padding: 1px 6px;
 }
 .course-progress {
@@ -189,12 +170,12 @@ function coverage(courseId: string): number {
   background: var(--accent);
 }
 .progress-text {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
   white-space: nowrap;
 }
 .suggest {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   margin: 8px 0 0;
 }
@@ -209,11 +190,11 @@ function coverage(courseId: string): number {
   display: flex;
   gap: 6px;
   align-items: center;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
 }
 .exam-input input {
-  font-size: 12px;
+  font-size: var(--text-sm);
   padding: 4px 6px;
   border: 1px solid var(--border);
   background: var(--bg-card);

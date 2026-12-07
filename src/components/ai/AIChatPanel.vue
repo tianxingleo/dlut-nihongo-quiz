@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { ref, watch, nextTick } from 'vue'
+import UiIcon from '../ui/UiIcon.vue'
+import { ref, toRef, watch, nextTick } from 'vue'
+import { useOverlay } from '../../composables/useOverlay'
 import { renderMarkdown } from '../../utils/renderMarkdown'
 
 /** 聊天面板展示用的消息 */
@@ -92,16 +94,13 @@ watch(
   { deep: true },
 )
 
-// 打开时聚焦输入框
-watch(
-  () => props.visible,
-  async (val) => {
-    if (val) {
-      await nextTick()
-      inputRef.value?.focus()
-    }
-  },
-)
+// 打开时聚焦输入框、Esc 关闭、背景滚动锁定走通用逻辑
+const panel = ref<HTMLElement>()
+useOverlay(toRef(props, 'visible'), {
+  panel,
+  initialFocus: inputRef,
+  onClose: () => handleClose(),
+})
 
 function handleClose() {
   emit('close')
@@ -141,7 +140,7 @@ function handleDismissError() {
   <Teleport to="body">
     <Transition name="modal-fade">
       <div v-if="visible" class="ai-overlay" @click.self="handleClose">
-        <div class="ai-chat-modal">
+        <div ref="panel" class="ai-chat-modal" role="dialog" aria-modal="true" :aria-label="title">
           <div class="ai-header">
             <div class="header-title">
               <span v-if="titleIcon" class="ai-icon">{{ titleIcon }}</span>
@@ -149,7 +148,9 @@ function handleDismissError() {
             </div>
             <div class="header-actions">
               <button class="clear-btn" @click="handleClear" title="清空对话">清空</button>
-              <button class="close-btn" @click="handleClose">&times;</button>
+              <button class="close-btn" @click="handleClose">
+                <UiIcon name="close" :size="12" />
+              </button>
             </div>
           </div>
 
@@ -213,7 +214,7 @@ function handleDismissError() {
               @keydown="handleKeydown"
             />
             <button
-              class="send-btn"
+              class="btn btn-accent"
               :disabled="!userInput.trim() || isLoading"
               @click="handleSend()"
             >
@@ -234,8 +235,8 @@ function handleDismissError() {
 .ai-overlay {
   position: fixed;
   inset: 0;
-  z-index: 10000;
-  background: rgba(0, 0, 0, 0.5);
+  z-index: var(--z-modal);
+  background: var(--overlay);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -268,13 +269,13 @@ function handleDismissError() {
 }
 
 .ai-icon {
-  font-size: 20px;
+  font-size: var(--text-xl);
   color: var(--accent);
 }
 
 .ai-header h3 {
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: var(--text-lg);
   font-weight: 600;
   margin: 0;
 }
@@ -289,10 +290,13 @@ function handleDismissError() {
   background: none;
   border: 1px solid var(--border);
   padding: 4px 12px;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   cursor: pointer;
-  transition: all 0.18s var(--ease-ink);
+  transition:
+    background 0.18s var(--ease-ink),
+    color 0.18s var(--ease-ink),
+    border-color 0.18s var(--ease-ink);
   font-family: inherit;
 }
 
@@ -304,7 +308,7 @@ function handleDismissError() {
 .close-btn {
   background: none;
   border: none;
-  font-size: 24px;
+  font-size: var(--text-stat);
   color: var(--text-muted);
   cursor: pointer;
   padding: 0;
@@ -332,9 +336,9 @@ function handleDismissError() {
   height: 48px;
   margin: 0 auto 16px;
   background: var(--accent);
-  color: #fff;
+  color: var(--text-on-accent);
   font-weight: 700;
-  font-size: 18px;
+  font-size: var(--text-xl);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -345,7 +349,7 @@ function handleDismissError() {
 }
 
 .welcome-message .hint {
-  font-size: 13px;
+  font-size: var(--text-base);
 }
 
 .message {
@@ -366,7 +370,7 @@ function handleDismissError() {
 .message.is-context .message-text {
   background: var(--bg);
   border-style: dashed;
-  font-size: 13px;
+  font-size: var(--text-base);
 }
 
 .message-avatar {
@@ -376,14 +380,14 @@ function handleDismissError() {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 12px;
+  font-size: var(--text-sm);
   font-weight: 600;
   border: 1px solid var(--border);
 }
 
 .message.user .message-avatar {
   background: var(--accent);
-  color: #fff;
+  color: var(--text-on-accent);
   border-color: var(--accent);
 }
 
@@ -402,7 +406,7 @@ function handleDismissError() {
 }
 
 .message-text {
-  font-size: 14px;
+  font-size: var(--text-md);
   line-height: 1.7;
   padding: 12px 16px;
   border: 1px solid var(--border);
@@ -411,7 +415,7 @@ function handleDismissError() {
 
 .message.user .message-text {
   background: var(--accent);
-  color: #fff;
+  color: var(--text-on-accent);
   border-color: var(--accent);
 }
 
@@ -430,22 +434,22 @@ function handleDismissError() {
 
 .message-text :deep(code) {
   font-family: var(--font-mono);
-  font-size: 13px;
+  font-size: var(--text-base);
   padding: 2px 6px;
   background: var(--bg-hover);
   border: 1px solid var(--border);
 }
 
 .message.user .message-text :deep(code) {
-  background: rgba(255, 255, 255, 0.2);
-  border-color: rgba(255, 255, 255, 0.3);
+  background: color-mix(in srgb, var(--text-on-accent) 20%, transparent);
+  border-color: color-mix(in srgb, var(--text-on-accent) 30%, transparent);
 }
 
 .message-text :deep(table) {
   width: 100%;
   border-collapse: collapse;
   margin: 8px 0;
-  font-size: 13px;
+  font-size: var(--text-base);
 }
 
 .message-text :deep(th),
@@ -466,15 +470,15 @@ function handleDismissError() {
 
 .message.user .message-text :deep(th),
 .message.user .message-text :deep(td) {
-  border-color: rgba(255, 255, 255, 0.3);
+  border-color: color-mix(in srgb, var(--text-on-accent) 30%, transparent);
 }
 
 .message.user .message-text :deep(th) {
-  background: rgba(255, 255, 255, 0.15);
+  background: color-mix(in srgb, var(--text-on-accent) 15%, transparent);
 }
 
 .message.user .message-text :deep(tr:nth-child(even)) {
-  background: rgba(255, 255, 255, 0.1);
+  background: color-mix(in srgb, var(--text-on-accent) 10%, transparent);
 }
 
 .message-text :deep(ul),
@@ -493,7 +497,7 @@ function handleDismissError() {
   padding: 10px;
   overflow-x: auto;
   font-family: var(--font-mono);
-  font-size: 13px;
+  font-size: var(--text-base);
   margin: 8px 0;
 }
 
@@ -522,7 +526,7 @@ function handleDismissError() {
   width: 8px;
   height: 8px;
   background: var(--accent);
-  border-radius: 50%;
+  border-radius: var(--radius-full);
   animation: bounce 1.4s infinite ease-in-out;
 }
 
@@ -544,7 +548,7 @@ function handleDismissError() {
   width: 6px;
   height: 6px;
   background: var(--accent);
-  border-radius: 50%;
+  border-radius: var(--radius-full);
   animation: bounce 1.4s infinite ease-in-out;
 }
 
@@ -587,7 +591,7 @@ function handleDismissError() {
 .ai-input-area textarea {
   flex: 1;
   padding: 10px 14px;
-  font-size: 14px;
+  font-size: var(--text-md);
   line-height: 1.5;
   border: 1px solid var(--border);
   background: var(--bg-card);
@@ -606,26 +610,7 @@ function handleDismissError() {
   cursor: not-allowed;
 }
 
-.send-btn {
-  padding: 10px 20px;
-  background: var(--accent);
-  color: #fff;
-  border: 1px solid var(--accent);
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.18s var(--ease-ink);
-  font-family: inherit;
-}
-
-.send-btn:hover:not(:disabled) {
-  background: var(--accent-hover);
-}
-
-.send-btn:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
+/* 发送按钮走全局 .btn / .btn-accent */
 
 .ai-footer {
   padding: 8px 20px;
@@ -633,7 +618,7 @@ function handleDismissError() {
 }
 
 .ai-note {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 

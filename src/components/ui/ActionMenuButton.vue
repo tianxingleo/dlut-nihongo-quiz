@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import UiIcon from './UiIcon.vue'
 import { ref, onMounted, onUnmounted } from 'vue'
 
 interface MenuItem {
@@ -84,7 +85,7 @@ onUnmounted(() => {
       @click="toggle"
     >
       <span class="action-label">{{ label }}</span>
-      <span class="action-caret" aria-hidden="true">▾</span>
+      <span class="action-caret" aria-hidden="true"><UiIcon name="chevron-down" :size="12" /></span>
     </button>
     <Transition name="panel">
       <div v-if="isOpen" class="action-menu__panel" role="menu">
@@ -125,8 +126,8 @@ onUnmounted(() => {
   min-width: 100%;
   background: var(--bg-card);
   border: 1px solid var(--border);
-  box-shadow: 0 8px 24px -10px rgba(0, 0, 0, 0.18);
-  z-index: 50;
+  box-shadow: var(--shadow-float);
+  z-index: var(--z-float);
   padding: 4px;
   display: flex;
   flex-direction: column;
@@ -143,7 +144,7 @@ onUnmounted(() => {
   color: var(--text-primary);
   cursor: pointer;
   font: inherit;
-  font-size: 13px;
+  font-size: var(--text-base);
   white-space: nowrap;
   transition:
     background 0.18s var(--ease-ink),
@@ -171,7 +172,7 @@ onUnmounted(() => {
 @media (max-width: 640px) {
   .action-menu__item {
     padding: 10px 18px;
-    font-size: 14px;
+    font-size: var(--text-md);
   }
 }
 </style>

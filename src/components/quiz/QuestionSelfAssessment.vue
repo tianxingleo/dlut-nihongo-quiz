@@ -107,7 +107,7 @@ function assess(correct: boolean) {
   .q-actions .btn,
   .btn-submit {
     padding: 8px 14px;
-    font-size: 13px;
+    font-size: var(--text-base);
   }
 }
 </style>

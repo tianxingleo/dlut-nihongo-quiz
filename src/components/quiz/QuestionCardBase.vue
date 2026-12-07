@@ -317,7 +317,7 @@ const dragOpacity = computed(() => {
     <!-- 题型作答区由上层按题型注入 -->
     <slot name="answer" />
 
-    <div v-if="!submitted" class="q-actions">
+    <div v-if="!submitted" class="q-actions q-primary-actions">
       <button v-if="questionIndex > 0" class="btn btn-ghost" @click="emit('prev')">上一题</button>
       <button
         v-if="!question.selfAssessment"
@@ -413,7 +413,7 @@ const dragOpacity = computed(() => {
       </div>
     </div>
 
-    <div v-if="submitted" class="q-actions">
+    <div v-if="submitted" class="q-actions q-primary-actions">
       <button class="btn btn-accent btn-submit" @click="emit('next')">
         {{ questionIndex >= totalQuestions - 1 ? '完成' : '下一题' }}
       </button>
@@ -497,9 +497,8 @@ const dragOpacity = computed(() => {
 }
 
 .question-card {
-  /* 生僻字可能在切题时才触发字体下载，用系统字体避免题面显示后换字形。 */
-  --font-body: 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
-  font-family: var(--font-body);
+  /* 题面用纯系统字体（见令牌注释），正文其他位置仍走远端思源黑体。 */
+  font-family: var(--font-body-system);
   background: var(--bg-card);
   border: 1px solid var(--border);
   padding: 28px;
@@ -521,7 +520,7 @@ const dragOpacity = computed(() => {
   display: flex;
   gap: 12px;
   margin-bottom: 20px;
-  font-size: 13px;
+  font-size: var(--text-base);
   align-items: center;
 }
 .q-id {
@@ -536,12 +535,12 @@ const dragOpacity = computed(() => {
   padding: 1px 8px;
   border: 1px solid var(--border);
   color: var(--text-secondary);
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 
 /* Stem */
 .q-stem {
-  font-size: 18px;
+  font-size: var(--text-xl);
   line-height: 1.7;
   color: var(--text-primary);
   margin-bottom: 14px;
@@ -592,7 +591,7 @@ const dragOpacity = computed(() => {
   letter-spacing: 0.06em;
 }
 .q-hint {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-muted);
   margin-bottom: 18px;
   display: flex;
@@ -602,7 +601,7 @@ const dragOpacity = computed(() => {
 }
 /* 答案存在争议（needs_review）的轻量提示：查看题目时展示 */
 .q-review-note {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--warning);
   border-left: 3px solid var(--warning);
   padding: 2px 0 2px 10px;
@@ -617,7 +616,7 @@ const dragOpacity = computed(() => {
   border: 1px solid var(--border);
   background: var(--bg-card);
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: var(--text-sm);
   cursor: pointer;
   transition:
     border-color 0.18s var(--ease-ink),
@@ -635,6 +634,28 @@ const dragOpacity = computed(() => {
   margin-top: 22px;
   flex-wrap: wrap;
 }
+/* 窄屏主操作吸底：长解析中途也能点提交/下一题；
+   负 bottom 抵掉题卡内边距，让条底与视口底对齐 */
+@media (max-width: 640px) {
+  .q-primary-actions {
+    position: sticky;
+    bottom: -28px;
+    z-index: var(--z-raised);
+    background: var(--bg-card);
+    border-top: 1px solid var(--border);
+    padding-top: 12px;
+    padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px));
+  }
+  .q-primary-actions .btn-accent {
+    flex: 1;
+  }
+}
+@media (max-width: 480px) {
+  .q-primary-actions {
+    bottom: -18px;
+    padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  }
+}
 .q-explanation-toggle,
 .q-secondary-actions {
   margin-top: 12px;
@@ -643,15 +664,17 @@ const dragOpacity = computed(() => {
   color: var(--text-secondary);
 }
 .q-secondary-actions .bookmark-active {
-  color: var(--warning);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+  background: var(--bg-hover);
 }
 .btn-submit {
   padding: 9px 22px;
 }
 .bookmark-active {
-  color: var(--warning);
-  border-color: var(--warning);
-  background: color-mix(in srgb, var(--warning) 10%, transparent);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+  background: var(--bg-hover);
   transition:
     color 0.18s var(--ease-ink),
     border-color 0.18s var(--ease-ink),
@@ -663,7 +686,7 @@ const dragOpacity = computed(() => {
   margin-top: 18px;
 }
 .result-line {
-  font-size: 15px;
+  font-size: var(--text-lg);
   padding: 10px 14px;
   border-left: 3px solid;
 }
@@ -699,17 +722,17 @@ const dragOpacity = computed(() => {
   color: var(--warning);
 }
 .q-review-exp p {
-  font-size: 14px;
+  font-size: var(--text-md);
   line-height: 1.7;
 }
 .exp-section h4 {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   margin-bottom: 4px;
   font-weight: 600;
 }
 .exp-text {
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
   line-height: 1.75;
   max-height: 420px;
@@ -727,10 +750,10 @@ const dragOpacity = computed(() => {
   .q-header {
     flex-wrap: wrap;
     gap: 6px 10px;
-    font-size: 12px;
+    font-size: var(--text-sm);
   }
   .q-stem {
-    font-size: 16px;
+    font-size: var(--text-lg);
   }
   .q-actions {
     gap: 6px;
@@ -738,10 +761,10 @@ const dragOpacity = computed(() => {
   .q-actions .btn,
   .btn-submit {
     padding: 8px 14px;
-    font-size: 13px;
+    font-size: var(--text-base);
   }
   .result-line {
-    font-size: 14px;
+    font-size: var(--text-md);
   }
 }
 
@@ -752,13 +775,13 @@ const dragOpacity = computed(() => {
   gap: 8px;
   margin-top: 18px;
   padding-top: 12px;
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--text-muted);
   letter-spacing: 0.04em;
   user-select: none;
 }
 .swipe-arrow {
-  font-size: 14px;
+  font-size: var(--text-md);
   line-height: 1;
   opacity: 0.6;
   font-family: var(--font-mono);
@@ -805,7 +828,7 @@ const dragOpacity = computed(() => {
 .your-answer {
   display: block;
   margin-top: 4px;
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
 }
 </style>

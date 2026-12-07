@@ -15,34 +15,33 @@ defineProps<{ label: string; value: string | number; sub?: string }>()
   padding: 16px 20px;
   min-width: 100px;
   flex: 1;
-  transition:
-    border-color 0.22s var(--ease-ink),
-    transform 0.22s var(--ease-ink);
-}
-.stat-card:hover {
-  border-color: var(--accent);
-  transform: translateY(-2px);
 }
 .stat-value {
   font-family: var(--font-display);
-  font-size: 30px;
+  font-size: var(--text-stat);
   font-weight: 600;
-  color: var(--accent);
+  color: var(--text-primary);
   line-height: 1.1;
   letter-spacing: 0.5px;
-  transition: color 0.22s var(--ease-ink);
-}
-.stat-card:hover .stat-value {
-  color: var(--accent-hover);
+  overflow-wrap: anywhere;
 }
 .stat-label {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   margin-top: 6px;
 }
 .stat-sub {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   margin-top: 2px;
+}
+/* 窄屏双列卡：数字降一档，不断字 */
+@media (max-width: 480px) {
+  .stat-card {
+    padding: 12px 14px;
+  }
+  .stat-value {
+    font-size: var(--text-2xl);
+  }
 }
 </style>

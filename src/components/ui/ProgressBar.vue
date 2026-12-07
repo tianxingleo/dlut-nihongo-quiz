@@ -124,7 +124,7 @@ function onPointerUp(_e: PointerEvent) {
   right: 0;
   height: 4px;
   background: var(--bg-hover);
-  border-radius: 2px;
+  border-radius: var(--radius-none);
 }
 .progress-bar.dragging {
   cursor: grabbing;
@@ -134,7 +134,7 @@ function onPointerUp(_e: PointerEvent) {
   left: 0;
   height: 4px;
   background: var(--accent);
-  border-radius: 2px;
+  border-radius: var(--radius-none);
   transition: width 0.3s var(--ease-drawer);
   pointer-events: none;
 }
@@ -147,7 +147,7 @@ function onPointerUp(_e: PointerEvent) {
   width: 12px;
   height: 12px;
   margin-left: -6px;
-  border-radius: 50%;
+  border-radius: var(--radius-full);
   background: var(--accent);
   transform: translateY(-50%) scale(1);
   transition:
@@ -172,12 +172,12 @@ function onPointerUp(_e: PointerEvent) {
   background: var(--text-primary);
   color: var(--bg-card);
   padding: 6px 10px;
-  border-radius: 4px;
-  font-size: 12px;
+  border-radius: var(--radius-none);
+  font-size: var(--text-sm);
   font-weight: 600;
   white-space: nowrap;
   pointer-events: none;
-  z-index: 10;
+  z-index: var(--z-raised);
   font-family: var(--font-mono);
 }
 .tip-arrow {
@@ -207,7 +207,7 @@ function onPointerUp(_e: PointerEvent) {
 }
 
 .progress-text {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   white-space: nowrap;
   font-family: var(--font-mono);
@@ -233,7 +233,7 @@ function onPointerUp(_e: PointerEvent) {
     gap: 10px;
   }
   .progress-text {
-    font-size: 12px;
+    font-size: var(--text-sm);
   }
 }
 

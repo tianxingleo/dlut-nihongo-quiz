@@ -16,7 +16,7 @@ const meta = computed(() => {
 })
 </script>
 <template>
-  <section class="profile-card">
+  <section class="ui-card profile-layout">
     <div class="avatar" :data-avatar="profile?.avatar || 'ink-1'" aria-hidden="true">
       {{ initial }}
     </div>
@@ -29,10 +29,8 @@ const meta = computed(() => {
   </section>
 </template>
 <style scoped>
-.profile-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  padding: 20px;
+/* 容器走全局 .ui-card，这里只留横向布局 */
+.profile-layout {
   display: flex;
   gap: 16px;
   align-items: center;
@@ -44,19 +42,19 @@ const meta = computed(() => {
   align-items: center;
   justify-content: center;
   font-family: var(--font-display);
-  font-size: 24px;
-  color: #fff;
-  background: linear-gradient(135deg, #a3382b, #d4836e);
+  font-size: var(--text-stat);
+  color: var(--text-on-image);
+  background: var(--accent);
   flex-shrink: 0;
 }
 .avatar[data-avatar='ink-2'] {
-  background: linear-gradient(135deg, #2d6a4f, #74c69d);
+  background: var(--correct);
 }
 .avatar[data-avatar='ink-3'] {
-  background: linear-gradient(135deg, #34495e, #7fb3d5);
+  background: var(--text-primary);
 }
 .avatar[data-avatar='ink-4'] {
-  background: linear-gradient(135deg, #7d5a29, #d4a020);
+  background: var(--warning);
 }
 .profile-body {
   flex: 1;
@@ -64,22 +62,17 @@ const meta = computed(() => {
 }
 .nickname {
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: var(--text-2xl);
   margin: 0;
 }
 .meta {
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: var(--text-base);
   margin: 4px 0;
 }
 .slogan {
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: var(--text-base);
   margin: 0;
-}
-@media (max-width: 480px) {
-  .profile-card {
-    padding: 16px;
-  }
 }
 </style>

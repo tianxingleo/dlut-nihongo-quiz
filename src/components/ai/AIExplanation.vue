@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { ref, watch, nextTick } from 'vue'
+import UiIcon from '../ui/UiIcon.vue'
+import { ref, toRef, watch, nextTick } from 'vue'
+import { useOverlay } from '../../composables/useOverlay'
 import { useAI } from '../../composables/useAI'
 import type { AIExplanationRequest } from '../../types/ai'
 
@@ -17,6 +19,13 @@ const { isLoading, currentResponse, error, explainQuestion, clearError, aiEnable
 const responseContainer = ref<HTMLDivElement | null>(null)
 const hasStarted = ref(false)
 const isNearBottom = ref(true)
+
+// Esc 关闭、焦点移入 / 归还、背景滚动锁定走通用逻辑
+const panel = ref<HTMLElement>()
+useOverlay(toRef(props, 'visible'), {
+  panel,
+  onClose: () => handleClose(),
+})
 
 /** 判断滚动容器是否在底部附近（80px 容差） */
 function checkNearBottom() {
@@ -66,10 +75,12 @@ function handleRetry() {
   <Teleport to="body">
     <Transition name="modal-fade">
       <div v-if="visible" class="ai-overlay" @click.self="handleClose">
-        <div class="ai-modal">
+        <div ref="panel" class="ai-modal" role="dialog" aria-modal="true" aria-label="AI 详细解析">
           <div class="ai-header">
             <h3>AI 详细解析</h3>
-            <button class="close-btn" @click="handleClose">&times;</button>
+            <button class="close-btn" @click="handleClose">
+              <UiIcon name="close" :size="12" />
+            </button>
           </div>
 
           <div class="ai-content" ref="responseContainer" @scroll="checkNearBottom">
@@ -128,8 +139,8 @@ function formatResponse(text: string): string {
 .ai-overlay {
   position: fixed;
   inset: 0;
-  z-index: 10000;
-  background: rgba(0, 0, 0, 0.5);
+  z-index: var(--z-modal);
+  background: var(--overlay);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -156,7 +167,7 @@ function formatResponse(text: string): string {
 
 .ai-header h3 {
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: var(--text-lg);
   font-weight: 600;
   margin: 0;
 }
@@ -164,7 +175,7 @@ function formatResponse(text: string): string {
 .close-btn {
   background: none;
   border: none;
-  font-size: 24px;
+  font-size: var(--text-stat);
   color: var(--text-muted);
   cursor: pointer;
   padding: 0;
@@ -197,7 +208,7 @@ function formatResponse(text: string): string {
   height: 20px;
   border: 2px solid var(--border);
   border-top-color: var(--accent);
-  border-radius: 50%;
+  border-radius: var(--radius-full);
   animation: spin 1s linear infinite;
 }
 
@@ -218,7 +229,7 @@ function formatResponse(text: string): string {
 }
 
 .ai-response {
-  font-size: 14px;
+  font-size: var(--text-md);
   line-height: 1.8;
   color: var(--text-primary);
 }
@@ -235,7 +246,7 @@ function formatResponse(text: string): string {
 
 .ai-response :deep(code) {
   font-family: var(--font-mono);
-  font-size: 13px;
+  font-size: var(--text-base);
   padding: 2px 6px;
   background: var(--bg-hover);
   border: 1px solid var(--border);
@@ -245,7 +256,7 @@ function formatResponse(text: string): string {
   width: 100%;
   border-collapse: collapse;
   margin: 12px 0;
-  font-size: 13px;
+  font-size: var(--text-base);
 }
 
 .ai-response :deep(th),
@@ -280,7 +291,7 @@ function formatResponse(text: string): string {
   padding: 12px;
   overflow-x: auto;
   font-family: var(--font-mono);
-  font-size: 13px;
+  font-size: var(--text-base);
   margin: 8px 0;
 }
 
@@ -300,7 +311,7 @@ function formatResponse(text: string): string {
   width: 6px;
   height: 6px;
   background: var(--accent);
-  border-radius: 50%;
+  border-radius: var(--radius-full);
   animation: bounce 1.4s infinite ease-in-out;
 }
 
@@ -330,7 +341,7 @@ function formatResponse(text: string): string {
 }
 
 .ai-not-enabled .hint {
-  font-size: 13px;
+  font-size: var(--text-base);
   margin-top: 8px;
 }
 
@@ -343,7 +354,7 @@ function formatResponse(text: string): string {
 }
 
 .ai-note {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 

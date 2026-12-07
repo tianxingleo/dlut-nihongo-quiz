@@ -157,12 +157,12 @@ function printPaper() {
   color: var(--text-primary);
   background: var(--bg-card);
   border: 1px solid var(--border);
-  border-radius: 16px;
-  box-shadow: 0 20px 60px #0003;
+  border-radius: var(--radius-none);
+  box-shadow: var(--shadow-float);
 }
 
 .paper-dialog::backdrop {
-  background: #1119;
+  background: var(--overlay);
 }
 
 .dialog-header,
@@ -219,7 +219,7 @@ fieldset {
   width: 100%;
   padding: 8px;
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: var(--radius-none);
   font: inherit;
   color: inherit;
   background: var(--bg-card);
@@ -229,7 +229,7 @@ fieldset {
   margin: 0;
   padding: 8px 10px;
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: var(--radius-none);
 }
 
 .paper-preview iframe {
@@ -237,7 +237,7 @@ fieldset {
   height: clamp(245px, 52dvh, 530px);
   margin-top: 6px;
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: var(--radius-none);
   background: white;
 }
 
@@ -265,7 +265,7 @@ fieldset {
   border: 0;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
   .dialog-content {
     grid-template-columns: 1fr;
   }

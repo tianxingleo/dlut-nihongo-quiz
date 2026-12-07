@@ -28,7 +28,7 @@ const { toasts, removeToast } = useToast()
   bottom: 24px;
   left: 50%;
   transform: translateX(-50%);
-  z-index: 11000;
+  z-index: var(--z-toast);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -37,15 +37,15 @@ const { toasts, removeToast } = useToast()
 }
 .toast-item {
   padding: 10px 20px;
-  font-size: 14px;
-  color: #fff;
+  font-size: var(--text-md);
+  color: var(--bg);
   background: var(--text-primary);
   border: 1px solid var(--border);
   cursor: pointer;
   pointer-events: auto;
   max-width: 360px;
   text-align: center;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--shadow-float);
 }
 .toast-success {
   background: var(--correct);

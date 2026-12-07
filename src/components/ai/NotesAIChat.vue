@@ -101,7 +101,7 @@ const displayMessages = computed<ChatPanelMessage[]>(() => {
   if (savedSelection.value && conversationHistory.value.length > 0) {
     messages.push({
       role: 'user',
-      content: `📌 选中内容：「${savedSelection.value.text}」`,
+      content: `选中内容：「${savedSelection.value.text}」`,
       isContext: true,
     })
   }
@@ -267,13 +267,13 @@ function handleClear() {
 }
 
 .preview-label {
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--text-muted);
   margin-bottom: 4px;
 }
 
 .preview-text {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-primary);
   line-height: 1.5;
   max-height: 60px;
@@ -298,15 +298,18 @@ function handleClear() {
   background: var(--bg);
   border: 1px solid var(--border);
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: var(--text-base);
   cursor: pointer;
-  transition: all 0.18s var(--ease-ink);
+  transition:
+    background 0.18s var(--ease-ink),
+    color 0.18s var(--ease-ink),
+    border-color 0.18s var(--ease-ink);
   font-family: inherit;
 }
 
 .quick-btn:hover {
   background: var(--accent);
-  color: #fff;
+  color: var(--text-on-accent);
   border-color: var(--accent);
 }
 

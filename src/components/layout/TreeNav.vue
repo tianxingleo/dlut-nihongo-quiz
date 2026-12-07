@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import UiIcon from '../ui/UiIcon.vue'
 import { ref, watch } from 'vue'
 import type { TreeNode } from '../../config/courseTree'
 import type { Category } from '../../types/question'
@@ -98,7 +99,9 @@ function shouldRender(n: TreeNode): boolean {
           @click="toggle(n.key)"
           :aria-expanded="expanded.has(n.key)"
         >
-          <span class="tree-caret" :class="{ open: expanded.has(n.key) }">▶</span>
+          <span class="tree-caret" :class="{ open: expanded.has(n.key) }"
+            ><UiIcon name="caret" :size="10"
+          /></span>
           <span v-if="n.icon" class="tree-icon">{{ n.icon }}</span>
           <span class="tree-label">{{ n.label }}</span>
         </button>
@@ -146,10 +149,10 @@ function shouldRender(n: TreeNode): boolean {
   background: transparent;
   color: var(--text-primary);
   font-family: inherit;
-  font-size: 14px;
+  font-size: var(--text-md);
   text-align: left;
   cursor: pointer;
-  border-radius: 3px;
+  border-radius: var(--radius-none);
   transition:
     background 0.15s var(--ease-ink),
     color 0.15s var(--ease-ink);
@@ -161,7 +164,7 @@ function shouldRender(n: TreeNode): boolean {
   display: inline-block;
   width: 12px;
   color: var(--text-muted);
-  font-size: 10px;
+  font-size: var(--text-xs);
   transition: transform 0.15s var(--ease-ink);
   flex-shrink: 0;
 }
@@ -177,10 +180,10 @@ function shouldRender(n: TreeNode): boolean {
   justify-content: center;
   width: 18px;
   height: 18px;
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--text-muted);
   background: var(--bg-hover);
-  border-radius: 3px;
+  border-radius: var(--radius-none);
   flex-shrink: 0;
 }
 .tree-label {

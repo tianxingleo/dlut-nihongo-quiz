@@ -1,5 +1,6 @@
 /** * 文字选中浮动工具栏 - 选中文字后显示AI图标，点击可呼出AI对话 */
 <script setup lang="ts">
+import UiIcon from '../ui/UiIcon.vue'
 import { computed } from 'vue'
 import type { TextSelection } from '../../composables/useTextSelection'
 
@@ -95,11 +96,11 @@ function handleExplain(e: Event) {
         <div class="toolbar-preview">{{ textPreview }}</div>
         <div class="toolbar-actions">
           <button class="toolbar-btn" @click="handleExplain" title="AI 解释选中内容">
-            <span class="btn-icon">✦</span>
+            <span class="btn-icon"><UiIcon name="spark" /></span>
             <span class="btn-text">解释</span>
           </button>
           <button class="toolbar-btn" @click="handleAskAI" title="向 AI 提问">
-            <span class="btn-icon">💬</span>
+            <span class="btn-icon"><UiIcon name="chat" /></span>
             <span class="btn-text">问答</span>
           </button>
         </div>
@@ -111,20 +112,20 @@ function handleExplain(e: Event) {
 <style scoped>
 .text-selection-toolbar {
   position: absolute;
-  z-index: 9999;
+  z-index: var(--z-popover);
   animation: toolbar-appear 0.15s var(--ease-ink);
 }
 
 .toolbar-content {
   background: var(--bg-card);
   border: 1px solid var(--accent);
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--shadow-float);
   padding: 6px 10px;
   min-width: 160px;
 }
 
 .toolbar-preview {
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--text-muted);
   margin-bottom: 6px;
   padding-bottom: 4px;
@@ -148,16 +149,19 @@ function handleExplain(e: Event) {
   background: var(--bg);
   border: 1px solid var(--border);
   color: var(--text-primary);
-  font-size: 12px;
+  font-size: var(--text-sm);
   cursor: pointer;
-  transition: all 0.15s var(--ease-ink);
+  transition:
+    background 0.15s var(--ease-ink),
+    color 0.15s var(--ease-ink),
+    border-color 0.15s var(--ease-ink);
   font-family: inherit;
   white-space: nowrap;
 }
 
 .toolbar-btn:hover {
   background: var(--accent);
-  color: #fff;
+  color: var(--text-on-accent);
   border-color: var(--accent);
 }
 
@@ -166,7 +170,7 @@ function handleExplain(e: Event) {
 }
 
 .btn-icon {
-  font-size: 13px;
+  font-size: var(--text-base);
 }
 
 .btn-text {
@@ -210,7 +214,7 @@ function handleExplain(e: Event) {
 
   .toolbar-btn {
     padding: 6px 8px;
-    font-size: 11px;
+    font-size: var(--text-xs);
   }
 }
 </style>

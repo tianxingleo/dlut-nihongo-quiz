@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import UiIcon from '../ui/UiIcon.vue'
 import { ref, computed } from 'vue'
 
 type Status = 'correct' | 'wrong' | 'draft' | 'unanswered'
@@ -65,7 +66,9 @@ function goToPage(page: number) {
       :title="isExpanded ? '收起题号网格' : '展开题号网格'"
       @click="toggleExpand"
     >
-      <span class="expand-icon" :class="{ rotated: isExpanded }" aria-hidden="true">▦</span>
+      <span class="expand-icon" :class="{ rotated: isExpanded }" aria-hidden="true"
+        ><UiIcon name="grid"
+      /></span>
       <span class="expand-text">题目列表</span>
       <span class="expand-pos">
         <span class="cur">{{ currentIndex + 1 }}</span>
@@ -146,7 +149,7 @@ function goToPage(page: number) {
   border: 1px solid var(--border);
   background: var(--bg-card);
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: var(--text-sm);
   transition:
     border-color 0.22s var(--ease-ink),
     color 0.22s var(--ease-ink),
@@ -158,7 +161,7 @@ function goToPage(page: number) {
   color: var(--accent);
 }
 .expand-icon {
-  font-size: 13px;
+  font-size: var(--text-base);
   line-height: 1;
   transition: transform 0.22s;
 }
@@ -171,7 +174,7 @@ function goToPage(page: number) {
 .expand-pos {
   font-family: var(--font-mono);
   font-weight: 600;
-  font-size: 12px;
+  font-size: var(--text-sm);
   padding-left: 6px;
   margin-left: 2px;
   border-left: 1px solid var(--border);
@@ -191,9 +194,9 @@ function goToPage(page: number) {
   right: 0;
   background: var(--bg-card);
   border: 1px solid var(--border);
-  box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.18);
+  box-shadow: var(--shadow-float);
   padding: 12px 12px 10px;
-  z-index: 20;
+  z-index: var(--z-dropdown);
   max-height: min(60vh, 460px);
   overflow-y: auto;
 }
@@ -202,7 +205,7 @@ function goToPage(page: number) {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
   margin-bottom: 10px;
   flex-wrap: wrap;
@@ -214,7 +217,7 @@ function goToPage(page: number) {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .legend {
   display: inline-flex;
@@ -226,7 +229,7 @@ function goToPage(page: number) {
   display: inline-block;
   width: 9px;
   height: 9px;
-  border-radius: 2px;
+  border-radius: var(--radius-none);
 }
 .dot.s-correct {
   background: var(--correct);
@@ -262,7 +265,7 @@ function goToPage(page: number) {
   border: 1px solid var(--border);
   background: var(--bg-card);
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: var(--text-md);
   cursor: pointer;
   transition:
     border-color 0.18s var(--ease-ink),
@@ -277,7 +280,7 @@ function goToPage(page: number) {
   cursor: not-allowed;
 }
 .page-info {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   font-family: var(--font-mono);
 }
@@ -292,7 +295,7 @@ function goToPage(page: number) {
   background: var(--bg-card);
   color: var(--text-muted);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-sm);
   font-weight: 500;
   padding: 2px;
   transition:
@@ -305,7 +308,7 @@ function goToPage(page: number) {
   transform: scale(1.1);
   border-color: var(--accent);
   color: var(--accent);
-  z-index: 1;
+  z-index: var(--z-base);
 }
 .gnum {
   line-height: 1;
@@ -314,7 +317,7 @@ function goToPage(page: number) {
   position: absolute;
   top: 0;
   right: 2px;
-  font-size: 8px;
+  font-size: var(--text-xs);
   line-height: 1;
   opacity: 0.85;
 }
@@ -361,17 +364,17 @@ function goToPage(page: number) {
   .expand-btn {
     height: 28px;
     padding: 4px 10px 4px 8px;
-    font-size: 11px;
+    font-size: var(--text-xs);
   }
   .grid {
     grid-template-columns: repeat(8, minmax(0, 1fr));
     gap: 3px;
   }
   .gcell {
-    font-size: 11px;
+    font-size: var(--text-xs);
   }
   .gmark {
-    font-size: 7px;
+    font-size: var(--text-xs);
   }
 }
 </style>

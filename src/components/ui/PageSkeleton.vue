@@ -90,7 +90,7 @@ defineProps<{
   );
   background-size: 200% 100%;
   animation: shimmer 1.5s ease-in-out infinite;
-  border-radius: 2px;
+  border-radius: var(--radius-none);
 }
 
 .sk-line {
@@ -136,7 +136,7 @@ defineProps<{
   );
   background-size: 200% 100%;
   animation: shimmer 1.5s ease-in-out infinite;
-  border-radius: 2px;
+  border-radius: var(--radius-none);
 }
 
 /* Stem */
@@ -164,21 +164,21 @@ defineProps<{
 .sk-opt-label {
   width: 28px;
   height: 28px;
-  border-radius: 2px;
+  border-radius: var(--radius-none);
   flex-shrink: 0;
 }
 
 .sk-opt-text {
   flex: 1;
   height: 14px;
-  border-radius: 2px;
+  border-radius: var(--radius-none);
 }
 
 /* Submit button */
 .sk-submit {
   width: 120px;
   height: 40px;
-  border-radius: 2px;
+  border-radius: var(--radius-none);
 }
 
 /* Card skeleton */
@@ -210,7 +210,7 @@ defineProps<{
 .sk-btn {
   width: 100px;
   height: 36px;
-  border-radius: 2px;
+  border-radius: var(--radius-none);
 }
 
 /* List skeleton */
@@ -231,7 +231,7 @@ defineProps<{
 .sk-circle {
   width: 36px;
   height: 36px;
-  border-radius: 50%;
+  border-radius: var(--radius-full);
   flex-shrink: 0;
 }
 

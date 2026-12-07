@@ -13,12 +13,12 @@ const weeks = computed(() => {
 })
 </script>
 <template>
-  <section class="heatmap-card">
-    <header class="card-header">
+  <section class="ui-card">
+    <header class="ui-card-header">
       <h2>学习足迹</h2>
       <span class="hint">最近 12 周 · 本年度已学习 {{ activeDays }} 天</span>
     </header>
-    <div v-if="!days.length" class="empty-hint">暂无学习记录，开始第一次练习后这里会点亮。</div>
+    <div v-if="!days.length" class="ui-empty-hint">暂无学习记录，开始第一次练习后这里会点亮。</div>
     <div v-else class="heatmap-weeks">
       <div v-for="(week, i) in weeks" :key="i" class="heatmap-week">
         <span
@@ -40,31 +40,7 @@ const weeks = computed(() => {
   </section>
 </template>
 <style scoped>
-.heatmap-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  padding: 20px;
-}
-.card-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 12px;
-}
-.card-header h2 {
-  font-size: 16px;
-  margin: 0;
-}
-.hint {
-  font-size: 12px;
-  color: var(--text-muted);
-}
-.empty-hint {
-  color: var(--text-secondary);
-  font-size: 14px;
-  padding: 12px 0;
-}
+/* 卡片、卡片头与空状态走全局 .ui-card / .ui-card-header / .ui-empty-hint */
 .heatmap-weeks {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
@@ -82,20 +58,20 @@ const weeks = computed(() => {
   border: 1px solid var(--border);
 }
 .cell.level-1 {
-  background: rgba(74, 222, 128, 0.35);
+  background: color-mix(in srgb, var(--accent) 30%, transparent);
 }
 .cell.level-2 {
-  background: rgba(74, 222, 128, 0.65);
+  background: color-mix(in srgb, var(--accent) 55%, transparent);
 }
 .cell.level-3 {
-  background: rgba(34, 197, 94, 0.95);
+  background: color-mix(in srgb, var(--accent) 85%, transparent);
 }
 .legend {
   display: flex;
   align-items: center;
   justify-content: flex-end;
   gap: 8px;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   margin-top: 12px;
 }

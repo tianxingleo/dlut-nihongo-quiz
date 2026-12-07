@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import UiIcon from '../ui/UiIcon.vue'
 import { ref, watch, nextTick, onUnmounted } from 'vue'
 import { searchCatalog } from '../../features/question-bank/questionCatalog'
 import { useHiddenSite } from '../../composables/useHiddenSite'
@@ -120,7 +121,7 @@ function highlightMatch(text: string, kw: string): string {
       @keydown.stop="handleKeydown"
     >
       <div class="search-input-wrap">
-        <span class="search-icon">⌕</span>
+        <span class="search-icon"><UiIcon name="search" :size="18" /></span>
         <input
           ref="inputRef"
           v-model="keyword"
@@ -142,7 +143,9 @@ function highlightMatch(text: string, kw: string): string {
         >
           {{ scopeAll ? '全库' : scopeLabel() }}
         </button>
-        <button class="search-close-btn" aria-label="关闭搜索" @click="emit('close')">✕</button>
+        <button class="search-close-btn" aria-label="关闭搜索" @click="emit('close')">
+          <UiIcon name="close" :size="12" />
+        </button>
       </div>
       <label class="search-options"
         ><input v-model="includeExplanations" type="checkbox" /> 同时搜索解析</label
@@ -187,8 +190,8 @@ function highlightMatch(text: string, kw: string): string {
 .search-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.35);
-  z-index: 1000;
+  background: var(--overlay);
+  z-index: var(--z-search);
   display: flex;
   justify-content: center;
   padding-top: 80px;
@@ -213,7 +216,7 @@ function highlightMatch(text: string, kw: string): string {
   border: 1px solid var(--border);
   display: flex;
   flex-direction: column;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--shadow-float);
   align-self: flex-start;
 }
 
@@ -226,7 +229,7 @@ function highlightMatch(text: string, kw: string): string {
 }
 
 .search-icon {
-  font-size: 20px;
+  font-size: var(--text-xl);
   color: var(--text-muted);
   flex-shrink: 0;
   line-height: 1;
@@ -236,7 +239,7 @@ function highlightMatch(text: string, kw: string): string {
   flex: 1;
   border: none;
   background: transparent;
-  font-size: 15px;
+  font-size: var(--text-lg);
   color: var(--text-primary);
   font-family: var(--font-body);
   outline: none;
@@ -250,7 +253,7 @@ function highlightMatch(text: string, kw: string): string {
   background: none;
   border: none;
   color: var(--text-muted);
-  font-size: 14px;
+  font-size: var(--text-md);
   padding: 4px;
   cursor: pointer;
   flex-shrink: 0;
@@ -265,7 +268,7 @@ function highlightMatch(text: string, kw: string): string {
   background: var(--bg-hover);
   border: 1px solid var(--border);
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: var(--text-sm);
   font-family: var(--font-body);
   padding: 4px 10px;
   cursor: pointer;
@@ -285,7 +288,7 @@ function highlightMatch(text: string, kw: string): string {
 .search-scope-btn.active {
   background: var(--accent);
   border-color: var(--accent);
-  color: #fff;
+  color: var(--text-on-accent);
 }
 
 .search-body {
@@ -319,7 +322,7 @@ function highlightMatch(text: string, kw: string): string {
 
 .sr-id {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--accent);
   font-weight: 600;
   white-space: nowrap;
@@ -335,14 +338,14 @@ function highlightMatch(text: string, kw: string): string {
 }
 
 .sr-group {
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--text-muted);
   letter-spacing: 1px;
   text-transform: uppercase;
 }
 
 .sr-stem {
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-primary);
   line-height: 1.5;
   overflow: hidden;
@@ -359,6 +362,6 @@ function highlightMatch(text: string, kw: string): string {
   text-align: center;
   padding: 48px 20px;
   color: var(--text-muted);
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 </style>

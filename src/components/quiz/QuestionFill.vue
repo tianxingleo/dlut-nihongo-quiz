@@ -109,7 +109,7 @@ function submitFillOnEnter(event: KeyboardEvent) {
   border: 1px solid var(--border);
   background: var(--bg-card);
   color: var(--text-primary);
-  font-size: 16px;
+  font-size: var(--text-lg);
   transition:
     border-color 0.18s var(--ease-ink),
     box-shadow 0.18s var(--ease-ink);

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import UiIcon from '../ui/UiIcon.vue'
 import { computed } from 'vue'
 import type { Question } from '../../types/question'
 import { UI } from '../../constants'
@@ -73,8 +74,12 @@ function handleSelect(key: string) {
       <span class="opt-key">{{ optionLabels[i] }}</span>
       <span v-if="technicalQuestion" class="opt-text" v-html="renderContent(opt.text)" />
       <span v-else class="opt-text">{{ opt.text }}</span>
-      <span v-if="isCorrectOption(opt.key)" class="opt-icon c" aria-hidden="true">&#10003;</span>
-      <span v-if="isWrongOption(opt.key)" class="opt-icon w" aria-hidden="true">&#10007;</span>
+      <span v-if="isCorrectOption(opt.key)" class="opt-icon c" aria-hidden="true"
+        ><UiIcon name="check"
+      /></span>
+      <span v-if="isWrongOption(opt.key)" class="opt-icon w" aria-hidden="true"
+        ><UiIcon name="cross"
+      /></span>
       <span v-if="isMissedOption(opt.key)" class="opt-icon m" aria-hidden="true">&middot;</span>
     </button>
   </div>
@@ -101,7 +106,7 @@ function handleSelect(key: string) {
     color 0.18s var(--ease-ink),
     transform 0.18s var(--ease-ink);
   text-align: left;
-  font-size: 15px;
+  font-size: var(--text-lg);
   color: var(--text-primary);
   border-left: 3px solid transparent;
 }
@@ -136,7 +141,7 @@ function handleSelect(key: string) {
   align-items: center;
   justify-content: center;
   font-weight: 600;
-  font-size: 12px;
+  font-size: var(--text-sm);
   flex-shrink: 0;
   color: var(--text-muted);
   border: 1px solid var(--border);
@@ -169,7 +174,7 @@ function handleSelect(key: string) {
 }
 .opt-icon {
   font-weight: 700;
-  font-size: 15px;
+  font-size: var(--text-lg);
   min-width: 20px;
   text-align: center;
 }
@@ -181,14 +186,14 @@ function handleSelect(key: string) {
 }
 .opt-icon.m {
   color: var(--warning);
-  font-size: 20px;
+  font-size: var(--text-xl);
 }
 
 @media (max-width: 480px) {
   .opt-btn {
     padding: 10px 12px;
     gap: 10px;
-    font-size: 14px;
+    font-size: var(--text-md);
   }
 }
 </style>

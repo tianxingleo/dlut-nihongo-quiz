@@ -19,7 +19,7 @@ defineEmits<{ click: [tag: string] }>()
 .tag-badge {
   display: inline-block;
   padding: 4px 12px;
-  font-size: 13px;
+  font-size: var(--text-base);
   background: var(--bg-hover);
   color: var(--text-secondary);
   margin: 2px 4px 2px 0;
@@ -36,14 +36,14 @@ defineEmits<{ click: [tag: string] }>()
 }
 .tag-badge.active {
   background: var(--accent);
-  color: #fff;
+  color: var(--text-on-accent);
 }
 .tag-badge.clickable {
   cursor: pointer;
 }
 .tag-badge.clickable:hover {
   background: var(--accent);
-  color: #fff;
+  color: var(--text-on-accent);
   border-color: var(--accent);
   transform: translateY(-1px);
 }

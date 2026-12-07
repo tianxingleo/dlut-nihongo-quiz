@@ -99,12 +99,12 @@ function isActive(id: string) {
 </template>
 <style scoped>
 .grammar-toc {
-  font-size: 13px;
+  font-size: var(--text-base);
   padding-right: 4px;
 }
 .toc-header {
   font-family: var(--font-display);
-  font-size: 11px;
+  font-size: var(--text-xs);
   font-weight: 600;
   letter-spacing: 2px;
   color: var(--text-muted);
@@ -144,7 +144,7 @@ function isActive(id: string) {
   cursor: pointer;
   padding: 0;
   margin-right: 2px;
-  font-size: 10px;
+  font-size: var(--text-xs);
   line-height: 1;
   transition: color 0.12s;
 }
@@ -172,7 +172,7 @@ function isActive(id: string) {
   border: none;
   color: var(--text-secondary);
   font-family: inherit;
-  font-size: 13px;
+  font-size: var(--text-base);
   line-height: 1.5;
   padding: 5px 12px;
   cursor: pointer;
@@ -207,7 +207,7 @@ function isActive(id: string) {
   max-height: 0;
 }
 .toc-item.level-3 > .toc-link {
-  font-size: 12px;
+  font-size: var(--text-sm);
   padding-left: 24px;
   color: var(--text-muted);
 }
@@ -215,7 +215,7 @@ function isActive(id: string) {
   color: var(--accent);
 }
 
-@media (max-width: 959px) {
+@media (max-width: 960px) {
   .grammar-toc {
     display: none;
   }

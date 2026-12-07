@@ -25,7 +25,7 @@ async function handleSync() {
 }
 </script>
 <template>
-  <section class="sync-card">
+  <section class="ui-card sync-layout">
     <div class="sync-status">
       <span class="status-dot" :class="dotClass" aria-hidden="true" />
       <div class="sync-body">
@@ -45,10 +45,8 @@ async function handleSync() {
   </section>
 </template>
 <style scoped>
-.sync-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  padding: 16px 20px;
+/* 容器走全局 .ui-card，这里只留横向布局 */
+.sync-layout {
   display: flex;
   gap: 12px;
   align-items: center;
@@ -64,7 +62,7 @@ async function handleSync() {
 .status-dot {
   width: 10px;
   height: 10px;
-  border-radius: 50%;
+  border-radius: var(--radius-full);
   background: var(--text-muted);
   flex-shrink: 0;
 }
@@ -79,11 +77,11 @@ async function handleSync() {
 }
 .sync-text {
   margin: 0;
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 .sync-sub {
   margin: 2px 0 0;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 .sync-actions {

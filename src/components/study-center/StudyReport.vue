@@ -9,12 +9,12 @@ const maxCount = computed(() =>
 )
 </script>
 <template>
-  <section class="report-card">
-    <header class="card-header">
+  <section class="ui-card">
+    <header class="ui-card-header">
       <h2>学习周报</h2>
       <span class="hint">本地规则生成</span>
     </header>
-    <div v-if="!report || report.weekAttempts === 0" class="empty-hint">
+    <div v-if="!report || report.weekAttempts === 0" class="ui-empty-hint">
       本周还没有学习记录，完成一次练习后即可生成周报。
     </div>
     <div v-else>
@@ -63,30 +63,7 @@ const maxCount = computed(() =>
   </section>
 </template>
 <style scoped>
-.report-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  padding: 20px;
-}
-.card-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  margin-bottom: 12px;
-}
-.card-header h2 {
-  font-size: 16px;
-  margin: 0;
-}
-.hint {
-  font-size: 12px;
-  color: var(--text-muted);
-}
-.empty-hint {
-  color: var(--text-secondary);
-  font-size: 14px;
-  padding: 8px 0;
-}
+/* 卡片、卡片头与空状态走全局 .ui-card / .ui-card-header / .ui-empty-hint */
 .report-nums {
   display: flex;
   gap: 16px;
@@ -98,21 +75,21 @@ const maxCount = computed(() =>
 }
 .num {
   font-family: var(--font-display);
-  font-size: 26px;
-  color: var(--accent);
+  font-size: var(--text-stat);
+  color: var(--text-primary);
 }
 .num small {
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 .lbl {
   display: block;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
   margin-top: 2px;
 }
 .delta {
   display: block;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   margin-top: 4px;
 }
@@ -138,20 +115,20 @@ const maxCount = computed(() =>
 }
 .bar-label {
   display: block;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
   margin-top: 6px;
 }
 .bar-count {
   display: block;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 .share {
   margin-top: 16px;
 }
 .share h3 {
-  font-size: 14px;
+  font-size: var(--text-md);
   margin: 0 0 8px;
 }
 .share-row {
@@ -159,7 +136,7 @@ const maxCount = computed(() =>
   gap: 8px;
   align-items: center;
   margin-bottom: 6px;
-  font-size: 13px;
+  font-size: var(--text-base);
 }
 .share-name {
   width: 96px;
@@ -181,11 +158,11 @@ const maxCount = computed(() =>
   width: 40px;
   text-align: right;
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: var(--text-sm);
 }
 .summary {
   margin: 12px 0 0;
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   line-height: 1.6;
 }

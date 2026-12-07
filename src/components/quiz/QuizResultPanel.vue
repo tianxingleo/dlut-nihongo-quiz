@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { computed } from 'vue'
+
 export interface WrongQuestionItem {
   id: string
   stem: string
@@ -6,12 +8,18 @@ export interface WrongQuestionItem {
   selectedKey: string
 }
 
-defineProps<{
+const props = defineProps<{
   correctCount: number
   total: number
   wrongCount: number
   wrongQuestions: WrongQuestionItem[]
 }>()
+
+// 结算百分比按分数区间着色，与统计页表格同一套语义，不再永远朱红
+const pct = computed(() =>
+  props.total > 0 ? Math.round((props.correctCount / props.total) * 100) : 0,
+)
+const pctClass = computed(() => (pct.value >= 70 ? 'good' : pct.value >= 40 ? 'warn' : 'bad'))
 
 const emit = defineEmits<{
   restart: []
@@ -26,7 +34,7 @@ const emit = defineEmits<{
   <div class="finish-page" aria-live="polite">
     <h2>本轮完成</h2>
     <div class="finish-stat">
-      <span class="finish-pct">{{ Math.round((correctCount / total) * 100) }}%</span>
+      <span class="finish-pct" :class="pctClass">{{ pct }}%</span>
       <span class="finish-label">正确率</span>
     </div>
     <div class="finish-details">
@@ -70,7 +78,7 @@ const emit = defineEmits<{
 }
 .finish-page h2 {
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: var(--text-2xl);
   font-weight: 700;
   margin-bottom: 24px;
   animation: fade-down 0.45s var(--ease-page) both;
@@ -83,21 +91,29 @@ const emit = defineEmits<{
 }
 .finish-pct {
   font-family: var(--font-display);
-  font-size: 80px;
+  font-size: var(--text-giant);
   font-weight: 700;
-  color: var(--accent);
   display: block;
   line-height: 1;
 }
+.finish-pct.good {
+  color: var(--correct);
+}
+.finish-pct.warn {
+  color: var(--warning);
+}
+.finish-pct.bad {
+  color: var(--wrong);
+}
 .finish-label {
-  font-size: 16px;
+  font-size: var(--text-lg);
   color: var(--text-secondary);
   display: block;
   margin-top: 8px;
 }
 .finish-details {
   margin-bottom: 32px;
-  font-size: 15px;
+  font-size: var(--text-lg);
   color: var(--text-secondary);
   animation: fade-up 0.5s var(--ease-brush) both;
   animation-delay: 0.22s;
@@ -123,7 +139,7 @@ const emit = defineEmits<{
 }
 .wrong-review h3 {
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: var(--text-lg);
   font-weight: 600;
   margin-bottom: 16px;
   letter-spacing: 1px;
@@ -142,11 +158,11 @@ const emit = defineEmits<{
   padding: 10px 14px;
   border: 1px solid var(--border);
   background: var(--bg-card);
-  font-size: 13px;
+  font-size: var(--text-base);
 }
 .wrong-id {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--accent);
   font-weight: 600;
   flex-shrink: 0;
@@ -166,17 +182,17 @@ const emit = defineEmits<{
   gap: 4px;
   flex-shrink: 0;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-sm);
 }
 .wk-selected {
-  color: #c0392b;
+  color: var(--wrong);
   font-weight: 600;
 }
 .wk-arrow {
   color: var(--text-muted);
 }
 .wk-correct {
-  color: #27ae60;
+  color: var(--correct);
   font-weight: 600;
 }
 
@@ -185,17 +201,14 @@ const emit = defineEmits<{
     padding: 48px 16px;
   }
   .finish-page h2 {
-    font-size: 20px;
-  }
-  .finish-pct {
-    font-size: 56px;
+    font-size: var(--text-xl);
   }
   .finish-details {
-    font-size: 14px;
+    font-size: var(--text-md);
   }
   .finish-actions .btn {
     padding: 8px 16px;
-    font-size: 13px;
+    font-size: var(--text-base);
   }
 }
 </style>

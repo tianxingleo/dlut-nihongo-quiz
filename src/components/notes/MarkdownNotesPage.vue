@@ -237,7 +237,7 @@ const computedSubtitle = computed(() => {
           @click="toggleFurigana"
         >
           <span v-if="isFuriganaLoading" class="loading-spinner" />
-          <span v-else>{{ furiganaEnabled ? '假名 ✓' : '假名' }}</span>
+          <span v-else>{{ furiganaEnabled ? '假名·开' : '假名·关' }}</span>
         </button>
       </div>
       <p class="subtitle">{{ computedSubtitle }}</p>
@@ -291,7 +291,7 @@ const computedSubtitle = computed(() => {
 </template>
 <style scoped>
 .notes-page {
-  max-width: 1100px;
+  max-width: var(--container);
   margin: 0 auto;
 }
 .notes-header {
@@ -305,12 +305,12 @@ const computedSubtitle = computed(() => {
 }
 h1 {
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: var(--text-2xl);
   font-weight: 700;
   letter-spacing: 1px;
 }
 .meta-chip {
-  font-size: 12px;
+  font-size: var(--text-sm);
   font-family: var(--font-mono);
   color: var(--accent);
   border: 1px solid var(--accent);
@@ -323,14 +323,17 @@ h1 {
   align-items: center;
   gap: 4px;
   padding: 4px 10px;
-  font-size: 12px;
+  font-size: var(--text-sm);
   font-family: var(--font-body);
   color: var(--text-secondary);
   background: var(--bg-card);
   border: 1px solid var(--border);
-  border-radius: 4px;
+  border-radius: var(--radius-none);
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
   margin-left: auto;
 }
 .furigana-toggle:hover:not(:disabled) {
@@ -353,7 +356,7 @@ h1 {
   height: 12px;
   border: 2px solid var(--border);
   border-top-color: var(--accent);
-  border-radius: 50%;
+  border-radius: var(--radius-full);
   animation: spin 0.8s linear infinite;
 }
 @keyframes spin {
@@ -362,7 +365,7 @@ h1 {
   }
 }
 .subtitle {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   margin-top: 4px;
 }
@@ -372,7 +375,7 @@ h1 {
   margin-bottom: 16px;
   align-items: center;
   gap: 10px;
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
 }
 .mobile-lesson-switcher select {
@@ -382,7 +385,7 @@ h1 {
   background: var(--bg-card);
   color: var(--text-primary);
   font-family: inherit;
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 
 .notes-body {
@@ -418,12 +421,12 @@ h1 {
   flex-wrap: wrap;
 }
 .footer-note {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   margin: 0;
 }
 
-@media (max-width: 959px) {
+@media (max-width: 960px) {
   .notes-body {
     grid-template-columns: 1fr;
     gap: 0;

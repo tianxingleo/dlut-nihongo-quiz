@@ -30,12 +30,12 @@ const exams = computed(() => {
 })
 </script>
 <template>
-  <section class="exam-card">
-    <header class="card-header">
+  <section class="ui-card">
+    <header class="ui-card-header">
       <h2>考试倒计时</h2>
       <span class="hint">本地提醒</span>
     </header>
-    <div v-if="!exams.length" class="empty-hint">
+    <div v-if="!exams.length" class="ui-empty-hint">
       还没有设置考试日期，在我的课程中为每门课填上考试时间即可。
     </div>
     <div v-else class="exam-list">
@@ -54,29 +54,7 @@ const exams = computed(() => {
   </section>
 </template>
 <style scoped>
-.exam-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  padding: 20px;
-}
-.card-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  margin-bottom: 12px;
-}
-.card-header h2 {
-  font-size: 16px;
-  margin: 0;
-}
-.hint {
-  font-size: 12px;
-  color: var(--text-muted);
-}
-.empty-hint {
-  color: var(--text-secondary);
-  font-size: 14px;
-}
+/* 卡片、卡片头与空状态走全局 .ui-card / .ui-card-header / .ui-empty-hint */
 .exam-list {
   display: flex;
   flex-direction: column;
@@ -97,21 +75,21 @@ const exams = computed(() => {
 .days .num {
   display: block;
   font-family: var(--font-display);
-  font-size: 28px;
-  color: var(--accent);
+  font-size: var(--text-stat);
+  color: var(--text-primary);
   line-height: 1;
 }
 .days .lbl {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
 }
 .exam-body h3 {
   margin: 0;
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 .exam-body p {
   margin: 4px 0 0;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
 }
 .exam-body .suggest {
