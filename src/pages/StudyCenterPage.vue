@@ -152,236 +152,257 @@ watch(
 )
 </script>
 <template>
-  <div v-if="loading" class="study-page study-loading">
-    <PageSkeleton type="list" />
-  </div>
-  <div v-else-if="error" class="study-page">
-    <div class="ui-empty">
-      <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
-      <button class="btn btn-accent btn-sm" @click="refreshAll">重试</button>
+  <Transition name="fade" mode="out-in">
+    <div v-if="loading" key="loading" class="study-page study-loading">
+      <PageSkeleton type="list" />
     </div>
-  </div>
-  <div v-else class="study-page">
-    <ProfileHeader :profile="profileState.profile.value" @edit="openProfileEditor" />
-    <div class="study-top"><SyncStatusCard /></div>
+    <div v-else-if="error" key="error" class="study-page">
+      <div class="ui-empty">
+        <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
+        <button class="btn btn-accent btn-sm" @click="refreshAll">重试</button>
+      </div>
+    </div>
+    <div v-else key="content" class="study-page">
+      <ProfileHeader :profile="profileState.profile.value" @edit="openProfileEditor" />
+      <div class="study-top"><SyncStatusCard /></div>
 
-    <div class="study-grid">
-      <div class="study-main">
-        <section class="ui-card">
-          <header class="ui-card-header"><h2>继续学习</h2></header>
-          <div v-if="!center.continueList.value.length" class="ui-empty-hint">
-            暂无未完成的练习，去课程广场开始一次新的练习吧。
-          </div>
-          <div v-else class="continue-list">
-            <div v-for="item in center.continueList.value" :key="item.key" class="continue-item">
-              <div class="continue-body">
-                <h3>{{ continueLabel(item) }}</h3>
-                <p>已完成 {{ item.index - 1 }} / {{ item.total }} 题</p>
-                <div class="mini-bar">
-                  <div
-                    :style="{ width: Math.round(((item.index - 1) / item.total) * 100) + '%' }"
-                  />
-                </div>
+      <div class="study-grid">
+        <div class="study-main">
+          <section class="ui-card">
+            <header class="ui-card-header"><h2>继续学习</h2></header>
+            <Transition name="fade" mode="out-in">
+              <div v-if="!center.continueList.value.length" key="hint" class="ui-empty-hint">
+                暂无未完成的练习，去课程广场开始一次新的练习吧。
               </div>
-              <RouterLink
-                class="btn btn-accent btn-sm"
-                :to="{
-                  path: '/quiz',
-                  query: { resume: '1', category: item.category, paper: item.key },
+              <TransitionGroup v-else key="list" name="x-list" tag="div" class="continue-list">
+                <div
+                  v-for="item in center.continueList.value"
+                  :key="item.key"
+                  class="continue-item"
+                >
+                  <div class="continue-body">
+                    <h3>{{ continueLabel(item) }}</h3>
+                    <p>已完成 {{ item.index - 1 }} / {{ item.total }} 题</p>
+                    <div class="mini-bar">
+                      <div
+                        :style="{
+                          transform: `scaleX(${Math.round(((item.index - 1) / item.total) * 100) / 100})`,
+                        }"
+                      />
+                    </div>
+                  </div>
+                  <RouterLink
+                    class="btn btn-accent btn-sm"
+                    :to="{
+                      path: '/quiz',
+                      query: { resume: '1', category: item.category, paper: item.key },
+                    }"
+                  >
+                    继续上次练习
+                  </RouterLink>
+                </div>
+              </TransitionGroup>
+            </Transition>
+          </section>
+
+          <section class="ui-card">
+            <header class="ui-card-header">
+              <h2>今日复习</h2>
+              <span class="hint">根据学习记录生成</span>
+            </header>
+            <div class="review-grid">
+              <button class="review-item" @click="router.push('/wrong')">
+                <span class="review-num">{{ center.overview.value?.dueReview ?? 0 }}</span>
+                <span class="review-title">到期错题复习</span>
+                <span class="review-sub"
+                  >{{ center.buckets.value?.wrongByCourse.length ?? 0 }} 门课程需要复习</span
+                >
+              </button>
+              <button class="review-item" @click="router.push('/analysis')">
+                <span class="review-num">{{ center.overview.value?.wrongTotal ?? 0 }}</span>
+                <span class="review-title">错题复盘</span>
+                <span class="review-sub">去统计页看薄弱点</span>
+              </button>
+              <button class="review-item" @click="router.push('/')">
+                <span class="review-num">{{ untouchedInMine || totalUntouched }}</span>
+                <span class="review-title">新题探索</span>
+                <span class="review-sub">{{
+                  myCourseProgress.length ? '来自你关注的课程' : '来自全库'
+                }}</span>
+              </button>
+            </div>
+            <div class="plan-box">
+              <h3>复习计划生成器</h3>
+              <p class="plan-meta">
+                剩余未刷 {{ untouchedInMine || totalUntouched }} 道 · 待复习
+                {{ center.overview.value?.dueReview ?? 0 }} 道 · 剩余 {{ reviewPlan.daysLeft }} 天{{
+                  hasExamDate ? '' : '（按两周估算）'
+                }}
+              </p>
+              <p class="plan-daily">
+                {{ reviewPlan.overloaded ? '折算每日' : '建议每日' }}
+                <strong>{{ reviewPlan.dailyTotal }}</strong> 题/天
+                <span
+                  >新题 {{ reviewPlan.dailyNew }} 道 · 错题 {{ reviewPlan.dailyReview }} 道</span
+                >
+              </p>
+              <p class="plan-suggest">{{ reviewPlan.suggestion }}</p>
+            </div>
+          </section>
+
+          <Transition name="fade" mode="out-in">
+            <MyCoursesCard
+              :key="String(showArchived)"
+              :courses="profileState.visibleCourses.value"
+              :progress="center.courses.value"
+              :show-archived="showArchived"
+              @toggle-pin="profileState.togglePin"
+              @toggle-archive="profileState.toggleArchive"
+              @remove="profileState.leave"
+              @exam-date="handleExamDate"
+            />
+          </Transition>
+          <label class="archived-toggle">
+            <input type="checkbox" v-model="showArchived" /> 显示已归档课程
+          </label>
+
+          <ExamCountdown :courses="profileState.courses.value" :progress="center.courses.value" />
+        </div>
+
+        <div class="study-side">
+          <section class="ui-card goal-card">
+            <header class="ui-card-header"><h2>今日学习目标</h2></header>
+            <p class="goal-nums">
+              <strong>{{ center.dailyDone.value }}</strong> / {{ dailyGoal }} 题
+            </p>
+            <div class="mini-bar">
+              <div
+                :style="{
+                  transform: `scaleX(${
+                    Math.min(
+                      100,
+                      Math.round((center.dailyDone.value / Math.max(1, dailyGoal)) * 100),
+                    ) / 100
+                  })`,
                 }"
+              />
+            </div>
+            <p class="goal-text">{{ goalText }}</p>
+            <RouterLink class="btn btn-ghost btn-sm" to="/settings">调整目标</RouterLink>
+          </section>
+
+          <section class="overview-grid">
+            <StatCard
+              label="累计答题"
+              :value="(center.overview.value?.totalAttempts ?? 0).toLocaleString() + ' 题'"
+            />
+            <StatCard label="累计正确率" :value="(center.overview.value?.accuracy ?? 0) + '%'" />
+            <StatCard
+              label="累计学习"
+              :value="(center.overview.value?.studyHours ?? 0) + ' 小时'"
+            />
+            <StatCard label="连续学习" :value="(center.overview.value?.streakDays ?? 0) + ' 天'" />
+          </section>
+
+          <StudyHeatmap
+            :days="center.heatmap.value"
+            :active-days="center.overview.value?.activeDaysThisYear ?? 0"
+          />
+
+          <StudyReport :report="center.weekly.value" />
+
+          <section class="ui-card">
+            <header class="ui-card-header"><h2>全局错题与收藏</h2></header>
+            <div class="global-nums">
+              <button class="global-item" @click="router.push('/wrong')">
+                <span class="num">{{ center.overview.value?.wrongTotal ?? 0 }}</span>
+                <span class="lbl">全部待巩固错题</span>
+                <span class="sub">今日到期 {{ center.overview.value?.dueReview ?? 0 }} 道</span>
+              </button>
+              <button class="global-item" @click="router.push('/bookmarks')">
+                <span class="num">{{ center.overview.value?.bookmarkTotal ?? 0 }}</span>
+                <span class="lbl">全部收藏</span>
+                <span class="sub"
+                  >来自 {{ center.buckets.value?.bookmarkByCourse.length ?? 0 }} 门课程</span
+                >
+              </button>
+            </div>
+            <div v-if="center.buckets.value?.wrongByCourse.length" class="bucket-list">
+              <h3>错题分布</h3>
+              <button
+                v-for="b in center.buckets.value?.wrongByCourse.slice(0, 5)"
+                :key="b.courseId"
+                class="bucket-row"
+                @click="goWrong(b.courseId)"
               >
-                继续上次练习
-              </RouterLink>
+                <span>{{ b.name }}</span
+                ><span>{{ b.count }} 道</span>
+              </button>
+            </div>
+            <div v-if="center.buckets.value?.bookmarkByCourse.length" class="bucket-list">
+              <h3>收藏分布</h3>
+              <button
+                v-for="b in center.buckets.value?.bookmarkByCourse.slice(0, 5)"
+                :key="b.courseId"
+                class="bucket-row"
+                @click="goBookmarks(b.courseId)"
+              >
+                <span>{{ b.name }}</span
+                ><span>{{ b.count }} 道</span>
+              </button>
+            </div>
+            <div class="global-links">
+              <button class="btn btn-ghost btn-sm" @click="router.push('/history')">
+                学习历史
+              </button>
+              <button
+                v-for="b in center.buckets.value?.wrongByCourse.slice(0, 1) ?? []"
+                :key="b.courseId"
+                class="btn btn-ghost btn-sm"
+                @click="goCourse(b.courseId)"
+              >
+                进入{{ b.name }}
+              </button>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <UiModal :visible="editingProfile" label="编辑档案" @close="editingProfile = false">
+        <div class="profile-form">
+          <h2>编辑档案</h2>
+          <label
+            >昵称<input v-model="profileForm.nickname" maxlength="20" placeholder="DLUTer"
+          /></label>
+          <label
+            >年级<input v-model="profileForm.grade" maxlength="20" placeholder="例如：大二"
+          /></label>
+          <label
+            >专业方向<input v-model="profileForm.major" maxlength="30" placeholder="例如：软件工程"
+          /></label>
+          <div class="avatar-row">
+            <span>头像</span>
+            <div class="avatar-options">
+              <button
+                v-for="a in avatarOptions"
+                :key="a"
+                class="avatar-option"
+                :class="{ active: profileForm.avatar === a }"
+                :data-avatar="a"
+                @click="profileForm.avatar = a"
+              >
+                {{ (profileForm.nickname || '学').slice(0, 1) }}
+              </button>
             </div>
           </div>
-        </section>
-
-        <section class="ui-card">
-          <header class="ui-card-header">
-            <h2>今日复习</h2>
-            <span class="hint">根据学习记录生成</span>
-          </header>
-          <div class="review-grid">
-            <button class="review-item" @click="router.push('/wrong')">
-              <span class="review-num">{{ center.overview.value?.dueReview ?? 0 }}</span>
-              <span class="review-title">到期错题复习</span>
-              <span class="review-sub"
-                >{{ center.buckets.value?.wrongByCourse.length ?? 0 }} 门课程需要复习</span
-              >
-            </button>
-            <button class="review-item" @click="router.push('/analysis')">
-              <span class="review-num">{{ center.overview.value?.wrongTotal ?? 0 }}</span>
-              <span class="review-title">错题复盘</span>
-              <span class="review-sub">去统计页看薄弱点</span>
-            </button>
-            <button class="review-item" @click="router.push('/')">
-              <span class="review-num">{{ untouchedInMine || totalUntouched }}</span>
-              <span class="review-title">新题探索</span>
-              <span class="review-sub">{{
-                myCourseProgress.length ? '来自你关注的课程' : '来自全库'
-              }}</span>
-            </button>
+          <div class="dialog-actions">
+            <button class="btn btn-ghost" @click="editingProfile = false">取消</button>
+            <button class="btn btn-accent" @click="saveProfileEditor">保存</button>
           </div>
-          <div class="plan-box">
-            <h3>复习计划生成器</h3>
-            <p class="plan-meta">
-              剩余未刷 {{ untouchedInMine || totalUntouched }} 道 · 待复习
-              {{ center.overview.value?.dueReview ?? 0 }} 道 · 剩余 {{ reviewPlan.daysLeft }} 天{{
-                hasExamDate ? '' : '（按两周估算）'
-              }}
-            </p>
-            <p class="plan-daily">
-              {{ reviewPlan.overloaded ? '折算每日' : '建议每日' }}
-              <strong>{{ reviewPlan.dailyTotal }}</strong> 题/天
-              <span>新题 {{ reviewPlan.dailyNew }} 道 · 错题 {{ reviewPlan.dailyReview }} 道</span>
-            </p>
-            <p class="plan-suggest">{{ reviewPlan.suggestion }}</p>
-          </div>
-        </section>
-
-        <MyCoursesCard
-          :courses="profileState.visibleCourses.value"
-          :progress="center.courses.value"
-          :show-archived="showArchived"
-          @toggle-pin="profileState.togglePin"
-          @toggle-archive="profileState.toggleArchive"
-          @remove="profileState.leave"
-          @exam-date="handleExamDate"
-        />
-        <label class="archived-toggle">
-          <input type="checkbox" v-model="showArchived" /> 显示已归档课程
-        </label>
-
-        <ExamCountdown :courses="profileState.courses.value" :progress="center.courses.value" />
-      </div>
-
-      <div class="study-side">
-        <section class="ui-card goal-card">
-          <header class="ui-card-header"><h2>今日学习目标</h2></header>
-          <p class="goal-nums">
-            <strong>{{ center.dailyDone.value }}</strong> / {{ dailyGoal }} 题
-          </p>
-          <div class="mini-bar">
-            <div
-              :style="{
-                width:
-                  Math.min(
-                    100,
-                    Math.round((center.dailyDone.value / Math.max(1, dailyGoal)) * 100),
-                  ) + '%',
-              }"
-            />
-          </div>
-          <p class="goal-text">{{ goalText }}</p>
-          <RouterLink class="btn btn-ghost btn-sm" to="/settings">调整目标</RouterLink>
-        </section>
-
-        <section class="overview-grid">
-          <StatCard
-            label="累计答题"
-            :value="(center.overview.value?.totalAttempts ?? 0).toLocaleString() + ' 题'"
-          />
-          <StatCard label="累计正确率" :value="(center.overview.value?.accuracy ?? 0) + '%'" />
-          <StatCard label="累计学习" :value="(center.overview.value?.studyHours ?? 0) + ' 小时'" />
-          <StatCard label="连续学习" :value="(center.overview.value?.streakDays ?? 0) + ' 天'" />
-        </section>
-
-        <StudyHeatmap
-          :days="center.heatmap.value"
-          :active-days="center.overview.value?.activeDaysThisYear ?? 0"
-        />
-
-        <StudyReport :report="center.weekly.value" />
-
-        <section class="ui-card">
-          <header class="ui-card-header"><h2>全局错题与收藏</h2></header>
-          <div class="global-nums">
-            <button class="global-item" @click="router.push('/wrong')">
-              <span class="num">{{ center.overview.value?.wrongTotal ?? 0 }}</span>
-              <span class="lbl">全部待巩固错题</span>
-              <span class="sub">今日到期 {{ center.overview.value?.dueReview ?? 0 }} 道</span>
-            </button>
-            <button class="global-item" @click="router.push('/bookmarks')">
-              <span class="num">{{ center.overview.value?.bookmarkTotal ?? 0 }}</span>
-              <span class="lbl">全部收藏</span>
-              <span class="sub"
-                >来自 {{ center.buckets.value?.bookmarkByCourse.length ?? 0 }} 门课程</span
-              >
-            </button>
-          </div>
-          <div v-if="center.buckets.value?.wrongByCourse.length" class="bucket-list">
-            <h3>错题分布</h3>
-            <button
-              v-for="b in center.buckets.value?.wrongByCourse.slice(0, 5)"
-              :key="b.courseId"
-              class="bucket-row"
-              @click="goWrong(b.courseId)"
-            >
-              <span>{{ b.name }}</span
-              ><span>{{ b.count }} 道</span>
-            </button>
-          </div>
-          <div v-if="center.buckets.value?.bookmarkByCourse.length" class="bucket-list">
-            <h3>收藏分布</h3>
-            <button
-              v-for="b in center.buckets.value?.bookmarkByCourse.slice(0, 5)"
-              :key="b.courseId"
-              class="bucket-row"
-              @click="goBookmarks(b.courseId)"
-            >
-              <span>{{ b.name }}</span
-              ><span>{{ b.count }} 道</span>
-            </button>
-          </div>
-          <div class="global-links">
-            <button class="btn btn-ghost btn-sm" @click="router.push('/history')">学习历史</button>
-            <button
-              v-for="b in center.buckets.value?.wrongByCourse.slice(0, 1) ?? []"
-              :key="b.courseId"
-              class="btn btn-ghost btn-sm"
-              @click="goCourse(b.courseId)"
-            >
-              进入{{ b.name }}
-            </button>
-          </div>
-        </section>
-      </div>
+        </div>
+      </UiModal>
     </div>
-
-    <UiModal :visible="editingProfile" label="编辑档案" @close="editingProfile = false">
-      <div class="profile-form">
-        <h2>编辑档案</h2>
-        <label
-          >昵称<input v-model="profileForm.nickname" maxlength="20" placeholder="DLUTer"
-        /></label>
-        <label
-          >年级<input v-model="profileForm.grade" maxlength="20" placeholder="例如：大二"
-        /></label>
-        <label
-          >专业方向<input v-model="profileForm.major" maxlength="30" placeholder="例如：软件工程"
-        /></label>
-        <div class="avatar-row">
-          <span>头像</span>
-          <div class="avatar-options">
-            <button
-              v-for="a in avatarOptions"
-              :key="a"
-              class="avatar-option"
-              :class="{ active: profileForm.avatar === a }"
-              :data-avatar="a"
-              @click="profileForm.avatar = a"
-            >
-              {{ (profileForm.nickname || '学').slice(0, 1) }}
-            </button>
-          </div>
-        </div>
-        <div class="dialog-actions">
-          <button class="btn btn-ghost" @click="editingProfile = false">取消</button>
-          <button class="btn btn-accent" @click="saveProfileEditor">保存</button>
-        </div>
-      </div>
-    </UiModal>
-  </div>
+  </Transition>
 </template>
 <style scoped>
 .study-page {
@@ -414,6 +435,8 @@ watch(
   display: flex;
   flex-direction: column;
   gap: 12px;
+  /* 列表过渡的离开项绝对定位，锚定在这个容器里 */
+  position: relative;
 }
 .continue-item {
   display: flex;
@@ -442,7 +465,11 @@ watch(
 }
 .mini-bar > div {
   height: 100%;
+  width: 100%;
   background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s var(--ease-brush);
 }
 .review-grid {
   display: grid;
@@ -629,6 +656,12 @@ watch(
   color: var(--text-on-image);
   font-size: var(--text-xl);
   cursor: pointer;
+  transition:
+    border-color var(--dur-base) var(--ease-ink),
+    transform var(--dur-base) var(--ease-ink);
+}
+.avatar-option:hover {
+  transform: scale(1.06);
 }
 .avatar-option[data-avatar='ink-1'] {
   background: var(--accent);

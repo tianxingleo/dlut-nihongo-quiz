@@ -10,6 +10,7 @@ import { useCategoryStore } from '../stores/category'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { truncate } from '../utils/text'
 import { stripMarkdown } from '../utils/renderMarkdown'
+import PageSkeleton from '../components/ui/PageSkeleton.vue'
 import type { Attempt, Category } from '../types/question'
 
 const router = useRouter()
@@ -146,77 +147,91 @@ async function goReview(questionId: string) {
       <p class="page-subtitle">查看所有答题记录</p>
     </header>
 
-    <div v-if="loading" class="ui-empty">加载中…</div>
-    <div v-else-if="error" class="ui-empty">
-      <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
-      <button class="btn btn-accent btn-sm" @click="refreshList">重试</button>
-    </div>
-    <template v-else>
-      <div class="stats-bar">
-        <span>共 {{ stats.total }} 次答题</span>
-        <span>正确 {{ stats.correct }} 次</span>
-        <span>正确率 {{ stats.rate }}%</span>
+    <Transition name="fade" mode="out-in">
+      <div v-if="loading" key="loading" class="ui-empty"><PageSkeleton type="list" /></div>
+      <div v-else-if="error" key="error" class="ui-empty">
+        <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
+        <button class="btn btn-accent btn-sm" @click="refreshList">重试</button>
       </div>
-
-      <div class="toolbar">
-        <div class="filter-bar">
-          <select v-model="filterCategory" class="filter-select" aria-label="按学科筛选">
-            <option value="all">全部学科</option>
-            <option v-for="category in CATEGORIES" :key="category.key" :value="category.key">
-              {{ category.long }}
-            </option>
-          </select>
-          <select v-model="filterDateRange" class="filter-select" aria-label="按时间范围筛选">
-            <option value="all">全部时间</option>
-            <option value="today">今天</option>
-            <option value="week">最近7天</option>
-            <option value="month">最近30天</option>
-          </select>
-          <select v-model="filterResult" class="filter-select" aria-label="按答题结果筛选">
-            <option value="all">全部结果</option>
-            <option value="correct">仅正确</option>
-            <option value="wrong">仅错误</option>
-          </select>
+      <template v-else>
+        <div class="stats-bar">
+          <span>共 {{ stats.total }} 次答题</span>
+          <span>正确 {{ stats.correct }} 次</span>
+          <span>正确率 {{ stats.rate }}%</span>
         </div>
-      </div>
 
-      <div v-if="attempts.length === 0" class="ui-empty">暂无答题记录</div>
-      <div v-else class="history-list">
-        <div v-for="a in pagedAttempts" :key="a.id" class="history-item">
-          <div class="hi-main">
-            <span class="hi-id">{{ a.questionId }}</span>
-            <span class="hi-stem">{{ getQuestionInfo(a.questionId).stem }}</span>
-            <span class="hi-group">{{ getQuestionInfo(a.questionId).group }}</span>
-          </div>
-          <div class="hi-meta">
-            <span :class="['hi-result', a.isCorrect ? 'correct' : 'wrong']">
-              {{ a.isCorrect ? '✓ 正确' : '✗ 错误' }}
-            </span>
-            <span class="hi-time">{{ formatDate(a.createdAt) }}</span>
-            <span v-if="a.elapsedMs > 0" class="hi-speed">
-              {{ (a.elapsedMs / 1000).toFixed(1) }}s
-            </span>
-          </div>
-          <div class="hi-actions">
-            <button class="btn btn-outline btn-sm" @click="goReview(a.questionId)">重做</button>
+        <div class="toolbar">
+          <div class="filter-bar">
+            <select v-model="filterCategory" class="filter-select" aria-label="按学科筛选">
+              <option value="all">全部学科</option>
+              <option v-for="category in CATEGORIES" :key="category.key" :value="category.key">
+                {{ category.long }}
+              </option>
+            </select>
+            <select v-model="filterDateRange" class="filter-select" aria-label="按时间范围筛选">
+              <option value="all">全部时间</option>
+              <option value="today">今天</option>
+              <option value="week">最近7天</option>
+              <option value="month">最近30天</option>
+            </select>
+            <select v-model="filterResult" class="filter-select" aria-label="按答题结果筛选">
+              <option value="all">全部结果</option>
+              <option value="correct">仅正确</option>
+              <option value="wrong">仅错误</option>
+            </select>
           </div>
         </div>
-      </div>
 
-      <div v-if="attempts.length > pageSize" class="pagination">
-        <button class="btn btn-outline btn-sm" :disabled="currentPage <= 1" @click="currentPage--">
-          上一页
-        </button>
-        <span class="page-info">第 {{ currentPage }}/{{ totalPages }} 页</span>
-        <button
-          class="btn btn-outline btn-sm"
-          :disabled="currentPage >= totalPages"
-          @click="currentPage++"
-        >
-          下一页
-        </button>
-      </div>
-    </template>
+        <Transition name="fade" mode="out-in">
+          <div v-if="attempts.length === 0" key="empty" class="ui-empty">暂无答题记录</div>
+          <TransitionGroup v-else key="list" name="x-list" tag="div" class="history-list">
+            <div v-for="a in pagedAttempts" :key="a.id" class="history-item">
+              <div class="hi-main">
+                <span class="hi-id">{{ a.questionId }}</span>
+                <span class="hi-stem">{{ getQuestionInfo(a.questionId).stem }}</span>
+                <span class="hi-group">{{ getQuestionInfo(a.questionId).group }}</span>
+              </div>
+              <div class="hi-meta">
+                <span :class="['hi-result', a.isCorrect ? 'correct' : 'wrong']">
+                  {{ a.isCorrect ? '✓ 正确' : '✗ 错误' }}
+                </span>
+                <span class="hi-time">{{ formatDate(a.createdAt) }}</span>
+                <span v-if="a.elapsedMs > 0" class="hi-speed">
+                  {{ (a.elapsedMs / 1000).toFixed(1) }}s
+                </span>
+              </div>
+              <div class="hi-actions">
+                <button class="btn btn-outline btn-sm" @click="goReview(a.questionId)">重做</button>
+              </div>
+            </div>
+          </TransitionGroup>
+        </Transition>
+
+        <Transition name="fade">
+          <div v-if="attempts.length > pageSize" class="pagination">
+            <button
+              class="btn btn-outline btn-sm"
+              :disabled="currentPage <= 1"
+              @click="currentPage--"
+            >
+              上一页
+            </button>
+            <Transition name="fade" mode="out-in">
+              <span :key="currentPage" class="page-info"
+                >第 {{ currentPage }}/{{ totalPages }} 页</span
+              >
+            </Transition>
+            <button
+              class="btn btn-outline btn-sm"
+              :disabled="currentPage >= totalPages"
+              @click="currentPage++"
+            >
+              下一页
+            </button>
+          </div>
+        </Transition>
+      </template>
+    </Transition>
   </div>
 </template>
 <style scoped>
@@ -282,6 +297,8 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  /* 列表过渡的离开项绝对定位，锚定在这个容器里 */
+  position: relative;
 }
 .history-item {
   display: flex;

@@ -341,72 +341,90 @@ watch(isUnlocked, refresh)
     <PaperExportDialog v-if="paperExport" :source="paperExport" @close="paperExport = null" />
 
     <!-- 课程页：某门课的题库与笔记 -->
-    <header v-if="currentEntry" class="paper-header">
-      <div class="paper-header-top">
-        <RouterLink class="btn btn-ghost" :to="currentGroup ? '/' + currentEntry.key : '/'">{{
-          currentGroup ? '返回' + currentEntry.name : '返回课程广场'
-        }}</RouterLink>
-        <button
-          type="button"
-          class="btn btn-sm"
-          :class="studyProfile.isJoined(currentEntry.key) ? 'btn-ghost' : 'btn-outline'"
-          @click="toggleJoinCourse(currentEntry.key)"
-        >
-          {{ studyProfile.isJoined(currentEntry.key) ? '已加入我的课程' : '加入我的课程' }}
-        </button>
-      </div>
-      <h1>{{ currentEntry.name }}{{ currentGroup ? ' · ' + currentGroup.name : '' }}</h1>
-      <p>
-        {{ entrySummary
-        }}{{
-          showingFolders
-            ? '，选择分类后查看试卷。'
-            : entryPapers.length
-              ? '，选择试卷后进入题单。'
-              : ''
-        }}
-      </p>
-    </header>
+    <Transition name="fade" mode="out-in">
+      <header v-if="currentEntry" key="course-head" class="paper-header">
+        <div class="paper-header-top">
+          <RouterLink class="btn btn-ghost" :to="currentGroup ? '/' + currentEntry.key : '/'">{{
+            currentGroup ? '返回' + currentEntry.name : '返回课程广场'
+          }}</RouterLink>
+          <button
+            type="button"
+            class="btn btn-sm"
+            :class="studyProfile.isJoined(currentEntry.key) ? 'btn-ghost' : 'btn-outline'"
+            @click="toggleJoinCourse(currentEntry.key)"
+          >
+            <Transition name="fade" mode="out-in">
+              <span :key="String(studyProfile.isJoined(currentEntry.key))">{{
+                studyProfile.isJoined(currentEntry.key) ? '已加入我的课程' : '加入我的课程'
+              }}</span>
+            </Transition>
+          </button>
+        </div>
+        <h1>{{ currentEntry.name }}{{ currentGroup ? ' · ' + currentGroup.name : '' }}</h1>
+        <p>
+          {{ entrySummary
+          }}{{
+            showingFolders
+              ? '，选择分类后查看试卷。'
+              : entryPapers.length
+                ? '，选择试卷后进入题单。'
+                : ''
+          }}
+        </p>
+      </header>
 
-    <!-- 首页 -->
-    <section v-else class="hero">
-      <h1 class="hero-title">期末复习题库</h1>
-      <p class="hero-sub">大连理工大学国际信息与软件学院</p>
-      <div v-if="recent" class="hero-actions">
-        <RouterLink
-          class="btn btn-accent btn-lg"
-          :to="{
-            path: '/quiz',
-            query: { resume: '1', category: recent.category, paper: recent.key },
-          }"
-          >继续上次</RouterLink
-        >
-      </div>
-      <p v-if="recent" class="resume-detail">
-        {{ recent.label }} · 第 {{ recent.index }}/{{ recent.total }} 题
-      </p>
-      <p v-if="currentCourseEntry" class="current-course">
-        当前课程：{{ currentCourseEntry.name }} ·
-        <RouterLink :to="courseTarget(currentCourseEntry)">进入工作台</RouterLink>
-      </p>
-    </section>
+      <!-- 首页 -->
+      <section v-else key="hero" class="hero">
+        <h1 class="hero-title">期末复习题库</h1>
+        <p class="hero-sub">大连理工大学国际信息与软件学院</p>
+        <Transition name="fade">
+          <div v-if="recent" class="hero-actions">
+            <RouterLink
+              class="btn btn-accent btn-lg"
+              :to="{
+                path: '/quiz',
+                query: { resume: '1', category: recent.category, paper: recent.key },
+              }"
+              >继续上次</RouterLink
+            >
+          </div>
+        </Transition>
+        <Transition name="fade">
+          <p v-if="recent" class="resume-detail">
+            {{ recent.label }} · 第 {{ recent.index }}/{{ recent.total }} 题
+          </p>
+        </Transition>
+        <Transition name="fade">
+          <p v-if="currentCourseEntry" class="current-course">
+            当前课程：{{ currentCourseEntry.name }} ·
+            <RouterLink :to="courseTarget(currentCourseEntry)">进入工作台</RouterLink>
+          </p>
+        </Transition>
+      </section>
+    </Transition>
 
     <!-- 我加入的课程：顶层直接摆出来，不用再钻目录 -->
-    <section
-      v-if="!currentEntry && !selection.length && myCourses.length"
-      class="my-courses"
-      aria-label="我的课程"
-    >
-      <h2>我的课程</h2>
-      <div class="my-course-list">
-        <RouterLink v-for="c in myCourses" :key="c.key" class="my-course-chip" :to="c.to">
-          <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
-          <span class="my-course-name">{{ c.name }}</span>
-          <span v-if="!(loading || error)" class="my-course-count">{{ c.count }}</span>
-        </RouterLink>
-      </div>
-      <RouterLink class="btn btn-ghost btn-sm" to="/study">去我的学习管理</RouterLink>
-    </section>
+    <Transition name="rise">
+      <section
+        v-if="!currentEntry && !selection.length && myCourses.length"
+        class="my-courses"
+        aria-label="我的课程"
+      >
+        <h2>我的课程</h2>
+        <TransitionGroup name="x-list" tag="div" class="my-course-list">
+          <RouterLink v-for="c in myCourses" :key="c.key" class="my-course-chip" :to="c.to">
+            <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
+            <span class="my-course-name">{{ c.name }}</span>
+            <Transition name="fade" mode="out-in">
+              <span :key="loading || error ? 'na' : c.count" class="my-course-count">{{
+                loading || error ? '—' : c.count
+              }}</span>
+            </Transition>
+          </RouterLink>
+        </TransitionGroup>
+        <RouterLink class="btn btn-ghost btn-sm" to="/study">去我的学习管理</RouterLink>
+      </section>
+    </Transition>
 
     <section class="subjects" :class="{ 'subjects-index': !currentEntry }">
       <h2>
@@ -422,113 +440,145 @@ watch(isUnlocked, refresh)
                 : crumbs || '选择年级或通识课程'
         }}
       </h2>
-      <div v-if="!currentEntry" class="course-filter">
-        <input
-          v-model.trim="courseKeyword"
-          type="search"
-          placeholder="按课程名筛选…"
-          aria-label="按课程名筛选课程"
-        />
-        <p v-if="courseKeyword" role="status">
-          {{ filteredCourses.length ? `找到 ${filteredCourses.length} 门课程` : '没有匹配的课程' }}
-        </p>
-      </div>
+      <Transition name="fade">
+        <div v-if="!currentEntry" class="course-filter">
+          <input
+            v-model.trim="courseKeyword"
+            type="search"
+            placeholder="按课程名筛选…"
+            aria-label="按课程名筛选课程"
+          />
+          <Transition name="fade" mode="out-in">
+            <p v-if="courseKeyword" :key="filteredCourses.length" role="status">
+              {{
+                filteredCourses.length ? `找到 ${filteredCourses.length} 门课程` : '没有匹配的课程'
+              }}
+            </p>
+          </Transition>
+        </div>
+      </Transition>
 
       <!-- 首页目录：年级 → 课程类别，最多两层；结构与侧栏课程树同源 -->
       <template v-if="!currentEntry">
         <!-- 按名筛选：跨目录平铺，附所属目录 -->
         <section v-if="courseKeyword" class="subject-grid" aria-label="筛选结果">
-          <div v-for="c in filteredCourses" :key="c.key" class="course-row">
-            <RouterLink class="subject-card subject-link course-link" :to="c.to">
-              <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
-              <div class="sc-body">
-                <h4 class="sc-title">
-                  <span class="sc-title-text">{{ c.name }}</span>
-                  <span v-if="c.trackName" class="sc-tag">{{ c.trackName }}</span>
-                  <span v-if="c.notes.length" class="sc-tag">笔记</span>
-                </h4>
-                <p class="sc-desc">{{ c.desc }}</p>
-                <p class="sc-crumb">{{ dirCrumb(c.dir) }}</p>
-                <p v-if="c.progress.done" class="sc-progress-text">
-                  已做 {{ c.progress.done }} 题 · 正确率 {{ c.progress.rate }}%
-                </p>
-              </div>
-              <div class="sc-count">
-                {{ loading || error ? '—' : c.count }}
-              </div>
-            </RouterLink>
-            <button
-              type="button"
-              class="btn btn-sm join-btn"
-              :class="studyProfile.isJoined(c.key) ? 'btn-ghost' : 'btn-outline'"
-              :aria-pressed="studyProfile.isJoined(c.key)"
-              @click="toggleJoinCourse(c.key)"
-            >
-              {{ studyProfile.isJoined(c.key) ? '已加入' : '加入' }}
-            </button>
-          </div>
+          <TransitionGroup name="x-list">
+            <div v-for="c in filteredCourses" :key="c.key" class="course-row">
+              <RouterLink class="subject-card subject-link course-link" :to="c.to">
+                <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
+                <div class="sc-body">
+                  <h4 class="sc-title">
+                    <span class="sc-title-text">{{ c.name }}</span>
+                    <span v-if="c.trackName" class="sc-tag">{{ c.trackName }}</span>
+                    <span v-if="c.notes.length" class="sc-tag">笔记</span>
+                  </h4>
+                  <p class="sc-desc">{{ c.desc }}</p>
+                  <p class="sc-crumb">{{ dirCrumb(c.dir) }}</p>
+                  <p v-if="c.progress.done" class="sc-progress-text">
+                    已做 {{ c.progress.done }} 题 · 正确率 {{ c.progress.rate }}%
+                  </p>
+                </div>
+                <div class="sc-count">
+                  <Transition name="fade" mode="out-in">
+                    <span :key="loading || error ? 'na' : c.count">{{
+                      loading || error ? '—' : c.count
+                    }}</span>
+                  </Transition>
+                </div>
+              </RouterLink>
+              <button
+                type="button"
+                class="btn btn-sm join-btn"
+                :class="studyProfile.isJoined(c.key) ? 'btn-ghost' : 'btn-outline'"
+                :aria-pressed="studyProfile.isJoined(c.key)"
+                @click="toggleJoinCourse(c.key)"
+              >
+                <Transition name="fade" mode="out-in">
+                  <span :key="String(studyProfile.isJoined(c.key))">{{
+                    studyProfile.isJoined(c.key) ? '已加入' : '加入'
+                  }}</span>
+                </Transition>
+              </button>
+            </div>
+          </TransitionGroup>
         </section>
         <template v-else>
-          <RouterLink
-            v-if="selection.length"
-            class="btn btn-ghost dir-back"
-            :to="{
-              path: '/',
-              query: { dir: selection.slice(0, -1).join('/') || undefined },
-            }"
-            >返回上一级</RouterLink
-          >
-          <nav v-if="subdirs.length" class="subject-grid" aria-label="课程目录">
+          <Transition name="fade">
             <RouterLink
-              v-for="node in subdirs"
-              :key="node.key"
-              class="subject-card subject-link dir-option"
-              :to="{ path: '/', query: { dir: node.key } }"
+              v-if="selection.length"
+              class="btn btn-ghost dir-back"
+              :to="{
+                path: '/',
+                query: { dir: selection.slice(0, -1).join('/') || undefined },
+              }"
+              >返回上一级</RouterLink
             >
-              <span class="sc-icon" aria-hidden="true">{{ node.icon }}</span>
-              <span class="sc-title">{{ node.label }}</span>
-              <span class="sc-count">{{ courseCount(node) }} 门课程</span>
-            </RouterLink>
+          </Transition>
+          <nav v-if="subdirs.length" class="subject-grid" aria-label="课程目录">
+            <TransitionGroup name="x-list">
+              <RouterLink
+                v-for="node in subdirs"
+                :key="node.key"
+                class="subject-card subject-link dir-option"
+                :to="{ path: '/', query: { dir: node.key } }"
+              >
+                <span class="sc-icon" aria-hidden="true">{{ node.icon }}</span>
+                <span class="sc-title">{{ node.label }}</span>
+                <span class="sc-count">{{ courseCount(node) }} 门课程</span>
+              </RouterLink>
+            </TransitionGroup>
           </nav>
           <section v-else>
-            <p v-if="!visibleCourses.length">该分类暂无题库。</p>
-            <div v-else class="subject-grid">
-              <div v-for="c in visibleCourses" :key="c.key" class="course-row">
-                <RouterLink class="subject-card subject-link course-link" :to="c.to">
-                  <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
-                  <div class="sc-body">
-                    <h4 class="sc-title">
-                      <span class="sc-title-text">{{ c.name }}</span>
-                      <span v-if="c.trackName" class="sc-tag">{{ c.trackName }}</span>
-                      <span v-if="c.notes.length" class="sc-tag">笔记</span>
-                    </h4>
-                    <p class="sc-desc">{{ c.desc }}</p>
-                    <p v-if="c.progress.done" class="sc-progress-text">
-                      已做 {{ c.progress.done }} 题 · 正确率 {{ c.progress.rate }}%
-                    </p>
+            <Transition name="fade" mode="out-in">
+              <p v-if="!visibleCourses.length" key="none">该分类暂无题库。</p>
+              <div v-else key="list" class="subject-grid">
+                <TransitionGroup name="x-list">
+                  <div v-for="c in visibleCourses" :key="c.key" class="course-row">
+                    <RouterLink class="subject-card subject-link course-link" :to="c.to">
+                      <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
+                      <div class="sc-body">
+                        <h4 class="sc-title">
+                          <span class="sc-title-text">{{ c.name }}</span>
+                          <span v-if="c.trackName" class="sc-tag">{{ c.trackName }}</span>
+                          <span v-if="c.notes.length" class="sc-tag">笔记</span>
+                        </h4>
+                        <p class="sc-desc">{{ c.desc }}</p>
+                        <p v-if="c.progress.done" class="sc-progress-text">
+                          已做 {{ c.progress.done }} 题 · 正确率 {{ c.progress.rate }}%
+                        </p>
+                      </div>
+                      <div class="sc-count">
+                        <Transition name="fade" mode="out-in">
+                          <span :key="loading || error ? 'na' : c.count">{{
+                            loading || error ? '—' : c.count
+                          }}</span>
+                        </Transition>
+                      </div>
+                    </RouterLink>
+                    <button
+                      type="button"
+                      class="btn btn-sm join-btn"
+                      :class="studyProfile.isJoined(c.key) ? 'btn-ghost' : 'btn-outline'"
+                      :aria-pressed="studyProfile.isJoined(c.key)"
+                      @click="toggleJoinCourse(c.key)"
+                    >
+                      <Transition name="fade" mode="out-in">
+                        <span :key="String(studyProfile.isJoined(c.key))">{{
+                          studyProfile.isJoined(c.key) ? '已加入' : '加入'
+                        }}</span>
+                      </Transition>
+                    </button>
                   </div>
-                  <div class="sc-count">
-                    {{ loading || error ? '—' : c.count }}
-                  </div>
-                </RouterLink>
-                <button
-                  type="button"
-                  class="btn btn-sm join-btn"
-                  :class="studyProfile.isJoined(c.key) ? 'btn-ghost' : 'btn-outline'"
-                  :aria-pressed="studyProfile.isJoined(c.key)"
-                  @click="toggleJoinCourse(c.key)"
-                >
-                  {{ studyProfile.isJoined(c.key) ? '已加入' : '加入' }}
-                </button>
+                </TransitionGroup>
               </div>
-            </div>
+            </Transition>
           </section>
         </template>
       </template>
 
       <!-- 课程页 -->
       <div v-else class="subject-grid">
-        <template v-if="showingFolders">
+        <TransitionGroup v-if="showingFolders" name="x-list">
           <RouterLink
             v-for="folder in folderCards"
             :key="folder.key"
@@ -542,11 +592,17 @@ watch(isUnlocked, refresh)
                 已做 {{ folder.progress.done }} 题 · 正确率 {{ folder.progress.rate }}%
               </p>
             </div>
-            <div class="sc-count">{{ loading || error ? '—' : folder.count }} 题</div>
+            <div class="sc-count">
+              <Transition name="fade" mode="out-in">
+                <span :key="loading || error ? 'na' : folder.count"
+                  >{{ loading || error ? '—' : folder.count }} 题</span
+                >
+              </Transition>
+            </div>
           </RouterLink>
-        </template>
+        </TransitionGroup>
         <!-- 选定分类（或本来就没有分类）后才列试卷，与页头文案一致 -->
-        <template v-else>
+        <TransitionGroup v-else name="x-list">
           <div v-for="s in entryPapers" :key="s.key" class="paper-row">
             <RouterLink
               class="subject-card subject-link"
@@ -560,11 +616,12 @@ watch(isUnlocked, refresh)
                     <div
                       class="sc-progress-fill"
                       :style="{
-                        width:
+                        transform: `scaleX(${
                           Math.min(
                             100,
                             ((categoryProgress[s.key]?.done ?? 0) / (counts[s.key] || 1)) * 100,
-                          ) + '%',
+                          ) / 100
+                        })`,
                       }"
                     />
                   </div>
@@ -574,7 +631,11 @@ watch(isUnlocked, refresh)
                   </span>
                 </div>
               </div>
-              <div class="sc-count">{{ counts[s.key] || '—' }} 题</div>
+              <div class="sc-count">
+                <Transition name="fade" mode="out-in">
+                  <span :key="counts[s.key] || 'na'">{{ counts[s.key] || '—' }} 题</span>
+                </Transition>
+              </div>
             </RouterLink>
             <button
               type="button"
@@ -583,50 +644,62 @@ watch(isUnlocked, refresh)
               :aria-label="'导出试卷：' + s.short"
               @click="openPaperExport(s.key, s.short)"
             >
-              {{ loadingPaper === s.key ? '正在加载…' : '导出试卷' }}
+              <span v-if="loadingPaper === s.key" class="ui-spinner" aria-hidden="true" />{{
+                loadingPaper === s.key ? '正在加载…' : '导出试卷'
+              }}
             </button>
           </div>
-        </template>
-        <section v-if="entryNotes.length" class="entry-notes" aria-label="笔记">
-          <h3 class="entry-notes-title">笔记</h3>
-          <RouterLink
-            v-for="note in entryNotes"
-            :key="note.route"
-            class="subject-card subject-link"
-            :to="note.route"
-          >
-            <span class="sc-icon" aria-hidden="true">{{ note.icon || '文' }}</span>
-            <div class="sc-body">
-              <h4 class="sc-title">{{ note.label }}</h4>
-            </div>
-            <span class="sc-count">笔记</span>
-          </RouterLink>
-        </section>
+        </TransitionGroup>
+        <Transition name="rise">
+          <section v-if="entryNotes.length" class="entry-notes" aria-label="笔记">
+            <h3 class="entry-notes-title">笔记</h3>
+            <TransitionGroup name="x-list">
+              <RouterLink
+                v-for="note in entryNotes"
+                :key="note.route"
+                class="subject-card subject-link"
+                :to="note.route"
+              >
+                <span class="sc-icon" aria-hidden="true">{{ note.icon || '文' }}</span>
+                <div class="sc-body">
+                  <h4 class="sc-title">{{ note.label }}</h4>
+                </div>
+                <span class="sc-count">笔记</span>
+              </RouterLink>
+            </TransitionGroup>
+          </section>
+        </Transition>
       </div>
 
-      <p v-if="paperExportError" role="alert">{{ paperExportError }}</p>
-      <p v-if="loading" role="status">正在读取题库目录…</p>
-      <div v-else-if="error" role="status">
-        {{ error }} <button class="btn btn-outline" @click="refresh">重试</button>
-      </div>
+      <Transition name="fade">
+        <p v-if="paperExportError" role="alert">{{ paperExportError }}</p>
+      </Transition>
+      <Transition name="fade" mode="out-in">
+        <p v-if="loading" key="loading" role="status">正在读取题库目录…</p>
+        <div v-else-if="error" key="error" role="status">
+          {{ error }} <button class="btn btn-outline" @click="refresh">重试</button>
+        </div>
+      </Transition>
     </section>
 
-    <section v-if="!currentEntry && !loading && !error" class="stats-strip" aria-label="题库统计">
-      <div class="strip-item">
-        <span class="strip-num">{{ totalQuestions.toLocaleString() }}</span>
-        <span class="strip-label">题库总量</span>
-      </div>
-      <div class="strip-divider" />
-      <div class="strip-item">
-        <span class="strip-num">{{ totalDone.toLocaleString() }}</span>
-        <span class="strip-label">已做题数</span>
-      </div>
-      <div class="strip-divider" />
-      <div class="strip-item">
-        <span class="strip-num">{{ subjectCount }}</span>
-        <span class="strip-label">门课程</span>
-      </div>
-    </section>
+    <Transition name="rise">
+      <section v-if="!currentEntry && !loading && !error" class="stats-strip" aria-label="题库统计">
+        <div class="strip-item">
+          <span class="strip-num">{{ totalQuestions.toLocaleString() }}</span>
+          <span class="strip-label">题库总量</span>
+        </div>
+        <div class="strip-divider" />
+        <div class="strip-item">
+          <span class="strip-num">{{ totalDone.toLocaleString() }}</span>
+          <span class="strip-label">已做题数</span>
+        </div>
+        <div class="strip-divider" />
+        <div class="strip-item">
+          <span class="strip-num">{{ subjectCount }}</span>
+          <span class="strip-label">门课程</span>
+        </div>
+      </section>
+    </Transition>
   </div>
 </template>
 
@@ -757,6 +830,7 @@ watch(isUnlocked, refresh)
   flex-wrap: wrap;
   gap: 8px;
   margin: 12px 0;
+  position: relative;
 }
 .my-course-chip {
   display: inline-flex;
@@ -805,6 +879,8 @@ watch(isUnlocked, refresh)
 .subject-grid {
   display: flex;
   flex-direction: column;
+  /* 列表过渡的离开项绝对定位，锚定在这个容器里 */
+  position: relative;
 }
 .subject-card {
   display: flex;
@@ -874,8 +950,12 @@ watch(isUnlocked, refresh)
 }
 .sc-progress-fill {
   height: 100%;
+  width: 100%;
   background: var(--accent);
   border-radius: var(--radius-none);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s var(--ease-brush);
 }
 .sc-progress-text {
   font-size: var(--text-xs);
@@ -945,6 +1025,7 @@ watch(isUnlocked, refresh)
 /* 课程页里的笔记 */
 .entry-notes {
   margin-top: 28px;
+  position: relative;
 }
 .entry-notes-title {
   font-family: var(--font-display);

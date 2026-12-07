@@ -3,6 +3,7 @@ import { ref, computed, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import MarkdownNotesPage from '../components/notes/MarkdownNotesPage.vue'
 import NotFoundPage from './NotFoundPage.vue'
+import PageSkeleton from '../components/ui/PageSkeleton.vue'
 import { getNoteConfig } from '../config/notes'
 
 const route = useRoute()
@@ -33,26 +34,26 @@ watch(
 )
 </script>
 <template>
-  <MarkdownNotesPage
-    v-if="config && source !== null"
-    :key="slug"
-    :title="config.title"
-    :chip="config.chip ?? ''"
-    :source="source"
-    :enable-katex="config.enableKatex ?? false"
-    :footer-note="config.footerNote ?? ''"
-    :enable-furigana="isJapanese"
-  />
-  <div v-else-if="config" class="notes-loading">笔记加载中…</div>
-  <NotFoundPage v-else />
+  <Transition name="fade" mode="out-in">
+    <MarkdownNotesPage
+      v-if="config && source !== null"
+      :key="slug"
+      :title="config.title"
+      :chip="config.chip ?? ''"
+      :source="source"
+      :enable-katex="config.enableKatex ?? false"
+      :footer-note="config.footerNote ?? ''"
+      :enable-furigana="isJapanese"
+    />
+    <div v-else-if="config" key="loading" class="notes-loading">
+      <PageSkeleton type="list" />
+    </div>
+    <NotFoundPage v-else key="missing" />
+  </Transition>
 </template>
 <style scoped>
 .notes-loading {
-  display: flex;
-  align-items: center;
-  justify-content: center;
   min-height: 40vh;
-  color: var(--text-secondary);
-  font-size: var(--text-md);
+  padding: 16px 0;
 }
 </style>

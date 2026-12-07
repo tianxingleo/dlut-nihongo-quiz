@@ -648,400 +648,450 @@ const groupViewHint = computed(() => {
 })
 </script>
 <template>
-  <div v-if="loading" class="home"><PageSkeleton type="card" /></div>
-  <div v-else-if="error" class="home-error">
-    <div class="error-box">
-      <h2>加载失败</h2>
-      <p>{{ error }}</p>
-      <RouterLink to="/">返回课程列表</RouterLink>
-      <button class="btn btn-accent" @click="refresh">重试</button>
-    </div>
-  </div>
-  <div v-else class="home">
-    <PaperExportDialog v-if="paperExport" :source="paperExport" @close="paperExport = null" />
-    <!-- 返回课程页走工作台面包屑（见 App.vue 的 WorkspaceBar），这里不再重复放返回入口 -->
-    <header class="home-header">
-      <div class="title-row">
-        <h1>{{ titleText }}</h1>
-        <span v-if="streak > 0" class="streak-chip" :title="`最近 ${streak} 天连续答题`"
-          >连续 {{ streak }} 天</span
-        >
-      </div>
-      <p class="subtitle">{{ subtitleText }}</p>
-    </header>
-
-    <section v-if="activeCategory === 'japanese3-n3'" class="section">
-      <h2>按题型练习</h2>
-      <div class="resume-actions">
-        <button class="btn btn-outline" @click="startTagQuiz('完形填空')">完形填空</button>
-        <button class="btn btn-outline" @click="startTagQuiz('阅读理解')">阅读理解</button>
-      </div>
-    </section>
-
-    <section v-if="bankScopeFilters.length > 0" class="section">
-      <h2>按范围练习</h2>
-      <div v-for="scope in bankScopeFilters" :key="scope.key" class="full-set-bar">
-        <div class="full-set-info">
-          <h2>{{ scope.label }}</h2>
-          <p class="full-set-desc">{{ scope.desc }} · {{ scope.questionIds.length }} 题</p>
-        </div>
-        <div class="full-set-actions">
-          <button class="btn btn-accent" @click="startScopeQuiz(scope.key, 'sequential')">
-            顺序
-          </button>
-          <button class="btn btn-outline" @click="startScopeQuiz(scope.key, 'random')">随机</button>
-          <button class="btn btn-outline" @click="openPaperExport(undefined, scope)">
-            导出试卷
-          </button>
-          <ActionMenuButton
-            :label="`未做 (${scopeCounts[scope.key]?.untouched ?? 0})`"
-            :items="ORDER_ITEMS"
-            :disabled="(scopeCounts[scope.key]?.untouched ?? 0) === 0"
-            @select="(shuffle) => startScopeQuiz(scope.key, 'untouched', { shuffle })"
-          />
-          <ActionMenuButton
-            variant="danger"
-            :label="`错题 (${scopeCounts[scope.key]?.wrong ?? 0})`"
-            :items="ORDER_ITEMS"
-            :disabled="(scopeCounts[scope.key]?.wrong ?? 0) === 0"
-            @select="(shuffle) => startScopeQuiz(scope.key, 'wrong', { shuffle })"
-          />
-        </div>
-      </div>
-    </section>
-
-    <!-- 有存盘会话就是「继续上次」，没有就退化成「开始练习」：随机顺序、从头开始 -->
-    <div class="resume-banner">
-      <div class="resume-info">
-        <span class="resume-title">{{ activeSession ? '继续上次' : '开始练习' }}</span>
-        <template v-if="activeSession">
-          <span class="resume-meta">{{ activeSessionPaper || titleText }}</span>
-          <span class="resume-meta">
-            第 {{ activeSession.currentIndex + Number(activeSession.submitted) + 1 }} /
-            {{ activeSession.totalQuestions }} 题
-          </span>
-        </template>
-      </div>
-      <div class="resume-actions">
-        <button class="btn btn-accent" @click="continueOrStart">
-          {{ activeSession ? '继续' : '开始' }}
-        </button>
-        <button v-if="activeSession" class="btn btn-ghost" @click="discardSession">放弃</button>
+  <Transition name="fade" mode="out-in">
+    <div v-if="loading" key="loading" class="home"><PageSkeleton type="card" /></div>
+    <div v-else-if="error" key="error" class="home-error">
+      <div class="error-box">
+        <h2>加载失败</h2>
+        <p>{{ error }}</p>
+        <RouterLink to="/">返回课程列表</RouterLink>
+        <button class="btn btn-accent" @click="refresh">重试</button>
       </div>
     </div>
-
-    <section class="section" v-if="!isGroupView && !hasSubBanks">
-      <h2>快速开始</h2>
-      <div class="quick-actions">
-        <button class="btn btn-accent" @click="startQuiz('sequential')">顺序刷题</button>
-        <button class="btn btn-outline" @click="startQuiz('random')">随机刷题</button>
-        <button class="btn btn-outline" :disabled="!totals.total" @click="openPaperExport()">
-          导出试卷
-        </button>
-        <ActionMenuButton
-          v-if="reviewDueIds.length > 0"
-          :label="`待复习 (${reviewDueIds.length})`"
-          :items="ORDER_ITEMS"
-          @select="(shuffle) => startQuiz('review', { shuffle })"
-        />
-        <ActionMenuButton
-          v-if="untouchedIds.length > 0"
-          :label="`未做题 (${untouchedIds.length})`"
-          :items="ORDER_ITEMS"
-          @select="(shuffle) => startQuiz('untouched', { shuffle })"
-        />
-        <ActionMenuButton
-          v-if="wrongIds.length > 0"
-          variant="danger"
-          :label="`错题重刷 (${wrongIds.length})`"
-          :items="ORDER_ITEMS"
-          @select="(shuffle) => startQuiz('wrong', { shuffle })"
-        />
-        <button class="btn btn-outline" @click="startQuiz('weakness')">弱点突破</button>
-      </div>
-    </section>
-
-    <!-- Grammar notes entry — only visible when unlocked -->
-    <section
-      v-if="isUnlocked && activeCategory === 'japanese2' && activeSubBankKey !== 'word'"
-      class="grammar-entry-card"
-      @click="router.push('/grammar-notes')"
-    >
-      <div class="ge-icon" aria-hidden="true">文</div>
-      <div class="ge-body">
-        <div class="ge-title">核心语法整理</div>
-        <div class="ge-sub">第 26–36 课句型 · 变形规则 · 易混辨析 · 速记口诀</div>
-      </div>
-      <div class="ge-arrow" aria-hidden="true"><UiIcon name="arrow-right" :size="20" /></div>
-    </section>
-
-    <!-- Sub-bank selection cards -->
-    <Transition name="sb-fade" mode="out-in">
-      <section class="section" v-if="hasSubBanks && !activeSubBankKey" key="subbanks">
-        <h2>选择题库</h2>
-        <p class="section-hint">选择一个子题库进入对应题组</p>
-        <div class="subbank-grid">
-          <div
-            v-for="sb in visibleSubBanks"
-            :key="sb.key"
-            class="subbank-card"
-            @click="selectSubBank(sb.key)"
+    <div v-else key="content" class="home">
+      <PaperExportDialog v-if="paperExport" :source="paperExport" @close="paperExport = null" />
+      <!-- 返回课程页走工作台面包屑（见 App.vue 的 WorkspaceBar），这里不再重复放返回入口 -->
+      <header class="home-header">
+        <div class="title-row">
+          <h1>{{ titleText }}</h1>
+          <span v-if="streak > 0" class="streak-chip" :title="`最近 ${streak} 天连续答题`"
+            >连续 {{ streak }} 天</span
           >
-            <div class="sb-icon">
-              {{ sb.key === 'textbook' ? '文' : sb.key === '2021' ? '試' : '卷' }}
-            </div>
-            <div class="sb-body">
-              <div class="sb-title">{{ sb.name }}</div>
-              <div class="sb-desc">{{ sb.desc }}</div>
-              <div class="sb-meta">
-                {{ questions.filter((q) => sb.groupOrder.includes(q.groupId)).length }} 题 ·
-                {{ sb.groupOrder.length }} 个分组
-              </div>
-            </div>
-            <div class="sb-arrow"><UiIcon name="arrow-right" :size="20" /></div>
+        </div>
+        <p class="subtitle">{{ subtitleText }}</p>
+      </header>
+
+      <section v-if="activeCategory === 'japanese3-n3'" class="section">
+        <h2>按题型练习</h2>
+        <div class="resume-actions">
+          <button class="btn btn-outline" @click="startTagQuiz('完形填空')">完形填空</button>
+          <button class="btn btn-outline" @click="startTagQuiz('阅读理解')">阅读理解</button>
+        </div>
+      </section>
+
+      <section v-if="bankScopeFilters.length > 0" class="section">
+        <h2>按范围练习</h2>
+        <div v-for="scope in bankScopeFilters" :key="scope.key" class="full-set-bar">
+          <div class="full-set-info">
+            <h2>{{ scope.label }}</h2>
+            <p class="full-set-desc">{{ scope.desc }} · {{ scope.questionIds.length }} 题</p>
+          </div>
+          <div class="full-set-actions">
+            <button class="btn btn-accent" @click="startScopeQuiz(scope.key, 'sequential')">
+              顺序
+            </button>
+            <button class="btn btn-outline" @click="startScopeQuiz(scope.key, 'random')">
+              随机
+            </button>
+            <button class="btn btn-outline" @click="openPaperExport(undefined, scope)">
+              导出试卷
+            </button>
+            <ActionMenuButton
+              :label="`未做 (${scopeCounts[scope.key]?.untouched ?? 0})`"
+              :items="ORDER_ITEMS"
+              :disabled="(scopeCounts[scope.key]?.untouched ?? 0) === 0"
+              @select="(shuffle) => startScopeQuiz(scope.key, 'untouched', { shuffle })"
+            />
+            <ActionMenuButton
+              variant="danger"
+              :label="`错题 (${scopeCounts[scope.key]?.wrong ?? 0})`"
+              :items="ORDER_ITEMS"
+              :disabled="(scopeCounts[scope.key]?.wrong ?? 0) === 0"
+              @select="(shuffle) => startScopeQuiz(scope.key, 'wrong', { shuffle })"
+            />
           </div>
         </div>
       </section>
 
-      <!-- Sub-bank group view with full-set bar -->
-      <section class="section" v-else-if="hasSubBanks && activeSubBankKey" key="groups">
-        <div class="subbank-back-row">
-          <button class="btn btn-ghost back-btn" @click="clearSubBank">题库列表</button>
+      <!-- 有存盘会话就是「继续上次」，没有就退化成「开始练习」：随机顺序、从头开始 -->
+      <div class="resume-banner">
+        <div class="resume-info">
+          <span class="resume-title">{{ activeSession ? '继续上次' : '开始练习' }}</span>
+          <Transition name="fade">
+            <span v-if="activeSession" class="resume-meta-group">
+              <span class="resume-meta">{{ activeSessionPaper || titleText }}</span>
+              <span class="resume-meta">
+                第 {{ activeSession.currentIndex + Number(activeSession.submitted) + 1 }} /
+                {{ activeSession.totalQuestions }} 题
+              </span>
+            </span>
+          </Transition>
         </div>
+        <div class="resume-actions">
+          <button class="btn btn-accent" @click="continueOrStart">
+            <Transition name="fade" mode="out-in">
+              <span :key="activeSession ? 'resume' : 'start'">{{
+                activeSession ? '继续' : '开始'
+              }}</span>
+            </Transition>
+          </button>
+          <Transition name="fade">
+            <button v-if="activeSession" class="btn btn-ghost" @click="discardSession">放弃</button>
+          </Transition>
+        </div>
+      </div>
+
+      <section class="section" v-if="!isGroupView && !hasSubBanks">
+        <h2>快速开始</h2>
+        <div class="quick-actions">
+          <button class="btn btn-accent" @click="startQuiz('sequential')">顺序刷题</button>
+          <button class="btn btn-outline" @click="startQuiz('random')">随机刷题</button>
+          <button class="btn btn-outline" :disabled="!totals.total" @click="openPaperExport()">
+            导出试卷
+          </button>
+          <Transition name="fade">
+            <ActionMenuButton
+              v-if="reviewDueIds.length > 0"
+              :label="`待复习 (${reviewDueIds.length})`"
+              :items="ORDER_ITEMS"
+              @select="(shuffle) => startQuiz('review', { shuffle })"
+            />
+          </Transition>
+          <Transition name="fade">
+            <ActionMenuButton
+              v-if="untouchedIds.length > 0"
+              :label="`未做题 (${untouchedIds.length})`"
+              :items="ORDER_ITEMS"
+              @select="(shuffle) => startQuiz('untouched', { shuffle })"
+            />
+          </Transition>
+          <Transition name="fade">
+            <ActionMenuButton
+              v-if="wrongIds.length > 0"
+              variant="danger"
+              :label="`错题重刷 (${wrongIds.length})`"
+              :items="ORDER_ITEMS"
+              @select="(shuffle) => startQuiz('wrong', { shuffle })"
+            />
+          </Transition>
+          <button class="btn btn-outline" @click="startQuiz('weakness')">弱点突破</button>
+        </div>
+      </section>
+
+      <!-- Grammar notes entry — only visible when unlocked -->
+      <section
+        v-if="isUnlocked && activeCategory === 'japanese2' && activeSubBankKey !== 'word'"
+        class="grammar-entry-card"
+        role="button"
+        tabindex="0"
+        aria-label="核心语法整理"
+        @click="router.push('/grammar-notes')"
+        @keydown.enter="router.push('/grammar-notes')"
+        @keydown.space.prevent="router.push('/grammar-notes')"
+      >
+        <div class="ge-icon" aria-hidden="true">文</div>
+        <div class="ge-body">
+          <div class="ge-title">核心语法整理</div>
+          <div class="ge-sub">第 26–36 课句型 · 变形规则 · 易混辨析 · 速记口诀</div>
+        </div>
+        <div class="ge-arrow" aria-hidden="true"><UiIcon name="arrow-right" :size="20" /></div>
+      </section>
+
+      <!-- Sub-bank selection cards -->
+      <Transition name="sb-fade" mode="out-in">
+        <section class="section" v-if="hasSubBanks && !activeSubBankKey" key="subbanks">
+          <h2>选择题库</h2>
+          <p class="section-hint">选择一个子题库进入对应题组</p>
+          <TransitionGroup name="x-list" tag="div" class="subbank-grid">
+            <div
+              v-for="sb in visibleSubBanks"
+              :key="sb.key"
+              class="subbank-card"
+              role="button"
+              tabindex="0"
+              :aria-label="sb.name"
+              @click="selectSubBank(sb.key)"
+              @keydown.enter="selectSubBank(sb.key)"
+              @keydown.space.prevent="selectSubBank(sb.key)"
+            >
+              <div class="sb-icon">
+                {{ sb.key === 'textbook' ? '文' : sb.key === '2021' ? '試' : '卷' }}
+              </div>
+              <div class="sb-body">
+                <div class="sb-title">{{ sb.name }}</div>
+                <div class="sb-desc">{{ sb.desc }}</div>
+                <div class="sb-meta">
+                  {{ questions.filter((q) => sb.groupOrder.includes(q.groupId)).length }} 题 ·
+                  {{ sb.groupOrder.length }} 个分组
+                </div>
+              </div>
+              <div class="sb-arrow"><UiIcon name="arrow-right" :size="20" /></div>
+            </div>
+          </TransitionGroup>
+        </section>
+
+        <!-- Sub-bank group view with full-set bar -->
+        <section class="section" v-else-if="hasSubBanks && activeSubBankKey" key="groups">
+          <div class="subbank-back-row">
+            <button class="btn btn-ghost back-btn" @click="clearSubBank">题库列表</button>
+          </div>
+          <div class="full-set-bar">
+            <div class="full-set-info">
+              <h2>{{ currentSubBank?.name }}</h2>
+              <p class="full-set-desc">{{ currentSubBank?.desc }}</p>
+            </div>
+            <div class="full-set-actions">
+              <button class="btn btn-accent" @click="startSubBankFull('sequential')">
+                刷整套 · 顺序
+              </button>
+              <button class="btn btn-outline" @click="startSubBankFull('random')">
+                刷整套 · 随机
+              </button>
+              <button class="btn btn-outline" :disabled="!totals.total" @click="openPaperExport()">
+                导出试卷
+              </button>
+              <ActionMenuButton
+                label="未做"
+                :items="ORDER_ITEMS"
+                @select="(shuffle) => startSubBankFull('untouched', { shuffle })"
+              />
+              <ActionMenuButton
+                variant="danger"
+                label="错题"
+                :items="ORDER_ITEMS"
+                @select="(shuffle) => startSubBankFull('wrong', { shuffle })"
+              />
+            </div>
+          </div>
+        </section>
+      </Transition>
+
+      <!-- Grouped categories (history/party/military): full-set bar + group cards -->
+      <section class="section" v-if="isGroupView && !hasSubBanks">
         <div class="full-set-bar">
           <div class="full-set-info">
-            <h2>{{ currentSubBank?.name }}</h2>
-            <p class="full-set-desc">{{ currentSubBank?.desc }}</p>
+            <h2>{{ groupViewSectionTitle }}</h2>
+            <p class="full-set-desc">{{ groupViewHint }}</p>
           </div>
           <div class="full-set-actions">
-            <button class="btn btn-accent" @click="startSubBankFull('sequential')">
-              刷整套 · 顺序
-            </button>
-            <button class="btn btn-outline" @click="startSubBankFull('random')">
-              刷整套 · 随机
-            </button>
+            <button class="btn btn-accent" @click="startQuiz('sequential')">刷整套 · 顺序</button>
+            <button class="btn btn-outline" @click="startQuiz('random')">刷整套 · 随机</button>
             <button class="btn btn-outline" :disabled="!totals.total" @click="openPaperExport()">
               导出试卷
             </button>
             <ActionMenuButton
               label="未做"
               :items="ORDER_ITEMS"
-              @select="(shuffle) => startSubBankFull('untouched', { shuffle })"
+              @select="(shuffle) => startQuiz('untouched', { shuffle })"
             />
             <ActionMenuButton
               variant="danger"
               label="错题"
               :items="ORDER_ITEMS"
-              @select="(shuffle) => startSubBankFull('wrong', { shuffle })"
+              @select="(shuffle) => startQuiz('wrong', { shuffle })"
             />
+          </div>
+        </div>
+        <TransitionGroup name="x-list" tag="div" class="group-grid">
+          <div v-for="g in groupViewList" :key="g.groupId" class="group-card">
+            <div class="gc-header">
+              <span class="gc-title">{{ g.groupTitle }}</span>
+              <span class="gc-count">{{ groupStats[g.groupId]?.total ?? g.count }} 题</span>
+            </div>
+            <div class="gc-stats">
+              <span
+                >已做 <strong>{{ groupStats[g.groupId]?.done ?? 0 }}</strong></span
+              >
+              <span
+                >正确率
+                <strong>{{
+                  groupStats[g.groupId] && groupStats[g.groupId].attempts
+                    ? Math.round(
+                        (groupStats[g.groupId].correct / groupStats[g.groupId].attempts) * 100,
+                      ) + '%'
+                    : '--'
+                }}</strong></span
+              >
+              <span
+                >错题 <strong>{{ groupStats[g.groupId]?.wrong ?? 0 }}</strong></span
+              >
+            </div>
+            <div class="gc-actions">
+              <button
+                class="btn btn-accent btn-sm"
+                @click="startGroupQuiz(g.groupId, 'sequential')"
+              >
+                顺序
+              </button>
+              <button class="btn btn-outline btn-sm" @click="startGroupQuiz(g.groupId, 'random')">
+                随机
+              </button>
+              <button
+                class="btn btn-outline btn-sm"
+                :disabled="!groupStats[g.groupId]?.total"
+                @click="openPaperExport(g)"
+              >
+                导出试卷
+              </button>
+              <button
+                v-if="groupsWithFillQuestions.has(g.groupId)"
+                class="btn btn-outline btn-sm"
+                @click="startGroupQuiz(g.groupId, 'sequential', { questionType: 'fill' })"
+              >
+                填空题
+              </button>
+              <button
+                v-for="scope in groupScopes.get(g.groupId)"
+                :key="scope.key"
+                class="btn btn-outline btn-sm"
+                @click="startGroupQuiz(g.groupId, 'sequential', { scope: scope.key })"
+              >
+                刷{{ scope.label }}（{{ scope.count }}题）
+              </button>
+              <ActionMenuButton
+                variant="danger"
+                size="sm"
+                :label="`错题 (${groupStats[g.groupId]?.wrongIds.length ?? 0})`"
+                :items="ORDER_ITEMS"
+                :disabled="(groupStats[g.groupId]?.wrongIds.length ?? 0) === 0"
+                @select="(shuffle) => startGroupQuiz(g.groupId, 'wrong', { shuffle })"
+              />
+              <ActionMenuButton
+                size="sm"
+                :label="`未做 (${groupStats[g.groupId]?.untouchedIds.length ?? 0})`"
+                :items="ORDER_ITEMS"
+                :disabled="(groupStats[g.groupId]?.untouchedIds.length ?? 0) === 0"
+                @select="(shuffle) => startGroupQuiz(g.groupId, 'untouched', { shuffle })"
+              />
+              <button
+                class="btn btn-sm"
+                :class="confirmingGroupId === g.groupId ? 'btn-confirm' : 'btn-ghost'"
+                :disabled="(groupStats[g.groupId]?.done ?? 0) === 0"
+                @click="handleResetGroup(g.groupId)"
+              >
+                <Transition name="fade" mode="out-in">
+                  <span :key="confirmingGroupId === g.groupId ? 'confirm' : 'reset'">{{
+                    confirmingGroupId === g.groupId ? '确认重置' : '重置'
+                  }}</span>
+                </Transition>
+              </button>
+            </div>
+          </div>
+        </TransitionGroup>
+      </section>
+
+      <section class="progress-summary" aria-label="练习进度">
+        <div class="summary-item">
+          <span>今日目标（跨学科）</span>
+          <strong>{{ dailyDone }} / {{ dailyGoal }} 题</strong>
+          <Transition name="fade">
+            <span v-if="dailyGoalReached">已达成</span>
+          </Transition>
+        </div>
+        <div class="summary-item">
+          <span>总进度</span>
+          <strong>已做 {{ totals.done }} 题</strong>
+          <span>共 {{ totals.total }} 题</span>
+        </div>
+      </section>
+
+      <div class="stats-row">
+        <StatCard label="待复习" :value="reviewDueIds.length" sub="间隔重复到期" />
+        <StatCard label="错题数" :value="wrongIds.length" sub="错题重刷优先" />
+        <StatCard label="总正确率" :value="totals.attempts ? totals.rate + '%' : '--'" />
+        <StatCard
+          label="近期正确率"
+          :value="totals.done ? recentCorrectRate + '%' : '--'"
+          sub="近30题"
+        />
+      </div>
+
+      <section class="section">
+        <h2>掌握程度</h2>
+        <!-- 数量为 0 的分段不渲染；数字统一放到色块正下方的标尺里 -->
+        <div class="mastery-bar">
+          <div
+            v-if="mastery.mastered > 0"
+            class="seg mastered"
+            :style="{ flex: mastery.mastered }"
+          />
+          <div
+            v-if="mastery.learning > 0"
+            class="seg learning"
+            :style="{ flex: mastery.learning }"
+          />
+          <div v-if="mastery.weak > 0" class="seg weak" :style="{ flex: mastery.weak }" />
+          <div
+            v-if="mastery.untouched > 0"
+            class="seg untouched"
+            :style="{ flex: mastery.untouched }"
+          />
+        </div>
+        <div ref="rulerEl" class="mastery-ruler" :style="{ height: masteryRuler.height + 'px' }">
+          <div
+            v-for="item in masteryRuler.items"
+            :key="item.key"
+            class="mr-slot"
+            :style="{ flex: item.value }"
+          >
+            <span class="mr-label" :style="{ top: item.top + 'px' }"
+              >{{ item.label }} <strong>{{ item.value }}</strong></span
+            >
           </div>
         </div>
       </section>
-    </Transition>
 
-    <!-- Grouped categories (history/party/military): full-set bar + group cards -->
-    <section class="section" v-if="isGroupView && !hasSubBanks">
-      <div class="full-set-bar">
-        <div class="full-set-info">
-          <h2>{{ groupViewSectionTitle }}</h2>
-          <p class="full-set-desc">{{ groupViewHint }}</p>
-        </div>
-        <div class="full-set-actions">
-          <button class="btn btn-accent" @click="startQuiz('sequential')">刷整套 · 顺序</button>
-          <button class="btn btn-outline" @click="startQuiz('random')">刷整套 · 随机</button>
-          <button class="btn btn-outline" :disabled="!totals.total" @click="openPaperExport()">
-            导出试卷
-          </button>
-          <ActionMenuButton
-            label="未做"
-            :items="ORDER_ITEMS"
-            @select="(shuffle) => startQuiz('untouched', { shuffle })"
-          />
-          <ActionMenuButton
-            variant="danger"
-            label="错题"
-            :items="ORDER_ITEMS"
-            @select="(shuffle) => startQuiz('wrong', { shuffle })"
-          />
-        </div>
-      </div>
-      <div class="group-grid">
-        <div v-for="g in groupViewList" :key="g.groupId" class="group-card">
-          <div class="gc-header">
-            <span class="gc-title">{{ g.groupTitle }}</span>
-            <span class="gc-count">{{ groupStats[g.groupId]?.total ?? g.count }} 题</span>
-          </div>
-          <div class="gc-stats">
-            <span
-              >已做 <strong>{{ groupStats[g.groupId]?.done ?? 0 }}</strong></span
-            >
-            <span
-              >正确率
-              <strong>{{
-                groupStats[g.groupId] && groupStats[g.groupId].attempts
-                  ? Math.round(
-                      (groupStats[g.groupId].correct / groupStats[g.groupId].attempts) * 100,
-                    ) + '%'
-                  : '--'
-              }}</strong></span
-            >
-            <span
-              >错题 <strong>{{ groupStats[g.groupId]?.wrong ?? 0 }}</strong></span
-            >
-          </div>
-          <div class="gc-actions">
-            <button class="btn btn-accent btn-sm" @click="startGroupQuiz(g.groupId, 'sequential')">
-              顺序
-            </button>
-            <button class="btn btn-outline btn-sm" @click="startGroupQuiz(g.groupId, 'random')">
-              随机
-            </button>
-            <button
-              class="btn btn-outline btn-sm"
-              :disabled="!groupStats[g.groupId]?.total"
-              @click="openPaperExport(g)"
-            >
-              导出试卷
-            </button>
-            <button
-              v-if="groupsWithFillQuestions.has(g.groupId)"
-              class="btn btn-outline btn-sm"
-              @click="startGroupQuiz(g.groupId, 'sequential', { questionType: 'fill' })"
-            >
-              填空题
-            </button>
-            <button
-              v-for="scope in groupScopes.get(g.groupId)"
-              :key="scope.key"
-              class="btn btn-outline btn-sm"
-              @click="startGroupQuiz(g.groupId, 'sequential', { scope: scope.key })"
-            >
-              刷{{ scope.label }}（{{ scope.count }}题）
-            </button>
-            <ActionMenuButton
-              variant="danger"
-              size="sm"
-              :label="`错题 (${groupStats[g.groupId]?.wrongIds.length ?? 0})`"
-              :items="ORDER_ITEMS"
-              :disabled="(groupStats[g.groupId]?.wrongIds.length ?? 0) === 0"
-              @select="(shuffle) => startGroupQuiz(g.groupId, 'wrong', { shuffle })"
-            />
-            <ActionMenuButton
-              size="sm"
-              :label="`未做 (${groupStats[g.groupId]?.untouchedIds.length ?? 0})`"
-              :items="ORDER_ITEMS"
-              :disabled="(groupStats[g.groupId]?.untouchedIds.length ?? 0) === 0"
-              @select="(shuffle) => startGroupQuiz(g.groupId, 'untouched', { shuffle })"
-            />
-            <button
-              class="btn btn-sm"
-              :class="confirmingGroupId === g.groupId ? 'btn-confirm' : 'btn-ghost'"
-              :disabled="(groupStats[g.groupId]?.done ?? 0) === 0"
-              @click="handleResetGroup(g.groupId)"
-            >
-              {{ confirmingGroupId === g.groupId ? '确认重置' : '重置' }}
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="progress-summary" aria-label="练习进度">
-      <div class="summary-item">
-        <span>今日目标（跨学科）</span>
-        <strong>{{ dailyDone }} / {{ dailyGoal }} 题</strong>
-        <span v-if="dailyGoalReached">已达成</span>
-      </div>
-      <div class="summary-item">
-        <span>总进度</span>
-        <strong>已做 {{ totals.done }} 题</strong>
-        <span>共 {{ totals.total }} 题</span>
-      </div>
-    </section>
-
-    <div class="stats-row">
-      <StatCard label="待复习" :value="reviewDueIds.length" sub="间隔重复到期" />
-      <StatCard label="错题数" :value="wrongIds.length" sub="错题重刷优先" />
-      <StatCard label="总正确率" :value="totals.attempts ? totals.rate + '%' : '--'" />
-      <StatCard
-        label="近期正确率"
-        :value="totals.done ? recentCorrectRate + '%' : '--'"
-        sub="近30题"
-      />
-    </div>
-
-    <section class="section">
-      <h2>掌握程度</h2>
-      <!-- 数量为 0 的分段不渲染；数字统一放到色块正下方的标尺里 -->
-      <div class="mastery-bar">
-        <div v-if="mastery.mastered > 0" class="seg mastered" :style="{ flex: mastery.mastered }" />
-        <div v-if="mastery.learning > 0" class="seg learning" :style="{ flex: mastery.learning }" />
-        <div v-if="mastery.weak > 0" class="seg weak" :style="{ flex: mastery.weak }" />
-        <div
-          v-if="mastery.untouched > 0"
-          class="seg untouched"
-          :style="{ flex: mastery.untouched }"
-        />
-      </div>
-      <div ref="rulerEl" class="mastery-ruler" :style="{ height: masteryRuler.height + 'px' }">
-        <div
-          v-for="item in masteryRuler.items"
-          :key="item.key"
-          class="mr-slot"
-          :style="{ flex: item.value }"
-        >
-          <span class="mr-label" :style="{ top: item.top + 'px' }"
-            >{{ item.label }} <strong>{{ item.value }}</strong></span
+      <section class="section" v-if="weakTags.length > 0 && !isGroupView">
+        <h2>{{ weakSectionTitle }}</h2>
+        <TransitionGroup name="x-list" tag="div" class="weak-list">
+          <div
+            v-for="w in weakTags.slice(0, 6)"
+            :key="w.tag"
+            class="weak-item"
+            role="button"
+            tabindex="0"
+            :aria-label="`刷${w.tag}`"
+            @click="startTagQuiz(w.tag)"
+            @keydown.enter="startTagQuiz(w.tag)"
+            @keydown.space.prevent="startTagQuiz(w.tag)"
           >
-        </div>
-      </div>
-    </section>
-
-    <section class="section" v-if="weakTags.length > 0 && !isGroupView">
-      <h2>{{ weakSectionTitle }}</h2>
-      <div class="weak-list">
-        <div
-          v-for="w in weakTags.slice(0, 6)"
-          :key="w.tag"
-          class="weak-item"
-          @click="startTagQuiz(w.tag)"
-        >
-          <div class="weak-info">
-            <span class="weak-tag">{{ w.tag }}</span>
-            <span class="weak-rate">正确率 {{ w.correctRate }}%</span>
+            <div class="weak-info">
+              <span class="weak-tag">{{ w.tag }}</span>
+              <span class="weak-rate">正确率 {{ w.correctRate }}%</span>
+            </div>
+            <div class="weak-bar-bg">
+              <div
+                class="weak-bar"
+                :style="{
+                  transform: `scaleX(${w.correctRate / 100})`,
+                  background:
+                    w.correctRate < 50
+                      ? 'var(--wrong)'
+                      : w.correctRate < 70
+                        ? 'var(--warning)'
+                        : 'var(--correct)',
+                }"
+              />
+            </div>
+            <span class="weak-arrow">&rarr;</span>
           </div>
-          <div class="weak-bar-bg">
-            <div
-              class="weak-bar"
-              :style="{
-                width: w.correctRate + '%',
-                background:
-                  w.correctRate < 50
-                    ? 'var(--wrong)'
-                    : w.correctRate < 70
-                      ? 'var(--warning)'
-                      : 'var(--correct)',
-              }"
-            />
-          </div>
-          <span class="weak-arrow">&rarr;</span>
-        </div>
-      </div>
-    </section>
+        </TransitionGroup>
+      </section>
 
-    <section class="section" v-if="!isGroupView">
-      <h2>{{ tagSectionTitle }}</h2>
-      <div class="tag-cloud">
-        <TagBadge
-          v-for="t in visibleTags"
-          :key="t.tag"
-          :tag="t.tag"
-          :clickable="true"
-          @click="startTagQuiz(t.tag)"
-        />
-      </div>
-    </section>
-  </div>
+      <section class="section" v-if="!isGroupView">
+        <h2>{{ tagSectionTitle }}</h2>
+        <TransitionGroup name="x-list" tag="div" class="tag-cloud">
+          <TagBadge
+            v-for="t in visibleTags"
+            :key="t.tag"
+            :tag="t.tag"
+            :clickable="true"
+            @click="startTagQuiz(t.tag)"
+          />
+        </TransitionGroup>
+      </section>
+    </div>
+  </Transition>
 </template>
 <style scoped>
 .home {
@@ -1104,6 +1154,12 @@ h1 {
   font-size: var(--text-sm);
   color: var(--text-secondary);
 }
+/* 会话明细两行包一层做淡入淡出，保持纵向排列 */
+.resume-meta-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
 .resume-actions {
   flex-shrink: 0;
   display: flex;
@@ -1156,7 +1212,8 @@ h1 {
 }
 .mastery-bar .seg {
   min-width: 0;
-  transition: flex 0.55s var(--ease-brush);
+  /* 分段按权重挂载，不再对 flex 做补间；出现时淡入即可 */
+  animation: fade-up 0.5s var(--ease-brush) both;
 }
 .mastered {
   background: var(--correct);
@@ -1204,6 +1261,8 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  /* 列表过渡的离开项绝对定位，锚定在这个容器里 */
+  position: relative;
 }
 .weak-item {
   display: flex;
@@ -1244,7 +1303,10 @@ h1 {
 }
 .weak-bar {
   height: 100%;
-  transition: width 0.45s var(--ease-brush);
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s var(--ease-brush);
 }
 .weak-arrow {
   color: var(--text-muted);
@@ -1254,6 +1316,7 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   gap: 2px;
+  position: relative;
 }
 
 .section-hint {
@@ -1273,6 +1336,7 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  position: relative;
 }
 .subbank-card {
   display: flex;
@@ -1370,7 +1434,7 @@ h1 {
 .back-btn {
   font-size: var(--text-base);
   padding: 4px 10px;
-  transition: opacity 0.15s;
+  transition: opacity 0.15s var(--ease-ink);
 }
 .back-btn:hover {
   opacity: 0.7;
@@ -1400,6 +1464,7 @@ h1 {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
   gap: 12px;
+  position: relative;
 }
 .group-card {
   background: var(--bg-card);

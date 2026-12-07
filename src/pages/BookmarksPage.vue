@@ -9,6 +9,7 @@ import { db, setBookmark } from '../db/database'
 import { CATEGORIES } from '../config/categories'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { truncate } from '../utils/text'
+import PageSkeleton from '../components/ui/PageSkeleton.vue'
 import { stripMarkdown } from '../utils/renderMarkdown'
 import type { QuestionStats } from '../types/question'
 
@@ -126,74 +127,90 @@ function getMasteryStars(level: number): string {
       <p class="page-subtitle">收藏的题目便于集中复习</p>
     </header>
 
-    <div v-if="loading" class="ui-empty">加载中…</div>
-    <div v-else-if="error" class="ui-empty">
-      <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
-      <button class="btn btn-accent btn-sm" @click="refreshList">重试</button>
-    </div>
-    <template v-else>
-      <div class="toolbar">
-        <div class="ui-tabs">
-          <button :class="{ active: filter === 'all' }" @click="filter = 'all'">全部</button>
-          <button :class="{ active: filter === 'recent' }" @click="filter = 'recent'">最近</button>
-          <button :class="{ active: filter === 'mastered' }" @click="filter = 'mastered'">
-            已掌握
+    <Transition name="fade" mode="out-in">
+      <div v-if="loading" key="loading" class="ui-empty"><PageSkeleton type="list" /></div>
+      <div v-else-if="error" key="error" class="ui-empty">
+        <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
+        <button class="btn btn-accent btn-sm" @click="refreshList">重试</button>
+      </div>
+      <template v-else>
+        <div class="toolbar">
+          <div class="ui-tabs">
+            <button :class="{ active: filter === 'all' }" @click="filter = 'all'">全部</button>
+            <button :class="{ active: filter === 'recent' }" @click="filter = 'recent'">
+              最近
+            </button>
+            <button :class="{ active: filter === 'mastered' }" @click="filter = 'mastered'">
+              已掌握
+            </button>
+          </div>
+          <button
+            class="btn btn-accent"
+            @click="goReview(filteredItems.map((i) => i.questionId))"
+            :disabled="filteredItems.length === 0"
+          >
+            刷全部收藏
           </button>
         </div>
-        <button
-          class="btn btn-accent"
-          @click="goReview(filteredItems.map((i) => i.questionId))"
-          :disabled="filteredItems.length === 0"
-        >
-          刷全部收藏
-        </button>
-      </div>
 
-      <div v-if="filteredItems.length === 0" class="ui-empty">
-        <p>暂无收藏题目</p>
-        <p class="ui-empty-hint">在答题时点击「收藏」按钮即可添加</p>
-      </div>
-      <div v-else class="bookmark-list">
-        <div v-for="item in pagedItems" :key="item.questionId" class="bookmark-item">
-          <div class="bi-main">
-            <span class="bi-id">{{ item.questionId }}</span>
-            <span class="bi-stem">{{ truncate(stripMarkdown(item.stem), 50) }}</span>
-            <span class="bi-group">{{ item.group }}</span>
+        <Transition name="fade" mode="out-in">
+          <div v-if="filteredItems.length === 0" key="empty" class="ui-empty">
+            <p>暂无收藏题目</p>
+            <p class="ui-empty-hint">在答题时点击「收藏」按钮即可添加</p>
           </div>
-          <div class="bi-stats">
-            <span class="badge mastery">
-              {{ getMasteryStars(item.stats.masteryLevel) }}
-            </span>
-            <span class="badge rate" v-if="item.stats.attemptCount > 0">
-              正确率
-              {{ Math.round((item.stats.correctCount / item.stats.attemptCount) * 100) }}%
-            </span>
-          </div>
-          <div class="bi-actions">
-            <button class="btn btn-outline btn-sm" @click="goReview([item.questionId])">
-              刷这题
-            </button>
-            <button class="btn btn-ghost btn-sm" @click="toggleBookmark(item.questionId)">
-              取消收藏
-            </button>
-          </div>
-        </div>
-      </div>
+          <TransitionGroup v-else key="list" name="x-list" tag="div" class="bookmark-list">
+            <div v-for="item in pagedItems" :key="item.questionId" class="bookmark-item">
+              <div class="bi-main">
+                <span class="bi-id">{{ item.questionId }}</span>
+                <span class="bi-stem">{{ truncate(stripMarkdown(item.stem), 50) }}</span>
+                <span class="bi-group">{{ item.group }}</span>
+              </div>
+              <div class="bi-stats">
+                <span class="badge mastery">
+                  {{ getMasteryStars(item.stats.masteryLevel) }}
+                </span>
+                <span class="badge rate" v-if="item.stats.attemptCount > 0">
+                  正确率
+                  {{ Math.round((item.stats.correctCount / item.stats.attemptCount) * 100) }}%
+                </span>
+              </div>
+              <div class="bi-actions">
+                <button class="btn btn-outline btn-sm" @click="goReview([item.questionId])">
+                  刷这题
+                </button>
+                <button class="btn btn-ghost btn-sm" @click="toggleBookmark(item.questionId)">
+                  取消收藏
+                </button>
+              </div>
+            </div>
+          </TransitionGroup>
+        </Transition>
 
-      <div v-if="filteredItems.length > pageSize" class="pagination">
-        <button class="btn btn-outline btn-sm" :disabled="currentPage <= 1" @click="currentPage--">
-          上一页
-        </button>
-        <span class="page-info">第 {{ currentPage }}/{{ totalPages }} 页</span>
-        <button
-          class="btn btn-outline btn-sm"
-          :disabled="currentPage >= totalPages"
-          @click="currentPage++"
-        >
-          下一页
-        </button>
-      </div>
-    </template>
+        <Transition name="fade">
+          <div v-if="filteredItems.length > pageSize" class="pagination">
+            <button
+              class="btn btn-outline btn-sm"
+              :disabled="currentPage <= 1"
+              @click="currentPage--"
+            >
+              上一页
+            </button>
+            <Transition name="fade" mode="out-in">
+              <span :key="currentPage" class="page-info"
+                >第 {{ currentPage }}/{{ totalPages }} 页</span
+              >
+            </Transition>
+            <button
+              class="btn btn-outline btn-sm"
+              :disabled="currentPage >= totalPages"
+              @click="currentPage++"
+            >
+              下一页
+            </button>
+          </div>
+        </Transition>
+      </template>
+    </Transition>
   </div>
 </template>
 <style scoped>
@@ -230,6 +247,8 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  /* 列表过渡的离开项绝对定位，锚定在这个容器里 */
+  position: relative;
 }
 .bookmark-item {
   display: flex;

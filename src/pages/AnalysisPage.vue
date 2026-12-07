@@ -276,247 +276,269 @@ const heatmapData = computed(() => {
 })
 </script>
 <template>
-  <div v-if="loading" class="analysis-page analysis-loading">
-    <PageSkeleton type="list" />
-  </div>
-  <div v-else-if="error" class="analysis-page">
-    <div class="ui-empty">
-      <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
-      <button class="btn btn-accent btn-sm" @click="refresh">重试</button>
+  <Transition name="fade" mode="out-in">
+    <div v-if="loading" key="loading" class="analysis-page analysis-loading">
+      <PageSkeleton type="list" />
     </div>
-  </div>
-  <div v-else class="analysis-page">
-    <header class="page-header">
-      <h1>数据分析</h1>
-    </header>
-
-    <div class="overview-cards">
-      <StatCard label="总题数" :value="overallStats.totalQuestions" />
-      <StatCard label="已做" :value="overallStats.doneQuestions" />
-      <StatCard label="总提交" :value="overallStats.totalAttempts" />
-      <StatCard label="总正确率" :value="overallStats.overallRate + '%'" />
+    <div v-else-if="error" key="error" class="analysis-page">
+      <div class="ui-empty">
+        <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
+        <button class="btn btn-accent btn-sm" @click="refresh">重试</button>
+      </div>
     </div>
+    <div v-else key="content" class="analysis-page">
+      <header class="page-header">
+        <h1>数据分析</h1>
+      </header>
 
-    <div class="ui-tabs">
-      <button :class="{ active: viewMode === 'groups' }" @click="viewMode = 'groups'">
-        按题组
-      </button>
-      <button :class="{ active: viewMode === 'tags' }" @click="viewMode = 'tags'">
-        {{ tagTabLabel }}
-      </button>
-      <button :class="{ active: viewMode === 'wrong' }" @click="viewMode = 'wrong'">
-        高频错题
-      </button>
-      <button :class="{ active: viewMode === 'trend' }" @click="viewMode = 'trend'">
-        答题趋势
-      </button>
-      <button :class="{ active: viewMode === 'heatmap' }" @click="viewMode = 'heatmap'">
-        每日活跃
-      </button>
-      <button :class="{ active: viewMode === 'speed' }" @click="viewMode = 'speed'">
-        答题速度
-      </button>
-    </div>
+      <div class="overview-cards">
+        <StatCard label="总题数" :value="overallStats.totalQuestions" />
+        <StatCard label="已做" :value="overallStats.doneQuestions" />
+        <StatCard label="总提交" :value="overallStats.totalAttempts" />
+        <StatCard label="总正确率" :value="overallStats.overallRate + '%'" />
+      </div>
 
-    <div v-if="viewMode === 'groups'" class="table-scroll">
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th>题组</th>
-            <th>题数</th>
-            <th>已做</th>
-            <th>正确率</th>
-            <th>进度</th>
-            <th>操作</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr v-for="g in groupAnalysis" :key="g.id">
-            <td>
-              <strong>{{ g.title }}</strong>
-            </td>
-            <td>{{ g.total }}</td>
-            <td>{{ g.done }}</td>
-            <td
-              :class="
-                g.done === 0 ? 'na' : g.rate >= 70 ? 'green' : g.rate >= 40 ? 'yellow' : 'red'
-              "
-            >
-              {{ g.done === 0 ? '—' : g.rate + '%' }}
-            </td>
-            <td>
-              <div class="mini-bar"><div :style="{ width: (g.done / g.total) * 100 + '%' }" /></div>
-            </td>
-            <td>
-              <button
-                class="btn btn-outline btn-sm"
-                @click="router.push({ path: '/quiz', query: { group: g.id } })"
-              >
-                刷题
-              </button>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div v-if="viewMode === 'tags'" class="table-scroll">
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th>{{ tagTableHeader }}</th>
-            <th>题数</th>
-            <th>做题次数</th>
-            <th>正确率</th>
-            <th>状态</th>
-            <th>操作</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr v-for="t in tagAnalysis" :key="t.point">
-            <td>
-              <strong>{{ t.point }}</strong>
-            </td>
-            <td>{{ t.questionCount }}</td>
-            <td>{{ t.attempts }}</td>
-            <td
-              :class="
-                t.attempts === 0 ? 'na' : t.rate >= 70 ? 'green' : t.rate >= 40 ? 'yellow' : 'red'
-              "
-            >
-              {{ t.attempts === 0 ? '—' : t.rate + '%' }}
-            </td>
-            <td>
-              <span v-if="t.rate >= 80" class="status good">已掌握</span>
-              <span v-else-if="t.rate >= 50" class="status warn">需巩固</span>
-              <span v-else-if="t.attempts > 0" class="status bad">优先复习</span>
-              <span v-else class="status na">--</span>
-            </td>
-            <td>
-              <button
-                class="btn btn-outline btn-sm"
-                @click="router.push({ path: '/quiz', query: { tag: t.point } })"
-              >
-                刷题
-              </button>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div v-if="viewMode === 'wrong'" class="wrong-table">
-      <div v-for="w in topWrongQuestions" :key="w.id" class="wrong-row">
-        <span class="w-id">{{ w.id }}</span>
-        <span class="w-stem">{{ w.stem }}</span>
-        <span class="w-count">错 {{ w.wrongCount }} 次</span>
-        <span class="w-rate">{{ w.rate }}%</span>
-        <button
-          class="btn btn-outline btn-sm"
-          @click="router.push({ path: '/quiz', query: { category: activeCategory, ids: w.id } })"
-        >
-          刷这题
+      <div class="ui-tabs">
+        <button :class="{ active: viewMode === 'groups' }" @click="viewMode = 'groups'">
+          按题组
+        </button>
+        <button :class="{ active: viewMode === 'tags' }" @click="viewMode = 'tags'">
+          {{ tagTabLabel }}
+        </button>
+        <button :class="{ active: viewMode === 'wrong' }" @click="viewMode = 'wrong'">
+          高频错题
+        </button>
+        <button :class="{ active: viewMode === 'trend' }" @click="viewMode = 'trend'">
+          答题趋势
+        </button>
+        <button :class="{ active: viewMode === 'heatmap' }" @click="viewMode = 'heatmap'">
+          每日活跃
+        </button>
+        <button :class="{ active: viewMode === 'speed' }" @click="viewMode = 'speed'">
+          答题速度
         </button>
       </div>
-      <p v-if="topWrongQuestions.length === 0" class="ui-empty">暂无错题</p>
-    </div>
 
-    <div v-if="viewMode === 'trend'" class="trend-section">
-      <p class="trend-summary">
-        近 {{ trendDots.total }} 次答题中，正确 {{ trendDots.correct }} 次 · 正确率
-        {{ trendDots.rate }}%
-        <span v-if="trendDots.total === 0" class="empty-inline">（当前学科还没有答题记录）</span>
-      </p>
-      <div
-        v-if="trendDots.total > 0"
-        class="trend-dots"
-        role="img"
-        :aria-label="`最近 ${trendDots.total} 次答题，正确率 ${trendDots.rate}%`"
-      >
-        <span
-          v-for="a in trendDots.dots"
-          :key="a.id"
-          :class="['trend-dot', a.isCorrect ? 'correct' : 'wrong']"
-          :title="`${a.createdAt.slice(0, 16).replace('T', ' ')} · ${a.isCorrect ? '正确' : '错误'}`"
-        />
-      </div>
-      <p v-if="trendDots.total > 0" class="trend-legend">
-        <span class="leg correct">&bull;</span> 正确 <span class="leg wrong">&bull;</span> 错误
-        <span class="leg hint">左 → 右 = 旧 → 新</span>
-      </p>
-    </div>
+      <!-- 六个视图同一位置互换，按 viewMode 整体淡入淡出 -->
+      <Transition name="fade" mode="out-in">
+        <div :key="viewMode">
+          <div v-if="viewMode === 'groups'" class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>题组</th>
+                  <th>题数</th>
+                  <th>已做</th>
+                  <th>正确率</th>
+                  <th>进度</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="g in groupAnalysis" :key="g.id">
+                  <td>
+                    <strong>{{ g.title }}</strong>
+                  </td>
+                  <td>{{ g.total }}</td>
+                  <td>{{ g.done }}</td>
+                  <td
+                    :class="
+                      g.done === 0 ? 'na' : g.rate >= 70 ? 'green' : g.rate >= 40 ? 'yellow' : 'red'
+                    "
+                  >
+                    {{ g.done === 0 ? '—' : g.rate + '%' }}
+                  </td>
+                  <td>
+                    <div class="mini-bar">
+                      <div :style="{ width: (g.done / g.total) * 100 + '%' }" />
+                    </div>
+                  </td>
+                  <td>
+                    <button
+                      class="btn btn-outline btn-sm"
+                      @click="router.push({ path: '/quiz', query: { group: g.id } })"
+                    >
+                      刷题
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-    <div v-if="viewMode === 'heatmap'" class="heatmap-section">
-      <p class="heatmap-summary">
-        近 30 天中有 <strong>{{ heatmapData.totalActive }}</strong> 天活跃，单日最高
-        <strong>{{ heatmapData.maxCount }}</strong> 题
-        <span v-if="heatmapData.totalActive === 0" class="empty-inline">
-          （当前学科还没有答题记录）
-        </span>
-      </p>
-      <div class="heatmap-grid" role="img" aria-label="近 30 天每日答题热力图">
-        <div
-          v-for="d in heatmapData.days"
-          :key="d.date"
-          :class="['heatmap-cell', `level-${d.level}`]"
-          :title="`${d.date} · ${d.count} 题`"
-        />
-      </div>
-      <div class="heatmap-labels">
-        <span v-for="d in heatmapData.days" :key="d.date" class="heatmap-label">
-          {{ d.label }}
-        </span>
-      </div>
-      <div class="heatmap-legend">
-        <span class="leg-label">少</span>
-        <span class="heatmap-cell level-0" />
-        <span class="heatmap-cell level-1" />
-        <span class="heatmap-cell level-2" />
-        <span class="heatmap-cell level-3" />
-        <span class="leg-label">多</span>
-      </div>
-    </div>
+          <div v-if="viewMode === 'tags'" class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>{{ tagTableHeader }}</th>
+                  <th>题数</th>
+                  <th>做题次数</th>
+                  <th>正确率</th>
+                  <th>状态</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="t in tagAnalysis" :key="t.point">
+                  <td>
+                    <strong>{{ t.point }}</strong>
+                  </td>
+                  <td>{{ t.questionCount }}</td>
+                  <td>{{ t.attempts }}</td>
+                  <td
+                    :class="
+                      t.attempts === 0
+                        ? 'na'
+                        : t.rate >= 70
+                          ? 'green'
+                          : t.rate >= 40
+                            ? 'yellow'
+                            : 'red'
+                    "
+                  >
+                    {{ t.attempts === 0 ? '—' : t.rate + '%' }}
+                  </td>
+                  <td>
+                    <span v-if="t.rate >= 80" class="status good">已掌握</span>
+                    <span v-else-if="t.rate >= 50" class="status warn">需巩固</span>
+                    <span v-else-if="t.attempts > 0" class="status bad">优先复习</span>
+                    <span v-else class="status na">--</span>
+                  </td>
+                  <td>
+                    <button
+                      class="btn btn-outline btn-sm"
+                      @click="router.push({ path: '/quiz', query: { tag: t.point } })"
+                    >
+                      刷题
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-    <div v-if="viewMode === 'speed'" class="speed-section">
-      <div v-if="speedAnalysis.avgMs === 0" class="ui-empty">暂无答题速度数据</div>
-      <div v-else class="speed-cards">
-        <div class="speed-card">
-          <span class="speed-num">{{ (speedAnalysis.avgMs / 1000).toFixed(1) }}s</span>
-          <span class="speed-label">平均答题时间</span>
+          <div v-if="viewMode === 'wrong'" class="wrong-table">
+            <div v-for="w in topWrongQuestions" :key="w.id" class="wrong-row">
+              <span class="w-id">{{ w.id }}</span>
+              <span class="w-stem">{{ w.stem }}</span>
+              <span class="w-count">错 {{ w.wrongCount }} 次</span>
+              <span class="w-rate">{{ w.rate }}%</span>
+              <button
+                class="btn btn-outline btn-sm"
+                @click="
+                  router.push({ path: '/quiz', query: { category: activeCategory, ids: w.id } })
+                "
+              >
+                刷这题
+              </button>
+            </div>
+            <p v-if="topWrongQuestions.length === 0" class="ui-empty">暂无错题</p>
+          </div>
+
+          <div v-if="viewMode === 'trend'" class="trend-section">
+            <p class="trend-summary">
+              近 {{ trendDots.total }} 次答题中，正确 {{ trendDots.correct }} 次 · 正确率
+              {{ trendDots.rate }}%
+              <span v-if="trendDots.total === 0" class="empty-inline"
+                >（当前学科还没有答题记录）</span
+              >
+            </p>
+            <div
+              v-if="trendDots.total > 0"
+              class="trend-dots"
+              role="img"
+              :aria-label="`最近 ${trendDots.total} 次答题，正确率 ${trendDots.rate}%`"
+            >
+              <span
+                v-for="a in trendDots.dots"
+                :key="a.id"
+                :class="['trend-dot', a.isCorrect ? 'correct' : 'wrong']"
+                :title="`${a.createdAt.slice(0, 16).replace('T', ' ')} · ${a.isCorrect ? '正确' : '错误'}`"
+              />
+            </div>
+            <p v-if="trendDots.total > 0" class="trend-legend">
+              <span class="leg correct">&bull;</span> 正确
+              <span class="leg wrong">&bull;</span> 错误
+              <span class="leg hint">左 → 右 = 旧 → 新</span>
+            </p>
+          </div>
+
+          <div v-if="viewMode === 'heatmap'" class="heatmap-section">
+            <p class="heatmap-summary">
+              近 30 天中有 <strong>{{ heatmapData.totalActive }}</strong> 天活跃，单日最高
+              <strong>{{ heatmapData.maxCount }}</strong> 题
+              <span v-if="heatmapData.totalActive === 0" class="empty-inline">
+                （当前学科还没有答题记录）
+              </span>
+            </p>
+            <div class="heatmap-grid" role="img" aria-label="近 30 天每日答题热力图">
+              <div
+                v-for="d in heatmapData.days"
+                :key="d.date"
+                :class="['heatmap-cell', `level-${d.level}`]"
+                :title="`${d.date} · ${d.count} 题`"
+              />
+            </div>
+            <div class="heatmap-labels">
+              <span v-for="d in heatmapData.days" :key="d.date" class="heatmap-label">
+                {{ d.label }}
+              </span>
+            </div>
+            <div class="heatmap-legend">
+              <span class="leg-label">少</span>
+              <span class="heatmap-cell level-0" />
+              <span class="heatmap-cell level-1" />
+              <span class="heatmap-cell level-2" />
+              <span class="heatmap-cell level-3" />
+              <span class="leg-label">多</span>
+            </div>
+          </div>
+
+          <div v-if="viewMode === 'speed'" class="speed-section">
+            <div v-if="speedAnalysis.avgMs === 0" class="ui-empty">暂无答题速度数据</div>
+            <div v-else class="speed-cards">
+              <div class="speed-card">
+                <span class="speed-num">{{ (speedAnalysis.avgMs / 1000).toFixed(1) }}s</span>
+                <span class="speed-label">平均答题时间</span>
+              </div>
+              <div class="speed-card">
+                <span class="speed-num correct"
+                  >{{ (speedAnalysis.avgCorrectMs / 1000).toFixed(1) }}s</span
+                >
+                <span class="speed-label">正确题平均时间</span>
+              </div>
+              <div class="speed-card">
+                <span class="speed-num wrong"
+                  >{{ (speedAnalysis.avgWrongMs / 1000).toFixed(1) }}s</span
+                >
+                <span class="speed-label">错误题平均时间</span>
+              </div>
+            </div>
+            <div v-if="speedAnalysis.fastest && speedAnalysis.slowest" class="speed-details">
+              <p>
+                最快答题：
+                <strong>{{ (speedAnalysis.fastest.elapsedMs / 1000).toFixed(1) }}s</strong>
+                （{{ speedAnalysis.fastest.isCorrect ? '正确' : '错误' }}）
+              </p>
+              <p>
+                最慢答题：
+                <strong>{{ (speedAnalysis.slowest.elapsedMs / 1000).toFixed(1) }}s</strong>
+                （{{ speedAnalysis.slowest.isCorrect ? '正确' : '错误' }}）
+              </p>
+              <p v-if="speedAnalysis.avgWrongMs > speedAnalysis.avgCorrectMs" class="speed-insight">
+                错误题平均耗时比正确题多
+                <strong
+                  >{{
+                    ((speedAnalysis.avgWrongMs - speedAnalysis.avgCorrectMs) / 1000).toFixed(1)
+                  }}s</strong
+                >， 建议对耗时较长的题目加强练习。
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="speed-card">
-          <span class="speed-num correct"
-            >{{ (speedAnalysis.avgCorrectMs / 1000).toFixed(1) }}s</span
-          >
-          <span class="speed-label">正确题平均时间</span>
-        </div>
-        <div class="speed-card">
-          <span class="speed-num wrong">{{ (speedAnalysis.avgWrongMs / 1000).toFixed(1) }}s</span>
-          <span class="speed-label">错误题平均时间</span>
-        </div>
-      </div>
-      <div v-if="speedAnalysis.fastest && speedAnalysis.slowest" class="speed-details">
-        <p>
-          最快答题：
-          <strong>{{ (speedAnalysis.fastest.elapsedMs / 1000).toFixed(1) }}s</strong>
-          （{{ speedAnalysis.fastest.isCorrect ? '正确' : '错误' }}）
-        </p>
-        <p>
-          最慢答题：
-          <strong>{{ (speedAnalysis.slowest.elapsedMs / 1000).toFixed(1) }}s</strong>
-          （{{ speedAnalysis.slowest.isCorrect ? '正确' : '错误' }}）
-        </p>
-        <p v-if="speedAnalysis.avgWrongMs > speedAnalysis.avgCorrectMs" class="speed-insight">
-          错误题平均耗时比正确题多
-          <strong
-            >{{
-              ((speedAnalysis.avgWrongMs - speedAnalysis.avgCorrectMs) / 1000).toFixed(1)
-            }}s</strong
-          >， 建议对耗时较长的题目加强练习。
-        </p>
-      </div>
+      </Transition>
     </div>
-  </div>
+  </Transition>
 </template>
 <style scoped>
 .analysis-page {
@@ -736,7 +758,7 @@ h1 {
     border-right: 1px solid var(--border);
   }
   .data-table th:first-child {
-    z-index: 1;
+    z-index: var(--z-raised);
   }
 }
 .heatmap-cell {

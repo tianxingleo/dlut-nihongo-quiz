@@ -237,7 +237,11 @@ const computedSubtitle = computed(() => {
           @click="toggleFurigana"
         >
           <span v-if="isFuriganaLoading" class="loading-spinner" />
-          <span v-else>{{ furiganaEnabled ? '假名·开' : '假名·关' }}</span>
+          <Transition v-else name="fade" mode="out-in">
+            <span :key="String(furiganaEnabled)">{{
+              furiganaEnabled ? '假名·开' : '假名·关'
+            }}</span>
+          </Transition>
         </button>
       </div>
       <p class="subtitle">{{ computedSubtitle }}</p>
@@ -259,7 +263,15 @@ const computedSubtitle = computed(() => {
         <GrammarToc :items="toc" :active-id="activeId" @navigate="navigateTo" />
       </aside>
       <div class="notes-content-wrapper">
-        <article ref="notesContentRef" class="notes-content markdown-body" v-html="html" />
+        <!-- 注音开关整篇重渲染，按注音态按键淡入，避免闪换 -->
+        <Transition name="fade" mode="out-in">
+          <article
+            :key="String(furiganaEnabled)"
+            ref="notesContentRef"
+            class="notes-content markdown-body"
+            v-html="html"
+          />
+        </Transition>
 
         <!-- 文字选中浮动工具栏（仅在 AI 已配置时显示） -->
         <TextSelectionToolbar
@@ -331,9 +343,9 @@ h1 {
   border-radius: var(--radius-none);
   cursor: pointer;
   transition:
-    background 0.2s ease,
-    color 0.2s ease,
-    border-color 0.2s ease;
+    background 0.2s var(--ease-ink),
+    color 0.2s var(--ease-ink),
+    border-color 0.2s var(--ease-ink);
   margin-left: auto;
 }
 .furigana-toggle:hover:not(:disabled) {
@@ -436,6 +448,12 @@ h1 {
   }
   .mobile-lesson-switcher {
     display: flex;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-spinner {
+    animation: none;
   }
 }
 </style>

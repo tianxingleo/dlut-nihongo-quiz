@@ -61,65 +61,69 @@ const {
       :source="{ title: paperExportTitle, questions }"
       @close="showPaperExport = false"
     />
-    <QuizAnswerPanel
-      v-if="!finished && currentQuestion"
-      :progress="progress"
-      :current-index="currentIndex"
-      :total="questions.length"
-      :status-of="statusOf"
-      :practice-label="practiceLabel"
-      :formatted-time="formattedTime"
-      :is-exam-mode="isExamMode"
-      :remaining-time="remainingTime"
-      :formatted-remaining-time="formattedRemainingTime"
-      :reselect-notice="currentQuestion ? reselectIds.has(currentQuestion.id) : false"
-      :question="currentQuestion"
-      :selected-key="selectedKey"
-      :submitted="submitted"
-      :question-index="currentIndex"
-      :total-questions="questions.length"
-      :bookmarked="bookmarked"
-      :show-explanation="showExplanation"
-      :category="activeCategory"
-      @jump="jumpTo"
-      @select="handleSelect"
-      @submit="handleSubmit"
-      @next="handleNext"
-      @prev="handlePrev"
-      @bookmark="handleBookmark"
-      @swipe-prev="handleSwipePrev"
-      @swipe-next="handleSwipeNext"
-      @update:show-explanation="showExplanation = $event"
-      @open-paper-export="showPaperExport = true"
-    />
+    <Transition name="fade" mode="out-in">
+      <QuizAnswerPanel
+        v-if="!finished && currentQuestion"
+        key="answer"
+        :progress="progress"
+        :current-index="currentIndex"
+        :total="questions.length"
+        :status-of="statusOf"
+        :practice-label="practiceLabel"
+        :formatted-time="formattedTime"
+        :is-exam-mode="isExamMode"
+        :remaining-time="remainingTime"
+        :formatted-remaining-time="formattedRemainingTime"
+        :reselect-notice="currentQuestion ? reselectIds.has(currentQuestion.id) : false"
+        :question="currentQuestion"
+        :selected-key="selectedKey"
+        :submitted="submitted"
+        :question-index="currentIndex"
+        :total-questions="questions.length"
+        :bookmarked="bookmarked"
+        :show-explanation="showExplanation"
+        :category="activeCategory"
+        @jump="jumpTo"
+        @select="handleSelect"
+        @submit="handleSubmit"
+        @next="handleNext"
+        @prev="handlePrev"
+        @bookmark="handleBookmark"
+        @swipe-prev="handleSwipePrev"
+        @swipe-next="handleSwipeNext"
+        @update:show-explanation="showExplanation = $event"
+        @open-paper-export="showPaperExport = true"
+      />
 
-    <QuizResultPanel
-      v-else-if="finished"
-      :correct-count="correctCount"
-      :total="questions.length"
-      :wrong-count="wrongList.length"
-      :wrong-questions="wrongQuestions"
-      @restart="restart"
-      @go-home="goHome"
-      @open-paper-export="showPaperExport = true"
-      @practice-wrong="goPracticeWrong"
-      @redo-wrong="goRedoWrong"
-    />
+      <QuizResultPanel
+        v-else-if="finished"
+        key="result"
+        :correct-count="correctCount"
+        :total="questions.length"
+        :wrong-count="wrongList.length"
+        :wrong-questions="wrongQuestions"
+        @restart="restart"
+        @go-home="goHome"
+        @open-paper-export="showPaperExport = true"
+        @practice-wrong="goPracticeWrong"
+        @redo-wrong="goRedoWrong"
+      />
 
-    <div v-else-if="loadError" class="quiz-error">
-      <div class="error-box">
-        <h2>加载失败</h2>
-        <p>{{ loadError }}</p>
-        <RouterLink class="btn btn-accent" to="/">返回课程列表</RouterLink>
+      <div v-else-if="loadError" key="error" class="quiz-error">
+        <div class="error-box">
+          <h2>加载失败</h2>
+          <p>{{ loadError }}</p>
+          <RouterLink class="btn btn-accent" to="/">返回课程列表</RouterLink>
+        </div>
       </div>
-    </div>
 
-    <div v-else-if="loading" class="ui-empty"><PageSkeleton type="detail" /></div>
-    <div v-else class="ui-empty" role="status">
-      <h2>暂无符合条件的题目</h2>
-      <p>请返回题库，选择其他题组或练习方式。</p>
-      <button class="btn btn-accent" @click="goHome">返回题库</button>
-    </div>
+      <div v-else-if="loading" key="loading" class="ui-empty"><PageSkeleton type="detail" /></div>
+      <div v-else key="empty" class="ui-empty" role="status">
+        <h2>暂无符合条件的题目</h2>
+        <p>请返回题库，选择其他题组或练习方式。</p>
+        <button class="btn btn-accent" @click="goHome">返回题库</button>
+      </div>
+    </Transition>
 
     <!-- 离开确认弹窗 -->
     <UiModal :visible="showLeaveConfirm" label="确认离开" @close="cancelLeave">

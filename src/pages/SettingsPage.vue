@@ -294,7 +294,11 @@ function handleAutoSyncToggle() {
           <span class="goal-unit">题/天</span>
         </div>
       </div>
-      <p v-if="dailyGoal < 1 || dailyGoal > 200" class="validation-hint">请输入 1-200 之间的数字</p>
+      <Transition name="fade">
+        <p v-if="dailyGoal < 1 || dailyGoal > 200" class="validation-hint">
+          请输入 1-200 之间的数字
+        </p>
+      </Transition>
     </div>
 
     <div class="section">
@@ -305,7 +309,11 @@ function handleAutoSyncToggle() {
       </div>
       <div class="action-row">
         <button class="btn btn-outline danger" @click="handleClear">
-          {{ confirmClear ? '再次点击确认清空' : '清空所有数据' }}
+          <Transition name="fade" mode="out-in">
+            <span :key="String(confirmClear)">{{
+              confirmClear ? '再次点击确认清空' : '清空所有数据'
+            }}</span>
+          </Transition>
         </button>
       </div>
     </div>
@@ -337,7 +345,9 @@ function handleAutoSyncToggle() {
 
       <div class="sync-status">
         <span class="status-dot" :class="syncStatusClass"></span>
-        <span>{{ syncStatusText }}</span>
+        <Transition name="fade" mode="out-in">
+          <span :key="syncStatusClass">{{ syncStatusText }}</span>
+        </Transition>
       </div>
 
       <template v-if="!syncConnected">
@@ -375,10 +385,12 @@ function handleAutoSyncToggle() {
             <input v-model="rememberSyncToken" type="checkbox" />
             <span>记住 Token（保存在本机浏览器）</span>
           </label>
-          <p v-if="rememberSyncToken" class="risk-hint">
-            风险提示：Token
-            将以明文存放在本机浏览器存储中，能接触这台设备的人可能看到。请勿在公共电脑上勾选。
-          </p>
+          <Transition name="fade">
+            <p v-if="rememberSyncToken" class="risk-hint">
+              风险提示：Token
+              将以明文存放在本机浏览器存储中，能接触这台设备的人可能看到。请勿在公共电脑上勾选。
+            </p>
+          </Transition>
 
           <details class="advanced">
             <summary>手动填写 gist 编号（找回老记录）</summary>
@@ -394,7 +406,9 @@ function handleAutoSyncToggle() {
 
           <div class="ai-actions">
             <button class="btn btn-accent" :disabled="connecting" @click="handleConnect">
-              {{ connecting ? '连接中...' : '连接并同步' }}
+              <span v-if="connecting" class="ui-spinner" aria-hidden="true" />{{
+                connecting ? '连接中...' : '连接并同步'
+              }}
             </button>
           </div>
         </div>
@@ -413,26 +427,32 @@ function handleAutoSyncToggle() {
           <span>上次同步</span>
           <span>{{ lastSyncText || '尚未同步' }}</span>
         </div>
-        <div v-if="pendingCount > 0" class="info-row">
-          <span>待同步</span>
-          <span>{{ pendingCount }} 条</span>
-        </div>
-
-        <div v-if="needsPassword" class="form-group resume-block">
-          <label for="sync-password-again">同步密码</label>
-          <div class="api-key-input">
-            <input
-              id="sync-password-again"
-              v-model="syncPasswordInput"
-              type="password"
-              placeholder="刷新后需重新输入密码"
-              autocomplete="off"
-            />
-            <button class="toggle-visibility" :disabled="resuming" @click="handleResumeSync">
-              {{ resuming ? '恢复中' : '恢复同步' }}
-            </button>
+        <Transition name="fade">
+          <div v-if="pendingCount > 0" class="info-row">
+            <span>待同步</span>
+            <span>{{ pendingCount }} 条</span>
           </div>
-        </div>
+        </Transition>
+
+        <Transition name="fade">
+          <div v-if="needsPassword" class="form-group resume-block">
+            <label for="sync-password-again">同步密码</label>
+            <div class="api-key-input">
+              <input
+                id="sync-password-again"
+                v-model="syncPasswordInput"
+                type="password"
+                placeholder="刷新后需重新输入密码"
+                autocomplete="off"
+              />
+              <button class="toggle-visibility" :disabled="resuming" @click="handleResumeSync">
+                <span v-if="resuming" class="ui-spinner" aria-hidden="true" />{{
+                  resuming ? '恢复中' : '恢复同步'
+                }}
+              </button>
+            </div>
+          </div>
+        </Transition>
 
         <div class="ai-toggle-row">
           <span>自动同步</span>
@@ -443,13 +463,17 @@ function handleAutoSyncToggle() {
 
         <div class="ai-actions">
           <button class="btn btn-accent" :disabled="syncing" @click="handleSyncNow">
-            {{ syncing ? '同步中...' : '立即同步' }}
+            <span v-if="syncing" class="ui-spinner" aria-hidden="true" />{{
+              syncing ? '同步中...' : '立即同步'
+            }}
           </button>
           <button class="btn btn-outline danger" @click="handleDisconnectSync">断开连接</button>
         </div>
       </template>
 
-      <div v-if="syncError" class="test-result error" role="alert">{{ syncError }}</div>
+      <Transition name="rise">
+        <div v-if="syncError" class="test-result error" role="alert">{{ syncError }}</div>
+      </Transition>
     </div>
 
     <div class="section">
@@ -534,18 +558,22 @@ function handleAutoSyncToggle() {
             :disabled="!aiForm.apiKey || testingConnection"
             @click="handleTestConnection"
           >
-            {{ testingConnection ? '测试中...' : '测试连接' }}
+            <span v-if="testingConnection" class="ui-spinner" aria-hidden="true" />{{
+              testingConnection ? '测试中...' : '测试连接'
+            }}
           </button>
         </div>
 
-        <div
-          v-if="testResult"
-          class="test-result"
-          :class="testResult.success ? 'success' : 'error'"
-          role="alert"
-        >
-          {{ testResult.message }}
-        </div>
+        <Transition name="rise">
+          <div
+            v-if="testResult"
+            class="test-result"
+            :class="testResult.success ? 'success' : 'error'"
+            role="alert"
+          >
+            {{ testResult.message }}
+          </div>
+        </Transition>
       </div>
     </div>
 
