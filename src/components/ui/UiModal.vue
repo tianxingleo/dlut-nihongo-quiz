@@ -56,13 +56,29 @@ useOverlay(toRef(props, 'visible'), {
   width: 100%;
 }
 .modal-fade-enter-active {
-  transition: opacity 0.2s var(--ease-ink);
+  transition: opacity var(--dur-base) var(--ease-ink);
 }
 .modal-fade-leave-active {
-  transition: opacity 0.15s var(--ease-ink);
+  transition: opacity var(--dur-fast) var(--ease-ink);
 }
 .modal-fade-enter-from,
 .modal-fade-leave-to {
   opacity: 0;
+}
+/* 面板随遮罩上浮：进入慢、离开快 */
+.modal-fade-enter-active .ui-modal {
+  transition:
+    opacity var(--dur-slow) var(--ease-page),
+    transform var(--dur-slow) var(--ease-page);
+}
+.modal-fade-leave-active .ui-modal {
+  transition:
+    opacity var(--dur-fast) var(--ease-ink),
+    transform var(--dur-fast) var(--ease-ink);
+}
+.modal-fade-enter-from .ui-modal,
+.modal-fade-leave-to .ui-modal {
+  opacity: 0;
+  transform: translateY(12px);
 }
 </style>

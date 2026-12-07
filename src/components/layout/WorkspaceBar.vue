@@ -83,19 +83,27 @@ function onSwitchCourse(event: Event) {
 <template>
   <div class="workspace-bar">
     <div class="workspace-top">
-      <nav class="workspace-crumbs" aria-label="课程面包屑">
-        <RouterLink class="crumb-link" to="/">课程广场</RouterLink>
-        <span class="crumb-sep" aria-hidden="true">/</span>
-        <span class="crumb-stage">{{ stageName }}</span>
-        <span class="crumb-sep" aria-hidden="true">/</span>
-        <RouterLink class="crumb-link crumb-course" :to="`/course/${entry.key}`">
+      <TransitionGroup name="fade" tag="nav" class="workspace-crumbs" aria-label="课程面包屑">
+        <RouterLink key="home" class="crumb-link" to="/">课程广场</RouterLink>
+        <span key="sep1" class="crumb-sep" aria-hidden="true">/</span>
+        <span :key="`stage-${stageName}`" class="crumb-stage">{{ stageName }}</span>
+        <span key="sep2" class="crumb-sep" aria-hidden="true">/</span>
+        <RouterLink
+          :key="`course-${entry.key}`"
+          class="crumb-link crumb-course"
+          :to="`/course/${entry.key}`"
+        >
           {{ entry.name }}
         </RouterLink>
-        <template v-if="paperLabel">
-          <span class="crumb-sep" aria-hidden="true">/</span>
-          <span class="crumb-paper" aria-current="page">{{ paperLabel }}</span>
-        </template>
-      </nav>
+        <span v-if="paperLabel" key="sep3" class="crumb-sep" aria-hidden="true">/</span>
+        <span
+          v-if="paperLabel"
+          :key="`paper-${paperLabel}`"
+          class="crumb-paper"
+          aria-current="page"
+          >{{ paperLabel }}</span
+        >
+      </TransitionGroup>
       <label class="workspace-switcher">
         <span class="switcher-label">切换课程</span>
         <select

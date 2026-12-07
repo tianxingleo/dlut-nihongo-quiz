@@ -360,16 +360,18 @@ function switchWorkspaceCourse(entryKey: string) {
       </div>
     </Transition>
 
-    <WorkspaceBar
-      v-if="workspaceEntry"
-      :entry="workspaceEntry"
-      :category="workspaceCategory"
-      :stage-name="workspaceStageName"
-      :paper-label="workspacePaperLabel"
-      :active-tab="workspaceActiveTab"
-      :notes="workspaceNotes"
-      @switch-course="switchWorkspaceCourse"
-    />
+    <Transition name="fade">
+      <WorkspaceBar
+        v-if="workspaceEntry"
+        :entry="workspaceEntry"
+        :category="workspaceCategory"
+        :stage-name="workspaceStageName"
+        :paper-label="workspacePaperLabel"
+        :active-tab="workspaceActiveTab"
+        :notes="workspaceNotes"
+        @switch-course="switchWorkspaceCourse"
+      />
+    </Transition>
 
     <main class="main" id="main-content">
       <router-view v-slot="{ Component }">
@@ -395,16 +397,25 @@ function switchWorkspaceCourse(entryKey: string) {
           @keydown.enter.prevent="startLongPress"
           @keydown.space.prevent="startLongPress"
         >
-          <span class="press-ring" :style="{ width: unlockProgress + '%' }"></span>
+          <span class="press-ring" :style="{ transform: `scaleX(${unlockProgress / 100})` }"></span>
           题库 &copy; 2025 tianxingleo
         </span>
         <a href="https://github.com/tianxingleo/dlut-nihongo-quiz" target="_blank">GitHub</a>
         <span>Apache-2.0</span>
         <span>DLUT 国际信息与软件学院</span>
-        <template v-if="isUnlocked">
-          <button class="footer-exit-btn" @click="router.push('/hidden-portal')">暗阁</button>
-          <button class="footer-exit-btn" @click="exitHidden">合上</button>
-        </template>
+        <TransitionGroup name="fade">
+          <button
+            v-if="isUnlocked"
+            key="portal"
+            class="footer-exit-btn"
+            @click="router.push('/hidden-portal')"
+          >
+            暗阁
+          </button>
+          <button v-if="isUnlocked" key="exit" class="footer-exit-btn" @click="exitHidden">
+            合上
+          </button>
+        </TransitionGroup>
       </div>
     </footer>
   </div>
@@ -422,7 +433,7 @@ function switchWorkspaceCourse(entryKey: string) {
 /* 跳过导航链接 — 对屏幕阅读器和键盘用户可见，普通用户隐藏 */
 .skip-to-content {
   position: absolute;
-  top: -100%;
+  top: 0;
   left: 0;
   z-index: var(--z-skip);
   padding: 8px 16px;
@@ -431,10 +442,11 @@ function switchWorkspaceCourse(entryKey: string) {
   font-size: var(--text-md);
   font-weight: 600;
   text-decoration: none;
-  transition: top 0.1s;
+  transform: translateY(-100%);
+  transition: transform var(--dur-fast) var(--ease-ink);
 }
 .skip-to-content:focus {
-  top: 0;
+  transform: translateY(0);
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
@@ -734,7 +746,7 @@ function switchWorkspaceCourse(entryKey: string) {
   color: var(--accent) !important;
 }
 
-/* Drawer transitions */
+/* Drawer transitions — 遮罩淡入淡出，面板左右滑进滑出（进出各走正常过渡，不用反向动画模拟） */
 .drawer-enter-active {
   transition: opacity 0.18s var(--ease-page);
 }
@@ -746,18 +758,14 @@ function switchWorkspaceCourse(entryKey: string) {
   opacity: 0;
 }
 .drawer-enter-active .drawer-panel {
-  animation: drawer-slide-in 0.22s var(--ease-page) both;
+  transition: transform 0.22s var(--ease-page);
 }
 .drawer-leave-active .drawer-panel {
-  animation: drawer-slide-in 0.14s var(--ease-ink) both reverse;
+  transition: transform 0.16s var(--ease-ink);
 }
-@keyframes drawer-slide-in {
-  from {
-    transform: translateX(-100%);
-  }
-  to {
-    transform: translateX(0);
-  }
+.drawer-enter-from .drawer-panel,
+.drawer-leave-to .drawer-panel {
+  transform: translateX(-100%);
 }
 
 .main {
@@ -887,10 +895,13 @@ function switchWorkspaceCourse(entryKey: string) {
   position: absolute;
   bottom: 0;
   left: 0;
+  width: 100%;
   height: 2px;
   background: var(--accent);
   opacity: 0.6;
-  transition: width 0.08s linear;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.08s linear;
   pointer-events: none;
 }
 </style>

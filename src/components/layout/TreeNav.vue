@@ -115,15 +115,18 @@ function shouldRender(n: TreeNode): boolean {
           <span v-if="n.icon" class="tree-icon">{{ n.icon }}</span>
           <span class="tree-label">{{ n.label }}</span>
         </button>
-        <TreeNav
-          v-if="n.type === 'group' && expanded.has(n.key) && n.children?.length"
-          :nodes="n.children"
-          :active-category="activeCategory"
-          :active-sub-bank="activeSubBank"
-          :current-route="currentRoute"
-          :is-unlocked="isUnlocked"
-          @select-leaf="(p) => emit('select-leaf', p)"
-        />
+        <Transition name="fold">
+          <div v-if="n.type === 'group' && expanded.has(n.key) && n.children?.length">
+            <TreeNav
+              :nodes="n.children"
+              :active-category="activeCategory"
+              :active-sub-bank="activeSubBank"
+              :current-route="currentRoute"
+              :is-unlocked="isUnlocked"
+              @select-leaf="(p) => emit('select-leaf', p)"
+            />
+          </div>
+        </Transition>
       </li>
     </template>
   </ul>
@@ -193,7 +196,8 @@ function shouldRender(n: TreeNode): boolean {
   text-overflow: ellipsis;
 }
 
-.tree-node.group > .tree-nav {
+/* 嵌套目录经折叠过渡的包裹层间接挂载，缩进走后代选择器 */
+.tree-node.group .tree-nav {
   padding-left: 18px;
   margin-top: 2px;
 }

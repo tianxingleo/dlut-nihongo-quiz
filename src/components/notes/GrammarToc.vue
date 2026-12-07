@@ -72,26 +72,26 @@ function isActive(id: string) {
               <span class="toggle-icon" />
             </button>
           </div>
-          <ul
-            v-if="section.children.length"
-            class="toc-children"
-            :class="{ collapsed: collapsed[section.item.id] }"
-          >
-            <li
-              v-for="child in section.children"
-              :key="child.id"
-              :class="['toc-item', 'level-3', { active: isActive(child.id) }]"
-            >
-              <button
-                type="button"
-                class="toc-link"
-                :title="child.text"
-                @click="emit('navigate', child.id)"
-              >
-                {{ child.text }}
-              </button>
-            </li>
-          </ul>
+          <Transition name="fold">
+            <div v-if="section.children.length && !collapsed[section.item.id]">
+              <ul class="toc-children">
+                <li
+                  v-for="child in section.children"
+                  :key="child.id"
+                  :class="['toc-item', 'level-3', { active: isActive(child.id) }]"
+                >
+                  <button
+                    type="button"
+                    class="toc-link"
+                    :title="child.text"
+                    @click="emit('navigate', child.id)"
+                  >
+                    {{ child.text }}
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </Transition>
         </li>
       </template>
     </ul>
@@ -146,7 +146,7 @@ function isActive(id: string) {
   margin-right: 2px;
   font-size: var(--text-xs);
   line-height: 1;
-  transition: color 0.12s;
+  transition: color var(--dur-fast) var(--ease-ink);
 }
 .toc-toggle:hover {
   color: var(--text-primary);
@@ -158,7 +158,7 @@ function isActive(id: string) {
   border-left: 4px solid transparent;
   border-right: 4px solid transparent;
   border-top: 5px solid currentColor;
-  transition: transform 0.15s;
+  transition: transform var(--dur-base) var(--ease-ink);
 }
 .toc-toggle.open .toggle-icon {
   transform: rotate(-180deg);
@@ -177,8 +177,8 @@ function isActive(id: string) {
   padding: 5px 12px;
   cursor: pointer;
   transition:
-    color 0.12s,
-    background 0.12s;
+    color var(--dur-fast) var(--ease-ink),
+    background var(--dur-fast) var(--ease-ink);
   border-left: 2px solid transparent;
   margin-left: -1px;
   white-space: nowrap;
@@ -199,12 +199,7 @@ function isActive(id: string) {
   list-style: none;
   margin: 0;
   padding: 0;
-  overflow: hidden;
-  transition: max-height 0.25s ease;
-  max-height: 600px;
-}
-.toc-children.collapsed {
-  max-height: 0;
+  /* 收展走全局 fold 过渡，不再用固定 max-height 猜高度 */
 }
 .toc-item.level-3 > .toc-link {
   font-size: var(--text-sm);

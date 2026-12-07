@@ -159,49 +159,57 @@ function handleDismissError() {
 
           <div class="ai-messages" ref="responseContainer" @scroll="checkNearBottom">
             <!-- 欢迎消息 -->
-            <div v-if="messages.length === 0" class="welcome-message">
-              <div class="welcome-icon">{{ welcomeIcon }}</div>
-              <p>{{ welcomeTitle }}</p>
-              <p class="hint">{{ welcomeHint }}</p>
+            <Transition name="fade">
+              <div v-if="messages.length === 0" class="welcome-message">
+                <div class="welcome-icon">{{ welcomeIcon }}</div>
+                <p>{{ welcomeTitle }}</p>
+                <p class="hint">{{ welcomeHint }}</p>
 
-              <!-- 欢迎区快捷操作（如快捷提问），调用方通过 send 触发发送 -->
-              <slot name="welcome-actions" :send="handleSend" />
-            </div>
-
-            <!-- 消息列表 -->
-            <div
-              v-for="(msg, index) in messages"
-              :key="index"
-              :class="['message', msg.role, { 'is-context': msg.isContext }]"
-            >
-              <div class="message-avatar">
-                {{ msg.role === 'user' ? '你' : 'AI' }}
+                <!-- 欢迎区快捷操作（如快捷提问），调用方通过 send 触发发送 -->
+                <slot name="welcome-actions" :send="handleSend" />
               </div>
-              <div class="message-content">
-                <div class="message-text markdown-body" v-html="formatMessage(msg.content)" />
-                <div v-if="msg.isStreaming" class="typing-indicator">
+            </Transition>
+
+            <!-- 消息列表：只有追加与清空两种变更，按下标做键足够 -->
+            <TransitionGroup name="x-list" tag="div" class="ai-message-list">
+              <div
+                v-for="(msg, index) in messages"
+                :key="index"
+                :class="['message', msg.role, { 'is-context': msg.isContext }]"
+              >
+                <div class="message-avatar">
+                  {{ msg.role === 'user' ? '你' : 'AI' }}
+                </div>
+                <div class="message-content">
+                  <div class="message-text markdown-body" v-html="formatMessage(msg.content)" />
+                  <div v-if="msg.isStreaming" class="typing-indicator">
+                    <span />
+                    <span />
+                    <span />
+                  </div>
+                </div>
+              </div>
+            </TransitionGroup>
+
+            <!-- 加载状态（等待首字时） -->
+            <Transition name="fade">
+              <div v-if="showLoadingBlock" class="loading-message">
+                <div class="loading-dots">
                   <span />
                   <span />
                   <span />
                 </div>
+                <p>{{ loadingBlockText }}</p>
               </div>
-            </div>
-
-            <!-- 加载状态（等待首字时） -->
-            <div v-if="showLoadingBlock" class="loading-message">
-              <div class="loading-dots">
-                <span />
-                <span />
-                <span />
-              </div>
-              <p>{{ loadingBlockText }}</p>
-            </div>
+            </Transition>
 
             <!-- 错误状态 -->
-            <div v-if="error" class="error-message">
-              <p>{{ error }}</p>
-              <button class="btn btn-outline" @click="handleDismissError">关闭</button>
-            </div>
+            <Transition name="rise">
+              <div v-if="error" class="error-message">
+                <p>{{ error }}</p>
+                <button class="btn btn-outline" @click="handleDismissError">关闭</button>
+              </div>
+            </Transition>
           </div>
 
           <div class="ai-input-area">
@@ -218,7 +226,9 @@ function handleDismissError() {
               :disabled="!userInput.trim() || isLoading"
               @click="handleSend()"
             >
-              {{ isLoading ? loadingLabel : sendLabel }}
+              <span v-if="isLoading" class="ui-spinner" aria-hidden="true" />{{
+                isLoading ? loadingLabel : sendLabel
+              }}
             </button>
           </div>
 
@@ -622,18 +632,39 @@ function handleDismissError() {
   color: var(--text-muted);
 }
 
-/* 模态框动画 */
+/* 模态框动画：遮罩淡入淡出，面板上浮 */
 .modal-fade-enter-active {
-  transition: opacity 0.2s var(--ease-ink);
+  transition: opacity var(--dur-base) var(--ease-ink);
 }
 
 .modal-fade-leave-active {
-  transition: opacity 0.15s var(--ease-ink);
+  transition: opacity var(--dur-fast) var(--ease-ink);
 }
 
 .modal-fade-enter-from,
 .modal-fade-leave-to {
   opacity: 0;
+}
+
+.modal-fade-enter-active .ai-chat-modal {
+  transition:
+    opacity var(--dur-slow) var(--ease-page),
+    transform var(--dur-slow) var(--ease-page);
+}
+.modal-fade-leave-active .ai-chat-modal {
+  transition:
+    opacity var(--dur-fast) var(--ease-ink),
+    transform var(--dur-fast) var(--ease-ink);
+}
+.modal-fade-enter-from .ai-chat-modal,
+.modal-fade-leave-to .ai-chat-modal {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+/* 消息列表过渡的离开项绝对定位，锚定在这个容器里 */
+.ai-message-list {
+  position: relative;
 }
 
 @media (max-width: 480px) {
@@ -649,6 +680,13 @@ function handleDismissError() {
 
   .message-content {
     max-width: 90%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-dots span,
+  .typing-indicator span {
+    animation: none;
   }
 }
 </style>

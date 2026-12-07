@@ -84,36 +84,38 @@ function handleRetry() {
           </div>
 
           <div class="ai-content" ref="responseContainer" @scroll="checkNearBottom">
-            <!-- 加载状态 -->
-            <div v-if="isLoading && !currentResponse" class="ai-loading">
-              <div class="loading-spinner"></div>
-              <span>AI 正在思考...</span>
-            </div>
-
-            <!-- 错误状态 -->
-            <div v-else-if="error" class="ai-error">
-              <p>{{ error }}</p>
-              <button class="btn btn-outline" @click="handleRetry">重试</button>
-            </div>
-
-            <!-- 响应内容 -->
-            <div v-else-if="currentResponse" class="ai-response">
-              <div
-                class="response-text markdown-body"
-                v-html="formatResponse(currentResponse)"
-              ></div>
-              <div v-if="isLoading" class="typing-indicator">
-                <span></span>
-                <span></span>
-                <span></span>
+            <Transition name="fade" mode="out-in">
+              <!-- 加载状态 -->
+              <div v-if="isLoading && !currentResponse" key="loading" class="ai-loading">
+                <div class="loading-spinner"></div>
+                <span>AI 正在思考...</span>
               </div>
-            </div>
 
-            <!-- 未启用状态 -->
-            <div v-else-if="!aiEnabled" class="ai-not-enabled">
-              <p>AI 功能未启用</p>
-              <p class="hint">请在设置中配置 API Key</p>
-            </div>
+              <!-- 错误状态 -->
+              <div v-else-if="error" key="error" class="ai-error">
+                <p>{{ error }}</p>
+                <button class="btn btn-outline" @click="handleRetry">重试</button>
+              </div>
+
+              <!-- 响应内容 -->
+              <div v-else-if="currentResponse" key="response" class="ai-response">
+                <div
+                  class="response-text markdown-body"
+                  v-html="formatResponse(currentResponse)"
+                ></div>
+                <div v-if="isLoading" class="typing-indicator">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+
+              <!-- 未启用状态 -->
+              <div v-else-if="!aiEnabled" key="disabled" class="ai-not-enabled">
+                <p>AI 功能未启用</p>
+                <p class="hint">请在设置中配置 API Key</p>
+              </div>
+            </Transition>
           </div>
 
           <div class="ai-footer">
@@ -358,18 +360,34 @@ function formatResponse(text: string): string {
   color: var(--text-muted);
 }
 
-/* 模态框动画 */
+/* 模态框动画：遮罩淡入淡出，面板上浮 */
 .modal-fade-enter-active {
-  transition: opacity 0.2s var(--ease-ink);
+  transition: opacity var(--dur-base) var(--ease-ink);
 }
 
 .modal-fade-leave-active {
-  transition: opacity 0.15s var(--ease-ink);
+  transition: opacity var(--dur-fast) var(--ease-ink);
 }
 
 .modal-fade-enter-from,
 .modal-fade-leave-to {
   opacity: 0;
+}
+
+.modal-fade-enter-active .ai-modal {
+  transition:
+    opacity var(--dur-slow) var(--ease-page),
+    transform var(--dur-slow) var(--ease-page);
+}
+.modal-fade-leave-active .ai-modal {
+  transition:
+    opacity var(--dur-fast) var(--ease-ink),
+    transform var(--dur-fast) var(--ease-ink);
+}
+.modal-fade-enter-from .ai-modal,
+.modal-fade-leave-to .ai-modal {
+  opacity: 0;
+  transform: translateY(12px);
 }
 
 @media (max-width: 480px) {
@@ -384,6 +402,13 @@ function formatResponse(text: string): string {
   .ai-footer {
     flex-direction: column;
     gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-spinner,
+  .typing-indicator span {
+    animation: none;
   }
 }
 </style>

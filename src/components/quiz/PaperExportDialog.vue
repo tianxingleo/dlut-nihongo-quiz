@@ -133,7 +133,9 @@ function printPaper() {
         </div>
       </div>
 
-      <p v-if="error" class="print-hint" role="alert">{{ error }}</p>
+      <Transition name="fade">
+        <p v-if="error" class="print-hint" role="alert">{{ error }}</p>
+      </Transition>
       <footer class="dialog-footer">
         <p class="print-hint">在打印窗口中选择「另存为 PDF」。</p>
         <div class="print-actions">
@@ -141,7 +143,9 @@ function printPaper() {
             下载 Markdown
           </button>
           <button type="button" class="btn btn-accent" :disabled="preparing" @click="printPaper">
-            {{ preparing ? '正在排版…' : '打印 / 保存 PDF' }}
+            <span v-if="preparing" class="ui-spinner" aria-hidden="true" />{{
+              preparing ? '正在排版…' : '打印 / 保存 PDF'
+            }}
           </button>
         </div>
       </footer>
@@ -159,10 +163,29 @@ function printPaper() {
   border: 1px solid var(--border);
   border-radius: var(--radius-none);
   box-shadow: var(--shadow-float);
+  /* 原生弹窗开合动画：支持 display 过渡的浏览器走淡入淡出 + 上浮，
+     不支持的降级为瞬间开合，不影响功能 */
+  transition:
+    opacity var(--dur-fast) var(--ease-ink),
+    transform var(--dur-fast) var(--ease-ink),
+    display var(--dur-fast) allow-discrete;
 }
 
 .paper-dialog::backdrop {
   background: var(--overlay);
+  transition:
+    opacity var(--dur-fast) var(--ease-ink),
+    display var(--dur-fast) allow-discrete;
+}
+
+@starting-style {
+  .paper-dialog[open] {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  .paper-dialog[open]::backdrop {
+    opacity: 0;
+  }
 }
 
 .dialog-header,
