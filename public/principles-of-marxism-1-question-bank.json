@@ -27,7 +27,7 @@
     "answerKey": "A",
     "answerText": "马克思恩格斯创立的基本理论基本观点和学说的体系",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论马克思主义的含义。狭义的马克思主义是指马克思恩格斯创立的基本理论、基本观点和学说的体系，故选A。列宁主义、毛泽东思想、邓小平理论属于广义马克思主义，是马克思主义与具体实践相结合的理论成果，不属于狭义范围。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -37,7 +37,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -232,7 +232,7 @@
     "answerKey": "D",
     "answerText": "资本主义社会的相当发展和基本矛盾的显现",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论马克思主义产生的条件。资本主义社会的相当发展和基本矛盾的显现是马克思主义产生的客观条件即社会历史条件，故选D。A无产阶级登上历史舞台是阶级基础，B马克思恩格斯世界观转变是主观条件，C汲取人类文明成果属于理论来源。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -242,7 +242,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -478,7 +478,7 @@
     "answerKey": "B",
     "answerText": "物质与意识何者为第一性的问题",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查哲学基本问题。划分唯物主义和唯心主义的标准是哲学基本问题第一方面即物质与意识何者为第一性的问题，主张物质第一性的是唯物主义，主张意识第一性的是唯心主义，故选B。C是否具有同一性是划分可知论与不可知论的标准，D联系发展还是孤立静止是划分辩证法与形而上学的标准。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -488,7 +488,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -642,7 +642,7 @@
     "answerKey": "A",
     "answerText": "精神是世界的本原",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查唯心主义的根本主张。一切唯心主义都主张精神是世界的本原，只是对精神的具体理解不同，故选A。B绝对精神的外化是黑格尔客观唯心主义的观点，D存在就是被感知是贝克莱主观唯心主义的观点，都只是唯心主义的个别形态。C思维依赖于存在是唯物主义的主张。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -652,7 +652,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -765,7 +765,7 @@
     "answerKey": "D",
     "answerText": "缺乏科学理论和无产阶级政党的领导",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论无产阶级早期斗争的特点。早期斗争具有自发性的根本原因是缺乏科学理论指导和无产阶级政党领导，工人阶级尚未形成自觉的阶级意识，故选D。ABC捣毁机器、要求改善待遇、资本家残酷压迫都是早期斗争的表现或客观背景，不是导致自发性的根本原因。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -775,7 +775,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1366,7 +1366,7 @@
     "answerKey": "D",
     "answerText": "致力于实现最广大人民的根本利益",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论马克思主义的鲜明特征。致力于实现最广大人民的根本利益是马克思主义最鲜明的政治立场，体现了人民至上的价值追求，故选D。ABC推翻资本主义、建立无产阶级政权、实现共产主义都是马克思主义的奋斗目标和任务，不是政治立场的规范表述。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1376,7 +1376,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1407,7 +1407,7 @@
     "answerKey": "C",
     "answerText": "以实践为基础的科学性与革命性的统一",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论马克思主义的生命力。以实践为基础的科学性与革命性的统一是马克思主义生命力的根源，实践性是马克思主义理论区别于其他理论的显著特征，故选C。A唯物论与辩证法统一是马克思主义哲学的特征，B科学性与阶级性统一表述不完整，D两大发现是重要理论贡献而非生命力根源。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1417,7 +1417,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -1530,7 +1530,7 @@
     "answerKey": "ABCD",
     "answerText": "马克思恩格斯创立的基本理论基本观点和学说的体系、列宁主义、毛泽东思想、邓小平理论",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论广义马克思主义的构成。作为中国共产党和社会主义事业指导思想的马克思主义是从广义上理解的，它包括马克思恩格斯创立的基本理论基本观点和学说的体系即A，以及列宁主义即B，还包括马克思主义中国化时代化的理论成果如毛泽东思想即C、邓小平理论即D等。四个选项都是广义马克思主义的组成部分，故选ABCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1540,7 +1540,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -1698,7 +1698,7 @@
     "answerKey": "ABD",
     "answerText": "德国古典哲学、英国古典政治经济学、英法空想社会主义",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论马克思主义的直接理论来源。德国古典哲学、英国古典政治经济学和英法空想社会主义是马克思主义最直接的三大理论来源，故ABD正确，马克思恩格斯分别批判继承了其中的辩证法与唯物主义、劳动价值论和空想社会主义的合理思想。C法国启蒙思想对马克思主义有重要影响，但属于一般的思想渊源而非最直接的理论来源，故不选。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1708,7 +1708,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -1740,7 +1740,7 @@
     "answerKey": "ABD",
     "answerText": "意识是人脑的机能、意识是社会的产物、意识是人脑对客观物质世界的反映",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第一章意识的本质。意识是人脑的机能和属性即A，意识是社会历史的产物即B，意识是人脑对客观物质世界的主观映象即D，故ABD正确。C把教材表述中的自然界换成物质世界，教材强调意识是自然界长期发展的产物和社会历史发展的产物两个环节，C笼统表述为物质世界长期发展的产物不够严谨，故不选。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1750,7 +1750,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -1866,7 +1866,7 @@
     "answerKey": "AB",
     "answerText": "亚当·斯密、大卫·李嘉图",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论英国古典政治经济学的代表人物。亚当·斯密和大卫·李嘉图是英国资产阶级古典政治经济学的主要代表人物，提出了劳动价值论等重要思想，故选AB。C马尔萨斯以人口论著称，其理论总体上趋于庸俗化，D西斯蒙第是小资产阶级政治经济学的代表，都不是古典政治经济学的主要代表人物。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -1876,7 +1876,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -2034,7 +2034,7 @@
     "answerKey": "CD",
     "answerText": "唯物史观、剩余价值学说",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论马克思恩格斯的理论贡献。唯物史观和剩余价值学说是马克思恩格斯最重要的理论贡献，被称为两大伟大发现，使社会主义从空想变为科学，故选CD。A唯物辩证法是马克思主义哲学的重要内容，B科学社会主义是马克思主义的理论结论和组成部分，但就最重要的理论贡献这一特定表述而言，特指唯物史观和剩余价值学说。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2044,7 +2044,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -2202,7 +2202,7 @@
     "answerKey": "ABCD",
     "answerText": "政治和经济、文化和军事、哲学和历史、人类社会发展与自然的关系",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论马克思主义理论体系的涵盖领域。马克思主义博大精深，涵盖政治、经济、文化、军事、哲学、历史以及人类社会发展与自然的关系等各个领域，故ABCD全选。四个选项分别从不同方面体现了马克思主义理论体系的广度，都是其研究和涉及的领域。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2212,7 +2212,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -2370,7 +2370,7 @@
     "answerKey": "ABC",
     "answerText": "马克思主义哲学、马克思主义政治经济学、科学社会主义",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论马克思主义理论体系的主要组成部分。马克思主义哲学、马克思主义政治经济学和科学社会主义是马克思主义理论体系的三个主要组成部分，故选ABC。三者分别代表马克思主义的世界观方法论、对资本主义的经济剖析和对未来社会的理论设想。D马克思主义人类学不是马克思主义理论体系的组成部分，故不选。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2380,7 +2380,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -2538,7 +2538,7 @@
     "answerKey": "ABD",
     "answerText": "法国里昂工人起义、英国宪章运动、德国西里西亚纺织工人起义",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绪论无产阶级登上历史舞台的标志。法国里昂工人起义、英国宪章运动和德国西里西亚纺织工人起义是19世纪三四十年代的三大工人运动，标志着现代无产阶级作为独立政治力量登上历史舞台，故选ABD。C巴黎公社发生在1871年，是无产阶级第一次夺取政权的伟大尝试，时间较晚，不属于登上历史舞台的标志事件。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2548,7 +2548,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -2748,7 +2748,7 @@
     "answerKey": "AD",
     "answerText": "社会发展规律不以人们的意志为转移反而决定人们的意志和愿望、个人的意志只能加速或延缓社会历史发展的进程而不能改变社会发展的总趋势",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查社会历史发展的客观规律性。社会发展规律不以人们意志为转移反而决定人们的意志愿望即A，个人的意志只能加速或延缓历史进程而不能改变总趋势即D，两者都正确揭示了社会规律的客观性。B把个人意志的作用说成等于零，抹杀了人民群众和个人的主观能动性，C把社会规律说成存在于自觉活动之外，否认了社会规律存在和实现于人的自觉活动之中，故BC错误。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -2758,7 +2758,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -3126,7 +3126,7 @@
     "answerKey": "ABCD",
     "answerText": "量变是质变的前提和必要准备、质变是量变的必然结果、质变体现和巩固量变的成果并为新的量变开拓道路、量变和质变相互转化过程体现了事物发展的连续性和非连续性的统一",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第一章量变质变辩证关系。量变是质变的前提和必要准备即A，质变是量变的必然结果即B，质变体现巩固量变成果并为新的量变开拓道路即C，量变质变相互转化体现连续性与非连续性的统一即D，四个选项都是教材对量变质变辩证关系的完整表述，故选ABCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -3136,7 +3136,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -3210,7 +3210,7 @@
     "answerKey": "ABCD",
     "answerText": "九层之台，起于垒土、千里之行，始于足下、长堤溃蚁穴，君子慎其微、水滴石穿，绳锯木断",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第一章量变引起质变的原理。九层之台起于垒土、千里之行始于足下、水滴石穿绳锯木断都说明量的积累达到一定程度引起质变，长堤溃蚁穴君子慎其微说明忽视量的积累会酿成质的巨变，四个选项都体现量变引起质变的道理，故选ABCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -3220,7 +3220,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -3294,7 +3294,7 @@
     "answerKey": "AC",
     "answerText": "量体裁衣，对症下药、因时制宜，因地制宜",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第一章矛盾特殊性原理。量体裁衣对症下药强调针对不同对象采取不同办法，因时制宜因地制宜强调根据时间地点条件采取对策，两者都体现一切从实际出发、具体问题具体分析即重视矛盾特殊性，故选AC。B欲擒故纵声东击西体现矛盾双方的相互转化和斗争策略，D乐极生悲物极必反体现矛盾向对立面转化及度的极限，均不是重视特殊性的直接体现。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -3304,7 +3304,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -3378,7 +3378,7 @@
     "answerKey": "ABCD",
     "answerText": "对立统一规律揭示了事物联系的内容和发展的动力、对立统一规律是贯穿辩证法其他规律和范畴的中心线索、建立在对立统一规律基础之上的矛盾分析法是认识事物的根本方法、是否承认对立统一规律是辩证法和形而上学对立和斗争的焦点",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第一章对立统一规律的地位。对立统一规律揭示了事物联系的内容和发展的动力即A，是贯穿辩证法其他规律和范畴的中心线索即B，建立其上的矛盾分析法是认识事物的根本方法即C，是否承认它则是辩证法与形而上学斗争的焦点即D，四个选项共同说明了对立统一规律是唯物辩证法的实质和核心，故选ABCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -3388,7 +3388,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -5253,7 +5253,7 @@
     "answerKey": "C",
     "answerText": "马克思主义哲学",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查认识论中实践观的变革。马克思主义哲学第一次把科学的实践观引入认识论，创立了能动的革命的反映论，故选C。费尔巴哈不理解实践的意义，黑格尔的实践是唯心主义的，康德则陷入不可知论，都没有科学地阐明实践在认识中的决定作用。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5263,7 +5263,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -5336,7 +5336,7 @@
     "answerKey": "A",
     "answerText": "能动的反映论",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查马克思主义认识论的性质。马克思主义认识论是以实践为基础的能动的反映论，强调认识是主体在实践中对客体的能动反映，故选A。B直观的反映论是旧唯物主义认识论，C经验论片面夸大感性经验，D先验论属于唯心主义认识论。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5346,7 +5346,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -5419,7 +5419,7 @@
     "answerKey": "A",
     "answerText": "客体是实践和认识活动所指向的对象",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查认识客体的含义。客体是实践和认识活动所指向的对象，客体与主体相对应，由主体活动范围界定，故选A。B主体创造对象是唯心主义观点，C外部自然界范围太窄，客体还包括社会领域和精神产品，D客观存在的事物范围太宽，未进入实践认识领域的事物尚不构成现实的客体。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5429,7 +5429,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -5460,7 +5460,7 @@
     "answerKey": "C",
     "answerText": "制约和影响社会发展",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查唯物史观人口因素的作用。人口因素是社会物质生活条件之一，只能制约和影响社会发展，不能决定社会性质和制度更替，故选C。ABD都夸大了人口因素的作用，决定社会制度性质和更替的是物质资料的生产方式。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5470,7 +5470,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -5543,7 +5543,7 @@
     "answerKey": "A",
     "answerText": "实践产生了认识的需要",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查实践决定认识的表现。恩格斯技术需要推动科学前进的名言最好地说明实践产生了认识的需要，社会实践的需要始终是认识发展的动力，故选A。BCD实践为认识提供可能、推动认识产生发展、检验真理标准也都是实践的作用，但题干中需要的表述与A直接对应。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5553,7 +5553,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -5584,7 +5584,7 @@
     "answerKey": "D",
     "answerText": "物质资料的生产方式",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查唯物史观社会存在和发展的基础。物质资料的生产方式是人类社会存在和发展的物质基础，决定社会的性质和面貌，故选D。A社会生产表述过于笼统，B自然环境只是社会发展的必要条件之一，C从事生产的人只是生产力中的主体要素，都不是社会存在发展的物质基础。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5594,7 +5594,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -5667,7 +5667,7 @@
     "answerKey": "B",
     "answerText": "人类社会实践的不断发展",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查认识发展的动力。人类社会实践的不断发展是人类认识发展的根本动力，认识在实践中产生、发展并接受检验，故选B。A需要和欲望的增长归根到底源于实践，C认识器官发达和D道德水平提高都只是认识发展的条件，不是根本动力。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5677,7 +5677,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -5708,7 +5708,7 @@
     "answerKey": "BD",
     "answerText": "是否承认认识是一个辩证发展过程、是否承认实践对认识的决定作用",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查辩证唯物主义认识论与旧唯物主义认识论的区别。是否承认认识是一个辩证发展过程即B、是否承认实践对认识的决定作用即D，是两者的根本区别，旧唯物主义是直观、消极、被动的反映论。A是否承认识主观对客观的反映和C是否承认世界可知，两者都给予肯定回答，都是反映论和可知论，故AC不是二者的区别。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5718,7 +5718,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -5750,7 +5750,7 @@
     "answerKey": "B",
     "answerText": "它们是对社会存在的反映",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查社会意识的本质。一切社会意识所共有的本质特征在于它们都是对社会存在的反映，无论正确错误、先进落后概莫能外，故选B。A阶级性只适用于阶级社会中的意识形态，C上层建筑组成部分只适用于意识形态上层建筑，自然科学等非意识形态不属上层建筑，D为一切经济基础服务错误，意识形态只为特定经济基础服务。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5760,7 +5760,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -5833,7 +5833,7 @@
     "answerKey": "A",
     "answerText": "客观实在性",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第一章列宁的物质定义。客观实在性是物质的唯一特性，即不依赖于人而存在并能为人所反映的特性，故选A。BCD多样性、运动属性、时空属性都是物质的重要属性，但只有客观实在性才是一切物质形态共有的唯一特性。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5843,7 +5843,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -5874,7 +5874,7 @@
     "answerKey": "D",
     "answerText": "一切认识归根到底都是从实践中获得的",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查实践是认识唯一来源的含义。实践是认识的唯一来源表明一切认识归根到底都是从实践中获得的，直接经验和间接经验都源于实践，故选D。A否认间接经验来自实践是错误的，B参加实践就能获得正确认识夸大了实践的直接效果，C一切认识都要直接参加实践否认了学习间接经验的必要性。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5884,7 +5884,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -5915,7 +5915,7 @@
     "answerKey": "AB",
     "answerText": "摹写性、创造性",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查辩证唯物主义能动反映的特点。能动的反映既有摹写性即A，坚持以客观事物为原型进行反映，又有创造性即B，强调思维对感性材料的加工超越和观念创新，故选AB。C直观性是旧唯物主义直观反映论的特点，D被动性与能动反映的性质直接对立，故CD不选。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5925,7 +5925,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -5957,7 +5957,7 @@
     "answerKey": "C",
     "answerText": "对社会存在具有能动的反作用",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查社会意识相对独立性的表现。社会意识对社会存在具有能动的反作用是其相对独立性最突出的表现，正确反映的意识促进发展、错误反映的意识阻碍发展，故选C。ABD与社会存在发展的不平衡性、历史继承性、各形式间相互影响也都是相对独立性的表现，但最突出的表现是能动的反作用。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -5967,7 +5967,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6040,7 +6040,7 @@
     "answerKey": "A",
     "answerText": "形而上学唯物主义物质观",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查唯物主义物质观的历史形态。把物质归结为不依赖思想、具有广延的物体，是以原子等自然科学成果解释物质的形而上学唯物主义物质观，故选A。B辩证唯物主义用客观实在性定义物质，C唯心主义否认物质的客观性，D朴素唯物主义把物质归结为水火气等具体形态。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6050,7 +6050,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6081,7 +6081,7 @@
     "answerKey": "D",
     "answerText": "认识的“源”与“流”的关系",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查直接经验与间接经验的关系。直接经验和间接经验是认识的源与流的关系，直接经验是源，间接经验是流，二者都源于实践，故选D。A感性认识与理性认识是认识发展的两个阶段，B直观与反思、C实践与反映都不符合教材对直接间接经验关系的规范表述。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6091,7 +6091,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6122,7 +6122,7 @@
     "answerKey": "ABCD",
     "answerText": "不仅能够反映事物的现象，而且能够进一步揭示事物的本质和规律、不仅能够反映事物的现在，而且能够追溯过去和预测未来、不仅能够反映现实中的事物，而且能够塑造出现实中不存在的事物、不仅能够反映世界，而且能够创造世界",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查反映能动性的具体表现。能动的反映不仅能由现象揭示本质规律即A，不仅能追溯过去预测未来即B，不仅能塑造现实中不存在的观念对象即C，而且能通过指导实践改造世界即D，四个选项层层递进地展现了反映的能动性，故选ABCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6132,7 +6132,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -6164,7 +6164,7 @@
     "answerKey": "D",
     "answerText": "社会意识反作用于社会存在",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查社会意识的反作用。大众心理影响经济走势说明社会意识能够反作用于社会存在，这是社会意识相对独立性的重要表现，故选D。A社会意识决定社会存在颠倒了社会存在与社会意识的决定关系，B左右社会发展方向夸大了社会心理的作用，C只有正确意识才能影响社会发展错误，错误的意识同样发生作用，只是起阻碍作用。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6174,7 +6174,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6247,7 +6247,7 @@
     "answerKey": "D",
     "answerText": "刺激感应性、感觉和心理、意识",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查意识起源的三个环节。人类意识作为自然界长期发展的产物，大致经历了刺激感应性、感觉和心理、意识三个决定性环节，故选D。A感觉知觉表象是感性认识的三种形式，B概念判断推理是理性认识的三种形式，C感性理性实践是认识辩证运动的环节。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6257,7 +6257,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6288,7 +6288,7 @@
     "answerKey": "B",
     "answerText": "唯物论和唯心论两条认识路线的对立",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查两条认识路线。从物到感觉和思想是从物到感觉的唯物主义认识路线，从思想和感觉到物是从感觉到物的唯心主义认识路线，两者的对立属于唯物论和唯心论两条认识路线的对立，故选B。A辩证法与形而上学的对立是发展观的对立，C主客观唯心是唯心主义内部的划分，D辩证唯物论与旧唯物论都坚持从物到感觉的路线。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6298,7 +6298,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6329,7 +6329,7 @@
     "answerKey": "ABD",
     "answerText": "感性认识反映事物的现象和外部联系，理性认识反映事物的本质和内部联系、感性认识反映事物的各个方面，理性认识反映事物的整体、感性认识具有直接性和形象性，理性认识具有间接性和抽象性",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查感性认识与理性认识的区别。感性认识反映现象和外部联系、理性认识反映本质和内部联系即A，感性认识反映事物的各个方面、理性认识反映事物的整体即B，感性认识具有直接性和形象性、理性认识具有间接性和抽象性即D，故ABD正确。C以是否包含错误来区分两者是错误的，感性认识也可能是正确的反映，理性认识也可能出现失误。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6339,7 +6339,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -6371,7 +6371,7 @@
     "answerKey": "B",
     "answerText": "社会意识与社会存在的发展具有不平衡性",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查社会意识与社会存在发展的不平衡性。三种奴隶处于相似的社会存在条件下却形成革命家、奴隶、奴才三种截然不同的思想意识，说明社会意识与社会存在的发展具有不平衡性，故选B。A社会意识都是社会存在的反映不能否认，C历史继承性和各形式相互影响不是题干差异的直接原因，D能动反作用讲的是意识对存在的作用方向，与题意不符。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6381,7 +6381,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6412,7 +6412,7 @@
     "answerKey": "ACD",
     "answerText": "费尔巴哈的哲学著作《基督教的本质》、邓小平法律思想、达芬奇艺术思想",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查意识形态与非意识形态的划分。哲学著作、法律思想、艺术思想都直接反映经济政治关系，属于意识形态，故ACD正确。B达尔文生物进化论属于自然科学，是不直接反映阶级关系的非意识形态的社会意识形式，故B不选。是否直接反映经济政治并为其服务是区分二者的标准。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6422,7 +6422,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -6495,7 +6495,7 @@
     "answerKey": "C",
     "answerText": "意识的形式是主观的内容是客观的",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查马克思关于观念与物质关系的论述。观念的东西是移入头脑并改造过的物质的东西，表明意识的形式是主观的、内容是客观的，故选C。A意识是头脑中特有的物质混淆了意识与物质，B人脑是意识源泉错误，意识的源泉是客观世界，人脑只是器官，D观念与物质无本质区别抹杀了物质与意识的对立。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6505,7 +6505,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6536,7 +6536,7 @@
     "answerKey": "BC",
     "answerText": "在复杂的矛盾体系中有主要矛盾和非主要矛盾、在一个具体矛盾中有矛盾的主要方面和非主要方面",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查矛盾发展不平衡性的表现。在复杂矛盾体系中有主要矛盾和非主要矛盾即B，在一个具体矛盾中有矛盾的主要方面和非主要方面即C，两者共同表现了矛盾力量发展的不平衡性，故选BC。A对抗性与非对抗性是矛盾性质和解决形式的划分，D基本与非基本是矛盾贯穿始终与否的划分，都不是力量不平衡性的直接表现。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6546,7 +6546,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -6578,7 +6578,7 @@
     "answerKey": "B",
     "answerText": "是否承认认识是主体对客体的反映",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查唯物主义与唯心主义认识论的根本区别。是否承认认识是主体对客体的反映是两者的根本区别，唯物主义坚持反映论，唯心主义主张先验论或构造论，故选B。AC承认人有认识能力、承认世界可知，唯心主义中的可知论者也承认，D认识世界为了改造世界讲的是认识目的，不是两条认识路线的划分标准。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6588,7 +6588,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6619,7 +6619,7 @@
     "answerKey": "ABD",
     "answerText": "理性认识依赖于感性认识，必须以感性认识为基础、感性认识有待于发展和深化为理性认识、感性认识和理性认识相互渗透",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查感性认识与理性认识的辩证关系。理性认识依赖于感性认识即A，感性认识有待于发展深化为理性认识即B，二者相互渗透即D，故ABD正确。C理性认识比感性认识真实可靠是错误的，感性认识只要如实反映也能成为正确认识，理性认识脱离实际也会犯错误，不能以可靠程度简单比较两者。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6629,7 +6629,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -6661,7 +6661,7 @@
     "answerKey": "D",
     "answerText": "先进的社会意识正确反映了社会发展的客观要求",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查先进社会意识的作用。先进社会意识推动社会进步的根本原因是它正确反映了社会发展的客观要求，能够指导人们自觉改造世界，故选D。A不受物质条件限制错误，任何意识都受物质生活条件制约，B超阶级错误，阶级社会中意识形态都有阶级性，C相对独立性只是发挥作用的条件，不是根本原因。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6671,7 +6671,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6702,7 +6702,7 @@
     "answerKey": "ABCD",
     "answerText": "国家是阶级矛盾不可调和的产物、国家的实质是一个阶级统治另一个阶级的工具、国家是一种具有政治统治和社会管理职能的有组织的力量、国家会随着与社会的完全统一而消亡",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查马克思主义国家观。国家是阶级矛盾不可调和的产物即A，其实质是一个阶级统治另一个阶级的工具即B，它是兼具政治统治与社会管理职能的有组织力量即C，并将随着阶级和差别的消灭、与社会的完全统一而消亡即D，四个选项都是教材的规范表述，故选ABCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6712,7 +6712,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -6827,7 +6827,7 @@
     "answerKey": "D",
     "answerText": "归根到底来自客观物质世界",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查意识内容的客观性。鲁迅指出天才描神画鬼也离不开现实人体的增减变形，说明人们头脑中的鬼神观念归根到底来自客观物质世界，是客观事物在头脑中歪曲虚幻的反映，故选D。ABC把鬼神观念说成头脑自生、思维产物或对鬼神本身的反映，都否认了其内容的客观来源，属于唯心主义解释。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6837,7 +6837,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6868,7 +6868,7 @@
     "answerKey": "ABD",
     "answerText": "人是社会历史的主体、人们自己创造自己的历史、社会规律存在和实现于实践活动之中",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查社会规律与人的活动的关系。社会规律是人们自己的社会行动的规律，因为人是社会历史的主体即A，人们自己创造自己的历史即B，社会规律存在和实现于人的实践活动之中即D，故ABD正确。C历史发展方向由人的思想行动决定夸大了主观意志的作用，否认了社会规律的客观性，属于唯心史观，故不选。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6878,7 +6878,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -6910,7 +6910,7 @@
     "answerKey": "C",
     "answerText": "一切知识都是来自对客观世界的感觉",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查唯物主义反映论。一切知识都来自对客观世界的感觉，坚持从物到感觉的认识路线，属于唯物主义反映论观点，故选C。A自然科学是主观智慧构造属于唯心主义建构论，B灵魂对理念世界的回忆是柏拉图客观唯心主义观点，D圣人生而知之属于孟子式的唯心主义先验论。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6920,7 +6920,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -6951,7 +6951,7 @@
     "answerKey": "ABD",
     "answerText": "感性认识有待于上升为理性认识、感性认识具有局限性、归纳方法具有不满足性",
     "translation": "",
-    "explanation": "",
+    "explanation": "这段话出自恩格斯《自然辩证法》，考点是感性认识与理性认识的辩证关系。单凭观察的经验归纳不能充分证明必然性，说明感性认识有待上升为理性认识（A），感性认识有直接性和局限性（B），单纯归纳法不能穷尽一切事例、具有不完全性（D）。C错误，必然性正是通过大量感性经验去把握的，与感性经验并非毫无关系。故选ABD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -6961,7 +6961,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -6993,7 +6993,7 @@
     "answerKey": "B",
     "answerText": "人与自然之间的关系",
     "translation": "",
-    "explanation": "",
+    "explanation": "历史唯物主义生产力范畴考点。生产力是人类改造自然、从自然获取物质资料的能力，反映的是人与自然之间的关系，故选B。A人与社会之间、C人与人之间的社会关系、D人与劳动产品之间的关系都属于或靠近生产关系范畴。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7003,7 +7003,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -7034,7 +7034,7 @@
     "answerKey": "BCD",
     "answerText": "政治统治是以执行社会职能为基础、当国家管理社会生活时并没有失去其阶级统治的性质、国家成为政治统治工具时实际已经在起着管理社会生活的作用",
     "translation": "",
-    "explanation": "",
+    "explanation": "国家学说中政治统治与社会管理职能的关系考点。政治统治是以执行社会职能为基础的（B），二者结合在一起，国家管理社会生活时并没有失去阶级统治性质（C），国家作为政治统治工具时实际已在起管理社会生活的作用（D）。A“完全独立”割裂了二者的统一，错误。故选BCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7044,7 +7044,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -7159,7 +7159,7 @@
     "answerKey": "C",
     "answerText": "物质性",
     "translation": "",
-    "explanation": "",
+    "explanation": "恩格斯在《反杜林论》中的著名论断：世界的真正统一性在于它的物质性，故选C。A实践性是马克思主义哲学的特征而非世界统一性所在，B运动是物质的存在方式，D客观性表述不如物质性准确。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7169,7 +7169,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -7200,7 +7200,7 @@
     "answerKey": "ABD",
     "answerText": "实现了唯物主义和辩证法的统一、实现了自然观和历史观的统一、正确地解决了哲学与各门具体科学的关系",
     "translation": "",
-    "explanation": "",
+    "explanation": "马克思主义哲学变革考点。它实现了唯物主义与辩证法的统一（A）、唯物辩证自然观与历史观的统一（B），正确解决了哲学与各门具体科学即一般与个别的关系（D）。C错误，马克思主义哲学是开放发展的体系，说它发展到顶峰是停止发展的观点。故选ABD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7210,7 +7210,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -7242,7 +7242,7 @@
     "answerKey": "C",
     "answerText": "一切唯物主义都承认的观点",
     "translation": "",
-    "explanation": "",
+    "explanation": "反映论考点。认为认识是主体对客体的反映就是坚持反映论，这是包括朴素唯物主义、形而上学唯物主义和辩证唯物主义在内的一切唯物主义都承认的观点，故选C。A缩小了范围，B把反映论说成唯心主义颠倒黑白，D以偏概全。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7252,7 +7252,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -7283,7 +7283,7 @@
     "answerKey": "ACD",
     "answerText": "实践需要理论指导、理论只有回到实践中才能变成巨大的物质力量、理性认识只有在实践中才能得到检验和发展",
     "translation": "",
-    "explanation": "",
+    "explanation": "认识辩证运动第二次飞跃考点。理性认识必须回到实践中去，因为实践需要理论指导（A），理论只有回到实践、被群众掌握才能变成巨大的物质力量（C），理性认识正确与否只有在实践中才能得到检验和发展（D）。B错误，理论不能改变事物发展的客观总趋势。故选ACD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7293,7 +7293,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -7325,7 +7325,7 @@
     "answerKey": "A",
     "answerText": "劳动工具的状况",
     "translation": "",
-    "explanation": "",
+    "explanation": "生产力水平标志考点。劳动工具是劳动者作用于劳动对象的传导，是衡量生产力水平和状况的客观尺度，故选A。B劳动者素质、C劳动对象广度和深度、D劳动产品数量和质量都可从侧面反映生产力，但不是客观尺度。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7335,7 +7335,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -7366,7 +7366,7 @@
     "answerKey": "ABC",
     "answerText": "它为自己的经济基础服务、它要排除自己经济基础的对立物、它要促进自己经济基础的形成、巩固和发展",
     "translation": "",
-    "explanation": "",
+    "explanation": "上层建筑反作用考点。上层建筑对经济基础的能动作用表现在为自己的经济基础服务（A），排除自己经济基础的对立物（B），促进自己经济基础的形成、巩固和发展（C）。D颠倒了决定与反作用的关系，经济基础的性质由生产状况决定，上层建筑只能反作用而不能决定。故选ABC。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7376,7 +7376,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -7491,7 +7491,7 @@
     "answerKey": "B",
     "answerText": "多样性的物质统一",
     "translation": "",
-    "explanation": "",
+    "explanation": "物质统一性原理考点。世界在本质上是多样的物质统一，既承认物质形态的多样性又坚持统一于物质，故选B。A“各种物质实体总和”抹杀统一性，C物质与精神统一是二元论，D主体与客体统一是认识论表述而非世界本质。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7501,7 +7501,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -7532,7 +7532,7 @@
     "answerKey": "AC",
     "answerText": "胸有成竹，料事如神、天下无难事，只怕有心人",
     "translation": "",
-    "explanation": "",
+    "explanation": "意识能动性考点。A“胸有成竹，料事如神”体现意识的目的性、计划性和对事物的正确反映，C“天下无难事，只怕有心人”肯定了发挥主观能动性的作用。B“纸上谈兵，画饼充饥”讽刺的是脱离实际的空想，D“不怕做不到，就怕想不到”夸大了意识的作用、陷入唯意志论，都不是正确体现。故选AC。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7542,7 +7542,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -7574,7 +7574,7 @@
     "answerKey": "B",
     "answerText": "主体对客体的能动反映",
     "translation": "",
-    "explanation": "",
+    "explanation": "认识论首要问题考点。辩证唯物主义认为认识的本质是主体在实践基础上对客体的能动反映，故选B。A建构论、C内省说、D信息选择说都抹杀或片面化了反映的本质，A偏向建构主义，C偏向唯心主义内省，D只讲选择不讲反映与创造。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7584,7 +7584,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -7615,7 +7615,7 @@
     "answerKey": "ABC",
     "answerText": "人们的认识受客观事物发展过程的限制、人们的认识受主体的知识水平和认识能力的限制、人们的认识受到科学技术水平和认识工具的限制",
     "translation": "",
-    "explanation": "",
+    "explanation": "认识反复性原因考点。复杂事物的认识要经过多次反复，是因为认识受客观事物发展过程的限制（A），受主体知识水平和认识能力的限制（B），受科学技术水平和认识工具的限制（C）。D错误，一次性认识不一定是错误认识，反复是认识的规律而非纠错宿命。故选ABC。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7625,7 +7625,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -7657,7 +7657,7 @@
     "answerKey": "C",
     "answerText": "劳动者是生产力的第一要素",
     "translation": "",
-    "explanation": "",
+    "explanation": "马克思关于劳动资料的论述考点。引文强调机器等是“人类的手创造出来的人类头脑的器官”、物化的知识力量，落脚点是人运用和创造工具，意在说明劳动者是生产力中首要的、起主导作用的要素，故选C。A混淆了邓小平“科学技术是第一生产力”论断与教材“第一要素”口径，B否定劳动资料作用错误，D把人工自然说成纯意志产物陷入唯心主义。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7667,7 +7667,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -7698,7 +7698,7 @@
     "answerKey": "ACD",
     "answerText": "社会主义符合中国人民根本利益的要求、中国人民在国际交往中受到俄国十月社会主义革命的历史启示、中国共产党对历史必然性及本国国情的正确把握",
     "translation": "",
-    "explanation": "",
+    "explanation": "社会发展主体选择性考点。中国人民走上社会主义道路，是因为社会主义符合中国人民根本利益的要求（A），受到俄国十月社会主义革命的历史启示（C），中国共产党正确把握了历史必然性及本国国情（D）。B错误，历史进程中客观上存在多种道路可能性，选择性正以这种可能性空间为前提。故选ACD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7708,7 +7708,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -7823,7 +7823,7 @@
     "answerKey": "A",
     "answerText": "形而上学",
     "translation": "",
-    "explanation": "",
+    "explanation": "物质与运动关系考点。物质与运动不可分割，设想不运动的物质会把物质绝对静止化、孤立化，必然导致形而上学，故选A。B唯心主义是设想无物质运动的结果，C相对主义、D庸俗唯物主义与题干不符。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7833,7 +7833,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -7864,7 +7864,7 @@
     "answerKey": "CD",
     "answerText": "新事物具有新的结构和功能适应已经变化的环境和条件、新事物保留了旧事物中积极的因素并增添了旧事物不能容纳的新内容",
     "translation": "",
-    "explanation": "",
+    "explanation": "新旧事物区别考点。新事物优越于旧事物，在于它具有适应已经变化了的环境和条件的新结构新功能（C），保留旧事物中积极因素又增添了旧事物不能容纳的新内容（D）。A时间先后、B新形式都只是外在形式标志，不是新旧事物的本质区别。故选CD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7874,7 +7874,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -7906,7 +7906,7 @@
     "answerKey": "C",
     "answerText": "创造性",
     "translation": "",
-    "explanation": "",
+    "explanation": "能动反映论考点。反映的能动性的基本标志是创造性，即人能通过思维把握本质规律并指导改造世界，故选C。A目的性、B计划性是能动性的表现而非基本标志，D摹写性是机械反映论的特征。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7916,7 +7916,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -7947,7 +7947,7 @@
     "answerKey": "ACD",
     "answerText": "世界是可以认识的、人类对宇宙的认识正在不断深化、人类对宇宙的认识是无止境的",
     "translation": "",
-    "explanation": "",
+    "explanation": "可知论考点。彗星撞击木星的准确预报表明世界是可以认识的（A），人类对宇宙的认识正在不断深化（C）而且是无止境的（D）。B“已能预测一切”把相对真理夸大为绝对真理，错误。故选ACD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7957,7 +7957,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -7989,7 +7989,7 @@
     "answerKey": "C",
     "answerText": "科学技术",
     "translation": "",
-    "explanation": "",
+    "explanation": "生产力要素考点。教材口径是科学技术是先进生产力的集中体现和主要标志，故选C。A劳动者是生产力的第一要素，B劳动对象、D管理方式都是生产力相关要素，但不是先进生产力的集中体现和标志。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -7999,7 +7999,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -8026,7 +8026,7 @@
     "answerKey": "",
     "answerText": "ACD人类社会的发展是合规律性与合目的性的统一、人的自觉选择在社会发展中具有重要作用",
     "translation": "",
-    "explanation": "",
+    "explanation": "引文出自《资本论》第一版序言，讲社会发展规律客观性与人的自觉活动相统一：规律不可跳过取消，体现人类社会发展合规律性与合目的性的统一（A）；人能认识规律从而缩短和减轻分娩的痛苦，体现人的自觉选择的重要作用（C）。B把社会历史与自然过程等同为纯自发过程，抹杀了人的自觉能动性，错误。按现有选项应选AC。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8039,7 +8039,7 @@
     "reviewNotes": [
       "D项缺失（跨页断裂），A、C可定、B可排除，卷面答案ACD因D项无从核对而存疑，整题暂不收录"
     ],
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -8153,7 +8153,7 @@
     "answerKey": "B",
     "answerText": "唯心主义",
     "translation": "",
-    "explanation": "",
+    "explanation": "与“设想不运动的物质”相对应的考点。运动与物质不可分割，设想无物质的运动就是设想脱离物质的精神运动，必然导致唯心主义，故选B。A形而上学是设想不运动物质的结果，C相对主义、D庸俗唯物主义与题干不符。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8163,7 +8163,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -8194,7 +8194,7 @@
     "answerKey": "ACD",
     "answerText": "是否承认矛盾以及矛盾是事物发展的动力、是否承认世界上的事物是普遍联系的、是否承认世界上的事物是运动发展的",
     "translation": "",
-    "explanation": "",
+    "explanation": "两种发展观对立考点。辩证法与形而上学的对立表现在是否承认矛盾以及矛盾是事物发展的动力（A，根本分歧）、是否承认事物普遍联系（C）、是否承认事物运动发展（D）。B是否承认世界可知是可知论与不可知论的对立，不是本题考点。故选ACD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8204,7 +8204,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -8236,7 +8236,7 @@
     "answerKey": "B",
     "answerText": "感性认识反映事物的现象，理性认识反映事物的本质",
     "translation": "",
-    "explanation": "",
+    "explanation": "感性认识与理性认识区别考点。二者根本区别在于反映对象和程度不同：感性认识反映事物的现象，理性认识反映事物的本质，故选B。A错在感性认识也有正确成分、理性认识也可能犯错，C错在二者都来源于实践，D错在划分标准不是日常生活与科学实验。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8246,7 +8246,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -8277,7 +8277,7 @@
     "answerKey": "ABD",
     "answerText": "实践是检验真理的唯一标准、意识对物质具有能动作用、用科学理论指导实践，才能使人们的行动少走弯路",
     "translation": "",
-    "explanation": "",
+    "explanation": "理论与实践关系考点。李四光学说指导找油、马寅初理论被忽视造成失误，说明实践是检验真理的唯一标准（A），意识对物质具有能动作用（B），用科学理论指导实践才能少走弯路（D）。C错误，检验真理的标准只能是社会实践，科学理论本身也需要接受实践检验。故选ABD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8287,7 +8287,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -8319,7 +8319,7 @@
     "answerKey": "A",
     "answerText": "生产关系",
     "translation": "",
-    "explanation": "",
+    "explanation": "历史唯物主义基本范畴考点。生产关系是人类全部社会关系中最基础的关系，是全部社会关系的基础和核心，故选A。B血缘关系、C政治关系、D思想关系都以生产关系为基础。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8329,7 +8329,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -8401,7 +8401,7 @@
     "answerKey": "ABCD",
     "answerText": "商品的价值量由生产商品的社会必要劳动时间决定、商品交换以商品的价值量为基础、商品交换必须实行等价交换、商品价格围绕商品价值自发波动",
     "translation": "",
-    "explanation": "",
+    "explanation": "政治经济学价值规律考点。价值规律的内容和要求包括：价值量由生产商品的社会必要劳动时间决定（A），商品交换以价值量为基础（B），实行等价交换（C），商品价格围绕价值自发波动（D），四项都是题中应有之义。故选ABCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8411,7 +8411,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -8443,7 +8443,7 @@
     "answerKey": "D",
     "answerText": "运动和静止是统一的",
     "translation": "",
-    "explanation": "",
+    "explanation": "运动与静止辩证关系考点。“坐地”言静止、“日行”言运动，“巡天”言运动、“遥看”言相对静止，诗句生动体现了运动和静止的统一，故选D。A无限有限统一、B客观主观统一、C时空无限有限统一都与诗句寓意无关。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8453,7 +8453,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -8484,7 +8484,7 @@
     "answerKey": "BC",
     "answerText": "切忌\"一刀切\"、不同质的矛盾用不同的方法来处理",
     "translation": "",
-    "explanation": "",
+    "explanation": "矛盾特殊性原理考点。“量体裁衣”“对症下药”讲具体问题具体分析，要求切忌“一刀切”（B），不同质的矛盾用不同的方法来处理（C）。AD讲矛盾普遍性，与题干方法论寓意不符。故选BC。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8494,7 +8494,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -8526,7 +8526,7 @@
     "answerKey": "B",
     "answerText": "唯物论",
     "translation": "",
-    "explanation": "",
+    "explanation": "认识论路线考点。坚持理性认识依赖于感性认识，就是坚持认识从客体到主体、从物质到精神的唯物主义路线，故选B。A可知论讲世界可否认识，C辩证法讲感性向理性飞跃，D唯心论方向正相反。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8536,7 +8536,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -8567,7 +8567,7 @@
     "answerKey": "ABC",
     "answerText": "实践是认识的来源、实践是认识发展的动力、实践是检验真理的唯一标准",
     "translation": "",
-    "explanation": "",
+    "explanation": "实践与认识关系考点。伽利略用试验推翻亚里士多德学说，说明实践是认识的来源（A）、认识发展的动力（B）、检验真理的唯一标准（C）。D错误，相对真理是正确认识在深度广度上的局限，并非包含错误。故选ABC。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8577,7 +8577,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -8609,7 +8609,7 @@
     "answerKey": "B",
     "answerText": "人与人的物质利益关系",
     "translation": "",
-    "explanation": "",
+    "explanation": "生产关系定义考点。生产关系是人们在生产过程中结成的人与人的物质利益关系，故选B。A人与自然的关系是生产力反映的关系，C管理与被管理、D分工协作只是生产关系的具体表现侧面。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8619,7 +8619,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -8691,7 +8691,7 @@
     "answerKey": "ACD",
     "answerText": "自发地调节社会资源的配置、自发地刺激社会生产力的发展、自发地调节社会收入的分配",
     "translation": "",
-    "explanation": "",
+    "explanation": "价值规律作用考点。在私有制商品经济中，价值规律自发调节社会资源配置（A）、刺激社会生产力发展（C）、调节社会收入分配（D）。B错误，价值规律的作用是自发的而非自觉的，且它不直接自觉地促进生产关系变革。故选ACD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8701,7 +8701,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -8733,7 +8733,7 @@
     "answerKey": "C",
     "answerText": "旧唯物主义在社会历史观上是唯心主义",
     "translation": "",
-    "explanation": "",
+    "explanation": "列宁评价旧唯物主义考点。“半截子”指旧唯物主义在自然观上是唯物主义、在社会历史观上仍是唯心主义，主张不彻底，故选C。AB是旧唯物主义的另一些特征但不是“半截子”所指，D割裂运动静止是形而上学特征。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8743,7 +8743,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -8774,7 +8774,7 @@
     "answerKey": "ABCD",
     "answerText": "辩证否定是事物的自我否定、辩证否定是事物发展的环节、辩证否定是事物联系的环节、辩证否定的实质是\"扬弃\"",
     "translation": "",
-    "explanation": "",
+    "explanation": "辩证否定观考点。辩证否定是事物的自我否定（A），既是事物发展的环节（B）又是事物联系的环节（C），其实质是“扬弃”即克服与保留的统一（D），四项表述都正确。故选ABCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8784,7 +8784,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -8816,7 +8816,7 @@
     "answerKey": "B",
     "answerText": "认识论中的辩证法",
     "translation": "",
-    "explanation": "",
+    "explanation": "认识辩证法考点。坚持感性认识有待上升到理性认识，讲的是认识过程的飞跃和发展，体现的是认识论中的辩证法，故选B。A唯物论讲理性依赖感性，C唯理论、D经验论都是片面夸大一方、割裂二者统一的错误。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8826,7 +8826,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -8857,7 +8857,7 @@
     "answerKey": "ABD",
     "answerText": "理论的作用可以通过实践表现出来、理论不能代替实践、理论对实践具有指导作用",
     "translation": "",
-    "explanation": "",
+    "explanation": "马克思《〈黑格尔法哲学批判〉导言》考点。引文说明理论的作用要通过实践表现出来（A），批判的武器不能代替武器的批判即理论不能代替实践（B），理论一经群众掌握、指导实践就起巨大指导作用（D）。C错误，理论本身属于精神力量，只有转化为实践才成为物质力量。故选ABD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8867,7 +8867,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -8899,7 +8899,7 @@
     "answerKey": "A",
     "answerText": "生产资料所有制",
     "translation": "",
-    "explanation": "",
+    "explanation": "生产关系结构考点。生产资料所有制是生产关系的基础，在生产关系中起决定作用，故选A。B产品分配交换、C生产中人与人关系、D管理者与生产者地位都由所有制决定。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8909,7 +8909,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -8981,7 +8981,7 @@
     "answerKey": "ABD",
     "answerText": "它是商品经济其它一切矛盾的基础、它决定着商品生产者的命运、它决定着商品经济的本质及其发展过程",
     "translation": "",
-    "explanation": "",
+    "explanation": "商品经济基本矛盾考点。私人劳动与社会劳动的矛盾是基本矛盾，因为它是商品经济其他一切矛盾的基础（A），决定着商品生产者的命运（B），决定着商品经济的本质及其发展过程（D）。C影响价格的因素很多，不是论证其为基本矛盾的理由。故选ABD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -8991,7 +8991,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -9023,7 +9023,7 @@
     "answerKey": "D",
     "answerText": "唯物史观与唯心史观的对立",
     "translation": "",
-    "explanation": "",
+    "explanation": "马克思主义哲学创立意义考点。马克思主义创立唯物史观之前，社会历史领域长期被唯心史观统治，马克思主义哲学创立之后才开始出现唯物史观与唯心史观的对立，故选D。ABC三对对立在马克思主义哲学之前早已存在。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9033,7 +9033,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9064,7 +9064,7 @@
     "answerKey": "AC",
     "answerText": "根据实际情况，积极创造有利条件、从现实条件出发，尊重客观规律",
     "translation": "",
-    "explanation": "",
+    "explanation": "主观能动性与客观规律考点。正确发挥主观能动作用要根据实际情况积极创造有利条件（A），从现实条件出发、尊重客观规律（C）。B“没有条件也要上”违背客观规律，D“量体裁衣，对症下药”讲具体问题具体分析，与本考点不直接相关。故选AC。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9074,7 +9074,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -9106,7 +9106,7 @@
     "answerKey": "A",
     "answerText": "理性认识包含感性认识",
     "translation": "",
-    "explanation": "",
+    "explanation": "感性理性辩证关系考点。老年人理解更广更深，说明理性认识以感性经验积累为基础，理性认识中包含着感性认识的沉淀，故选A。B指导作用与题干无关，C“一切方面”绝对化错误，D“一定能”错误，感性到理性还需要思维加工和飞跃条件。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9116,7 +9116,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9147,7 +9147,7 @@
     "answerKey": "ABC",
     "answerText": "生而知之（孔子）、不虑而知（孟子）、不行而知（老子）",
     "translation": "",
-    "explanation": "",
+    "explanation": "中国传统哲学知行观考点。A“生而知之”、B“不虑而知”、C“不行而知”都主张知识不从实践中来，属于唯心主义先验论。D荀子“不登高山”“不临深溪”主张行先知后、实践出真知，是唯物主义知行观，应排除。故选ABC。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9157,7 +9157,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -9189,7 +9189,7 @@
     "answerKey": "B",
     "answerText": "生产资料的所有制形式",
     "translation": "",
-    "explanation": "",
+    "explanation": "生产关系类型划分考点。划分生产关系类型的基本标志是生产资料的所有制形式，故选B。A分配形式、C人们在生产中的地位、D矛盾性质都由所有制决定，不是基本标志。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9199,7 +9199,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9230,7 +9230,7 @@
     "answerKey": "AB",
     "answerText": "劳动者是自由人，能把自己的劳动力当作商品支配、劳动者没有别的商品可出卖，没有实现自己的劳动力所必需的物质条件",
     "translation": "",
-    "explanation": "",
+    "explanation": "劳动力成为商品的条件考点。两个基本条件是劳动者是自由人、能把劳动力当商品支配（A），劳动者一无所有、没有实现劳动力所必需的物质条件（B）。C自由平等是劳动力买卖的表面现象，D资本家占有生产资料只是历史背景，都不是两个基本条件。故选AB。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9240,7 +9240,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -9272,7 +9272,7 @@
     "answerKey": "B",
     "answerText": "实践",
     "translation": "",
-    "explanation": "",
+    "explanation": "实践范畴考点。实践既是自然界与人类社会分化统一的历史前提，又是二者统一起来的现实基础，故选B。A运动范围太宽，C精神生产、D物质生产都只是实践的具体形式。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9282,7 +9282,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9309,7 +9309,7 @@
     "answerKey": "AB",
     "answerText": "根据它时间上出现的先后、根据它的力量是否强大",
     "translation": "",
-    "explanation": "",
+    "explanation": "新旧事物标志考点。判断新旧事物的根本标志是是否符合事物发展的必然趋势（C表述正确），而根据时间上出现先后（A）、力量是否强大（B）判断都是错误观点，题干问的正是错误观点，故选AB。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9319,7 +9319,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -9351,7 +9351,7 @@
     "answerKey": "C",
     "answerText": "唯理论",
     "translation": "",
-    "explanation": "",
+    "explanation": "认识论片面性考点。过分强调理性认识的可靠性和作用、否认感性认识重要性的观点属于唯理论，故选C。A可知论、B不可知论讲世界可否认识，D经验论是与之相反的、片面夸大感性的错误。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9361,7 +9361,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9392,7 +9392,7 @@
     "answerKey": "AB",
     "answerText": "一切要从实际出发、一切结论应产生于调查研究之后",
     "translation": "",
-    "explanation": "",
+    "explanation": "实事求是思想路线考点。“不唯书，不唯上，只唯实”要求一切从实际出发（A），一切结论产生于调查研究之后（B）。C错误，上级指示要结合实际创造性执行而非可执行可不执行，D错误，书本知识是间接经验，对实际工作有重要指导作用。故选AB。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9402,7 +9402,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -9434,7 +9434,7 @@
     "answerKey": "B",
     "answerText": "生产关系",
     "translation": "",
-    "explanation": "",
+    "explanation": "生产力与生产关系考点。生产力发展的社会条件中最基本最重要的是生产关系，生产关系是否适合生产力状况决定生产力能否顺利发展，故选B。A政治法律制度、D伦理道德规范属上层建筑，C历史文化传统有影响但非最基本条件。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9444,7 +9444,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9475,7 +9475,7 @@
     "answerKey": "B",
     "answerText": "简单劳动为尺度的",
     "translation": "",
-    "explanation": "",
+    "explanation": "社会必要劳动时间考点。教材口径是社会必要劳动时间以简单劳动为尺度，复杂劳动等于自乘的简单劳动，故选B。A具体劳动、C复杂劳动、D个别劳动都不符合尺度口径。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9485,7 +9485,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9516,7 +9516,7 @@
     "answerKey": "ABC",
     "answerText": "维护自身生存必需的生活资料的价值、劳动者家属必需的生活资料的价值、劳动者接受教育和训练所支出的费用",
     "translation": "",
-    "explanation": "",
+    "explanation": "劳动力价值构成考点。劳动力价值包括维持自身生存必需的生活资料价值（A）、劳动者家属必需的生活资料价值（B）、劳动者接受教育训练所支出的费用（C）。D错误，劳动力价值由社会必要的生活资料价值决定并受历史道德因素影响，不是劳动者个人实际需要的生活资料价值。故选ABC。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9526,7 +9526,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -9558,7 +9558,7 @@
     "answerKey": "D",
     "answerText": "人类能动地改造世界的客观物质活动",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第二章实践的本质。实践是人类能动地改造世界的客观物质活动，D准确揭示了实践的对象性、物质性和能动性，故选D。A把实践等同于动物适应环境的本能活动，B把实践混同于认识世界的精神活动，C把社会生活一切自觉活动都当作实践，范围过大且抹杀了实践的客观物质性。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9568,7 +9568,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9599,7 +9599,7 @@
     "answerKey": "B",
     "answerText": "经验论",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查认识论中经验论与唯理论的对立。过分夸大感性认识、否认理性认识重要性的是经验论，代表如培根、洛克，故选B。与之相反，过分夸大理性、轻视感性的是唯理论，故A不符；C唯物主义与D唯心主义是按哲学基本问题第一方面划分的派别，不是本题的划分标准。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9609,7 +9609,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9640,7 +9640,7 @@
     "answerKey": "BD",
     "answerText": "真理的内容是客观的、真理的检验标准是客观的社会实践",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第二章真理的客观性。B正确，真理的客观性首先指真理的内容是对客观事物及其规律的正确反映，包含不依赖于人和意识的客观内容；D正确，检验真理的标准即社会实践也是客观的，这进一步证明了真理的客观性。A错误，真理属于认识范畴，是主观形式与客观内容的统一，不能说真理本身是不依赖于意识的客观存在；C错误，真理不是客观规律本身，而是对客观事物及其规律的正确反映。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9650,7 +9650,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -9682,7 +9682,7 @@
     "answerKey": "D",
     "answerText": "生产力和生产关系、经济基础和上层建筑之间的矛盾运动规律",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查历史唯物主义社会发展规律。人类社会发展的一般规律是生产力和生产关系、经济基础和上层建筑之间的矛盾运动规律，故选D。A生产方式内部矛盾规律表述不规范，B社会存在和社会意识的关系是社会历史观的基本问题，C物质生产和精神生产的矛盾规律不是教材规范表述。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9692,7 +9692,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9723,7 +9723,7 @@
     "answerKey": "A",
     "answerText": "同类商品的生产者之间的竞争中实现的",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第四章社会必要劳动时间的实现。商品价值量由生产商品的社会必要劳动时间决定，它是在同类商品生产者之间的竞争中实现的，故选A。B不同部门商品生产者之间的竞争形成平均利润和生产价格，C生产者与消费者、D生产者与销售者之间的竞争主要影响供求与价格偏离，不是社会必要劳动时间的决定环节。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9733,7 +9733,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9806,7 +9806,7 @@
     "answerKey": "A",
     "answerText": "生产实践",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查实践的基本形式。生产实践是决定其他一切活动的最基本的实践活动，是人类社会存在和发展的基础，故选A。B变革社会关系的实践和C科学实验都以生产实践为基础并受其制约，D艺术创作不属于教材所讲三种基本实践形式。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9816,7 +9816,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9847,7 +9847,7 @@
     "answerKey": "D",
     "answerText": "类似经验论的错误",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查感性认识与理性认识的辩证关系。单纯凭经验办事、轻视理论指导，是夸大感性轻视理性，在认识论上犯了类似经验论的错误，故选D。A先验论否认感性经验的客观来源，B唯理论夸大理性轻视感性，都与题干方向相反；C客观主义不是本题规范概念。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9857,7 +9857,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9888,7 +9888,7 @@
     "answerKey": "BD",
     "answerText": "真理是对事物某些方面的正确反映，需要扩展、真理是对事物一定程度近似正确的反映，需要深化",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查真理相对性的含义。B正确，从广度上说，任何真理都只是对事物某些方面的正确反映，有待扩展；D正确，从深度上说，任何真理都只是对事物一定程度近似正确的反映，有待深化。A错误，相对性不等于包含错误成分，真理与谬误有原则界限；C错误，列宁指出没有抽象的真理，真理总是具体的，不能说真理是抽象的。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9898,7 +9898,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -9930,7 +9930,7 @@
     "answerKey": "C",
     "answerText": "生产关系一定要适合生产力状况的规律",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查生产关系一定要适合生产力状况的规律。基本经济制度属于生产关系范畴，实行公有制为主体、多种所有制共同发展促进了生产力发展，正是遵循了生产关系一定要适合生产力状况规律的要求，故选C。A社会存在决定社会意识、B经济基础决定上层建筑、D上层建筑适合经济基础，均非本题直接原理。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9940,7 +9940,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -9971,7 +9971,7 @@
     "answerKey": "D",
     "answerText": "个别劳动时间小于社会必要劳动时间",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查个别劳动时间与社会必要劳动时间的关系。商品按社会必要劳动时间决定的价值量出售，只有个别劳动时间小于社会必要劳动时间才能获得更多收益，故选D。B个别等于社会只能获得正常收益，C个别大于社会会亏损，A个别等于倍加的社会必要劳动时间表述荒谬。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -9981,7 +9981,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10054,7 +10054,7 @@
     "answerKey": "B",
     "answerText": "自觉能动性",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题引文出自马克思《资本论》，考查实践的基本特征。建筑师事先在头脑中建成蜂房，突出实践受意识指导、区别于动物本能活动，体现了实践的自觉能动性，故选B。A客观物质性、C社会历史性、D直接现实性也是实践特征，但均非引文强调的重点。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10064,7 +10064,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10095,7 +10095,7 @@
     "answerKey": "B",
     "answerText": "辩证唯物主义反映论",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查感性认识与理性认识的关系。撇开机械主义缺陷，霍尔巴赫既肯定感觉是认识起源、物质作用于感官，又肯定认真思考过的经验引向理性、理性认识事物本性，体现了经验与理性的结合，接近辩证唯物主义反映论的感性理性辩证统一，故选B。A唯物主义经验论片面夸大感性、C唯物主义唯理论片面夸大理性、D唯心主义经验论否认感觉客观来源，均不符合题干。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10105,7 +10105,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10136,7 +10136,7 @@
     "answerKey": "D",
     "answerText": "由社会一定发展阶段的生产力所决定的生产关系的总和",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查经济基础的概念。一定社会形态的经济基础是由社会一定发展阶段的生产力所决定的生产关系的总和，故选D。A生产力不属于经济基础，B各种生产关系未强调与生产力发展阶段相适应的占主导地位的总和，表述不严密，C政治法律制度属于上层建筑。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10146,7 +10146,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10177,7 +10177,7 @@
     "answerKey": "A",
     "answerText": "价值规律",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第四章商品经济规律。价值规律是商品经济的基本规律，商品生产和交换都受其支配，故选A。B剩余价值规律是资本主义的基本经济规律，C竞争规律是商品经济的派生规律，D生产力决定生产关系是历史唯物主义规律，不是商品经济特有规律。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10187,7 +10187,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10260,7 +10260,7 @@
     "answerKey": "D",
     "answerText": "坚持从客观的物质实践活动去理解现实世界",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查马克思主义哲学的根本特征。马克思主义哲学与唯心主义、旧唯物主义的根本区别在于坚持从客观的物质实践活动去理解现实世界，是实践唯物主义，故选D。B物质第一性旧唯物主义也坚持，C辩证发展观点德国古典哲学已有，A人的主体地位不是根本区别标准。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10270,7 +10270,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10301,7 +10301,7 @@
     "answerKey": "D",
     "answerText": "唯心主义唯理论的观点",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查感性理性关系及唯理论批判。题干主张凭少量事实靠联想幻想即可把握本质规律，脱离实践和充分感性材料、夸大理性直觉，属于唯心主义唯理论的观点，故选D。辩证唯物主义虽承认想象联想的作用，但要求以实践和丰富感性材料为基础并科学加工，故B不符；A形而上学唯物主义多表现为经验论，C表述过于宽泛，不如D准确。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10311,7 +10311,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10342,7 +10342,7 @@
     "answerKey": "D",
     "answerText": "建立在一定的社会经济基础之上的意识形态及相应的制度、组织和设施",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查上层建筑的概念。上层建筑是建立在一定社会经济基础之上的意识形态及相应的制度、组织和设施，故选D。A社会经济制度和C社会生产关系属于经济基础，B科学技术属于生产力范畴，均不属于上层建筑。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10352,7 +10352,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10383,7 +10383,7 @@
     "answerKey": "C",
     "answerText": "私人劳动和社会劳动的矛盾",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第四章商品经济矛盾。私人劳动和社会劳动的矛盾是简单商品经济的基本矛盾，决定着商品经济的一切矛盾，故选C。A使用价值和价值、B具体劳动和抽象劳动、D个别劳动时间和社会必要劳动时间的矛盾，都是基本矛盾的具体表现而非基本矛盾本身。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10393,7 +10393,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10466,7 +10466,7 @@
     "answerKey": "A",
     "answerText": "唯物辩证法的观点",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第一章唯物辩证法的联系观。承认任何事物都与周围其他事物处于普遍联系之中，是唯物辩证法的观点，故选A。C形而上学否认联系或只承认外部联系，D机械唯物主义只承认机械联系，B唯心主义诡辩论玩弄概念游戏，均不符合题干。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10476,7 +10476,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10589,7 +10589,7 @@
     "answerKey": "C",
     "answerText": "劳动力成为商品",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第四章货币转化为资本的条件。劳动力成为商品是货币转化为资本的决定性条件，因为劳动力这一特殊商品的使用价值能创造剩余价值，故选C。A货币是一般等价物是货币本质，B生产资料可买卖是一般条件，D资本主义市场形成是历史条件，均非决定性条件。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10599,7 +10599,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10672,7 +10672,7 @@
     "answerKey": "A",
     "answerText": "对立统一规律",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查唯物辩证法体系。对立统一规律是唯物辩证法理论体系的实质和核心，揭示了事物发展的源泉和动力，故选A。B质量互变规律揭示发展形式，C否定之否定规律揭示发展方向和道路，D物质与意识关系原理属于哲学基本问题，均非实质和核心。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10682,7 +10682,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10713,7 +10713,7 @@
     "answerKey": "C",
     "answerText": "实践——认识——实践",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查认识过程。一个完整的认识过程是实践到认识再到实践，故选C。A感觉知觉表象是感性认识三种形式，B概念判断推理是理性认识三种形式，D感性理性感性遗漏了实践这一起点和归宿，是不完整的。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10723,7 +10723,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10795,7 +10795,7 @@
     "answerKey": "D",
     "answerText": "资本主义社会特有的现象",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查劳动力商品的历史性。劳动力成为商品需要劳动者人身自由、一无所有，只能在资本主义条件下普遍存在，是资本主义社会特有的现象，故选D。A一切社会、B私有制社会、C商品经济社会都夸大了范围，奴隶社会、封建社会和简单商品经济中劳动力并未普遍成为商品。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10805,7 +10805,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10878,7 +10878,7 @@
     "answerKey": "A",
     "answerText": "矛盾的同一性和斗争性",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查矛盾的基本属性。矛盾的两种基本属性是同一性和斗争性，故选A。B普遍性和特殊性是矛盾的共性与个性问题，C主要方面和次要方面属于矛盾不平衡性，D对抗性和非对抗性是矛盾解决的形式，均非基本属性。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10888,7 +10888,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -10919,7 +10919,7 @@
     "answerKey": "C",
     "answerText": "唯物主义和唯心主义都承认的观点",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查感觉在认识中的地位。唯物主义和唯心主义都承认认识开始于感觉，故选C。区别在于唯物主义认为感觉是客观事物作用于感官的结果，唯心主义则把感觉看作主观自生的。辩证唯物主义完整表述是认识开始于实践，感觉只是感性认识的起点，故D不准确。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -10929,7 +10929,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11001,7 +11001,7 @@
     "answerKey": "D",
     "answerText": "能创造出比自身价值更大的价值",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查劳动力商品的特殊性。劳动力商品使用价值的特殊性在于其使用过程能创造出比自身价值更大的价值，即剩余价值，故选D。B转移自身价值是生产资料的作用，C保持自身价值表述不准确，A使用价值消失价值也消失是一般商品的特点，均不符合劳动力的特殊性。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11011,7 +11011,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11084,7 +11084,7 @@
     "answerKey": "D",
     "answerText": "新事物的产生和旧事物的灭亡",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查发展的实质。唯物辩证法认为发展的实质是新事物的产生和旧事物的灭亡，是上升的前进运动，故选D。A数量增加可能只是量变，B一切变化包括倒退和循环，C绝对运动是物质存在方式，均非发展的实质。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11094,7 +11094,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11125,7 +11125,7 @@
     "answerKey": "D",
     "answerText": "对该事物的理论认识是否运用于实践，并取得预期效果",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查认识过程的完成标志。对事物的理论认识运用于实践并取得预期效果，才标志着对该事物的认识完成，故选D。A占有丰富真实感性材料是第一次飞跃的准备，B上升到理性认识只完成第一次飞跃，C多次反复是认识过程的特点而非完成标志。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11135,7 +11135,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11207,7 +11207,7 @@
     "answerKey": "C",
     "answerText": "劳动过程和价值增殖过程的统一",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查资本主义生产过程的性质。资本主义生产过程是劳动过程和价值增殖过程的统一，故选C。A劳动过程与使用价值生产过程的统一是一般劳动过程，B劳动过程与价值形成过程的统一是一般商品生产过程，D遗漏劳动过程，表述不完整。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11217,7 +11217,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11286,7 +11286,7 @@
     "answerKey": "C",
     "answerText": "是不是符合事物发展规律、具有强大的生命力",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查区分新旧事物的标志。区分新旧事物在于看其是否符合事物发展规律、具有强大生命力，故选C。A大多数人承认、B新形式新特点、D新历史条件下出现，都只看时间外表或主观承认，不是本质标准。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11296,7 +11296,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11327,7 +11327,7 @@
     "answerKey": "A",
     "answerText": "理性认识的三种形式",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查理性认识形式。概念、判断、推理是理性认识的三种形式，故选A。B感性认识的三种形式是感觉、知觉、表象，C社会心理和D意识形态属于社会意识形式划分，均不符合题意。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11337,7 +11337,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11409,7 +11409,7 @@
     "answerKey": "D",
     "answerText": "剩余价值率的高低",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查剩余价值率的意义。剩余价值率的高低能准确反映资本家对工人的剥削程度，故选D。A工资高低、B劳动时间长短、C劳动强度大小都受多种因素影响，不能准确反映剥削程度。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11419,7 +11419,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11450,7 +11450,7 @@
     "answerKey": "C",
     "answerText": "要从失败走向成功需要一定的条件",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查矛盾转化的条件性。对失败是成功之母应理解为从失败走向成功需要一定条件，故选C。A失败后一定成功、B成功前必然失败都把或然转化当作必然，D失败与成功一致抹杀了二者的对立。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11460,7 +11460,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11491,7 +11491,7 @@
     "answerKey": "D",
     "answerText": "人们对客观事物及其规律的正确认识",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查第二章真理的定义。真理是人们对客观事物及其规律的正确认识，故选D。A多数人认同是主观标准，B客观事物及其规律本身还不是认识，C有用即真理是实用主义真理观，均错误。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11501,7 +11501,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11573,7 +11573,7 @@
     "answerKey": "B",
     "answerText": "资本家对工人的剥削程度",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查剩余价值率与利润率的区别。剩余价值率反映的是资本家对工人的剥削程度，故选B。D预付资本增殖程度是利润率反映的内容，A不变资本和C固定资本都不创造剩余价值，无所谓价值增殖程度。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11583,7 +11583,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11614,7 +11614,7 @@
     "answerKey": "C",
     "answerText": "在一定条件下后发才能成为优势",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查矛盾同一性与条件论。后发与优势既对立又统一，只有在一定条件下后发才能成为优势，故选C。A绝对优势、B都能成为优势否认了转化的条件性，D只能是劣势否认了转化的可能性。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11624,7 +11624,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11655,7 +11655,7 @@
     "answerKey": "C",
     "answerText": "真理是人们对客观事物及其规律的正确认识",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查真理观。真理是人们对客观事物及其规律的正确认识，故选C。A错在真理是认识而非客观事物本身，B有用就是真理是实用主义、否认真理客观性，D错在绝对真理与相对真理是同一真理的两种属性而非两种真理。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11665,7 +11665,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11737,7 +11737,7 @@
     "answerKey": "A",
     "answerText": "雇佣工人的剩余劳动",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查剩余价值的源泉。剩余价值的源泉是雇佣工人的剩余劳动，故选A。B必要劳动只生产劳动力自身价值，C具体劳动转移生产资料价值，D抽象劳动形成价值是一般表述，源泉特指剩余劳动。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11747,7 +11747,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11778,7 +11778,7 @@
     "answerKey": "D",
     "answerText": "向着自己的对立面转化",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查矛盾同一性。矛盾双方在一定条件下向着自己的对立面转化，故选D。A低级向高级只是发展方向之一，B向任何方向、C向有利于自己的方向都否认了转化的确定性和客观制约性。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11788,7 +11788,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11819,7 +11819,7 @@
     "answerKey": "A",
     "answerText": "一元性",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查真理一元性。真理的客观性决定了真理的一元性，即同一条件下对同一对象的真理性认识只能有一个，故选A。B多元性违背客观性，C实用性是实用主义标准，D相对性是真理的有限性，与一元性属不同层面。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11829,7 +11829,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11942,7 +11942,7 @@
     "answerKey": "C",
     "answerText": "矛盾斗争性的作用是造成矛盾双方力量对比发生变化的唯一原因",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题选错误项，考查矛盾同一性与斗争性的作用。C错误，矛盾双方力量对比变化是同一性与斗争性共同作用的结果，同一性制约斗争形式并影响力量对比，斗争性不是唯一原因。A外因通过内因起作用、B生于忧患死于安乐体现矛盾转化、D学派之争推动认识发展都正确，故选C。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11952,7 +11952,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -11983,7 +11983,7 @@
     "answerKey": "B",
     "answerText": "真理的无条件性、无限性",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查绝对真理的含义。真理的绝对性指真理的无条件性、无限性，即主客观相符合的确定性和人类认识的无限可知性，故选B。A不能发展、C运用不受限制、D不需要检验都是对绝对性的形而上学误解。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -11993,7 +11993,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12106,7 +12106,7 @@
     "answerKey": "C",
     "answerText": "矛盾的同一性和斗争性相结合",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查事物发展的动力。矛盾的同一性和斗争性相结合构成事物发展的动力，故选C。其中斗争性是发展的根本动力源泉，同一性提供条件，二者缺一不可。A只讲条件、B只讲源泉都不全面，D普遍特殊结合是认识方法而非发展动力。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12116,7 +12116,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12147,7 +12147,7 @@
     "answerKey": "C",
     "answerText": "主观同客观相符合",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查真理的本性。辩证唯物主义认识论认为真理的本性在于主观同客观相符合，故选C。A主观形式客观内容是真理的存在形式特点，B颠倒了形式与内容，D绝对相对统一是真理的属性而非本性定义。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12157,7 +12157,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12270,7 +12270,7 @@
     "answerKey": "A",
     "answerText": "内因外因辩证关系原理",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查内因外因辩证关系原理。独立自主自力更生是抓内因这一根本，对外开放是利用外因通过内因起作用，故选A。B主次矛盾转化、C质量互变、D辩证否定原理均非该方针的直接理论依据。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12280,7 +12280,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12311,7 +12311,7 @@
     "answerKey": "A",
     "answerText": "主观唯心主义真理观",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查真理观的派别。把真理说成思想形式、人类经验的组织形式，否认内容客观性，是主观唯心主义真理观，代表如马赫、波格丹诺夫，故选A。B辩证唯物主义和C客观真理理论都承认内容客观，D形而上学真理理论虽片面但多承认客观性，均不符。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12321,7 +12321,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12352,7 +12352,7 @@
     "answerKey": "D",
     "answerText": "社会基本矛盾的尖锐化",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查社会革命的根源。社会革命根源于社会基本矛盾的尖锐化，故选D。A人口太多、B英雄人物暴动、C先进思想传播都只是革命的条件或诱因，不是根源。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12362,7 +12362,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12434,7 +12434,7 @@
     "answerKey": "B",
     "answerText": "矛盾的普遍性和特殊性的统一",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查矛盾普遍性与特殊性的统一。用马克思主义普遍原理指导是普遍性，从中国国情出发走中国特色社会主义道路是特殊性，二者结合体现了普遍特殊统一，故选B。A同一斗争统一、C量变质变、D前进曲折均非本题重点。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12444,7 +12444,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12475,7 +12475,7 @@
     "answerKey": "C",
     "answerText": "真理具有相对性",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查真理的相对性。科学理论不能穷尽真理、只能在实践中不断开辟认识道路，说明真理具有相对性即有限性，有待扩展深化，故选C。A客观性指内容客观，B绝对性指无条件无限方面，D片面性不是规范概念。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12485,7 +12485,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12516,7 +12516,7 @@
     "answerKey": "C",
     "answerText": "解放和发展生产力",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查社会主义改革的目的。社会主义改革的根本目的在于解放和发展生产力，故选C。B完善社会主义制度是改革的性质，D实现社会公平是目标之一而非根本目的，A改变社会主义制度是对改革性质的误解。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12526,7 +12526,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12598,7 +12598,7 @@
     "answerKey": "D",
     "answerText": "要抓主要矛盾不要平均使用力量",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查主次矛盾原理。黑格尔强调志大成就须限制自己、不可平均用力，正是要求抓主要矛盾、抓重点，故选D。A分清矛盾性质、B不畏困难勤奋努力讲的是其他道理，C不同矛盾用不同方法讲的是矛盾特殊性，均非引文重点。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12608,7 +12608,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12639,7 +12639,7 @@
     "answerKey": "D",
     "answerText": "真理是主观对客观事物近似正确的反映",
     "translation": "",
-    "explanation": "",
+    "explanation": "本题考查真理相对性的理解。真理的相对性应理解为主观对客观事物近似正确的反映，有待深化扩展，故选D。A内容无确定性、B真理谬误无界限、C无确定检验标准都把相对性歪曲为相对主义，均错误。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12649,7 +12649,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12680,7 +12680,7 @@
     "answerKey": "A",
     "answerText": "科学技术是历史上起推动作用的革命力量",
     "translation": "",
-    "explanation": "",
+    "explanation": "马克思这句话的考点是科学技术的社会作用，科学技术作为生产力是推动历史发展的革命力量，故选A。B唯一决定性力量和D自主性力量都夸大了科技的作用，否认了生产方式和人民群众的决定作用。C滥用科技造成危险偏离了引文肯定科技革命作用的原意。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12690,7 +12690,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12762,7 +12762,7 @@
     "answerKey": "C",
     "answerText": "坚持重点论和两点论的统一",
     "translation": "",
-    "explanation": "",
+    "explanation": "主次矛盾和主次方面的辩证关系原理要求坚持两点论和重点论的统一，既要抓重点又要照顾全面，故选C。A均衡论否认重点，B一点论否认全面，都是形而上学观点。D坚持发展观点属于量变质变和否定之否定原理，与主次矛盾原理不直接对应。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12772,7 +12772,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12803,7 +12803,7 @@
     "answerKey": "A",
     "answerText": "科学真理具有相对性",
     "translation": "",
-    "explanation": "",
+    "explanation": "牛顿力学被相对论和量子力学超越又仍有指导意义，考点是真理的相对性，即真理有待深化、扩展和向前推移，故选A。B科学真理绝对的说法否认了真理的发展。C人的认识能力有限过于片面，D人类永远无法认识真理属于不可知论。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12813,7 +12813,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12844,7 +12844,7 @@
     "answerKey": "C",
     "answerText": "历史唯物主义的观点",
     "translation": "",
-    "explanation": "",
+    "explanation": "肯定人民群众既是历史的剧中人又是剧作者，即承认群众自觉创造历史，这是历史唯物主义的群众史观，故选C。A唯心主义否认群众的决定作用，B折中主义调和两大史观，D历史循环论否认历史发展，都不符合题意。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12854,7 +12854,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12926,7 +12926,7 @@
     "answerKey": "C",
     "answerText": "起促进或延缓作用",
     "translation": "",
-    "explanation": "",
+    "explanation": "条件是外因，不能决定事物发展的性质和方向，只能对发展起促进或延缓作用，故选C。A起决定作用夸大了条件，把外因当作根据。B不起任何作用和D有时起作用有时不起作用都否认了外因的制约作用。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12936,7 +12936,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -12967,7 +12967,7 @@
     "answerKey": "D",
     "answerText": "每代人所获得的真理性认识，既有绝对性，又有相对性",
     "translation": "",
-    "explanation": "",
+    "explanation": "老科学家论可能多对、论不可能多错，考点是真理的绝对性和相对性辩证关系，每代人的认识既有确定正确的内容又有待发展，故选D。A经验不可靠过于片面，B可能性因人而异滑向主观唯心主义。C只有可能性没有不可能性否认了规律的客观制约。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -12977,7 +12977,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13008,7 +13008,7 @@
     "answerKey": "C",
     "answerText": "社会意识决定社会存在",
     "translation": "",
-    "explanation": "",
+    "explanation": "英雄史观是唯心史观，其理论出发点是社会意识决定社会存在，把少数人的思想意志当作历史的决定力量，故选C。A社会意识的能动作用和B人是历史主体都是历史唯物主义观点。D社会运动受偶然性支配不是英雄史观的出发点。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13018,7 +13018,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13090,7 +13090,7 @@
     "answerKey": "C",
     "answerText": "事物的变化是否超出度的范围",
     "translation": "",
-    "explanation": "",
+    "explanation": "量变和质变的根本区别在于是否超出度的范围，没有超出度是量变，超出度引起质的规定变化就是质变，故选C。A变化是否迅速只是质变形式快慢的区别。B有无内在根据和D是否发生属性变化都不准确，量变也会引起非根本属性的变化。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13100,7 +13100,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13131,7 +13131,7 @@
     "answerKey": "C",
     "answerText": "在一定条件下可以互相转化",
     "translation": "",
-    "explanation": "",
+    "explanation": "真理和谬误对立统一，在一定条件下可以互相转化，真理在特定条件下会转化为谬误，谬误也可作为教训转化为真理认识，故选C。A绝对对立和B没有转化可能都否认了二者的统一。D没有原则区别则否认了二者的对立，滑向相对主义。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13141,7 +13141,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13172,7 +13172,7 @@
     "answerKey": "B",
     "answerText": "英雄史观",
     "translation": "",
-    "explanation": "",
+    "explanation": "梁启超和胡适把大人物的心理和言论当作历史改观、兴邦丧邦的决定力量，这是夸大个人意志的英雄史观，故选B。A群众史观主张人民群众是历史的决定力量，与题意相反。C杰出人物重大作用说承认个人作用受历史条件制约，D机械论观点与题意无关。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13182,7 +13182,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13254,7 +13254,7 @@
     "answerKey": "D",
     "answerText": "把握事物的度",
     "translation": "",
-    "explanation": "",
+    "explanation": "防止过或不及就是把量的变化控制在度的范围内，考点是把握事物的度，故选D。A抓主要矛盾讲的是主次矛盾，B确定质和C认识量都只讲了一个方面，不如D准确。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13264,7 +13264,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13295,7 +13295,7 @@
     "answerKey": "D",
     "answerText": "社会实践",
     "translation": "",
-    "explanation": "",
+    "explanation": "检验真理的标准只能是社会实践，这是真理本性和实践直接现实性决定的，故选D。A逻辑证明只是实践标准的重要补充，不能替代实践标准。B客观事物和C科学理论都不能把主观认识与客观实际联系起来对照，都不是检验标准。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13305,7 +13305,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13336,7 +13336,7 @@
     "answerKey": "A",
     "answerText": "制造和使用工具",
     "translation": "",
-    "explanation": "",
+    "explanation": "制造和使用工具进行劳动是人类区别于动物的根本标志，劳动创造了人本身，故选A。B宗教信仰、C语言文字和D思想意识都是在劳动基础上产生和发展的，不能作为根本标志。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13346,7 +13346,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13418,7 +13418,7 @@
     "answerKey": "A",
     "answerText": "量变是质变的必然前提和准备",
     "translation": "",
-    "explanation": "",
+    "explanation": "跬步至千里、小流成江海讲的是量的积累引起质的变化，考点是量变是质变的必要前提和准备，故选A。B事物都是联系的过于宽泛，C质和量的统一和D规律性与能动性的关系都不是这句古语的直接哲理。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13428,7 +13428,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13459,7 +13459,7 @@
     "answerKey": "B",
     "answerText": "真理的本性和实践的特点决定的",
     "translation": "",
-    "explanation": "",
+    "explanation": "实践是检验真理唯一标准是由真理的本性和实践的特点决定的，真理是主观符合客观，实践具有直接现实性，能把二者联系对照，故选B。A相对性和绝对性、C具体性和历史性、D有条件性和相对性讲的都是真理或实践的性质，不是实践成为标准的根本原因。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13469,7 +13469,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13500,7 +13500,7 @@
     "answerKey": "B",
     "answerText": "人们自己创造自己的历史",
     "translation": "",
-    "explanation": "",
+    "explanation": "马克思这句话的考点是历史唯物主义的创造历史说，历史是追求自己目的的人的活动，即人们自己创造自己的历史，故选B。A研究出发点偷换了引文含义。C历史方向由人决定和D自我保存是原动力都夸大了主观意志，不符合历史唯物主义。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13510,7 +13510,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13582,7 +13582,7 @@
     "answerKey": "B",
     "answerText": "量变和质变的关系",
     "translation": "",
-    "explanation": "",
+    "explanation": "善恶之名之灭都靠长期积累而成，考点是量变和质变的关系，量变积累到一定程度引起质变，故选B。A内因外因、C同一性斗争性、D肯定否定都不是这句古语的直接哲理。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13592,7 +13592,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13623,7 +13623,7 @@
     "answerKey": "A",
     "answerText": "实践标准的一个重要补充",
     "translation": "",
-    "explanation": "",
+    "explanation": "逻辑证明不能脱离实践独立检验认识，只能作为实践标准的重要补充，为实践检验提供理论依据，故选A。B又一个检验标准、C先于实践、D优于实践都夸大了逻辑证明的作用，否认了实践标准的唯一性。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13633,7 +13633,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13664,7 +13664,7 @@
     "answerKey": "B",
     "answerText": "是社会生产力的体现者",
     "translation": "",
-    "explanation": "",
+    "explanation": "人民群众是历史创造者的根本原因在于群众是社会生产力的体现者，从事物质生产劳动，决定着社会存在和发展，故选B。A占人口多数讲的是数量，不是根本原因。C具有先进思想和D掌握规律都只是部分群众在特定条件下的状况。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13674,7 +13674,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13746,7 +13746,7 @@
     "answerKey": "D",
     "answerText": "唯物辩证法观点",
     "translation": "",
-    "explanation": "",
+    "explanation": "总量不变而结构变化引起质变，讲的是构成成分的排列组合变化引起质变，这是唯物辩证法的观点，故选D。A形而上学否认运动变化，B诡辩论玩弄概念游戏，C唯心主义主张精神决定物质，都不符合题意。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13756,7 +13756,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13787,7 +13787,7 @@
     "answerKey": "D",
     "answerText": "客观真理的两种不同属性",
     "translation": "",
-    "explanation": "",
+    "explanation": "绝对真理和相对真理是同一个客观真理的两种不同属性，前者讲正确内容的无条件性，后者讲认识的近似性和有条件性，故选D。A两种性质、B各自独立、C两个阶段都割裂了二者的辩证统一。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13797,7 +13797,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13828,7 +13828,7 @@
     "answerKey": "A",
     "answerText": "经济条件",
     "translation": "",
-    "explanation": "",
+    "explanation": "制约群众创造历史的决定性条件是经济条件，即生产力状况和生产方式的成熟程度，故选A。B法律制度、C传统观念、D文化水平都属于上层建筑或派生因素，对历史有影响但不起决定作用。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13838,7 +13838,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13910,7 +13910,7 @@
     "answerKey": "C",
     "answerText": "总的量变过程中的部分质变",
     "translation": "",
-    "explanation": "",
+    "explanation": "自由竞争到垄断没有改变资本主义私有制本质，只是经营组织形式的质变，属于总的量变过程中的部分质变，故选C。A根本性质量变夸大了变化，资本主义并未变为社会主义。B单纯量变否认了垄断组织的质变，D质变中的量扩张与题意不符。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13920,7 +13920,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13951,7 +13951,7 @@
     "answerKey": "A",
     "answerText": "相对性",
     "translation": "",
-    "explanation": "",
+    "explanation": "真理有适用条件和范围，超出条件就会转化为谬误，这表明真理具有相对性，故选A。B阶级性和C主观性否认了真理的客观性。D绝对性讲的是真理中正确内容的无条件性，与适用范围有限的题意相反。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -13961,7 +13961,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -13992,7 +13992,7 @@
     "answerKey": "B",
     "answerText": "人民群众是推动历史发展的决定力量",
     "translation": "",
-    "explanation": "",
+    "explanation": "两大史观在历史创造者问题上的根本分歧是是否承认人民群众是推动历史的决定力量，故选B。A普通个人的作用和C思想动机的存在是双方都承认的。D杰出人物的作用双方也承认，分歧在于是否把杰出人物当作决定力量。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14002,7 +14002,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14074,7 +14074,7 @@
     "answerKey": "B",
     "answerText": "事物中促进其灭亡的方面",
     "translation": "",
-    "explanation": "",
+    "explanation": "辩证法的肯定方面维持事物存在，否定方面则是事物中促使其灭亡、向对立面转化的方面，故选B。A居主导地位和D决定性质讲的是矛盾主要方面。C代表旧的方面过于简单化，旧事物内部同样包含肯定和否定。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14084,7 +14084,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14115,7 +14115,7 @@
     "answerKey": "B",
     "answerText": "反映论与先验论的对立",
     "translation": "",
-    "explanation": "",
+    "explanation": "反映论主张认识是对客观世界的反映，先验论主张认识先于经验、来自头脑，这是唯物主义和唯心主义在认识论上的对立，故选B。A能动反映与机械反映是唯物主义内部的对立。C可知与不可知是另一条认识路线，D唯理与经验是认识论内部派别。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14125,7 +14125,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14156,7 +14156,7 @@
     "answerKey": "D",
     "answerText": "人民群众的社会实践",
     "translation": "",
-    "explanation": "",
+    "explanation": "社会精神财富来源于人民群众的社会实践，劳动群众的实践是精神生产的基础，故选D。A客观物质世界只是认识的一般对象，不是精神财富的直接源泉。B脑力劳动者和C思想家的智慧同样植根于群众实践，单独列出都是片面的英雄史观。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14166,7 +14166,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14238,7 +14238,7 @@
     "answerKey": "D",
     "answerText": "既克服又保留",
     "translation": "",
-    "explanation": "",
+    "explanation": "辩证的否定即扬弃，是既克服又保留，既抛弃旧事物消极因素又保留积极因素，故选D。A好坏结合是庸俗的折中。B完全抛弃和C纯粹否定都是形而上学的全盘否定，割断了发展环节。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14248,7 +14248,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14279,7 +14279,7 @@
     "answerKey": "B",
     "answerText": "从实践到认识，从认识到实践",
     "translation": "",
-    "explanation": "",
+    "explanation": "从群众中集中起来再到群众中坚持下去，就是从实践到认识、再从认识到实践，群众路线与认识路线是一致的，故选B。A从认识到实践的顺序颠倒了起点。C只讲认识回到实践，D只讲实践到认识，都只讲了完整过程的一半。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14289,7 +14289,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14320,7 +14320,7 @@
     "answerKey": "D",
     "answerText": "社会中的每个人的意志和作用都是“合力”的一部分",
     "translation": "",
-    "explanation": "",
+    "explanation": "恩格斯讲历史合力，是说每个人的意志和作用都是合力的一部分，无数意志相互交错形成历史结果，故选D。A无规律可循和B无法认识都否认了历史规律。C因素复杂只是表面现象，没有点明合力的构成。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14330,7 +14330,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14402,7 +14402,7 @@
     "answerKey": "B",
     "answerText": "主要矛盾的主要方面",
     "translation": "",
-    "explanation": "",
+    "explanation": "决定事物性质的是主要矛盾的主要方面，该方面的性质决定事物的根本性质，故选B。A主要矛盾决定事物发展的进程和阶段。C非主要矛盾和D主要矛盾的非主要方面都处于被支配地位，不能决定性质。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14412,7 +14412,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14443,7 +14443,7 @@
     "answerKey": "A",
     "answerText": "真理既是绝对的，又是相对的",
     "translation": "",
-    "explanation": "",
+    "explanation": "真理观上坚持辩证法，就必须承认真理既是绝对的又是相对的，二者辩证统一，故选A。B感性理性讲的是认识阶段。C内容客观形式主观讲的是真理的客观性。D真理包含错误因素混淆了真理与谬误的界限。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14453,7 +14453,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14484,7 +14484,7 @@
     "answerKey": "B",
     "answerText": "社会性",
     "translation": "",
-    "explanation": "",
+    "explanation": "马克思主义认为人的本质在其现实性上是一切社会关系的总和，决定人的本质的是社会性，故选B。A生物性是人的自然前提，不是本质。C阶级性只适用于阶级社会，D历史性讲的是本质的变化特点，都不如B准确。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14494,7 +14494,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14566,7 +14566,7 @@
     "answerKey": "C",
     "answerText": "得道多助，失道寡助",
     "translation": "",
-    "explanation": "",
+    "explanation": "得道多助、失道寡助讲的是得道与多助之间的引起与被引起关系，属于因果关系，故选C。A千里之堤毁于蚁穴主要体现量变引起质变的道理。B神龟虽寿讲的是生死的必然性，D孟冬北风只是时间先后的并列现象，前后相继不等于因果。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14576,7 +14576,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14607,7 +14607,7 @@
     "answerKey": "C",
     "answerText": "既是确定的又是不确定的",
     "translation": "",
-    "explanation": "",
+    "explanation": "实践标准既是确定的又是不确定的，确定在于它是检验真理的唯一客观标准，不确定在于具体实践受历史条件限制，故选C。A只讲确定、B只讲不确定都割裂了二者的统一。D既历史又逻辑不是实践标准确定性的规范表述。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14617,7 +14617,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14648,7 +14648,7 @@
     "answerKey": "C",
     "answerText": "一切社会关系的总和",
     "translation": "",
-    "explanation": "",
+    "explanation": "马克思在关于费尔巴哈的提纲第六条指出，人的本质在其现实性上是一切社会关系的总和，故选C。A自然社会统一、B共同属性概括都背离了原著表述。D理性外化是黑格尔唯心主义观点。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14658,7 +14658,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14771,7 +14771,7 @@
     "answerKey": "B",
     "answerText": "作为检验真理标准的社会实践总要受历史条件的限制",
     "translation": "",
-    "explanation": "",
+    "explanation": "实践标准的不确定性在于作为标准的社会实践总要受历史条件限制，不能一次完全证实或驳倒一切认识，故选B。A主观因素参与和C客观物质活动讲的都是实践的一般特点。D有些认识无法检验属于不可知论，不符合辩证唯物主义。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14781,7 +14781,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14812,7 +14812,7 @@
     "answerKey": "A",
     "answerText": "加速或延缓历史发展进程",
     "translation": "",
-    "explanation": "",
+    "explanation": "历史人物不能改变历史规律和方向，只能加速或延缓历史发展进程，这是唯物史观评价个人作用的原则，故选A。B改变规律、C决定时代特点、D决定方向都夸大了个人作用，滑向英雄史观。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14822,7 +14822,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14935,7 +14935,7 @@
     "answerKey": "A",
     "answerText": "实践才是检验真理的唯一标准",
     "translation": "",
-    "explanation": "",
+    "explanation": "马克思这段话出自关于费尔巴哈的提纲第二条，考点是实践是检验真理的唯一标准，思维的真理性要在实践中证明，故选A。B认识动力、C认识来源、D产生需要讲的都是实践的其他作用，不是这段引文的直接含义。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14945,7 +14945,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -14976,7 +14976,7 @@
     "answerKey": "A",
     "answerText": "任何人对社会发展的总结果都起着作用，因而都包含在这个总结果中",
     "translation": "",
-    "explanation": "",
+    "explanation": "历史唯物主义认为每个人对社会总结果都起作用并包含其中，个人意志汇成历史合力，故选A。B意志必然合乎规律夸大了自觉性。C不能产生影响否认了个人作用，D没有自由否认了主观能动性，都不符合唯物史观。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -14986,7 +14986,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -15099,7 +15099,7 @@
     "answerKey": "C",
     "answerText": "价值是客体满足主体需要的意义关系",
     "translation": "",
-    "explanation": "",
+    "explanation": "价值是客体以自身属性满足主体需要的意义关系，是主客体之间的关系范畴，故选C。A主体需要和B客体属性都只讲了价值的一个方面。D是否值钱是日常庸俗理解，不是哲学范畴。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -15109,7 +15109,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -15140,7 +15140,7 @@
     "answerKey": "C",
     "answerText": "社会交往是科技文化传承和发展的重要途径",
     "translation": "",
-    "explanation": "",
+    "explanation": "马克思这句话强调交往扩展决定发明能否传承，考点是社会交往是科技文化传承和发展的重要途径，故选C。A促进关系变革、B促进自身发展、D交往基础是生产活动虽然正确，但都不是这段引文着重说明的内容。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -15150,7 +15150,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -15263,7 +15263,7 @@
     "answerKey": "D",
     "answerText": "人们应合理地调节人与自然之间的物质变换",
     "translation": "",
-    "explanation": "",
+    "explanation": "北大荒由开荒到退耕还荒，说明人类应合理调节与自然的物质变换，在利用自然中保护自然，故选D。A恢复原生态为归宿否认了人的能动改造。B一切行为都遭报复过于绝对，C人总被自然支配否认了主观能动性。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -15273,7 +15273,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -15304,7 +15304,7 @@
     "answerKey": "D",
     "answerText": "生产资料和劳动力的比例",
     "translation": "",
-    "explanation": "",
+    "explanation": "资本技术构成是由生产技术水平决定的生产资料和劳动力的比例，是实物形态的构成，故选D。A固定流动是资本周转的划分，B固定劳动力不是规范表述。C不变可变之比是资本价值构成。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -15314,7 +15314,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -15386,7 +15386,7 @@
     "answerKey": "A",
     "answerText": "不变资本与可变资本的比例",
     "translation": "",
-    "explanation": "",
+    "explanation": "资本价值构成是指不变资本与可变资本的比例，即c与v之比，故选A。B固定流动是按周转方式的划分。C原料与劳动力的表述不规范，D转移价值与新创造价值之比是另一层比例关系。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -15396,7 +15396,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "single"
   },
   {
@@ -15837,7 +15837,7 @@
     "answerKey": "ABCD",
     "answerText": "资本主义经济的发展、马克思恩格斯的革命实践、无产阶级作为独立的政治力量登上历史舞台、马克思恩格斯对人类文明成果的继承与创新",
     "translation": "",
-    "explanation": "",
+    "explanation": "马克思主义的产生有多方面条件。A资本主义经济发展和C无产阶级登上历史舞台提供了社会经济和阶级基础。D对人类文明成果的继承创新是理论来源，B马克思恩格斯的革命实践是直接推动力量。四者缺一不可，故选ABCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -15847,7 +15847,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -15879,7 +15879,7 @@
     "answerKey": "ABD",
     "answerText": "人的感觉受理性指导、人的认识具有能动性、已有的认识影响感觉活动",
     "translation": "",
-    "explanation": "",
+    "explanation": "同一棵树在不同人眼中形象不同，考点是认识的能动性。A感觉受理性指导、B认识具有能动性、D已有认识影响感觉活动都正确。C理性认识是感性认识的基础颠倒了二者关系，感性认识才是理性认识的基础，故选ABD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -15889,7 +15889,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -15921,7 +15921,7 @@
     "answerKey": "ABD",
     "answerText": "人的需要是客观的、用来满足人的需要的对象具有客观性、满足人的需要的过程和结果是客观的",
     "translation": "",
-    "explanation": "",
+    "explanation": "价值虽是关系范畴但具有客观性。A人的需要、B满足需要的对象、D满足需要的过程和结果都是客观的，故选ABD。C价值是客体本身具有的说法错误，价值不是客体固有的自然属性，而是以实践为中介的主客体关系。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -15931,7 +15931,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -15963,7 +15963,7 @@
     "answerKey": "ABCD",
     "answerText": "商品价值下降、劳动力价值下降、必要劳动时间缩短、相对剩余价值增加",
     "translation": "",
-    "explanation": "",
+    "explanation": "社会劳动生产率提高使单位商品耗费的社会必要劳动减少，A商品价值下降。生活资料便宜使B劳动力价值下降、C必要劳动时间缩短，从而D相对剩余价值增加。四项构成完整链条，故选ABCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -15973,7 +15973,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -16005,7 +16005,7 @@
     "answerKey": "BCD",
     "answerText": "劳动生产率明显提高、必要劳动时间大为缩短、相对剩余价值成为主要剥削形式",
     "translation": "",
-    "explanation": "",
+    "explanation": "二战后工作日缩短是劳动生产率提高的结果，B生产率提高、C必要劳动大为缩短正确。在此条件下D相对剩余价值成为主要剥削形式。A剥削程度减轻错误，缩短工作日的同时剩余劳动占比并未下降，剥削手段更加隐蔽，故选BCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -16015,7 +16015,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -16047,7 +16047,7 @@
     "answerKey": "ABCD",
     "answerText": "对工人的剥削程度、资本家垫付资本的大小、所用资本和所费资本之间的差额、劳动生产率的高低",
     "translation": "",
-    "explanation": "",
+    "explanation": "资本积累规模由多种因素决定，A剥削程度决定剩余价值量，B垫付资本大小决定积累基础，C所用资本与所费资本差额影响积累能力，D劳动生产率高低影响价值量和积累速度。四项都正确，故选ABCD。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -16057,7 +16057,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   }

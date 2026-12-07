@@ -784,7 +784,7 @@
     "answerKey": "ACE",
     "answerText": "从相对真理到绝对真理的发展、实践——认识——实践的无限循环、从感性认识到理性认识，再从理性认识到实践",
     "translation": "",
-    "explanation": "",
+    "explanation": "认识的辩证过程包括E从感性认识到理性认识再到实践的两次飞跃，以及C实践认识实践的无限循环，从纵向看则是A从相对真理到绝对真理的发展，故选ACE。B间接经验与直接经验讲的是认识来源，不是辩证过程的基本环节。D抽象到具体再到抽象顺序颠倒，应是从感性具体到抽象再到思维具体。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -794,7 +794,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -830,7 +830,7 @@
     "answerKey": "AC",
     "answerText": "绝对剩余价值生产、相对剩余价值生产",
     "translation": "",
-    "explanation": "",
+    "explanation": "资本主义生产剩余价值最基本的方法是A延长工作日的绝对剩余价值生产和C缩短必要劳动时间的相对剩余价值生产，故选AC。B一般剩余价值生产不是马克思主义政治经济学的规范范畴。D超额剩余价值只是相对剩余价值的个别形式，E劳动力价值的生产形成的是可变资本价值，不是剩余价值。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -840,7 +840,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },

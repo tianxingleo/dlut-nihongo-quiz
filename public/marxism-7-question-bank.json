@@ -359,7 +359,7 @@
     "answerKey": "ADE",
     "answerText": "事物的内在否定、既克服又保留、事物的发展环节和联系环节的统一",
     "translation": "",
-    "explanation": "",
+    "explanation": "辩证的否定是A事物内在的自我否定，其实质是D既克服又保留的扬弃，在作用上是E发展环节与联系环节的统一，故选ADE。B全盘否定和C主观任意的否定都是形而上学的否定观，割断了新旧事物的联系。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -369,7 +369,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -405,7 +405,7 @@
     "answerKey": "ACDE",
     "answerText": "人的感觉受理性指导、意识建构认识对象、已有的认识影响感觉活动、人的认识具有能动性",
     "translation": "",
-    "explanation": "",
+    "explanation": "同一棵树在不同人眼中形象不同，考点是认识的能动性。A感觉受理性指导、D已有认识影响感觉活动、E认识具有能动性都正确，C意识建构认识对象讲的是主体能动地形成观念中的对象，符合能动反映论。B理性认识是感性认识的基础颠倒了二者关系，感性认识才是理性认识的基础，故选ACDE。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -415,7 +415,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -451,7 +451,7 @@
     "answerKey": "ABCDE",
     "answerText": "人的本质属性是社会属性、人的本质属性表现在各种社会关系中、人的本质是变化、发展的、个人与社会是统一的、具有不同社会属性的个人或群体在历史发展中的作用是不同的",
     "translation": "",
-    "explanation": "",
+    "explanation": "现实的人是社会关系的总和，表明A人的本质属性是社会属性，B本质属性表现在各种社会关系之中。社会关系不断变化发展，所以C人的本质也是变化发展的。D个人与社会统一于社会关系之中，不可分割。E不同社会属性的个人或群体在历史中的作用不同。五项都正确，故选ABCDE。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -461,7 +461,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -497,7 +497,7 @@
     "answerKey": "ABCDE",
     "answerText": "分析矛盾特殊性的方法、\"两点论\"与\"重点论\"相结合的方法、抓关键、看主流的方法、批判与继承相统一的方法、在对立中把握同一与在同一中把握对立的方法",
     "translation": "",
-    "explanation": "",
+    "explanation": "矛盾分析法内容广泛，A分析矛盾特殊性就是具体问题具体分析，B两点论与重点论结合是主次矛盾原理的方法，C抓关键看主流是主次方面的应用。D批判与继承相统一是否定之否定观的方法，E对立中把握同一与同一中把握对立是矛盾同一性斗争性原理的应用。五项都是具体体现，故选ABCDE。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -507,7 +507,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "multi",
     "multiAnswer": true
   },
@@ -577,7 +577,7 @@
     "answerKey": "B",
     "answerText": "错误",
     "translation": "",
-    "explanation": "",
+    "explanation": "该判断错误。历史的创造者是人民群众，英雄人物虽有重要作用，但其活动受历史条件制约，不能与人民群众并列为共同创造者。把二者并列抹杀了群众的决定作用，混淆了群众史观与英雄史观。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -587,7 +587,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "judgement"
   },
   {
@@ -610,7 +610,7 @@
     "answerKey": "B",
     "answerText": "错误",
     "translation": "",
-    "explanation": "",
+    "explanation": "该判断错误。共产党宣言在批判资本主义的同时充分肯定了资产阶级的历史革命作用，如创造巨大生产力、摧毁封建关系。说通篇都是批判不符合原著，也违背了辩证否定观。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -620,7 +620,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "judgement"
   },
   {
@@ -643,7 +643,7 @@
     "answerKey": "B",
     "answerText": "错误",
     "translation": "",
-    "explanation": "",
+    "explanation": "该判断错误。上层建筑中居主导地位的是政治上层建筑，其中国家政权是核心，意识形态虽然指导政治上层建筑的建立，但不居主导地位。题干混淆了指导思想与主导地位。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -653,7 +653,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "judgement"
   },
   {
@@ -676,7 +676,7 @@
     "answerKey": "A",
     "answerText": "正确",
     "translation": "",
-    "explanation": "",
+    "explanation": "该判断正确。国家垄断资本主义没有改变资本主义私有制本质，只是资本主义生产关系在总的量变过程中的部分质变。垄断与国家政权结合改变了管理形式，但并未改变剥削关系。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -686,7 +686,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "judgement"
   },
   {
@@ -709,7 +709,7 @@
     "answerKey": "B",
     "answerText": "错误",
     "translation": "",
-    "explanation": "",
+    "explanation": "该判断错误。剩余价值的唯一源泉是雇佣工人的剩余劳动，科学技术只是提高剥削程度的手段。无人工厂中的机器只是生产资料，不能独立创造价值和剩余价值。",
     "grammarPoints": [],
     "tags": [],
     "source": {
@@ -719,7 +719,7 @@
     },
     "answerProvenance": "printed",
     "status": "ready",
-    "explanationSource": "none",
+    "explanationSource": "generated",
     "questionType": "judgement"
   },
   {
