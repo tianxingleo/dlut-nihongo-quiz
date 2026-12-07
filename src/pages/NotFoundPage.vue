@@ -41,8 +41,8 @@ const router = useRouter()
   font-family: inherit;
   font-size: var(--text-md);
   transition:
-    color 0.18s,
-    border-color 0.18s;
+    color 0.18s var(--ease-ink),
+    border-color 0.18s var(--ease-ink);
 }
 .back-btn:hover {
   color: var(--accent);

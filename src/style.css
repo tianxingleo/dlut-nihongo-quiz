@@ -102,6 +102,11 @@
     1
   ); /* drawer/slide: existing curve, kept for consistency */
 
+  /* Durations — 三档时长。新代码只许用这三个，不手写秒数 */
+  --dur-fast: 0.12s; /* 悬停、焦点、开关等即时反馈 */
+  --dur-base: 0.18s; /* 颜色、透明度、位移等常规过渡 */
+  --dur-slow: 0.28s; /* 弹层、页面段落、列表重排等较重过渡 */
+
   font-family: var(--font-body);
   font-size: 16px; /* 根字号：全站相对单位的基准，不走令牌 */
   line-height: 1.6;
@@ -187,6 +192,10 @@ textarea,
 html,
 body {
   overflow-x: clip;
+}
+html {
+  /* 路由回顶、锚点跳转走平滑滚动；弱动效偏好在文末兜底改回 auto */
+  scroll-behavior: smooth;
 }
 
 body {
@@ -283,14 +292,37 @@ select {
     transform: translateY(0);
   }
 }
-@keyframes count-up {
+/* 错选抖动：只动水平位移，不碰布局 */
+@keyframes shake-x {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+  75% {
+    transform: translateX(-2px);
+  }
+}
+/* 落印：选中态图标出现，配 --ease-stamp */
+@keyframes pop-in {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: scale(0.5);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: scale(1);
+  }
+}
+/* 旋转：载态圆圈与各类 spinner 共用，不要在组件里再定义 spin */
+@keyframes ui-spin {
+  to {
+    transform: rotate(360deg);
   }
 }
 .stagger-1 {
@@ -329,6 +361,121 @@ select {
     opacity: 1;
     transform: none;
   }
+}
+
+/* ── 通用过渡：各组件 <Transition>/<TransitionGroup> 直接用 name 引用 ──
+   只动 opacity / transform，不碰布局属性。弱动效偏好走文末全局兜底。 */
+
+/* 纯淡入淡出：骨架与内容切换、文案替换 */
+.fade-enter-active {
+  transition: opacity var(--dur-base) var(--ease-ink);
+}
+.fade-leave-active {
+  transition: opacity var(--dur-fast) var(--ease-ink);
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+/* 上浮淡入：面板、状态块、提示条出现 */
+.rise-enter-active {
+  transition:
+    opacity var(--dur-slow) var(--ease-page),
+    transform var(--dur-slow) var(--ease-page);
+}
+.rise-leave-active {
+  transition:
+    opacity var(--dur-fast) var(--ease-ink),
+    transform var(--dur-fast) var(--ease-ink);
+}
+.rise-enter-from,
+.rise-leave-to {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+/* 列表增删：<TransitionGroup name="x-list">。离开用绝对定位避免挤占有跳动 */
+.x-list-enter-active {
+  transition:
+    opacity var(--dur-base) var(--ease-ink),
+    transform var(--dur-base) var(--ease-ink);
+}
+.x-list-leave-active {
+  position: absolute;
+  left: 0;
+  right: 0;
+  transition:
+    opacity var(--dur-fast) var(--ease-ink),
+    transform var(--dur-fast) var(--ease-ink);
+}
+.x-list-enter-from,
+.x-list-leave-to {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.x-list-move {
+  transition: transform var(--dur-slow) var(--ease-page);
+}
+
+/* 折叠：目录分组、解析面板。用法 <Transition name="fold"><div v-if>内容</div></Transition>，
+   直接子元素必须是单层包裹，行高 0fr/1fr 撑开收起，内容只淡入 */
+.fold-enter-active,
+.fold-leave-active {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition:
+    grid-template-rows var(--dur-slow) var(--ease-page),
+    opacity var(--dur-base) var(--ease-ink);
+}
+.fold-enter-active > *,
+.fold-leave-active > * {
+  overflow: hidden;
+  min-height: 0;
+}
+.fold-enter-from,
+.fold-leave-to {
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+
+/* 落印：选项选中、对错图标出现。落点用 --ease-stamp，与印章手感一致 */
+.pop-enter-active {
+  animation: pop-in var(--dur-slow) var(--ease-stamp) both;
+}
+.pop-leave-active {
+  transition: opacity var(--dur-fast) var(--ease-ink);
+}
+.pop-leave-to {
+  opacity: 0;
+}
+/* 选项落定：按下后极轻微的一沉一起，配 --ease-stamp */
+@keyframes opt-stamp {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(0.99);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* 载态圆圈：按钮、行内加载共用 currentColor，用法 <span class="ui-spinner" /> */
+.ui-spinner {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  flex: none;
+  border: 2px solid currentcolor;
+  border-top-color: transparent;
+  border-radius: var(--radius-full);
+  animation: ui-spin 0.8s linear infinite;
+  vertical-align: -0.15em;
+}
+.btn .ui-spinner {
+  margin-right: 8px;
 }
 
 /* Button utility classes — ink-on-paper interactions */

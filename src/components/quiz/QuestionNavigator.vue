@@ -163,7 +163,7 @@ function goToPage(page: number) {
 .expand-icon {
   font-size: var(--text-base);
   line-height: 1;
-  transition: transform 0.22s;
+  transition: transform 0.22s var(--ease-ink);
 }
 .expand-icon.rotated {
   transform: rotate(90deg);

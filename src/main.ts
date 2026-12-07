@@ -171,7 +171,7 @@ function showUpdateToast(onAccept: () => void) {
       cursor: pointer;
       font-family: inherit;
       font-size: 13px;
-      transition: background 0.2s;
+      transition: background 0.2s var(--ease-ink, ease);
     }
     #sw-update-toast button:hover {
       background: var(--accent-hover, #a83828);
