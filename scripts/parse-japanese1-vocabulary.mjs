@@ -119,7 +119,9 @@ export function generate(doc) {
         answerKey: 'ABCD'[slot],
         answerText: answer,
         translation: e.meaning,
-        explanation: `${e.word}${e.reading ? `（${e.reading}）` : ''}：${e.meaning}。${e.partOfSpeech ? `词性／形式：${e.partOfSpeech}。` : ''}`,
+        explanation:
+          e.explanationOverrides?.[direction] ??
+          `${e.word}${e.reading ? `（${e.reading}）` : ''}：${e.meaning}。${e.partOfSpeech ? `词性／形式：${e.partOfSpeech}。` : ''}`,
         grammarPoints: [],
         tags: ['单词', doc.scopeLabel, e.type, labels[direction]],
         source: {
