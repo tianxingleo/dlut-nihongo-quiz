@@ -53,6 +53,6 @@ watch(
   justify-content: center;
   min-height: 40vh;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 </style>

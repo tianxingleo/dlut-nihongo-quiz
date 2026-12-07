@@ -1,7 +1,11 @@
 <script setup lang="ts">
 import { ref, onMounted, computed, watch, defineAsyncComponent } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { pruneInactiveSessions, sessionActivityMs } from '../features/quiz/sessionResume'
+import {
+  pruneInactiveSessions,
+  sessionActivityMs,
+  sessionModeLabel,
+} from '../features/quiz/sessionResume'
 import { loadCatalog, summarizeProgress } from '../features/question-bank/questionCatalog'
 import { useHiddenSite } from '../composables/useHiddenSite'
 import { CATEGORIES, getCategoryMeta } from '../config/categories'
@@ -20,6 +24,7 @@ import {
   visibleNotes,
 } from '../config/entries'
 import { dirNode, isDirectory, type TreeNode } from '../config/courseTree'
+import { TRACKS } from '../config/courseKinds'
 import { stageOf } from '../config/stages'
 import { db } from '../db/database'
 import {
@@ -121,6 +126,8 @@ const courseCards = computed(() =>
     key: entry.key,
     name: entry.name,
     icon: entry.icon,
+    // 专业课的方向角标（软件 / 硬件）：方向不再是目录的一层，只在这里展示
+    trackName: TRACKS.find((t) => t.key === entry.track)?.name ?? '',
     desc: entry.desc || autoDesc(entry),
     notes: visibleNotes(entry, isUnlocked.value),
     to: courseTarget(entry),
@@ -143,7 +150,7 @@ function autoDesc(entry: { papers: Category[]; notes?: EntryNote[] }): string {
 }
 
 /**
- * 首页目录：年级 → 课程类别 → 软件 / 硬件，一层层往里选，`?dir=` 记着走到了哪一层。
+ * 首页目录：年级 → 课程类别，最多两层，一层层往里选，`?dir=` 记着走到了哪一层。
  * 走的就是侧栏那棵课程树（src/config/courseTree.ts），所以首页和侧栏永远是一套结构。
  */
 const selection = computed(() =>
@@ -151,18 +158,41 @@ const selection = computed(() =>
 )
 /** 当前这一层；路径走不通（没有这一层）时为空，页面只留返回入口 */
 const dir = computed(() => dirNode(selection.value))
-/** 标题里的面包屑，如「大二 · 专业课 · 软件」 */
+/** 标题里的面包屑，如「大二 · 专业课」 */
 const crumbs = computed(() =>
   selection.value
     .map((_, depth) => dirNode(selection.value.slice(0, depth + 1))?.label)
     .filter(Boolean)
     .join(' · '),
 )
-/** 还能往下点的分组（年级 / 类别 / 方向）；没有了就说明这一层直接是课程 */
+/** 还能往下点的分组（年级 / 类别）；没有了就说明这一层直接是课程 */
 const subdirs = computed(() => dir.value?.children?.filter(isDirectory) ?? [])
 const visibleCourses = computed(() =>
   courseCards.value.filter((course) => course.dir === selection.value.join('/')),
 )
+/** 我加入的课程（按我的学习里的顺序）：广场顶层直接摆出来，不用再钻目录 */
+const myCourses = computed(() => {
+  const byKey = new Map(courseCards.value.map((c) => [c.key, c]))
+  return studyProfile.visibleCourses.value
+    .map((mc) => byKey.get(mc.courseId))
+    .filter((c) => c !== undefined)
+})
+/** 课程名筛选：在目录里按名找课，跨目录平铺结果 */
+const courseKeyword = ref('')
+const filteredCourses = computed(() => {
+  const kw = courseKeyword.value.trim()
+  if (!kw) return []
+  return courseCards.value.filter((c) => c.name.includes(kw))
+})
+/** 筛选结果里每门课的所属目录，如「大二 · 专业课」 */
+function dirCrumb(dirPath: string): string {
+  if (!dirPath) return ''
+  const segments = dirPath.split('/')
+  return segments
+    .map((_, depth) => dirNode(segments.slice(0, depth + 1))?.label)
+    .filter(Boolean)
+    .join(' · ')
+}
 /** 某个分组下一共有几门课：它的 key 就是目录路径，下面的课程都在这个路径之下 */
 function courseCount(node: TreeNode): number {
   return courseCards.value.filter(
@@ -196,7 +226,6 @@ const error = ref('')
 const paperExport = ref<PaperExportSource | null>(null)
 const loadingPaper = ref<Category | null>(null)
 const paperExportError = ref('')
-const currentYear = new Date().getFullYear()
 const recent = ref<{
   key: string
   category: Category
@@ -280,10 +309,10 @@ async function refresh() {
               ? session.mode.slice(4).trim()
               : (scopeLabel ?? '整科练习')
             : scope === 'review' || groups.size > 1
-              ? session.mode
+              ? sessionModeLabel(session.mode)
               : title
                 ? [title, scopeLabel].filter(Boolean).join(' · ')
-                : session.mode
+                : sessionModeLabel(session.mode)
         recent.value = {
           key,
           category: course.key,
@@ -315,7 +344,7 @@ watch(isUnlocked, refresh)
     <header v-if="currentEntry" class="paper-header">
       <div class="paper-header-top">
         <RouterLink class="btn btn-ghost" :to="currentGroup ? '/' + currentEntry.key : '/'">{{
-          currentGroup ? '← 返回' + currentEntry.name : '← 返回课程广场'
+          currentGroup ? '返回' + currentEntry.name : '返回课程广场'
         }}</RouterLink>
         <button
           type="button"
@@ -358,78 +387,143 @@ watch(isUnlocked, refresh)
       </p>
       <p v-if="currentCourseEntry" class="current-course">
         当前课程：{{ currentCourseEntry.name }} ·
-        <RouterLink :to="courseTarget(currentCourseEntry)">进入工作台 →</RouterLink>
+        <RouterLink :to="courseTarget(currentCourseEntry)">进入工作台</RouterLink>
       </p>
+    </section>
+
+    <!-- 我加入的课程：顶层直接摆出来，不用再钻目录 -->
+    <section
+      v-if="!currentEntry && !selection.length && myCourses.length"
+      class="my-courses"
+      aria-label="我的课程"
+    >
+      <h2>我的课程</h2>
+      <div class="my-course-list">
+        <RouterLink v-for="c in myCourses" :key="c.key" class="my-course-chip" :to="c.to">
+          <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
+          <span class="my-course-name">{{ c.name }}</span>
+          <span v-if="!(loading || error)" class="my-course-count">{{ c.count }}</span>
+        </RouterLink>
+      </div>
+      <RouterLink class="btn btn-ghost btn-sm" to="/study">去我的学习管理</RouterLink>
     </section>
 
     <section class="subjects" :class="{ 'subjects-index': !currentEntry }">
       <h2>
         {{
-          showingFolders
-            ? '选择分类'
-            : currentEntry
-              ? entryPapers.length
-                ? '选择试卷'
-                : '笔记'
-              : crumbs || '选择年级或通识课程'
+          courseKeyword.trim() && !currentEntry
+            ? '筛选结果'
+            : showingFolders
+              ? '选择分类'
+              : currentEntry
+                ? entryPapers.length
+                  ? '选择试卷'
+                  : '笔记'
+                : crumbs || '选择年级或通识课程'
         }}
       </h2>
+      <div v-if="!currentEntry" class="course-filter">
+        <input
+          v-model.trim="courseKeyword"
+          type="search"
+          placeholder="按课程名筛选…"
+          aria-label="按课程名筛选课程"
+        />
+        <p v-if="courseKeyword" role="status">
+          {{ filteredCourses.length ? `找到 ${filteredCourses.length} 门课程` : '没有匹配的课程' }}
+        </p>
+      </div>
 
-      <!-- 首页目录：年级 → 课程类别 → 软件 / 硬件，一层层往里选；结构与侧栏课程树同源 -->
+      <!-- 首页目录：年级 → 课程类别，最多两层；结构与侧栏课程树同源 -->
       <template v-if="!currentEntry">
-        <RouterLink
-          v-if="selection.length"
-          class="btn btn-ghost dir-back"
-          :to="{
-            path: '/',
-            query: { dir: selection.slice(0, -1).join('/') || undefined },
-          }"
-          >← 返回上一级</RouterLink
-        >
-        <nav v-if="subdirs.length" class="subject-grid" aria-label="课程目录">
-          <RouterLink
-            v-for="node in subdirs"
-            :key="node.key"
-            class="subject-card subject-link dir-option"
-            :to="{ path: '/', query: { dir: node.key } }"
-          >
-            <span class="sc-icon" aria-hidden="true">{{ node.icon }}</span>
-            <span class="sc-title">{{ node.label }}</span>
-            <span class="sc-count">{{ courseCount(node) }} 门课程</span>
-          </RouterLink>
-        </nav>
-        <section v-else>
-          <p v-if="!visibleCourses.length">该分类暂无题库。</p>
-          <div v-else class="subject-grid">
-            <div v-for="c in visibleCourses" :key="c.key" class="course-row">
-              <RouterLink class="subject-card subject-link course-link" :to="c.to">
-                <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
-                <div class="sc-body">
-                  <h4 class="sc-title">
-                    <span class="sc-title-text">{{ c.name }}</span>
-                    <span v-if="c.notes.length" class="sc-tag">笔记</span>
-                  </h4>
-                  <p class="sc-desc">{{ c.desc }}</p>
-                  <p v-if="c.progress.done" class="sc-progress-text">
-                    已做 {{ c.progress.done }} 题 · 正确率 {{ c.progress.rate }}%
-                  </p>
-                </div>
-                <div class="sc-count">
-                  {{ loading || error ? '—' : c.count }}
-                </div>
-              </RouterLink>
-              <button
-                type="button"
-                class="btn btn-sm join-btn"
-                :class="studyProfile.isJoined(c.key) ? 'btn-ghost' : 'btn-outline'"
-                :aria-pressed="studyProfile.isJoined(c.key)"
-                @click="toggleJoinCourse(c.key)"
-              >
-                {{ studyProfile.isJoined(c.key) ? '已加入' : '加入' }}
-              </button>
-            </div>
+        <!-- 按名筛选：跨目录平铺，附所属目录 -->
+        <section v-if="courseKeyword" class="subject-grid" aria-label="筛选结果">
+          <div v-for="c in filteredCourses" :key="c.key" class="course-row">
+            <RouterLink class="subject-card subject-link course-link" :to="c.to">
+              <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
+              <div class="sc-body">
+                <h4 class="sc-title">
+                  <span class="sc-title-text">{{ c.name }}</span>
+                  <span v-if="c.trackName" class="sc-tag">{{ c.trackName }}</span>
+                  <span v-if="c.notes.length" class="sc-tag">笔记</span>
+                </h4>
+                <p class="sc-desc">{{ c.desc }}</p>
+                <p class="sc-crumb">{{ dirCrumb(c.dir) }}</p>
+                <p v-if="c.progress.done" class="sc-progress-text">
+                  已做 {{ c.progress.done }} 题 · 正确率 {{ c.progress.rate }}%
+                </p>
+              </div>
+              <div class="sc-count">
+                {{ loading || error ? '—' : c.count }}
+              </div>
+            </RouterLink>
+            <button
+              type="button"
+              class="btn btn-sm join-btn"
+              :class="studyProfile.isJoined(c.key) ? 'btn-ghost' : 'btn-outline'"
+              :aria-pressed="studyProfile.isJoined(c.key)"
+              @click="toggleJoinCourse(c.key)"
+            >
+              {{ studyProfile.isJoined(c.key) ? '已加入' : '加入' }}
+            </button>
           </div>
         </section>
+        <template v-else>
+          <RouterLink
+            v-if="selection.length"
+            class="btn btn-ghost dir-back"
+            :to="{
+              path: '/',
+              query: { dir: selection.slice(0, -1).join('/') || undefined },
+            }"
+            >返回上一级</RouterLink
+          >
+          <nav v-if="subdirs.length" class="subject-grid" aria-label="课程目录">
+            <RouterLink
+              v-for="node in subdirs"
+              :key="node.key"
+              class="subject-card subject-link dir-option"
+              :to="{ path: '/', query: { dir: node.key } }"
+            >
+              <span class="sc-icon" aria-hidden="true">{{ node.icon }}</span>
+              <span class="sc-title">{{ node.label }}</span>
+              <span class="sc-count">{{ courseCount(node) }} 门课程</span>
+            </RouterLink>
+          </nav>
+          <section v-else>
+            <p v-if="!visibleCourses.length">该分类暂无题库。</p>
+            <div v-else class="subject-grid">
+              <div v-for="c in visibleCourses" :key="c.key" class="course-row">
+                <RouterLink class="subject-card subject-link course-link" :to="c.to">
+                  <span class="sc-icon" aria-hidden="true">{{ c.icon }}</span>
+                  <div class="sc-body">
+                    <h4 class="sc-title">
+                      <span class="sc-title-text">{{ c.name }}</span>
+                      <span v-if="c.trackName" class="sc-tag">{{ c.trackName }}</span>
+                      <span v-if="c.notes.length" class="sc-tag">笔记</span>
+                    </h4>
+                    <p class="sc-desc">{{ c.desc }}</p>
+                    <p v-if="c.progress.done" class="sc-progress-text">
+                      已做 {{ c.progress.done }} 题 · 正确率 {{ c.progress.rate }}%
+                    </p>
+                  </div>
+                  <div class="sc-count">
+                    {{ loading || error ? '—' : c.count }}
+                  </div>
+                </RouterLink>
+                <button
+                  type="button"
+                  class="btn btn-sm join-btn"
+                  :class="studyProfile.isJoined(c.key) ? 'btn-ghost' : 'btn-outline'"
+                  :aria-pressed="studyProfile.isJoined(c.key)"
+                  @click="toggleJoinCourse(c.key)"
+                >
+                  {{ studyProfile.isJoined(c.key) ? '已加入' : '加入' }}
+                </button>
+              </div>
+            </div>
+          </section>
+        </template>
       </template>
 
       <!-- 课程页 -->
@@ -451,45 +545,48 @@ watch(isUnlocked, refresh)
             <div class="sc-count">{{ loading || error ? '—' : folder.count }} 题</div>
           </RouterLink>
         </template>
-        <div v-for="s in entryPapers" :key="s.key" class="paper-row">
-          <RouterLink
-            class="subject-card subject-link"
-            :to="{ path: '/home', query: { category: s.key } }"
-          >
-            <div class="sc-body">
-              <h3 class="sc-title">{{ s.short }}</h3>
-              <p class="sc-desc">{{ s.desc }}</p>
-              <div class="sc-progress" v-if="categoryProgress[s.key]?.done">
-                <div class="sc-progress-bar">
-                  <div
-                    class="sc-progress-fill"
-                    :style="{
-                      width:
-                        Math.min(
-                          100,
-                          ((categoryProgress[s.key]?.done ?? 0) / (counts[s.key] || 1)) * 100,
-                        ) + '%',
-                    }"
-                  />
+        <!-- 选定分类（或本来就没有分类）后才列试卷，与页头文案一致 -->
+        <template v-else>
+          <div v-for="s in entryPapers" :key="s.key" class="paper-row">
+            <RouterLink
+              class="subject-card subject-link"
+              :to="{ path: '/home', query: { category: s.key } }"
+            >
+              <div class="sc-body">
+                <h3 class="sc-title">{{ s.short }}</h3>
+                <p class="sc-desc">{{ s.desc }}</p>
+                <div class="sc-progress" v-if="categoryProgress[s.key]?.done">
+                  <div class="sc-progress-bar">
+                    <div
+                      class="sc-progress-fill"
+                      :style="{
+                        width:
+                          Math.min(
+                            100,
+                            ((categoryProgress[s.key]?.done ?? 0) / (counts[s.key] || 1)) * 100,
+                          ) + '%',
+                      }"
+                    />
+                  </div>
+                  <span class="sc-progress-text">
+                    已做 {{ categoryProgress[s.key]?.done ?? 0 }} 题 · 正确率
+                    {{ categoryProgress[s.key]?.rate }}%
+                  </span>
                 </div>
-                <span class="sc-progress-text">
-                  已做 {{ categoryProgress[s.key]?.done ?? 0 }} 题 · 正确率
-                  {{ categoryProgress[s.key]?.rate }}%
-                </span>
               </div>
-            </div>
-            <div class="sc-count">{{ counts[s.key] || '—' }} 题</div>
-          </RouterLink>
-          <button
-            type="button"
-            class="btn btn-outline btn-sm"
-            :disabled="loadingPaper !== null"
-            :aria-label="'导出试卷：' + s.short"
-            @click="openPaperExport(s.key, s.short)"
-          >
-            {{ loadingPaper === s.key ? '正在加载…' : '导出试卷' }}
-          </button>
-        </div>
+              <div class="sc-count">{{ counts[s.key] || '—' }} 题</div>
+            </RouterLink>
+            <button
+              type="button"
+              class="btn btn-outline btn-sm"
+              :disabled="loadingPaper !== null"
+              :aria-label="'导出试卷：' + s.short"
+              @click="openPaperExport(s.key, s.short)"
+            >
+              {{ loadingPaper === s.key ? '正在加载…' : '导出试卷' }}
+            </button>
+          </div>
+        </template>
         <section v-if="entryNotes.length" class="entry-notes" aria-label="笔记">
           <h3 class="entry-notes-title">笔记</h3>
           <RouterLink
@@ -530,48 +627,6 @@ watch(isUnlocked, refresh)
         <span class="strip-label">门课程</span>
       </div>
     </section>
-
-    <!-- Features -->
-    <section v-if="!currentEntry" class="features">
-      <h2>功能一览</h2>
-      <div class="feature-grid">
-        <div class="feature-card">
-          <h3>多种刷题模式</h3>
-          <p>顺序刷题、随机打乱、错题重刷、弱点突破、未做题攻克——选你喜欢的节奏。</p>
-        </div>
-        <div class="feature-card">
-          <h3>智能错题本</h3>
-          <p>自动收录错题，按错误次数排序，支持一键重刷全部错题或逐题标记掌握。</p>
-        </div>
-        <div class="feature-card">
-          <h3>掌握度分析</h3>
-          <p>每题追踪掌握等级，按题组/标签查看正确率，一眼看清强弱项。</p>
-        </div>
-        <div class="feature-card">
-          <h3>会话恢复</h3>
-          <p>中途退出自动保存进度，回来继续刷，不用担心白做。</p>
-        </div>
-        <div class="feature-card">
-          <h3>键盘快捷键</h3>
-          <p>A/B/C/D 或 1/2/3/4 选择，Enter 提交/下一题，N 下一题——手不离键盘。</p>
-        </div>
-        <div class="feature-card">
-          <h3>数据备份</h3>
-          <p>支持导出/导入 JSON 备份，刷题记录随身携带，换设备无缝切换。</p>
-        </div>
-      </div>
-    </section>
-
-    <footer class="landing-footer">
-      <div class="footer-row">
-        <span>题库 &copy; {{ currentYear }} tianxingleo</span>
-        <span class="footer-dot">·</span>
-        <a href="https://github.com/tianxingleo/dlut-nihongo-quiz" target="_blank">GitHub</a>
-        <span class="footer-dot">·</span>
-        <span>Apache-2.0</span>
-      </div>
-      <p class="footer-note">大连理工大学国际信息与软件学院 · 期末复习辅助工具</p>
-    </footer>
   </div>
 </template>
 
@@ -595,7 +650,7 @@ watch(isUnlocked, refresh)
 .paper-header h1 {
   margin: 20px 0 12px;
   font-family: var(--font-display);
-  font-size: clamp(24px, 5vw, 36px);
+  font-size: var(--text-hero);
 }
 .paper-header p {
   color: var(--text-secondary);
@@ -613,7 +668,7 @@ watch(isUnlocked, refresh)
 }
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(26px, 5vw, 40px);
+  font-size: var(--text-hero);
   font-weight: 700;
   color: var(--text-primary);
   margin-bottom: 8px;
@@ -623,7 +678,7 @@ watch(isUnlocked, refresh)
 }
 .hero-sub {
   font-family: var(--font-display);
-  font-size: 15px;
+  font-size: var(--text-lg);
   color: var(--text-secondary);
 }
 .hero-actions {
@@ -634,7 +689,7 @@ watch(isUnlocked, refresh)
 .resume-detail {
   margin-top: 16px;
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: var(--text-sm);
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
@@ -642,7 +697,7 @@ watch(isUnlocked, refresh)
 .current-course {
   margin-top: 12px;
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: var(--text-base);
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
@@ -666,12 +721,12 @@ watch(isUnlocked, refresh)
 }
 .strip-num {
   font-family: var(--font-display);
-  font-size: 28px;
+  font-size: var(--text-stat);
   font-weight: 600;
-  color: var(--accent);
+  color: var(--text-primary);
 }
 .strip-label {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-muted);
   margin-top: 4px;
 }
@@ -685,11 +740,67 @@ watch(isUnlocked, refresh)
 .subjects {
   margin-bottom: 72px;
 }
-.subjects h2 {
+.subjects h2,
+.my-courses h2 {
   font-family: var(--font-display);
-  font-size: 18px;
+  font-size: var(--text-xl);
   font-weight: 600;
   margin-block: 20px 4px;
+}
+/* 我加入的课程：顶层快捷区，紧凑 chips */
+.my-courses {
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.my-course-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+.my-course-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition:
+    border-color 0.18s var(--ease-ink),
+    color 0.18s var(--ease-ink);
+}
+.my-course-chip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.my-course-name {
+  font-size: var(--text-md);
+  font-weight: 500;
+}
+.my-course-count {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+/* 课程名筛选：输入框走全局表单基线，这里只排位置 */
+.course-filter {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 12px 0 4px;
+}
+.course-filter input {
+  width: min(280px, 100%);
+}
+.course-filter p {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+/* 筛选结果里的所属目录 */
+.sc-crumb {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
 }
 .subject-grid {
   display: flex;
@@ -743,12 +854,12 @@ watch(isUnlocked, refresh)
 }
 .sc-title {
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: var(--text-lg);
   font-weight: 600;
   margin-bottom: 2px;
 }
 .sc-desc {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-muted);
 }
 .sc-progress {
@@ -757,28 +868,28 @@ watch(isUnlocked, refresh)
 .sc-progress-bar {
   height: 4px;
   background: var(--bg-hover);
-  border-radius: 2px;
+  border-radius: var(--radius-none);
   overflow: hidden;
   margin-bottom: 4px;
 }
 .sc-progress-fill {
   height: 100%;
   background: var(--accent);
-  border-radius: 2px;
+  border-radius: var(--radius-none);
 }
 .sc-progress-text {
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--text-muted);
 }
 .sc-count {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   font-weight: 500;
   flex-shrink: 0;
   font-variant-numeric: tabular-nums;
 }
 
-/* 首页目录：年级 → 课程类别 → 软件 / 硬件 → 课程 */
+/* 首页目录：年级 → 课程类别 → 课程 */
 .subjects-index {
   margin-bottom: clamp(32px, 5vw, 56px);
 }
@@ -800,7 +911,7 @@ watch(isUnlocked, refresh)
   height: 26px;
   flex-shrink: 0;
   font-family: var(--font-display);
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   background: var(--bg-hover);
 }
@@ -812,7 +923,7 @@ watch(isUnlocked, refresh)
   padding: 1px 6px;
   border: 1px solid var(--border);
   font-family: var(--font-body);
-  font-size: 11px;
+  font-size: var(--text-xs);
   font-weight: 400;
   color: var(--text-muted);
   vertical-align: middle;
@@ -825,7 +936,7 @@ watch(isUnlocked, refresh)
   line-height: 1.5;
   text-wrap: pretty;
 }
-/* 目录里的分组（年级 / 类别 / 方向）只有一行：图标 + 名称 + 这一层下有几门课 */
+/* 目录里的分组（年级 / 类别）只有一行：图标 + 名称 + 这一层下有几门课 */
 .subjects-index .dir-option .sc-title {
   flex: 1;
   margin-bottom: 0;
@@ -837,7 +948,7 @@ watch(isUnlocked, refresh)
 }
 .entry-notes-title {
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: var(--text-lg);
   font-weight: 600;
   margin-bottom: 4px;
 }
@@ -848,79 +959,7 @@ watch(isUnlocked, refresh)
   margin-bottom: 0;
 }
 
-/* Features */
-.features {
-  margin-bottom: 72px;
-}
-.features h2 {
-  font-family: var(--font-display);
-  font-size: 18px;
-  font-weight: 600;
-  text-align: center;
-  margin-bottom: 28px;
-  letter-spacing: 1px;
-}
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 12px;
-}
-.feature-card {
-  padding: 20px;
-  border: 1px solid var(--border);
-  background: var(--bg-card);
-  transition:
-    border-color 0.22s var(--ease-ink),
-    background 0.22s var(--ease-ink),
-    transform 0.22s var(--ease-ink);
-}
-.feature-card:hover {
-  border-color: var(--accent);
-  transform: translateY(-2px);
-}
-.feature-card h3 {
-  font-family: var(--font-display);
-  font-size: 15px;
-  font-weight: 600;
-  margin-bottom: 8px;
-}
-.feature-card p {
-  font-size: 13px;
-  color: var(--text-secondary);
-  line-height: 1.7;
-}
-
-/* Footer */
-.landing-footer {
-  text-align: center;
-  padding: 24px 0 48px;
-}
-.footer-row {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  font-size: 13px;
-  color: var(--text-muted);
-}
-.footer-row a {
-  color: var(--text-secondary);
-  transition: color 0.18s var(--ease-ink);
-}
-.footer-row a:hover {
-  color: var(--accent);
-  text-decoration: none;
-}
-.footer-dot {
-  color: var(--border);
-}
-.footer-note {
-  font-size: 12px;
-  color: var(--text-muted);
-  margin-top: 8px;
-}
-
-@media (max-width: 639px) {
+@media (max-width: 640px) {
   .landing {
     padding-inline: 14px;
   }
@@ -945,9 +984,6 @@ watch(isUnlocked, refresh)
   .subjects-index .subject-card {
     padding-block: 12px;
     gap: 10px;
-  }
-  .feature-grid {
-    grid-template-columns: 1fr;
   }
 }
 </style>

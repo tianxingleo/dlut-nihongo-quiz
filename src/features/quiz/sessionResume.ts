@@ -182,3 +182,22 @@ export function isSessionInProgress(s: ActiveSession | null): s is ActiveSession
   const nextIndex = s.submitted ? s.currentIndex + 1 : s.currentIndex
   return nextIndex < s.totalQuestions
 }
+
+/**
+ * 会话模式代号转中文：内部存的是 sequential / random 之类的代号，
+ * 展示给用户时翻译，课程广场与「我的学习」共用，避免代号泄露到界面上。
+ */
+export function sessionModeLabel(mode: string): string {
+  if (!mode) return '继续练习'
+  if (mode.startsWith('tag:')) return mode.slice(4).trim() || '标签练习'
+  const labels: Record<string, string> = {
+    sequential: '顺序练习',
+    random: '随机练习',
+    wrong: '错题重刷',
+    untouched: '未做题',
+    weakness: '弱点突破',
+    exam: '模拟考试',
+    review: '复习',
+  }
+  return labels[mode] ?? mode
+}

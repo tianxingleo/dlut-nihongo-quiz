@@ -146,8 +146,8 @@ async function goReview(questionId: string) {
       <p class="page-subtitle">查看所有答题记录</p>
     </header>
 
-    <div v-if="loading" class="empty">加载中…</div>
-    <div v-else-if="error" class="empty">
+    <div v-if="loading" class="ui-empty">加载中…</div>
+    <div v-else-if="error" class="ui-empty">
       <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
       <button class="btn btn-accent btn-sm" @click="refreshList">重试</button>
     </div>
@@ -159,7 +159,7 @@ async function goReview(questionId: string) {
       </div>
 
       <div class="toolbar">
-        <div class="filters">
+        <div class="filter-bar">
           <select v-model="filterCategory" class="filter-select" aria-label="按学科筛选">
             <option value="all">全部学科</option>
             <option v-for="category in CATEGORIES" :key="category.key" :value="category.key">
@@ -180,7 +180,7 @@ async function goReview(questionId: string) {
         </div>
       </div>
 
-      <div v-if="attempts.length === 0" class="empty">暂无答题记录</div>
+      <div v-if="attempts.length === 0" class="ui-empty">暂无答题记录</div>
       <div v-else class="history-list">
         <div v-for="a in pagedAttempts" :key="a.id" class="history-item">
           <div class="hi-main">
@@ -229,13 +229,13 @@ async function goReview(questionId: string) {
 }
 h1 {
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: var(--text-2xl);
   font-weight: 700;
   margin-bottom: 4px;
 }
 .page-subtitle {
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 
 .stats-bar {
@@ -245,7 +245,7 @@ h1 {
   background: var(--bg-card);
   border: 1px solid var(--border);
   margin-bottom: 16px;
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
 }
 
@@ -257,7 +257,7 @@ h1 {
   gap: 12px;
   flex-wrap: wrap;
 }
-.filters {
+.filter-bar {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
@@ -267,7 +267,7 @@ h1 {
   border: 1px solid var(--border);
   background: var(--bg-card);
   color: var(--text-primary);
-  font-size: 13px;
+  font-size: var(--text-base);
   font-family: inherit;
   cursor: pointer;
 }
@@ -276,11 +276,7 @@ h1 {
   outline: none;
 }
 
-.empty {
-  text-align: center;
-  padding: 60px 20px;
-  color: var(--text-secondary);
-}
+/* 空状态走全局 .ui-empty */
 
 .history-list {
   display: flex;
@@ -306,15 +302,15 @@ h1 {
 .hi-id {
   font-weight: 600;
   color: var(--accent);
-  font-size: 13px;
+  font-size: var(--text-base);
   font-family: var(--font-mono);
 }
 .hi-stem {
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-primary);
 }
 .hi-group {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 .hi-meta {
@@ -323,7 +319,7 @@ h1 {
   align-items: center;
 }
 .hi-result {
-  font-size: 12px;
+  font-size: var(--text-sm);
   font-weight: 500;
   padding: 2px 8px;
 }
@@ -336,11 +332,11 @@ h1 {
   background: color-mix(in srgb, var(--wrong) 10%, transparent);
 }
 .hi-time {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 .hi-speed {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   font-family: var(--font-mono);
 }
@@ -358,7 +354,7 @@ h1 {
   padding: 16px 0;
 }
 .page-info {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
 }
 </style>

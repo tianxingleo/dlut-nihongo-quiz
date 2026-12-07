@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import UiIcon from '../components/ui/UiIcon.vue'
 import { summarizeProgress } from '../features/question-bank/questionCatalog'
 import {
   ref,
@@ -771,7 +772,7 @@ const groupViewHint = computed(() => {
         <div class="ge-title">核心语法整理</div>
         <div class="ge-sub">第 26–36 课句型 · 变形规则 · 易混辨析 · 速记口诀</div>
       </div>
-      <div class="ge-arrow" aria-hidden="true">→</div>
+      <div class="ge-arrow" aria-hidden="true"><UiIcon name="arrow-right" :size="20" /></div>
     </section>
 
     <!-- Sub-bank selection cards -->
@@ -797,7 +798,7 @@ const groupViewHint = computed(() => {
                 {{ sb.groupOrder.length }} 个分组
               </div>
             </div>
-            <div class="sb-arrow">→</div>
+            <div class="sb-arrow"><UiIcon name="arrow-right" :size="20" /></div>
           </div>
         </div>
       </section>
@@ -805,9 +806,7 @@ const groupViewHint = computed(() => {
       <!-- Sub-bank group view with full-set bar -->
       <section class="section" v-else-if="hasSubBanks && activeSubBankKey" key="groups">
         <div class="subbank-back-row">
-          <button class="btn btn-ghost back-btn" @click="clearSubBank">
-            <span class="back-arrow">←</span> 题库列表
-          </button>
+          <button class="btn btn-ghost back-btn" @click="clearSubBank">题库列表</button>
         </div>
         <div class="full-set-bar">
           <div class="full-set-info">
@@ -1061,17 +1060,17 @@ const groupViewHint = computed(() => {
 }
 h1 {
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: var(--text-2xl);
   font-weight: 700;
   margin-bottom: 4px;
   letter-spacing: 1px;
 }
 .subtitle {
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 .streak-chip {
-  font-size: 12px;
+  font-size: var(--text-sm);
   font-weight: 600;
   color: var(--accent);
   border: 1px solid var(--accent);
@@ -1099,10 +1098,10 @@ h1 {
 }
 .resume-title {
   font-weight: 600;
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 .resume-meta {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
 }
 .resume-actions {
@@ -1119,7 +1118,7 @@ h1 {
   margin-bottom: 16px;
   border-block: 1px solid var(--border);
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: var(--text-base);
   font-variant-numeric: tabular-nums;
 }
 .summary-item {
@@ -1143,7 +1142,7 @@ h1 {
 }
 .section h2 {
   font-family: var(--font-display);
-  font-size: 15px;
+  font-size: var(--text-lg);
   font-weight: 600;
   margin-bottom: 14px;
   color: var(--text-primary);
@@ -1163,20 +1162,20 @@ h1 {
   background: var(--correct);
 }
 .learning {
-  background: #5a7d9a;
+  background: var(--text-secondary);
 }
 .weak {
   background: var(--warning);
 }
 .untouched {
-  background: #c0bfbc;
+  background: var(--border);
 }
 /* 数字标尺：与 .mastery-bar 同为整宽 flex 行，各槽按相同权重定位，
    所以每个数字正好居中在自己色块正下方；行高由 JS 按需要的行数给出。 */
 .mastery-ruler {
   position: relative;
   display: flex;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 .mastery-ruler .mr-slot {
@@ -1231,10 +1230,10 @@ h1 {
 }
 .weak-tag {
   font-weight: 600;
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 .weak-rate {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 .weak-bar-bg {
@@ -1259,13 +1258,13 @@ h1 {
 
 .section-hint {
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: var(--text-base);
   margin-bottom: 16px;
   line-height: 1.6;
 }
 .full-set-desc {
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: var(--text-base);
   margin: 0;
 }
 
@@ -1298,9 +1297,9 @@ h1 {
 }
 .sb-icon {
   font-family: var(--font-display);
-  font-size: 24px;
+  font-size: var(--text-stat);
   font-weight: 700;
-  color: #fff;
+  color: var(--text-on-accent);
   background: var(--accent);
   width: 44px;
   height: 44px;
@@ -1315,22 +1314,22 @@ h1 {
 }
 .sb-title {
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: var(--text-lg);
   font-weight: 600;
   color: var(--text-primary);
   margin-bottom: 4px;
 }
 .sb-desc {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   margin: 0 0 4px;
 }
 .sb-meta {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 .sb-arrow {
-  font-size: 18px;
+  font-size: var(--text-xl);
   color: var(--accent);
   flex-shrink: 0;
   transition: transform 0.25s var(--ease-brush);
@@ -1369,15 +1368,12 @@ h1 {
   margin-bottom: 12px;
 }
 .back-btn {
-  font-size: 13px;
+  font-size: var(--text-base);
   padding: 4px 10px;
   transition: opacity 0.15s;
 }
 .back-btn:hover {
   opacity: 0.7;
-}
-.back-arrow {
-  margin-right: 4px;
 }
 
 /* ---- Transition ---- */
@@ -1428,20 +1424,20 @@ h1 {
 }
 .gc-title {
   font-family: var(--font-display);
-  font-size: 15px;
+  font-size: var(--text-lg);
   font-weight: 600;
   color: var(--text-primary);
 }
 .gc-count {
   flex-shrink: 0;
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-muted);
 }
 .gc-stats {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
 }
 .gc-stats strong {
@@ -1455,7 +1451,7 @@ h1 {
 }
 .btn-confirm {
   background: var(--wrong);
-  color: #fff;
+  color: var(--text-on-accent);
   border-color: var(--wrong);
 }
 .btn-confirm:hover {
@@ -1483,7 +1479,7 @@ h1 {
   transform: translateX(4px);
 }
 .ge-arrow {
-  font-size: 18px;
+  font-size: var(--text-xl);
   color: var(--accent);
   flex-shrink: 0;
   transition: transform 0.25s var(--ease-brush);
@@ -1493,9 +1489,9 @@ h1 {
 }
 .ge-icon {
   font-family: var(--font-display);
-  font-size: 26px;
+  font-size: var(--text-stat);
   font-weight: 700;
-  color: #fff;
+  color: var(--text-on-accent);
   background: var(--accent);
   width: 48px;
   height: 48px;
@@ -1511,14 +1507,14 @@ h1 {
 }
 .ge-title {
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: var(--text-lg);
   font-weight: 600;
   color: var(--text-primary);
   margin-bottom: 4px;
   letter-spacing: 0.5px;
 }
 .ge-sub {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
 }
 
@@ -1538,19 +1534,19 @@ h1 {
 }
 .error-box h2 {
   font-family: var(--font-display);
-  font-size: 18px;
+  font-size: var(--text-xl);
   font-weight: 600;
   margin-bottom: 12px;
 }
 .error-box p {
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
   margin-bottom: 24px;
   line-height: 1.6;
 }
 
 /* 窄屏收紧顶部留白：题单是课程页的首要操作，第一张题单卡必须落在首屏内 */
-@media (max-width: 639px) {
+@media (max-width: 640px) {
   .home-header {
     margin-bottom: 12px;
   }

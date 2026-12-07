@@ -181,7 +181,7 @@ const hiddenCards = [
             <div class="book-body">
               <h3>{{ card.title }}</h3>
               <p>{{ card.desc }}</p>
-              <span class="book-label">{{ card.label }} →</span>
+              <span class="book-label">{{ card.label }}</span>
             </div>
           </button>
         </div>
@@ -192,7 +192,7 @@ const hiddenCards = [
     <template v-if="activeTab === 'grammar'">
       <div class="grammar-page">
         <header class="grammar-header">
-          <button class="grammar-back" @click="backToCatalog">← 返回暗阁目录</button>
+          <button class="grammar-back" @click="backToCatalog">返回暗阁目录</button>
           <div class="title-row">
             <h1>核心语法整理</h1>
             <span class="meta-chip">第 26–36 课</span>
@@ -247,13 +247,13 @@ const hiddenCards = [
 }
 .catalog-title {
   font-family: var(--font-display);
-  font-size: 28px;
+  font-size: var(--text-stat);
   font-weight: 700;
   letter-spacing: 4px;
   color: var(--text-primary);
 }
 .catalog-sub {
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-muted);
   margin-top: 8px;
   letter-spacing: 2px;
@@ -289,26 +289,26 @@ const hiddenCards = [
 }
 .book-accent {
   font-family: var(--font-display);
-  font-size: 32px;
+  font-size: var(--text-stat);
   color: var(--accent);
   margin-bottom: 14px;
   display: block;
 }
 .book-body h3 {
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: var(--text-lg);
   font-weight: 600;
   margin-bottom: 6px;
   color: var(--text-primary);
 }
 .book-body p {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
   margin-bottom: 12px;
   line-height: 1.5;
 }
 .book-label {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--accent);
   letter-spacing: 0.5px;
 }
@@ -325,7 +325,7 @@ const hiddenCards = [
   border: none;
   color: var(--text-secondary);
   font-family: inherit;
-  font-size: 13px;
+  font-size: var(--text-base);
   cursor: pointer;
   padding: 0;
   margin-bottom: 16px;
@@ -343,14 +343,14 @@ const hiddenCards = [
 }
 .title-row h1 {
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: var(--text-2xl);
   font-weight: 700;
   letter-spacing: 1px;
   color: var(--text-primary);
   margin: 0;
 }
 .meta-chip {
-  font-size: 12px;
+  font-size: var(--text-sm);
   font-family: var(--font-mono);
   color: var(--accent);
   border: 1px solid var(--accent);
@@ -358,7 +358,7 @@ const hiddenCards = [
   letter-spacing: 0.5px;
 }
 .grammar-subtitle {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   margin-top: 4px;
 }
@@ -368,7 +368,7 @@ const hiddenCards = [
   margin-bottom: 16px;
   align-items: center;
   gap: 10px;
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
 }
 .mobile-lesson-switcher select {
@@ -378,7 +378,7 @@ const hiddenCards = [
   background: var(--bg-card);
   color: var(--text-primary);
   font-family: inherit;
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 
 .grammar-body {
@@ -426,7 +426,7 @@ const hiddenCards = [
   border: 1px solid var(--border);
   color: var(--text-muted);
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: var(--text-md);
   letter-spacing: 4px;
   padding: 8px 24px;
   cursor: pointer;
@@ -440,41 +440,8 @@ const hiddenCards = [
   border-color: var(--accent);
 }
 
-/* Mobile */
-@media (max-width: 639px) {
-  .bookshelf {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-  }
-  .book-card {
-    padding: 20px 12px 16px;
-  }
-  .book-accent {
-    font-size: 26px;
-    margin-bottom: 10px;
-  }
-  .book-body h3 {
-    font-size: 14px;
-  }
-  .book-body p {
-    font-size: 11px;
-  }
-  .catalog-title {
-    font-size: 24px;
-  }
-  .grammar-body {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-  .grammar-content {
-    padding: 18px 16px;
-  }
-  .mobile-lesson-switcher {
-    display: flex;
-  }
-}
-
-@media (min-width: 640px) and (max-width: 768px) {
+/* 平板及以下：书架两列，语法区单列（与笔记页 960 折叠目录一致） */
+@media (max-width: 960px) {
   .bookshelf {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
@@ -488,6 +455,32 @@ const hiddenCards = [
   }
   .mobile-lesson-switcher {
     display: flex;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .bookshelf {
+    gap: 12px;
+  }
+  .book-card {
+    padding: 20px 12px 16px;
+  }
+  .book-accent {
+    font-size: var(--text-stat);
+    margin-bottom: 10px;
+  }
+  .book-body h3 {
+    font-size: var(--text-md);
+  }
+  .book-body p {
+    font-size: var(--text-xs);
+  }
+  .catalog-title {
+    font-size: var(--text-stat);
+  }
+  .grammar-content {
+    padding: 18px 16px;
   }
 }
 </style>

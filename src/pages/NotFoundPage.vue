@@ -20,7 +20,7 @@ const router = useRouter()
   min-height: 50vh;
 }
 .code {
-  font-size: 56px;
+  font-size: var(--text-giant);
   font-weight: 700;
   color: var(--text-muted);
   letter-spacing: 2px;
@@ -37,9 +37,9 @@ const router = useRouter()
   background: var(--bg-card);
   color: var(--text-primary);
   cursor: pointer;
-  border-radius: 4px;
+  border-radius: var(--radius-none);
   font-family: inherit;
-  font-size: 14px;
+  font-size: var(--text-md);
   transition:
     color 0.18s,
     border-color 0.18s;

@@ -564,7 +564,7 @@ function handleAutoSyncToggle() {
     <div class="section">
       <h2>关于</h2>
       <p class="about-text">
-        本平台整合了日语语法词汇、中国近现代史、党史、军事理论等学科的期末复习题库。
+        本平台整合了 77 门课程、118 个题库的期末复习题，覆盖日语、数学、物理、电路等多个学科。
         支持多种刷题模式、智能错题本、掌握度分析，所有数据存储在浏览器本地，无需联网。
       </p>
       <p class="about-links">
@@ -587,7 +587,7 @@ function handleAutoSyncToggle() {
 }
 h1 {
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: var(--text-2xl);
   font-weight: 700;
 }
 
@@ -598,7 +598,7 @@ h1 {
   background: var(--bg-card);
 }
 .section h2 {
-  font-size: 14px;
+  font-size: var(--text-md);
   font-weight: 600;
   margin-bottom: 12px;
   color: var(--text-primary);
@@ -608,7 +608,7 @@ h1 {
   display: flex;
   justify-content: space-between;
   padding: 6px 0;
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
 }
 
@@ -618,7 +618,7 @@ h1 {
   align-items: center;
   cursor: pointer;
   padding: 6px 0;
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
   user-select: none;
   background: none;
@@ -631,7 +631,7 @@ h1 {
   border-color: var(--accent);
 }
 .toggle-state {
-  font-size: 12px;
+  font-size: var(--text-sm);
   font-weight: 600;
   color: var(--accent);
   padding: 3px 14px;
@@ -651,7 +651,7 @@ h1 {
   justify-content: space-between;
   align-items: center;
   padding: 6px 0;
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
 }
 .goal-input-group {
@@ -662,7 +662,7 @@ h1 {
 .goal-input {
   width: 64px;
   padding: 4px 8px;
-  font-size: 14px;
+  font-size: var(--text-md);
   text-align: center;
   background: var(--bg-hover);
   border: 1px solid var(--border);
@@ -675,7 +675,7 @@ h1 {
   border-color: var(--accent);
 }
 .goal-unit {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-muted);
 }
 .input-error {
@@ -683,7 +683,7 @@ h1 {
 }
 .validation-hint {
   color: var(--wrong);
-  font-size: 12px;
+  font-size: var(--text-sm);
   margin-top: 4px;
 }
 
@@ -696,13 +696,13 @@ h1 {
   display: flex;
   align-items: center;
   gap: 14px;
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 .shortcut kbd {
   padding: 3px 8px;
   background: var(--bg-hover);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-sm);
   border: 1px solid var(--border);
   min-width: 64px;
   text-align: center;
@@ -712,13 +712,13 @@ h1 {
 }
 
 .about-text {
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
   line-height: 1.8;
 }
 .about-links {
   margin-top: 12px;
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-muted);
   display: flex;
   align-items: center;
@@ -733,7 +733,7 @@ h1 {
 
 /* AI 配置样式 */
 .ai-description {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-muted);
   margin-bottom: 16px;
   line-height: 1.6;
@@ -746,7 +746,7 @@ h1 {
   padding: 10px 0;
   margin-bottom: 16px;
   border-bottom: 1px solid var(--border);
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
 }
 
@@ -754,11 +754,14 @@ h1 {
   padding: 4px 14px;
   border: 1px solid var(--border);
   background: var(--bg-card);
-  font-size: 12px;
+  font-size: var(--text-sm);
   font-weight: 600;
   color: var(--text-muted);
   cursor: pointer;
-  transition: all 0.18s var(--ease-ink);
+  transition:
+    background 0.18s var(--ease-ink),
+    color 0.18s var(--ease-ink),
+    border-color 0.18s var(--ease-ink);
 }
 
 .toggle-btn.active {
@@ -780,14 +783,14 @@ h1 {
 }
 
 .form-group label {
-  font-size: 13px;
+  font-size: var(--text-base);
   font-weight: 600;
   color: var(--text-secondary);
 }
 
 .form-group input {
   padding: 8px 12px;
-  font-size: 14px;
+  font-size: var(--text-md);
   border: 1px solid var(--border);
   background: var(--bg-card);
   color: var(--text-primary);
@@ -801,7 +804,7 @@ h1 {
 }
 
 .form-hint {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 
@@ -824,11 +827,14 @@ h1 {
   padding: 8px 12px;
   border: 1px solid var(--border);
   background: var(--bg-card);
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   cursor: pointer;
   white-space: nowrap;
-  transition: all 0.18s var(--ease-ink);
+  transition:
+    background 0.18s var(--ease-ink),
+    color 0.18s var(--ease-ink),
+    border-color 0.18s var(--ease-ink);
 }
 
 .toggle-visibility:hover {
@@ -844,7 +850,7 @@ h1 {
 
 .test-result {
   padding: 10px 14px;
-  font-size: 13px;
+  font-size: var(--text-base);
   border-left: 3px solid;
 }
 
@@ -865,14 +871,14 @@ h1 {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   margin-bottom: 14px;
 }
 .status-dot {
   width: 8px;
   height: 8px;
-  border-radius: 50%;
+  border-radius: var(--radius-full);
   background: var(--text-muted);
   flex-shrink: 0;
 }
@@ -889,7 +895,7 @@ h1 {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   cursor: pointer;
 }
@@ -897,7 +903,7 @@ h1 {
   accent-color: var(--accent);
 }
 .risk-hint {
-  font-size: 12px;
+  font-size: var(--text-sm);
   line-height: 1.7;
   color: var(--wrong);
   background: color-mix(in srgb, var(--wrong) 8%, transparent);
@@ -905,7 +911,7 @@ h1 {
   padding: 8px 12px;
 }
 .advanced {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
 }
 .advanced summary {
@@ -919,7 +925,7 @@ h1 {
   margin: 12px 0;
 }
 .sync-guide {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   border: 1px solid var(--border);
   padding: 8px 14px;
@@ -943,7 +949,7 @@ h1 {
 }
 .sync-guide code {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-sm);
   padding: 1px 5px;
   background: var(--bg-hover);
   border: 1px solid var(--border);

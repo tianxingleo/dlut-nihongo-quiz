@@ -21,7 +21,11 @@ import {
   type StudyOverview,
   type WeeklyReport,
 } from '../features/study-center/studyStatistics'
-import { loadActiveSessions, pruneInactiveSessions } from '../features/quiz/sessionResume'
+import {
+  loadActiveSessions,
+  pruneInactiveSessions,
+  sessionModeLabel,
+} from '../features/quiz/sessionResume'
 import type { ActiveSession } from '../types/question'
 import type { Attempt, QuestionStats } from '../types/question'
 import { useHiddenSite } from './useHiddenSite'
@@ -66,7 +70,7 @@ export function useStudyCenter() {
       list.push({
         key,
         category,
-        label: session.mode || '继续练习',
+        label: sessionModeLabel(session.mode),
         index: Math.min(nextIndex, session.totalQuestions),
         total: session.totalQuestions,
         lastActivityAt: session.lastActivityAt || session.startedAt,

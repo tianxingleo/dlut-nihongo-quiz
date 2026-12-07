@@ -4,6 +4,7 @@ import { useQuizSession } from '../features/quiz/useQuizSession'
 import QuizAnswerPanel from '../components/quiz/QuizAnswerPanel.vue'
 import QuizResultPanel from '../components/quiz/QuizResultPanel.vue'
 import PageSkeleton from '../components/ui/PageSkeleton.vue'
+import UiModal from '../components/ui/UiModal.vue'
 
 const PaperExportDialog = defineAsyncComponent(
   () => import('../components/quiz/PaperExportDialog.vue'),
@@ -113,28 +114,22 @@ const {
       </div>
     </div>
 
-    <div v-else-if="loading" class="empty"><PageSkeleton type="detail" /></div>
-    <div v-else class="empty" role="status">
+    <div v-else-if="loading" class="ui-empty"><PageSkeleton type="detail" /></div>
+    <div v-else class="ui-empty" role="status">
       <h2>暂无符合条件的题目</h2>
       <p>请返回题库，选择其他题组或练习方式。</p>
       <button class="btn btn-accent" @click="goHome">返回题库</button>
     </div>
 
     <!-- 离开确认弹窗 -->
-    <Teleport to="body">
-      <Transition name="modal-fade">
-        <div v-if="showLeaveConfirm" class="modal-overlay" @click.self="cancelLeave">
-          <div class="modal-box">
-            <h3>确认离开？</h3>
-            <p>答题进度已自动保存，但本轮答题数据可能不完整。</p>
-            <div class="modal-actions">
-              <button class="btn btn-outline" @click="cancelLeave">继续答题</button>
-              <button class="btn btn-accent" @click="confirmLeave">确认离开</button>
-            </div>
-          </div>
-        </div>
-      </Transition>
-    </Teleport>
+    <UiModal :visible="showLeaveConfirm" label="确认离开" @close="cancelLeave">
+      <h3>确认离开？</h3>
+      <p>答题进度已自动保存，但本轮答题数据可能不完整。</p>
+      <div class="modal-actions">
+        <button class="btn btn-outline" @click="cancelLeave">继续答题</button>
+        <button class="btn btn-accent" @click="confirmLeave">确认离开</button>
+      </div>
+    </UiModal>
   </div>
 </template>
 <style scoped>
@@ -144,12 +139,7 @@ const {
 }
 
 /* .btn / .btn-accent / .btn-outline 样式已由全局 style.css 提供 */
-
-.empty {
-  text-align: center;
-  padding: 80px 20px;
-  color: var(--text-muted);
-}
+/* 空状态走全局 .ui-empty */
 
 /* 错误状态 */
 .quiz-error {
@@ -167,12 +157,12 @@ const {
 }
 .quiz-error .error-box h2 {
   font-family: var(--font-display);
-  font-size: 18px;
+  font-size: var(--text-xl);
   font-weight: 600;
   margin-bottom: 12px;
 }
 .quiz-error .error-box p {
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
   margin-bottom: 24px;
   line-height: 1.6;
@@ -184,32 +174,15 @@ const {
   }
 }
 
-/* 离开确认弹窗 — Teleport 到 body，需用 :global() */
-:global(.modal-overlay) {
-  position: fixed;
-  inset: 0;
-  z-index: 10000;
-  background: rgba(0, 0, 0, 0.4);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-:global(.modal-box) {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  padding: 28px 32px;
-  max-width: 400px;
-  width: 100%;
-}
-:global(.modal-box h3) {
+/* 离开确认弹窗的内容排版（弹层容器走 UiModal，全局样式） */
+:global(.ui-modal h3) {
   font-family: var(--font-display);
-  font-size: 18px;
+  font-size: var(--text-xl);
   font-weight: 700;
   margin-bottom: 12px;
 }
-:global(.modal-box p) {
-  font-size: 14px;
+:global(.ui-modal p) {
+  font-size: var(--text-md);
   color: var(--text-secondary);
   margin-bottom: 24px;
   line-height: 1.6;
@@ -218,15 +191,5 @@ const {
   display: flex;
   gap: 8px;
   justify-content: flex-end;
-}
-:global(.modal-fade-enter-active) {
-  transition: opacity 0.2s var(--ease-ink);
-}
-:global(.modal-fade-leave-active) {
-  transition: opacity 0.15s var(--ease-ink);
-}
-:global(.modal-fade-enter-from),
-:global(.modal-fade-leave-to) {
-  opacity: 0;
 }
 </style>

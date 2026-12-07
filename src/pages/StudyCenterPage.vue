@@ -18,6 +18,7 @@ import { entryNameOf } from '../features/study-center/courseProgress'
 import { buildReviewPlan } from '../features/study-center/reviewPlanner'
 import { daysUntilExam } from '../utils/studyDates'
 import { useToast } from '../composables/useToast'
+import UiModal from '../components/ui/UiModal.vue'
 
 const router = useRouter()
 const center = useStudyCenter()
@@ -52,6 +53,11 @@ const nearestExamDays = computed(() => {
     .filter((d): d is number => d !== null && d >= 0)
   return days.length ? Math.min(...days) : 14
 })
+
+// 是否真的设过考试日期：没设过时 14 天只是估算，界面上要标明
+const hasExamDate = computed(() =>
+  profileState.visibleCourses.value.some((c) => !c.archived && c.examDate),
+)
 
 const reviewPlan = computed(() =>
   buildReviewPlan({
@@ -150,7 +156,7 @@ watch(
     <PageSkeleton type="list" />
   </div>
   <div v-else-if="error" class="study-page">
-    <div class="empty">
+    <div class="ui-empty">
       <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
       <button class="btn btn-accent btn-sm" @click="refreshAll">重试</button>
     </div>
@@ -161,9 +167,9 @@ watch(
 
     <div class="study-grid">
       <div class="study-main">
-        <section class="card">
-          <header class="card-header"><h2>继续学习</h2></header>
-          <div v-if="!center.continueList.value.length" class="empty-hint">
+        <section class="ui-card">
+          <header class="ui-card-header"><h2>继续学习</h2></header>
+          <div v-if="!center.continueList.value.length" class="ui-empty-hint">
             暂无未完成的练习，去课程广场开始一次新的练习吧。
           </div>
           <div v-else class="continue-list">
@@ -190,8 +196,8 @@ watch(
           </div>
         </section>
 
-        <section class="card">
-          <header class="card-header">
+        <section class="ui-card">
+          <header class="ui-card-header">
             <h2>今日复习</h2>
             <span class="hint">根据学习记录生成</span>
           </header>
@@ -205,23 +211,28 @@ watch(
             </button>
             <button class="review-item" @click="router.push('/analysis')">
               <span class="review-num">{{ center.overview.value?.wrongTotal ?? 0 }}</span>
-              <span class="review-title">薄弱知识点专练</span>
-              <span class="review-sub">优先巩固高频错题</span>
+              <span class="review-title">错题复盘</span>
+              <span class="review-sub">去统计页看薄弱点</span>
             </button>
             <button class="review-item" @click="router.push('/')">
               <span class="review-num">{{ untouchedInMine || totalUntouched }}</span>
               <span class="review-title">新题探索</span>
-              <span class="review-sub">来自你关注的课程</span>
+              <span class="review-sub">{{
+                myCourseProgress.length ? '来自你关注的课程' : '来自全库'
+              }}</span>
             </button>
           </div>
           <div class="plan-box">
             <h3>复习计划生成器</h3>
             <p class="plan-meta">
               剩余未刷 {{ untouchedInMine || totalUntouched }} 道 · 待复习
-              {{ center.overview.value?.dueReview ?? 0 }} 道 · 剩余 {{ reviewPlan.daysLeft }} 天
+              {{ center.overview.value?.dueReview ?? 0 }} 道 · 剩余 {{ reviewPlan.daysLeft }} 天{{
+                hasExamDate ? '' : '（按两周估算）'
+              }}
             </p>
             <p class="plan-daily">
-              建议每日 <strong>{{ reviewPlan.dailyTotal }}</strong> 题/天
+              {{ reviewPlan.overloaded ? '折算每日' : '建议每日' }}
+              <strong>{{ reviewPlan.dailyTotal }}</strong> 题/天
               <span>新题 {{ reviewPlan.dailyNew }} 道 · 错题 {{ reviewPlan.dailyReview }} 道</span>
             </p>
             <p class="plan-suggest">{{ reviewPlan.suggestion }}</p>
@@ -245,8 +256,8 @@ watch(
       </div>
 
       <div class="study-side">
-        <section class="card goal-card">
-          <header class="card-header"><h2>今日学习目标</h2></header>
+        <section class="ui-card goal-card">
+          <header class="ui-card-header"><h2>今日学习目标</h2></header>
           <p class="goal-nums">
             <strong>{{ center.dailyDone.value }}</strong> / {{ dailyGoal }} 题
           </p>
@@ -268,12 +279,11 @@ watch(
         <section class="overview-grid">
           <StatCard
             label="累计答题"
-            :value="(center.overview.value?.totalAttempts ?? 0).toLocaleString()"
-            sub="题"
+            :value="(center.overview.value?.totalAttempts ?? 0).toLocaleString() + ' 题'"
           />
-          <StatCard label="累计正确率" :value="center.overview.value?.accuracy ?? 0" sub="%" />
-          <StatCard label="累计学习" :value="center.overview.value?.studyHours ?? 0" sub="小时" />
-          <StatCard label="连续学习" :value="center.overview.value?.streakDays ?? 0" sub="天" />
+          <StatCard label="累计正确率" :value="(center.overview.value?.accuracy ?? 0) + '%'" />
+          <StatCard label="累计学习" :value="(center.overview.value?.studyHours ?? 0) + ' 小时'" />
+          <StatCard label="连续学习" :value="(center.overview.value?.streakDays ?? 0) + ' 天'" />
         </section>
 
         <StudyHeatmap
@@ -283,8 +293,8 @@ watch(
 
         <StudyReport :report="center.weekly.value" />
 
-        <section class="card">
-          <header class="card-header"><h2>全局错题与收藏</h2></header>
+        <section class="ui-card">
+          <header class="ui-card-header"><h2>全局错题与收藏</h2></header>
           <div class="global-nums">
             <button class="global-item" @click="router.push('/wrong')">
               <span class="num">{{ center.overview.value?.wrongTotal ?? 0 }}</span>
@@ -338,8 +348,8 @@ watch(
       </div>
     </div>
 
-    <div v-if="editingProfile" class="dialog-backdrop" @click.self="editingProfile = false">
-      <div class="dialog" role="dialog" aria-label="编辑档案">
+    <UiModal :visible="editingProfile" label="编辑档案" @close="editingProfile = false">
+      <div class="profile-form">
         <h2>编辑档案</h2>
         <label
           >昵称<input v-model="profileForm.nickname" maxlength="20" placeholder="DLUTer"
@@ -370,12 +380,12 @@ watch(
           <button class="btn btn-accent" @click="saveProfileEditor">保存</button>
         </div>
       </div>
-    </div>
+    </UiModal>
   </div>
 </template>
 <style scoped>
 .study-page {
-  max-width: 1100px;
+  max-width: var(--container);
   margin: 0 auto;
   display: flex;
   flex-direction: column;
@@ -399,37 +409,7 @@ watch(
   gap: 16px;
   min-width: 0;
 }
-.card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  padding: 20px;
-}
-.card-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 12px;
-}
-.card-header h2 {
-  font-size: 16px;
-  margin: 0;
-}
-.hint {
-  font-size: 12px;
-  color: var(--text-muted);
-}
-.empty,
-.empty-hint {
-  color: var(--text-secondary);
-  font-size: 14px;
-}
-.empty {
-  text-align: center;
-  padding: 60px 20px;
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-}
+/* 卡片、卡片头与空状态走全局 .ui-card / .ui-card-header / .ui-empty */
 .continue-list {
   display: flex;
   flex-direction: column;
@@ -449,11 +429,11 @@ watch(
 }
 .continue-body h3 {
   margin: 0;
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 .continue-body p {
   margin: 4px 0 8px;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
 }
 .mini-bar {
@@ -483,17 +463,17 @@ watch(
 .review-num {
   display: block;
   font-family: var(--font-display);
-  font-size: 24px;
-  color: var(--accent);
+  font-size: var(--text-stat);
+  color: var(--text-primary);
 }
 .review-title {
   display: block;
-  font-size: 13px;
+  font-size: var(--text-base);
   margin-top: 4px;
 }
 .review-sub {
   display: block;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   margin-top: 2px;
 }
@@ -505,51 +485,51 @@ watch(
 }
 .plan-box h3 {
   margin: 0;
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 .plan-meta {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
   margin: 6px 0;
 }
 .plan-daily {
-  font-size: 14px;
+  font-size: var(--text-md);
   margin: 0;
 }
 .plan-daily strong {
   font-family: var(--font-display);
-  font-size: 22px;
-  color: var(--accent);
+  font-size: var(--text-2xl);
+  color: var(--text-primary);
 }
 .plan-daily span {
   display: block;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
 }
 .plan-suggest {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   margin: 6px 0 0;
 }
 .archived-toggle {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
   display: flex;
   gap: 6px;
   align-items: center;
 }
 .goal-card .goal-nums {
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
   margin: 0 0 8px;
 }
 .goal-card .goal-nums strong {
   font-family: var(--font-display);
-  font-size: 34px;
-  color: var(--accent);
+  font-size: var(--text-stat);
+  color: var(--text-primary);
 }
 .goal-text {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
 }
 .overview-grid {
@@ -576,21 +556,21 @@ watch(
 .global-item .num {
   display: block;
   font-family: var(--font-display);
-  font-size: 26px;
-  color: var(--accent);
+  font-size: var(--text-stat);
+  color: var(--text-primary);
 }
 .global-item .lbl {
   display: block;
-  font-size: 13px;
+  font-size: var(--text-base);
   margin-top: 2px;
 }
 .global-item .sub {
   display: block;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 .bucket-list h3 {
-  font-size: 14px;
+  font-size: var(--text-md);
   margin: 14px 0 8px;
 }
 .bucket-row {
@@ -601,7 +581,7 @@ watch(
   background: var(--bg-card);
   padding: 8px 10px;
   margin-bottom: 6px;
-  font-size: 13px;
+  font-size: var(--text-base);
   cursor: pointer;
   color: var(--text-primary);
 }
@@ -614,48 +594,28 @@ watch(
   flex-wrap: wrap;
   margin-top: 12px;
 }
-.dialog-backdrop {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.4);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 60;
-  padding: 16px;
-}
-.dialog {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  padding: 20px;
-  width: min(420px, 100%);
+/* 档案表单的内容排版（弹层容器走 UiModal；输入框走全局表单基线） */
+.profile-form {
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
-.dialog h2 {
+.profile-form h2 {
   margin: 0;
-  font-size: 16px;
+  font-size: var(--text-lg);
 }
-.dialog label {
+.profile-form label {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
-}
-.dialog input {
-  padding: 8px 10px;
-  border: 1px solid var(--border);
-  background: var(--bg-card);
-  color: var(--text-primary);
-  font-size: 14px;
 }
 .avatar-row {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
 }
 .avatar-options {
@@ -666,21 +626,21 @@ watch(
   width: 44px;
   height: 44px;
   border: 2px solid transparent;
-  color: #fff;
-  font-size: 18px;
+  color: var(--text-on-image);
+  font-size: var(--text-xl);
   cursor: pointer;
 }
 .avatar-option[data-avatar='ink-1'] {
-  background: linear-gradient(135deg, #a3382b, #d4836e);
+  background: var(--accent);
 }
 .avatar-option[data-avatar='ink-2'] {
-  background: linear-gradient(135deg, #2d6a4f, #74c69d);
+  background: var(--correct);
 }
 .avatar-option[data-avatar='ink-3'] {
-  background: linear-gradient(135deg, #34495e, #7fb3d5);
+  background: var(--text-primary);
 }
 .avatar-option[data-avatar='ink-4'] {
-  background: linear-gradient(135deg, #7d5a29, #d4a020);
+  background: var(--warning);
 }
 .avatar-option.active {
   border-color: var(--text-primary);
@@ -707,12 +667,14 @@ watch(
   }
 }
 @media (max-width: 480px) {
-  .card {
-    padding: 16px;
-  }
   .continue-item {
     flex-direction: column;
     align-items: stretch;
+  }
+  /* 双列数字区：降一档，不断字 */
+  .global-item .num {
+    font-size: var(--text-2xl);
+    overflow-wrap: anywhere;
   }
 }
 </style>

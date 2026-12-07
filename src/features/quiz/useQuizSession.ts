@@ -744,7 +744,8 @@ export function useQuizSession(options?: { dialogOpen?: Ref<boolean> }) {
   })
 
   function onKeydown(e: KeyboardEvent) {
-    if (finished.value || options?.dialogOpen?.value) return
+    // 导出弹窗、离开确认弹窗打开时，快捷键暂停，避免在弹窗背后误触
+    if (finished.value || options?.dialogOpen?.value || showLeaveConfirm.value) return
     if (e.isComposing || (e.target instanceof HTMLElement && e.target.closest('input, select')))
       return
     if (!submitted.value && currentQuestion.value?.questionType === 'fill') {

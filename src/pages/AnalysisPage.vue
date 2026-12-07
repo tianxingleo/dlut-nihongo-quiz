@@ -12,6 +12,7 @@ import { truncate } from '../utils/text'
 import { stripMarkdown } from '../utils/renderMarkdown'
 import { UI } from '../constants'
 import PageSkeleton from '../components/ui/PageSkeleton.vue'
+import StatCard from '../components/ui/StatCard.vue'
 import type { QuestionStats, Question, Attempt } from '../types/question'
 
 const router = useRouter()
@@ -279,7 +280,7 @@ const heatmapData = computed(() => {
     <PageSkeleton type="list" />
   </div>
   <div v-else-if="error" class="analysis-page">
-    <div class="empty">
+    <div class="ui-empty">
       <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
       <button class="btn btn-accent btn-sm" @click="refresh">重试</button>
     </div>
@@ -290,24 +291,13 @@ const heatmapData = computed(() => {
     </header>
 
     <div class="overview-cards">
-      <div class="card">
-        <span class="num">{{ overallStats.totalQuestions }}</span
-        ><span class="lbl">总题数</span>
-      </div>
-      <div class="card">
-        <span class="num">{{ overallStats.doneQuestions }}</span
-        ><span class="lbl">已做</span>
-      </div>
-      <div class="card">
-        <span class="num">{{ overallStats.totalAttempts }}</span
-        ><span class="lbl">总提交</span>
-      </div>
-      <div class="card">
-        <span class="num">{{ overallStats.overallRate }}%</span><span class="lbl">总正确率</span>
-      </div>
+      <StatCard label="总题数" :value="overallStats.totalQuestions" />
+      <StatCard label="已做" :value="overallStats.doneQuestions" />
+      <StatCard label="总提交" :value="overallStats.totalAttempts" />
+      <StatCard label="总正确率" :value="overallStats.overallRate + '%'" />
     </div>
 
-    <div class="tabs">
+    <div class="ui-tabs">
       <button :class="{ active: viewMode === 'groups' }" @click="viewMode = 'groups'">
         按题组
       </button>
@@ -328,76 +318,92 @@ const heatmapData = computed(() => {
       </button>
     </div>
 
-    <table v-if="viewMode === 'groups'" class="data-table">
-      <thead>
-        <tr>
-          <th>题组</th>
-          <th>题数</th>
-          <th>已做</th>
-          <th>正确率</th>
-          <th>进度</th>
-          <th>操作</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr v-for="g in groupAnalysis" :key="g.id">
-          <td>
-            <strong>{{ g.title }}</strong>
-          </td>
-          <td>{{ g.total }}</td>
-          <td>{{ g.done }}</td>
-          <td :class="g.rate >= 70 ? 'green' : g.rate >= 40 ? 'yellow' : 'red'">{{ g.rate }}%</td>
-          <td>
-            <div class="mini-bar"><div :style="{ width: (g.done / g.total) * 100 + '%' }" /></div>
-          </td>
-          <td>
-            <button
-              class="btn btn-outline btn-sm"
-              @click="router.push({ path: '/quiz', query: { group: g.id } })"
+    <div v-if="viewMode === 'groups'" class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>题组</th>
+            <th>题数</th>
+            <th>已做</th>
+            <th>正确率</th>
+            <th>进度</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr v-for="g in groupAnalysis" :key="g.id">
+            <td>
+              <strong>{{ g.title }}</strong>
+            </td>
+            <td>{{ g.total }}</td>
+            <td>{{ g.done }}</td>
+            <td
+              :class="
+                g.done === 0 ? 'na' : g.rate >= 70 ? 'green' : g.rate >= 40 ? 'yellow' : 'red'
+              "
             >
-              刷题
-            </button>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+              {{ g.done === 0 ? '—' : g.rate + '%' }}
+            </td>
+            <td>
+              <div class="mini-bar"><div :style="{ width: (g.done / g.total) * 100 + '%' }" /></div>
+            </td>
+            <td>
+              <button
+                class="btn btn-outline btn-sm"
+                @click="router.push({ path: '/quiz', query: { group: g.id } })"
+              >
+                刷题
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <table v-if="viewMode === 'tags'" class="data-table">
-      <thead>
-        <tr>
-          <th>{{ tagTableHeader }}</th>
-          <th>题数</th>
-          <th>做题次数</th>
-          <th>正确率</th>
-          <th>状态</th>
-          <th>操作</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr v-for="t in tagAnalysis" :key="t.point">
-          <td>
-            <strong>{{ t.point }}</strong>
-          </td>
-          <td>{{ t.questionCount }}</td>
-          <td>{{ t.attempts }}</td>
-          <td :class="t.rate >= 70 ? 'green' : t.rate >= 40 ? 'yellow' : 'red'">{{ t.rate }}%</td>
-          <td>
-            <span v-if="t.rate >= 80" class="status good">已掌握</span>
-            <span v-else-if="t.rate >= 50" class="status warn">需巩固</span>
-            <span v-else-if="t.attempts > 0" class="status bad">优先复习</span>
-            <span v-else class="status na">--</span>
-          </td>
-          <td>
-            <button
-              class="btn btn-outline btn-sm"
-              @click="router.push({ path: '/quiz', query: { tag: t.point } })"
+    <div v-if="viewMode === 'tags'" class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>{{ tagTableHeader }}</th>
+            <th>题数</th>
+            <th>做题次数</th>
+            <th>正确率</th>
+            <th>状态</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr v-for="t in tagAnalysis" :key="t.point">
+            <td>
+              <strong>{{ t.point }}</strong>
+            </td>
+            <td>{{ t.questionCount }}</td>
+            <td>{{ t.attempts }}</td>
+            <td
+              :class="
+                t.attempts === 0 ? 'na' : t.rate >= 70 ? 'green' : t.rate >= 40 ? 'yellow' : 'red'
+              "
             >
-              刷题
-            </button>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+              {{ t.attempts === 0 ? '—' : t.rate + '%' }}
+            </td>
+            <td>
+              <span v-if="t.rate >= 80" class="status good">已掌握</span>
+              <span v-else-if="t.rate >= 50" class="status warn">需巩固</span>
+              <span v-else-if="t.attempts > 0" class="status bad">优先复习</span>
+              <span v-else class="status na">--</span>
+            </td>
+            <td>
+              <button
+                class="btn btn-outline btn-sm"
+                @click="router.push({ path: '/quiz', query: { tag: t.point } })"
+              >
+                刷题
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
     <div v-if="viewMode === 'wrong'" class="wrong-table">
       <div v-for="w in topWrongQuestions" :key="w.id" class="wrong-row">
@@ -412,7 +418,7 @@ const heatmapData = computed(() => {
           刷这题
         </button>
       </div>
-      <p v-if="topWrongQuestions.length === 0" class="empty">暂无错题</p>
+      <p v-if="topWrongQuestions.length === 0" class="ui-empty">暂无错题</p>
     </div>
 
     <div v-if="viewMode === 'trend'" class="trend-section">
@@ -472,7 +478,7 @@ const heatmapData = computed(() => {
     </div>
 
     <div v-if="viewMode === 'speed'" class="speed-section">
-      <div v-if="speedAnalysis.avgMs === 0" class="empty">暂无答题速度数据</div>
+      <div v-if="speedAnalysis.avgMs === 0" class="ui-empty">暂无答题速度数据</div>
       <div v-else class="speed-cards">
         <div class="speed-card">
           <span class="speed-num">{{ (speedAnalysis.avgMs / 1000).toFixed(1) }}s</span>
@@ -501,7 +507,7 @@ const heatmapData = computed(() => {
           （{{ speedAnalysis.slowest.isCorrect ? '正确' : '错误' }}）
         </p>
         <p v-if="speedAnalysis.avgWrongMs > speedAnalysis.avgCorrectMs" class="speed-insight">
-          💡 错误题平均耗时比正确题多
+          错误题平均耗时比正确题多
           <strong
             >{{
               ((speedAnalysis.avgWrongMs - speedAnalysis.avgCorrectMs) / 1000).toFixed(1)
@@ -522,7 +528,7 @@ const heatmapData = computed(() => {
 }
 h1 {
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: var(--text-2xl);
   font-weight: 700;
 }
 
@@ -532,58 +538,20 @@ h1 {
   flex-wrap: wrap;
   margin-bottom: 28px;
 }
-.card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  padding: 16px 20px;
-  display: flex;
-  flex-direction: column;
-  min-width: 100px;
-  flex: 1;
-}
-.num {
-  font-family: var(--font-display);
-  font-size: 28px;
-  font-weight: 600;
-  color: var(--accent);
-  line-height: 1.1;
-}
-.lbl {
-  font-size: 12px;
-  color: var(--text-secondary);
-  margin-top: 4px;
-}
 
-.tabs {
-  display: flex;
-  gap: 4px;
-  margin-bottom: 18px;
-}
-.tabs button {
-  padding: 6px 16px;
-  border: 1px solid var(--border);
-  background: var(--bg-card);
-  color: var(--text-secondary);
-  font-size: 13px;
-  transition:
-    background 0.18s var(--ease-ink),
-    color 0.18s var(--ease-ink),
-    border-color 0.18s var(--ease-ink);
-}
-.tabs button:hover {
-  color: var(--text-primary);
-  border-color: var(--text-primary);
-}
-.tabs button.active {
-  background: var(--accent);
-  color: #fff;
-  border-color: var(--accent);
-}
+/* 标签页与空状态走全局 .ui-tabs / .ui-empty */
 
+/* 窄屏横滚：列不压扁，首列固定 */
+.table-scroll {
+  overflow-x: auto;
+}
 .data-table {
   width: 100%;
-  border-collapse: collapse;
-  font-size: 14px;
+  min-width: 620px;
+  /* separate 才能让 sticky 首列正常显示边框（只用底边框，视觉与 collapse 一致） */
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--text-md);
 }
 .data-table th {
   text-align: left;
@@ -608,6 +576,10 @@ h1 {
   color: var(--wrong);
   font-weight: 600;
 }
+/* 没做过的题组不显示红色 0%，用横线表示无数据 */
+.na {
+  color: var(--text-muted);
+}
 .mini-bar {
   width: 100px;
   height: 4px;
@@ -620,20 +592,20 @@ h1 {
 }
 
 .status {
-  font-size: 12px;
+  font-size: var(--text-sm);
   padding: 2px 8px;
   border: 1px solid var(--border);
 }
 .status.good {
-  border-color: rgba(45, 106, 79, 0.3);
+  border-color: color-mix(in srgb, var(--correct) 30%, transparent);
   color: var(--correct);
 }
 .status.warn {
-  border-color: rgba(184, 134, 11, 0.3);
+  border-color: color-mix(in srgb, var(--warning) 30%, transparent);
   color: var(--warning);
 }
 .status.bad {
-  border-color: rgba(196, 69, 54, 0.3);
+  border-color: color-mix(in srgb, var(--wrong) 30%, transparent);
   color: var(--wrong);
 }
 .status.na {
@@ -652,7 +624,7 @@ h1 {
   padding: 10px 14px;
   border: 1px solid var(--border);
   background: var(--bg-card);
-  font-size: 14px;
+  font-size: var(--text-md);
 }
 .w-id {
   font-weight: 600;
@@ -671,23 +643,18 @@ h1 {
 .w-rate {
   color: var(--text-secondary);
 }
-.empty {
-  text-align: center;
-  padding: 60px;
-  color: var(--text-secondary);
-}
 
 .trend-section {
   padding: 8px 0;
 }
 .trend-summary {
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
   margin-bottom: 14px;
 }
 .empty-inline {
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: var(--text-base);
 }
 .trend-dots {
   display: flex;
@@ -701,7 +668,7 @@ h1 {
   width: 14px;
   height: 14px;
   display: inline-block;
-  border-radius: 2px;
+  border-radius: var(--radius-none);
 }
 .trend-dot.correct {
   background: var(--correct);
@@ -711,7 +678,7 @@ h1 {
 }
 .trend-legend {
   margin-top: 10px;
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   display: flex;
   gap: 14px;
@@ -719,11 +686,11 @@ h1 {
 }
 .trend-legend .leg.correct {
   color: var(--correct);
-  font-size: 16px;
+  font-size: var(--text-lg);
 }
 .trend-legend .leg.wrong {
   color: var(--wrong);
-  font-size: 16px;
+  font-size: var(--text-lg);
 }
 .trend-legend .leg.hint {
   color: var(--text-muted);
@@ -733,12 +700,12 @@ h1 {
   padding: 8px 0;
 }
 .heatmap-summary {
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
   margin-bottom: 14px;
 }
 .heatmap-summary strong {
-  color: var(--accent);
+  color: var(--text-primary);
   font-weight: 600;
 }
 .heatmap-grid {
@@ -759,9 +726,22 @@ h1 {
     grid-template-columns: repeat(7, 1fr);
   }
 }
+@media (max-width: 640px) {
+  /* 首列固定：横滚时题组/标签列不跑 */
+  .data-table th:first-child,
+  .data-table td:first-child {
+    position: sticky;
+    left: 0;
+    background: var(--bg-card);
+    border-right: 1px solid var(--border);
+  }
+  .data-table th:first-child {
+    z-index: 1;
+  }
+}
 .heatmap-cell {
   aspect-ratio: 1;
-  border-radius: 2px;
+  border-radius: var(--radius-none);
   min-width: 0;
   transition: background 0.18s var(--ease-ink);
 }
@@ -769,13 +749,13 @@ h1 {
   background: var(--bg-hover);
 }
 .heatmap-cell.level-1 {
-  background: rgba(74, 222, 128, 0.3);
+  background: color-mix(in srgb, var(--accent) 30%, transparent);
 }
 .heatmap-cell.level-2 {
-  background: rgba(74, 222, 128, 0.6);
+  background: color-mix(in srgb, var(--accent) 55%, transparent);
 }
 .heatmap-cell.level-3 {
-  background: rgba(74, 222, 128, 0.9);
+  background: color-mix(in srgb, var(--accent) 85%, transparent);
 }
 .heatmap-labels {
   display: grid;
@@ -784,7 +764,7 @@ h1 {
   padding: 4px 12px 0;
 }
 .heatmap-label {
-  font-size: 9px;
+  font-size: var(--text-xs);
   color: var(--text-muted);
   text-align: center;
   overflow: hidden;
@@ -804,7 +784,7 @@ h1 {
   flex-shrink: 0;
 }
 .heatmap-legend .leg-label {
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--text-muted);
 }
 
@@ -828,9 +808,9 @@ h1 {
 }
 .speed-num {
   font-family: var(--font-display);
-  font-size: 24px;
+  font-size: var(--text-stat);
   font-weight: 600;
-  color: var(--accent);
+  color: var(--text-primary);
 }
 .speed-num.correct {
   color: var(--correct);
@@ -839,7 +819,7 @@ h1 {
   color: var(--wrong);
 }
 .speed-label {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
   margin-top: 4px;
 }
@@ -847,7 +827,7 @@ h1 {
   background: var(--bg-card);
   border: 1px solid var(--border);
   padding: 16px 20px;
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-secondary);
   line-height: 1.8;
 }
@@ -859,6 +839,6 @@ h1 {
   margin-top: 12px;
   padding-top: 12px;
   border-top: 1px solid var(--border);
-  color: var(--accent);
+  color: var(--text-secondary);
 }
 </style>

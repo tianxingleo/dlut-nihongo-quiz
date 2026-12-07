@@ -20,6 +20,8 @@ export interface ReviewPlan {
   dailyTotal: number
   dailyNew: number
   dailyReview: number
+  /** 折算出的单日题量是否超出可完成范围（>200 题/天） */
+  overloaded: boolean
   suggestion: string
 }
 
@@ -36,13 +38,17 @@ export function buildReviewPlan(input: ReviewPlanInput): ReviewPlan {
   const dailyNew = Math.ceil(untouched / effectiveDays)
   const dailyReview = Math.ceil(reviewPool / effectiveDays)
   const dailyTotal = dailyNew + dailyReview
+  // 单日 200 题是可完成上限的经验值：超过就不再当“建议”说，而是提醒缩圈
+  const overloaded = dailyTotal > 200 && (untouched > 0 || reviewPool > 0)
   const suggestion =
     daysLeft === 0
       ? '今天就是考试日，建议只做轻量回顾，保持状态。'
-      : untouched === 0 && input.dueReviewCount === 0
-        ? '新题与到期复习均已完成，可以按薄弱知识点做巩固练习。'
-        : `建议每天完成 ${dailyTotal} 题，其中新题 ${dailyNew} 道、复习 ${dailyReview} 道。`
-  return { daysLeft, effectiveDays, dailyTotal, dailyNew, dailyReview, suggestion }
+      : overloaded
+        ? `按当前剩余天数折算，每天要做 ${dailyTotal} 题，已超出单日可完成范围，建议先圈定本次考试的课程，或延长复习周期。`
+        : untouched === 0 && input.dueReviewCount === 0
+          ? '新题与到期复习均已完成，可以按薄弱知识点做巩固练习。'
+          : `建议每天完成 ${dailyTotal} 题，其中新题 ${dailyNew} 道、复习 ${dailyReview} 道。`
+  return { daysLeft, effectiveDays, dailyTotal, dailyNew, dailyReview, overloaded, suggestion }
 }
 
 /** 单门课程的考试建议：剩余未练题均摊到剩余天数 */

@@ -141,14 +141,14 @@ function handleClearWrong(questionId: string) {
       <h1>错题本</h1>
     </header>
 
-    <div v-if="loading" class="empty">加载中…</div>
-    <div v-else-if="error" class="empty">
+    <div v-if="loading" class="ui-empty">加载中…</div>
+    <div v-else-if="error" class="ui-empty">
       <p style="color: var(--wrong); margin-bottom: 12px">{{ error }}</p>
       <button class="btn btn-accent btn-sm" @click="refreshList">重试</button>
     </div>
     <template v-else>
       <div class="toolbar">
-        <div class="filters">
+        <div class="ui-tabs">
           <button :class="{ active: filter === 'all' }" @click="filter = 'all'">全部</button>
           <button :class="{ active: filter === 'recent' }" @click="filter = 'recent'">最近</button>
           <button :class="{ active: filter === 'most-wrong' }" @click="filter = 'most-wrong'">
@@ -164,7 +164,7 @@ function handleClearWrong(questionId: string) {
         </button>
       </div>
 
-      <div v-if="filteredItems.length === 0" class="empty">暂无错题，继续保持</div>
+      <div v-if="filteredItems.length === 0" class="ui-empty">暂无错题，继续保持</div>
       <div v-else class="wrong-list">
         <div v-for="item in pagedItems" :key="item.questionId" class="wrong-item">
           <div class="wi-main">
@@ -228,7 +228,7 @@ function handleClearWrong(questionId: string) {
 }
 h1 {
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: var(--text-2xl);
   font-weight: 700;
 }
 
@@ -240,36 +240,8 @@ h1 {
   gap: 12px;
   flex-wrap: wrap;
 }
-.filters {
-  display: flex;
-  gap: 4px;
-}
-.filters button {
-  padding: 6px 14px;
-  border: 1px solid var(--border);
-  background: var(--bg-card);
-  color: var(--text-secondary);
-  font-size: 13px;
-  transition:
-    background 0.18s var(--ease-ink),
-    color 0.18s var(--ease-ink),
-    border-color 0.18s var(--ease-ink);
-}
-.filters button:hover {
-  color: var(--text-primary);
-  border-color: var(--text-primary);
-}
-.filters button.active {
-  background: var(--accent);
-  color: #fff;
-  border-color: var(--accent);
-}
 
-.empty {
-  text-align: center;
-  padding: 80px 20px;
-  color: var(--text-secondary);
-}
+/* 标签页与空状态走全局 .ui-tabs / .ui-empty */
 
 .wrong-list {
   display: flex;
@@ -295,15 +267,15 @@ h1 {
 .wi-id {
   font-weight: 600;
   color: var(--accent);
-  font-size: 13px;
+  font-size: var(--text-base);
   font-family: var(--font-mono);
 }
 .wi-stem {
-  font-size: 14px;
+  font-size: var(--text-md);
   color: var(--text-primary);
 }
 .wi-group {
-  font-size: 12px;
+  font-size: var(--text-sm);
   color: var(--text-muted);
 }
 .wi-stats {
@@ -313,15 +285,15 @@ h1 {
 .badge {
   padding: 2px 8px;
   border: 1px solid var(--border);
-  font-size: 11px;
+  font-size: var(--text-xs);
   font-weight: 500;
 }
 .badge.wrong {
-  border-color: rgba(196, 69, 54, 0.3);
+  border-color: color-mix(in srgb, var(--wrong) 30%, transparent);
   color: var(--wrong);
 }
 .badge.rate {
-  border-color: rgba(184, 134, 11, 0.3);
+  border-color: color-mix(in srgb, var(--warning) 30%, transparent);
   color: var(--warning);
 }
 .badge.level {
@@ -337,7 +309,7 @@ h1 {
 
 .btn-confirm {
   background: var(--wrong);
-  color: #fff;
+  color: var(--text-on-accent);
   border-color: var(--wrong);
 }
 .btn-confirm:hover {
@@ -353,7 +325,7 @@ h1 {
   padding: 16px 0;
 }
 .page-info {
-  font-size: 13px;
+  font-size: var(--text-base);
   color: var(--text-secondary);
 }
 </style>
